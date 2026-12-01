@@ -3,10 +3,16 @@ name: research/erdos_470
 title: A sufficient condition for odd abundant numbers to be semiperfect
 desc: A divisor subset-sum criterion for odd multiples of 35,336,848,261 and an exact count of 1,191,873 primitive abundant examples.
 created: 2026-12-01T18:25:26Z
-updated: 2026-12-01T18:25:26Z
+updated: 2026-12-01T18:34:15Z
 ---
 
 # A sufficient condition for odd abundant numbers to be semiperfect
+
+[[research/_index|..]]
+
+[[research/erdos_470/evidence/_index|evidence/]]: Checks the seed subset sums, the finite semiperfect family and the five-prime obstruction for the excess-630 equation.
+
+[[research/erdos_470/excess630|excess630]]: An exhaustive exact calculation rules out multipliers with at most five distinct prime factors, with all exponents unrestricted.
 
 ***
 

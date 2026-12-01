@@ -3,10 +3,12 @@ name: research/erdos_470/evidence
 title: Certificate for the semiperfect family
 desc: Checks the seed subset sums, the finite semiperfect family and the five-prime obstruction for the excess-630 equation.
 created: 2026-12-01T18:25:26Z
-updated: 2026-12-01T18:25:26Z
+updated: 2026-12-01T18:34:15Z
 ---
 
 # Certificate for the semiperfect family
+
+[[research/erdos_470/_index|..]]
 
 ***
 

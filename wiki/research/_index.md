@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T05:59:37Z
-updated: 2026-11-04T23:07:02Z
+updated: 2026-12-01T18:34:15Z
 ---
 
 # research
@@ -100,6 +100,8 @@ and the asymptotic order of step counts open.
 [[research/erdos_416/_index|erdos_416/]]: Reconstructions of the 2026 doubling-law argument for the count of
 distinct totient values and of the fixed-scale cluster-interval argument;
 the asymptotic formula remains open.
+
+[[research/erdos_470/_index|erdos_470/]]: A divisor subset-sum criterion for odd multiples of 35,336,848,261 and an exact count of 1,191,873 primitive abundant examples.
 
 [[research/erdos_49/_index|erdos_49/]]: Source-proof reconstruction of the Pollack--Pomerance--Treviño bound
 M(x) = o(x) for nondecreasing totient sets, the clause of Problem 49 it

@@ -101,6 +101,10 @@ without a full proof audit. The finite ranges reported by
 were not replayed. Neither a larger finite search nor an even construction
 settles the odd question.
 
+An [[research/erdos_470/_index|author-recorded subset-sum criterion]] excludes a
+family of odd abundant multiples of $35{,}336{,}848{,}261$ from the first
+question, with a reproducible count of primitive abundant examples.
+
 ## Known Results
 
 Not yet compiled.

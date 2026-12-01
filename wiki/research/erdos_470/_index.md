@@ -61,6 +61,16 @@ so $e\equiv2\pmod4$. The only remaining possibilities are $38=1+37$ and
 $114=11+13+17+19+23+31$. Each is a sum of distinct proper divisors of $n$. In
 every case, the complementary set of proper divisors sums to $n$.
 
+The growth condition holds automatically for a fresh prime power that
+first makes a certified deficient prefix $M$ abundant. The deficit
+$d=2M-\sigma(M)$ is a positive multiple of 38. If $Mp^a$ is abundant,
+then $\sigma(p^a)/p^a<p/(p-1)$ implies $p<2M/d$.
+With $S=\sigma(M)-M$ this yields $p<2+2S/d\le2+S/19$,
+so $10p\le S-365$ since $S\ge T$. Once a prefix is abundant and
+semiperfect, scaling its divisor representation proves semiperfectness
+of every multiple. Thus the open case along this route requires a failed
+growth condition at a still-deficient step before the first crossing.
+
 ## Where the interval argument stops
 
 The full central interval can fail for a primitive abundant multiple of the

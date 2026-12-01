@@ -5,7 +5,7 @@ Full command from the repository root:
 
 Python 3.11+ in the repository environment. The only repository dependency
 is the shared evidence harness. All calculations use exact Python integers.
-The full run takes a few seconds, reads no data files and writes to stdout.
+The full run takes under a minute on the tested machines, reads no data files and writes to stdout.
 
 1. Reconstruct the proper divisors of the product m of the primes from 11
    through 37. Check the middle interval of subset sums, the largest gap
@@ -16,6 +16,10 @@ The full run takes a few seconds, reads no data files and writes to stdout.
    above its last factor for which cq is abundant. Verify at the two endpoints
    the interval conditions implying that every such cq is semiperfect.
    Report distinct cores and products, the largest q, and the extrema.
+
+3. Check all multipliers with prime factors above 630 and at most five
+   distinct prime factors for the excess-630 construction. Exponent tails
+   are excluded using exact rational bounds.
 
 The arbitrary-exponent induction and the implication from these interval
 checks to semiperfectness are proved on the owning research page. Only the
@@ -28,6 +32,7 @@ from itertools import combinations
 from math import gcd, isqrt, prod
 
 from tools import Checker, evidence_parser
+from util.excess630 import verify_excess630
 
 
 LOW = 183
@@ -171,6 +176,7 @@ def main():
     seed = [p for p in small_primes if 11 <= p <= SEED_END]
     seed_values = verify_seed(checker, seed)
     verify_family(checker, list(generate_cores(small_primes, seed_values)))
+    verify_excess630(checker)
     return checker.finish()
 
 

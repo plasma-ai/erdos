@@ -19,7 +19,8 @@ The full run takes under a minute on the tested machines, reads no data files an
 
 3. Check all multipliers with prime factors above 630 and at most five
    distinct prime factors for the excess-630 construction. Exponent tails
-   are excluded using exact rational bounds.
+   are excluded using exact rational bounds. Also rule out every six-base
+   multiplier whose four least primes are 631, 641, 643 and 647.
 
 The arbitrary-exponent induction and the implication from these interval
 checks to semiperfectness are proved on the owning research page. Only the
@@ -33,6 +34,7 @@ from math import gcd, isqrt, prod
 
 from tools import Checker, evidence_parser
 from util.excess630 import verify_excess630
+from util.six_prefix import verify_six_prefix
 
 
 LOW = 183
@@ -177,6 +179,7 @@ def main():
     seed_values = verify_seed(checker, seed)
     verify_family(checker, list(generate_cores(small_primes, seed_values)))
     verify_excess630(checker)
+    verify_six_prefix(checker)
     return checker.finish()
 
 

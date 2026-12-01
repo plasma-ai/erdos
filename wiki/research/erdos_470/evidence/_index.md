@@ -29,3 +29,7 @@ A second pass checks the [[research/erdos_470/excess630|excess-630 construction]
 with at most five distinct primes and arbitrary positive exponents. It uses
 exact integer comparisons in 2,159,842 regions and reads no data files.
 The combined checks take under a minute on the tested machines.
+
+For six prime factors with the four least fixed at 631, 641, 643 and 647,
+the verifier also checks 1,690 possible fifth primes, allowing both the
+last prime and all six exponents to vary.

@@ -72,7 +72,48 @@ exhausts all five-base supports and proves the proposition.
 
 The [[research/erdos_470/evidence/_index|executable evidence]] checks the
 construction coefficients, the missing subset sum, and the calculation above
-using exact integer arithmetic. The six-base nonsquarefree case remains open.
+using exact integer arithmetic.
+
+## Six bases with prescribed four least primes
+
+**Proposition.** No multiplier satisfying $32656\sigma(t)-32865t=105$ has
+exactly six distinct prime factors whose four least members are
+$631,641,643,647$. All six exponents may be arbitrary positive integers.
+
+**Proof.** Write $A=32656$, $B=32865$, $C=105$, and $F(t)=(A\sigma(t)-C)/t$.
+Let $U/V$ be the product of $r/(r-1)$ over the four prescribed primes.
+Write $p<q$ for the remaining primes. Their combined limiting abundancy
+ratio is at most $(p/(p-1))^2$. With $K=15490$, exact arithmetic gives
+$AU K^2\le BV(K-1)^2$. Since $p/(p-1)$ decreases with $p$, every solution
+has $647<p<K$. There are 1,690 primes in this interval.
+
+Fix one such $p$ and consider a region of the first five exponents. Each
+exponent is either fixed or bounded below. Let $v$ be the product at the
+lower corner, let $s=\sigma(v)$, and put $D=Bv-As$. Monotonicity of $F$
+in each exponent gives $F(vq)\le B$ at a solution, so $Dq\ge As-C$.
+Here $As-C>0$. Thus $D\le0$ excludes the entire region. Let $u/w$ be the
+product of the exact abundancy ratios for fixed exponents and of $r/(r-1)$
+for free exponents. At any solution the sixth prime also obeys
+$A(u/w)q/(q-1)>B$. Consequently every candidate has
+
+$$
+q>p,\qquad Dq\ge As-C,\qquad (Bw-Au)q<Bw.
+$$
+
+When these inequalities give a short finite interval, the verifier tests
+every odd integer in it. For each candidate it applies the preceding
+monotone exponent-region test to all six coordinates, with the sixth
+exponent ranging from one to infinity. Testing the geometric-sum formulas
+also for odd composite bases includes all prime candidates. When the bounds
+do not yet give a short interval, the verifier partitions one free exponent
+range $[h,\infty)$ into $\{h\}$ and $[h+1,\infty)$. At an entirely fixed
+five-base point with $D>0$, the last inequality always gives a finite
+interval, which is tested in full.
+
+The exact check closes all 153,026 visited prefix regions. It makes 75,732
+terminal-base calls and closes their 423,682 exponent regions without an
+equality. This proves the proposition. Other choices of the four least
+prime bases in the six-base case remain outside this calculation.
 
 This author-recorded computational proof was prepared by pilum with OpenAI
 Codex (GPT-6). It concerns the specified construction for

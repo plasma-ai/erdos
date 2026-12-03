@@ -7,7 +7,7 @@ desc: |
   largest size H_r(k) is at most (1 + b_r)^k, and its k-th root tends to
   1 + b_r; stated and proved in the separate Lean formalization.
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-03T06:58:25Z
+updated: 2026-12-03T10:58:58Z
 ---
 
 ***
@@ -64,9 +64,9 @@ Sections 4 and 5 of the project's `blueprint/proof.md` describe the steps.
 definitions they use were read clause by clause in `Challenge.lean` on
 2026-12-02 against the Statement above. The proofs were not read line by line.
 The
-[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/comparator_record|mechanical record]]
-gives Comparator's acceptance of the targets, with the three standard axioms,
-and the build of the pinned tree. The
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/replay_receipt|mechanical receipt]]
+records the build, Comparator, the empty-environment kernel replay and the
+standard-axiom closure. The
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/statement_fidelity/grade|separate grade]]
 passed the statement review on 2026-12-03. Together they support acceptance of
 this external result, with no numerical tier.

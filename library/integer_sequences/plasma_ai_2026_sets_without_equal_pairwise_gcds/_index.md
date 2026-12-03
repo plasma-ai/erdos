@@ -5,11 +5,11 @@ desc: |
   Plasma AI's separate Lean development for Problem 535: the conjectured
   upper bound, the limit of the normalized logarithm of f_r(N) as the
   logarithm of the sunflower constant, and three statements on Erdős's
-  stronger variant; accepted on its Comparator check, its build on the
-  pinned toolchain and a graded statement review.
+  stronger variant; accepted here on its replayed build and a graded
+  statement review.
 license: Apache-2.0
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-03T09:01:24Z
+updated: 2026-12-03T10:58:58Z
 ---
 
 # Sets without r equal pairwise gcds
@@ -164,11 +164,12 @@ revisions in `lake-manifest.json`. Its documented build is
 bounded above, so that $b_r$ is a genuine supremum, and that the supremum
 defining $H_r(k)$ is attained.
 
-Comparator accepted all five theorems against `Challenge.lean`, permitting only
-`propext`, `Classical.choice` and `Quot.sound`, and the pinned tree builds on
-the pinned toolchain: the
-[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/comparator_record|Comparator and build record]]
-gives both. The
+The
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/replay_receipt|build and replay receipt]]
+records the successful pinned build, Comparator's acceptance of all five
+theorems against `Challenge.lean`, with `propext`, `Classical.choice` and
+`Quot.sound` only, and the empty-environment kernel replay of the five
+targets. The
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/statement_fidelity/grade|graded fresh-context statement review]]
 of 2026-12-03 found the five targets faithful to the claim, and found that they
 answer the question of Problem 535 in full, in the sense the claim page states.

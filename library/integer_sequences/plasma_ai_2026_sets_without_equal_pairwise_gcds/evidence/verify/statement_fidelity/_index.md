@@ -2,7 +2,7 @@
 name: integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/statement_fidelity
 desc: Independent statement-fidelity review and grading for the five Problem 535 targets.
 created: 2026-12-03T07:26:00Z
-updated: 2026-12-03T07:25:49Z
+updated: 2026-12-03T10:58:58Z
 ---
 
 # integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/statement_fidelity
@@ -42,10 +42,10 @@ of the `plasma-ai/erdos-535` repository at revision
 - [Erdos535/StrongSharp.lean](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/Erdos535/StrongSharp.lean)
 - [Erdos535/FinalAssembly.lean](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/Erdos535/FinalAssembly.lean)
 
-The [Comparator and build record](../comparator_record.md) records that the
-extracted archive matched the source repository at that revision, and the
-retained `Challenge.lean` is byte for byte the archive's. The copy the
-reviewer and the grader read was the built tree of that record.
+The [replay receipt](../replay_receipt.md) records that the extracted archive
+matched the source repository at that revision, and the retained
+`Challenge.lean` is byte for byte the archive's. The copy the reviewer and the
+grader read was the built tree of the receipt's run.
 
 Both records are filed as returned, except for added page metadata and the
 separator after the first heading; no statement, argument, scope or verdict

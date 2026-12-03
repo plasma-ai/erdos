@@ -7,7 +7,7 @@ desc: |
   closure inside the closures Comparator checked, and the three standard
   axioms.
 created: 2026-12-03T08:35:00Z
-updated: 2026-12-03T08:35:00Z
+updated: 2026-12-03T10:58:58Z
 ---
 
 ***
@@ -70,10 +70,11 @@ theorem, and so every constant it depends on:
 | `Erdos535.erdos_535_strong_sharp` | 178,698 | yes |
 | `Erdos535.erdos_535_strong_explicit` | 178,442 | yes |
 
-Comparator accepted those five theorems with the three standard axioms, as the
-[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/comparator_record|Comparator and build record]]
-gives. Its kernel check of them therefore covers the sunflower theorem and
-every declaration that theorem depends on.
+Comparator accepted those five theorems, and each was replayed in the kernel
+from an empty environment, with the three standard axioms, as the
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/replay_receipt|build and replay receipt]]
+records. Those checks therefore cover the sunflower theorem and every
+declaration that theorem depends on.
 
 ## How it was run
 

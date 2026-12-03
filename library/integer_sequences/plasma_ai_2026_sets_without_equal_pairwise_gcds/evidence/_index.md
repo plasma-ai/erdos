@@ -5,14 +5,14 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs, the
   review record and the script that rebuilds and replays the tree.
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-03T09:01:24Z
+updated: 2026-12-03T10:58:58Z
 ---
 
 # integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence
 
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/_index|..]]
 
-[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/_index|verify/]]: Comparator and build record and statement-fidelity record for the five Problem 535 targets, and the records for the sunflower theorem they rest on.
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/_index|verify/]]: Kernel replay and statement-fidelity records for the five Problem 535 targets, and the records for the sunflower theorem they rest on.
 
 ***
 
@@ -30,8 +30,8 @@ reviewed definitions and all five target statements,
 `mathematical_subject.md`, the mathematical claims they were compared
 against, and the reviewer's assignment.
 
-Comparator's result and the build are recorded in the
-[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/comparator_record|Comparator and build record]].
+The build, Comparator and the kernel replays are recorded in the
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/replay_receipt|build and replay receipt]].
 The independent review and grade are filed under
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/statement_fidelity/_index|statement fidelity]].
 

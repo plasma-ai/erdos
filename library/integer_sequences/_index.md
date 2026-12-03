@@ -3,7 +3,7 @@ name: integer_sequences
 title: "Sequences and Densities of Integers"
 desc: "Sources filed under Sequences and Densities of Integers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-03T07:25:49Z
+updated: 2026-12-03T10:58:58Z
 ---
 
 # Sequences and Densities of Integers
@@ -473,8 +473,8 @@ it names no Erdős problem and touches Problem 985 as background.
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/_index|plasma_ai_2026_sets_without_equal_pairwise_gcds/]]: Plasma AI's separate Lean development for Problem 535: the conjectured
 upper bound, the limit of the normalized logarithm of f_r(N) as the
 logarithm of the sunflower constant, and three statements on Erdős's
-stronger variant; accepted on its Comparator check, its build on the
-pinned toolchain and a graded statement review.
+stronger variant; accepted here on its replayed build and a graded
+statement review.
 
 [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/_index|polymath_2014_variants_selberg_sieve_bounded_intervals_containing/]]: Generalizes Maynard's multidimensional Selberg sieve to prove H_1 <= 246
 unconditionally and H_1 <= 6 under the generalized Elliott-Halberstam

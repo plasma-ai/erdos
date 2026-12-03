@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T09:01:18Z
+updated: 2026-12-03T10:59:56Z
 ---
 
 # Problem 535
@@ -356,9 +356,10 @@ variant are Plasma AI's, stated as new to its authors' knowledge after a search
 of 27 November 2026 whose scope the claim page gives. The lower bound in the
 limit is credited to Abbott's 1966 construction [Ab66]. The value of $b_r$ is
 not addressed, so the limit is determined only through the sunflower problem.
-The claim is accepted: Comparator accepted the five theorems with the three
-standard axioms, and the development builds at its pinned commit
-([[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/comparator_record|record]]).
+The claim is accepted: the development was built at its pinned commit,
+Comparator accepted the five theorems, and each was replayed from an empty
+kernel environment with the three standard axioms
+([[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/replay_receipt|receipt]]).
 This corpus read the Lean statements clause by clause against the claim page and
 did not read the proofs. A
 [[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/statement_fidelity/grade|graded statement review]]

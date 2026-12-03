@@ -1,10 +1,10 @@
 ---
 name: problems/integer_sequences/E0535/claims
-desc: The 2 claim pages of Problem 535, one per claimant's result; the problem's standing derives from them.
+desc: The 5 claim pages of Problem 535, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-03T06:58:14Z
 ---
 
 # problems/integer_sequences/E0535/claims
@@ -19,5 +19,23 @@ gcd has size between $N^{c_r/\log\log N}$ and $N^{3/4+\varepsilon}$.
 for the largest set of integers up to $N$ with no $r$ of equal pairwise gcd to
 $N^{1/2+\varepsilon}$, as Erdős's 1973 survey reports it. The paper is
 refereed.
+
+[[problems/integer_sequences/E0535/claims/2026_11_25_hughes|2026_11_25_hughes]]: A Lean file of 25 November 2026, listed under the name Lynn Hughes, states
+and proves the upper bound Erdős conjectured,
+$f_r(N)\le N^{c/\log\log N}$ for large $N$, from OpenAI's fixed-base
+sunflower theorem. It is the earliest proof of that bound this corpus
+records; it is not built here.
+
+[[problems/integer_sequences/E0535/claims/2026_11_26_kitamura|2026_11_26_kitamura]]: A Lean development of 26 November 2026 by Kenta Kitamura states and proves
+the conjectured upper bound $f_r(N)\le N^{c/\log\log N}$, its case $r=3$,
+and an exponential bound for Erdős's stronger variant, all from OpenAI's
+fixed-base sunflower theorem. It is not built here.
+
+[[problems/integer_sequences/E0535/claims/2026_12_01_plasma_ai|2026_12_01_plasma_ai]]: Plasma AI's Lean development proves the conjectured upper bound, which
+follows from Erdős's 1964 reduction and OpenAI's sunflower theorem and was
+proved in Lean earlier by others, and adds what is new: the limit
+$\log f_r(N)\cdot\log\log N/\log N\to\log b_r$, with $b_r$ the optimal
+exponential base for families without an $r$-sunflower, and the matching
+statements for Erdős's stronger variant.
 
 ***

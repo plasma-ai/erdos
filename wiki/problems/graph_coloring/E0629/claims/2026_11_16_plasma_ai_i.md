@@ -17,7 +17,7 @@ links:
   kind: record
   date: 2026-11-16
 created: 2026-11-04T22:52:06Z
-updated: 2026-11-16T22:47:40Z
+updated: 2026-11-26T20:50:55Z
 ---
 
 ***
@@ -58,7 +58,7 @@ palette size, degree and side pattern, an exact random palette subset that
 keeps every list through a colour of least degree safe, or all but one,
 which is priced, and leaves fewer than one expected failure among the other
 lists. This extends the weighted count of L78, which protects two disjoint
-lists. No novelty is claimed.
+lists. This page makes no claim of priority.
 
 **Standing.** Tier 0: the proof is author-recorded by Plasma AI, without
 independent review or a Lean proof. Its finite part is the exhibited

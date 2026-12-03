@@ -13,7 +13,7 @@ status: open
 claim: none
 parts: [upper_bound, comparison]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T09:29:52Z
 ---
 
 # Problem 711
@@ -255,10 +255,20 @@ on published sources it lies between $n\log n/\log\log n$ and $n^{3/2}$.
   $\mathbb R^4$ (the manuscript
   [Every four-dimensional Kakeya set has full Hausdorff dimension](https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026),
   24 September 2026), by multiscale geometric methods with no arithmetic or
-  sums-differences statement. So the continuum statements in dimensions 3
-  and 4 that the heuristic would require are claimed in the release, while
-  the heuristic concerns all dimensions and nothing transfers to the integer
-  problem; a note, not a lead.
+  sums-differences statement. The release's later manuscript
+  [Local smoothing for the Euclidean wave equation](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026)
+  (25 October 2026) claims, as its Corollary 9.1 of local smoothing for the
+  wave equation, that for every $n\ge2$ every subset of $\mathbb R^n$
+  containing a unit segment in each direction has Hausdorff dimension $n$. The
+  release's Lean theorem
+  `OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya`, on Lean `v4.34.1` at
+  that revision, states the same for every $n\ge2$, with no measurability
+  assumed (its comparator challenge is
+  `lean/ComparatorChallenges/LocalSmoothing.lean`); it has not been built
+  here. So the continuum statements that the heuristic would require are
+  claimed in the release in every dimension, while the heuristic runs from the
+  integer problem to Kakeya and nothing transfers back to the integer problem;
+  a note, not a lead.
 - OEIS: the problem page marks a sequence as possible and lists none.
 
 **Search scope.** The routes below, as they stood on 2026-09-18, showed no

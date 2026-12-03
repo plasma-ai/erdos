@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:43:13Z
+updated: 2026-11-29T07:20:43Z
 ---
 
 # Problem 108
@@ -37,10 +37,11 @@ published under the handle JenW1N and certified by Conjectures.io in September
 least $M$ all of whose subgraphs of girth at least $5$ are $6$-colorable. So no
 finite $f(7,5)$ exists. That certification is reported, not counted. Acceptance
 rests on this corpus's rebuild and kernel replay of the file on the repository's
-pinned toolchain (Lean v4.34.1), and on the replayed lemma
-`Bounty.counterexample_family`, which refutes the Statement at $r=5$ and $k=7$;
-the file's formal target alone is trivial, as the accepted record below
-explains. There is no refereed publication.
+pinned toolchain (Lean v4.34.1) and on a graded fresh-context review of
+2026-11-29 that found the file's formal target to be the negation of the
+Statement, as the accepted record below explains. The file derives the target
+from the replayed lemma `Bounty.counterexample_family`, which refutes the
+Statement at $r=5$ and $k=7$. There is no refereed publication.
 
 The [[problems/graph_coloring/E0108/claims/2026_09_30_nguyen_walczak|expository
 note of Nguyen and Walczak]] (30 September 2026) explains the construction and
@@ -134,14 +135,15 @@ from the accepted claim.
 **The accepted record.** The proof's final theorem is the negation of the
 statement `Erdos108.erdos_108` of formal-conjectures (the
 formal-conjectures file linked under **Formalization.**), whose Lean form
-matches the wording clause by clause except that its $r$ ranges over the
-extended naturals, so $r=\infty$ is admitted, where a girth of at least $\infty$
-means acyclic and the formal statement is trivially false, so the target alone
-is trivial and acceptance rests on the lemma `Bounty.counterexample_family` that
-the file derives it from; the proof does not use the defect, it instantiates
-$r=5$ and $k=7$, both inside the wording's range, and its counterexamples are
-finite graphs lifted to every universe, so the refutation holds under both a
-finite-graph and an all-graphs reading of "every graph". Conjectures.io records
+matches the wording clause by clause: its $r$ is a natural number, compared
+only with Mathlib's natural-number-valued `SimpleGraph.girth`, whose value $0$
+for an acyclic graph differs from the wording's infinite girth of a forest only
+where it changes no answer, as the claim page explains, so the target is a
+non-trivial disproof; the file derives it from the lemma
+`Bounty.counterexample_family`, it instantiates $r=5$ and $k=7$, and its
+counterexamples are finite graphs lifted to every universe, so the refutation
+holds under both a finite-graph and an all-graphs reading of "every graph".
+Conjectures.io records
 the proof as verified on 15 September 2026 (Lean kernel, axioms `propext`,
 `Quot.sound` and `Classical.choice` only, a static scan finding no imports,
 axiom declarations, `sorry`, `native_decide` or unsafe options, one kernel

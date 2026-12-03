@@ -1,0 +1,33 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 196
+desc: |
+  Asks whether every permutation of the positive integers contains a monotone
+  four-term arithmetic progression.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 196
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Must every permutation of $\mathbb{N}$ contain a monotone 4-term
+arithmetic progression? In other words, given a permutation $x$ of $\mathbb{N}$
+must there be indices with either $i<j<k<l$ or $i>j>k>l$ such that
+$x_i,x_j,x_k,x_l$ are an arithmetic progression?
+
+[Extraction cut: the opening of the page's Status paragraph (the site's label, the derived standing and the account of the record's certification) removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+The statement the bounty site attacked is the
+formal-conjectures statement `Erdos196.erdos_196`, at the formal-conjectures
+commit it pinned, with its open answer fixed to true. It says that every
+bijection $f:\mathbb{N}\to\mathbb{N}$ has four strictly increasing indices whose
+images form a four-term arithmetic progression in one of the two directions.
+This matches the wording above clause for clause. A bijection of $\mathbb{N}$ is
+a permutation. The decreasing-index case $i>j>k>l$ is the increasing-index case
+read backward, which the reversed direction covers. Four distinct indices under
+a bijection exclude the constant progression. That Lean's $\mathbb{N}$ contains
+$0$ is immaterial, since shifting indices and values by one carries permutations
+to permutations and preserves progressions in both directions.
+[Extraction cut: the rest of the page's Status paragraph, its Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

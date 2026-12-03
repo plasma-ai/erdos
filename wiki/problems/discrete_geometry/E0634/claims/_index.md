@@ -1,10 +1,10 @@
 ---
 name: problems/discrete_geometry/E0634/claims
-desc: The 9 claim pages of Problem 634, one per claimant's result; the problem's standing derives from them.
+desc: The 11 claim pages of Problem 634, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-11-29T01:05:10Z
 ---
 
 # problems/discrete_geometry/E0634/claims
@@ -51,5 +51,14 @@ contemporaneous proofs of the prime case.
 [[problems/discrete_geometry/E0634/claims/2026_07_27_harries|2026_07_27_harries]]: Harries's unreviewed manuscript gives exact certificates that $88$ and $189$
 occur, so that $21n^2$ occurs exactly for $n\ge2$. It also gives a
 computer-assisted, independently certified exclusion of $33$.
+
+[[problems/discrete_geometry/E0634/claims/2026_09_29_paliy|2026_09_29_paliy]]: Denis Paliy's research repository, developed with ChatGPT assistance, claims
+a reduction of every non-classical tiling to thirteen target families, new
+tile counts, exclusions and whole square classes. It says it is not a
+complete solution.
+
+[[problems/discrete_geometry/E0634/claims/2026_10_15_bonfioli|2026_10_15_bonfioli]]: Bonfioli's Zenodo preprint claims that a prime is a tile count exactly when
+it is $3$ or not $3$ modulo $4$, with every cited step checked in Lean, and
+decides every $N\le200$. It says the problem is not solved there.
 
 ***

@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T22:19:33Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 962
@@ -130,9 +130,14 @@ Bloom, Erdős Problem #962, https://www.erdosproblems.com/962, accessed
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/962.lean`](https://github.com/google-deepmind/formal-conjectures/blob/fe0601160638ba1feedc32858970070c326b7534/FormalConjectures/ErdosProblems/962.lean)
-of formal-conjectures at the linked commit (the head of `main` on 2026-09-18)
-defines `Erdos962Prop n k` and
-`k n := Nat.findGreatest (fun k => Erdos962Prop n k) n` and declares
+of formal-conjectures (Apache License 2.0) at the linked commit (the head of
+`main` on 2026-09-18) defines `Erdos962Prop n k` and, at lines 45--47,
+```lean
+noncomputable def k (n : ℕ) : ℕ :=
+  open scoped Classical in
+  Nat.findGreatest (fun k => Erdos962Prop n k) n
+```
+and declares
 `erdos_962 : answer(sorry) ↔ ∃ ε : ℕ → ℝ, (∀ δ > 0, ∀ᶠ n in atTop, |ε n| < δ) ∧ ∀ᶠ n : ℕ in atTop, log (k n : ℝ) ≤ rpow (log n) ((1 : ℝ) / 2 + ε n)`
 under `category research open` with proof `sorry`: the displayed question
 only, not the estimate. Two `research solved` variants with `sorry` bodies and
@@ -314,7 +319,9 @@ exponent below $3/8$, and a construction restricted to three factors at
 most $K$ cannot reach below $1/3$; these are method limits, not lower bounds
 for $k(n)$. The conditional forum route still needs its sieve estimates.
 The [[theory/integer_sequences/L252_nonresidue_blocks_without_smooth_members/_index|least-nonresidue reduction]]
-is a difficulty comparison, not an obstruction to the conjecture. Erdős's
+is neither an obstruction to the conjecture nor a measure of its difficulty:
+the bound for the least quadratic nonresidue that an upper bound for $k(n)$
+would give is weaker than the known $(\log p)^2$. Erdős's
 1976 reported stronger-than-square-root bound still has no proof identified
 here, but the published 1979 theorem already supplies the stronger fixed
 exponent $2/5$.

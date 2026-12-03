@@ -5,7 +5,7 @@ desc: |
   of order exp(s^{1/4}/log s) solutions with all prime factors of ac in S.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:56:00Z
+updated: 2026-11-25T07:26:34Z
 ---
 
 # arithmetic_functions/ha_2019_many_solutions_s_unit_equation_1
@@ -46,7 +46,14 @@ surrounding landscape: Evertse's upper bound of 3 x 7^{2s+1} solutions for a + b
 = c, Erdős-Stewart-Tijdeman's exp((4-eps)(s/log s)^{1/2}) and
 Konyagin-Soundararajan's exp(s^{2-sqrt 2 -eps}) for the general equation, and,
 when S is the first s primes, Lagarias-Soundararajan's exp(s^{1/8-eps}) under
-GRH and Harper's unconditional exp(s^delta). Heuristics suggest exp(s^{1/2-eps})
+GRH and Harper's unconditional exp(s^delta). GRH in Lagarias-Soundararajan
+means the Riemann hypothesis for zeta and for the Dirichlet L-functions
+(arXiv:1102.4911, p. 3), which is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]],
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet L-function]]), so
+their count holds unconditionally. Heuristics suggest exp(s^{1/2-eps})
 solutions for a + 1 = c with S the first s primes and no more than
 exp(s^{1/2+eps}) in general. The paper does not mention problem 126; its
 results count consecutive S-units and give no bound for the number of distinct

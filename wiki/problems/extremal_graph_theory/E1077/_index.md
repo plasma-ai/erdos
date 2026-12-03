@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 1077
@@ -180,8 +180,13 @@ corpus built that file's revision of 15 September 2026 (the claim page's first
 link), which differs from the named one only by a lint of 31 August 2026 that
 leaves the theorem's statement unchanged; in that revision the file has 336
 lines, is headed `leanprover/lean4:v4.33.0 mathlib v4.33.0` and has eight
-Mathlib imports; it defines
-`SimpleGraph.IsBalanced G D := G.maxDegree ≤ D * G.minDegree` and proves
+Mathlib imports; it defines, in namespace `SimpleGraph` at lines 50--52,
+```lean
+def IsBalanced {V : Type*} [Fintype V] (G : SimpleGraph V) (D : ℝ)
+    [DecidableRel G.Adj] : Prop :=
+  G.maxDegree ≤ D * G.minDegree
+```
+and proves
 `theorem not_erdos_1077 : ¬ ∀ ε > (0 : ℝ), ε < 1 → ∀ α > (0 : ℝ), α < 1 → ∀ᶠ D in atTop, ∀ᶠ n in atTop, ...`
 (line 266), the exact negation of the collection's right-hand side, by
 specializing $\epsilon=\tfrac12$, $\alpha=\tfrac14$ and the family
@@ -192,7 +197,8 @@ subgraph with at least one edge has at most $2(D+1)k$ vertices, by the lemma
 subgraph on all $k^4$ vertices is $D$-balanced; it ends
 `#print axioms Erdos1077.not_erdos_1077` and an alias `erdos_1077` for the
 negation. The file has no occurrence of `sorry`, `axiom`, `native_decide` or
-`unsafe`. Its header names the Formal Conjectures authors as statement authors
+`unsafe`. Its header says "Original license: Apache 2.0. Note: This file has
+been modified.", names the Formal Conjectures authors as statement authors
 and carries a copyright line naming Boris Alexeev; it lists GPT-5.6 Sol as
 informal author and Codex and GPT-5.6 Sol as formal authors, and the copyright
 block's Authors line names OpenAI Codex. The corpus's verification built the

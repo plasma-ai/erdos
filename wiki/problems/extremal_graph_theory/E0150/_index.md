@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-27T00:30:32Z
 ---
 
 # Problem 150
@@ -151,8 +151,8 @@ Problem #150, https://www.erdosproblems.com/150, accessed 2026-09-19.
 **Formalization.** The suffix of the erdosproblems.com label PROVED (LEAN) is an
 erdosproblems.com label. The file
 [`ErdosProblems/150.lean`](https://github.com/google-deepmind/formal-conjectures/blob/5657b3b9ae1c174fdbab9d9d600b018238ba573c/FormalConjectures/ErdosProblems/150.lean)
-of formal-conjectures at the commit linked (the head of `main` on
-2026-09-19; 4,662 bytes) declares
+of formal-conjectures (Apache License 2.0) at the commit linked (the head of
+`main` on 2026-09-19; 4,662 bytes) declares
 `erdos_150 : answer(True) ↔ ∃ α : ℝ, α < 2 ∧ Tendsto (fun n : ℕ ↦ (maxMinimalCuts n : ℝ) ^ (1 / n : ℝ)) atTop (𝓝 α)`
 under `category research solved, AMS 5`, with proof `sorry` and a
 `formal_proof` attribute naming the file
@@ -168,18 +168,23 @@ the variants `erdos_nesetril`
 are `research solved` with proof `sorry`. The external file at the repository's
 head commit of 15 September 2026, the commit pinned in the claim page's link
 (accessed 2026-09-19), has 1,298 lines and 65,707 bytes; it is headed
-`leanprover/lean4:v4.29.1 mathlib v4.29.1`, imports `Mathlib`, and carries
+`leanprover/lean4:v4.29.1 mathlib v4.29.1` and "Original license: Apache
+2.0. Note: This file has been modified.", imports `Mathlib`, and carries
 the header block "Informal authors: Domagoj Bradač; Formal authors:
 Aristotle, Pietro Monticone", a copyright line naming Pietro Monticone and
 "Authors: Pietro Monticone, Aristotle (Harmonic)", and the URLs of the
 erdosproblems.com thread post of 31 March 2026 and a gist. It defines
-`IsSeparator G u v T`, `IsMinSeparator G u v T`,
-`IsMinCut G T := ∃ u v : V, u ≠ v ∧ IsMinSeparator G u v T`, `numMinCuts G` and
+`IsSeparator G u v T` and `IsMinSeparator G u v T`, then, at lines 395--396,
+```lean
+def IsMinCut (G : SimpleGraph V) (T : Finset V) : Prop :=
+  ∃ u v : V, u ≠ v ∧ IsMinSeparator G u v T
+```
+and `numMinCuts G` and
 `c n` as the supremum of `numMinCuts` over graphs on `Fin n`, proves
 `numMinSeps_le` (Bradač's binomial bound on the separators of a pair),
 `c_n_bound`, `limit_alpha_exists` (Bradač's Proposition 2, by Fekete's lemma on
 `maxPairSeps`), `alpha_le_two_pow_entropy` and the final
-`limit_alpha_exists_and_lt_two : ∃ α, Tendsto (fun n ↦ (c n : ℝ) ^ (1 / n : ℝ)) atTop (nhds α) ∧ α < 2`
+`limit_alpha_exists_and_lt_two : ∃ α, Filter.Tendsto (fun n ↦ (c n : ℝ) ^ (1 / n : ℝ)) .atTop (nhds α) ∧ α < 2`
 (line 1266), followed by `#print axioms limit_alpha_exists_and_lt_two` and
 the comment "depends on axioms: [propext, Classical.choice, Quot.sound]";
 it has no occurrence of `sorry`, `axiom`, `native_decide` or `unsafe`. The

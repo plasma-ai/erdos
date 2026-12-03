@@ -6,7 +6,7 @@ desc: |
   and edge counts, cycles and girth, degree and subgraph-counting conditions,
   planarity, and structural questions such as the Erdos-Hajnal conjecture.
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-10T18:20:04Z
+updated: 2026-11-29T21:56:47Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -128,8 +128,8 @@ ratio.
 [[problems/extremal_graph_theory/E0151/_index|E0151/]]: Asks whether every graph
 on $n$ vertices has a clique transversal of at most $n-H(n)$ vertices
 (Erdős–Gallai), where $H(n)$ is the independence bound for triangle-free graphs.
-It is open; the best bounds are $n-\sqrt{2n}+\sqrt2$ explicitly and
-$n-c\sqrt{n\log n}$ asymptotically.
+It is open; the best proved bound is $n-\sqrt{2n}+\sqrt2$, and the bound
+$n-c\sqrt{n\log n}$ claimed for Problem 610 has the conjecture's order.
 
 [[problems/extremal_graph_theory/E0167/_index|E0167/]]: Asks whether a graph
 with at most $k$ edge-disjoint triangles can be made triangle-free by deleting
@@ -249,10 +249,10 @@ on $n$ vertices with more than $n^2/4$ edges has at least $2n^2/9$ edges that
 lie in a $C_5$.
 
 [[problems/extremal_graph_theory/E0610/_index|E0610/]]: Asks for estimates of
-the clique transversal number of an $n$-vertex graph. Proved under
-erdosproblems.com's PROVED (LEAN) label, with the answer $n-\Theta(\sqrt{n\log
-n})$: the Joret–Micek–Reed–Smid clique-coloring bound gives the upper bound and
-Kim's triangle-free graphs the lower bound.
+the clique transversal number of an $n$-vertex graph. Claimed: erdosproblems.com
+labels it PROVED (LEAN) on the Joret–Micek–Reed–Smid clique-coloring bound,
+which would give the answer $n-\Theta(\sqrt{n\log n})$, but the published proof
+of that bound has a gap.
 
 [[problems/extremal_graph_theory/E0611/_index|E0611/]]: Asks whether cliques of
 at least $cn$ vertices force a sublinear clique transversal $\tau$, and which
@@ -571,8 +571,9 @@ complete.
 the largest degree sum forced on some triangle in a graph on $n$ vertices with
 more than $n^2/4$ edges, and whether $h(n)\ge(2(\sqrt3-1)-o(1))n$, about
 $1.464n$. A reviewed rational butterfly construction refutes that proposed
-constant and gives $h(n)<183n/125$ for $n\ge10^{13}$; the optimum remains
-undetermined.
+constant and gives $h(n)<183n/125$ for $n\ge10^{13}$. Unverified forum claims
+would narrow the asymptotic constant to about 1.4525–1.463877; the optimum
+remains undetermined.
 
 [[problems/extremal_graph_theory/E1034/_index|E1034/]]: Asks whether every graph
 on $n$ vertices with more than $n^2/4$ edges has a triangle with more than

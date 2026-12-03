@@ -8,7 +8,7 @@ desc: |
   (1.3) hold in their ranges, and the lower bound of (1.1) holds for
   0 <= kappa <= 1/2 - epsilon once D is large in terms of epsilon.
 created: 2026-10-08T14:47:31Z
-updated: 2026-10-08T14:47:31Z
+updated: 2026-11-25T10:59:20Z
 ---
 
 ***
@@ -55,6 +55,14 @@ $h/g=(\ell_{-D}\log x)^{\kappa\log2}$. Then the upper bounds in (1.1)--(1.3)
 hold in the ranges stated there, and the lower bound in (1.1) holds for
 $0\le\kappa\le1/2-\varepsilon$ if $D$ is sufficiently large in terms of
 $\varepsilon$.
+
+The hypothesis (1.15) holds for every $c_0<(\log3)/2$: for $D\ge3$ the range
+$\sigma\ge1-c_0/\log D$ lies in $\operatorname{Re}s>1/2$, where no Dirichlet
+$L$-function vanishes
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]). So the theorem holds whether or not (1.15) is
+among its assumptions, and Theorem 5's (1.16) holds unconditionally.
 
 This definition of $\kappa$ agrees with the one on p. 2,
 $\kappa=\log(h/g)/((\log2)\log(\ell_{-D}\log x))$. The paper adds (p. 8)

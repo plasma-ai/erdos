@@ -7,7 +7,7 @@ desc: |
   (F(v)+o(1))G(z)y integers free of primes up to z and others have
   (f(v)+o(1))G(z)y.
 created: 2026-10-08T16:16:06Z
-updated: 2026-10-08T16:16:06Z
+updated: 2026-11-25T06:02:11Z
 ---
 
 ***
@@ -44,6 +44,16 @@ arbitrarily large $X,y,z$ with $y=z^v$ and $S(X,y,z)=o(y/\log y)$ (p. 3).
 For $1\le v\le3$, that is $z\ge y^{1/3+o(1)}$, the upper extreme is
 $S(x,y,z)\sim2y/\log y$ (p. 5).
 
+Granville proved Corollary 1 assuming infinitely many Siegel zeros. That
+hypothesis is false: no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]), and the zeros $\beta_j\ge1-\kappa/\log q_j$ of
+display (3) lie above $1/2$ once $q_j$ is large. The corollary is vacuous:
+it proves nothing about intervals, and whether intervals attain the
+linear-sieve extremes $F(v)$ and $f(v)$ is open.
+
 ## Proof pointer
 
 Pp. 9--10. The proof starts from Corollary 5 (p. 9), which, for a Siegel
@@ -73,7 +83,11 @@ reviewed.
 No result page of the corpus. External inputs named by the paper: the
 Jurkat--Richert linear sieve and the Selberg--Iwaniec examples (display
 (2), p. 2), and the explicit formula for primes in progressions as adapted
-from section 18.4 of Iwaniec--Kowalski (Lemma 1, p. 7).
+from section 18.4 of Iwaniec--Kowalski (Lemma 1, p. 7). The hypothesis,
+infinitely many Siegel zeros (display (3), p. 7), is false
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]).
 
 **Source.** A. Granville, Sieving intervals and Siegel zeros, Acta Arith.
 205 (2022), 1--19, doi:10.4064/aa201002-25-6; labels and pages are those of

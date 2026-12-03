@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:40:18Z
 ---
 
 # Problem 315
@@ -138,9 +138,12 @@ and thanks Quanyu Tang and Wouter van Doorn. Cite as: T. F. Bloom, Erdős Proble
 **Formalization.** Statement here, with a pointer to an external proof.
 The file
 [`ErdosProblems/315.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/315.lean)
-of formal-conjectures at the pinned commit (main, 2026-09-18) defines `u`
-by `u 0 = 1`, `u (n+1) = u n * (u n + 1)` (so `u i + 1` is Sylvester's sequence) and
-`c₀ := limUnder atTop fun i => (u i : ℝ) ^ ((1/2 : ℝ) ^ (i + 1))`, and declares
+of formal-conjectures (Apache License 2.0) at the pinned commit (main,
+2026-09-18) defines `def u : ℕ → ℕ` by the cases `| 0 => 1` and
+`| n + 1 => u n * (u n + 1)` (lines 39--41; so `u i + 1` is Sylvester's
+sequence) and
+`noncomputable def c₀ : ℝ := limUnder atTop fun i => (u i : ℝ) ^ ((1 / 2 : ℝ) ^ (i + 1))`
+(line 46), and declares
 `erdos_315 : answer(True) ↔ ∀ a : ℕ → ℕ, (∀ i, 0 < a i) → StrictMono a → (∃ i, a i ≠ u i + 1) → ∑' i, (1 : ℝ) / a i = 1 → atTop.liminf (fun i => (a i : ℝ) ^ ((1 / 2 : ℝ) ^ (i + 1))) < c₀`
 under `category research solved` with proof `sorry`; its docstring repeats
 the erdosproblems.com statement, including the defective setup sentence, and the
@@ -250,9 +253,8 @@ file `Erdos315.lean` in Boris Alexeev's `lean-proofs` repository at the
 pinned commit of 30 June 2026. That file (2,576 lines, `import Mathlib`,
 no `sorry`, no `axiom` declaration) names Kamio, Li and Tang as informal
 authors and the prover Aristotle and Boris Alexeev as formal authors,
-defines `generalized_sylvester n` with $0$-based indexing
-(`generalized_sylvester n 0 = n + 1`) and `c n` as the limit of
-`(generalized_sylvester n i) ^ ((1/2)^(i+1))`, and
+defines `generalized_sylvester n` with $0$-based indexing (its value at $0$ is
+$n+1$) and `c n` as the limit of the $2^{-(i+1)}$-th powers of its terms, and
 proves `theorem main_theorem (n : ℕ) (hn : 1 ≤ n) (a : ℕ → ℕ) (h_pos : ∀ i, 0 < a i) (h_mono : Monotone a) (h_sum : ∑' i, (1 : ℝ) / a i = 1 / n) (h_neq : ∃ i, a i ≠ generalized_sylvester n i) : Filter.liminf (fun i => (a i : ℝ) ^ ((1 / 2 : ℝ) ^ (i + 1))) Filter.atTop < c n`,
 Kamio's Theorem 8, and
 `theorem erdos_315 (a : ℕ → ℕ) (h_pos : ∀ i, 0 < a i) (h_mono : Monotone a) (h_sum : ∑' i, (1 : ℝ) / a i = 1) (h_neq : ∃ i, a i ≠ sylvester i) : Filter.liminf (fun i => (a i : ℝ) ^ ((1 / 2 : ℝ) ^ (i + 1))) Filter.atTop < vardi_constant`,

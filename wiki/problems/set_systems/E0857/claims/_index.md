@@ -1,10 +1,10 @@
 ---
 name: problems/set_systems/E0857/claims
-desc: The 1 claim page of Problem 857, one per claimant's result; the problem's standing derives from them.
+desc: The 2 claim pages of Problem 857, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:24:40Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-11-25T09:29:52Z
 ---
 
 # problems/set_systems/E0857/claims
@@ -15,5 +15,11 @@ updated: 2026-10-11T22:24:14Z
 subsets of $[n]$ with no three sets of pairwise equal intersections has at
 most $3(n+1)\sum_{i\le n/3}\binom{n}{i}$ members. Hence
 $m(n,3)\le(3/2^{2/3})^{(1+o(1))n}$.
+
+[[problems/set_systems/E0857/claims/2026_10_19_bucic_he_lee|2026_10_19_bucic_he_lee]]: Bucić, He and Lee's preprint of 19 October 2026 claims that a family of
+subsets of $[n]$ with no $k$ sets of pairwise equal intersections has at
+most $3(2-1/(16k^3))^n$ members, for every $k\ge3$. Hence
+$m(n,k)\le c_k^n$ with $c_k<2$ for all large $n$. Its Lean formalization is
+registered with Palomar; the claim is pending.
 
 ***

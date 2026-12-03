@@ -8,7 +8,7 @@ desc: |
   Problem 501 independent of ZFC relative to a measurable cardinal.
 license: unstated
 created: 2026-09-28T03:06:19Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # Lee: Relative independence of Erdős problem #501
@@ -148,7 +148,12 @@ Lebesgue measure on measurable sets, the section bound under
 - `Erdos501.fmea_implies_StrongP : FMEA → StrongP`,
 - `Erdos501.ch_implies_not_P : CH → ¬ P`,
 
-with Lean pinned by `lean-toolchain` and Mathlib by `lake-manifest.json`.
+each with its name written with its namespace, as `Erdos501/Positive/FMEA.lean`
+(lines 22 and 18) and `Erdos501/Negative/Hechler.lean` (line 153) state them at
+commit `9147918d42c905d9a8888fef746a13dde67f90e1`, the repository's head when
+read on 2026-11-27; that commit, of 2 June 2026, is its last and is older than
+this card's reading. Lean is pinned by `lean-toolchain` and Mathlib by
+`lake-manifest.json`.
 Not built here; the Lean statements of `P` and `StrongP` were not compared
 with the paper.
 

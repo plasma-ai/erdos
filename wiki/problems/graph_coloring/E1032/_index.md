@@ -8,15 +8,17 @@ desc: |
 tags:
 - Graph theory
 - Chromatic number
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T11:43:50Z
 ---
 
 # Problem 1032
 
 [[problems/graph_coloring/_index|..]]
+
+[[problems/graph_coloring/E1032/claims/_index|claims/]]: The 1 claim page of Problem 1032, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -26,7 +28,10 @@ number $4$, and removing any edge decreases the chromatic number to $3$.
 Is there, for arbitrarily large $n$, a $4$-chromatic critical graph on $n$
 vertices with minimum degree $\gg n$?
 
-**Status.** Open.
+**Status.** Open. A pending Lean proof submitted to Conjectures.io under the
+handle EthanYang
+([[problems/graph_coloring/E1032/claims/2026_10_24_ethanyang|its claim page]])
+claims the answer no, so the standing derived from the claim pages is claimed.
 
 **Source.** [erdosproblems.com/1032](https://www.erdosproblems.com/1032),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1032,
@@ -52,7 +57,11 @@ https://www.erdosproblems.com/1032.
 - [To72] Toft, B., Two theorems on critical $4$-chromatic graphs. Studia Sci.
   Math. Hungar. (1972), 83-89.
 
-**Formalization.** None recorded.
+**Formalization.** Statement in
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1032.lean),
+added on 29 October 2026. The Lean refutation of Conjectures.io's own
+statement of the question is described on
+[[problems/graph_coloring/E1032/claims/2026_10_24_ethanyang|its claim page]].
 
 ## Current assessment
 
@@ -64,6 +73,14 @@ $s=3,5,7$. The dense bipartite core illustrates why a subgraph chosen
 only to improve minimum degree can lose the required chromatic number
 and criticality. This author-recorded obstruction does not rule out the
 requested constructions, and no broader standing survey is supplied.
+
+A Lean proof submitted to Conjectures.io under the handle EthanYang, which, as
+Conjectures.io's record states, its kernel verified on 24 October 2026, on Lean
+`v4.35.0-rc2`, and Conjectures.io certified, claims the answer no: for every
+$\varepsilon>0$, every $4$-chromatic critical graph on enough vertices $n$ has a
+vertex of degree less than $\varepsilon n$. It is a pending full claim on
+[[problems/graph_coloring/E1032/claims/2026_10_24_ethanyang|its claim page]],
+and the problem's standing is claimed.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

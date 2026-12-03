@@ -7,7 +7,7 @@ desc: |
   the theorem behind erdosproblems.com's resolution of Problem 610.
 license: CC-BY-ND-4.0
 created: 2026-09-19T07:35:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-11-29T22:39:57Z
 ---
 
 # extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number
@@ -18,6 +18,9 @@ updated: 2026-10-14T01:26:18Z
 Theorem 1 by stripping large neighborhoods; the theorem behind
 erdosproblems.com's resolution of Problem 610 through the complement of the
 largest color class.
+
+[[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/evidence/_index|evidence/]]: Keeps the graded review of the corpus's account of a gap in the published
+proof of Theorem 1, with the assignment and the extraction the review read.
 
 [[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/theorem_1|theorem_1]]: The degree form of the Joret–Micek–Reed–Smid bound on the clique chromatic
 number, proved by adapting Molloy's entropy-compression proof for the list
@@ -47,12 +50,16 @@ Creative Commons Attribution-NoDerivatives 4.0 license.
 Read status: claims checked for Theorem 1 and Corollary 2 (p. 2) and for the
 definitions and the tightness remark (pp. 1--2), read clause by clause on the
 page images; the proof of Corollary 2 (pp. 2--3, half a page) was read and
-followed; the proof of Theorem 1 (pp. 3--7), an adaptation of the proof of
+followed; of the proof of Theorem 1 (pp. 3--7), an adaptation of the proof of
 Molloy's list-coloring theorem for triangle-free graphs (quoted as Theorem 3),
-was read for its structure and not checked. Nothing here is independently
-reviewed. A 2026 forum post reports that an AI system claims a gap in the
-proof of Theorem 1; it is recorded as a lead, with its provenance, on Problem
-610's page and not judged here.
+the reconstruction step (Lemma 7, p. 6) was checked against Molloy's proof and
+found unjustified, and the rest was read for its structure and not checked.
+The gap is summarized on the
+[[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/theorem_1|Theorem 1]]
+page and written out on Problem 610's page. That account has a graded review,
+filed under [evidence/verify/proof_gap/](evidence/verify/proof_gap/_index.md):
+verdict refutation-failed, graded pass on 2026-11-29. Nothing else here is
+independently reviewed.
 
 ## Contents
 
@@ -107,8 +114,11 @@ proof of Theorem 1; it is recorded as a lead, with its provenance, on Problem
   probability of each flaw by $\Delta^{-4}$, Lemma 7 (p. 6) reconstructs the
   recoloring steps from a log, and Lemma 8 (pp. 6--7) bounds the probability
   that one call performs at least $2n$ recoloring steps by $\Delta^{-n/2}$;
-  the paper presents these as adaptations of Molloy's proofs. The
-  acknowledgment (p. 8) thanks Molloy "for most of the proof".
+  the paper presents these as adaptations of Molloy's proofs
+  ([[graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/_index|the library card]]).
+  The adaptation of Lemma 7 is where the proof has the gap that the Theorem 1
+  page records. The acknowledgment (p. 8) thanks Molloy "for most of the
+  proof".
 - Section on divisibility (pp. 7--8): $k$-divisible graphs (Hoàng and
   McDiarmid), the remark that induced subgraphs of perfect graphs are
   2-divisible, and the Hoàng--McDiarmid conjecture; context only.
@@ -117,9 +127,10 @@ proof of Theorem 1; it is recorded as a lead, with its provenance, on Problem
 ## Compiled scope
 
 Theorem 1 and Corollary 2 are compiled as statements with the proof pointers
-above; Corollary 2's derivation from Theorem 1 was followed, Theorem 1's proof
-was not reconstructed and no step of it was checked. The paper's Theorem 3 is
-Molloy's theorem, cited and not held. The consequence for clique
+above; Corollary 2's derivation from Theorem 1 was followed, and Theorem 1's
+proof was not reconstructed: one step of it, the reconstruction lemma, was
+checked and found unjustified. The paper's Theorem 3 is Molloy's theorem,
+cited and not held. The consequence for clique
 transversals, $\tau(G)\le n-\lceil n/\chi_c(G)\rceil$ and hence
 $\tau(G)\le n-c\sqrt{n\log n}$, is not in the paper; it is written as an
 authored deduction on Problem 610's page.
@@ -127,11 +138,12 @@ authored deduction on Problem 610's page.
 **Bears on.** [[../wiki/problems/extremal_graph_theory/E0610/_index|#610]]: Corollary 2
 (p. 2, page image), $\chi_c(G)=O(\sqrt{n/\log n})$ for every $n$-vertex graph,
 is the theorem erdosproblems.com's resolution rests on: the complement of the
-largest class of a clique coloring meets every clique, so
-$\tau(G)\le n-\lceil n/\chi_c(G)\rceil\le n-c\sqrt{n\log n}$ for large $n$,
-answering both displayed questions of the problem (the deduction is the
+largest class of a clique coloring meets every clique, so the corollary would
+give $\tau(G)\le n-\lceil n/\chi_c(G)\rceil\le n-c\sqrt{n\log n}$ for large
+$n$, answering both displayed questions of the problem (the deduction is the
 problem page's); Theorem 1 (p. 2) is the degree form from which the corollary
-is derived, and the object of the 2026 forum gap claim recorded there
+is derived, and its published proof has the gap recorded there, so the claim
+is pending
 ([[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/corollary_2|corollary_2]],
 [[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/theorem_1|theorem_1]]).
 
@@ -153,8 +165,9 @@ Write $\tau(G)$ for E611's minimum set meeting *every* maximal clique. If all
 maximal cliques have at least $cn\geq2$ vertices, a clique coloring with $q$
 colors yields a transversal by taking the complement of any color class.
 Taking a largest class gives $\tau(G)\leq n-\lceil n/q\rceil$. Thus
-Corollary 2 supplies only $\tau(G)\leq n-\Omega(\sqrt{n\log n})$ under E611's
-hypothesis; Theorem 1 gives the analogous degree-dependent bound. These
+Corollary 2 would supply only $\tau(G)\leq n-\Omega(\sqrt{n\log n})$ under
+E611's hypothesis, and Theorem 1 the analogous degree-dependent bound; the
+published proof of Theorem 1 has the gap its result page records. These
 results leave $\tau(G)=o_c(n)$ open. They also give no fixed $k_c(n)$
 threshold ensuring $\tau(G)<(1-c)n$, since their color bound grows with $n$.
 The paper is relevant as a way to turn clique colorings into transversals,

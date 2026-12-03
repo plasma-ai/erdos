@@ -6,7 +6,7 @@ desc: |
   2 <= y <= x <= X by a constant times X R(2X)(log X)^2/log log X, which is
   o(X^2) unconditionally and O(X^{3/2}(log X)^2) under the Riemann hypothesis.
 created: 2026-10-08T17:06:53Z
-updated: 2026-10-08T17:06:53Z
+updated: 2026-11-25T09:05:01Z
 ---
 
 ***
@@ -28,7 +28,10 @@ $$
 \ll\frac{X^2\exp\bigl(-0.2123(\log2X)^{3/5}(\log\log2X)^{-1/5}\bigr)\log^2X}{\log\log X},
 $$
 
-and $\ll X^{3/2}\log^2X$ conditionally on the Riemann hypothesis.
+and $\ll X^{3/2}\log^2X$ conditionally on the Riemann hypothesis. The Riemann
+hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so this bound holds unconditionally.
 
 The paper presents this as an improvement on the logarithmic savings that
 Dusart and Alkan obtained, which it cites (p. 4).

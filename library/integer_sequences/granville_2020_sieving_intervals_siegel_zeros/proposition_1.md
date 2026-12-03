@@ -7,7 +7,7 @@ desc: |
   factor up to z, for y^{1-eps} > z > y^{1/2-o(1)}, number at most about
   (4y/(log y)^2) log^+(qy/z^2) + (1-beta_q)y.
 created: 2026-10-08T16:16:06Z
-updated: 2026-10-08T16:16:06Z
+updated: 2026-11-25T06:02:11Z
 ---
 
 ***
@@ -39,6 +39,15 @@ in the Siegel-zero hypothesis, so that $\Delta=(1-\beta)\log qy\le\epsilon$.
 $\beta\ge1-c/\log Q$ of $L(s,\chi)$ for a primitive real character modulo
 $q\le Q$.
 
+Granville proved Proposition 1 assuming an infinite sequence of primitive
+real characters with exceptional zeros. That hypothesis is false: no
+Dirichlet $L$-function vanishes in $\operatorname{Re}s>1/2$
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]), so no primitive real character has a real zero
+above $1/2$, and an exceptional zero lies above $1/2$ once the conductor is
+large. The proposition is vacuous: it proves nothing about $S(X,y,z)$.
+
 ## Proof pointer
 
 Pp. 11--12, under the heading "At the sifting limit, redux". From display
@@ -64,6 +73,10 @@ change of variable of
 [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/corollary_1|Corollary 1]]'s
 proof. Used by
 [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/corollary_2|Corollary 2]].
+The hypothesis, an infinite sequence of exceptional zeros, is false
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]).
 
 **Source.** A. Granville, Sieving intervals and Siegel zeros, Acta Arith.
 205 (2022), 1--19, doi:10.4064/aa201002-25-6; labels and pages are those of

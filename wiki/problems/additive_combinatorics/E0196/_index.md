@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-29T06:48:05Z
 ---
 
 # Problem 196
@@ -70,16 +70,17 @@ two constructions share their binary order and nested-prefix shape.
 
 The bounty site's certification is reported, not counted. Acceptance rests on
 this corpus's rebuild and kernel replay of the Lean file on the repository's
-pinned toolchain (Lean v4.34.1) and on the check of its target against the
-Statement above, as the claim page records. The erdosproblems.com page kept the
-label OPEN. It lists the proof claim of Kruer and Kohlmeyer, submitted on
-2026-09-14 with the same Lean file. The curator has not commented on that claim.
-The claim's three forum comments, by other users, post a reproduction of the
-construction and point to Ho's preprint. The formal-conjectures statement is
-tagged open on the formal-conjectures default branch (2026-10-07). No refereed
-publication exists. Ho's Lean file was not built by this corpus. The classical
-results stand: [DEGS77] shows that a monotone three-term progression must exist
-and that a monotone five-term progression need not.
+pinned toolchain (Lean v4.34.1) and on a graded fresh-context review of
+2026-11-29 that found its target to be the answer no to the Statement above, as
+the claim page records. The erdosproblems.com page kept the label OPEN. It lists
+the proof claim of Kruer and Kohlmeyer, submitted on 2026-09-14 with the same
+Lean file. The curator has not commented on that claim. The claim's three forum
+comments, by other users, post a reproduction of the construction and point to
+Ho's preprint. The formal-conjectures statement is tagged open on the
+formal-conjectures default branch (2026-10-07). No refereed publication exists.
+Ho's Lean file was not built by this corpus. The classical results stand:
+[DEGS77] shows that a monotone three-term progression must exist and that a
+monotone five-term progression need not.
 
 **Source.** [erdosproblems.com/196](https://www.erdosproblems.com/196), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #196,

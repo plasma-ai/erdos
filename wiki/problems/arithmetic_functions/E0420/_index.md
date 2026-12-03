@@ -10,7 +10,7 @@ status: open
 claim: none
 parts: [divergence, logarithmic_density, monotone_density]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-23T17:38:29Z
+updated: 2026-11-25T19:09:42Z
 ---
 
 # Problem 420
@@ -123,6 +123,28 @@ eventually nonnegative $f=o(\log n)$. These deductions are author-recorded,
 without independent review. The first question, divergence for sufficiently
 large fixed $C$, remains open; these corrections do not resolve it.
 
+The note results/0420 of Manan Gupta's
+[[../library/number_theory/gupta_2026_erdos_problem_notes/_index|erdos-notes collection]],
+first public on 23 November 2026, states that $F(g(n)(\log n)^2,n)\to\infty$
+as $n\to\infty$ outside a set of natural density zero, for every $g$ with
+$g(n)\to\infty$ and no monotonicity assumed, which covers $f(n)=(\log n)^C$
+for every $C>2$. It counts the primes in $(n,n+f(n)]$, each of which
+contributes a factor $2$ to $F(f,n)$, the count behind van Doorn's remark,
+which erdosproblems.com records, that Cramér's conjecture would give this
+divergence for every $n$. Erdős, Graham, Ivić and Pomerance used the same
+input, Selberg's theorem under the Riemann hypothesis, with the same
+doubling of the divisor count at each prime, for a different statement in
+the proof of their
+[[../library/factorials_binomials/erdos_1996_number_divisors/theorem_6|Theorem 6]]
+(p. 14), as the note says. The note rests on Cully-Hugill and Dudek's
+explicit form of Selberg's mean-value estimate for primes in short
+intervals, which assumes the Riemann hypothesis, a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]). The collection is AI-assisted and
+unrefereed, and the proof was not checked here. This is a density-one form
+of the first question, not the question, which asks for all $n$, as the note
+says itself; part `divergence` stays open, and the note has no claim page.
+
 [[problems/arithmetic_functions/E0420/claims/2026_10_23_plasma_ai|Plasma AI's density claim]]
 answers the two density questions through the formalization documented on
 [[../library/arithmetic_functions/plasma_ai_2026_divisor_counts_shifted_factorials/_index|its source card]].
@@ -149,5 +171,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/factorials_binomials/erdos_1996_number_divisors/theorem_1|erdos_1996_number_divisors / theorem_1]]
 - [[../library/factorials_binomials/erdos_1996_number_divisors/theorem_3|erdos_1996_number_divisors / theorem_3]]
 - [[../library/factorials_binomials/erdos_1996_number_divisors/theorem_4|erdos_1996_number_divisors / theorem_4]]
+- [[../library/number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
 
 <!-- END problem library links -->

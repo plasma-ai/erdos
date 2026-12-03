@@ -220,8 +220,8 @@ with Mathlib `v4.29.1`, the informal author (Weisenberg), two formal authors,
 Aristotle (the automated prover of Harmonic) and Wouter van Doorn, and the
 thread's file below as its origin, says that it
 "follows the second proof" of the paper, imports Mathlib, defines
-`Admissible (B : Set ℕ) : Prop := ∀ p, p.Prime → ∃ (a : ZMod p), ∀ b ∈ B, (b : ZMod p) ≠ a`
-and proves
+`Admissible (B : Set ℕ) : Prop`, that for every prime $p$ some residue class
+modulo $p$ contains no member of $B$, and proves
 `main_theorem (f : ℕ → ℕ) (hf : Filter.Tendsto f Filter.atTop Filter.atTop) : ∃ B : Set ℕ, B.Infinite ∧ (∀ N, (B ∩ Set.Icc 1 N).toFinset.card ≤ f N) ∧ Admissible B ∧ (∀ n : ℤ, ∃ b ∈ B, ¬ Nat.Prime (Int.toNat (b + n)))`;
 it contains no `sorry`, no `axiom` and no `native_decide`, and ends with
 `#print axioms main_theorem` and the comment that the theorem depends on

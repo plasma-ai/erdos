@@ -94,7 +94,8 @@ that no finite computation can settle it; no last-edited date; source key
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/972.lean`](https://github.com/google-deepmind/formal-conjectures/blob/f5f23b44304be14f7caf502e4fecb7beecdcfa73/FormalConjectures/ErdosProblems/972.lean)
-of formal-conjectures at the linked commit (main on 2026-09-18) defines
+of formal-conjectures (Apache License 2.0) at the linked commit (main on
+2026-09-18) defines
 `primeSet (α : ℝ) : Set ℕ := {p : ℕ | Nat.Prime p ∧ Nat.Prime ⌊ (α * p) ⌋₊}`
 and declares
 `erdos_972 : answer(sorry) ↔ ∀ α > 1, Irrational α → (primeSet α).Infinite`

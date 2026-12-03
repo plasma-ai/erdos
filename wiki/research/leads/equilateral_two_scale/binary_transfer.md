@@ -8,12 +8,18 @@ desc: |
   release's rigidity premise; the two-scale version uses the one-parameter
   rigidity extension and applies to every real scale ratio.
 created: 2026-10-16T14:00:00Z
-updated: 2026-10-16T14:00:00Z
+updated: 2026-11-26T05:30:05Z
 ---
 
 ***
 
-The construction and proofs are credited to Plasma AI. The
+The proofs are credited to Plasma AI. Henry Bass's manuscript, in files of
+14 October 2026, carries two-color, three-point constraints from a coloring
+to its averaged law, with a proof, in its Theorem 2.1, and states this
+transfer for triangles with algebraic side ratios as a theorem of
+equivalence with measurable colorings whose proof is headed "Sketch"
+([[problems/discrete_geometry/E0173/claims/2026_11_15_bass|his claim page]]).
+The
 [[research/leads/equilateral_two_scale/evidence/verify/whole_conclusion/grade|graded whole-conclusion review]]
 covers the stated conditional forward direction, the reverse implication
 and the two-scale extension at every real ratio. The forward direction of

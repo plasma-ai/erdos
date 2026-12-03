@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 1034
@@ -130,9 +130,12 @@ https://www.erdosproblems.com/1034, accessed 2026-09-19.
 **Formalization.** The erdosproblems.com Lean suffix is an erdosproblems.com
 label. The file
 [`ErdosProblems/1034.lean`](https://github.com/google-deepmind/formal-conjectures/blob/5657b3b9ae1c174fdbab9d9d600b018238ba573c/FormalConjectures/ErdosProblems/1034.lean)
-of formal-conjectures at the pinned commit (main on 2026-09-19; 4,694 bytes)
-defines
-`JoinedToTwo G T Y := ∀ y ∈ Y, ∃ u ∈ T, ∃ v ∈ T, u ≠ v ∧ G.Adj y u ∧ G.Adj y v`
+of formal-conjectures (Apache License 2.0) at the pinned commit (main on
+2026-09-19; 4,694 bytes) defines, at lines 41--42,
+```lean
+def JoinedToTwo {V : Type*} (G : SimpleGraph V) (T Y : Finset V) : Prop :=
+  ∀ y ∈ Y, ∃ u ∈ T, ∃ v ∈ T, u ≠ v ∧ G.Adj y u ∧ G.Adj y v
+```
 and declares
 `erdos_1034 : answer(False) ↔ ∀ ε : ℝ, 0 < ε → ∀ᶠ (n : ℕ) in atTop, ∀ G : SimpleGraph (Fin n), (n : ℝ) ^ 2 / 4 < (G.edgeSet.ncard : ℝ) → ∃ T : Finset (Fin n), G.IsNClique 3 T ∧ ∃ Y : Finset (Fin n), JoinedToTwo G T Y ∧ (1 / 2 - ε) * (n : ℝ) < (Y.card : ℝ)`
 under `category research solved, AMS 5`, with proof `sorry` and a `formal_proof`
@@ -153,17 +156,20 @@ formal authors, one name per line; it imports `Mathlib`. It defines `Y_set G T`
 (the vertices with at least two neighbors in `T`), the graph `MaTangGraph n α s`
 (two vertices adjacent when they lie on different sides of the cut at
 $\lfloor\alpha n\rfloor$, or both below it in the same block of $s$ consecutive
-indices), `alpha_star = 1 - 1/√10`, `c1 α` and the block size, and proves
+indices), `alpha_star`, $1-1/\sqrt{10}$, `c1 α` and the block size, and proves
 `MaTang_edge_density_lower_bound`, `MaTang_Y_upper_bound` and
 `MaTang_main (ε) : ∃ N, ∀ n ≥ N, (G.edgeFinset.card : ℝ) > n^2/4 ∧ ∀ T ∈ G.cliqueFinset 3, (Y_set G T).card ≤ (2 - √(5/2) + ε) * n`
-for that graph; it then defines its own
-`erdos_1034 : Prop := ∀ ε > 0, ∃ n0, ∀ n ≥ n0, ∀ G : SimpleGraph (Fin n), (G.edgeFinset.card : ℝ) > n^2/4 → ∃ T ∈ G.cliqueFinset 3, (Y_set G T).card > (1/2 - ε) * n`
-and proves `not_erdos_1034 : ¬ erdos_1034` (with $\varepsilon=1/100$); the file
+for that graph; it then defines its own proposition `erdos_1034 : Prop`: for
+every $\varepsilon>0$ and all large $n$, every graph on $n$ vertices with more
+than $n^2/4$ edges has a triangle $T$ whose `Y_set G T` has more than
+$(1/2-\varepsilon)n$ vertices; and proves `not_erdos_1034 : ¬ erdos_1034`
+(with $\varepsilon=1/100$); the file
 ends with `#print axioms MaTang_main` and `#print axioms not_erdos_1034`, both
 recorded as `propext`, `Classical.choice`, `Quot.sound`, and contains no
 `sorry`, `axiom`, `native_decide` or `unsafe`. The relation to the collection's
 statement: the file's `erdos_1034` is the collection's right-hand side with
-`∀ᶠ n in atTop` written as `∃ n0, ∀ n ≥ n0`, edge and clique counts in `Finset`
+`∀ᶠ n in atTop` written out as "for all $n$ from some $n_0$ on", edge and clique
+counts in `Finset`
 form, and erdosproblems.com's $Y$ taken as the full set `Y_set G T`, which
 contains every set satisfying `JoinedToTwo G T Y`, so the two forms are
 equivalent (a one-line observation made here); no bridging theorem in the
@@ -247,7 +253,8 @@ $\Phi(\alpha)=1+\alpha-\sqrt{2-4(\alpha-1)^2}$ is minimized on $[\frac12,1]$ at
 $\alpha^*=1-1/\sqrt{10}$ with $\Phi(\alpha^*)=2-\sqrt{5/2}$. Read depth: claims
 checked for Conjecture 1.1 and Theorem 2.1; the proof followed, not checked step
 by step, and not independently reviewed here. The external Lean file formalizes
-exactly this construction (`MaTangGraph` with `alpha_star = 1 - 1/√10`) and
+exactly this construction (`MaTangGraph` with `alpha_star` equal to
+$1-1/\sqrt{10}$) and
 proves the negation of the formalized statement (Formalization above); it is not
 built here. Acceptance evidence, recorded on the claim page: the
 erdosproblems.com label and commentary (accepted by 28 October 2025); the

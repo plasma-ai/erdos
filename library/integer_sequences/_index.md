@@ -3,7 +3,7 @@ name: integer_sequences
 title: "Sequences and Densities of Integers"
 desc: "Sources filed under Sequences and Densities of Integers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-17T01:52:45Z
+updated: 2026-12-03T07:25:49Z
 ---
 
 # Sequences and Densities of Integers
@@ -364,6 +364,11 @@ function, matching the known upper bound via Dickman's function.
 the gaps between consecutive integers prime to n, normalized by n/phi(n),
 are asymptotically distributed like a gamma variable with parameter 1.
 
+[[integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/_index|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/]]: Proves that one absolute constant bounds the reciprocal sum of every set in
+which no element divides the sum of two distinct larger elements, by sieve
+bounds for prime fibers under inherited congruence guards and a random
+prime-factor prefix model, and checks it with a Lean proof.
+
 [[integer_sequences/iwaniec_1978_problem_jacobsthal/_index|iwaniec_1978_problem_jacobsthal/]]: Iwaniec's 1978 upper bound for Jacobsthal's problem over arbitrary primes:
 every interval of length a constant times r^2 log r times the product of
 (1 - 1/q_i)^{-1} contains at least r^2 integers coprime to the r primes
@@ -464,6 +469,12 @@ sieve inputs it states and attributes to the companion Artin manuscript,
 that for every fixed finite set of distinct primes at least c x/(log x)^2
 primes in (x,2x), for all large x, have every member as a primitive root;
 it names no Erdős problem and touches Problem 985 as background.
+
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/_index|plasma_ai_2026_sets_without_equal_pairwise_gcds/]]: Plasma AI's separate Lean development for Problem 535: the conjectured
+upper bound, the limit of the normalized logarithm of f_r(N) as the
+logarithm of the sunflower constant, and three statements on Erdős's
+stronger variant; accepted on its Comparator check, its build on the
+pinned toolchain and a graded statement review.
 
 [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/_index|polymath_2014_variants_selberg_sieve_bounded_intervals_containing/]]: Generalizes Maynard's multidimensional Selberg sieve to prove H_1 <= 246
 unconditionally and H_1 <= 6 under the generalized Elliott-Halberstam
@@ -730,6 +741,7 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/integer_sequences/E0856/_index|E0856]]
 - [[divisors/erdos_1979_unconventional_problems_number_theory_asterisque/_index|erdos_1979_unconventional_problems_number_theory_asterisque]]
   - [[../wiki/problems/integer_sequences/E0691/_index|E0691]]
+  - [[../wiki/problems/integer_sequences/E0695/_index|E0695]]
 - [[divisors/erdos_1999_greedy_algorithm_arithmetic_progressions_subset_sums/_index|erdos_1999_greedy_algorithm_arithmetic_progressions_subset_sums]]
   - [[../wiki/problems/integer_sequences/E0131/_index|E0131]]
 - [[divisors/ford_2008_distribution_integers_divisor_given_interval/_index|ford_2008_distribution_integers_divisor_given_interval]]
@@ -835,6 +847,10 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/integer_sequences/E1209/_index|E1209]]
 - [[number_theory/erdos_1982_some_new_problems_results_number_theory/_index|erdos_1982_some_new_problems_results_number_theory]]
   - [[../wiki/problems/integer_sequences/E0839/_index|E0839]]
+- [[number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+  - [[../wiki/problems/integer_sequences/E0770/_index|E0770]]
+  - [[../wiki/problems/integer_sequences/E0820/_index|E0820]]
+  - [[../wiki/problems/integer_sequences/E0879/_index|E0879]]
 - [[number_theory/guy_1991_western_number_theory_problems/_index|guy_1991_western_number_theory_problems]]
   - [[../wiki/problems/integer_sequences/E0536/_index|E0536]]
   - [[../wiki/problems/integer_sequences/E0839/_index|E0839]]
@@ -868,6 +884,14 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/integer_sequences/E0774/_index|E0774]]
 - [[number_theory/tao_2014_254a_notes_1_elementary_multiplicative_number_theory/_index|tao_2014_254a_notes_1_elementary_multiplicative_number_theory]]
   - [[../wiki/problems/integer_sequences/E0774/_index|E0774]]
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+  - [[../wiki/problems/integer_sequences/E0695/_index|E0695]]
+  - [[../wiki/problems/integer_sequences/E0770/_index|E0770]]
+  - [[../wiki/problems/integer_sequences/E0820/_index|E0820]]
+  - [[../wiki/problems/integer_sequences/E0879/_index|E0879]]
+  - [[../wiki/problems/integer_sequences/E0980/_index|E0980]]
+  - [[../wiki/problems/integer_sequences/E0985/_index|E0985]]
+  - [[../wiki/problems/integer_sequences/E1204/_index|E1204]]
 - [[primes/doorn_2026_optimal_bounds_erdos_problem_matching_integers/_index|doorn_2026_optimal_bounds_erdos_problem_matching_integers]]
   - [[../wiki/problems/integer_sequences/E0650/_index|E0650]]
 - [[primes/erdos_1949_applications_brun_s_method/_index|erdos_1949_applications_brun_s_method]]
@@ -892,8 +916,14 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/integer_sequences/E0854/_index|E0854]]
 - [[primes/hensley_1974_primes_intervals/_index|hensley_1974_primes_intervals]]
   - [[../wiki/problems/integer_sequences/E1204/_index|E1204]]
+- [[primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue]]
+  - [[../wiki/problems/integer_sequences/E0695/_index|E0695]]
+  - [[../wiki/problems/integer_sequences/E0770/_index|E0770]]
+  - [[../wiki/problems/integer_sequences/E0980/_index|E0980]]
 - [[primes/maynard_2016_large_gaps_between_primes/_index|maynard_2016_large_gaps_between_primes]]
   - [[../wiki/problems/integer_sequences/E0689/_index|E0689]]
+- [[primes/mccorvie_2026_lean_formalization_masullo_music_primes/_index|mccorvie_2026_lean_formalization_masullo_music_primes]]
+  - [[../wiki/problems/integer_sequences/E0980/_index|E0980]]
 - [[primes/montgomery_vaughan_2006_multiplicative_number_theory_i/_index|montgomery_vaughan_2006_multiplicative_number_theory_i]]
   - [[../wiki/problems/integer_sequences/E0012/_index|E0012]]
 - [[primes/openai_2026_positive_lower_density_large_prime_gaps/_index|openai_2026_positive_lower_density_large_prime_gaps]]

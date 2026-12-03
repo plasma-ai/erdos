@@ -7,7 +7,7 @@ desc: |
   up to x satisfies V(2x)/V(x) -> 2, the first question of Problem 416.
 license: reserved
 created: 2026-09-28T03:08:55Z
-updated: 2026-10-14T07:13:56Z
+updated: 2026-11-26T21:13:16Z
 ---
 
 # Kruer–Kohlmeyer: Erdős Problem 416(i), the doubling law for distinct totient values
@@ -61,14 +61,16 @@ fetched 2026-09-28T03:02:29Z (HTTP 200), 3,270,472 bytes, 64,775 lines, with the
 hash the PDF prints in §6 for the accepted file and the "Proof SHA-256" of
 Conjectures.io's solution page. Its header reads "Erdos 416(i): proof adapted to
 the restricted conjectures.io submission format"; its target (line 64567) is
-`theorem target : fcTypeOfName% "Erdos416.erdos_416.parts.i" := by exact Erdos416Proof.Simplified.doubling_limit`;
+`theorem target : fcTypeOfName% "Erdos416.erdos_416.parts.i"`, whose one-line
+proof applies `Erdos416Proof.Simplified.doubling_limit`;
 `doubling_limit` (line 64526) states
 `Tendsto (fun x => V (2*x)/V x) atTop (𝓝 2)` under a `letI` binding of a
 `Fintype` instance for the proof's core records, so the identity of its type
 with the formal-conjectures catalog's rests on `target` and Conjectures.io's
-"Statement unchanged" gate; the proof's `V` (line 33) is the cardinality of
-`(Finset.Icc 1 ⌊x⌋₊).filter (fun n => ∃ m : ℕ, m.totient = n)` and
-`V_eq_standard_count` (line 79) closes by `rfl`. The PDF's §6 line map places
+"Statement unchanged" gate; the proof's `V` (line 33) counts the integers $n$
+with $1\le n\le\lfloor x\rfloor$ that are values of Euler's function, and
+`V_eq_standard_count` (line 79) is proved by reflexivity, so it holds by
+definition. The PDF's §6 line map places
 `finite_counting_error` at 45376, `quotient_error_of_relative_doubling_error` at
 52168, `doubling_of_finite_counting_contracts` at 52214, `LowerCoreRecord` at
 62597, `powerRawPairs_actual_eventually` at 63447,

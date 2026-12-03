@@ -1,0 +1,24 @@
+==== Premise page 1 of 2: library/primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/theorem_5.md, at the commit of 2026-11-25T13:23:02Z ====
+[Extraction cut: the page's text before its Read status paragraph removed here (page metadata, the title and description, and the Statement section up to and including its Source paragraph, which 03_premises.txt keeps).]
+**Read status.** Claims checked: the theorem and the paragraph after it were
+read clause by clause at the HTML of arXiv v2; the proof in §6 was read for
+where it uses the Riemann hypothesis and its other inputs, not checked line by
+line. The computation behind (1.15) was not checked, and neither v1 nor the
+journal version was compared. Nothing here is independently reviewed.
+[Extraction cut: the page's text after its Read status paragraph removed here (the sections "Proof pointer" and "Dependencies", which 03_premises.txt keeps, and the section "Bears on").]
+
+==== Premise page 2 of 2: library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md, at the commit of 2026-11-25T13:23:02Z ====
+[Extraction cut: the page's text before its Read status paragraph removed here (page metadata, the title and description, and the Source paragraph, which 03_premises.txt keeps).]
+**Read status.** Claims checked: the statement was read against Mathlib's
+definition of `RiemannHypothesis`; the proof was not read, and nothing was
+built here.
+
+[Extraction cut: the section "Statement" removed here; 03_premises.txt keeps it.]
+
+## Standing
+
+Accepted on the public verification records named on the source card,
+without a rebuild or kernel replay here. The joint statement of the Lean FRO
+and the Mathlib Initiative certifies this theorem's statement and proof.
+
+[Extraction cut: the section "Bears on" removed here; it concerns other pages of the corpus, not this premise's standing.]

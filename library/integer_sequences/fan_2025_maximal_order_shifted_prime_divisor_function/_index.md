@@ -5,7 +5,7 @@ desc: |
   order of the shifted-prime divisor function.
 license: CC-BY-NC-ND-4.0
 created: 2026-09-05T08:30:00Z
-updated: 2026-10-08T14:17:34Z
+updated: 2026-11-25T09:05:01Z
 ---
 
 # integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function
@@ -157,8 +157,12 @@ The GRH prime-number theorem in progressions, Harman's 2008 theorem, the
 exceptional-zero statement and Montgomery zero-density estimate used to
 discard bad conductors, and standard prime- and divisor-function estimates
 are stated at the exact strength used. Their original proofs are external and
-are not recursively reconstructed. Conditional conclusions remain explicitly
-conditional.
+are not recursively reconstructed. The GRH conclusion is stated under its
+hypothesis, the generalized Riemann hypothesis for Dirichlet $L$-functions,
+which is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+that conclusion holds unconditionally.
 
 Sections 2 and 4 of the paper also discuss Prachar's older construction, a
 Density-Hypothesis extension, and consequences of Pomerance's smooth

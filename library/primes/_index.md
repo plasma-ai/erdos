@@ -3,7 +3,7 @@ name: primes
 title: "Primes"
 desc: "Sources filed under Primes, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-19T05:41:44Z
+updated: 2026-11-25T23:46:19Z
 ---
 
 # Primes
@@ -13,6 +13,12 @@ updated: 2026-10-19T05:41:44Z
 [[primes/alkan_2022_generalization_hardy_littlewood_conjecture/_index|alkan_2022_generalization_hardy_littlewood_conjecture/]]: Proves pi_P(x+y) < pi_P(x)+pi_P(y) when x, y >= x_0 and Kx/log x <= y <= x
 for prime sets P with pi_P(x) = c pi(x)+O(x/(log x)^3), 0 < c <= 1, and
 derives infinitely many violations from the prime k-tuples conjecture.
+
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/]]: A Lean 4 development released on 20 November 2026 with a short untitled
+announcement and no paper, proving the Riemann hypothesis and the
+generalized Riemann hypothesis for every Dirichlet L-function. Accepted on
+published kernel checks, an independent rebuild and a joint certification,
+without a rebuild here; it covers no other L-functions.
 
 [[primes/axler_2018_new_estimates_some_functions_defined_over_primes/_index|axler_2018_new_estimates_some_functions_defined_over_primes/]]: Holds Axler's 2018 Integers paper for the two statements Wang–Crapis import
 through it: Dusart's short-interval theorem as quoted on p. 13 and the
@@ -36,6 +42,11 @@ d(n+1)/d(n) at least c have relative density 1/(c+1).
 [[primes/blecksmith_1999_cluster_primes/_index|blecksmith_1999_cluster_primes/]]: Defines cluster primes, asks whether there are infinitely many, and
 proves by Brun's sieve that for each fixed s fewer than x/(log x)^s of them
 are at most x once x is large, so the sum of their reciprocals converges.
+
+[[primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/_index|carneiro_et_al_2017_fourier_optimization_prime_gaps/]]: Studies two extremal problems in Fourier analysis and, under the Riemann
+hypothesis, bounds prime gaps through them: a prime in
+[x, x + (22/25) sqrt(x) log x] for every x >= 4 (Theorem 5), and
+limsup (p_{n+1} - p_n)/(sqrt(p_n) log p_n) < 21/25.
 
 [[primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/_index|chahal_et_al_2025_second_hardy_littlewood_conjecture/]]: Proves pi(x+y) <= pi(x)+pi(y) for large x whenever 3CR(2x)(log x)^2/log log x
 <= y <= x, for any prime number theorem error bound CR(x), reaching y of order
@@ -157,6 +168,11 @@ Hardy–Littlewood prime-tuples conjecture (Conjecture 1.3) assumed by the
 2026 conditional claims on problem 251, and bounds the tail of the
 distribution of primes in short intervals under it.
 
+[[primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/]]: Under GRH, explicit bounds for the least prime outside a proper subgroup H
+of (Z/qZ)^* and for the least prime in a coset of H, among them the least
+prime in a progression a mod q at most (phi(q) log q)^2 for q > 3, and
+explicit bounds for L(1, chi) and class numbers.
+
 [[primes/lau_2024_prime_residue_patterns/_index|lau_2024_prime_residue_patterns/]]: Lau obtains families of residue patterns recurring among consecutive
 primes for squarefree moduli, using a modified sieve and an Erdős–Rankin
 construction; the statements retain their existence quantifiers.
@@ -183,6 +199,14 @@ primes m apart are bounded for every m, with liminf of p_{n+1} - p_n at most
 
 [[primes/maynard_2016_large_gaps_between_primes/_index|maynard_2016_large_gaps_between_primes/]]: The Rankin bound for the largest prime gap below x is improved to hold with
 an arbitrarily large constant, answering a question of Erdos.
+
+[[primes/mccorvie_2026_lean_formalization_masullo_music_primes/_index|mccorvie_2026_lean_formalization_masullo_music_primes/]]: An unrefereed community Lean 4 formalization of Masullo's manuscript, read
+at one commit and not built here. Its main claim rests on a statement it
+leaves unproved and is not used. The library cites two definitions as
+statements (the Riemann hypothesis for Dedekind zeta functions and for
+unitary Hecke L-functions) and one theorem with a Lean proof in the
+development: the rational primes splitting completely in a number field
+have Dirichlet density 1/[L:Q], L its normal closure.
 
 [[primes/mcnew_2018_convex_hull_prime_number_graph/_index|mcnew_2018_convex_hull_prime_number_graph/]]: Gives improved counts and gap bounds for the primes on the convex hull of
 the prime number graph, resolving conjectures of Pomerance and Tutaj.
@@ -259,6 +283,11 @@ least reciprocal sum of a covering system with distinct moduli up to x.
 that some interval of length rho times the largest prime contains fewer
 than C(rho) (n log n)^{1-1/[rho]} of their multiples.
 
+[[primes/schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/_index|schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/]]: Explicit bounds for the Chebyshev functions and, under the Riemann
+hypothesis, Corollary 1 (p. 339): |pi(x) - li(x)| < sqrt(x) log x/(8 pi)
+for every x >= 2657, the explicit form of von Koch's bound, read at the
+print.
+
 [[primes/segal_1962_x_y_x_y/_index|segal_1962_x_y_x_y/]]: Shows pi(x+y) <= pi(x)+pi(y) for all x,y >= 2 is equivalent to p_n >=
 p_(n-q)+p_(q+1)-1 for n >= 3 and 1 <= q <= (n-1)/2, locates the least failing
 sum at a prime, and reports a machine check giving it for x+y <= 101,081.
@@ -290,6 +319,10 @@ component of positive asymptotic density, using an almost-everywhere sieve.
 
 [[primes/warlimont_1991_problem_posed_i_z_ruzsa/_index|warlimont_1991_problem_posed_i_z_ruzsa/]]: Determines the exact asymptotic constant log(2^5 3^6/23^3) for a relaxed
 version of Ruzsa's small-sieve covering-cost problem.
+
+[[primes/younis_2024_asymptotics_smooth_numbers_short_intervals/_index|younis_2024_asymptotics_smooth_numbers_short_intervals/]]: Claims that the y-smooth numbers in (x, x + h] have the density they have
+in [1, x] for x^theta <= h <= x with theta > 17/30, and with theta > 1/2
+under the Riemann hypothesis; an unrefereed arXiv preprint of 2024.
 
 [[primes/zhang_2014_bounded_gaps_between_primes/_index|zhang_2014_bounded_gaps_between_primes/]]: Proves that consecutive primes differ by less than 70 million infinitely
 often, the first bounded prime gap result.
@@ -329,10 +362,16 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/primes/E1143/_index|E1143]]
 - [[integer_sequences/banks_2014_consecutive_primes_tuples/_index|banks_2014_consecutive_primes_tuples]]
   - [[../wiki/problems/primes/E0006/_index|E0006]]
+- [[integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]
+  - [[../wiki/problems/primes/E0950/_index|E0950]]
 - [[integer_sequences/erdos_1986_problems_number_theory/_index|erdos_1986_problems_number_theory]]
   - [[../wiki/problems/primes/E1143/_index|E1143]]
 - [[integer_sequences/ford_2018_long_gaps_between_primes/_index|ford_2018_long_gaps_between_primes]]
   - [[../wiki/problems/primes/E0004/_index|E0004]]
+- [[integer_sequences/friedlander_lagarias_1987_short_intervals_smooth_integers/_index|friedlander_lagarias_1987_short_intervals_smooth_integers]]
+  - [[../wiki/problems/primes/E1184/_index|E1184]]
+- [[integer_sequences/granville_2008_smooth_numbers_computational_number_theory/_index|granville_2008_smooth_numbers_computational_number_theory]]
+  - [[../wiki/problems/primes/E1184/_index|E1184]]
 - [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|granville_2020_sieving_intervals_siegel_zeros]]
   - [[../wiki/problems/primes/E0004/_index|E0004]]
   - [[../wiki/problems/primes/E0855/_index|E0855]]
@@ -353,6 +392,9 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/primes/E1212/_index|E1212]]
 - [[number_theory/erdos_1995_my_favourite_problems_number_theory_combinatorics/_index|erdos_1995_my_favourite_problems_number_theory_combinatorics]]
   - [[../wiki/problems/primes/E0049/_index|E0049]]
+- [[number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+  - [[../wiki/problems/primes/E0428/_index|E0428]]
+  - [[../wiki/problems/primes/E0852/_index|E0852]]
 - [[number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
   - [[../wiki/problems/primes/E0004/_index|E0004]]
   - [[../wiki/problems/primes/E0006/_index|E0006]]

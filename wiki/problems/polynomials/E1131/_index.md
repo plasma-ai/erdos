@@ -11,14 +11,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-03T01:48:06Z
 ---
 
 # Problem 1131
 
 [[problems/polynomials/_index|..]]
 
-[[problems/polynomials/E1131/claims/_index|claims/]]: The 1 claim page of Problem 1131, one per claimant's result; the problem's standing derives from them.
+[[problems/polynomials/E1131/claims/_index|claims/]]: The 2 claim pages of Problem 1131, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -43,13 +43,21 @@ $$
 $$
 
 **Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited
-2026-01-23). Its discussion thread carries one pending partial claim, recorded
-and not adopted:
-[[problems/polynomials/E1131/claims/2026_04_26_price|Price 2026]], posted on
-2026-04-26. It credits GPT-5.5 Pro with a disproof of the displayed asymptotic
-$\min I=2-(1+o(1))/n$. It does not determine the minimal value of $I$. The
-thread's other postings are recorded under Current assessment, with the reasons
-they are not claims.
+2026-01-23). Two partial claims are recorded, one pending and one accepted.
+[[problems/polynomials/E1131/claims/2026_04_26_price|Price 2026]], posted in the
+discussion thread on 2026-04-26, credits GPT-5.5 Pro with a disproof of the
+displayed asymptotic $\min I=2-(1+o(1))/n$. It does not determine the minimal
+value of $I$.
+[[problems/polynomials/E1131/claims/2026_12_01_plasma_ai|Plasma AI's Lean proof]],
+public since 2026-12-01, proves
+$n(2-\min I)\to\Gamma(1/4)^4/(16\pi^2)=1.0942\ldots$, which answers the second
+question no and gives the minimal value to first order in $1/n$, not exactly.
+That limit was proved on paper in two manuscripts of October 2026, so the claim
+is a formalization of their result. It is accepted: this corpus built the Lean
+proof and replayed it in the kernel on 2026-12-02, and a graded statement review
+found that the Lean statements say what the claim says. The thread's other
+postings are recorded under Current assessment, with the reasons they are not
+claims.
 
 **Source.** [erdosproblems.com/1131](https://www.erdosproblems.com/1131),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1131,
@@ -69,9 +77,16 @@ https://www.erdosproblems.com/1131.
 - [BrTo97] Brutman, L. and Toledano, D., An extremal problem of Erdős in
   interpolation theory. Comput. Math. Appl. 34 (1997), no. 12, 37-47.
 
-**Formalization.** None recorded: on 2026-10-07 the community database listed
-the problem as unformalized and no formal-conjectures statement file existed for
-it.
+**Formalization.** Plasma AI's separate Lean development
+([[../library/polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/_index|card]])
+states five theorems from Mathlib alone and proves them: the limit
+$n(2-\min I)\to\Gamma(1/4)^4/(16\pi^2)$, its matching upper and lower bounds,
+that the limit is not $1$, and $I\ge2-807/n$ for every node set. A Lean file
+of 23 July 2026 by another author, linked from the card, states that the scaled
+defect does not tend to $1$; it was opened at its final statements and not
+built. On 2026-10-07 the community database listed the problem as unformalized
+and no formal-conjectures statement file existed for it; neither was read
+again.
 
 ## Current assessment
 
@@ -91,18 +106,18 @@ $$
 the upper bound attained at the roots of the integral of the Legendre
 polynomial.
 
-**Standing.** Open, with one pending partial claim.
-[[problems/polynomials/E1131/claims/2026_04_26_price|Price 2026]], a
-write-up posted in the erdosproblems.com discussion thread on 2026-04-26,
-credits GPT-5.5 Pro with a disproof of the displayed asymptotic; a reply by Nat
-Sothanaphan on 2026-04-27 reports that a standard check found no issues, and
-the erdosproblems.com label was unchanged. The claim would answer the second
+**Standing.** Open, with one pending and one accepted partial claim.
+[[problems/polynomials/E1131/claims/2026_04_26_price|Price 2026]], a write-up
+posted in the erdosproblems.com discussion thread on 2026-04-26, credits GPT-5.5
+Pro with a disproof of the displayed asymptotic; a reply by Nat Sothanaphan on
+2026-04-27 reports that a standard check found no issues, and the
+erdosproblems.com label was unchanged. The claim would answer the second
 question no and leaves the first open, so the problem derives no settled
 standing from it. The numerical study of Brutman and Toledano [BrTo97], raised
 in the thread on 2026-04-07 and again in the reply of 2026-04-27, had earlier
 pointed against the asymptotic; a thread comment of 2026-08-14 reports its
-estimate of the limit of $n(2-\min I)$ as about $1.094$. Numerical evidence
-is not a proof, so [BrTo97] is cited and not paged as a claim.
+estimate of the limit of $n(2-\min I)$ as about $1.094$. Numerical evidence is
+not a proof, so [BrTo97] is cited and not paged as a claim.
 
 **Rafik's manuscript, not paged as a claim.** Zeraoulia Rafik announced in
 the thread on 2026-01-10 a manuscript, *Asymptotics of Erdős's $L^2$
@@ -128,16 +143,50 @@ explicit witnesses for $4\le n\le5$ and finds $n(2-\min I)$ decreasing
 from about $1.333$ at $n=2$ toward the Brutman--Toledano value. It is a
 thread post and not a dated manuscript, so it gets no page.
 
-**Lean coverage.** None: on 2026-10-07 the community database listed the problem
-as unformalized and no formal-conjectures statement file existed for it, so no
-`formalized` evidence is available to any claim.
+**The sharp asymptotic.** Three works state
+$\min I=2-c^*/n+o(1/n)$ with $c^*=\Gamma(1/4)^4/(16\pi^2)=1.0942198\ldots$, the
+value the numerical study [BrTo97] pointed to. Two are manuscripts of October
+2026 with proofs on paper: an unsigned one, *Sharp asymptotics for quadratic
+Lagrange interpolation*, committed to a public repository on 23 October, which
+Plasma AI's README attributes to Liam Price, and Kaiwen Jin's *Sharp
+first-order asymptotics for the squared Lagrange interpolation integral*,
+dated 24 October. The third is
+[[problems/polynomials/E1131/claims/2026_12_01_plasma_ai|Plasma AI's Lean proof]],
+public since 1 December 2026, whose README credits both manuscripts with the
+result and claims the first Lean proof of the sharp limit, to its authors'
+knowledge after a search of 25 November 2026. The manuscripts were opened here
+on 2026-12-02 at their abstracts and main theorems, which state the limit;
+their proofs were not read. Neither has a claim page here: this page knows of
+no submission of either as a claim to erdosproblems.com or erdosproblems.ai.
+The
+[[../library/polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/_index|source card]]
+gives the links and what each states. The same README reports a preprint of
+November 2026 by Howe, Huffman, Kohlmeyer and Kruer with an exact algebraic
+construction of the minimum for each $n$ and a Lean proof; it was not opened
+here, and it is the only work named on this page that addresses the exact
+minimal value.
+
+**Lean coverage.** Plasma AI's development proves the five theorems the
+Formalization paragraph lists. This corpus built it on its pinned toolchain, ran
+Comparator and replayed the five theorems from an empty kernel environment on
+2026-12-02
+([[../library/polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence/verify/replay_receipt|receipt]]).
+A
+[[../library/polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence/verify/statement_fidelity/grade|graded statement review]]
+of the same day found the five statements faithful, and Plasma AI's claim lists
+`formalized` evidence on that basis. The accepted theorem that the limit is not
+$1$ is the sentence that Price's April claim states, that the displayed
+asymptotic is false; that page's standing is unchanged here, and whether it
+should list the same evidence is a follow-up.
 
 **Search scope.** The erdosproblems.com problem page (last edited 2026-01-23)
 and its discussion thread of six comments, accessed 2026-10-07; the Zenodo and
 preprints.org records of Rafik's manuscript and the Crossref record of
 [BrTo97], read 2026-10-07; the proof-claims tab, which lists no claim for
-the problem. Price's write-up is not readable from its link. No proof is
-compiled in this wiki.
+the problem. Price's write-up is not readable from its link. On 2026-12-02 the
+two October manuscripts and the July Lean file were opened at the places the
+source card names; no search was made that day, and the works of 2026 named
+above are those Plasma AI's README lists. No proof is compiled in this wiki.
 
 **A deduction and its scope.**
 [[research/erdos_1131/symmetric_four_node_test|An exact four-node integral comparison]] gives the author-recorded
@@ -159,6 +208,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/polynomials/fejer_1932_bestimmung_derjenigen_abszissen_eines_intervalles/equation_69|fejer_1932_bestimmung_derjenigen_abszissen_eines_intervalles / equation_69]]
 - [[../library/polynomials/fejer_1932_bestimmung_derjenigen_abszissen_eines_intervalles/equation_97|fejer_1932_bestimmung_derjenigen_abszissen_eines_intervalles / equation_97]]
 - [[../library/polynomials/fejer_1932_bestimmung_derjenigen_abszissen_eines_intervalles/main_theorem|fejer_1932_bestimmung_derjenigen_abszissen_eines_intervalles / main_theorem]]
+- [[../library/polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/_index|plasma_ai_2026_sum_squared_norms_lagrange_basis]]
+- [[../library/polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/explicit_lower_bound|plasma_ai_2026_sum_squared_norms_lagrange_basis / explicit_lower_bound]]
+- [[../library/polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/sharp_asymptotic|plasma_ai_2026_sum_squared_norms_lagrange_basis / sharp_asymptotic]]
 - [[../library/polynomials/price_2026_perturbed_lobatto_nodes/_index|price_2026_perturbed_lobatto_nodes]]
 - [[../library/polynomials/price_2026_perturbed_lobatto_nodes/theorem_1|price_2026_perturbed_lobatto_nodes / theorem_1]]
 

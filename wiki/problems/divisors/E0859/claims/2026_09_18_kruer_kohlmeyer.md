@@ -4,8 +4,8 @@ title: Kruer and Kohlmeyer's Lean disproof of the density asymptotic
 desc: |
   Kruer and Kohlmeyer give a kernel-checked Lean proof, certified by the bounty
   site Conjectures.io, that the density of integers whose distinct divisors can
-  sum to $t$ exists for every $t$ but is asymptotic to no constant times a power
-  of $\log t$.
+  sum to $t$ exists for every $t$ but is asymptotic to no $c_1/(\log t)^{c_2}$
+  with constants $c_1,c_2>0$.
 authors:
 - Liam Kruer
 - Jensen Kohlmeyer
@@ -33,7 +33,7 @@ links:
   kind: discussion
   date: 2026-09-27
 created: 2026-10-07T06:53:16Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-11-29T06:48:05Z
 ---
 
 ***
@@ -110,8 +110,25 @@ commit the task pins, which Conjectures.io builds from a public
 formal-conjectures commit and an audit patch and the replay reproduced exactly.
 **The formal statement.** above reads that statement as the erdosproblems.com
 wording clause by clause; the replayed closure contains both estimates and the
-proof that every density $d_t$ exists, so the negation is not vacuous.
-Acceptance rests on this replay and that check.
+proof that every density $d_t$ exists, so the negation is not vacuous. The
+[[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_3/_index|graded fresh-context review of the statement]]
+of 2026-11-29, by a reviewer and a distinct grader, both Claude Opus 5.5 agents
+working from fresh contexts, found the target faithful: it is the negation of
+the statement quoted under **The formal statement.** above, and, every density
+$d_t$ existing by an elementary argument, that is the problem's question
+answered no (the record's claim F4: verdict refutation-failed, graded pass, for
+the reading with the description corrected). On the page as reviewed the
+description said that the density
+"is asymptotic to no constant times a power of $\log t$", which claims more than
+the target. It now reads
+"is asymptotic to no $c_1/(\log t)^{c_2}$ with constants $c_1,c_2>0$", the
+correction the grade gives word for word and the one place where this page's
+title, description, Claim and formal statement differ from the text the review
+read. The review did not read the Lean statements of the two estimates, which
+are this page's own reading. Acceptance rests on the replay and that review.
+`Erdos859.erdos_859` carries no answer marker, so the target is its plain
+negation; the replay receipt's Statement check, which says "with answer true",
+is superseded on this point.
 
 The certification by the bounty site Conjectures.io is reported, not counted.
 Its Lean kernel verified the proof on 18 September 2026 under Lean 4.33.1 with

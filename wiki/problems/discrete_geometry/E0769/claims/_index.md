@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 769, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-11-25T05:48:22Z
 ---
 
 # problems/discrete_geometry/E0769/claims
@@ -35,8 +35,9 @@ claim is partial and unreviewed.
 
 [[problems/discrete_geometry/E0769/claims/2026_08_05_korsky|2026_08_05_korsky]]: Samuel Korsky's manuscript bounds $c(n)$ above by
 $(C\max\{P(n),n^{1/(4\sqrt e)+\varepsilon}\})^n$, with $(\log n)^2$ in place
-of the power under GRH, and below for even $n$ by about
-$(1-1/\log_2 3)\,n2^n$. The claim is partial and unreviewed.
+of the power under GRH for Dirichlet $L$-functions, which is a theorem, and
+below for even $n$ by about $(1-1/\log_2 3)\,n2^n$. The claim is partial and
+unreviewed.
 
 [[problems/discrete_geometry/E0769/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: An author-recorded residue-path argument and an odd-dimensional gcd bound
 show that every cube count from $1+(2^d-2)(M^d-1)$ on, with

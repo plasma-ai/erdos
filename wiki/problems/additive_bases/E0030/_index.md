@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-16T07:25:46Z
+updated: 2026-11-25T19:09:42Z
 ---
 
 # Problem 30
@@ -79,6 +79,34 @@ tagged research open with no `formal_proof` attribute.
 Current standing is as stated above; the route analysis records a scoped
 mathematical comparison.
 
+The note results/0030 of Manan Gupta's
+[[../library/number_theory/gupta_2026_erdos_problem_notes/_index|erdos-notes collection]],
+first public on 23 November 2026, states
+$\sqrt N-\frac2\pi(N+1)^{1/4}\log(N+1)<h(N)\le\sqrt N+N^{1/4}+1$ for every
+$N\ge3$ (its Lemma 4), and with it $|h(N)-\sqrt N|=O(N^{1/4}\log N)$. Its
+lower bound comes from Bose's construction and Dudek's form of Cramér's bound
+for prime gaps under the Riemann hypothesis, a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]); its upper bound is the one that
+erdosproblems.com credits to Erdős and Turán and to Lindström [Li69]. The
+route and the form with $\epsilon$ in place of the logarithm are older.
+Singer's construction of 1938, with a prime in every interval
+$(n-n^\alpha,n]$, gives $h(N)>\sqrt N-N^{\alpha/2}$ for all large $N$, a
+bound that O'Bryant's survey
+[[../library/additive_bases/obryant_2004_complete_annotated_bibliography_work_related_sidon/_index|*A
+complete annotated bibliography of work related to Sidon sequences*]]
+[OB04, §4.1] dates to 1941, with $\alpha=0.525$ the record it cites, and
+O'Bryant's paper
+[[../library/additive_bases/obryant_2022_size_finite_sidon_sets/_index|*On
+the size of finite Sidon sets*]] [OB22, p. 1] notes that, assuming the
+Riemann hypothesis, Singer's construction gives $s_k\le k^2+k^{3/2+\epsilon}$
+and that Bose's and Ruzsa's constructions have the same consequence; the
+note adds an explicit lower bound with a logarithm, for every $N\ge3$. The
+collection is AI-assisted and unrefereed, and the proof was not checked
+here. The bound settles no instance of the question, so it has no claim
+page. The note's main theorem, an asymptotic for weighted sums over
+maximum-size Sidon sets, concerns a question of Ding's, not this problem.
+
 ## Route analysis
 
 The [[research/sidon_extension_interfaces/finite_extremality|finite sidon
@@ -120,6 +148,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/plagne_nd_recent_progress_finite_b_h_g/problem_4|plagne_nd_recent_progress_finite_b_h_g / problem_4]]
 - [[../library/additive_bases/singer_1938_theorem_finite_projective_geometry_some_applications_number_theory/_index|singer_1938_theorem_finite_projective_geometry_some_applications_number_theory]]
 - [[../library/additive_bases/singer_1938_theorem_finite_projective_geometry_some_applications_number_theory/theorem_p380|singer_1938_theorem_finite_projective_geometry_some_applications_number_theory / theorem_p380]]
+- [[../library/number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
 
 <!-- END problem library links -->

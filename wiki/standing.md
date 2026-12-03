@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T06:10:50Z
-updated: 2026-11-04T23:11:39Z
+updated: 2026-11-25T22:17:26Z
 ---
 
 # standing
@@ -139,3 +139,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L290 | [lemniscate length variation](theory/polynomials/L290_lemniscate_length_variation/_index.md) | polynomials | proved | 0 |  |
 | L291 | [lemniscate length green identity](theory/polynomials/L291_lemniscate_length_green_identity/_index.md) | polynomials | proved | 0 |  |
 | L292 | [tagged two parabola maximal sidon](theory/additive_bases/L292_tagged_two_parabola_maximal_sidon/_index.md) | additive_bases | proved | 0 |  |
+| L293 | [collective gcd threshold polylog bound](theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/_index.md) | integer_sequences | proved | 1 |  |
+| L296 | [reciprocal prime distance sum half](theory/number_theory/L296_reciprocal_prime_distance_sum_half/_index.md) | number_theory | proved | 1 |  |
+| L297 | [binomial prime factor root log range](theory/number_theory/L297_binomial_prime_factor_root_log_range/_index.md) | number_theory | proved | 1 |  |
+| L298 | [large prime factors short intervals two thirds](theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/_index.md) | number_theory | proved | 1 |  |

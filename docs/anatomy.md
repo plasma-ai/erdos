@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T01:22:27Z
-updated: 2026-10-20T17:29:46Z
+updated: 2026-11-29T04:51:32Z
 ---
 
 # anatomy
@@ -140,16 +140,21 @@ none; the card's standing paragraph carries the compiler sentence under
 
 `depends_on` declares substantive consumption, no more and no less. A claim
 declares an edge to another claim exactly when its statement or proof uses that
-claim's result. It declares none for prose context, and none in the reverse
-direction, where the cited claim carries out this claim's construction. The
-frontmatter graph is therefore an index, not a complete census. When a claim is
-refuted, the search for the claims it affects (its blast radius) runs over prose
-citations: the statement and proof sites that cite it. Declared edges are an
-entry point into that search, never its boundary. Lineage or context recorded in
-`depends_on` is a defect for the same reason: it marks claims as exposed when
-the cited sites do not warrant it. Record lineage with labeled links or a bare
-ID in prose instead. Before treating any declared edge as exposed, a
-blast-radius assessment audits the cited statement and proof sites.
+claim's result, or when its statement is written in terms of that claim's
+statement or definitions: a conditional claim names the other's statement as a
+hypothesis or a conclusion, and the standing prose says which. A Lean proof uses
+every result its proof closure reaches, one reached only through another claim's
+Lean proof included. It declares none for prose context, none for a Lean import
+alone, and none in the reverse direction, where the cited claim carries out this
+claim's construction. The frontmatter graph is therefore an index, not a
+complete census. When a claim is refuted, the search for the claims it affects
+(its blast radius) runs over prose citations: the statement and proof sites that
+cite it. Declared edges are an entry point into that search, never its boundary.
+Lineage or context recorded in `depends_on` is a defect for the same reason: it
+marks claims as exposed when the cited sites do not warrant it. Record lineage
+with labeled links or a bare ID in prose instead. Before treating any declared
+edge as exposed, a blast-radius assessment audits the cited statement and proof
+sites.
 
 Every claim's body carries a `## Roadmap` section describing its current
 mathematical obligations and linking relevant research. Checkbox items may mark
@@ -383,6 +388,30 @@ graded fresh-context review found faithful counts as documented independent
 acceptance of that external result. It confers no tier on a repository claim
 unless the proof is landed in the accepted Lean closure under the tier law.
 
+An external Lean proof may also be accepted, as a named exception, on a
+published verification record in place of the local rebuild and kernel replay of
+the preceding paragraph. Its statement still has the graded fresh-context
+review. Its source card states the exception, each record it rests on and what
+that record covers, and that this repository made no rebuild or replay of its
+own. The exception covers exactly the theorems the card lists, not the source's
+other declarations, and it confers no tier. The Lean proof of the Riemann
+hypothesis and of the generalized Riemann hypothesis for Dirichlet $L$-functions
+released on 20 November 2026 is accepted this way
+([its card](../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index.md)).
+
+A declaration of the Lean proof of the Riemann hypothesis and of the generalized
+Riemann hypothesis for Dirichlet $L$-functions other than the five theorems is a
+conditional premise wherever a page uses it: its statement is read and its proof
+is not, until a check of its own accepts it. Such a check accepts one
+declaration at a time, and only when the declaration proves useful for an Erdős
+problem or for the Collatz conjecture: its statement is read clause by clause
+against the Lean at the pinned commit, the axioms its proof depends on are
+listed and checked against those that this section admits, and the record of
+both, with its date, is filed under the Lean proof's card's `evidence/verify/`.
+The acceptance covers that declaration's statement alone, as the record states
+it, and confers no tier; a result that uses an inner declaration not so accepted
+holds only on the condition that the declaration does.
+
 Independent review is commissioned only when pivotal mathematical uncertainty
 plainly threatens substantial wasted downstream effort on a credible route to a
 meaningful result. A promising route, candidate gap closure, or reuse makes a
@@ -512,10 +541,11 @@ and claimant has a suffix too, since a claimant's own name may end in such a
 word. A page not yet public (`published: null`) carries a temporary name: its
 filing day, with a suffix from `_i` when the plain name is taken or another
 pending page of the claimant shares that day. The release renames it to the
-release day and assigns the final suffixes, and never renames a public page. The
-claim's date is the earliest date the result was public, such as an arXiv
-posting or an online-first date before the print issue. No day or month is
-invented: where only the year or the month is known, the name fills the rest
+release day and assigns the final suffixes. It renames a public page only when
+its name gives a day later than the first day its result was public, and then to
+that day. The claim's date is the earliest date the result was public, such as
+an arXiv posting or an online-first date before the print issue. No day or month
+is invented: where only the year or the month is known, the name fills the rest
 with `01` (`1936_04_01` for April 1936), and the claim page's `published` gives
 only what is known (`1936-04`, not `1936-04-01`). The project's own theorems are
 claim cards (`L<n>`) and keep their form. When one of them settles a problem,
@@ -786,21 +816,30 @@ state what fails in the erdosproblems.com wording, the change, the evidence with
 its locators and, where Erdős's printed wording and the curator's reading
 differ, both readings with their locators and the answer under each; they credit
 results about the erdosproblems.com wording. The fields "Corrected formulation"
-and "Answer to the corrected formulation" are not used. Status states the
-erdosproblems.com label with its qualifications as prose; the derived standing
-is the frontmatter. On 6 October 2026 erdosproblems.com stopped showing problem
-labels and froze the comments in each problem's thread and its proof claims (the
-curator's post [Changes](https://www.erdosproblems.com/forum/thread/blog:9), 6
-October 2026); its general threads and its blog stayed open. A label of Bloom's
-catalog that a page cites is therefore the label as it stood up to that date, a
-historical record written in the past tense, and a problem thread's comments and
-proof claims are a frozen archive as of that date. An access date of 7 October
-2026 or later dates the page's other content, never its label. The
-erdosproblems.com statements, remarks, references, tags, prize,
-formalized-statement flag and problem lists remain current; cite the remarks
-with the date they were read. Preserve the exact formulation, status
-qualifications and source dates when normalizing labels. Formalization may
-briefly point to a detailed later section.
+and "Answer to the corrected formulation" are not used. Status is the first
+thing a reader sees after the Statement, so it tells a mathematician in a few
+sentences what is known: who proved the deciding results, or, for work that is
+not refereed and that this repository has not checked, who claims them, and what
+they show, and for an open problem the best known progress. It agrees with the
+derived standing in the frontmatter without restating it, and describes results
+by what their authors proved, or, for work that is not refereed and that this
+repository has not checked, by what they claim, not by this repository's
+process: how a result was checked, its acceptance evidence and its review
+history belong on its claim page, which Status may link. It carries no label of
+Bloom's catalog unless the label is itself worth a reader's attention, as when
+it disagrees with the literature. On 6 October 2026 erdosproblems.com stopped
+showing problem labels and froze the comments in each problem's thread and its
+proof claims (the curator's post
+[Changes](https://www.erdosproblems.com/forum/thread/blog:9), 6 October 2026);
+its general threads and its blog stayed open. A label of Bloom's catalog that a
+page cites is therefore the label as it stood up to that date, a historical
+record written in the past tense, and a problem thread's comments and proof
+claims are a frozen archive as of that date. An access date of 7 October 2026 or
+later dates the page's other content, never its label. The erdosproblems.com
+statements, remarks, references, tags, prize, formalized-statement flag and
+problem lists remain current; cite the remarks with the date they were read.
+Preserve the exact formulation, status qualifications and source dates when
+normalizing labels. Formalization may briefly point to a detailed later section.
 
 Put one nonempty `## Current assessment` after this opening as the first
 authored H2. Intervening prose or H3 content is permitted. Later mathematical
@@ -823,11 +862,30 @@ assessment roster or enrollment field.
 #### Current assessment
 
 Each reviewed problem page gives a compact current account of its exact
-question, supported status and evidence, best known progress, the scope of its
-status search, compiled and independently reviewed proof coverage, and remaining
-gaps. Use concise prose; a common content requirement does not require an
-identical table or empty headings on every page. Populate this account when
-reviewing the mathematics, not by copying an unassessed imported label.
+question, supported status and evidence, best known progress, remaining gaps
+and, except as below, the scope of its status search and its compiled and
+independently reviewed proof coverage. Use concise prose; a common content
+requirement does not require an identical table or empty headings on every page.
+Populate this account when reviewing the mathematics, not by copying an
+unassessed imported label.
+
+Write the account for a mathematician meeting the problem: what is known, who
+proved it and how, why it matters, and what remains open, drawing on the
+problem's research and library pages where they hold relevant mathematics.
+Describe a result by what its authors proved and how it bears on the problem.
+Where a work is not refereed and this repository has not checked its proof,
+Status and this account say what it claims or states, never that the result
+holds. Beyond those two words, the vocabulary of claims and acceptance is for
+submitted proofs and stays on claim pages; a gap in this repository's own
+checking or records does not, by itself, make a refereed published theorem
+provisional, and a specific concern about a proof is explained as that concern.
+A correction to the erdosproblems.com wording takes a sentence here, its full
+account staying in the Notes. Keep repository bookkeeping out of the
+mathematical account: the status search's scope and the proof coverage close the
+section in a sentence or two, and version comparisons, file details, claim
+counts and review history belong on claim pages and records. A problem settled
+by an accepted claim needs neither closing note, since its claim page carries
+both.
 
 Lead with the erdosproblems.com formulation. The Statement is the
 erdosproblems.com wording, verbatim. When that wording misrenders the problem
@@ -862,19 +920,26 @@ hand.
 Every problem page carries `status`, `claim` and `tags`, derived and checked as
 the shared section Problems and claims states. The label of Bloom's catalog
 (open, proved, disproved, solved, decidable, verifiable, falsifiable, not
-disprovable, not provable, independent) lives in the body's **Status.** sentence
-with its qualifications, never in the frontmatter: a settled label is a claim
-page whose acceptance the evidence shows (a solved label is the claim value
-`answered`), `decidable` is a partial claim (a reduction to a finite check) on
-an open problem, the labels not provable and not disprovable are one-sided
-partial claims that leave the problem open on their own (the generator maps them
-to open with claim `none`), and `verifiable` and `falsifiable` are body notes.
-The standing concerns the statement the page shows, the modified Statement where
-there is one. Explain partial resolutions, conditional results, and different
-standings of subquestions in the body and on the claim pages. Keep Lean and
-formalization qualifications there too; a formal proof of a weaker statement
-does not resolve the original question. Compilation and review progress are
-separate from mathematical standing.
+disprovable, not provable, independent) is not the page's standing. A page may
+record it in the optional frontmatter key `erdosproblems_label`, as
+erdosproblems.com showed it up to 6 October 2026: in lowercase, with the Lean or
+formalized qualifier it printed beside it (`open`, `proved (Lean)`). The key is
+added as a page's Status is rewritten, not filled in across the corpus, and
+`scripts/build_problems.py` writes it on a page it creates from a record that
+carries the site's label; the schema check reads only its vocabulary, and it
+never enters the derived standing. A page that cites the label in prose, under
+Page layout, gives it with its qualifications as the label up to that date. A
+settled label is a claim page whose acceptance the evidence shows (a solved
+label is the claim value `answered`), `decidable` is a partial claim (a
+reduction to a finite check) on an open problem, the labels not provable and not
+disprovable are one-sided partial claims that leave the problem open on their
+own (the generator maps them to open with claim `none`), and `verifiable` and
+`falsifiable` are body notes. The standing concerns the statement the page
+shows, the modified Statement where there is one. Explain partial resolutions,
+conditional results, and different standings of subquestions in the body and on
+the claim pages. Keep Lean and formalization qualifications there too; a formal
+proof of a weaker statement does not resolve the original question. Compilation
+and review progress are separate from mathematical standing.
 
 Maintain the claim pages and the supporting body explanation together. Cite the
 status-defining source and version, and record unresolved contradictions.
@@ -914,19 +979,22 @@ claimant's forum post that the page cites, or a Palomar registry link carries a
 claimant's own post in full, after a lead-in naming the source, the account and
 the date and, where the source records them, the erdosproblems.com AI field or
 the tools an erdosproblems.ai claim lists, as written; identical texts appear
-once, and another claimant's entry is not quoted. A rejected claim page that
-answers the erdosproblems.com wording rather than a modified Statement opens its
-`desc` with the reason: "Correct, but answers the erdosproblems.com wording
-(...), not the modified Statement" when the rejected result is itself accepted
-(reviewed, refereed or formalized), and "Answers the erdosproblems.com wording
-(...), not the modified Statement" otherwise. A rejected claim page whose bound
-does not improve the best known bound opens its `desc` the same way: "Correct,
-but does not improve the best known bound (...)" or "Does not improve the best
-known bound (...)", the parentheses naming that bound and its source. A rejected
-claim page that answers a variant opens its `desc` the same way, with "Correct,
-but answers a variant (...), not the Statement (...)" or "Answers a variant
-(...), not the Statement (...)", the parentheses naming the variant and the
-page's reading.
+once, and another claimant's entry is not quoted. Where the post's body is the
+text of a whole work that a library card records, the note quotes the post's
+title and the work's opening (its title, authors and abstract), says that the
+body is that work, and names the card: a note reproduces no more of a work than
+its card may quote. A rejected claim page that answers the erdosproblems.com
+wording rather than a modified Statement opens its `desc` with the reason:
+"Correct, but answers the erdosproblems.com wording (...), not the modified
+Statement" when the rejected result is itself accepted (reviewed, refereed or
+formalized), and "Answers the erdosproblems.com wording (...), not the modified
+Statement" otherwise. A rejected claim page whose bound does not improve the
+best known bound opens its `desc` the same way: "Correct, but does not improve
+the best known bound (...)" or "Does not improve the best known bound (...)",
+the parentheses naming that bound and its source. A rejected claim page that
+answers a variant opens its `desc` the same way, with "Correct, but answers a
+variant (...), not the Statement (...)" or "Answers a variant (...), not the
+Statement (...)", the parentheses naming the variant and the page's reading.
 
 ### Library
 

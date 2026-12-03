@@ -1,12 +1,12 @@
 ---
 name: number_theory/conjectures_io_2026_lean_solutions_erdos_problems/conjectures_io_2026_lean_solutions_erdos_problems
-title: Source record for sixteen Conjectures.io Lean solutions of Erdős problems
+title: Source record for nineteen Conjectures.io Lean solutions of Erdős problems
 desc: |
-  Lists the sixteen Conjectures.io records whose Lean solution files were
+  Lists the nineteen Conjectures.io records whose Lean solution files were
   replayed, with each file's URL, size and SHA-256, and the terms that keep
   the files out of the library.
 created: 2026-10-14T01:27:55Z
-updated: 2026-10-18T10:20:09Z
+updated: 2026-11-29T02:13:51Z
 ---
 
 ***
@@ -27,14 +27,19 @@ the library holds none of the files and records the term `reserved`. Each file
 is identified below by its URL and the SHA-256 of the bytes that were
 replayed, so a reader can fetch it and confirm it is the same file.
 
-**The files.** Fetched from Conjectures.io between 2026-10-13 and 2026-10-14
-and replayed as the [receipts](evidence/verify/_index.md) record:
+**The files.** Fetched from Conjectures.io and replayed as the
+[receipts](evidence/verify/_index.md) record:
 
 - Problem 10, the Grechuk variant: record
   `244ff2d0-399d-4e37-a307-4ff6f3cb3493`,
   [solution file](https://conjectures.io/results/244ff2d0-399d-4e37-a307-4ff6f3cb3493/solution/download),
   36,298 bytes, 1,054 lines, SHA-256
   `803c7579866cccd1b276b3b5443c49850ceb8cac02357f569f0b04699c8f5757`.
+- Problem 12, third question: record
+  `86e606de-af9d-4668-b5a8-ea0fed19a8ef`,
+  [solution file](https://conjectures.io/results/86e606de-af9d-4668-b5a8-ea0fed19a8ef/solution/download),
+  867,527 bytes, 18,875 lines, SHA-256
+  `bbd3fdac58653f189bb4b1f5c30e219228998a150e564d2ce14f87279216847a`.
 - Problem 14, first question: record `dce3d778-6f52-4c27-8da0-c82d2f391b64`,
   [solution file](https://conjectures.io/results/dce3d778-6f52-4c27-8da0-c82d2f391b64/solution/download),
   49,184 bytes, 1,233 lines, SHA-256
@@ -55,6 +60,10 @@ and replayed as the [receipts](evidence/verify/_index.md) record:
   [solution file](https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download),
   84,521 bytes, 1,846 lines, SHA-256
   `a0b65a62937486813884b5bbc9fb36a2bb6da42850a898126eddaecd5aaa0fa2`.
+- Problem 156: record `86a1df7c-3b48-45e9-b28c-1690a27a8570`,
+  [solution file](https://conjectures.io/results/86a1df7c-3b48-45e9-b28c-1690a27a8570/solution/download),
+  174,653 bytes, 3,727 lines, SHA-256
+  `ff5a14b368a5e46931808a48883ae0a4ec4546d032c3c4576818a45399b8bdb2`.
 - Problem 196: record `e73b95f7-1d1b-42b5-a442-c07077741d73`,
   [solution file](https://conjectures.io/results/e73b95f7-1d1b-42b5-a442-c07077741d73/solution/download),
   26,497 bytes, 635 lines, SHA-256
@@ -95,3 +104,7 @@ and replayed as the [receipts](evidence/verify/_index.md) record:
   [solution file](https://conjectures.io/results/8d59a0af-6762-4606-93c9-72dd356a57bc/solution/download),
   4,965,602 bytes, 74,209 lines, SHA-256
   `2ebc87b06386daf9720ac037996ce87eb760dc58097cd098ec6620b1c7df92b6`.
+- Problem 1068: record `d5e35e41-6e20-43fa-8e9a-acead5e2bd48`,
+  [solution file](https://conjectures.io/results/d5e35e41-6e20-43fa-8e9a-acead5e2bd48/solution/download),
+  29,075 bytes, 716 lines, SHA-256
+  `78b5b36a5d4a2ecd75b7eaf38e4997f4895c565133f7abc2dcbcb5a61ed3bbcc`.

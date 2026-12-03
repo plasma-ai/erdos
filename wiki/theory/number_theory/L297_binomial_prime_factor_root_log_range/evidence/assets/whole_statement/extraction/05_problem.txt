@@ -1,0 +1,38 @@
+[Extraction cut: the page's front matter removed here (name, title, description, tags, status, claim and stamps); it is page metadata and the problem's standing.]
+
+# Problem 683
+
+[Extraction cut: the generated rows removed here (a navigation link and the generated line on the problem's claim pages); they are navigation.]
+
+***
+
+**Statement.** Is it true that for every $1\leq k\leq n$ the largest prime
+divisor of $\binom{n}{k}$, say $P(\binom{n}{k})$, satisfies
+
+$$
+P\left(\binom{n}{k}\right)\geq \min(n-k+1, k^{1+c})
+$$
+
+for some constant $c>0$?
+
+**Formulation.** The erdosproblems.com wording (page last edited 31
+December 2025) is the target of this page's standing. Erdős's display (6) in
+[Er79d, p. 74] has the strict inequality $P(\binom nk)>\min\{n-k+1,k^{1+c}\}$.
+That form fails for $n=2^t$, $k=n-1$, where $\binom n{n-1}=2^t$ and $P=2$.
+erdosproblems.com's non-strict inequality corrects it, after the thread of 3
+December 2025, where the curator adds that the question is meant for $k\le n/2$.
+At $k=n$ the coefficient is $1$, which has no prime factor, so this page reads
+the question for $1\le k\le n-1$. For $n/2\le k\le n-1$ the inequality holds for
+every $c$, by the Sylvester-Schur theorem and $\binom nk=\binom n{n-k}$. The
+open content is therefore the range $k\le n/2$, which is the range of the
+formal-conjectures statement.
+
+[Extraction cut: the Status paragraph removed here; it is the problem's standing, outside a reviewer's subject.]
+
+[Extraction cut: the Source paragraph removed here; it records the problem's provenance, not its statement or formulation.]
+
+[Extraction cut: the References list removed here; it holds bibliographic entries, not the statement or formulation.]
+
+[Extraction cut: the Formalization paragraph removed here; it concerns an outside formal statement file, not the statement or formulation of this page.]
+
+[Extraction cut: the section "Current assessment" and everything after it removed here (including the generated list of linked library material); it is the problem's assessment and standing, outside a reviewer's subject.]

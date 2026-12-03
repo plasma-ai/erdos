@@ -19,7 +19,7 @@ from .conftest import run_erdos
 __all__ = [
     'test_version_flag_reports_the_package_version',
     'test_gate_rejects_noncanonical_problem_identity_before_running',
-    'test_gate_rejects_lean_with_lean_if_changed',
+    'test_gate_rejects_lean_options_that_cannot_hold_together',
     'test_gate_reports_missing_pytest_configuration_without_a_traceback',
     'test_gate_reports_missing_repository_as_command_error',
     'test_gate_forwards_the_receipt_intake_and_strict_flags',
@@ -54,11 +54,42 @@ def test_gate_rejects_noncanonical_problem_identity_before_running(
     assert 'expected E####' in result.stderr
 
 
-def test_gate_rejects_lean_with_lean_if_changed(tmp_path: pathlib.Path) -> None:
-    """Test that ``--lean`` and ``--lean-if-changed`` together are a usage error."""
-    result = run_erdos(tmp_path, 'gate', '--lean', '--lean-if-changed')
+@pytest.mark.parametrize(
+    argnames=('arguments', 'message'),
+    argvalues=[
+        (
+            ('--lean', '--lean-if-changed'),
+            '--lean and --lean-if-changed are mutually exclusive.',
+        ),
+        (
+            ('--lean-if-changed', '--lean-wrapper', "bash 'with lock.sh"),
+            '--lean-wrapper: No closing quotation.',
+        ),
+        (
+            ('--lean-wrapper', 'bash with-lock.sh'),
+            '--lean-wrapper needs --lean or --lean-if-changed: without a Lean leg'
+            ' nothing would run through the wrapper.',
+        ),
+        (
+            ('--lean-if-changed', '--lean-wrapper', ' '),
+            '--lean-wrapper names no command: the launcher would run without a'
+            ' wrapper.',
+        ),
+    ],
+    ids=['both lean flags', 'unbalanced wrapper', 'no lean leg', 'empty wrapper'],
+)
+def test_gate_rejects_lean_options_that_cannot_hold_together(
+    tmp_path: pathlib.Path, arguments: tuple[str, ...], message: str
+) -> None:
+    """Test that conflicting Lean flags, or a wrapper that would wrap nothing, are a usage error.
+
+    A wrapper given without a Lean flag, or naming no command, would leave a
+    caller believing the launcher runs through it when it does not.
+    """
+    result = run_erdos(tmp_path, 'gate', *arguments)
     assert result.returncode == 2, (result.stdout, result.stderr)
-    assert '--lean and --lean-if-changed are mutually exclusive.' in result.stderr
+    # the message as the error box shows it, its borders and wrapping removed
+    assert message in ' '.join(result.stderr.replace('│', ' ').split())
     assert 'Traceback' not in result.stderr
 
 
@@ -90,7 +121,10 @@ def test_gate_forwards_the_receipt_intake_and_strict_flags(
     tmp_path: pathlib.Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Test that the conditional Lean, intake and strict flags reach the battery."""
+    """Test that the conditional Lean, wrapper, intake and strict flags reach the battery.
+
+    The wrapper's words are split as a shell splits them.
+    """
     received: dict[str, object] = {}
 
     def run_gate(
@@ -102,7 +136,15 @@ def test_gate_forwards_the_receipt_intake_and_strict_flags(
     # stub only the result boundary; core tests own the gate decisions
     monkeypatch.setattr(tools.core.gate, 'run_gate', run_gate)
     app = gate(typer.Typer())
-    arguments = ['--path', str(tmp_path), '--lean-if-changed', '--intake', '--strict']
+    arguments = [
+        '--path',
+        str(tmp_path),
+        '--lean-if-changed',
+        '--lean-wrapper',
+        "bash 'scripts/with lock.sh'",
+        '--intake',
+        '--strict',
+    ]
     result = CliRunner().invoke(app, arguments)
     assert result.exit_code == 0, result.output
     assert received == {
@@ -110,6 +152,7 @@ def test_gate_forwards_the_receipt_intake_and_strict_flags(
         'problems': (),
         'lean': False,
         'lean_if_changed': True,
+        'lean_wrapper': ('bash', 'scripts/with lock.sh'),
         'precommit': True,
         'intake': True,
         'strict': True,

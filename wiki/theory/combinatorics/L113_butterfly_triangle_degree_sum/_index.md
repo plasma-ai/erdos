@@ -15,7 +15,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-10-15T04:32:53Z
-updated: 2026-10-15T04:32:53Z
+updated: 2026-11-29T00:43:37Z
 ---
 
 # A butterfly upper bound for triangle degree sums
@@ -27,11 +27,12 @@ updated: 2026-10-15T04:32:53Z
 ***
 
 The [proof](_proof.md), by Plasma AI, gives exact finite graphs and a uniform
-padding argument. It uses the butterfly template and approximate parameters
-credited in
-[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|Wouter CvB's July 2026 claim]],
-with rational rounding and a deterministic realization. It neither certifies
-the claimed sharper constant $1.463878$ nor asserts novelty of the template.
+padding argument. It uses the butterfly template reported in the 27 June 2026
+post of the account rickyc, which credits GPT-5.5 Pro, rounds the approximate
+parameters in
+[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|Wouter CvB's July 2026 refinement]],
+and realizes them deterministically. It neither certifies the claimed sharper
+constant $1.463878$ nor asserts novelty of the template.
 The [[research/graph_ramsey_interfaces/butterfly_degree_sum_certificate/_index|research account]]
 records that source relationship and the remaining extremal question.
 

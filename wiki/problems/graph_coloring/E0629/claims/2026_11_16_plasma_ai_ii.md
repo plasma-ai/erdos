@@ -19,7 +19,7 @@ links:
   kind: record
   date: 2026-11-16
 created: 2026-11-04T22:52:06Z
-updated: 2026-11-16T22:47:40Z
+updated: 2026-11-26T20:50:55Z
 ---
 
 ***
@@ -83,8 +83,8 @@ applies it to the palette with the two sides kept apart: a list on the
 first side fails only when it is entirely blue and one on the second side
 only when it is entirely red, so a list can be spoiled only through a list
 on the other side. It recomputes every probability for this rule and uses
-no numerical constant or lemma of the source as a premise. No novelty is
-claimed.
+no numerical constant or lemma of the source as
+a premise. This page makes no claim of priority.
 
 **Standing.** Tier 0: the proof is author-recorded by Plasma AI, without
 independent review or a Lean proof. It is a written argument; the card's

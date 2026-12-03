@@ -6,14 +6,15 @@ desc: |
   answer instantiated to true, through the completeness of a single floor
   sequence at the square root of the golden ratio; unreviewed.
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-11-27T03:37:53Z
 ---
 
 ***
 
 **Source.** `theorem erdos_354_part_ii_solved`, lines 362--380 of
-`lean/Erdos354PartIIFC.lean` in `KitaKen1/erdos-354-part-ii` at commit
-`5536b187`, with `single_complete` (line 316) and the lemmas named below;
+`lean/Erdos354PartIIFC.lean` in `KitaKen1/erdos-354-part-ii` (Apache License
+2.0) at commit `5536b187`, with `single_complete` (line 316) and the lemmas
+named below;
 the repository is identified on the
 [[additive_bases/kitamura_2026_lean_proof_erdos_problem_354_ii/_index|source card]].
 
@@ -59,7 +60,7 @@ positive with each term at most twice its predecessor, `deficit_bound`
 `extend_interval` (line 40) with `complete_of_interval` (line 84) extend
 the represented interval by each new odd term without a gap. The final
 theorem maps a representation to the even positions of the interleaving
-(`Finset.image (2 * ·)`, `simp` on formal-conjectures' `interleave`) and
+(`t.image (fun n ↦ 2 * n)`, `simp` on formal-conjectures' `interleave`) and
 discards the hypotheses on $\beta$ and on the ratio. `gamma_bounds`
 (line 296) supplies $1<\gamma<2$.
 

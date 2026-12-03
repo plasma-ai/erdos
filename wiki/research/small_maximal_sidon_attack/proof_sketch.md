@@ -11,7 +11,7 @@ sources:
 problems:
 - 156
 created: 2026-10-15T18:15:30Z
-updated: 2026-11-04T23:11:19Z
+updated: 2026-11-29T05:11:12Z
 ---
 
 # Proof sketch for small maximal Sidon sets
@@ -23,19 +23,18 @@ updated: 2026-11-04T23:11:19Z
 ## Target
 
 For every sufficiently large $N$, find a set $A\subset\{1,\dots,N\}$ with
-$|A|\le CN^{1/3}$ for an absolute constant $C$ such that the sums $a+b$,
-over unordered pairs of elements of $A$ with doubles $a=b$ included, are
-distinct, and such that no $x\in\{1,\dots,N\}\setminus A$ can be added
-without a repeated sum; or show that no absolute $C$ works. By
-[the blocking criterion](../erdos_156/foundations/lower_bound.md),
-$x\notin A$ is blocked exactly when $x\in A+A-A$ with the subtracted
-element different from both summands, or $2x\in A+A$. The same page gives
-$N\le(k^3+k)/2$ for a maximal set of $k$ elements, so
-$k\ge(2N)^{1/3}(1-o(1))$.
-[[../library/additive_bases/ruzsa_1998_small_maximal_sidon_set/theorem_p55|Ruzsa's
-theorem gives the upper bound O((N log N)^(1/3))]], and the target is to
-remove the logarithm. This is
-[[problems/additive_bases/E0156/_index|Problem 156]], which is open.
+$|A|\le CN^{1/3}$ for an absolute constant $C$ such that the sums $a+b$, over
+unordered pairs of elements of $A$ with doubles $a=b$ included, are distinct,
+and such that no $x\in\{1,\dots,N\}\setminus A$ can be added without a repeated
+sum; or show that no absolute $C$ works. By
+[the blocking criterion](../erdos_156/foundations/lower_bound.md), $x\notin A$
+is blocked exactly when $x\in A+A-A$ with the subtracted element different from
+both summands, or $2x\in A+A$. The same page gives $N\le(k^3+k)/2$ for a maximal
+set of $k$ elements, so $k\ge(2N)^{1/3}(1-o(1))$.
+[[../library/additive_bases/ruzsa_1998_small_maximal_sidon_set/theorem_p55|Ruzsa's theorem gives the upper bound O((N log N)^(1/3))]],
+and the target is to remove the logarithm. This is
+[[problems/additive_bases/E0156/_index|Problem 156]], which an accepted claim
+recorded on its page solves.
 
 ## Strategy
 

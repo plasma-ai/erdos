@@ -1,0 +1,43 @@
+==== Premise page 1 of 3: library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/theorem_1_1.md, at the commit of 2026-11-25T19:22:28Z ====
+[Extraction cut: the page's text before its Read status paragraph removed here (the front matter, the page's rule and the section "Statement" up to and including its Source paragraph; 03_premises.txt keeps them, apart from the name field and the created and updated stamps).]
+**Read status.** Claims checked: the theorem and the convention of §2 were
+read clause by clause at the HTML of arXiv v1 and v3, which agree; the proof
+of part (2) in §3.2 was read for which $L$-functions it uses, not checked
+line by line. The journal version was not compared, and the corrigendum that
+the source card names was not read. Nothing here is independently reviewed.
+[Extraction cut: the page's text after its Read status paragraph removed here (the sections "Proof pointer" and "Dependencies", which 03_premises.txt keeps, and the section "Bears on").]
+
+==== Premise page 2 of 3: library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re.md, at the commit of 2026-11-25T19:22:28Z ====
+[Extraction cut: the page's text before its Read status paragraph removed here (the front matter, the page's rule and the Source paragraph; 03_premises.txt keeps them, apart from the name field and the created and updated stamps).]
+**Read status.** Claims checked: the statement was read against the
+definition in `src/Statements.lean` and Mathlib's definitions of
+`DirichletCharacter.LFunction` and `riemannZeta`; the proof was not read,
+and nothing was built here.
+
+[Extraction cut: the section "Statement" removed here; 03_premises.txt keeps it.]
+
+## Standing
+
+Accepted on the public verification records named on the source card,
+without a rebuild or kernel replay here. For this theorem the record is the
+kernel checks, the axiom report and the independent rebuild on Sutherland's
+page; the joint certification of the Lean FRO and the Mathlib Initiative
+does not discuss it.
+
+[Extraction cut: the section "Bears on" removed here; it concerns other pages of the corpus, not this premise's standing.]
+
+==== Premise page 3 of 3: library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md, at the commit of 2026-11-25T19:22:28Z ====
+[Extraction cut: the page's text before its Read status paragraph removed here (the front matter, the page's rule and the Source paragraph; 03_premises.txt keeps them, apart from the name field and the created and updated stamps).]
+**Read status.** Claims checked: the statement was read against Mathlib's
+definition of `RiemannHypothesis`; the proof was not read, and nothing was
+built here.
+
+[Extraction cut: the section "Statement" removed here; 03_premises.txt keeps it.]
+
+## Standing
+
+Accepted on the public verification records named on the source card,
+without a rebuild or kernel replay here. The joint statement of the Lean FRO
+and the Mathlib Initiative certifies this theorem's statement and proof.
+
+[Extraction cut: the section "Bears on" removed here; it concerns other pages of the corpus, not this premise's standing.]

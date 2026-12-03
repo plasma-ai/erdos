@@ -85,3 +85,12 @@ authors' preprint identified on the
   bound gives $\binom ni$ a prime above $1.95i$ and $\binom nj$ a prime above
   $1.95j$, separately; neither bound places a prime in both coefficients, so
   the page gives no case of the problem.
+- [[../wiki/problems/factorials_binomials/E0683/_index|Problem 683]]:
+  section 1.1 (pp. 2--3, read on the page images) concludes from
+  [[primes/baker_2001_difference_between_consecutive_primes/theorem_1|Baker, Harman and Pintz's]]
+  gap exponent $0.525$ that $P(\triangle_1(x,k))$ is the greatest prime among
+  $x,\ldots,x+k-1$ for $x<k^{1.9}$ if $k$ is sufficiently large. With
+  $x=n-k+1$, the identity above gives $\binom nk$ a prime factor in
+  $[n-k+1,n]$ whenever $n-k+1<k^{1.9}$ and $k$ is large, so the problem's
+  inequality holds at those pairs for every $c>0$. The problem is not
+  decided.

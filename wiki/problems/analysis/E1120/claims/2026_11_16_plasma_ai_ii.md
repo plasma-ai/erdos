@@ -18,7 +18,7 @@ links:
   kind: record
   date: 2026-11-16
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-16T22:47:40Z
+updated: 2026-11-26T20:50:55Z
 ---
 
 ***
@@ -94,7 +94,7 @@ neither is a premise. The claim implies the statement of Pendyala's lower
 bound for large $n$ by a different proof. It neither verifies nor refutes
 Pendyala's maze proof, which the
 [[../library/analysis/pendyala_2026_shortest_paths_polynomial_lemniscate_sublevel_sets/theorem_1_2|library page of Pendyala's Theorem 1.2]]
-records as proof not checked. No novelty is claimed.
+records as proof not checked. This page makes no claim of priority.
 
 **Standing.** Tier 0: the proofs of L282 and L283 are author-recorded by
 Plasma AI, without independent review or a Lean proof. They involve no

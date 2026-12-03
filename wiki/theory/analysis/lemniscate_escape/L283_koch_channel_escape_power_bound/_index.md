@@ -25,7 +25,7 @@ tier: 0
 depends_on:
 - L282
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # A power lower bound for lemniscate escape from a Koch channel
@@ -190,7 +190,7 @@ The inequality $\operatorname{diam}E\le4\operatorname{cap}E$ for a
 continuum, recorded on the
 [[../library/analysis/pommerenke_1992_boundary_behaviour_conformal_maps/capacity_diameter_continuum|capacity page]],
 is proved where it is needed (Lemma 4.2) from the Koebe growth bound, so it
-is not a separate premise. No novelty is claimed. The exponent
+is not a separate premise. This page makes no claim of priority. The exponent
 $\eta$ is not optimized, the true order of $S(n)$ is not determined, and
 Problem 1120 remains open. Relative to the premises listed above, no
 obligation remains inside the stated scope; the unread ones remain to be

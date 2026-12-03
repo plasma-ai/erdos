@@ -1,0 +1,36 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Conjectures.io Lean proof of the doubling law
+desc: |
+  A 64,775-line Lean proof, with a write-up by Kruer and Kohlmeyer, shows that
+  the count $V(x)$ of distinct totient values up to $x$ satisfies
+  $V(2x)/V(x)\to2$.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** Let $V(x)$ be the number of integers $n$ with $1\le n\le x$ such
+that $\varphi(m)=n$ for some $m$. Then $V(2x)/V(x)\to2$ as real
+$x\to\infty$. This is the first question of
+[[problems/arithmetic_functions/E0416/_index|Problem 416]], answered yes. The
+proof is a Lean file of 64,775 lines submitted to the bounty site
+Conjectures.io under Conjectures.io's account JenW1N; the write-up
+Conjectures.io publishes beside it is by Liam Kruer and Jensen Kohlmeyer
+([[../library/arithmetic_functions/kruer_kohlmeyer_2026_doubling_law_distinct_totient_values/_index|card]],
+dated 18 September 2026), and this page carries their names. The file's
+target theorem closes the formal-conjectures statement
+`Erdos416.erdos_416.parts.i`, whose `V` counts the same finite set as
+erdosproblems.com's: values $n$ with $1\le n\le\lfloor x\rfloor$, preimages
+unrestricted, $m=0$ contributing only the excluded value $0$.
+[Extraction cut: the Claim section's account of the proof and of the record's authorship removed here; the proofs are not under review, and authorship is not statement text.]
+
+[Extraction cut: the page's Submission note removed here: a lead-in and a quotation of a forum post, with no statement text of this page's own.]
+**Covers.** The first question only: $V(2x)/V(x)\to2$, with $V$ counting
+distinct totient values. The proof establishes the scale $2$; the scales $2^j$,
+$j$ an integer, follow by iteration, and no other scale follows. It gives no
+limit $V(cx)/V(x)\to c$ for any $c$ that is not an integer power of $2$, and no
+asymptotic formula for $V(x)$; the second question is not touched.
+
+[Extraction cut: the page's dependence, acceptance, certification and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

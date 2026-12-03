@@ -11,7 +11,7 @@ desc: |
   misformalization.
 license: Apache-2.0
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-11-27T00:08:46Z
 ---
 
 # Kitamura: A Lean proof of formal-conjectures' part (ii) of Problem 354
@@ -49,8 +49,8 @@ GPT-6 (Astra)", recorded as the source's own disclosure.
 
 ## Overview
 
-The formal-conjectures catalog's `erdos_354.parts.ii`, since PR #5243 of 1
-September 2026, reads
+The `erdos_354.parts.ii` of the formal-conjectures catalog (Apache License
+2.0), since PR #5243 of 1 September 2026, reads
 
 ```lean
 answer(sorry) ↔ ∃ γ ∈ Set.Ioo (1 : ℝ) 2, ∀ᵉ (α > 0) (β > 0),

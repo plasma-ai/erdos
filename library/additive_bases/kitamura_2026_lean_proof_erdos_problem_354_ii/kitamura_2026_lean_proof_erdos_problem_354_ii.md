@@ -5,7 +5,7 @@ desc: |
   Repository identity, commit and files, the author's own verification and
   AI-assistance statements, and the public records, read 2026-09-28.
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-07T20:53:39Z
+updated: 2026-11-27T00:08:46Z
 ---
 
 ***
@@ -23,7 +23,8 @@ license Apache-2.0; created 2026-09-05T12:26:35Z, last push
 "Formalize affirmative answer to Erdos 354(ii)"). Files read at that
 commit: `README.md` and `lean/Erdos354PartIIFC.lean` (385 lines; the
 theorem `erdos_354_part_ii_solved` at lines 362--380, `single_complete`
-at line 316, `gamma := Real.sqrt φ` at line 292, closing with
+at line 316, `noncomputable def gamma : ℝ := Real.sqrt φ` at line 292, closing
+with
 `#print axioms erdos_354_part_ii_solved` and
 `#print axioms single_complete`). The README describes a second directory
 `lean4web/` with a standalone Mathlib-only proof for the Lean web editor.

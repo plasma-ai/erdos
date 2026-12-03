@@ -3,7 +3,7 @@ name: diophantine_problems
 title: "Diophantine Problems and Powers"
 desc: "Sources filed under Diophantine Problems and Powers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-20T15:29:47Z
+updated: 2026-11-25T23:56:47Z
 ---
 
 # Diophantine Problems and Powers
@@ -415,6 +415,11 @@ Explicit links to this subject's problems support these cross-references.
 - [[number_theory/tang_2025_erdos_479_congruences/_index|tang_2025_erdos_479_congruences]]
   - [[../wiki/problems/diophantine_problems/E0479/_index|E0479]]
 - [[number_theory/voight_2021_quaternion_algebras_over_global_fields/_index|voight_2021_quaternion_algebras_over_global_fields]]
+  - [[../wiki/problems/diophantine_problems/E0940/_index|E0940]]
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+  - [[../wiki/problems/diophantine_problems/E0676/_index|E0676]]
+  - [[../wiki/problems/diophantine_problems/E0969/_index|E0969]]
+- [[primes/mccorvie_2026_lean_formalization_masullo_music_primes/_index|mccorvie_2026_lean_formalization_masullo_music_primes]]
   - [[../wiki/problems/diophantine_problems/E0940/_index|E0940]]
 - [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12]]
   - [[../wiki/problems/diophantine_problems/E0969/_index|E0969]]

@@ -1,0 +1,19 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 96
+desc: |
+  Asks whether $n$ points in the plane forming a convex polygon have only $O(n)$
+  pairs at distance $1$.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 96
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** If $n$ points in $\mathbb{R}^2$ form a convex polygon then there
+are $O(n)$ many pairs which are distance $1$ apart.
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

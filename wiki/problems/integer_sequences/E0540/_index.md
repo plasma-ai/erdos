@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 540
@@ -137,8 +137,12 @@ https://www.erdosproblems.com/540, accessed 2026-09-18.
 **Formalization.** erdosproblems.com's (LEAN) suffix is an erdosproblems.com
 label; see "Formalization and the Lean label" below. The file
 [`ErdosProblems/540.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/540.lean)
-of formal-conjectures at the commit that was main on 2026-09-18 defines
-`HasZeroSubsetSum (A : Finset G) : Prop := ∃ S : Finset G, S ⊆ A ∧ S.Nonempty ∧ S.sum id = 0`
+of formal-conjectures (Apache License 2.0) at the commit that was main on
+2026-09-18 defines, at lines 45--46,
+```lean
+def HasZeroSubsetSum {G : Type*} [AddCommMonoid G] (A : Finset G) : Prop :=
+  ∃ S : Finset G, S ⊆ A ∧ S.Nonempty ∧ S.sum id = 0
+```
 and declares
 `erdos_540 : answer(True) ↔ ∃ C : ℝ, 0 < C ∧ ∀ (N : ℕ), 0 < N → ∀ A : Finset (ZMod N), C * Real.sqrt N ≤ A.card → HasZeroSubsetSum A`
 under `category research solved` with proof `sorry` and a `formal_proof`

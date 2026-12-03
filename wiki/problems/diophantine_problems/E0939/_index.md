@@ -13,7 +13,7 @@ status: open
 claim: none
 parts: [ever, finitely_many, triples]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-11-25T07:04:13Z
 ---
 
 # Problem 939
@@ -114,6 +114,9 @@ construction.
 A manuscript of the OpenAI Math Release, *The Selmer converse for elliptic
 curves at every prime* (OpenAI, 2026-09-24; published in the release at
 <https://github.com/openai/math/blob/adc7f1241/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-September-24-2026/main.pdf>,
+and in an edition of 2026-10-07 that differs only in its date and in one
+citation of a companion manuscript,
+<https://github.com/openai/math/blob/fd4aeeb2e/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf>,
 with its intake card at
 [[../library/diophantine_problems/openai_2026_selmer_converse_elliptic_curves_at_prime/_index|openai_2026_selmer_converse_elliptic_curves_at_prime]]),
 states as an application at the prime $3$ (its Corollary 10.1) that for every

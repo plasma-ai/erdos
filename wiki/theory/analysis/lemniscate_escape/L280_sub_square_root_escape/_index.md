@@ -29,7 +29,7 @@ tier: 0
 depends_on:
 - L279
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Sub-square-root escape from polynomial lemniscates
@@ -137,7 +137,7 @@ other inputs are classical (local inversion at a zero of finite order,
 covering spaces over simply connected sets, the change-of-variables
 formula and Tonelli's theorem). The
 comparison with the reflected product is credited to Pendyala, whose
-result is not used. No novelty is claimed. The claim gives no
+result is not used. This page makes no claim of priority. The claim gives no
 explicit rate and no lower bound, and Problem 1120 remains open. There is
 no remaining obligation inside the stated scope; a rate for $b(n)$ is
 open, and the

@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-13T12:25:21Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 90
@@ -280,9 +280,12 @@ erdosproblems.com wording.
 Apache-2.0). Nine modules under `ErdosUnitDistance/` and a root import file.
 `Main.lean` (lines 190--194) proves
 `theorem erdos_unit_distance_uniform_constant_false : ∀ C : ℝ, 0 < C → ∀ N : ℕ, ∃ (n : ℕ) (P : Finset (EuclideanSpace ℝ (Fin 2))), N ≤ n ∧ P.card = n ∧ (n : ℝ) ^ (1 + C / Real.log (Real.log n)) < (unitDist P : ℝ)`
-in namespace `Erdos`, with
-`unitDist P := (P.offDiag.filter (fun pq => dist pq.1 pq.2 = 1)).card / 2`
-(`Counting.lean`, lines 25--26): unordered pairs at Euclidean distance one, the
+in namespace `Erdos`, with, in `Counting.lean` at lines 25--26,
+```lean
+noncomputable def unitDist (P : Finset (EuclideanSpace ℝ (Fin 2))) : ℕ :=
+  (P.offDiag.filter (fun pq => dist pq.1 pq.2 = 1)).card / 2
+```
+`unitDist P` counts the unordered pairs at Euclidean distance one, the
 count of this problem. Its dependencies are Mathlib, `PrimeNumberTheoremAnd`
 and `TauCeti`. The ten Lean files contain no `sorry`, `axiom` or
 `native_decide` token; the README reports the axiom audit

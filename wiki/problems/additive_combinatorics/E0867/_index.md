@@ -117,7 +117,8 @@ indicators "Formalised statement? Yes" and "OEIS: Possible"), its three-comment 
 catalog; see "Formalization and the Lean label" below for what the files state.
 The file
 [`ErdosProblems/867.lean`](https://github.com/google-deepmind/formal-conjectures/blob/f5f23b44304be14f7caf502e4fecb7beecdcfa73/FormalConjectures/ErdosProblems/867.lean)
-of formal-conjectures, at the commit the link pins, defines `ConsecutiveSumFree
+of formal-conjectures (Apache License 2.0), at the commit the link pins,
+defines `ConsecutiveSumFree
 (A : Finset ℕ) : Prop := ∀ m n : ℕ, 2 ≤ (Finset.Icc m n ∩ A).card → (∑ a ∈
 Finset.Icc m n ∩ A, a) ∉ A` and declares `erdos_867 : answer(False) ↔ ∃ C : ℝ, ∀
 N : ℕ, ∀ A ⊆ Finset.Icc 1 N, ConsecutiveSumFree A → (A.card : ℝ) ≤ (N : ℝ) / 2 +

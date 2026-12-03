@@ -1,0 +1,54 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: JenW1N and gus's Lean proof that C(x) = x^{1-o(1)}
+desc: |
+  A Lean proof submitted to the bounty site Conjectures.io under the handles
+  JenW1N and gus,
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+proves
+  that the number of Carmichael numbers up to $x$ is $x^{1-o(1)}$.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The answer to
+[[problems/integer_sequences/E1057/_index|Problem 1057]] is yes: if $C(x)$
+counts the Carmichael numbers in $[1,x]$, then
+
+$$
+\frac{\log C(x)}{\log x}\to1\qquad(x\to\infty),
+$$
+
+that is, $C(x)=x^{1-o(1)}$. The proof is a Lean 4 file of 393,097 lines
+(about 17.7 MB) with no import statement, submitted under the handles JenW1N
+and gus to the bounty site Conjectures.io, which had published the problem as
+the formal-conjectures declaration `Erdos1057.erdos_1057` with its answer left
+open. The file's final theorem, `Bounty.target`, takes the type of that
+declaration with the answer `True`
+[Extraction cut: the Claim section's account of the proof and of the record's authorship removed here; the proofs are not under review, and authorship is not statement text.]
+
+**The formal statement.** The task is the formal-conjectures declaration
+`Erdos1057.erdos_1057`
+([`FormalConjectures/ErdosProblems/1057.lean` at the formal-conjectures commit
+of
+2026-09-18](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1057.lean),
+the file's last change) with its open answer fixed to true: the limit of
+`Real.log (carmichaelCounting x) / Real.log x` as the real $x$ tends to infinity
+is $1$. There `carmichaelCounting x` is the number of natural numbers $n\le x$
+with `IsCarmichael n`, and `IsCarmichael n`
+([`FormalConjecturesForMathlib/NumberTheory/Carmichael.lean`](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjecturesForMathlib/NumberTheory/Carmichael.lean)
+at the same commit) says that $n$ is a Fermat pseudoprime to every base $b\ge1$
+coprime to $n$, that is, $n>1$ is composite and $n\mid b^{n-1}-1$ for all such
+$b$, the usual definition. Since $1\le C(x)\le x$ for $x\ge561$, the limit
+$\log C(x)/\log x\to1$ is exactly $C(x)=x^{1-o(1)}$, and the answer true is the
+affirmative answer. So the formal target is the problem's question with the same
+quantity, limit and polarity. Conjectures.io's record prints the target with the
+answer `True`. The task pins a formal-conjectures commit that Conjectures.io
+builds from a public formal-conjectures commit and an audit patch, which changes
+`1057.lean` only by writing `IsCarmichael` as `_root_.IsCarmichael`;
+[Extraction cut: the sentence's closing words on what was replayed removed here; docs/verification.md places verification-record text outside a reviewer's subject.]
+
+[Extraction cut: the page's paragraphs on an input of the proof and on what the proof depends on removed here; the proofs are not under review.]
+[Extraction cut: the page's dependence, acceptance, certification and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

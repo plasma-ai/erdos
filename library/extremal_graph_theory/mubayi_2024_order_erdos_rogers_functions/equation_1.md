@@ -8,7 +8,7 @@ desc: |
   the bound is Shearer's Corollary 1, read on the page images of his paper,
   of which no file is held.
 created: 2026-09-18T06:05:00Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-11-29T21:56:51Z
 ---
 
 ***
@@ -65,5 +65,6 @@ Shearer's
   later paper (Gishboliner, Janzer and Sudakov, Combinatorica 45 (2025),
   p. 2) prints it as well. The two statements differ only in the choice of
   threshold, as the problem page records. The problem page also derives
-  $f(n)\ge c\sqrt{n\log n}$ from Corollary 2 of Joret, Micek, Reed and Smid
-  and from Theorem 1.1 of the OpenAI manuscript accepted on Problem 802.
+  $f(n)\ge c\sqrt{n\log n}$ from Theorem 1.1 of the OpenAI manuscript accepted
+  on Problem 802, and records that Corollary 2 of Joret, Micek, Reed and Smid
+  would give it as well, were the gap in that paper's published proof closed.

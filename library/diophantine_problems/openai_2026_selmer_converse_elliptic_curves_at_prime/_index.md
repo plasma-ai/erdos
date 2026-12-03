@@ -7,7 +7,7 @@ desc: |
   cube-sum cases l = 4, 7, 8 mod 9, the rank input Walsh needs for Problem 939.
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T03:52:34Z
+updated: 2026-11-25T11:44:11Z
 ---
 
 # diophantine_problems/openai_2026_selmer_converse_elliptic_curves_at_prime
@@ -31,8 +31,16 @@ Release preprint, September 24, 2026. Released under the Apache License 2.0 at
 the held PDF, `main.pdf` in the release, is retained as
 [openai_2026_selmer_converse_elliptic_curves_at_prime.pdf](openai_2026_selmer_converse_elliptic_curves_at_prime.pdf),
 and the release's TeX bundle sits beside `main.pdf` in that folder. The license
-term was read in the release's root `LICENSE` file at that revision on
-2026-10-13.
+term was read in the release's root `LICENSE` file at that revision. The release
+holds a later edition, dated October 7, 2026, in the folder
+`preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026`
+(revision fd4aeeb2e). Its README's version note says that it "updates a citation
+to a revised manuscript in this collection", and a comparison of the two
+editions' TeX bundles and PDF texts finds only the date and the link of the
+cited Goldfeld manuscript changed, so the statements, labels and page numbers
+cited on this card hold in both. The release's root `LICENSE` file at that later
+revision gives the same Apache License 2.0 for that edition. The held PDF is the
+September 24 edition.
 
 ```bibtex
 @misc{OAI:The-Selmer-converse-for-elliptic-curves-at-every-prime-September-24-2026,

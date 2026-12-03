@@ -12,7 +12,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-14T12:38:34Z
-updated: 2026-10-14T12:38:34Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # A uniform bound for sums of two powerful integers
@@ -26,7 +26,7 @@ updated: 2026-10-14T12:38:34Z
 The [proof](_proof.md) gives a uniform subpower bound for each pair of
 squarefree cube factors, then sums over the varying factors. It is a complete
 author-recorded argument by Plasma AI, with no independent review or Lean
-proof and no novelty claim. No other native claim is used. The standard
+proof, and no claim of priority. No other native claim is used. The standard
 ideal-factorization and imaginary-quadratic-unit facts used in the proof are
 stated there; the elementary divisor estimate is also proved there.
 

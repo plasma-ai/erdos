@@ -6,7 +6,7 @@ desc: |
   sumsets both have positive upper density, by an alternating block
   partition. The Lean file the paper links proves another statement.
 created: 2026-10-13T10:06:04Z
-updated: 2026-10-13T10:06:04Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 ***
@@ -32,9 +32,12 @@ the statement above.
 **Discrepancy: the linked Lean file proves the exact-density answer.** The
 paper (p. 37) gives
 [`erdos_741.parts.i.lean`](https://github.com/google-deepmind/alphaproof-nexus-results/blob/42f344cfa9d57154f36e6b9bef1f71760a438c54/APNOutputs/ErdosProblems/erdos_741.parts.i.lean)
-(1,504 lines), cited at the repository commit of 2026-05-19, as the Lean proof
+(1,504 lines; Apache License 2.0, the repository's license for its software;
+this card's term is the paper's), cited at the repository commit of 2026-05-19,
+as the Lean proof
 of the upper-density statement. The file does not prove it. Its
-`target_theorem_0` proves
+`target_theorem_0` proves, with the two marker comments around the value left
+out,
 `answer(False) ↔ ∀ A : Set ℕ, HasPosDensity (A + A) → ∃ A₁ A₂, A = A₁ ∪ A₂ ∧ Disjoint A₁ A₂ ∧ HasPosDensity (A₁ + A₁) ∧ HasPosDensity (A₂ + A₂)`,
 where formal-conjectures' `HasPosDensity S` says that the natural density of
 $S$ exists and is positive. That is the exact-density reading, answered no by

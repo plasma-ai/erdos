@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Equal-weight moment nodes in the disk of radius three
@@ -96,8 +96,8 @@ the equilibrium measure of a compact set these nodes are the zeros of its
 Faber polynomials.
 
 The content of this claim is the bound $\lvert\xi_l\rvert<3$, uniform in
-$p$ and $\sigma$. No novelty is claimed, and the radius $3$ is
-not claimed to be optimal. The proof uses the positivity of $\sigma$,
+$p$ and $\sigma$. This page makes no claim of priority, and the radius $3$
+is not claimed to be optimal. The proof uses the positivity of $\sigma$,
 through a lower bound for the modulus of the exponential above; it does
 not use bounds on the moments alone.
 

@@ -10,7 +10,7 @@ tags: [E0962]
 sources:
 - problems/integer_sequences/E0962
 created: 2026-10-15T22:27:51Z
-updated: 2026-10-15T22:54:40Z
+updated: 2026-11-25T07:50:10Z
 ---
 
 # Smooth integers in every short block
@@ -26,7 +26,7 @@ input for the project bound 38/97+epsilon.
 [[research/smooth_integer_intervals/proof_sketch|proof_sketch]]: Proof sketch for upper bounds on k(n) in Problem 962: the near-square
 construction gives 2/5 with one multiplier, 11/28 explicitly and
 38/97+epsilon with Bourgain's exponent pair (L250, L251, L253); exact
-limits of these estimates and the nonresidue reduction locate the gaps.
+limits of these estimates locate the gaps.
 
 ***
 
@@ -54,10 +54,11 @@ Using Bourgain's exponent pair in the same construction gives
 These project deductions are author-recorded at tier 0. The sketch also
 records the $3/8$ limit of its exponent-pair estimate and the exact $1/3$
 limit imposed by producing a product of three factors at most $K$, together
-with the difficulty reduction of
-[[theory/integer_sequences/L252_nonresidue_blocks_without_smooth_members/_index|L252]]:
-an exponent below $1/(4\sqrt e)$ would improve the least-nonresidue bound
-for primes $3\bmod4$. The
+with
+[[theory/integer_sequences/L252_nonresidue_blocks_without_smooth_members/_index|L252]],
+which ties such exponents to the least quadratic nonresidue $q$ of a prime
+$p\equiv3\pmod4$: an exponent $\theta$ below $1/(4\sqrt e)$ would give only
+$q\ll p^\theta$, weaker than the known $q<(\log p)^2$. The
 [[research/smooth_integer_intervals/literature|literature comparison]]
 matches the located every-interval theorems at their exact parameters. The
 displayed question of Problem 962, $\log k(n)\le(\log n)^{1/2+o(1)}$, is not

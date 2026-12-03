@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T22:52:06Z
-updated: 2026-11-04T22:52:06Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Bipartite graphs with at most 30 vertices are 4-choosable
@@ -134,8 +134,9 @@ MacGillivray and Toft, and their specializations are proved in full. L78
 keeps its own graded scope; its bound is implied here and not used. The
 finite part of the proof is the exhibited rational laws and their exact
 failure bounds. Some margins are thin, so every bound is stated and
-checked as an exact fraction. No formal verification or literature
-novelty check is claimed. There is no remaining obligation inside the
+checked as an exact fraction. No formal verification or search of the literature
+for earlier statements is claimed, and this page makes no
+claim of priority. There is no remaining obligation inside the
 stated scope. The exact value of $n(4)$ and Problem 629 remain open. The
 section "Where the count stops" of the
 [[research/bipartite_four_list_search/_index|search account applies the laws of this claim at order 31]]

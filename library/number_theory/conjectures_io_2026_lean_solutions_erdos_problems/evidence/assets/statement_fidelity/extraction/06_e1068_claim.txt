@@ -1,0 +1,66 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Howe, Huffman, Kohlmeyer and Kruer's Lean counterexample, a graph of chromatic number aleph_1 with no infinitely connected subgraph
+desc: |
+  Howe, Huffman, Kohlmeyer and Kruer's kernel-checked Lean proof
+[Extraction cut: the description's words on who verified the proof and its acceptance sentence removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+ constructs a graph of chromatic number
+  $\aleph_1$ in which no set of vertices, countable or not, spans an infinitely
+  connected subgraph, so the answer is no.
+[Extraction cut: the description's words on who verified the proof and its acceptance sentence removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The answer to [[problems/set_theory/E1068/_index|Problem 1068]] is
+no. There is a graph $G$ with chromatic number $\aleph_1$ such that for every
+set $W$ of at least two vertices, the subgraph of $G$ induced on $W$ is not
+infinitely connected: some two vertices of $W$ are not joined by infinitely many
+paths inside $W$ that are pairwise disjoint apart from their ends. Adding edges
+preserves infinite connectivity, so no subgraph of $G$ on at least two vertices,
+countable or not, is infinitely connected; in particular $G$ has no countably
+infinite one, which is the question as the problem page reads it. The graph has
+continuum many vertices. The proof is a Lean 4 file of 716 lines with no import
+statement, submitted under the handle JenW1N to the bounty site Conjectures.io,
+which had published the problem as the formal-conjectures declaration
+`Erdos1068.erdos_1068` with a counterexample target. The file's final theorem,
+`Bounty.target`, is the negation of that declaration, closed by
+`Erdos1068Counterexample.chromaticCardinal_eq` and
+`Erdos1068Counterexample.no_infinitelyConnected_induce`.
+
+**The formal statement.** The task is the formal-conjectures declaration
+`Erdos1068.erdos_1068`
+([`FormalConjectures/ErdosProblems/1068.lean` at the formal-conjectures commit of 2026-09-01](https://github.com/google-deepmind/formal-conjectures/blob/7d1a8c9912747679d0093f6d1216420c33ee5ffa/FormalConjectures/ErdosProblems/1068.lean))
+with its answer marker read as true, and the target is its negation:
+
+```lean
+¬ (True ↔ ∀ (V : Type) (G : SimpleGraph V),
+    G.chromaticCardinal = Cardinal.aleph 1 →
+      ∃ s, s.Countable ∧ (SimpleGraph.induce s G).InfinitelyConnected)
+```
+
+so the target says that some graph of chromatic cardinal $\aleph_1$ has no
+countable set of vertices inducing an infinitely connected subgraph. The
+definitions are those of `FormalConjecturesForMathlib`
+(`Combinatorics/SimpleGraph/Coloring/Vertex.lean` and
+`Combinatorics/SimpleGraph/Connectivity.lean`). `chromaticCardinal G` is the
+infimum of the cardinalities of the types $C$ in the universe of $V$ that admit
+a proper coloring of $G$ by $C$; the identity coloring makes that set
+nonempty, and cardinals are well ordered, so it is the chromatic number.
+`InfinitelyConnected G` requires at least two vertices and, for every two
+distinct vertices $u,v$, an infinite set of $u$–$v$ paths that are pairwise
+`InternallyDisjoint`, meaning that their lists of interior vertices are
+disjoint. That is the erdosproblems.com definition with the trivial one-vertex
+case excluded; since two vertices joined by infinitely many such paths have
+infinitely many vertices around them, a countable set satisfying the definition
+is countably infinite, as the problem page's **Formulation.** reads the
+question. Two features of the formalization do not weaken the refutation. It
+asks for an induced subgraph, and an induced subgraph is the subgraph with the
+most edges on its vertex set, so a graph with no infinitely connected induced
+subgraph has no infinitely connected subgraph at all. It quantifies over graphs
+on types of the lowest universe, and the counterexample lives there. Both
+definitions are reached unchanged at the formal-conjectures commit
+Conjectures.io's task pins, which the replay reproduced.
+
+[Extraction cut: the page's account of the argument, and its authorship, standing, acceptance, certification, replay-record and dependence paragraphs removed here; the proofs are not under review, and docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

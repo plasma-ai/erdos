@@ -1,0 +1,19 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 1057
+desc: |
+  Asks whether the number $C(x)$ of Carmichael numbers up to $x$ satisfies
+  $C(x)=x^{1-o(1)}$.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 1057
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Let $C(x)$ count the number of Carmichael numbers in the interval
+$[1,x]$. Is it true that $C(x)=x^{1-o(1)}$?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 1014
@@ -268,9 +268,14 @@ The repository's `src/latest` copy (Lean and Mathlib v4.33.0, last changed
 2026-08-24) proves the same statement as `erdos_1014` through a repository
 utility module; an index page lists copies for five toolchains. A second
 development, `maokami/ramsey-ratio-lean` (head of 29 April 2026, pinned on
-the claim page; toolchain `leanprover/lean4:v4.28.0-rc1`), defines
-`ramsey k ℓ` as
-`sInf {N | HasRamseyProperty N k ℓ}` and proves
+the claim page; under the MIT License; toolchain
+`leanprover/lean4:v4.28.0-rc1`), defines, in `RamseyRatio/Basic.lean` at
+lines 26--27,
+```lean
+noncomputable def ramsey (k ℓ : ℕ) : ℕ :=
+  sInf { N : ℕ | HasRamseyProperty N k ℓ }
+```
+and proves
 `ramsey_ratio_tendsto_one (k : ℕ) (hk : 2 ≤ k) : Tendsto (fun ℓ : ℕ => (R(k, ℓ + 1) : ℝ) / R(k, ℓ)) atTop (𝓝 1)`
 and the Remark 1 form `ramsey_ratio_quantitative`, with no `sorry`, ending
 in `#print axioms`; its README says the build reports only the three

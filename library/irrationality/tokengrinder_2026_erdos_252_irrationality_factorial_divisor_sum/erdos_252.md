@@ -6,7 +6,7 @@ desc: |
   irrational, kernel-checked in Lean 4.33.1 against Mathlib v4.33.1 at
   commit dc071aaf; the erdosproblems.com question is the case k at least 1.
 created: 2026-09-17T08:06:32Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 ***
@@ -20,13 +20,18 @@ $$
 \qquad \sigma_k(n)=\sum_{d\mid n}d^k,
 $$
 
-is irrational. There are no hypotheses. The Lean text, verbatim:
+is irrational. There are no hypotheses. The theorem's header, quoted from the
+file under the GNU General Public License, version 3, whose text is retained
+with the source at
+[`evidence/assets/upstream/LICENSE`](evidence/assets/upstream/LICENSE):
 
 ```lean
 theorem erdos_252 (k : ℕ) :
-    Irrational (∑' n : ℕ, (ArithmeticFunction.sigma k n : ℝ) / (n.factorial : ℝ)) :=
-  (Nat.eq_zero_or_pos k).elim (fun h => h ▸ irrational_alpha_zero) irrational_alpha_pos
+    Irrational (∑' n : ℕ, (ArithmeticFunction.sigma k n : ℝ) / (n.factorial : ℝ))
 ```
+
+Its proof is one term: it splits on whether $k$ is zero and applies the lemma
+`irrational_alpha_zero` or `irrational_alpha_pos`.
 
 With every implicit argument shown (`set_option pp.all true`), the
 statement is built from the root-namespace Mathlib constants `Irrational`,
@@ -37,7 +42,8 @@ statement is built from the root-namespace Mathlib constants `Irrational`,
 **Reading of the statement.**
 
 - `ArithmeticFunction.sigma k n` is definitionally
-  `∑ d ∈ Nat.divisors n, d ^ k`, and `Nat.divisors n` is the set of
+  `∑ d ∈ divisors n, d ^ k` (Mathlib's `sigma_apply`, where `divisors` is
+  `Nat.divisors`), and `Nat.divisors n` is the set of
   positive divisors of $n$ for $n\ge1$ and empty for $n=0$; so the $n=0$
   term is $0$ and the sum over all `n : ℕ` equals the sum over $n\ge1$
   (audit theorems `zero_term` and `positive_index_statement`).
@@ -47,7 +53,8 @@ statement is built from the root-namespace Mathlib constants `Irrational`,
   sums. A `tsum` equal to $0$ would in any case be rational, so the
   convention cannot make the theorem vacuous.
 - `Irrational x` is `x ∉ Set.range ((↑) : ℚ → ℝ)`: not the cast of any
-  rational.
+  rational. This line and the sum above are quoted from Mathlib, under the
+  Apache License 2.0, at the commit `0df444a3` that the development pins.
 - The quantifier runs over every `k : ℕ`. erdosproblems.com asks for $k\ge1$;
   that specialization is the audit theorem `matches_published_statement`, and
   each open case $k\ge5$ is an instance of the one theorem. The $k=0$ case,

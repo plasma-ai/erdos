@@ -1,10 +1,10 @@
 ---
 name: problems/integer_sequences/E0856/claims
-desc: The 4 claim pages of Problem 856, one per claimant's result; the problem's standing derives from them.
+desc: The 5 claim pages of Problem 856, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-11-25T06:53:34Z
 ---
 
 # problems/integer_sequences/E0856/claims
@@ -30,5 +30,10 @@ proof-claim tab, written with GPT 5.6 Sol Pro, claims
 $f_k(N)=(\log N)^{\gamma_k+o(1)}$, with $\gamma_k$ a supremum over uniform
 families with no $k$ sets of equal pairwise union. The exponent's value is
 open.
+
+[[problems/integer_sequences/E0856/claims/2026_10_19_bucic_he_lee|2026_10_19_bucic_he_lee]]: Bucić, He and Lee's preprint of 19 October 2026 derives from its bound for
+sunflower-free families that $f_k(N)\ll_k(\log N)^{1-1/(16k^3)}$ for every
+fixed $k\ge3$, through Luo, Yang and Zhu's double count. The claim is
+pending.
 
 ***

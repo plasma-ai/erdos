@@ -1,0 +1,301 @@
+diff --git a/FormalConjecturesForMathlib.lean b/FormalConjecturesForMathlib.lean
+--- a/FormalConjecturesForMathlib.lean
++++ b/FormalConjecturesForMathlib.lean
+@@ -36,7 +36,6 @@ public import FormalConjecturesForMathlib.Algebra.WeylAlgebra
+ public import FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.GlobalPeriod
+ public import FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.MinimalDiscriminant
+ public import FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.Tamagawa
+-public import FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.TateShafarevich
+ public import FormalConjecturesForMathlib.AlgebraicGeometry.ProjectiveSpace
+ public import FormalConjecturesForMathlib.AlgebraicGeometry.VectorBundle
+ public import FormalConjecturesForMathlib.Analysis.Asymptotics.Basic
+@@ -235,7 +234,6 @@ public import FormalConjecturesForMathlib.Order.Nat
+ public import FormalConjecturesForMathlib.Order.Unimodular
+ public import FormalConjecturesForMathlib.Probability.FiniteMethod
+ public import FormalConjecturesForMathlib.RepresentationTheory.CharacterDegree
+-public import FormalConjecturesForMathlib.RepresentationTheory.Homological.ContCohomology.Sha
+ public import FormalConjecturesForMathlib.RingTheory.Bialgebra.Cohomology
+ public import FormalConjecturesForMathlib.RingTheory.Bialgebra.TrivialModule
+ public import FormalConjecturesForMathlib.RingTheory.CohenMacaulayModule
+diff --git a/FormalConjecturesForMathlib/NumberTheory/NumberField/Quadratic.lean b/FormalConjecturesForMathlib/NumberTheory/NumberField/Quadratic.lean
+--- a/FormalConjecturesForMathlib/NumberTheory/NumberField/Quadratic.lean
++++ b/FormalConjecturesForMathlib/NumberTheory/NumberField/Quadratic.lean
+@@ -16,7 +16,6 @@ limitations under the License.
+ module
+ 
+ public import Mathlib.NumberTheory.NumberField.Basic
+-public import Mathlib.Algebra.QuadraticAlgebra.IsQuadraticExtension
+ public import FormalConjecturesForMathlib.Algebra.QuadraticAlgebra.Instances
+ 
+ public section
+@@ -24,6 +23,13 @@ public section
+ open Algebra (IsQuadraticExtension)
+ open Module NumberField
+ 
++/-- Any `QuadraticAlgebra ℚ a b` that is a field is automatically a quadratic extension
++of `ℚ`, i.e., a degree-2 extension. Combined with `IsQuadraticField.instNumberField`,
++this gives `NumberField (QuadraticAlgebra ℚ a b)` for free. -/
++instance QuadraticAlgebra.instIsQuadraticExtension (a b : ℚ) [Fact (∀ r : ℚ, r ^ 2 ≠ a + b * r)] :
++    IsQuadraticExtension ℚ (QuadraticAlgebra ℚ a b) where
++  finrank_eq_two' := QuadraticAlgebra.finrank_eq_two a b
++
+ /-- A quadratic field is a number field: it has characteristic zero
+ and is finite-dimensional over `ℚ`. -/
+ instance Algebra.IsQuadraticExtension.to_numberField (K : Type*) [Field K] [CharZero K]
+diff --git a/FormalConjecturesForMathlib/Tactic/Linter/Term.lean b/FormalConjecturesForMathlib/Tactic/Linter/Term.lean
+--- a/FormalConjecturesForMathlib/Tactic/Linter/Term.lean
++++ b/FormalConjecturesForMathlib/Tactic/Linter/Term.lean
+@@ -20,7 +20,7 @@ public import FormalConjecturesForMathlib.Lean.Elab.InfoTree.Util
+ public import Lean.Elab.Command
+ public import Lean.Linter.Basic
+ public import Lean.Meta.Basic
+-public import Lean.Elab.InfoTree.Util
++public import Lean.Server.InfoUtils
+ 
+ open Lean Meta Elab Command
+ 
+diff --git a/lake-manifest.json b/lake-manifest.json
+--- a/lake-manifest.json
++++ b/lake-manifest.json
+@@ -1,117 +1,96 @@
+-{
+-  "version": "1.2.0",
+-  "packagesDir": ".lake/packages",
+-  "packages": [
+-    {
+-      "url": "https://github.com/leanprover-community/mathlib4.git",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover-community",
+-      "rev": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+-      "name": "mathlib",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "v4.35.0-rc2",
+-      "inherited": false,
+-      "configFile": "lakefile.lean"
+-    },
+-    {
+-      "url": "https://github.com/leanprover-community/plausible",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover-community",
+-      "rev": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912",
+-      "name": "plausible",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "main",
+-      "inherited": true,
+-      "configFile": "lakefile.toml"
+-    },
+-    {
+-      "url": "https://github.com/leanprover-community/LeanSearchClient",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover-community",
+-      "rev": "95e037bfdc31d3916ac615446847fb01960e2719",
+-      "name": "LeanSearchClient",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "main",
+-      "inherited": true,
+-      "configFile": "lakefile.toml"
+-    },
+-    {
+-      "url": "https://github.com/leanprover-community/import-graph",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover-community",
+-      "rev": "10930f8138f0462dbd744a91fc03a16fae0e046f",
+-      "name": "importGraph",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "main",
+-      "inherited": true,
+-      "configFile": "lakefile.toml"
+-    },
+-    {
+-      "url": "https://github.com/leanprover-community/ProofWidgets4",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover-community",
+-      "rev": "4c70ac059693669e5756e32a7a94b57ee1e99dc5",
+-      "name": "proofwidgets",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "main",
+-      "inherited": true,
+-      "configFile": "lakefile.lean"
+-    },
+-    {
+-      "url": "https://github.com/leanprover-community/aesop",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover-community",
+-      "rev": "75d936c7af167cc93fac0d31237682fc2204591d",
+-      "name": "aesop",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "master",
+-      "inherited": true,
+-      "configFile": "lakefile.toml"
+-    },
+-    {
+-      "url": "https://github.com/leanprover-community/quote4",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover-community",
+-      "rev": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334",
+-      "name": "Qq",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "master",
+-      "inherited": true,
+-      "configFile": "lakefile.toml"
+-    },
+-    {
+-      "url": "https://github.com/leanprover-community/batteries",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover-community",
+-      "rev": "ed9b316aabe389fec1ef43c3326ab48c7e59be42",
+-      "name": "batteries",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "main",
+-      "inherited": true,
+-      "configFile": "lakefile.toml"
+-    },
+-    {
+-      "url": "https://github.com/leanprover/lean4-cli",
+-      "type": "git",
+-      "subDir": null,
+-      "scope": "leanprover",
+-      "rev": "2842b9871b04862f944c032e34052cb9448ccb71",
+-      "name": "Cli",
+-      "manifestFile": "lake-manifest.json",
+-      "inputRev": "v4.35.0-rc2",
+-      "inherited": true,
+-      "configFile": "lakefile.toml"
+-    }
+-  ],
+-  "name": "formal_conjectures",
+-  "lakeDir": ".lake",
+-  "fixedToolchain": false
+-}
++{"version": "1.2.0",
++ "packagesDir": "../packages",
++ "packages":
++ [{"url": "https://github.com/leanprover-community/mathlib4",
++   "type": "git",
++   "subDir": null,
++   "scope": "",
++   "rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
++   "name": "mathlib",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
++   "inherited": false,
++   "configFile": "lakefile.lean"},
++  {"url": "https://github.com/leanprover-community/plausible",
++   "type": "git",
++   "subDir": null,
++   "scope": "leanprover-community",
++   "rev": "118aa17ee84656b8bd727fef7c458ee8c833385c",
++   "name": "plausible",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "main",
++   "inherited": true,
++   "configFile": "lakefile.toml"},
++  {"url": "https://github.com/leanprover-community/LeanSearchClient",
++   "type": "git",
++   "subDir": null,
++   "scope": "leanprover-community",
++   "rev": "ddf04cf3949fa556442341e87d47f9f6e6074707",
++   "name": "LeanSearchClient",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "main",
++   "inherited": true,
++   "configFile": "lakefile.toml"},
++  {"url": "https://github.com/leanprover-community/import-graph",
++   "type": "git",
++   "subDir": null,
++   "scope": "leanprover-community",
++   "rev": "e928b72544873815af278d38681b31c0293588e3",
++   "name": "importGraph",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "main",
++   "inherited": true,
++   "configFile": "lakefile.toml"},
++  {"url": "https://github.com/leanprover-community/ProofWidgets4",
++   "type": "git",
++   "subDir": null,
++   "scope": "leanprover-community",
++   "rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
++   "name": "proofwidgets",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "main",
++   "inherited": true,
++   "configFile": "lakefile.lean"},
++  {"url": "https://github.com/leanprover-community/aesop",
++   "type": "git",
++   "subDir": null,
++   "scope": "leanprover-community",
++   "rev": "355695d523e41d0554926416cba2a2b3544fbbc9",
++   "name": "aesop",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "master",
++   "inherited": true,
++   "configFile": "lakefile.toml"},
++  {"url": "https://github.com/leanprover-community/quote4",
++   "type": "git",
++   "subDir": null,
++   "scope": "leanprover-community",
++   "rev": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
++   "name": "Qq",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "master",
++   "inherited": true,
++   "configFile": "lakefile.toml"},
++  {"url": "https://github.com/leanprover-community/batteries",
++   "type": "git",
++   "subDir": null,
++   "scope": "leanprover-community",
++   "rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
++   "name": "batteries",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "main",
++   "inherited": true,
++   "configFile": "lakefile.toml"},
++  {"url": "https://github.com/leanprover/lean4-cli",
++   "type": "git",
++   "subDir": null,
++   "scope": "leanprover",
++   "rev": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
++   "name": "Cli",
++   "manifestFile": "lake-manifest.json",
++   "inputRev": "v4.34.0",
++   "inherited": true,
++   "configFile": "lakefile.toml"}],
++ "name": "formal_conjectures",
++ "lakeDir": ".lake",
++ "fixedToolchain": false}
+diff --git a/lakefile.toml b/lakefile.toml
+--- a/lakefile.toml
++++ b/lakefile.toml
+@@ -13,6 +13,7 @@ name = "formal_conjectures"
+ keywords = ["math"]
+ defaultTargets = ["FormalConjectures", "FormalConjecturesUtil", "FormalConjecturesForMathlib"]
+ testDriver = "FormalConjecturesTest"
++packagesDir = "../packages"
+ 
+ [leanOptions]
+ # Pretty-prints `fun a ↦ b`
+@@ -29,8 +30,8 @@ weak.linter.style.openClassical = true
+ 
+ [[require]]
+ name = "mathlib"
+-scope = "leanprover-community"
+-rev = "v4.35.0-rc2"
++git = "https://github.com/leanprover-community/mathlib4"
++rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+ 
+ # We make this a separate library so that we can apply different lean options.
+ [[lean_lib]]
+diff --git a/lean-toolchain b/lean-toolchain
+--- a/lean-toolchain
++++ b/lean-toolchain
+@@ -1 +1 @@
+-leanprover/lean4:v4.35.0-rc2
++leanprover/lean4:v4.34.1

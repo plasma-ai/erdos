@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Unit-root completion of a polynomial barrier
@@ -161,7 +161,7 @@ review or a Lean proof. It consumes no native claim and no literature
 result; its inputs are the maximum modulus principle and the relation
 between the roots and the constant term of a monic polynomial. Cohn's work
 on self-inversive polynomials and Pendyala's template are credited above
-and are not used as premises. No novelty is claimed. The claim
+and are not used as premises. This page makes no claim of priority. The claim
 proves no lower bound by itself: it needs a barrier polynomial, which L283
 supplies. There is no remaining obligation inside the stated scope; the
 [[research/erdos_1120/barrier_lower_route|research notes on the lower side]]

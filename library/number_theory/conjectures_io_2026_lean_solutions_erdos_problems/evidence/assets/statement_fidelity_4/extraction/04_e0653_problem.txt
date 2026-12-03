@@ -1,0 +1,26 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 653
+desc: |
+  Asks whether the counts of distinct distances from each of $n$ planar points
+  to the others can take $(1-o(1))n$ different values;
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 653
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Let $x_1,\ldots,x_n\in \mathbb{R}^2$ and let $R(x_i)=\#\{ \lvert
+x_j-x_i\rvert : j\neq i\}$, where the points are ordered such that
+
+$$
+R(x_1)\leq \cdots \leq R(x_n).
+$$
+
+Let $g(n)$ be the maximum number of distinct values the $R(x_i)$ can take. Is it
+true that $g(n) \geq (1-o(1))n$?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

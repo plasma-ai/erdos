@@ -2,19 +2,27 @@
 
 from __future__ import annotations
 
+import importlib.util
 import json
 import pathlib
 import subprocess
 import sys
+from types import ModuleType
 
 import pytest
 
-from tools.constants import PROBLEM_LINKS_BEGIN, PROBLEM_LINKS_END
+from tools.constants import (
+    PROBLEM_LABEL_KEY,
+    PROBLEM_LABELS,
+    PROBLEM_LINKS_BEGIN,
+    PROBLEM_LINKS_END,
+)
 from tools.core.problem_layout import lint_problem_layout
 
 __all__ = [
     'test_problem_generator_creates_unassessed_pages_and_preserves_existing_bytes',
     'test_problem_generator_refuses_a_problem_only_the_fallback_rule_routes',
+    'test_problem_generator_writes_the_labels_the_schema_check_reads',
     'test_layout_accepts_qualified_openings_and_flexible_bodies_without_writing',
     'test_layout_accepts_one_modified_statement_below_the_statement',
     'test_code_comments_and_navigation_do_not_change_the_authored_structure',
@@ -114,6 +122,8 @@ def test_problem_generator_creates_unassessed_pages_and_preserves_existing_bytes
         'tags:\n- Fixture\n- New name\n- Added\nstatus: open\nclaim: none\n'
         in before.decode()
     )
+    # the site's label is recorded in the label key, below the standing it never enters
+    assert f'claim: none\n{PROBLEM_LABEL_KEY}: open\n---\n' in before.decode()
     assert lint_problem_layout(tmp_path)[0] == []
     claim = page.parent / 'claims' / '2026_01_01_claimant.md'
     claim.parent.mkdir()
@@ -193,6 +203,22 @@ def test_problem_generator_refuses_a_problem_only_the_fallback_rule_routes(
         in result.stderr
     )
     assert not (tmp_path / 'wiki').exists()
+
+
+def test_problem_generator_writes_the_labels_the_schema_check_reads() -> None:
+    """Test that the generator's label key and labels are the schema check's own."""
+    generator = _generator()
+    assert generator.LABEL_KEY == PROBLEM_LABEL_KEY
+    # every label the generator accepts, bare and with each qualifier, as the site printed it
+    written = {
+        generator.label_value((label + qualifier).upper())
+        for label in generator._STATUS_VALUES
+        for qualifier in ('', ' (Lean)', ' (formalized)')
+    }
+    assert written == set(PROBLEM_LABELS)
+    # a label outside the vocabulary is refused, not written
+    with pytest.raises(ValueError):
+        generator.label_value('SETTLED')
 
 
 @pytest.mark.parametrize(
@@ -558,3 +584,14 @@ def _page(root: pathlib.Path, identity: str, body: str) -> pathlib.Path:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(_HEADER + body, encoding='utf-8')
     return path
+
+
+def _generator() -> ModuleType:
+    """Load the problem generator as a module, without running it."""
+    path = _ROOT / 'scripts/build_problems.py'
+    spec = importlib.util.spec_from_file_location('_problem_generator', path)
+    if spec is None or spec.loader is None:
+        raise RuntimeError('The problem generator has no import loader.')
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module

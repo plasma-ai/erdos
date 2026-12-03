@@ -1,0 +1,45 @@
+Index of the frozen extraction for the statement-fidelity review
+
+The preparer cut these files on 2026-11-29 (UTC) from the commit of the
+corpus repository committed at 2026-11-29T05:53:48Z, reading each page with
+git show <that commit>:<path>.
+
+Each file holds the text of one page at that commit, unchanged except where
+text was removed. Each removal is replaced by one line that begins
+"[Extraction cut:" and says why the text was removed. Where a removal begins
+or ends inside a line of the page, the kept part of that line is printed
+unchanged and the marker stands on its own line. Nothing else was added.
+
+Files, each with the repository-relative path and the commit it was cut from:
+
+1. library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_4/extraction/01_e0096_claim.txt
+   cut from wiki/problems/distance_problems/E0096/claims/2026_09_10_kruer_kohlmeyer.md
+   at the commit of 2026-11-29T05:53:48Z
+
+2. library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_4/extraction/02_e0096_problem.txt
+   cut from wiki/problems/distance_problems/E0096/_index.md
+   at the commit of 2026-11-29T05:53:48Z
+
+3. library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_4/extraction/03_e0653_claim.txt
+   cut from wiki/problems/distance_problems/E0653/claims/2026_09_15_gus.md
+   at the commit of 2026-11-29T05:53:48Z
+
+4. library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_4/extraction/04_e0653_problem.txt
+   cut from wiki/problems/distance_problems/E0653/_index.md
+   at the commit of 2026-11-29T05:53:48Z
+
+5. library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_4/extraction/05_e0416_claim.txt
+   cut from wiki/problems/arithmetic_functions/E0416/claims/2026_09_14_kruer_kohlmeyer.md
+   at the commit of 2026-11-29T05:53:48Z
+
+6. library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_4/extraction/06_e0416_problem.txt
+   cut from wiki/problems/arithmetic_functions/E0416/_index.md
+   at the commit of 2026-11-29T05:53:48Z
+
+7. library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_4/extraction/07_e1062_claim.txt
+   cut from wiki/problems/integer_sequences/E1062/claims/2026_09_21_jenw1n.md
+   at the commit of 2026-11-29T05:53:48Z
+
+8. library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_4/extraction/08_e1062_problem.txt
+   cut from wiki/problems/integer_sequences/E1062/_index.md
+   at the commit of 2026-11-29T05:53:48Z

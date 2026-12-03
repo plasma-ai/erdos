@@ -8,7 +8,7 @@ desc: |
 problems: [408, 417]
 review_status: unreviewed
 created: 2026-10-14T20:25:44Z
-updated: 2026-10-14T20:25:44Z
+updated: 2026-11-25T07:26:11Z
 ---
 
 # Moments of an additive function over primes through the factors of p - 1
@@ -62,7 +62,8 @@ variance bound.
   [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|the zero-free half-plane]]
   and the
   [[../library/arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|weighted-dilation-graph]]
-  estimates.
+  estimates; that half-plane's Dirichlet part is contained in
+  [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the Lean proof that no Dirichlet $L$-function vanishes in $\operatorname{Re}s>1/2$]].
 - **Weights on one or two factors.** The rectangle estimate allows weights
   that depend on all but one prime factor. Summing over an auxiliary prime
   factor (Section 3 of the preprint) extends this to arbitrary bounded weights

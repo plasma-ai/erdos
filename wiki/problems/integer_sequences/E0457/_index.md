@@ -280,8 +280,8 @@ that GPT-5.2 Pro, prompted by Barreto, solved the problem by exhibiting
 infinitely many $n$ such that $\prod_{1\le i\le\log n}(n+i)$ is divisible
 by all primes below $2.1\log n$, that Aristotle had formalized the solution,
 and that the same prover then filled the collection's `sorry`. It imports Mathlib,
-defines `A_func n k := ∏ i ∈ Finset.Icc 1 k, (n + i)` and
-`F n := A_func n ⌊Real.log n⌋₊`, proves a lemma bounding the number of
+defines `A_func n k` as $\prod_{i=1}^{k}(n+i)$ and `F n` as `A_func n` at
+$k=\lfloor\log n\rfloor$, proves a lemma bounding the number of
 primes in $(2m,3m]$ by $3m\log2/\log(2m)$ through $\binom{3m}m\le2^{3m}$,
 proves
 `theorem thm_main : Set.Infinite { n : ℕ | ∀ p : ℕ, p.Prime → p ≤ 2.1 * Real.log n → p ∣ F n }`

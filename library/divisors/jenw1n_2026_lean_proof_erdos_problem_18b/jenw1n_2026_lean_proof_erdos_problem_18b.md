@@ -5,7 +5,7 @@ desc: |
   Records the Conjectures.io record's URLs, dates, verdicts, formal
   statement, verification report, review decision and proof-file provenance.
 created: 2026-09-28T03:05:00Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 ***
@@ -57,22 +57,21 @@ returned 404 on 2026-09-27), so the pinned statement was compared through
 to the bundle's `source-metadata.json` `type_pretty`, and through
 Conjectures.io's own "Source type hash matches" check.
 
-**Formal statement.** The problem page prints the proof target
+**Formal statement.** The problem page prints the proof target, a file that
+imports `FormalConjectures.ErdosProblems.«18»` and `TaskSupport` and, in the
+namespace `Bounty`, states
 
 ```lean
-import FormalConjectures.ErdosProblems.«18»
-import TaskSupport
-namespace Bounty
-theorem target : fcTypeOfName% "Erdos18.erdos_18b" := by
-  sorry
-end Bounty
+theorem target : fcTypeOfName% "Erdos18.erdos_18b"
 ```
 
-and the original conjecture's Lean type
+with its proof left as `sorry`; the page gives the file in full. It prints the
+original conjecture's Lean type
 `True ↔ ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(Erdos18.practicalH n.factorial) < ↑n ^ ε`,
 sourced to `FormalConjectures/ErdosProblems/18.lean`. On `main` (fetched
-2026-09-27) that file defines
-`practicalH n = Finset.sup (Finset.Icc 1 n) fun m => sInf {k | ∃ D : Finset ℕ, D ⊆ n.divisors ∧ D.card = k ∧ m ∈ subsetSums D}`,
+2026-09-27) that file, under the Apache License 2.0, defines
+`practicalH n` as
+`Finset.sup (Finset.Icc 1 n) fun m => sInf {k | ∃ D : Finset ℕ, D ⊆ n.divisors ∧ D.card = k ∧ m ∈ subsetSums D}`,
 proves `factorial_isPractical` without `sorry`, and states `erdos_18a`,
 `erdos_18b` and `erdos_18c` as `research open` with `answer(sorry)` markers;
 Conjectures.io's type is `erdos_18b` with the marker filled as `True`. The
@@ -118,13 +117,14 @@ declarations; and, of the formal-conjectures names, `Erdos18.practicalH` (19
 occurrences), `Erdos18.factorial_isPractical` (1) and the target name inside
 `fcTypeOfName%` (7). The file opens with `open Finset Filter` and has no
 namespace. Structure: line 4,
-`theorem exact_target_type : (fcTypeOfName% "Erdos18.erdos_18b") = (True ↔ ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in Filter.atTop, (Erdos18.practicalH n.factorial : ℝ) < (n : ℝ) ^ ε) := by rfl`,
-pinning the target type; line 2472, `def WeightedDyadicMixing : Prop`; line
+`theorem exact_target_type : (fcTypeOfName% "Erdos18.erdos_18b") = (True ↔ ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in Filter.atTop, (Erdos18.practicalH n.factorial : ℝ) < (n : ℝ) ^ ε)`,
+proved by reflexivity, pinning the target type; line 2472, `def WeightedDyadicMixing : Prop`; line
 2580,
 `theorem erdos18b_of_weighted_dyadic_mixing (hmix : WeightedDyadicMixing)`; line
 14011, `theorem weighted_dyadic_mixing : WeightedDyadicMixing`; line 14040,
-`theorem target : fcTypeOfName% "Erdos18.erdos_18b" := by exact erdos18b_of_weighted_dyadic_mixing weighted_dyadic_mixing`.
-The [result page](target.md) describes the reduction.
+`theorem target : fcTypeOfName% "Erdos18.erdos_18b"`, whose one-line proof
+applies `erdos18b_of_weighted_dyadic_mixing` to `weighted_dyadic_mixing`. The
+[result page](target.md) describes the reduction.
 
 **Naming.** The verification report speaks of `Solution.lean` and
 `Bounty.target`, while the download is `Main.lean` with a top-level

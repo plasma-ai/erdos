@@ -8,7 +8,7 @@ desc: |
   report and the manuscript's own disclaimers.
 license: unstated
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-26T21:13:16Z
 ---
 
 # Conditional irrationality of the prime series (Land, 2026)
@@ -86,9 +86,9 @@ theorem Erdos251.erdos251_conditional
     Irrational Erdos251.realSeries
 ```
 
-with `p n = Nat.nth Nat.Prime n` (zero-based, `p 0 = 2`) and
-`realSeries = ∑' n : ℕ, (p n : ℝ) / (2 : ℝ) ^ (n + 1)` in
-`Erdos251/Basic.lean`, so the formal target is erdosproblems.com's series
+with `p n` the $n$-th prime counted from zero through Mathlib's `Nat.nth`, so
+that $p_0=2$, and `realSeries` the real sum $\sum_{n\ge0}p_n/2^{n+1}$, both
+defined in `Erdos251/Basic.lean`, so the formal target is erdosproblems.com's series
 $2/2+3/4+5/8+\cdots$ exactly. `Erdos251/Conjectures.lean` defines the
 hypothesis as a `Prop` quantifying $\varepsilon$, $C$ and a threshold $x_0$
 before $x$ and the admissible finite set $A$; `Erdos251/EndpointCheck.lean`

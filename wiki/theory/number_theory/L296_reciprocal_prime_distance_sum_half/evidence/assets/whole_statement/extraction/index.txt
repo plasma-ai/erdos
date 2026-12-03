@@ -1,0 +1,56 @@
+Index of the frozen extraction for the whole-claim review of L296
+
+The preparer cut these files on 2026-11-25 (UTC) from the commit of the
+corpus repository committed at 2026-11-25T13:23:02Z, reading each page with
+git show <that commit>:<path>.
+
+Each file holds the text of one page at that commit, or, for 03_premises.txt
+and 04_premise_standing.txt, of two pages, unchanged except where text was
+removed. Each removal is replaced by one line that begins "[Extraction cut:"
+and says what was removed and why; the marker stands on its own line. Every
+removal is of whole lines. In 03_premises.txt and 04_premise_standing.txt
+each page begins with one heading line of the form
+"==== Page <k> of 2: <repository-relative path> ====", and one blank line
+separates the two pages; these heading and separator lines are the only
+lines added. Nothing else was added. The cut is that of docs/verification.md
+"Independence and the assignment", item 3, for a claim card: the card's
+statement fields and Statement section, the proof, the card's evidence (it
+has none), the statements of the premise pages the proof cites, in the
+proof's order, and the premises' standing; and the problem page's statement,
+which the claim's statement refers to. The card's status, tier and standing
+text are outside it.
+
+Files, each with the repository-relative path and the commit it was cut from:
+
+1. wiki/theory/number_theory/L296_reciprocal_prime_distance_sum_half/evidence/assets/whole_statement/extraction/01_card.txt
+   cut from wiki/theory/number_theory/L296_reciprocal_prime_distance_sum_half/_index.md
+   at the commit of 2026-11-25T13:23:02Z
+   keeps the frontmatter fields title, desc, id, statement and depends_on,
+   the title heading and the Statement section
+
+2. wiki/theory/number_theory/L296_reciprocal_prime_distance_sum_half/evidence/assets/whole_statement/extraction/02_proof.txt
+   cut from wiki/theory/number_theory/L296_reciprocal_prime_distance_sum_half/_proof.md
+   at the commit of 2026-11-25T13:23:02Z
+   keeps the frontmatter fields title and desc and the whole body
+
+3. wiki/theory/number_theory/L296_reciprocal_prime_distance_sum_half/evidence/assets/whole_statement/extraction/03_premises.txt
+   cut from, in the order in which the proof cites them,
+   library/primes/schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/corollary_1.md
+   and
+   library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md
+   at the commit of 2026-11-25T13:23:02Z
+   keeps, for each page, the frontmatter fields title and desc, the Source
+   paragraph, the Statement section, and the Proof pointer and Dependencies
+   sections where the page has them
+
+4. wiki/theory/number_theory/L296_reciprocal_prime_distance_sum_half/evidence/assets/whole_statement/extraction/04_premise_standing.txt
+   cut from the same two pages, in the same order,
+   at the commit of 2026-11-25T13:23:02Z
+   keeps, verbatim, the Read status paragraph of the first page and the
+   Standing section of the second, a Lean result page
+
+5. wiki/theory/number_theory/L296_reciprocal_prime_distance_sum_half/evidence/assets/whole_statement/extraction/05_problem.txt
+   cut from wiki/problems/primes/E0950/_index.md
+   at the commit of 2026-11-25T13:23:02Z
+   keeps the title heading and the Statement paragraph; the page has no
+   modified statement, notes or formulation

@@ -36,7 +36,7 @@ links:
   kind: discussion
   date: 2026-09-27
 created: 2026-10-07T19:40:10Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-11-29T07:51:22Z
 ---
 
 ***
@@ -111,14 +111,21 @@ file](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e6
 at its revision of 18 September 2026; the formal-conjectures commit the
 Conjectures.io record names does not resolve in the public repository, and the
 record page displays the same statement), whose Lean form matches the wording
-clause by clause except that its $r$ ranges over the extended naturals, so
-$r=\infty$ is admitted, where a girth of at least $\infty$ means acyclic and the
-formal statement is trivially false, so the negation the target states is
-trivial and proves nothing about the problem. The proof does not use that
-defect: it instantiates $r=5$ and $k=7$, both inside the wording's range, and
-its counterexamples are finite graphs lifted to every universe, so the
-refutation holds under both a finite-graph and an all-graphs reading of "every
-graph".
+clause by clause. Its $r$, $k$ and $f$ are natural numbers: $k$ and $f$ carry
+natural-number annotations, and $r$ occurs only in $r\ge4$ and in a comparison
+with Mathlib's `SimpleGraph.girth`, which is natural-number valued (Mathlib's
+`Mathlib/Combinatorics/SimpleGraph/Girth.lean`, the definition `girth`, at the
+revision `lean/lake-manifest.json` pins); the extended-natural girth is
+Mathlib's separate `egirth`, which the statement does not use. `girth` is the
+length of a shortest cycle, with the value $0$ for an acyclic graph, where the
+wording's convention gives a forest infinite girth. The two differ only on
+acyclic subgraphs, whose chromatic number is at most $2$: for $k\ge3$ the
+difference is immaterial, and at $k=2$ both forms hold, since a graph of
+chromatic number at least $r$ contains a cycle of length at least $r$. So the
+negation the target states is the negation of the Statement, a non-trivial
+disproof. The proof instantiates $r=5$ and $k=7$, and its counterexamples are
+finite graphs lifted to every universe, so the refutation holds under both a
+finite-graph and an all-graphs reading of "every graph".
 
 **Acceptance.** Formalized. This corpus's verification rebuilt the record's
 solution file on the repository's pinned toolchain, `leanprover/lean4:v4.34.1`
@@ -129,13 +136,38 @@ declaration the target `Bounty.target` depends on, Lean core, Mathlib and
 formal-conjectures included, and accepted them all. The target's axioms are
 exactly `propext`, `Classical.choice` and `Quot.sound`, and its type, and every
 definition its statement reaches, are identical to the formal-conjectures
-statement of Conjectures.io's task. That target alone is trivial. The refutation
-is the lemma `Bounty.counterexample_family`, from which the file derives the
-target and which the kernel replayed with it: for every $M$ it gives a graph of
-chromatic number at least $M$ all of whose subgraphs of girth at least $5$ are
-$6$-colorable. A separate instance check confirmed that its witness graphs are
-finite, so the lemma refutes the Statement at $r=5$ and $k=7$. Acceptance rests
-on the replay of that lemma and this check.
+statement of Conjectures.io's task, which **Formal statement.** above reads as
+the negation of the Statement. The file derives the target from the lemma
+`Bounty.counterexample_family`, which the kernel replayed with it: for every $M$
+it gives a graph of chromatic number at least $M$ all of whose subgraphs of
+girth at least $5$ are $6$-colorable. A separate instance check confirmed that
+its witness graphs are finite. The
+[[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_5/_index|graded fresh-context review of the statement]]
+of 2026-11-29, by a reviewer and a distinct grader, both Claude Opus 5.5 agents
+working from fresh contexts, found the target faithful: it is exactly the
+negation of the Statement, as **Formal statement.** above reads it, with no
+convention doing the work (the record's claim F2: verdict refutation-failed,
+graded pass). The review also read the lemma's statement (the record's claim
+F3). It found that the lemma's type states the family for subgraphs of girth at
+least $5$, on a graph of any type, and that this answers the Statement no at
+$r=5$ and $k=7$. It found that the four-cycle-free form of **Claim.** above, and
+its word "finite", are stated by no Lean statement it read; its verdict on that
+claim is refuted-as-stated, against that sentence only. A
+[[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_7/_index|second cycle]]
+of the same day, by another fresh reviewer and another distinct grader, read the
+file's inner theorem `arc_counterexample_family` and its definition of
+four-cycle-free. It found that the theorem's type states the four-cycle-free
+form of **Claim.** exactly, for a graph on some type, and does not state that
+the graph is finite; the de Bruijn–Erdős theorem, which neither states, gives
+the finite form (that record's claim F1: verdict refuted-as-stated at the word
+"finite", graded pass, with no correction to this page). So the four-cycle-free
+form is what the Lean record states, and the word "finite" rests on that
+theorem. This page's title, description, Claim and Formal statement are as the
+review read them. Acceptance rests on the replay and the review of the target.
+The replay receipt's Statement check says that the formal $r$ ranges over the
+extended naturals and that the target alone is trivial; its wording on this
+point is superseded by **Formal statement.** above, which the graded review
+confirms.
 
 Conjectures.io's certification is reported, not counted. Conjectures.io records
 the proof as verified on 15 September 2026. Its Lean kernel accepted the file

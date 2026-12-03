@@ -4,14 +4,15 @@ title: Problem 151
 desc: |
   Asks whether every graph on $n$ vertices has a clique transversal of at most
   $n-H(n)$ vertices (Erdős–Gallai), where $H(n)$ is the independence bound for
-  triangle-free graphs. It is open; the best bounds are $n-\sqrt{2n}+\sqrt2$
-  explicitly and $n-c\sqrt{n\log n}$ asymptotically.
+  triangle-free graphs. It is open; the best proved bound is
+  $n-\sqrt{2n}+\sqrt2$, and the bound $n-c\sqrt{n\log n}$ claimed for Problem
+  610 has the conjecture's order.
 tags:
 - Graph theory
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-11-29T21:56:47Z
 ---
 
 # Problem 151
@@ -62,10 +63,12 @@ This is a bounded negative finding, not a certificate of openness.
 The best explicit upper bound valid for every $n$ is Theorem 3 of Erdős, Gallai
 and Tuza (Discrete Math. 108 (1992), refereed): $\tau(G)\le n-\sqrt{2n}+\sqrt2$
 for every graph on $n$ vertices, from a linear-time algorithm. Their Theorem 1
-gives $n-\sqrt{2n}+\frac32$ by averaging two lemmas. The best asymptotic bound
-is $\tau(G)\le n-c\sqrt{n\log n}$ for some $c>0$ and all large $n$. It is
-Corollary 2 of Joret, Micek, Reed and Smid (2021), with the one-line transfer
-recorded on Problem 610. The conjectured value is $n-H(n)$, with $H(n)$ of order
+gives $n-\sqrt{2n}+\frac32$ by averaging two lemmas. The bound
+$\tau(G)\le n-c\sqrt{n\log n}$ for some $c>0$ and all large $n$ would follow
+from Corollary 2 of Joret, Micek, Reed and Smid (2021), with the one-line
+transfer recorded on Problem 610. It is a pending claim there, because the
+published proof behind the corollary has a gap, which that page records. The
+conjectured value is $n-H(n)$, with $H(n)$ of order
 $\sqrt{n\log n}$. The 1992 paper records
 $c_1\sqrt{n\log n}\le H(n)\le c_2\sqrt n\log n$ from Ajtai, Komlós and Szemerédi
 (1980, refereed) and Erdős (1961). The bound on $H(n)$ is an elementary
@@ -247,10 +250,9 @@ match these passages.
   bound to $9\sqrt{n\log n}$, so $H(n)=\Theta(\sqrt{n\log n})$ with the
   constants open (the constant question is Problem 165's side of the
   matter). The conjecture therefore predicts
-  $\tau(G)\le n-c_1\sqrt{n\log n}$, which the resolution of Problem 610
-  proves for some constant and all large $n$, the best asymptotic bound,
-  while the conjecture's exact statement needs the true $H(n)$, which
-  neither side supplies.
+  $\tau(G)\le n-c_1\sqrt{n\log n}$, which the pending claim on Problem 610
+  would give for some constant and all large $n$, while the conjecture's
+  exact statement needs the true $H(n)$, which neither side supplies.
 
 **The $K_4$-free case.** Erdős's "We could not make any progress even if we
 assumed that our $G(n)$ has no $K(4)$" and [EGT92]'s "An interesting
@@ -358,8 +360,9 @@ manuscript nor a posting on the erdosproblems.com tab, so it has no claim page.
   $H(n)\ge\lfloor\frac1{15}\sqrt{n\ln n}\rfloor$ for large $n$,
   $H(n)=\Theta(\sqrt{n\log n})$.
 - [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/corollary_2|Joret--Micek--Reed--Smid 2021, Corollary 2]]
-  (refereed) with the transfer on
-  [[problems/extremal_graph_theory/E0610/_index|Problem 610]]:
+  (refereed; a pending claim, since its published proof has a gap) with the
+  transfer on
+  [[problems/extremal_graph_theory/E0610/_index|Problem 610]]: it would give
   $\tau(G)\le n-c\sqrt{n\log n}$ for some $c>0$ and large $n$, the right order
   for this conjecture but not its constant.
 - [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/problem_3|Problem 3]]

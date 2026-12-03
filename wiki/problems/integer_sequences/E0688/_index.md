@@ -90,7 +90,7 @@ thread and its empty proof-claim tab. Cite as: T. F. Bloom, Erdős Problem
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/688.lean`](https://github.com/google-deepmind/formal-conjectures/blob/fe0601160638ba1feedc32858970070c326b7534/FormalConjectures/ErdosProblems/688.lean)
-of formal-conjectures, at the linked commit, defines
+of formal-conjectures (Apache License 2.0), at the linked commit, defines
 `Erdos688Prop (n : ℕ) (ε : ℝ) : Prop := ∃ (a : ℕ → ℕ), ∀ (m : ℕ), 1 ≤ m → m ≤ n → ∃ (p : ℕ), p.Prime ∧ (n : ℝ)^ε < p ∧ p ≤ n ∧ a p ≡ m [MOD p]`
 and `epsilonFunction (n : ℕ) : ℝ := sSup {ε : ℝ | Erdos688Prop n ε}`, and
 declares `erdos_688.parts.i : epsilonFunction =Θ[atTop] (answer(sorry) : ℕ → ℝ)`

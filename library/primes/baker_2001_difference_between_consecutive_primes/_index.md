@@ -5,7 +5,7 @@ desc: |
   a prime for all large x.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T15:35:15Z
+updated: 2026-10-14T01:26:25Z
 ---
 
 # primes/baker_2001_difference_between_consecutive_primes
@@ -63,6 +63,13 @@ the printed pages. The proof was read for its structure only.
 - [[../wiki/problems/divisors/E0692/_index|#692]]: Cambie's Theorem 3 on
   the many local maxima of the one-divisor density lists Theorem 1 among its
   dependencies.
+- [[../wiki/problems/factorials_binomials/E0683/_index|#683]]: Shorey and
+  Tijdeman's survey concludes from Theorem 1 that the greatest prime factor
+  of x(x+1)...(x+k-1) is the greatest prime among these integers for
+  x < k^{1.9} and k large, and through its section 1.4 that C(n,k) then has a
+  prime factor in [n-k+1, n] whenever n-k+1 < k^{1.9} and k is large; the
+  problem's inequality holds at those pairs for every c, and the problem
+  stays open.
 
 **Results.**
 [[primes/baker_2001_difference_between_consecutive_primes/theorem_1|Theorem 1]]

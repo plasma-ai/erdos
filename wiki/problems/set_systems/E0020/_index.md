@@ -10,14 +10,14 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T22:19:33Z
+updated: 2026-12-03T06:58:14Z
 ---
 
 # Problem 20
 
 [[problems/set_systems/_index|..]]
 
-[[problems/set_systems/E0020/claims/_index|claims/]]: Pending sunflower claims, one full and one partial, with source versions and unestablished acceptance stated explicitly.
+[[problems/set_systems/E0020/claims/_index|claims/]]: The 3 claim pages of Problem 20, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -35,7 +35,18 @@ for some constant $c_k>0$?
 [[problems/set_systems/E0020/claims/2022_12_27_fukuyama|version-3 preprint]]
 claims the full exponential bound. Its abstract and version record were
 read on 2026-10-15 UTC; no independent proof acceptance is established here.
-The claim is not used as an established input to the research below.
+The OpenAI mathematics release's manuscript *An exponential bound for
+sunflowers* (24 November 2026) also claims it, with an explicit base for each
+number of petals and a Lean proof that some base exists, which the corpus has
+not built
+([[problems/set_systems/E0020/claims/2026_11_25_openai|its claim page]]).
+Through Erdős's 1964 reduction that bound gives the upper bound conjectured in
+[[problems/integer_sequences/E0535/_index|Problem 535]], and the Lean
+development accepted there vendors a ported copy of that Lean proof, in which
+two proofs differ from upstream. Comparator's check of that development covers
+the copy; the release itself has not been built or reviewed here, and the
+standing of both claims here is unchanged.
+Neither claim is used as an established input to the research below.
 
 **Source.** [erdosproblems.com/20](https://www.erdosproblems.com/20), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #20,
@@ -81,8 +92,8 @@ families, recorded as Plasma AI's pending partial claim on
 [[problems/set_systems/E0020/claims/2026_10_19_plasma_ai|its claim page]], and
 for bounded-additive-growth subclasses. The missing step is a structural
 restriction with controlled total loss for arbitrary families.
-Its source test concerns particular intermediate assertions in the pending
-preprint, and supplies no resolution of the full sunflower question.
+Its source test concerns particular intermediate assertions in Fukuyama's
+pending preprint, and supplies no resolution of the full sunflower question.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

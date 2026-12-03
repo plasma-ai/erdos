@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-11-29T21:56:47Z
 ---
 
 # Problem 611
@@ -335,8 +335,9 @@ located proof. (5) There is no Lean statement of the problem.
   (1992, stated without proof): $\tau=1$ once every clique has at least
   $n+3-\lceil2\sqrt n\rceil$ vertices, best possible for every $n\ge2$;
   sharpness witnessed above for $4\le n\le7$.
-- Problem 610 (proved): $\tau(G)\le n-c\sqrt{n\log n}$ for all graphs, the
-  general bound without any clique-size hypothesis.
+- Problem 610 (claimed; the published proof behind the bound has a gap,
+  recorded there): $\tau(G)\le n-c\sqrt{n\log n}$ for all graphs, the general
+  bound without any clique-size hypothesis.
 - [[../library/extremal_graph_theory/tuza_1990_covering_all_cliques_graph/_index|Tuza 1990, Theorem 7]]
   (refereed): $\tau\le n/k$ for strongly chordal graphs whose every
   edge lies in a $k$-clique, hence $\tau\le1/c$ when $r(G)\ge cn$; the first

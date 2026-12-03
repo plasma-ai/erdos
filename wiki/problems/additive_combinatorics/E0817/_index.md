@@ -12,7 +12,7 @@ status: claimed
 claim: disproved
 parts: [three_power]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 817
@@ -156,8 +156,12 @@ summarized under The 2026 claim below. Cite as: T. F. Bloom, Erdős Problem
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/817.lean`](https://github.com/google-deepmind/formal-conjectures/blob/f5f23b44304be14f7caf502e4fecb7beecdcfa73/FormalConjectures/ErdosProblems/817.lean)
-of formal-conjectures, defines
-`g (k n : ℕ) : ℕ := sInf { N | ∃ A ⊆ Finset.Icc 1 N, A.card = n ∧ ∀ s, s ⊆ { ∑ a ∈ B, a | B ∈ A.powerset } → s.IsAPOfLengthFree k}`
+of formal-conjectures (Apache License 2.0), defines, at lines 35--37,
+```lean
+noncomputable
+def g (k : ℕ) (n : ℕ) : ℕ := sInf { N | ∃ A ⊆ Finset.Icc 1 N, A.card = n ∧
+    ∀ s, s ⊆ { ∑ a ∈ B, a | B ∈ A.powerset } → s.IsAPOfLengthFree k}
+```
 and declares
 `erdos_817 : answer(sorry) ↔ (fun n => (3 ^ n : ℝ)) =O[atTop] fun n => (g 3 n : ℝ)`
 under `category research open`, with the note "only formalising the 'In

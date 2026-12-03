@@ -1,10 +1,10 @@
 ---
 name: problems/polynomials/E0114/claims
-desc: The 7 claim pages of Problem 114, one per claimant's result; the problem's standing derives from them.
+desc: The 8 claim pages of Problem 114, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-11-26T22:33:12Z
 ---
 
 # problems/polynomials/E0114/claims
@@ -20,9 +20,9 @@ $z^2+1$, the Bernoulli lemniscate, is the longest, which settles degree 2 of
 the conjecture. It was refereed and published in the Michigan Mathematical
 Journal.
 
-[[problems/polynomials/E0114/claims/2025_12_13_tao|2025_12_13_tao]]: In an arXiv preprint, Tao proves that for every sufficiently large $n$ the
-lemniscate of a monic polynomial of degree $n$ is at most as long as that of
-$z^n-1$, with equality only up to rotation and translation. The claim is
+[[problems/polynomials/E0114/claims/2025_12_13_tao|2025_12_13_tao]]: In an arXiv preprint, Tao gives a proof that for every sufficiently large $n$
+the lemniscate of a monic polynomial of degree $n$ is at most as long as that
+of $z^n-1$, with equality only up to rotation and translation. The claim is
 pending.
 
 [[problems/polynomials/E0114/claims/2026_03_23_mendoza|2026_03_23_mendoza]]: Mendoza's interval branch-and-bound search claimed the conjecture for degrees
@@ -30,14 +30,19 @@ pending.
 author conceded in October 2026 that it is a census, not a proof, for any
 degree.
 
-[[problems/polynomials/E0114/claims/2026_05_20_dahlke|2026_05_20_dahlke]]: Dahlke's 2026 Zenodo manuscript proves that among monic cubics the lemniscate
-of $z^3-1$ is the longest, using the Eremenko–Hayman extremal reduction as Tao
-states it. It is a partial claim, pending.
+[[problems/polynomials/E0114/claims/2026_05_20_dahlke|2026_05_20_dahlke]]: Dahlke's 2026 Zenodo manuscript gives a proof that among monic cubics the
+lemniscate of $z^3-1$ is the longest, using the Eremenko–Hayman extremal
+reduction as Tao states it. It is a partial claim, pending.
 
 [[problems/polynomials/E0114/claims/2026_08_22_chatelet|2026_08_22_chatelet]]: Chatelet's 2026 write-up and Lean development assert that among monic cubics
 the lemniscate of $z^3-1$ is the longest, under a domain reduction cited from
 Eremenko–Hayman and Tao. It is a partial claim, pending review.
 
 [[problems/polynomials/E0114/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI proves that z^3-1 maximizes the lemniscate length among monic complex cubics and is the only maximizer up to rotation and translation, at tier 1 on an independently graded whole-claim examination. Catalog acceptance is pending.
+
+[[problems/polynomials/E0114/claims/2026_11_09_zhang|2026_11_09_zhang]]: Teng Zhang's arXiv preprint claims that $z^n-1$ has the longest lemniscate
+among monic polynomials of degree $n$, in every degree, with equality only up
+to rotation and translation. Degrees 4 to 255 use computer-assisted
+estimates, and degree 3 rests on Dahlke's manuscript. The claim is pending.
 
 ***

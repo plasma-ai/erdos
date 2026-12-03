@@ -1,0 +1,12 @@
+The file w224.txt holds the 224 data rows of
+data/witnesses/tiling_224_6_5_9_on_60_112_108.exact.txt in Vico Bonfioli's
+repository ElVec1o/erdos_634_proof, at commit
+119bec0dd0158ddeb239686d5464eb7104e3b42d (18 October 2026).
+Source: https://github.com/ElVec1o/erdos_634_proof/blob/119bec0dd0158ddeb239686d5464eb7104e3b42d/data/witnesses/tiling_224_6_5_9_on_60_112_108.exact.txt
+License: Creative Commons Attribution 4.0 International,
+https://creativecommons.org/licenses/by/4.0/
+The repository's CITATION.cff and .zenodo.json at that commit name that
+license. Its LICENSE file covers paper/, code/ and lean/ and does not name
+data/. The data rows are unchanged; only the header comment lines are
+rewritten. The checks that read the file are Plasma AI work. No endorsement
+by the source author is implied.

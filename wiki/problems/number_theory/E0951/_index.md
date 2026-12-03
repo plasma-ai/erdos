@@ -112,8 +112,8 @@ Bloom, Erdős Problem #951, https://www.erdosproblems.com/951, accessed
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/951.lean`](https://github.com/google-deepmind/formal-conjectures/blob/f5f23b44304be14f7caf502e4fecb7beecdcfa73/FormalConjectures/ErdosProblems/951.lean)
-of formal-conjectures, at the commit the link pins (2026-09-18), defines
-`Erdos951Prop a` as
+of formal-conjectures (Apache License 2.0), at the commit the link pins
+(2026-09-18), defines `Erdos951Prop a` as
 `∀ (k ℓ : ℕ →₀ ℕ), k ≠ ℓ → |beurlingInteger a k - beurlingInteger a ℓ| ≥ 1`
 and declares
 `erdos_951 : answer(sorry) ↔ ∀ a : ℕ → ℝ, 1 < a 0 → StrictMono a → Erdos951Prop a → ∀ᶠ (x : ℝ) in Filter.atTop, {i : ℕ | a i ≤ x}.ncard ≤ π ⌊x⌋₊`

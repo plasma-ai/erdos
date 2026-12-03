@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-16T22:24:06Z
-updated: 2026-10-19T20:10:20Z
+updated: 2026-11-26T17:16:15Z
 ---
 
 # compiler_trust
@@ -115,9 +115,10 @@ axioms:
 `audited N constants in M modules, K claims, C compiler axioms: AUDIT PASS|FAIL`.
 `AUDIT PASS` with a nonzero compiler-axiom count is a pass with a recorded
 assumption. The admission covers compiler axioms only: the audit refuses
-`sorryAx`, custom axioms, unsafe, opaque and partial constants,
-`implemented_by`, `extern`, metaprogramming, a corpus module importing the audit
-library, and claim-shape defects.
+`sorryAx`, custom axioms, unsafe, opaque and partial constants, constants of the
+quotient kind, `implemented_by`, `extern`, metaprogramming, a corpus module
+importing a module from outside the corpus, the toolchain and the dependency
+packages (the audit library among them), and claim-shape defects.
 
 The refusal suite under `lean/scripts/selftest/` carries the admit fixture
 `native_decide_admitted.lean` (`-- MODE: admit`), which must pass with its
@@ -271,7 +272,7 @@ problem's `status` and `claim` follow. A claim card's own change to proved or
 refuted closes no problem. The disclosure sentence goes in the problem page's
 Formalization paragraph.
 
-Here the Lean gate refuses a `native_decide`, `decide +native` or `native :=`
-option inside an `example` before the build: an example leaves no declaration,
-so the audit would never see or re-evaluate the axiom it mints (`lean/README.md`
-"Building").
+Here the Lean gate's source pass refuses every `example` before the build, one
+that uses `native_decide` or `decide +native` among them: an example leaves no
+declaration, so the audit would never see or re-evaluate the axiom it mints
+(`lean/README.md` "Source Pass").

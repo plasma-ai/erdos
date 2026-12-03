@@ -6,7 +6,7 @@ desc: |
   nonprincipal real Dirichlet L-function of conductor q>=3 has (1-beta) log q
   at least c, by an interpolation-determinant comparison; claims checked only.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T03:52:56Z
+updated: 2026-11-25T07:50:26Z
 ---
 
 ***
@@ -34,6 +34,12 @@ $L(1,\chi)\gg_\varepsilon q^{-\varepsilon}$, which leaves open a sequence of
 real zeros with $(1-\beta)\log q\to0$. The theorem excludes real zeros in
 $(1-c/\log q,1)$ and says nothing about real zeros elsewhere in $(0,1)$, nor
 about complex zeros.
+
+Every real zero $\beta\in(0,1)$ of the $L$-functions in Theorem 1 is $1/2$
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+$(1-\beta)\log q=(\log q)/2\ge(\log3)/2$: Theorem 1 holds with
+$c=(\log3)/2$, independently of the manuscript's own proof.
 
 **Source.** OpenAI, *Uniform exclusion of Landau--Siegel zeros*, OpenAI Math
 Release preprint of 1 October 2026, release folder
@@ -120,16 +126,23 @@ The manuscript names no Erdős problem. The rows below state the relation to
 pages whose linked sources rest on a Siegel-zero hypothesis or input; the
 [[primes/openai_2026_uniform_exclusion_landau_siegel_zeros/_index|card]]
 carries the rows for those sources and for the pages where the result does
-not apply. Every relation is to an unverified claim, and no page's status
-rests on it.
+not apply. Theorem 1 holds, with $c=(\log3)/2$, by the Lean proof (see the
+Statement); the manuscript's own proof is unverified here, and no page's
+status rests on it.
 
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: the theorem
-  claims to refute the hypothesis "infinitely many Siegel zeros" under which
-  Granville's card, whose Bears-on row targets the page, derives from its
-  Corollary 3 that $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence; it proves
-  nothing about
-  $A(k)$ or $B(k)$. Unverified here; the page's status is unchanged.
-- [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same hypothesis
-  underlies the conditional interval constructions on Granville's card,
-  which bears on the page; nothing about $\pi(x+y)\le\pi(x)+\pi(y)$ follows. Unverified here;
-  the page's status rests on its own evidence.
+- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: the
+  hypothesis "infinitely many Siegel zeros", under which Granville's card,
+  whose Bears-on row targets the page, derives from its Corollary 3 that
+  $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, is false outright
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]), as Theorem 1 itself shows; the theorem proves
+  nothing about $A(k)$ or $B(k)$, and the page's status is unchanged.
+- [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same hypothesis,
+  false outright
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]), underlies the conditional interval
+  constructions on Granville's card, which bears on the page, so those
+  constructions are vacuous; nothing about $\pi(x+y)\le\pi(x)+\pi(y)$
+  follows. The page's status rests on its own evidence.

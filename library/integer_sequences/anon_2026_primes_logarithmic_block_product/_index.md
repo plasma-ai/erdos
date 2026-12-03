@@ -7,7 +7,7 @@ desc: |
   form of the construction erdosproblems.com accepted for Problem 457.
 license: unstated
 created: 2026-09-21T06:26:33Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # integer_sequences/anon_2026_primes_logarithmic_block_product
@@ -134,7 +134,7 @@ document, not read for this card.
   `theorem thm_main : Set.Infinite { n : ℕ | ∀ p : ℕ, p.Prime → p ≤ 2.1 * Real.log n → p ∣ F n }`
   (line 416) and
   `theorem erdos_457 : ∃ ε > (0 : ℝ), { n : ℕ | ∀ (p : ℕ), p ≤ (2 + ε) * Real.log n → p.Prime → p ∣ ∏ i ∈ Finset.Icc 1 ⌊Real.log n⌋₊, (n + i) }.Infinite`
-  (line 716) with `ε = 0.1` from `thm_main`; the file has no `sorry` and no
+  (line 716) with $\varepsilon=0.1$ from `thm_main`; the file has no `sorry` and no
   `axiom` declaration, and its closing `#print axioms` comments record
   `propext`, `Classical.choice`, `Quot.sound` for both theorems. The
   `src/v4.29.1` copy (32,507 bytes) is retained in that repository.

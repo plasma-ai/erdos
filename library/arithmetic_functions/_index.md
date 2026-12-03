@@ -3,7 +3,7 @@ name: arithmetic_functions
 title: "Arithmetic Functions"
 desc: "Sources filed under Arithmetic Functions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-20T18:35:14Z
+updated: 2026-12-03T00:08:46Z
 ---
 
 # Arithmetic Functions
@@ -335,6 +335,12 @@ log n)^2/log log log n, nearly squaring Chowla's bound.
 factor of n^2+1, gives a related radical inequality, and counts the large
 prime factors of n^2+1.
 
+[[arithmetic_functions/plasma_ai_2026_density_criterion_growing_interval_widths/_index|plasma_ai_2026_density_criterion_growing_interval_widths/]]: Plasma AI's separate Lean development for the modified question of Problem
+122: a necessary and sufficient density criterion for the clustering
+property, its failure for omega, Omega, phi, sigma and tau, and two results
+on growth; accepted here on its replayed build and a graded statement
+review.
+
 [[arithmetic_functions/plasma_ai_2026_divisor_counts_shifted_factorials/_index|plasma_ai_2026_divisor_counts_shifted_factorials/]]: Plasma AI's Lean formalization of the two density questions in Problem 420:
 shifted-factorial divisor ratios are dense in (1, infinity) for every
 nondecreasing shift tending to infinity and eventually at most log n.
@@ -505,6 +511,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E0334/_index|E0334]]
 - [[number_theory/erdos_1995_my_favourite_problems_number_theory_combinatorics/_index|erdos_1995_my_favourite_problems_number_theory_combinatorics]]
   - [[../wiki/problems/arithmetic_functions/E0050/_index|E0050]]
+- [[number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+  - [[../wiki/problems/arithmetic_functions/E0420/_index|E0420]]
 - [[number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
   - [[../wiki/problems/arithmetic_functions/E0048/_index|E0048]]
   - [[../wiki/problems/arithmetic_functions/E0051/_index|E0051]]
@@ -524,6 +532,9 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E1060/_index|E1060]]
   - [[../wiki/problems/arithmetic_functions/E1061/_index|E1061]]
   - [[../wiki/problems/arithmetic_functions/E1064/_index|E1064]]
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+  - [[../wiki/problems/arithmetic_functions/E0420/_index|E0420]]
+  - [[../wiki/problems/arithmetic_functions/E0694/_index|E0694]]
 - [[primes/axler_2018_new_estimates_some_functions_defined_over_primes/_index|axler_2018_new_estimates_some_functions_defined_over_primes]]
   - [[../wiki/problems/arithmetic_functions/E0690/_index|E0690]]
 - [[primes/erdos_1976_problems_results_consecutive_integers/_index|erdos_1976_problems_results_consecutive_integers]]

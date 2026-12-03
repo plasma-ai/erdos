@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 788
@@ -259,19 +259,28 @@ and adds the Lean link. The repository's README says that each proof was checked
 for correctness with the help of AI.
 
 The accompanying Lean development, at the repository's head commit of
-2 August 2026 (the commit the claim page's links pin), is the Lake project
+2 August 2026 (the commit the claim page's links pin; the repository is under
+the MIT License), is the Lake project
 `788/lean` (toolchain `leanprover/lean4:v4.27.0`, Mathlib at `v4.27.0`,
 `warningAsError = true`), a root module `Erdos788.lean` importing 43
 modules, and `Erdos788/FinalTheorem.lean` proving `theorem erdos788 :
-MainTheorem`. Its `Definitions.lean` defines `I n = Finset.Ioo n (2 * n)`,
-`J n = Finset.Ioo (2 * n) (4 * n)`, `Admissible n B C` as `C ⊆ I n` with
+MainTheorem`. Its `Definitions.lean` defines, at lines 15--16 and 19--20,
+```lean
+def I (n : ℕ) : Finset ℕ :=
+  Finset.Ioo n (2 * n)
+
+def J (n : ℕ) : Finset ℕ :=
+  Finset.Ioo (2 * n) (4 * n)
+```
+and `Admissible n B C` as `C ⊆ I n` with
 `c ≠ c' → c + c' ∉ B` for members of `C`, and `f n` as the greatest
 integer `t` such that every `B ⊆ J n` has an admissible `C` with
 `t ≤ B.card + C.card`, the erdosproblems.com definition (a statement-level check
 made on this page: the open intervals, the distinctness and the quantifier order
 agree).
 `Statement.lean` defines `MainTheorem` as the manuscript's theorem
-(`PaperMainTheorem`: the lower bound `finalLowerBoundConstant = 1/2000`
+(`PaperMainTheorem`: the lower bound `finalLowerBoundConstant`, defined at
+lines 18--19 as `1 / 2000`,
 times $\sqrt{n\log n}$ for every $n\ge3$, the quantitative upper bound for
 all large $n$, and the $\varepsilon$-form of $f(n)=n^{1/2+o(1)}$) together
 with `AnswersOriginalUpperQuestion`, the erdosproblems.com question in its

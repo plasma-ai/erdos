@@ -6,20 +6,21 @@ desc: |
   $\sigma(a)=\sigma(b)$ satisfies $h(x)>x^{2-o(1)}$. An AI-assisted write-up of
   August 2026 claims $h(x)>x^{\gamma}$ for every $\gamma<13/8$, and a draft of
   October 2026 claims the answer yes under a hypothesis on primes $p$ with
-  $p+1$ free of large prime factors.
+  $p+1$ free of large prime factors. A Lean development of October 2026 claims
+  the answer yes unconditionally.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-11-26T22:33:12Z
 ---
 
 # Problem 824
 
 [[problems/arithmetic_functions/_index|..]]
 
-[[problems/arithmetic_functions/E0824/claims/_index|claims/]]: The 1 claim page of Problem 824, one per claimant's result; the problem's standing derives from them.
+[[problems/arithmetic_functions/E0824/claims/_index|claims/]]: The 2 claim pages of Problem 824, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -30,10 +31,13 @@ function.
 Is it true that $h(x)>x^{2-o(1)}$?
 
 **Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 28
-September 2025). Pollack and Pomerance [PoPo16] proved $h(x)>x^{1.4}$ for all
-large $x$, which gives $h(x)/x\to\infty$. Erdős [Er74b, p. 202] had sketched
-only $\limsup h(x)/x=\infty$. He wrote that the proof of $h(x)/x\to\infty$ "can
-be produced with a little more trouble".
+September 2025). Yao Xu's pending Lean proof claims the answer yes
+([[problems/arithmetic_functions/E0824/claims/2026_10_14_xu|Yao Xu 2026]]), so
+the standing derived from the claim pages is claimed. Pollack and Pomerance
+[PoPo16] proved $h(x)>x^{1.4}$ for all large $x$, which gives
+$h(x)/x\to\infty$. Erdős [Er74b, p. 202] had sketched only
+$\limsup h(x)/x=\infty$. He wrote that the proof of $h(x)/x\to\infty$ "can be
+produced with a little more trouble".
 
 A partial result is claimed on erdosproblems.com's [proof-claims
 tab](https://www.erdosproblems.com/forum/thread/824/proof-claims#proof-claim-232).
@@ -47,20 +51,36 @@ so the claim has no claim page. The proof-claims thread had no comments when
 erdosproblems.com froze it on 6 October 2026.
 
 A conditional answer yes is claimed by Shisheng Li and Zhong Zhuang in a draft
-first posted on 7 October 2026 and registered, in its version of 11 October,
-with the Palomar registry, on
+first posted on 7 October 2026 and, in its version of 11 October, registered
+with the Palomar registry and posted as arXiv:2610.15674, on
 [[problems/arithmetic_functions/E0824/claims/2026_10_07_li_zhuang|Li and Zhuang 2026]].
 Its Hypothesis $\mathrm{A}^+$ asks, for every fixed $0<\delta<1/4$, for
 $y^{1-o(1)}$ primes $p\le5y$ with $P^+(p+1)\le y^\delta$, where $P^+$ is the
-largest prime factor. Its Theorem 1.3, proved in Lean for natural $x$, derives
-$h(x)>x^{2-\varepsilon}$ for every $\varepsilon>0$ and all large $x$ from
-$\mathrm{A}^+$ by the argument of [PoPo16, §6] with the smoothness exponent
-sent to zero. Its Theorem 1.4 says that the method of OpenAI's manuscript
+largest prime factor. Its Theorem 1.3, stated with a Lean proof not built here
+for natural $x$, derives $h(x)>x^{2-\varepsilon}$ for every $\varepsilon>0$ and
+all large $x$ from $\mathrm{A}^+$ by the argument of [PoPo16, §6] with the
+smoothness exponent sent to zero. Its Theorem 1.4 says that the method of
+OpenAI's manuscript
 [[problems/arithmetic_functions/E0821/claims/2026_09_24_openai|claimed for Problem 821]],
-which counts primes $p$ with $P^+(p-1)\le x^\delta$, proves $\mathrm{A}^+$
-when rerun for primes $2u-1$ in place of $2u+1$. That manuscript remains
-unrefereed, and its theorem as stated concerns $p-1$, not $p+1$, so the problem
-stays open: $\mathrm{A}^+$ is unproved.
+which counts primes $p$ with $P^+(p-1)\le x^\delta$, proves $\mathrm{A}^+$ when
+rerun for primes $2u-1$ in place of $2u+1$. That manuscript remains unrefereed,
+and its theorem as stated concerns $p-1$, not $p+1$. The draft derives
+$\mathrm{A}^+$ only by assuming that the manuscript's argument is correct, so
+this claim is conditional and leaves the problem open on its own.
+
+An unconditional answer yes is claimed in Lean by Yao Xu, in a repository posted
+on 14 October 2026, on
+[[problems/arithmetic_functions/E0824/claims/2026_10_14_xu|Yao Xu 2026]]. Its
+theorem `Erdos824.erdos_824` states $h(x)>x^{2-\varepsilon}$ for every
+$\varepsilon>0$ and all large natural $x$, with no hypothesis. It ports Li and
+Zhuang's Lean proof of their Theorem 1.3 and claims a Lean proof of their
+Theorem 1.4, the rerun of the OpenAI manuscript's argument for primes $2u-1$, so
+it claims a Lean proof of $\mathrm{A}^+$ as well. The repository credits the
+mathematics to Li and Zhuang and to that manuscript and claims only the
+formalization. The claim is pending: this corpus has not rebuilt or replayed the
+development, and the mathematics it formalizes is unrefereed. Pull request 7315
+of the formal-conjectures catalog, merged on 20 October 2026, marked the problem
+solved on this proof; that label is not a review.
 
 **Source.** [erdosproblems.com/824](https://www.erdosproblems.com/824), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #824,
@@ -73,7 +93,11 @@ https://www.erdosproblems.com/824.
 - [PoPo16] Pollack, Paul and Pomerance, Carl, Some problems of Erdős on the
   sum-of-divisors function. Trans. Amer. Math. Soc. Ser. B (2016), 1-26.
 
-**Formalization.** None recorded.
+**Formalization.** Statement in
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/824.lean),
+whose file, read on 2026-11-25, marks the problem research solved and links
+Yao Xu's Lean proof as its formal proof. The Lean developments of Li and
+Zhuang and of Yao Xu are described on their claim pages.
 
 ## Current assessment
 
@@ -115,7 +139,12 @@ The full consumed uniformity of (P), including a discrepancy exponent
 chosen before the proxy precision, remains without accepted independent
 weight. E's accepted local deductions retain their exact quoted classical
 premises and unread-original boundaries. They do not establish
-$\mathrm{A}^+$ unconditionally; the problem stays open.
+$\mathrm{A}^+$ unconditionally, and no accepted solution follows from them.
+Yao Xu's pending Lean development, recorded under Status, states its own forms
+of the manuscript's shift-cancellation estimate and of the other inputs of this
+chain and claims Lean proofs of them; this corpus has not compared those
+statements with (P) and (E) or rebuilt the development, so the grades above
+are unchanged.
 
 ## Known Results
 

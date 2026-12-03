@@ -28,7 +28,7 @@ tier: 0
 depends_on:
 - L279
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Sub-square-root escape inside the half-plane of a polynomial
@@ -131,7 +131,7 @@ through L279,
 (claims checked, proof not checked), and no other literature result. Its
 other inputs are classical (local inversion at a zero of finite order,
 covering spaces over simply connected sets, the change-of-variables
-formula and Tonelli's theorem). No novelty is claimed. There
+formula and Tonelli's theorem). This page makes no claim of priority. There
 is no remaining obligation inside the stated scope. The
 [[research/erdos_1120/barrier_lower_route|research notes on the lower side]]
 use the claim to rule out harmonic barriers of quadratic cost, and the

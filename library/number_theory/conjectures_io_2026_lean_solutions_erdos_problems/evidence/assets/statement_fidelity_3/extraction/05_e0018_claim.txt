@@ -1,0 +1,39 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: JenW1N's Lean proof of the factorial bound h(n!) < n^{o(1)}
+desc: |
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+  shows that for every $\varepsilon>0$ one has $h(n!)<n^{\varepsilon}$ for all
+  large $n$. This answers the second of the problem's three questions.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** For a practical number $m$ let $h(m)$ be the least number of
+distinct divisors of $m$ that always suffice to write every positive integer
+below $m$ as a sum. The second question of
+[[problems/divisors/E0018/_index|Problem 18]] has the answer yes: for every
+$\varepsilon>0$ there is $n_0$ with
+
+$$
+h(n!)<n^{\varepsilon}\qquad\text{for all }n\ge n_0,
+$$
+
+that is, $h(n!)<n^{o(1)}$. The proof is a Lean file of 14,043 lines with no
+import statement, submitted under the handle JenW1N to the bounty site
+Conjectures.io, which had published the problem's second question as the
+formal-conjectures declaration `Erdos18.erdos_18b` with its answer marker
+left to be filled. The answer elaborator of formal-conjectures fills the
+marker with `True` in its default mode;
+[Extraction cut: the Claim section's account of the proof and of the record's authorship removed here; the proofs are not under review, and authorship is not statement text.]
+
+[Extraction cut: the page's Submission note removed here: a lead-in and a quotation of a forum post, with no statement text of this page's own.]
+**Covers.** The second question only, $h(n!)<n^{o(1)}$. The formal statement
+quantifies over every real $\varepsilon>0$ and all sufficiently large $n$,
+with the formal-conjectures `practicalH` as $h$ under the fresh-set reading (a
+new set of divisors may be chosen for each target). It says nothing about the
+first question, general practical $m$ with $h(m)<(\log\log m)^{O(1)}$, or the
+third, $h(n!)<(\log n)^{O(1)}$.
+
+[Extraction cut: the page's dependence, acceptance, certification and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

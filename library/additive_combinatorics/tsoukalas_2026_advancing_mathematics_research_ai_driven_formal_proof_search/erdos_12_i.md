@@ -6,7 +6,7 @@ desc: |
   elements, whose count up to N over N^(1/2) has positive liminf; built from
   progression-free blocks placed by the Chinese remainder theorem.
 created: 2026-10-13T10:06:04Z
-updated: 2026-10-13T10:06:04Z
+updated: 2026-11-27T03:33:30Z
 ---
 
 ***
@@ -35,10 +35,12 @@ bound holds for all large $N$, which is stronger.
 
 **Lean.** The paper links
 [`erdos_12.parts.i.lean`](https://github.com/google-deepmind/alphaproof-nexus-results/blob/42f344cfa9d57154f36e6b9bef1f71760a438c54/APNOutputs/ErdosProblems/erdos_12.parts.i.lean)
-(1,237 lines), cited at the repository commit of 2026-05-19. Its
-`target_theorem_0` proves `answer(True)` for formal-conjectures'
-`erdos_12.parts.i`: some set `A` with `IsGood A` has
-`0 < liminf (|A ∩ [1,N]| / √N)`, where `IsGood A` says that `A` is infinite and
+(1,237 lines; Apache License 2.0, the repository's license for its software;
+this card's term is the paper's), cited at the repository commit of
+2026-05-19. Its `target_theorem_0` proves `answer(True)` for
+formal-conjectures' `erdos_12.parts.i`: some set `A` with `IsGood A` has
+$\liminf_{N\to\infty}\lvert A\cap[1,N]\rvert/\sqrt N>0$, where `IsGood A`
+says that `A` is infinite and
 that `a ∣ b + c`, `a < b` and `a < c` force `b = c`. The file's set is cut out
 by congruences ($n\equiv1$ modulo $K_m$, $n\equiv0$ modulo a prime $q_m$) on
 intervals $[M_m,2M_m]$ and uses no progression-free set, so it is not the

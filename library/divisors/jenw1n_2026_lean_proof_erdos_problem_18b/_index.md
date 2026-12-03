@@ -8,7 +8,7 @@ desc: |
   September 2026, not refereed, and rebuilt and kernel-replayed here.
 license: unstated
 created: 2026-09-28T03:05:00Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T21:13:16Z
 ---
 
 # JenW1N: Lean proof of the factorial question of Problem 18, accepted by Conjectures.io
@@ -71,9 +71,9 @@ record on the proof-claims tab on 27 September 2026 as a partial proof they had
 not verified.
 
 **Read status.** Claims checked: the target type, the `exact_target_type`
-pin and the final reduction
-`target := erdos18b_of_weighted_dyadic_mixing weighted_dyadic_mixing` were
-read in the downloaded file, and the statement was compared with the
+pin and the final reduction, whose proof of `target` applies
+`erdos18b_of_weighted_dyadic_mixing` to `weighted_dyadic_mixing`, were read in
+the downloaded file, and the statement was compared with the
 formal-conjectures file on `main` and with Conjectures.io's printed type; the
 body of the file was not read; the file was rebuilt and its target replayed in
 the kernel, and that replay found `subsetSums` and `fcTypeOfName%` identical to

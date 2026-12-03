@@ -8,7 +8,7 @@ desc: |
   prime positions and subcritical residues, with a dimension-zero boundary
   at logarithmic moduli.
 created: 2026-10-15T18:43:21Z
-updated: 2026-10-18T10:09:26Z
+updated: 2026-11-25T07:13:49Z
 ---
 
 # Parity prediction for the prime binary series
@@ -93,7 +93,7 @@ canceled by the signed transport. Neither missing estimate is proved.
 [[research/prime_binary_new_attack/zero_phase_certificates|zero_phase_certificates]]: For Problem 251, one congruence among K+1 consecutive primes would force
 a large following tail under rationality; a two-cutoff count turns this
 into a criterion, the counts that known cluster theorems supply fall short
-of it, and under the Riemann hypothesis a frequency bound for the
+of it, and with Selberg's second-moment bound a frequency bound for the
 congruence alone would suffice.
 
 ***
@@ -122,8 +122,8 @@ for the gaps $p_{n+t}-p_n$.
 builds mispredicted starts from one congruence among $K+1$ consecutive primes
 and size bounds on the gaps after them. It states the count this needs, shows
 that the counts proved by the known cluster theorems fall short of it, and
-shows that under the Riemann hypothesis a frequency bound for the congruence
-alone would suffice.
+shows that, with Selberg's second-moment bound, a frequency bound for the
+congruence alone would suffice.
 [[research/leads/prime_binary_irrationality/_index|The lead page]] summarizes
 the route for Problem 251.
 [[research/prime_binary_new_attack/consecutive_block_counts|The upper-count note]]

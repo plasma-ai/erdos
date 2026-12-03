@@ -8,8 +8,9 @@ desc: |
   families with no $k$ sets of equal pairwise union. The exponent's value is
   open.
 authors:
-- Keheng Zhu
 - Yanping Luo
+- Ruiyi Yang
+- Keheng Zhu
 status: claimed
 claim: proved
 scope: partial
@@ -22,8 +23,11 @@ links:
 - url: https://www.erdosproblems.com/forum/thread/856/proof-claims#proof-claim-85
   kind: discussion
   date: 2026-07-18
+- url: https://arxiv.org/abs/2609.07268v1
+  kind: preprint
+  date: 2026-09-07
 created: 2026-10-07T05:30:27Z
-updated: 2026-10-08T02:31:50Z
+updated: 2026-11-25T11:32:11Z
 ---
 
 ***
@@ -92,10 +96,15 @@ Tang and Zhang
 authors' note; the manuscript at the Overleaf link is not assessed. Nothing here
 is this project's own review.
 
-**Standing.** Claimed: a shared Overleaf manuscript with no arXiv or journal
-record found. The proof-claim tab showed the claim with no
-comments and erdosproblems.com's standing notice that appearing on the tab means
-no one at erdosproblems.com has examined the proof. The erdosproblems.com label
-was OPEN (page last edited 18 January 2026).
+**Standing.** Claimed: a shared Overleaf manuscript with no journal record
+found. Yanping Luo, Ruiyi Yang and Keheng Zhu's arXiv preprint *The exponent of
+harmonic LCM avoidance* (arXiv:2609.07268, 7 September 2026) states the same
+finite-block formula for $\gamma_k$ and is linked above. It prints its authors
+as Yanping Luo, Ruiyi Yang and Keheng Zhu, and this page lists them in that
+order; RayYoung, the account that posted the proof claim, is named here only as
+that account. The proof-claim tab showed the claim with no comments and
+erdosproblems.com's standing notice that appearing on the tab means no one at
+erdosproblems.com has examined the proof. The erdosproblems.com label was OPEN
+(page last edited 18 January 2026).
 
 **Depends on.** No page of this wiki.

@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import pathlib
+import re
 import shlex
 import shutil
 import subprocess
@@ -46,11 +47,20 @@ __all__ = [
     'test_precommit_failures_name_the_hook_and_the_files_written',
     'test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs',
     'test_lean_if_changed_revalidates_untrusted_receipts',
+    'test_a_tracked_receipt_fails_the_conditional_leg',
+    'test_admitted_names_agree_with_the_launcher',
+    'test_a_receipt_is_not_trusted_beside_paths_a_disk_could_merge',
+    'test_a_receipt_is_written_only_for_the_tracked_text',
+    'test_a_receipt_is_written_only_for_the_tree_the_leg_took',
+    'test_lean_leg_fails_a_launcher_that_passes_without_its_verdict',
+    'test_lean_leg_fails_a_bare_verdict_in_a_checkout',
     'test_lean_gate_requires_a_fresh_selftest_stamp',
     'test_lean_changes_invalidate_the_receipt',
+    'test_conditional_lean_leg_does_not_skip_beside_a_file_git_does_not_track',
     'test_receipt_ignores_lake_runtime_and_travels_between_worktrees',
     'test_lean_failures_and_shifting_inputs_write_no_receipt',
     'test_strict_fails_unavailable_tools_and_keeps_deliberate_skips',
+    'test_the_lean_wrapper_runs_exactly_when_the_launcher_does',
 ]
 
 #: a canonical problem page in the required opening order
@@ -65,6 +75,12 @@ _PROBLEM = (
 
 #: the Lean leg's name in the battery summary
 _LEAN_LEG = 'lean build+audit+stamp'
+
+#: the launcher's kernel replay of every built corpus and audit module
+_REPLAY = 'env /toolchain/bin/leanchecker Erdos Audit'
+
+#: the launcher's Lake calls before it builds the corpus
+_SOURCES_FIRST = ['build audit', 'exe audit --sources']
 
 #: the receipt-match detail, lifted verbatim from docs/tools.md
 _RECEIPT_SKIP = (
@@ -111,9 +127,8 @@ def _lean_project(root: pathlib.Path) -> None:
     """Build a tiny Lean surface using the real gate and a fresh fixture stamp."""
     scripts = pathlib.Path(__file__).resolve().parents[2] / 'lean' / 'scripts'
     shutil.copytree(scripts, root / 'lean' / 'scripts')
-    write_page(root / 'lean' / 'lakefile.toml', 'name = "erdos"')
-    write_page(root / 'lean' / 'lake-manifest.json', '{}')
-    write_page(root / 'lean' / 'lean-toolchain', 'fixture-toolchain')
+    for name in ('lakefile.toml', 'lake-manifest.json', 'lean-toolchain'):
+        shutil.copyfile(scripts.parent / name, root / 'lean' / name)
     write_page(root / 'lean' / 'Manifest.json', '[]')
     write_page(root / 'lean' / 'Erdos' / 'Basic.lean', 'theorem t : True := trivial')
     write_page(root / 'lean' / 'Audit' / 'Main.lean', '-- fixture audit surface')
@@ -201,6 +216,10 @@ def fake_lake(
         '#!/bin/sh',
         'printf "%s\\n" "$*" >> "$LEAN_TEST_CALLS"',
         'case "$*" in',
+        '  "build audit") ;;',
+        '  "exe audit --sources")',
+        '    echo "read 3 of 3 sources in 1 import environments, 9 commands: SOURCES PASS"',
+        '    ;;',
         '  build)',
         '    if [ "${LEAN_TEST_SCENARIO:-}" = "build fails" ]; then',
         '      echo "lake said no" >&2; exit 1',
@@ -213,11 +232,19 @@ def fake_lake(
         '    if [ "${LEAN_TEST_SCENARIO:-}" = "audit fails" ]; then',
         '      echo "lake said no" >&2; exit 1',
         '    fi',
+        '    echo "audited 4 constants in 1 modules, 0 claims, 0 compiler axioms: AUDIT PASS"',
+        '    ;;',
+        '  "env /toolchain/bin/leanchecker Erdos Audit")',
+        '    if [ "${LEAN_TEST_SCENARIO:-}" = "replay fails" ]; then',
+        '      echo "lake said no" >&2; exit 1',
+        '    fi',
         '    ;;',
         '  *) echo "unexpected lake command: $*" >&2; exit 2 ;;',
         'esac',
     )
     binary.chmod(0o755)
+    toolchain = write_page(tmp_path / 'bin' / 'lean', '#!/bin/sh', 'echo /toolchain')
+    toolchain.chmod(0o755)
     calls = tmp_path / 'lake-calls.log'
     monkeypatch.setenv('PATH', f'{binary.parent}{os.pathsep}{os.environ["PATH"]}')
     monkeypatch.setenv('LEAN_TEST_CALLS', str(calls))
@@ -974,26 +1001,30 @@ def test_lean_leg_skips_by_default_and_never_silently_certifies(
     by_name = {leg.name: leg for leg in legs}
     assert by_name['lean build+audit+stamp'].state == 'PASS'
     assert by_name['lean build+audit+stamp'].detail == (
-        'build, audit, and self-test stamp checked;'
+        'build, audit, self-test stamp, and kernel replay checked;'
         ' not a git checkout; no receipt written'
     )
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
     # --lean-if-changed falls back to running the leg, saying why
     legs = run_gate(tmp_path, lean_if_changed=True)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['lean build+audit+stamp'].state == 'PASS'
     assert by_name['lean build+audit+stamp'].detail == (
-        'build, audit, and self-test stamp checked;'
+        'build, audit, self-test stamp, and kernel replay checked;'
         ' not a git checkout; no receipt written'
     )
     assert (
         fake_lake.read_text(encoding='utf-8').splitlines()
         == [
+            *_SOURCES_FIRST,
             'build',
             'exe audit --check',
+            _REPLAY,
         ]
         * 2
     )
@@ -1019,18 +1050,23 @@ def test_untrackable_lean_tree_runs_the_leg_and_states_why(
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')
-    # the leg runs, the detail names git's reason, and nothing is recorded
+    # the leg runs, the detail names git's reason and counts every file of the
+    # ignored lean/ as untracked, and nothing is recorded
     legs = run_gate(root, lean_if_changed=True)
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
     assert leg.detail.startswith(
-        'build, audit, and self-test stamp checked; no prospective lean/ tree ('
+        'build, audit, self-test stamp, and kernel replay checked,'
+        ' not on the tracked text: 0 tracked files edited, '
     )
+    assert '; no prospective lean/ tree (' in leg.detail
     assert leg.detail.endswith('); no receipt written')
     assert 'prefix lean/ not found' in leg.detail
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
     assert not (root / tools.core.gate._LEAN_RECEIPT).exists()
     # with nothing recorded, the next conditional run runs the leg again
@@ -1039,8 +1075,10 @@ def test_untrackable_lean_tree_runs_the_leg_and_states_why(
     assert (
         fake_lake.read_text(encoding='utf-8').splitlines()
         == [
+            *_SOURCES_FIRST,
             'build',
             'exe audit --check',
+            _REPLAY,
         ]
         * 2
     )
@@ -1274,20 +1312,23 @@ def test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs(
     real index is never touched along the way.
     """
     index = run_git(lean_repo, 'ls-files', '-s').stdout
-    # the first conditional run finds no receipt: the leg runs and records the tree
+    committed = run_git(lean_repo, 'rev-parse', 'HEAD:lean').stdout.strip()
+    # the first conditional run finds no receipt: the leg runs, names the tree
+    # it judged, and records it
     legs = run_gate(lean_repo, lean_if_changed=True)
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
     assert leg.detail == (
-        'build, audit, and self-test stamp checked;'
+        f'build, audit, self-test stamp, and kernel replay checked on tree {committed};'
         ' receipt written (lean/.lake/validated.json)'
     )
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
     receipt = lean_repo / tools.core.gate._LEAN_RECEIPT
-    committed = run_git(lean_repo, 'rev-parse', 'HEAD:lean').stdout.strip()
     assert json.loads(receipt.read_text(encoding='utf-8')) == {
         'version': 2,
         'tree': committed,
@@ -1300,8 +1341,10 @@ def test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs(
     assert leg.detail == _RECEIPT_SKIP
     assert leg.unavailable is False
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
     # an explicit --lean always runs the leg and refreshes the receipt
     legs = run_gate(lean_repo, lean=True, lean_if_changed=conditional)
@@ -1309,8 +1352,10 @@ def test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs(
     assert (
         fake_lake.read_text(encoding='utf-8').splitlines()
         == [
+            *_SOURCES_FIRST,
             'build',
             'exe audit --check',
+            _REPLAY,
         ]
         * 2
     )
@@ -1343,13 +1388,209 @@ def test_lean_if_changed_revalidates_untrusted_receipts(
     legs = run_gate(lean_repo, lean_if_changed=True)
     assert _lean(legs).state == 'PASS', _lean(legs)
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
     assert json.loads(receipt.read_text(encoding='utf-8')) == {
         'version': 2,
         'tree': committed,
     }
+
+
+def test_a_tracked_receipt_fails_the_conditional_leg(
+    lean_repo: pathlib.Path, fake_lake: pathlib.Path
+) -> None:
+    """Test that a receipt committed by force fails the leg instead of skipping it.
+
+    The fingerprint leaves ``lean/.lake`` out, so a committed receipt still
+    names the prospective tree and would let the leg skip. A tracked name at the
+    top of ``lean/`` outside those the launcher admits is refused first, with
+    the launcher's message, and the launcher does not run.
+    """
+    legs = run_gate(lean_repo, lean_if_changed=True)
+    assert _lean(legs).state == 'PASS', _lean(legs)
+    run_git(lean_repo, 'add', '-f', tools.core.gate._LEAN_RECEIPT)
+    run_git(lean_repo, 'commit', '-qm', 'receipt')
+    before, _ = tools.core.gate._fingerprint(lean_repo)
+    assert before == tools.core.gate._read_receipt(lean_repo)
+    legs = run_gate(lean_repo, lean_if_changed=True)
+    leg = _lean(legs)
+    assert leg.state == 'FAIL', leg
+    assert leg.detail == (
+        'Error: lean/.lake is not one of the names the gate admits at the top of lean/.'
+    )
+    assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
+        'build',
+        'exe audit --check',
+        _REPLAY,
+    ]
+
+
+def test_admitted_names_agree_with_the_launcher() -> None:
+    """Keep the Python leg's list of admitted names equal to the launcher's."""
+    launcher = (
+        pathlib.Path(__file__).resolve().parents[2] / 'lean' / 'scripts' / 'gate.sh'
+    )
+    listed = re.search(
+        r'^ADMITTED_NAMES=\((.*?)\)$',
+        launcher.read_text(encoding='utf-8'),
+        flags=re.MULTILINE | re.DOTALL,
+    )
+    assert listed is not None
+    assert {name.encode() for name in listed.group(1).split()} == set(
+        tools.core.gate._LEAN_TOP_NAMES
+    )
+
+
+@pytest.mark.parametrize(
+    argnames=('paths', 'refusal'),
+    argvalues=[
+        (
+            ['lean/Erdos/L1.lean', 'lean/Erdos/l1.lean'],
+            'Error: lean/Erdos/L1.lean and lean/Erdos/l1.lean differ only in case.',
+        ),
+        (
+            ['lean/Erdos/a b.lean'],
+            'Error: lean/Erdos/a b.lean has a byte outside A-Z a-z 0-9 . _ / - in'
+            ' its name.',
+        ),
+    ],
+    ids=['case-pair', 'space'],
+)
+def test_a_receipt_is_not_trusted_beside_paths_a_disk_could_merge(
+    lean_repo: pathlib.Path, fake_lake: pathlib.Path, paths: list[str], refusal: str
+) -> None:
+    """Test that a receipt naming the tree is not trusted while T1 refuses a path.
+
+    The paths are tracked through the index alone, so no disk folds them, and
+    the receipt is made to name the prospective tree, as one that would let the
+    leg skip; the leg fails with the launcher's message and does not run it.
+    """
+    legs = run_gate(lean_repo, lean_if_changed=True)
+    assert _lean(legs).state == 'PASS', _lean(legs)
+    for path in paths:
+        blob = subprocess.run(
+            ['git', 'hash-object', '-w', '--stdin'],
+            cwd=lean_repo,
+            input=f'-- {path}\n',
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.strip()
+        run_git(
+            lean_repo, 'update-index', '--add', '--cacheinfo', f'100644,{blob},{path}'
+        )
+    run_git(lean_repo, 'commit', '-qm', 'paths')
+    before, _ = tools.core.gate._fingerprint(lean_repo)
+    assert before is not None
+    tools.core.gate._write_receipt(lean_repo, before)
+    legs = run_gate(lean_repo, lean_if_changed=True)
+    leg = _lean(legs)
+    assert leg.state == 'FAIL', leg
+    assert leg.detail == refusal
+    assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
+        'build',
+        'exe audit --check',
+        _REPLAY,
+    ]
+
+
+@pytest.mark.parametrize('change', ['edited', 'untracked'])
+def test_a_receipt_is_written_only_for_the_tracked_text(
+    lean_repo: pathlib.Path, fake_lake: pathlib.Path, change: str
+) -> None:
+    """Test that a gate beside edited or untracked files passes and writes no receipt.
+
+    The launcher's last line counts what it compiled besides the tracked text;
+    the leg's detail carries the counts, no receipt is written, and the next
+    conditional run runs the whole Lean leg.
+    """
+    if change == 'edited':
+        write_page(
+            lean_repo / 'lean' / 'Erdos' / 'Basic.lean', 'theorem t : 1 = 1 := rfl'
+        )
+    else:
+        write_page(
+            lean_repo / 'lean' / 'Erdos' / 'Extra.lean', 'theorem u : True := trivial'
+        )
+    counts = (
+        '1 tracked files edited, 0 untracked'
+        if change == 'edited'
+        else ('0 tracked files edited, 1 untracked')
+    )
+    for _ in range(2):
+        legs = run_gate(lean_repo, lean_if_changed=True)
+        leg = _lean(legs)
+        assert leg.state == 'PASS', leg
+        assert leg.detail == (
+            'build, audit, self-test stamp, and kernel replay checked,'
+            f' not on the tracked text: {counts}; no receipt written'
+        )
+        assert not (lean_repo / tools.core.gate._LEAN_RECEIPT).exists()
+    assert (
+        fake_lake.read_text(encoding='utf-8').splitlines()
+        == [
+            *_SOURCES_FIRST,
+            'build',
+            'exe audit --check',
+            _REPLAY,
+        ]
+        * 2
+    )
+
+
+def test_a_receipt_is_written_only_for_the_tree_the_leg_took(
+    lean_repo: pathlib.Path, fake_lake: pathlib.Path
+) -> None:
+    """Test that a launcher naming another tree than the leg's fingerprint writes no receipt."""
+    other = '0' * 40
+    write_page(
+        lean_repo / 'lean' / 'scripts' / 'gate.sh',
+        f'echo "Lean gate passed on tree {other}."',
+    )
+    run_git(lean_repo, 'commit', '-qam', 'a launcher naming another tree')
+    committed = run_git(lean_repo, 'rev-parse', 'HEAD:lean').stdout.strip()
+    legs = run_gate(lean_repo, lean_if_changed=True)
+    leg = _lean(legs)
+    assert leg.state == 'PASS', leg
+    assert leg.detail == (
+        f'build, audit, self-test stamp, and kernel replay checked on tree {other};'
+        f' a commit made now would record tree {committed}; no receipt written'
+    )
+    assert not (lean_repo / tools.core.gate._LEAN_RECEIPT).exists()
+
+
+def test_lean_leg_fails_a_launcher_that_passes_without_its_verdict(
+    lean_repo: pathlib.Path, fake_lake: pathlib.Path
+) -> None:
+    """Test that a launcher exiting zero without saying what it judged fails the leg."""
+    write_page(lean_repo / 'lean' / 'scripts' / 'gate.sh', 'echo "all is well"')
+    leg = _lean(run_gate(lean_repo, lean=True))
+    assert leg.state == 'FAIL', leg
+    assert leg.detail == 'the launcher ended without its verdict line'
+    assert not (lean_repo / tools.core.gate._LEAN_RECEIPT).exists()
+
+
+def test_lean_leg_fails_a_bare_verdict_in_a_checkout(
+    lean_repo: pathlib.Path, fake_lake: pathlib.Path
+) -> None:
+    """Test that the bare verdict fails the leg where it took a fingerprint.
+
+    In a checkout the launcher names a tree or gives two counts; the bare line
+    says it took itself to be outside a checkout and judged no tracked file.
+    """
+    write_page(lean_repo / 'lean' / 'scripts' / 'gate.sh', 'echo "Lean gate passed."')
+    leg = _lean(run_gate(lean_repo, lean=True))
+    assert leg.state == 'FAIL', leg
+    assert leg.detail == (
+        'the launcher named no tree and gave no counts in a checkout:'
+        ' it judged no tracked file'
+    )
+    assert not (lean_repo / tools.core.gate._LEAN_RECEIPT).exists()
 
 
 @pytest.mark.parametrize('flag', ['lean', 'lean_if_changed'])
@@ -1367,9 +1608,13 @@ def test_lean_gate_requires_a_fresh_selftest_stamp(
         lean_repo, lean=flag == 'lean', lean_if_changed=flag == 'lean_if_changed'
     )
     leg = _lean(legs)
+    # the replay runs only once the stamp check has passed
+    replayed = [_REPLAY] if stamp == 'fresh' else []
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        *replayed,
     ]
     receipt = lean_repo / tools.core.gate._LEAN_RECEIPT
     if stamp == 'fresh':
@@ -1409,8 +1654,10 @@ def test_lean_changes_invalidate_the_receipt(
     # record the current tree
     run_gate(lean_repo, lean_if_changed=True)
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
     # change the lean/ tree the given way
     source = lean_repo / 'lean' / 'Erdos' / 'Basic.lean'
@@ -1428,8 +1675,8 @@ def test_lean_changes_invalidate_the_receipt(
     elif change == 'renamed':
         source.rename(source.with_name('Renamed.lean'))
     elif change == 'force-staged ignored':
-        write_page(lean_repo / 'lean' / 'build.log', 'ignored by pattern, forced in')
-        run_git(lean_repo, 'add', '-f', 'lean/build.log')
+        write_page(lean_repo / 'lean' / 'Erdos' / 'build.log', 'ignored, forced in')
+        run_git(lean_repo, 'add', '-f', 'lean/Erdos/build.log')
     elif change == 'committed without the gate':
         source.write_text('theorem t : True := by trivial\n', encoding='utf-8')
         run_git(lean_repo, 'commit', '-qam', 'force-save')
@@ -1440,11 +1687,41 @@ def test_lean_changes_invalidate_the_receipt(
     assert (
         fake_lake.read_text(encoding='utf-8').splitlines()
         == [
+            *_SOURCES_FIRST,
             'build',
             'exe audit --check',
+            _REPLAY,
         ]
         * 2
     )
+
+
+def test_conditional_lean_leg_does_not_skip_beside_a_file_git_does_not_track(
+    lean_repo: pathlib.Path, fake_lake: pathlib.Path
+) -> None:
+    """Test that the leg skips on no receipt beside a file Git ignores under ``lean/``.
+
+    Lake compiles a source whether or not Git ignores it, and an ignored file
+    is in no fingerprint, so the receipt still names the tree. The leg runs the
+    launcher, which counts the file, and skips again once the file is gone.
+    """
+    run_gate(lean_repo, lean_if_changed=True)
+    leg = _lean(run_gate(lean_repo, lean_if_changed=True))
+    assert leg.state == 'SKIPPED', leg
+    ignored = lean_repo / 'lean' / 'Erdos' / 'build.log'
+    write_page(ignored, 'ignored by pattern')
+    calls = fake_lake.read_text(encoding='utf-8')
+    leg = _lean(run_gate(lean_repo, lean_if_changed=True))
+    assert leg.state == 'PASS', leg
+    assert leg.detail == (
+        'build, audit, self-test stamp, and kernel replay checked,'
+        ' not on the tracked text: 0 tracked files edited, 1 untracked;'
+        ' no receipt written'
+    )
+    assert fake_lake.read_text(encoding='utf-8') != calls
+    ignored.unlink()
+    leg = _lean(run_gate(lean_repo, lean_if_changed=True))
+    assert leg.state == 'SKIPPED', leg
 
 
 def test_receipt_ignores_lake_runtime_and_travels_between_worktrees(
@@ -1453,8 +1730,10 @@ def test_receipt_ignores_lake_runtime_and_travels_between_worktrees(
     """Test that lake runtime changes never invalidate and identical trees share a receipt."""
     run_gate(lean_repo, lean_if_changed=True)
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
     # runtime content under lean/.lake is outside the fingerprint
     lake = lean_repo / 'lean' / '.lake'
@@ -1463,8 +1742,10 @@ def test_receipt_ignores_lake_runtime_and_travels_between_worktrees(
     legs = run_gate(lean_repo, lean_if_changed=True)
     assert _lean(legs).state == 'SKIPPED'
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
     # a linked worktree with identical lean/ content honors a copied receipt
     worktree = lean_repo.parent / 'worktree'
@@ -1476,8 +1757,10 @@ def test_receipt_ignores_lake_runtime_and_travels_between_worktrees(
     assert _lean(legs).state == 'SKIPPED'
     assert _lean(legs).detail == _RECEIPT_SKIP
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
+        *_SOURCES_FIRST,
         'build',
         'exe audit --check',
+        _REPLAY,
     ]
 
 
@@ -1486,6 +1769,7 @@ def test_receipt_ignores_lake_runtime_and_travels_between_worktrees(
     argvalues=[
         'build fails',
         'audit fails',
+        'replay fails',
         'launcher unavailable',
         'inputs change during validation',
     ],
@@ -1498,7 +1782,7 @@ def test_lean_failures_and_shifting_inputs_write_no_receipt(
 ) -> None:
     """Test that only a clean pass over unchanged inputs records a receipt.
 
-    A build or audit failure fails the leg, a launcher that cannot run fails
+    A build, audit or replay failure fails the leg, a launcher that cannot run fails
     it whether or not the gate is strict, and inputs that shift while the
     leg runs fail it too, since the validated bytes are not the bytes a
     commit would record. No case writes a receipt.
@@ -1528,13 +1812,19 @@ def test_lean_failures_and_shifting_inputs_write_no_receipt(
             assert leg.detail == 'bash unavailable'
             assert leg.unavailable is True
         else:
-            assert leg.detail == 'lake said no'
+            assert leg.detail.endswith('lake said no')
         assert not (lean_repo / tools.core.gate._LEAN_RECEIPT).exists()
     # the launcher ran twice, or never when it could not run
-    calls = {'build fails': ['build'], 'launcher unavailable': []}
+    calls = {
+        'build fails': [*_SOURCES_FIRST, 'build'],
+        'audit fails': [*_SOURCES_FIRST, 'build', 'exe audit --check'],
+        'launcher unavailable': [],
+    }
     assert (
         fake_lake.read_text(encoding='utf-8').splitlines() if fake_lake.exists() else []
-    ) == calls.get(scenario, ['build', 'exe audit --check']) * 2
+    ) == calls.get(
+        scenario, [*_SOURCES_FIRST, 'build', 'exe audit --check', _REPLAY]
+    ) * 2
 
 
 def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
@@ -1586,6 +1876,66 @@ def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
     legs = run_gate(lean_repo, lean_if_changed=True, strict=True)
     assert _lean(legs).state == 'SKIPPED'
     assert _lean(legs).detail == _RECEIPT_SKIP
+
+
+@pytest.mark.parametrize(
+    argnames=('receipt', 'ending', 'state', 'detail'),
+    argvalues=[
+        ('matching', ('exec "$@"',), 'SKIPPED', None),
+        (
+            None,
+            ('echo "the wrapper ran nothing" >&2', 'exit 3'),
+            'FAIL',
+            'the wrapper ran nothing',
+        ),
+        (None, ('exit 0',), 'FAIL', 'the launcher ended without its verdict line'),
+        (None, ('exec "$@"',), 'PASS', None),
+    ],
+    ids=[
+        'matching receipt',
+        'wrapper refuses',
+        'wrapper exits zero without the launcher',
+        'wrapper runs the launcher',
+    ],
+)
+def test_the_lean_wrapper_runs_exactly_when_the_launcher_does(
+    lean_repo: pathlib.Path,
+    fake_lake: pathlib.Path,
+    tmp_path: pathlib.Path,
+    receipt: str | None,
+    ending: tuple[str, ...],
+    state: str,
+    detail: str | None,
+) -> None:
+    """Test that a named wrapper starts only for a launcher run and governs its outcome.
+
+    A leg the receipt skips never starts the wrapper. A wrapper that exits
+    without running the launcher fails the leg and leaves no receipt: with its
+    own words when it exits nonzero, and as a launcher without its verdict line
+    when it exits zero. One that runs the launcher passes the leg, which
+    records the tree.
+    """
+    starts = tmp_path / 'wrapper-starts.log'
+    wrapper = write_page(
+        tmp_path / 'wrapper.sh', f'echo started >>{shlex.quote(str(starts))}', *ending
+    )
+    path = lean_repo / tools.core.gate._LEAN_RECEIPT
+    committed = run_git(lean_repo, 'rev-parse', 'HEAD:lean').stdout.strip()
+    if receipt == 'matching':
+        path.write_text(json.dumps({'version': 2, 'tree': committed}), encoding='utf-8')
+    legs = run_gate(
+        lean_repo, lean_if_changed=True, lean_wrapper=('bash', f'{wrapper}')
+    )
+    leg = _lean(legs)
+    assert leg.state == state, leg
+    # the wrapper started exactly when the leg ran, and Lake only inside it
+    assert starts.exists() == (state != 'SKIPPED')
+    assert fake_lake.exists() == (state == 'PASS')
+    if state == 'FAIL':
+        assert leg.detail == detail
+        assert not path.exists()
+    else:
+        assert json.loads(path.read_text(encoding='utf-8'))['tree'] == committed
 
 
 # ------ helpers

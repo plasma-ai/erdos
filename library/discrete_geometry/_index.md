@@ -3,7 +3,7 @@ name: discrete_geometry
 title: "Discrete and Convex Geometry"
 desc: "Sources filed under Discrete and Convex Geometry, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-19T02:25:14Z
+updated: 2026-11-25T07:57:58Z
 ---
 
 # Discrete and Convex Geometry
@@ -719,6 +719,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/discrete_geometry/E0769/_index|E0769]]
 - [[number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
   - [[../wiki/problems/discrete_geometry/E0188/_index|E0188]]
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+  - [[../wiki/problems/discrete_geometry/E0769/_index|E0769]]
 - [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12]]
   - [[../wiki/problems/discrete_geometry/E0769/_index|E0769]]
 - [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8]]

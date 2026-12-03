@@ -33,7 +33,7 @@ links:
   kind: discussion
   date: 2026-09-27
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-11-29T07:05:34Z
 ---
 
 ***
@@ -100,8 +100,16 @@ formal-conjectures statement `Erdos416.erdos_416.parts.i` of Conjectures.io's
 task, at the formal-conjectures commit the task pins, which Conjectures.io
 builds from a public formal-conjectures commit and an audit patch and the replay
 reproduced exactly. That statement is the claim above, $V(2x)/V(x)\to2$ with `V`
-counting the values $1\le n\le\lfloor x\rfloor$. Acceptance rests on this replay
-and that check.
+counting the values $1\le n\le\lfloor x\rfloor$. The
+[[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_4/_index|graded fresh-context review of the statement]]
+of 2026-11-29, by a reviewer and a distinct grader, both Claude Opus 5.5 agents
+working from fresh contexts, found the target faithful: it says what **Claim.**
+above states, $V(2x)/V(x)\to2$ as real $x\to\infty$, and that is the first
+question answered yes, and only that question (the record's claim F3: verdict
+refutation-failed, graded pass). The review found the sentences of **Covers.**
+on the other scales to hold for scales $c>0$. This page's title, description,
+Claim and Covers paragraph are as the review read them. Acceptance rests on the
+replay and that review.
 
 The bounty site Conjectures.io certified the record; the certification is
 reported, not counted. Its Lean kernel accepted the file on 14 September 2026.
@@ -115,8 +123,9 @@ The record was certified and its bounty paid on 16 September 2026. This is
 Conjectures.io's certification, not a referee's report.
 
 This corpus's reading audited the target statement, as the problem page records.
-The target theorem is the formal-conjectures statement `parts.i` by `exact`, and
-the file's own `V` equals the formal-conjectures catalog's count by `rfl`. A
+The target theorem is the formal-conjectures statement `parts.i`, proved by
+applying one theorem of the file, and the file's own `V` equals the
+formal-conjectures catalog's count by reflexivity. A
 text scan of the file found no `sorry`, no axiom declaration, no `native_decide`
 and no `unsafe`. The 2,776-declaration analytic body is checked by the kernel
 replay, not by reading.

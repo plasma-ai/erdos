@@ -11,14 +11,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-11-29T01:05:10Z
 ---
 
 # Problem 475
 
 [[problems/additive_combinatorics/_index|..]]
 
-[[problems/additive_combinatorics/E0475/claims/_index|claims/]]: The 6 claim pages of Problem 475, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_combinatorics/E0475/claims/_index|claims/]]: The 7 claim pages of Problem 475, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -105,7 +105,13 @@ J. Combin. Des. 27 (2019), refereed;
 [[problems/additive_combinatorics/E0475/claims/2018_09_07_hicks_ollis_schmitt|claim page]],
 accepted). erdosproblems.com's range $p-3\le t\le p-1$ also includes the
 zero-sum $(p-3)$-subsets, which no cited source covers. Kravitz states the range
-as nonzero-sum sets of size $p-2$ or $p-3$.
+as nonzero-sum sets of size $p-2$ or $p-3$. A 2026 preprint of Costa, Della
+Fiore, Fontana and Vena claims $t\le20$ in every abelian group by a computer
+search
+([[problems/additive_combinatorics/E0475/claims/2026_03_21_costa_della_fiore_fontana_vena|claim page]],
+pending). As reported, its search omits branches of its case split and
+closes branches by rational certificates, so it does not establish the
+claim.
 
 Bedert and Kravitz's refereed theorem has its own page. Müyesser and Pokrovskiy
 do not state the subset case, which Bedert, Bucić, Kravitz, Montgomery and
@@ -227,6 +233,11 @@ Bloom, Erdős Problem #475, https://www.erdosproblems.com/475, accessed
   conjecture. arXiv:2608.10015v2 (18 August 2026); composite cyclic groups
   $\mathbb Z_{tp}$ and products of large primes. Abstract only (arXiv API);
   it is context for the problem, not a result about it.
+- [CDFV26] Costa, S., Della Fiore, S., Fontana, M. and Vena, L., Graham
+  conjecture on small sets in abelian groups. arXiv:2603.20961v1 (21 March
+  2026); code record doi:10.5281/zenodo.18997904 (its only version,
+  doi:10.5281/zenodo.18997905, holds `treeSearch.py`). Theorems 1.4 to 1.6 and
+  Section 3, read in the PDF and arXiv's HTML rendering. Not held.
 
 **Formalization.** None. No file `ErdosProblems/475.lean` exists in
 google-deepmind/formal-conjectures at its main-branch commit of 2026-09-18
@@ -325,7 +336,20 @@ refereed journals, the evidence of the three accepted partial claims
 ([[problems/additive_combinatorics/E0475/claims/2020_03_12_costa_pellegrini|Costa and Pellegrini]],
 [[problems/additive_combinatorics/E0475/claims/2005_08_10_bode_harborth|Bode and Harborth]],
 [[problems/additive_combinatorics/E0475/claims/2018_09_07_hicks_ollis_schmitt|Hicks, Ollis and Schmitt]]);
-the computations behind both theorems were not replayed.
+the computations behind both theorems were not replayed. Beyond $t\le12$,
+Theorems 1.4 and 1.5 of [CDFV26] claim that in every abelian group every set
+of size at most $20$, and every zero-sum set of size at most $22$, is
+sequenceable, which is stronger than a valid ordering. The proof merges two
+elements by a Recursive Lemma and closes the remaining cases by a computer
+search (Section 3). The
+[[research/graham_small_set_search/_index|audit of that search]] finds its
+case split incomplete: it omits long interior collisions and their
+wrap-around complements, skips collisions already recorded, and counts
+childless branches as closed. Its certificates are memberships in a rational
+row span, which settle a relation in $\mathbb F_p$ only when $p$ divides none
+of their denominators. A complete search with exact certificates reaches only
+$k\le10$ for the zero-sum step, so the claim is pending with these gaps
+([[problems/additive_combinatorics/E0475/claims/2026_03_21_costa_della_fiore_fontana_vena|claim page]]).
 
 **Large primes: the four ranges.** The statements are checked clause by
 clause against the arXiv versions cited; no proof was read beyond its
@@ -406,20 +430,21 @@ refereed in two of its four links.
 **The finite remainder.** For $p<p_0$ the statement is known only for
 $t\le12$, $t\ge p-2$ and the $(p-3)$-subsets with nonzero sum, and $p_0$ is
 not stated, so the finite check the label refers to has no known extent; no
-source cited here closes any part of it and no proof claim addresses it. This
+accepted source cited here closes any part of it. The pending claim of
+[CDFV26] would add the sizes $t\le20$ at every prime, once the gaps in its
+search recorded on its claim page are closed. This
 is the sense in which the label DECIDABLE describes the shape of what remains:
 a statement proved for all sufficiently large primes with the small primes
 unchecked, not a theorem about every prime.
 
 **Adjacent results (context, not the problem).** Alspach's conjecture for
-all finite abelian groups (verified for sets of size up to 11 by Alspach
-and Liversidge, per [BBKMM25], p. 2); the finite-field model, Theorem 1.3
+all finite abelian groups (a valid ordering verified for sets of size up to 11
+by Alspach and Liversidge, per [BBKMM25], p. 2); the finite-field model, Theorem 1.3
 of [BBKMM25] (every $S\subseteq\mathbb F_2^n\setminus\{0\}$ of size at least
 an absolute constant has a valid ordering); the approximate version of
 [BFMPY25]; composite cyclic groups $\mathbb Z_{tp}$ and products of large
-primes in [CDFL26] (August 2026, abstract only); a 2026 preprint on small
-sets in abelian groups (arXiv:2603.20961, title only). None concerns the
-small primes of this problem.
+primes in [CDFL26] (August 2026, abstract only). None concerns the small
+primes of this problem.
 
 **Search scope.** None of the routes below found an
 explicit threshold $p_0$, a treatment of the remaining small primes, a
@@ -445,10 +470,13 @@ chain.
   [CoDe26], [PhSa26], [BBKMM25]).
 - Semantic Scholar citation lists of [PhSa26] (4 records), [BeKr24] (9),
   [CoDe26] (1) and [BBKMM25] (0), scanned by title.
+- [CDFV26]: its arXiv record (v1 the only version on 2026-10-29), the
+  statements of Theorems 1.4 to 1.6 and all of Section 3 in arXiv's HTML
+  rendering of v1, and the whole of its code record's `treeSearch.py`.
 
 Not searched: MathSciNet, zbMATH, Google Scholar, X, the MathOverflow post
 erdosproblems.com and [Kr24] mention. Not held: [ADMS16], [BFMPY25], [CDFL26],
-the journal texts of [BeKr24], [MuPo25], [CoPe20] and [HOS19].
+[CDFV26], the journal texts of [BeKr24], [MuPo25], [CoPe20] and [HOS19].
 
 **Remaining gaps.** (1) The threshold $p_0$ is not explicit, so the finite
 remainder has no stated bound; reopening condition: an explicit $p_0$ with a
@@ -473,7 +501,12 @@ corpus's own reading, recorded on the result page, and not a statement of the
 paper. (5) Proof coverage is statements only: the result pages record claims
 checked at statement level, and no argument of the chain has been reviewed; the
 anticoncentration theorem of [PhSa26] and the absorption argument of [BBKMM25]
-are the natural candidates for an independent review.
+are the natural candidates for an independent review. (6) The sizes
+$13\le t\le20$ at every prime rest on [CDFV26], a preprint whose computer
+search omits branches of its case split and closes branches by rational
+certificates; a complete search with exact certificates reaches only $k\le10$
+for the zero-sum step. Reopening condition: a complete case split with
+certificates valid in $\mathbb F_p$, or a structural argument.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

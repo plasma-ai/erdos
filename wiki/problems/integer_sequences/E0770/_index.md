@@ -9,14 +9,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T06:04:51Z
+updated: 2026-11-26T00:27:26Z
 ---
 
 # Problem 770
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0770/claims/_index|claims/]]: The 1 claim page of Problem 770, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0770/claims/_index|claims/]]: The 7 claim pages of Problem 770, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -99,19 +99,53 @@ $\epsilon>1/2$; the first two questions are open under either reading, so
 the standing does not depend on the choice.
 
 **Status.** The erdosproblems.com label was OPEN (page last edited 24 September
-2025). The standing derives from the claim pages. The only claim page,
-[[problems/integer_sequences/E0770/claims/2026_07_24_zeng|Zeng 2026]], is
-partial, so the problem's standing is open, with no pending full claim. The
-partial claim settles the third implication for every fixed $\epsilon>1/2$, but
-not for every positive $\epsilon$. The notes of Samuel Korsky's 5 August 2026
-proof-claim post on Problem 769, recorded under Current assessment, extend that
-implication to every fixed $\epsilon>1/(4\sqrt e)$ unconditionally and to every
-fixed $\epsilon>0$ under GRH. They answer only the third question and have no
-claim page on this problem, so the standing is unchanged. The historical
-bounds and unboundedness below
-do not answer the three questions. Erdős expected infinitely many $h(n)=3$,
-which would give a negative answer to the second question. That infinitude is
-itself unresolved in the sources this page cites.
+2025). The standing derives from the claim pages. The seven claim pages are
+partial, so the problem's standing is open, with no pending full claim; all
+are pending and concern the third question. In the order of their dates: the
+partial claim
+[[problems/integer_sequences/E0770/claims/2026_07_24_zeng|Zeng 2026]] claims
+the third implication for every fixed $\epsilon>1/2$, but not for every
+positive $\epsilon$. The notes of Samuel Korsky's 5 August 2026 proof-claim
+post on Problem 769, recorded under Current assessment, claim to extend that
+implication to every fixed $\epsilon>1/(4\sqrt e)$ unconditionally. Their
+polylogarithmic bound is claimed under the generalized Riemann hypothesis for
+Dirichlet $L$-functions, which is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so,
+on the unrefereed argument of Korsky's manuscript as applied in the notes,
+their bound would answer the third question for every fixed $\epsilon>0$, as
+recorded, unreviewed, on
+[[problems/integer_sequences/E0770/claims/2026_08_05_korsky|a partial claim page]].
+Plasma AI's text of 12 October 2026 states the weaker bound
+$\max\{P(n),\lceil C(\log n)^8\rceil\}$ and the third question for every
+fixed $\epsilon>0$ assuming OpenAI's zero-free half-plane
+$\operatorname{Re}s>7/8$, with a sketched argument that was not reviewed here
+([[problems/integer_sequences/E0770/claims/2026_10_12_plasma_ai|a partial claim page]]).
+A note posted to Zenodo on 24 October 2026 under the name Dr Vengy states
+the same bound under that half-plane and credits the implication to Plasma
+AI
+([[problems/integer_sequences/E0770/claims/2026_10_24_dr_vengy|a partial claim page]]).
+Dillon MacKenzie's preprint of 21 November 2026 claims the third question
+for every fixed $\epsilon>0$ through a bound for the least prime primitive
+root under the generalized Riemann hypothesis
+([[problems/integer_sequences/E0770/claims/2026_11_21_mackenzie|a partial claim page]]).
+The note results/0770 of Manan Gupta's erdos-notes collection, first public
+on 23 November 2026, claims Korsky's bound with every constant $A>4$ in
+place of $C$, crediting the deduction to Korsky
+([[problems/integer_sequences/E0770/claims/2026_11_23_gupta|a partial claim page]]),
+and Plasma AI's native claim L293, at tier 1, proves that bound from
+Lamzouri, Li and Soundararajan's refereed Theorem 1.1, part (2), following
+the note's argument; it has no claim page of its own. Steven Enamakel's
+repository erdos-770, public on GitHub from 24 November 2026, states in Lean
+the bound with the constant $420$ for every $n\ge2$ and the third question,
+under hypotheses that the generalized Riemann hypothesis gives and with the
+riemann-hypothesis repository's proof imported
+([[problems/integer_sequences/E0770/claims/2026_11_24_enamakel|a partial claim page]]).
+These address only the third question; the first two stay open. The
+historical bounds and unboundedness below do not answer the three questions.
+Erdős expected infinitely many $h(n)=3$, which would give a negative answer to
+the second question. That infinitude is itself unresolved in the sources this
+page cites.
 
 **Source.** [T. F. Bloom, Erdős Problem #770](https://www.erdosproblems.com/770),
 accessed 5 September 2026, and
@@ -124,9 +158,22 @@ claimed.
 
 ## Current assessment
 
-The recorded partial result, the claim page
-[[problems/integer_sequences/E0770/claims/2026_07_24_zeng|Zeng 2026]],
-addresses only the range $\epsilon>1/2$ of the third question.
+Seven recorded partial claims, all pending, address the third question. The
+claim page
+[[problems/integer_sequences/E0770/claims/2026_07_24_zeng|Zeng 2026]]
+addresses only the range $\epsilon>1/2$. The other six, below in the order
+of their dates, cover every fixed $\epsilon>0$: Korsky's notes, MacKenzie's
+preprint, the note results/0770 and Enamakel's repository through the
+generalized Riemann hypothesis for Dirichlet $L$-functions, and Plasma AI's
+claim and Dr Vengy's note through OpenAI's half-plane
+$\operatorname{Re}s>7/8$, which that hypothesis contains; the library
+accepts
+[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]. By
+their dates, among the claims recorded here, Korsky's notes are the first on
+the route through the generalized Riemann hypothesis and the first to state
+the range $\epsilon>1/(4\sqrt e)$ without hypothesis, and Plasma AI's text is
+the first on the route through the half-plane $\operatorname{Re}s>7/8$.
 
 The result page
 [[../library/integer_sequences/zeng_2026_collective_coprimality_threshold/partial_threshold_theorem|ordinary
@@ -159,9 +206,9 @@ here.
 
 The OpenAI mathematics release of September and October 2026 names no Erdős
 problem in connection with this one. Three of its manuscripts, each held in
-this library, touch the third question only as possible inputs. *The
-Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s)>7/8* (30 September
-2026; its
+this library, touch the third question only as inputs; the first is the
+input of Plasma AI's claim, below. *The Quasi-Riemann Hypothesis:
+A Zero-Free Half-Plane Re(s)>7/8* (30 September 2026; its
 [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|card]])
 states that no Dirichlet $L$-function, and no finite-order Hecke
 $L$-function over $\mathbb Q(\sqrt{-3})$, has a zero in
@@ -180,14 +227,15 @@ release's Lean catalog lists comparator statements for the $7/8$ half-plane
 the Siegel-zero gap, none of the applications among them; the 5 October
 manuscript has no Lean entry; nothing of the family was built or audited in
 this repository, and the cards record the claims as the release states them.
-None of this sharpens the partial claim above. In Zeng's argument the
-least-nonresidue lemma $n(q)<\sqrt q+1$ enters only the branch with $n$ odd,
-where $P(n)=2$ and the third question is vacuous; the barrier at
-$\epsilon=1/2$ comes from the case of a prime divisor $q>M^2$ of the
-collective gcd, excluded by the count $C(M)>n$ of reduced fractions, which
-needs $M>\sqrt n$. The release makes no argument for those large prime
-divisors, and no claim page records it: it asserts no result about this
-problem.
+The release's results do not by themselves sharpen Zeng's partial claim. In
+Zeng's argument the least-nonresidue lemma $n(q)<\sqrt q+1$ enters only
+the branch with $n$ odd, where $P(n)=2$ and the third question is vacuous;
+the barrier at $\epsilon=1/2$ comes from the case of a prime divisor
+$q>M^2$ of the collective gcd, excluded by the count $C(M)>n$ of reduced
+fractions, which needs $M>\sqrt n$. The release makes no argument for those
+large prime divisors and asserts no result about this problem; by the dates,
+the product count with a character-nonresidue bound below, which addresses
+them, is Korsky's.
 
 Samuel Korsky's manuscript of 5 August 2026 is filed as a partial claim on
 [[problems/discrete_geometry/E0769/_index|Problem 769]]
@@ -200,14 +248,144 @@ $$
 P(n)\le h(n)\le\max\{P(n),n^{1/(4\sqrt e)+\varepsilon}\},
 $$
 
-and under GRH $h(n)\le\max\{P(n),C(\log n)^2\}$. So $P(n)>n^\epsilon$
-implies $h(n)=P(n)$ for all sufficiently large $n$, for every fixed
-$\epsilon>1/(4\sqrt e)=0.1516\ldots$ unconditionally and for every fixed
-$\epsilon>0$ under GRH, a wider range than the $\epsilon>1/2$ of Zeng's
+and under the generalized Riemann hypothesis for Dirichlet $L$-functions, a
+theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]),
+$h(n)\le\max\{P(n),C(\log n)^2\}$. So the notes claim, on the unrefereed
+argument of the manuscript as they apply it, that $P(n)>n^\epsilon$ implies
+$h(n)=P(n)$ for all sufficiently large $n$, for every fixed
+$\epsilon>1/(4\sqrt e)=0.1516\ldots$ by the first bound and for every fixed
+$\epsilon>0$ by the second, a wider range than the $\epsilon>1/2$ of Zeng's
 claim. The manuscript's theorems bound $c(n)$, not $h(n)$; the application is
-stated only in the post's notes, no claim page on this problem records it, and
-its proof has not been reviewed here. It leaves
-the density question and the question on $\liminf h(n)$ open.
+stated only in the post's notes,
+[[problems/integer_sequences/E0770/claims/2026_08_05_korsky|a partial claim page]]
+records it, and its proof has not been reviewed here. It leaves the density
+question and the question on $\liminf h(n)$ open.
+
+Plasma AI's text of 12 October 2026, written for this page, pushed that day
+to the corpus's repository, plasma-ai/erdos, and merged into its default
+branch on 13 October
+([[problems/integer_sequences/E0770/claims/2026_10_12_plasma_ai|its claim page]]),
+states, assuming the zero-free half-plane $\operatorname{Re}s>7/8$ for
+Dirichlet $L$-functions of
+[[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|Theorem
+1.1 of OpenAI's manuscript of 30 September 2026]], that for some absolute
+constant $C$ and all sufficiently large $n$
+
+$$
+P(n)\le h(n)\le\max\{P(n),\lceil C(\log n)^8\rceil\},
+$$
+
+and so the third question for every fixed $\epsilon>0$. Without that
+assumption it states the third question for every fixed
+$\epsilon>1/(4\sqrt e)$, through Pollack's bound for prime character
+nonresidues, a range that the notes of Korsky's post state before it. Its
+argument places the integers up to the right-hand side in the subgroup
+$\{x:x^n=1\}$ of $\mathbf F_r^\times$ for a prime $r$ dividing the gcd up to
+it, bounds $r$ by $n^2$ with products of distinct small primes whose count
+it asserts, and takes a prime outside the subgroup below a constant times
+$(\log r)^8$ from the half-plane by what it calls the standard
+least-nonresidue argument, without writing that step out: an observation
+with a sketch, not a written proof. The bound is weaker in form than
+Korsky's and the note's: the exponent of $\log n$ is $8$, not $2$, and the
+constant is some $C$, not every $A>4$. By the dates, the product count with
+a character-nonresidue bound is Korsky's; the subgroup step is in Erdős's
+1974 lemma and Zeng's claim of 24 July 2026. The zero-free theorem is
+OpenAI's, and the use of the half-plane for this problem and the text are
+Plasma AI's.
+
+A note posted to Zenodo on 24 October 2026 under the name Dr Vengy
+([[problems/integer_sequences/E0770/claims/2026_10_24_dr_vengy|its claim page]])
+claims the same bound, with an absolute constant, assuming that neither
+$\zeta$, apart from its pole, nor any nonprincipal Dirichlet $L$-function
+vanishes in $\operatorname{Re}s>7/8$, and so the third question for every
+fixed $\epsilon>0$. It writes out the escape of a prime below a constant
+times $(\log r)^8$ from a proper subgroup by a smoothed explicit formula and
+the count of products of distinct primes. It says that Plasma AI had noted
+the implication before, citing Plasma AI's research notes of October 2026 on
+erdosproblems.ai, and that it is an exposition rather than a claim of
+novelty. Its proof was not checked here.
+
+Dillon MacKenzie's preprint, posted to Zenodo on 21 November 2026
+([[problems/integer_sequences/E0770/claims/2026_11_21_mackenzie|its claim page]]),
+states the answer yes to the third question for every fixed $\epsilon>0$ by
+another route. In its argument McGown, Treviño and Trudgian's bound for the
+least prime primitive root under the generalized Riemann hypothesis for
+Dirichlet $L$-functions, which it says Alpöge's proof supplies, excludes the
+prime divisors $r\le n^2$ of the gcd up to $P(n)$, and a count of products
+of small primes excludes the larger ones. It states no polylogarithmic bound
+and credits Korsky's notes with the implication under that hypothesis. A
+Lean file published with it on the same day states the arithmetic
+reduction, with the primitive roots, the count of products, Fermat's
+congruence and the bound on roots modulo a prime as hypotheses; it was not
+built here, and the preprint's proof was not checked here.
+
+The note results/0770 of Manan Gupta's
+[[../library/number_theory/gupta_2026_erdos_problem_notes/_index|erdos-notes collection]],
+first public on 23 November 2026
+([[problems/integer_sequences/E0770/claims/2026_11_23_gupta|its claim page]]),
+claims $P(n)\le h(n)\le\max\{P(n),\lfloor A(\log n)^2\rfloor\}$ for every
+$A>4$ and all large $n$, under the Riemann hypothesis and the generalized
+Riemann hypothesis for Dirichlet $L$-functions, which it uses only for
+nonprincipal characters modulo primes $q\ge3000$; both are theorems, so it
+claims the bound without hypothesis. It credits the deduction to Korsky
+("The mathematical deduction here is his") and claims as its own the
+discharge of the hypotheses, the explicit constant and a self-contained
+count. The collection is AI-assisted and unrefereed, and the note's proof
+was not checked here.
+
+Steven Enamakel's repository erdos-770, public on GitHub from 24 November
+2026
+([[problems/integer_sequences/E0770/claims/2026_11_24_enamakel|its claim page]]),
+states in Lean, with the formal-conjectures definition of $h$ and its body
+of the third question, that $h(n)\le\max\{P(n),\lceil420(\log n)^2\rceil\}$
+for every $n\ge2$, and the third question for every fixed $\epsilon>0$. It
+states each with a Lean proof, not built here, in three forms: from a form
+of Bach's subgroup bound that another of the author's repositories states,
+with a Lean proof, under the generalized Riemann hypothesis; from the
+nonvanishing of Dirichlet $L$-functions in $\operatorname{Re}s>1/2$ as a
+hypothesis; and, in a file outside its default build, from the
+riemann-hypothesis repository's Lean theorem, with eight `native_decide`
+axioms from the author's other repository by its own report. From 25
+November it adds the constant $200$. Its README says that the implication is
+not its own, citing Korsky's notes and Dr Vengy's note, and claims as its own
+the Lean proof and the explicit constant for every $n\ge2$. Nothing of it
+was built here.
+
+The native claim
+[[theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/_index|L293]],
+at tier 1, proves the note's statement, and so the answer yes to the third
+question for every fixed $\epsilon>0$. Its proof takes a prime outside the
+subgroup $\{x:x^n=1\}$ of $\mathbf F_q^\times$ from
+[[../library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/theorem_1_1|Theorem
+1.1 of Lamzouri, Li and Soundararajan]] (Math. Comp. 2015), proved under the
+generalized Riemann hypothesis, a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]),
+and counts products of distinct small primes inside the subgroup as the note
+does. It cites nothing from Korsky's manuscript, which was not consulted for
+it, and has no claim page of its own, since the claims above came first. It
+leaves the first two questions open.
+
+The argument for the bound under the generalized Riemann hypothesis is
+credited to Samuel Korsky for the subgroup and product-counting argument and
+to Lamzouri, Li and Soundararajan's Theorem 1.1 for the analytic input. The
+credit search recorded on the card of L293 found these statements, each as
+its source prints it: the lemma on p. 199 of Erdős's 1974 paper, proved by
+placing $1,\ldots,n+1$ among the roots of $x^n\equiv1$ modulo a prime that
+divides the gcd up to $n+1$, a step of a bound on decompositions of the cube
+that Erdős introduces as an improvement "due to BURGESS and myself";
+Ankeny's bound $O((\log q)^2)$ of 1952 and Bach's $(1+o(1))(\log q)^2$ of
+1990 for the least prime outside a proper subgroup of
+$(\mathbb Z/q\mathbb Z)^*$ under the generalized Riemann hypothesis, as
+Lamzouri, Li and Soundararajan's §1.1 records them; post 663 of the
+erdosproblems.com forum thread, by StijnC on 21 September 2025, which
+proposes excluding large $k$ by counting $n^\epsilon$-smooth numbers when
+$2,\ldots,p$ are $k$-th powers modulo a prime dividing the gcd up to $p$;
+Zeng's claim of 24 July 2026, which counts reduced fractions inside the
+subgroup; and the note of 23 November 2026, with its constant $A>4$ and its
+statement that the Lean theorems make the bound unconditional.
 
 ## Known results
 
@@ -248,6 +426,45 @@ is exactly the first subquestion of #820.
 Erdős also reports an unpublished proof of the existence of densities
 for the values of $P(n)$, with total mass one. That reported result
 concerns $P$, not $h$; the corpus has no copy of its proof.
+
+The claims on the third question, each recorded on its claim page and none
+accepted, in the order of their dates:
+
+- 24 July 2026,
+  [[problems/integer_sequences/E0770/claims/2026_07_24_zeng|Zeng's claim]]:
+  $h(n)\le\max\{P(n),\lfloor\sqrt{4n}\rfloor+1\}$, so every fixed
+  $\epsilon>1/2$ (Recent partial result, below).
+- 5 August 2026,
+  [[problems/integer_sequences/E0770/claims/2026_08_05_korsky|the notes of Korsky's proof-claim post]]:
+  $h(n)\le\max\{P(n),n^{1/(4\sqrt e)+\varepsilon}\}$, so every fixed
+  $\epsilon>1/(4\sqrt e)$, and, under the generalized Riemann hypothesis
+  for Dirichlet $L$-functions, $h(n)\le\max\{P(n),C(\log n)^2\}$, so every
+  fixed $\epsilon>0$.
+- 12 October 2026,
+  [[problems/integer_sequences/E0770/claims/2026_10_12_plasma_ai|Plasma AI's text]]:
+  $h(n)\le\max\{P(n),\lceil C(\log n)^8\rceil\}$ assuming OpenAI's
+  half-plane $\operatorname{Re}s>7/8$, so every fixed $\epsilon>0$, and
+  every fixed $\epsilon>1/(4\sqrt e)$ without it, both sketched.
+- 24 October 2026,
+  [[problems/integer_sequences/E0770/claims/2026_10_24_dr_vengy|Dr Vengy's note]]:
+  the same bound under the same half-plane, credited to Plasma AI.
+- 21 November 2026,
+  [[problems/integer_sequences/E0770/claims/2026_11_21_mackenzie|MacKenzie's preprint]]:
+  every fixed $\epsilon>0$, through the least prime primitive root under
+  the generalized Riemann hypothesis, with a Lean file of the arithmetic
+  reduction.
+- 23 November 2026,
+  [[problems/integer_sequences/E0770/claims/2026_11_23_gupta|the note results/0770]]:
+  $h(n)\le\max\{P(n),\lfloor A(\log n)^2\rfloor\}$ for every $A>4$ and all
+  large $n$.
+- 24 November 2026,
+  [[problems/integer_sequences/E0770/claims/2026_11_24_enamakel|Enamakel's repository]]:
+  in Lean, $h(n)\le\max\{P(n),\lceil420(\log n)^2\rceil\}$ for every
+  $n\ge2$ and the third question, with the constant $200$ from 25 November.
+
+The native claim
+[[theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/_index|L293]],
+at tier 1, proves the bound of the note results/0770.
 
 ## Recent partial result
 
@@ -331,6 +548,12 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/remark_p199|erdos_1974_remarks_problems_number_theory / remark_p199]]
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/remark_p200|erdos_1974_remarks_problems_number_theory / remark_p200]]
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/threshold_comparison|erdos_1974_remarks_problems_number_theory / threshold_comparison]]
+- [[../library/number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / l_function_eq_zero_re]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / l_function_ne_zero_of_half_lt_re]]
+- [[../library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue]]
+- [[../library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/theorem_1_1|lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue / theorem_1_1]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/theorem_1_1|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12 / theorem_1_1]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8]]

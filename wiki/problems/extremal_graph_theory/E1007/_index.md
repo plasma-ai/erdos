@@ -149,10 +149,9 @@ at the repository's head of 2026-09-15 (the pinned link above) has 1,101 lines,
 is headed `leanprover/lean4:v4.29.1 mathlib v4.29.1` with `import Mathlib` its
 only import, and names House, Chaffee and Noble as informal authors and, as
 formal authors, the automated theorem-proving system Aristotle and Alexeev. It
-defines
-`IsUnitDistanceEmbedding G d f := Function.Injective f ∧ ∀ {u v}, G.Adj u v → dist (f u) (f v) = 1`,
-`HasUnitDistanceEmbedding G d := ∃ f, IsUnitDistanceEmbedding G d f` and
-`GraphDimension G := sInf {d | HasUnitDistanceEmbedding G d}`, proves
+defines `IsUnitDistanceEmbedding G d f` (an injective map sending adjacent
+vertices to points at distance $1$), `HasUnitDistanceEmbedding G d` (some such
+map into $\mathbb R^d$) and `GraphDimension G` (the least such $d$), proves
 `dim_K33_eq_4`, `K33_edges_final` (nine edges) and `edges_lt_9_embeds_in_3`
 (every graph with fewer than nine edges has a unit-distance embedding in
 $\mathbb R^3$), and ends with

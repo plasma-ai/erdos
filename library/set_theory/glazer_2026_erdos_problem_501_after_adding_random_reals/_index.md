@@ -8,7 +8,7 @@ desc: |
   independent of ZFC; a self-published draft with a public Lean development.
 license: Apache-2.0
 created: 2026-09-28T03:05:36Z
-updated: 2026-10-08T03:52:54Z
+updated: 2026-11-27T03:33:30Z
 ---
 
 # Glazer: Erdős Problem 501 after adding ω₂ random reals
@@ -188,7 +188,7 @@ the vendored Flypitch development. Read from the source:
    theorem, without boundedness).
 2. `erdos501_closed_size3`: the second question as asked, the independent
    set stated as `3 ≤ X.ncard`.
-3. `erdos501_hechler_of_CH`: from `(ℵ₁ : Cardinal) = 𝔠`, a family of
+3. `erdos501_hechler_of_CH`: from `(ℵ₁ : Cardinal.{u}) = 𝔠`, a family of
    bounded sets with `volume.toOuterMeasure (A x) < 1` and no infinite
    independent set; a theorem of ZFC at Mathlib level. Its docstring cites
    Hechler to Israel J. Math. 11 (1972), 231–248, a different paper from
@@ -197,7 +197,7 @@ the vendored Flypitch development. Read from the source:
 4. `erdos501_not_refutable`: `¬ (ZFC ⊨ᵇ ∼Erdos501)`.
 5. `erdos501_not_provable`: `¬ (ZFC ⊨ᵇ Erdos501)`.
 6. `erdos501_independent`: the conjunction of 4 and 5.
-7. `erdos501_sentence_faithful`: `(ZFSet ⊨ Erdos501)` if and only if the
+7. `erdos501_sentence_faithful`: `(ZFSet.{0} ⊨ Erdos501)` if and only if the
    Mathlib statement of the first question holds, namely that for every
    `A : ℝ → Set ℝ` with every `A x` bounded (`Bornology.IsBounded`) and of
    Lebesgue outer measure below one (`volume.toOuterMeasure (A x) < 1`)

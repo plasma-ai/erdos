@@ -6,7 +6,7 @@ desc: |
   as real x -> infinity, proved by the Lean file the bounty site Conjectures.io
   accepted, read here as text only.
 created: 2026-09-28T03:08:55Z
-updated: 2026-10-07T20:23:45Z
+updated: 2026-11-26T22:18:14Z
 ---
 
 ***
@@ -35,11 +35,11 @@ sufficiently large real $x$.
 
 **Formal statement.** Conjectures.io verified
 `Filter.Tendsto (fun x => Erdos416.V (2 * x) / Erdos416.V x) Filter.atTop (nhds 2)`
-with `Erdos416.V x` the cardinality of
-`(Finset.Icc 1 ⌊x⌋₊).filter (fun n => ∃ m : ℕ, m.totient = n)`, the
-formal-conjectures statement `erdos_416.parts.i`; there `m` ranges over
-$0$ as well, which contributes only the value $\varphi(0)=0$, excluded by the
-lower bound $1$, so the formal and the prose statements agree.
+with `Erdos416.V x` the number of integers $n$ with $1\le n\le\lfloor x\rfloor$
+for which some natural number $m$ has $\varphi(m)=n$, the formal-conjectures
+statement `erdos_416.parts.i`; there $m$ ranges over $0$ as well, which
+contributes only the value $\varphi(0)=0$, excluded by the lower bound $1$, so
+the formal and the prose statements agree.
 
 **Proof pointer.** The Lean file: `target` is discharged by
 `Erdos416Proof.Simplified.doubling_limit` (line 64526), which applies

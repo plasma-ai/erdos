@@ -9,14 +9,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T18:27:51Z
+updated: 2026-11-25T19:09:42Z
 ---
 
 # Problem 820
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0820/claims/_index|claims/]]: The 1 claim page of Problem 820, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0820/claims/_index|claims/]]: The 2 claim pages of Problem 820, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -128,7 +128,17 @@ proof claim of 16 July 2026 by Liam Price
 ([[problems/integer_sequences/E0820/claims/2026_07_16_price|claim page]]). It is
 a manuscript whose proof is credited to GPT 5.6 Sol Pro. Nobody has reviewed or
 published it, and its Lean formalization was not built here. It was the only
-proof claim on the erdosproblems.com thread.
+proof claim on the erdosproblems.com thread. Fan and Pollack's lower bound for
+$\omega^*(n)$, proved under the generalized Riemann hypothesis for Dirichlet
+$L$-functions, holds unconditionally, since that hypothesis is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), and
+the transfer of that bound by Erdős's Fermat argument, first stated, as far
+as found, in the note results/0820 of Manan Gupta's erdos-notes collection
+(23 November 2026), gives the infinitely-often lower bound with the constant
+$\log((1+\sqrt5)/2)$, recorded on
+[[problems/integer_sequences/E0820/claims/2025_10_15_fan_pollack|a partial claim page]]
+pending review.
 
 **Source.** [T. F. Bloom, Erdős Problem #820](https://www.erdosproblems.com/820),
 accessed 5 September 2026, and
@@ -152,9 +162,15 @@ an exhaustive openness certificate.
 The release card
 [[../library/primes/openai_2026_uniform_exclusion_landau_siegel_zeros/_index|on real zeros of Dirichlet L-functions]]
 names this problem only as background: its unverified theorem would exclude
-an exceptional zero that the construction behind the Fan–Pollack lower
-bound avoids, and it states nothing about $H(n)$ or $K(n)$, so it has no
-claim page here.
+an exceptional zero that the construction behind the unconditional
+Fan–Pollack lower bound avoids, and it states nothing about $H(n)$ or $K(n)$,
+so it has no claim page here. That exceptional zero does not exist: it would
+lie within $((2/5)\log x)^{-3/4}$ of the line $\operatorname{Re}s=1$, so
+inside $\operatorname{Re}s>1/2$ once $x$ is large, and no Dirichlet
+$L$-function vanishes there
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]).
 
 The later quantitative bounds have compiled deductions with a stated repair
 and source qualifications. They do not determine the growth constants or
@@ -200,7 +216,23 @@ which sketches $H(n)>\exp(n^{c/\log\log n})$ for infinitely many $n$, for some
 $c>0$. It starts from Proposition 10 of Adleman, Pomerance and Rumely (Ann.
 of Math. (2) 117 (1983), 173–206), which gives $\omega^*(n)>n^{c/\log\log n}$
 infinitely often, and applies the same Fermat argument. Fan and Pollack's
-Theorem 1.1 makes the constant $0.6736\log2$.
+Theorem 1.1 makes the constant $0.6736\log2$ by its first bound; its second
+bound, below, gives $\log((1+\sqrt5)/2)$. Van Doorn's comment of 17 July 2026
+in the same thread points out the first: Fan and Pollack, he writes, prove
+"that one can take $c = 0.67 \cdot \log 2$" in the Adleman–Pomerance–Rumely
+result, "and hence in the lower bound here as well". The comment does not
+mention their second bound, proved under the generalized Riemann hypothesis
+for Dirichlet $L$-functions. The step from that bound to $H(n)$ was first
+stated, as far as found, in the note results/0820 of Manan Gupta's
+[[../library/number_theory/gupta_2026_erdos_problem_notes/_index|erdos-notes collection]],
+first public on 23 November 2026, which assumes that hypothesis for every
+Dirichlet $L$-function, imprimitive characters included; the collection is
+AI-assisted and unrefereed. A search of 2026-11-25 for earlier statements of
+the step covered the corpus's own library and the problem's sources, the
+cached erdosproblems.com pages, thread and proof claims, arXiv, the
+formal-conjectures files, the community database and public repositories of
+AI-assisted work; it did not cover MathSciNet, zbMATH, books or the survey
+literature outside the library, and it found none.
 
 For $\omega^*(n)=\#\{p\text{ prime}:p-1\mid n\}$,
 [[../library/integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/theorem_1_1|Fan–Pollack's Theorem 1.1]]
@@ -219,8 +251,19 @@ The canonical source is arXiv:2510.14167v1, dated 15 October 2025. The
 compares the accepted-author version and records the publication in
 *Integers* **26A** (2026), #A9.
 The reconstructed argument records its concentration-estimate repair
-and exact numerical comparison; the GRH-conditional theorem is kept
-separate from the unconditional result used here.
+and exact numerical comparison. The same theorem proves, under the
+generalized Riemann hypothesis for Dirichlet $L$-functions,
+$\omega^*(n)>\exp((\log\varphi+o(1))\log n/\log\log n)$ for infinitely many
+$n$, where $\varphi=(1+\sqrt5)/2$. That hypothesis is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+this bound holds unconditionally. The transfer by the same Fermat argument,
+which the note results/0820 states, gives
+$H(n)>\exp(n^{(\log\varphi-\epsilon)/\log\log n})$ for every
+$\epsilon>0$ and infinitely many $n$, with $\log\varphi=0.4812\ldots$ above
+$0.6736\log2=0.4669\ldots$;
+[[problems/integer_sequences/E0820/claims/2025_10_15_fan_pollack|a partial claim page]]
+records it, pending review.
 
 The public manuscript
 [[../library/integer_sequences/price_2026_coprime_power_differences/_index|Coprime Power Differences]],
@@ -259,7 +302,10 @@ c_H=\limsup_{n\to\infty}
 \frac{\log\log H(n)\,\log\log n}{\log n}
 $$
 
-and proves $0.6736\log2\le c_H\le\log2$. The definition of a finite
+and proves $0.6736\log2\le c_H\le\log2$. If the lower bound of
+[[problems/integer_sequences/E0820/claims/2025_10_15_fan_pollack|Fan and Pollack's claim]]
+also holds, the same argument gives $\log\varphi\le c_H\le\log2$. The
+definition of a finite
 limit superior gives precisely the infinitely-often lower and eventual
 upper inequalities in the question, for every $\epsilon>0$. Similarly
 there is a constant $c_K$ with $c_H\le c_K\le\log2$. Neither the values
@@ -338,6 +384,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/_index|erdos_1974_remarks_problems_number_theory]]
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/equation_3|erdos_1974_remarks_problems_number_theory / equation_3]]
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/threshold_comparison|erdos_1974_remarks_problems_number_theory / threshold_comparison]]
+- [[../library/number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / l_function_eq_zero_re]]
 - [[../library/primes/openai_2026_uniform_exclusion_landau_siegel_zeros/_index|openai_2026_uniform_exclusion_landau_siegel_zeros]]
 
 <!-- END problem library links -->

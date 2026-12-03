@@ -1,0 +1,25 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 272
+desc: |
+  Asks for the largest number of subsets of $\{1,\ldots,N\}$ whose pairwise
+  intersections are all non-empty arithmetic progressions.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 272
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Let $N\geq 1$. What is the largest $t$ such that there are
+$A_1,\ldots,A_t\subseteq \{1,\ldots,N\}$ with $A_i\cap A_j$ a non-empty
+arithmetic progression for all $i\neq j$?
+
+**Formulation.** The sets $A_1,\ldots,A_t$ are read as distinct, as Erdős and
+Graham, Simonovits and Sós, Szabó, Yang and the formal-conjectures statement
+count them. Read as Bloom's catalog words it, the question allows repeats, and
+then no largest $t$ exists (take every $A_i=\{1\}$).
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

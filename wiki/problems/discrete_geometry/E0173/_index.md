@@ -10,14 +10,14 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-17T23:31:29Z
+updated: 2026-11-26T05:30:05Z
 ---
 
 # Problem 173
 
 [[problems/discrete_geometry/_index|..]]
 
-[[problems/discrete_geometry/E0173/claims/_index|claims/]]: The 4 claim pages of Problem 173, one per claimant's result; the problem's standing derives from them.
+[[problems/discrete_geometry/E0173/claims/_index|claims/]]: The 7 claim pages of Problem 173, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -26,31 +26,56 @@ triangle $T$, there is a monochromatic congruent copy of $T$.
 
 **Status.** Solved: an accepted full claim settles the problem, whether or not
 three distinct collinear points count as a triangle. Bloom's catalog labeled
-the problem OPEN (page last edited 16 October 2025). Plasma AI proves that every
-two-coloring of the plane has a monochromatic congruent copy of every triangle,
-collinear triples of distinct points included, except at most one, which is
-then equilateral; that claim, on
+the problem OPEN (page last edited 16 October 2025). The problem has seven
+claim pages, two full and five partial; each says how its date is known, and
+they are listed here in the order of those dates. The 1975 colloquium paper of
+Erdős, Graham, Montgomery, Rothschild, Spencer and Straus, published in a
+proceedings volume in 1975, gives several triangle families. It is on
+[[problems/discrete_geometry/E0173/claims/1975_01_01_erdos_graham_montgomery_rothschild_spencer_straus|EGMRSS 1975]]
+with status claimed. Shader's refereed theorem, published in May 1976, shows
+that every right triangle, and every triangle of two further one-parameter
+families, has a monochromatic congruent copy in every two-coloring of the
+plane. It is on
+[[problems/discrete_geometry/E0173/claims/1976_05_01_shader|Shader 1976]],
+accepted on the refereed publication alone. Currier, Moore and Yip's refereed
+theorem, first posted to arXiv on 22 February 2024, shows that three equally
+spaced collinear points, and every $(\alpha,2\alpha,x\alpha)$ triangle with
+$1\le x\le3$, appear monochromatically. It is on
+[[problems/discrete_geometry/E0173/claims/2024_02_22_currier_moore_yip|Currier, Moore and Yip 2024]],
+accepted on the refereed publication alone. Plasma AI proves, in a
+formalization repository on record as public on 19 October 2026, that every
+two-coloring of the plane has a monochromatic congruent copy of every
+triangle, collinear triples of distinct points included, except at most one,
+which is then equilateral; that claim, on
 [[problems/discrete_geometry/E0173/claims/2026_10_19_plasma_ai|the Plasma AI page]],
 is accepted on this corpus's rebuild, Comparator check and kernel replay of its
 Lean formalization, a graded review of the formal statements and the sign-off
 of Jacob Parish at Plasma AI. Its prose argument has an independent
-whole-conclusion review and a separate passing grade. Three results decide the
-question for particular triangles and are recorded
-as partial claims. Shader's refereed
-theorem of 1976 shows that every right triangle, and every triangle of two
-further one-parameter families, has a monochromatic congruent copy in every
-two-coloring of the plane. It is on
-[[problems/discrete_geometry/E0173/claims/1976_05_01_shader|Shader 1976]],
-accepted on the refereed publication alone. The 1975 colloquium paper of Erdős,
-Graham, Montgomery, Rothschild, Spencer and Straus gives further triangle
-families. It is on
-[[problems/discrete_geometry/E0173/claims/1975_01_01_erdos_graham_montgomery_rothschild_spencer_straus|EGMRSS 1975]]
-with status claimed. The paper appeared in a proceedings volume. Currier, Moore
-and Yip's refereed theorem of 2024 shows that three equally spaced collinear
-points, and every $(\alpha,2\alpha,x\alpha)$ triangle with $1\le x\le3$, appear
-monochromatically. It is on
-[[problems/discrete_geometry/E0173/claims/2024_02_22_currier_moore_yip|Currier, Moore and Yip 2024]],
-accepted on the refereed publication alone.
+whole-conclusion review and a separate passing grade. Till Rauch-Müller and
+Arsenii Sagdeev's unrefereed preprint, submitted to arXiv on 9 November 2026,
+claims that every triangle with two sides in ratio $\sqrt{7/3}$, and each of
+$32$ listed triangles with vertices on the triangular lattice, has a
+monochromatic congruent copy in every two-coloring of the plane, by finite
+configurations on that lattice. It is on
+[[problems/discrete_geometry/E0173/claims/2026_11_09_rauch_muller_sagdeev|Rauch-Müller and Sagdeev 2026]]
+with status claimed. Anton Bernshteyn and Hemanshu Kaul's claim is known
+from a footnote of that preprint, which dates its page to the same day: the
+footnote reports their proof that every measurable two-coloring of the plane
+has a monochromatic copy of each non-equilateral triangle, of which
+Bernshteyn told its authors in August 2026, and their manuscript in
+preparation, said to contain a proof of the conjecture; no text of the work
+was found. It is on
+[[problems/discrete_geometry/E0173/claims/2026_11_09_bernshteyn_kaul|Bernshteyn and Kaul 2026]],
+a pending full claim, with status claimed. Henry Bass's repository
+euclidean-chromatic-transfer states, in an unrefereed manuscript, that every
+collinear triple with algebraic ratio and every triangle with algebraic side
+ratios whose shortest side is at most $0.88465$ times its longest has a
+monochromatic congruent copy in every two-coloring of the plane, in files
+dated 14 and 15 October 2026 by GitHub's records; the day it became public is
+not on record, and its claim page is dated 15 November 2026, the earliest day
+on which a public record found shows it cited in public. It is on
+[[problems/discrete_geometry/E0173/claims/2026_11_15_bass|Bass 2026]] with
+status claimed.
 
 **Source.** [erdosproblems.com/173](https://www.erdosproblems.com/173), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #173,
@@ -95,19 +120,30 @@ that paper, Graham's 2017 survey of Euclidean Ramsey theory, Currier, Moore and
 Yip's 2024 paper and the 2025 computational paper of Mundinger and coauthors,
 and the proof-claim tab was empty on 6 October 2026.
 
-**Settled triangles.** The three claim pages named under Status record the
-triangles for which the question is decided: Shader's right triangles, the
+**Settled triangles.** The five partial claim pages named under Status record
+the triangles for which the question is decided: Shader's right triangles, the
 triangles with sides $a$, $b$, $\sqrt{b^2+2a^2}$, $2b>a$, and the triangles with
 sides $a$, $b$, $\sqrt{4b^2-a^2}$, $\sqrt{3/2}\,b<a<\sqrt{5/2}\,b$ (refereed,
 accepted); the families of the 1975 paper (triangles with a side ratio
 $2\sin(\theta/2)$ for $\theta$ equal to $30$, $72$, $90$ or $120$ degrees,
 triangles with an angle of $30$ or $150$ degrees, the degenerate triples
 $(a,2a,3a)$ and right triangles with $b^2/a^2$ rational; a proceedings volume,
-claimed); and the degenerate triangle $\ell_3$ of three equally spaced collinear
+claimed); the degenerate triangle $\ell_3$ of three equally spaced collinear
 points with the $(\alpha,2\alpha,x\alpha)$ triangles, $1\le x\le3$, of Currier,
-Moore and Yip (refereed, accepted). Each decides that the triangles it names are
-not the exceptional triangle of any coloring; none bears on whether one coloring
-can miss two other triangles.
+Moore and Yip (refereed, accepted); the triangles with two sides in ratio
+$\sqrt{7/3}$ and $32$ listed triangles with vertices on the triangular
+lattice, of Rauch-Müller and Sagdeev's preprint (unrefereed, claimed); and the
+collinear triples $\{0,a,a+b\}$ with $a/b$ algebraic and the triangles with
+algebraic side ratios whose shortest side is at most $0.88465$ times the
+longest, of Bass's manuscript (unrefereed, claimed). Each decides that the
+triangles it names are not the exceptional triangle of any coloring; none
+decides by itself whether one coloring can miss two triangles outside the
+families named. The 1975 paper prints the angle $72$ degrees in its list,
+but $36$ is meant, as Rauch-Müller and Sagdeev's preprint also says: the
+isosceles triangle with angles of $36$, $72$ and $72$ degrees is the case
+$\alpha=36^\circ$ of family (v) of the paper's Theorem 9, on which its
+Corollary 10 and the list rest, while the isosceles triangle with vertical
+angle $72$ degrees lies in none of that theorem's families.
 
 **Results without a claim page.** Jelínek, Kynčl, Stolař and Valla,
 Combinatorica 29 (2009), 699--718, prove the statement under restricted
@@ -120,9 +156,26 @@ equilateral triangles of at most one side missed
 ([[../library/discrete_geometry/jelinek_2009_monochromatic_triangles_two_colored_plane/theorem_3_20|Theorem 3.20]]).
 Those results restrict the colorings, so they decide no triangle for all
 two-colorings and settle no instance of the question; they rule out the natural
-candidate counterexamples. Frankl and Rödl's 1986 theorem that all triangles are
-Ramsey concerns high dimensions and every number of colors and settles no
-instance of the two-dimensional two-color question. The 1975 paper's Theorem 28
+candidate counterexamples. Shkredov's 2015 preprint gives, for measurable
+two-colorings only, Bessel-function criteria under which a triangle or a
+collinear triple has a monochromatic copy
+([[../library/discrete_geometry/shkredov_2015_problems_euclidean_ramsey_theory/theorem_1|Theorem 1]]);
+it too restricts the colorings and settles no instance of the question.
+Alper Ferudun's Zenodo deposit
+[doi:10.5281/zenodo.23426780](https://doi.org/10.5281/zenodo.23426780),
+whose record Zenodo created at 22:13 UTC on 16 October 2026 and whose
+publication date, entered by the depositor, is 17 October 2026, states,
+unrefereed and AI-assisted as its description says, that a measurable
+coloring by parallel layers, $\chi(x,y)=f(y)$, essentially avoids at most one
+equilateral side length, so that every non-equilateral three-point
+configuration, collinear ones included, occurs monochromatically in such a
+coloring and in any coloring that agrees with one off a null set; it says
+that it does not settle the conjecture for arbitrary two-colorings. It too
+restricts the colorings and settles no instance of the question, and nothing
+of it was checked here.
+Frankl and Rödl's 1986 theorem that all triangles are Ramsey concerns high
+dimensions and every number of colors and settles no instance of the
+two-dimensional two-color question. The 1975 paper's Theorem 28
 shows that the least planar witness set for the triangle $(1,1,x)$ grows without
 bound as $x\to1$, a limit on finite methods rather than a result on the
 question. Graham's survey and the computational search of Mundinger and
@@ -135,8 +188,9 @@ two-coloring of the plane misses equilateral triangles of two different sides,
 and every three distinct points that are not the vertices of an equilateral
 triangle, collinear ones included, have a monochromatic congruent copy, so
 every two-coloring misses at most one triangle. Proof
-coverage of the three external partial claims is at statement level: no proof
-of those claim pages' theorems is checked by this corpus. The stronger form in
+coverage of the five external partial claims is at statement level: no proof
+of those claim pages' theorems is checked by this corpus, and of the pending
+full claim of Bernshteyn and Kaul no text was found. The stronger form in
 which one color class contains every triangle with at most one equilateral
 exception is not addressed.
 
@@ -156,7 +210,10 @@ holds an independent review and a separate passing grade, examined on
 avoidance of equilateral sides $1,x$ for every $x\ne1$: a Bessel bound
 treats separated scales and the
 [[research/leads/equilateral_two_scale/circle_exclusion|circle argument]]
-treats the remaining window. The
+treats the remaining window. An unpublished proof of the statement this
+gives for measurable colorings, and of the conjecture, is reported
+([[problems/discrete_geometry/E0173/claims/2026_11_09_bernshteyn_kaul|Bernshteyn and Kaul's claim page]]).
+The
 [[research/leads/equilateral_two_scale/unit_templates|function-field
 finite-cover argument]] supplies a unit-vector template for the algebraic
 closure of $\mathbb Q(x)$. The
@@ -172,7 +229,12 @@ formulation. It is the accepted
 whose Lean formalization, external to this repository's Lean closure, is
 digested on
 [[../library/discrete_geometry/plasma_ai_2026_monochromatic_triangles_two_colorings_plane/_index|its source card]].
-No native claim card states the result.
+No native claim card states the result. Henry Bass's manuscript, in files
+of 14 October 2026, carries two-color, three-point constraints from a
+coloring to its averaged law, with a proof, in its Theorem 2.1, and states
+the binary transfer for triangles with algebraic side ratios as a theorem of
+equivalence with measurable colorings whose proof is headed "Sketch"
+([[problems/discrete_geometry/E0173/claims/2026_11_15_bass|his claim page]]).
 
 <!-- BEGIN problem library links -->
 
@@ -230,6 +292,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/discrete_geometry/jelinek_2009_monochromatic_triangles_two_colored_plane/theorem_3_3|jelinek_2009_monochromatic_triangles_two_colored_plane / theorem_3_3]]
 - [[../library/discrete_geometry/mundinger_2025_neural_discovery_mathematics_do_machines_dream/_index|mundinger_2025_neural_discovery_mathematics_do_machines_dream]]
 - [[../library/discrete_geometry/mundinger_2025_neural_discovery_mathematics_do_machines_dream/variant_4|mundinger_2025_neural_discovery_mathematics_do_machines_dream / variant_4]]
+- [[../library/discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/_index|openai_2026_euclidean_plane_not_five_colorable]]
 - [[../library/discrete_geometry/patel_2025_biggest_open_problem_euclidean_ramsey_theory/_index|patel_2025_biggest_open_problem_euclidean_ramsey_theory]]
 - [[../library/discrete_geometry/patel_2025_biggest_open_problem_euclidean_ramsey_theory/theorem_2_12|patel_2025_biggest_open_problem_euclidean_ramsey_theory / theorem_2_12]]
 - [[../library/discrete_geometry/patel_2025_biggest_open_problem_euclidean_ramsey_theory/theorem_2_13|patel_2025_biggest_open_problem_euclidean_ramsey_theory / theorem_2_13]]

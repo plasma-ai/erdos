@@ -3,7 +3,7 @@ name: additive_bases
 title: "Additive Bases and Sidon Sets"
 desc: "Sources filed under Additive Bases and Sidon Sets, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-16T07:23:06Z
+updated: 2026-11-25T19:10:07Z
 ---
 
 # Additive Bases and Sidon Sets
@@ -321,6 +321,10 @@ number plus a power of two, using at most 2^13.
 
 [[additive_bases/hou_2026_improved_upper_bound_finite_sidon_sets/_index|hou_2026_improved_upper_bound_finite_sidon_sets/]]: Reports a vector-valued smoothing bound for finite Sidon sets with coefficient below 0.9435 at the fourth-root scale.
 
+[[additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/_index|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/]]: Constructs, for every large N, a maximal Sidon set in {1,...,N} with
+O(N^{1/3}) elements, by a quadratic Sidon seed with periodically labeled
+anchors, and checks the bound with a Lean proof.
+
 [[additive_bases/huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144/_index|huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144/]]: Proves 144 is the largest interval length with a maximal Sidon set of exactly
 eight elements, by an explicit ruler and a computer-assisted exclusion, giving
 E156 an exact eight-element data point.
@@ -621,6 +625,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_bases/E0345/_index|E0345]]
   - [[../wiki/problems/additive_bases/E0349/_index|E0349]]
   - [[../wiki/problems/additive_bases/E0354/_index|E0354]]
+- [[number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+  - [[../wiki/problems/additive_bases/E0030/_index|E0030]]
 - [[number_theory/guy_1991_western_number_theory_problems/_index|guy_1991_western_number_theory_problems]]
   - [[../wiki/problems/additive_bases/E0039/_index|E0039]]
   - [[../wiki/problems/additive_bases/E0044/_index|E0044]]
@@ -640,6 +646,9 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_bases/E0530/_index|E0530]]
   - [[../wiki/problems/additive_bases/E0707/_index|E0707]]
   - [[../wiki/problems/additive_bases/E0861/_index|E0861]]
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+  - [[../wiki/problems/additive_bases/E0010/_index|E0010]]
+  - [[../wiki/problems/additive_bases/E0030/_index|E0030]]
 - [[primes/chen_2023_conjecture_erdos_p_2_k/_index|chen_2023_conjecture_erdos_p_2_k]]
   - [[../wiki/problems/additive_bases/E0016/_index|E0016]]
 - [[primes/erdos_1950_integers_form_related_problems/_index|erdos_1950_integers_form_related_problems]]

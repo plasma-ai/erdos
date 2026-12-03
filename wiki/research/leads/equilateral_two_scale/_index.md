@@ -14,7 +14,7 @@ research_state: closed
 review_status: reviewed
 last_reviewed: 2026-10-17
 created: 2026-10-16T14:00:00Z
-updated: 2026-10-17T08:30:38Z
+updated: 2026-11-26T05:30:05Z
 ---
 
 # Two Equilateral Scales in Two-Colorings of the Plane
@@ -61,7 +61,14 @@ unit-vector template for the transcendental rigidity argument.
 
 ***
 
-The project mathematics is credited to Plasma AI. The
+The project mathematics is credited to Plasma AI. Henry Bass's manuscript,
+in files of 14 October 2026, carries two-color, three-point constraints from
+a coloring to its averaged law, with a proof, in its Theorem 2.1, and states
+the binary transfer of step 5 for triangles with algebraic side ratios as a
+theorem of equivalence with measurable colorings whose proof is headed
+"Sketch"
+([[problems/discrete_geometry/E0173/claims/2026_11_15_bass|his claim page]]).
+The
 [[research/leads/equilateral_two_scale/evidence/verify/whole_conclusion/_index|whole-conclusion record]]
 retains an independent review and a separate PASS grade accepting
 **refutation-failed** for the complete seven-step argument below. The
@@ -78,9 +85,12 @@ records.
 
 [[problems/discrete_geometry/E0173/_index|Problem 173]] asks whether, in every
 two-coloring of the plane, every triangle with at most one exception has a
-monochromatic congruent copy. Its problem assessment records the status open,
-with three partial claim pages, none bearing on whether one coloring can miss
-two triangles. By Lemma 1.3 and Corollary 1.4 of
+monochromatic congruent copy. Its problem page records the problem as solved
+by the accepted Plasma AI claim, which is the result of this lead, a pending
+full claim known from a preprint's footnote, and five partial claim pages for
+particular triangles, none of which decides by itself whether one coloring
+can miss two triangles outside the families named. By
+Lemma 1.3 and Corollary 1.4 of
 [[../library/discrete_geometry/jelinek_2009_monochromatic_triangles_two_colored_plane/corollary_1_4|Jelínek, Kynčl, Stolař and Valla]],
 which they take from Erdős, Graham, Montgomery, Rothschild, Spencer and
 Straus, a coloring that contains a monochromatic equilateral triangle of
@@ -179,7 +189,7 @@ acceptance covers.
 
 The source inputs and project deductions retain their individual reading
 and review standing. In particular the source's accepted five-color bounds
-do not independently verify any part of this new conclusion.
+do not independently verify any part of this conclusion.
 
 The following unused alternative concerns the zebra-like class. It would
 give the measurable exclusion from a classification of measurable avoiders

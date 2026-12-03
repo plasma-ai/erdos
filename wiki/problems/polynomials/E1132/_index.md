@@ -12,14 +12,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-03T01:48:06Z
 ---
 
 # Problem 1132
 
 [[problems/polynomials/_index|..]]
 
-[[problems/polynomials/E1132/claims/_index|claims/]]: The 1 claim page of Problem 1132, one per claimant's result; the problem's standing derives from them.
+[[problems/polynomials/E1132/claims/_index|claims/]]: The 2 claim pages of Problem 1132, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -75,15 +75,22 @@ write-up. It claims the almost-everywhere $\limsup$ bound as asked. It also
 claims the first question with a constant that may depend on the point $x$. A
 companion note by the same claimant states that for a non-nested triangular
 array no constant uniform in the array can serve. For a single sequence, as the
-Statement is posed, the uniform reading is not settled. A comment on the claim
-objects that only the weaker, point-dependent variant is answered. The Statement
-does not fix the dependence of the $O(1)$ term, a point Tao [Ta26b] had already
-raised. In the reading of the Formulation the claim would settle only the second
-question. It is recorded, unadopted, as a partial claim on
-[[problems/polynomials/E1132/claims/2026_09_05_gu|its claim page]]. Tao [Ta26b]
-proves, for every $\omega(n)\to\infty$, a dense set of $x$ with
+Statement is posed, Gu's documents do not settle the uniform reading. A comment
+on the claim objects that only the weaker, point-dependent variant is answered.
+The Statement does not fix the dependence of the $O(1)$ term, a point Tao
+[Ta26b] had already raised. In the reading of the Formulation the claim would
+settle only the second question. It is recorded, unadopted, as a partial claim
+on [[problems/polynomials/E1132/claims/2026_09_05_gu|its claim page]]. Tao
+[Ta26b] proves, for every $\omega(n)\to\infty$, a dense set of $x$ with
 $L_n(x)\ge\frac2\pi\log n-\omega(n)$ for infinitely many $n$. This falls short
-of the constant the question asks for.
+of the constant the question asks for. A second partial claim,
+[[problems/polynomials/E1132/claims/2026_12_01_plasma_ai|Plasma AI's Lean-checked theorem]],
+public since 2026-12-01, claims that constant for a single sequence: the excess
+$L_n(x)-\frac2\pi\log n$ is unbounded above on a comeager subset of $(-1,1)$, so
+the first question, in the reading of the Formulation, has the answer yes with
+the constant $0$. That claim is accepted: this corpus built its Lean proof and
+replayed it in the kernel on 2026-12-02, and a graded statement review found
+that the Lean statement says what the claim says.
 
 **Source.** [erdosproblems.com/1132](https://www.erdosproblems.com/1132),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1132,
@@ -107,8 +114,15 @@ https://www.erdosproblems.com/1132.
 **Formalization.** On 2026-10-07 no formal-conjectures statement file existed
 for the problem, and the erdosproblems.com page reported no formalized
 statement. The claimant's Zenodo record carries a Lean 4 archive said to
-formalize the claimed theorems, linked from the claim page; it is not built or
-audited in this repository.
+formalize the claimed theorems, linked from the claim page; as a whole it is
+not built or audited in this repository. Plasma AI's separate Lean development
+([[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|card]])
+states the unbounded-excess theorem from Mathlib alone and proves it. It
+vendors 88 modules of that archive, ported to its toolchain, and its build
+compiles the almost-everywhere bound for the prefixes of a sequence from the
+archive's array theorem. Its documentation says that its definition of the
+Lebesgue function follows a formal-conjectures statement file for the problem;
+that file was not opened here.
 
 ## Current assessment
 
@@ -132,8 +146,8 @@ proved, for every $\omega(n)\to\infty$, a dense set of $x$ with
 $L_n(x)\ge\frac2\pi\log n-\omega(n)$ for infinitely many $n$, which falls
 short of a constant loss.
 
-**Pending claim.** One partial claim, unadopted:
-[[problems/polynomials/E1132/claims/2026_09_05_gu|Gu 2026]], a Zenodo
+**Claims.** Two partial claims, the first pending and the second accepted. The
+first is [[problems/polynomials/E1132/claims/2026_09_05_gu|Gu 2026]], a Zenodo
 write-up submitted to the erdosproblems.com proof-claims tab on 2026-09-05,
 produced with GPT-6 Astra, GPT-5.6 Sol and Claude Opus 5 as the tab discloses.
 It states, for every triangular array, the almost-everywhere $\limsup$ bound and
@@ -143,14 +157,44 @@ no constant independent of the array can serve. It claims the second question.
 Whether one absolute constant serves for a single sequence, the first question
 as the Formulation reads it, is settled by neither document, and a comment on
 the claim objects that only the point-dependent variant is answered. The claim
-is neither reviewed nor refereed; the claimant's Lean 4 archive is not built or
-audited in this repository. The derived standing is `open`.
+is neither reviewed nor refereed; the claimant's Lean 4 archive as a whole is
+not built or audited in this repository.
+
+The second is
+[[problems/polynomials/E1132/claims/2026_12_01_plasma_ai|Plasma AI 2026]], a
+separate Lean development public since 2026-12-01. It states, for the first $n$
+terms of every sequence of distinct nodes, that
+$\limsup_n\bigl(L_n(x)-\frac2\pi\log n\bigr)=+\infty$ at every point of a
+comeager subset of $(-1,1)$. A comeager subset of $(-1,1)$ is not empty, so this
+claims the first question as the Formulation reads it, with the absolute
+constant $0$ for every sequence. Its README states the theorem as new to its
+authors' knowledge, after a search of 25 November 2026 whose scope the claim
+page gives. It uses local estimates from Tao [Ta26b] and from the Lean archive
+of Gu's write-up, 88 modules of which it vendors. This corpus built the
+development on its pinned toolchain and replayed the theorem from an empty
+kernel environment on 2026-12-02
+([[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/replay_receipt|receipt]]);
+a
+[[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity/grade|graded statement review]]
+of the same day found that its Lean statement says what the claim says, and the
+claim is accepted on that basis. The same build compiles the almost-everywhere
+bound of the second question for the prefixes of a sequence, as a specialization
+of the array theorem in the vendored modules; that is evidence for Gu's claim,
+whose standing is unchanged here.
+
+The second claim is accepted and the first is not, and both are partial, so the
+derived standing is `open`. The two claims cover one question each. Were both
+accepted, and the Statement's two questions listed as the parts of the problem,
+the standing would derive `solved`; neither step is taken here.
 
 **Search scope.** The erdosproblems.com problem page and its proof-claims
 tab with its one claim and one comment; the community database at
 teorth/erdosproblems, which lists the problem as open and unformalized; the
 formal-conjectures tree; the Zenodo record's version 9 and its companion
-note; Tao's arXiv preprint through its card.
+note; Tao's arXiv preprint through its card. On 2026-12-02 Plasma AI's Lean
+development was read as its
+[[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|card]]
+records; no search was made that day.
 ## Category, measure, and nested nodes
 
 The proof of [[../library/polynomials/tao_2026_local_bernstein_theory_lower_bounds_lebesgue/corollary_1_11|Tao's Corollary 1.11]]
@@ -191,6 +235,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/polynomials/erdos_1967_problems_results_convergence_divergence_properties_lagrange/_index|erdos_1967_problems_results_convergence_divergence_properties_lagrange]]
 - [[../library/polynomials/erdos_1967_problems_results_convergence_divergence_properties_lagrange/equations_1_2|erdos_1967_problems_results_convergence_divergence_properties_lagrange / equations_1_2]]
 - [[../library/polynomials/erdos_1967_problems_results_convergence_divergence_properties_lagrange/equations_6_7|erdos_1967_problems_results_convergence_divergence_properties_lagrange / equations_6_7]]
+- [[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|plasma_ai_2026_nested_interpolation_nodes]]
+- [[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/nested_sharp_limsup|plasma_ai_2026_nested_interpolation_nodes / nested_sharp_limsup]]
+- [[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/nested_unbounded_excess|plasma_ai_2026_nested_interpolation_nodes / nested_unbounded_excess]]
 - [[../library/polynomials/tao_2026_local_bernstein_theory_lower_bounds_lebesgue/_index|tao_2026_local_bernstein_theory_lower_bounds_lebesgue]]
 - [[../library/polynomials/tao_2026_local_bernstein_theory_lower_bounds_lebesgue/corollary_1_11|tao_2026_local_bernstein_theory_lower_bounds_lebesgue / corollary_1_11]]
 - [[../library/polynomials/tao_2026_local_bernstein_theory_lower_bounds_lebesgue/theorem_1_10_i_transfer|tao_2026_local_bernstein_theory_lower_bounds_lebesgue / theorem_1_10_i_transfer]]

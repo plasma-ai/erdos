@@ -27,7 +27,7 @@ links:
   kind: paper
   date: 2026-04-01
 created: 2026-10-13T13:20:00Z
-updated: 2026-10-13T13:20:00Z
+updated: 2026-11-25T05:32:58Z
 ---
 
 ***
@@ -55,9 +55,13 @@ p. 4, gives the matching count of possible exceptions). The proof (Section
 hypothesis,
 [[../library/primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/corollary_1_2|Corollary 1.2]]
 (p. 3) gives the inequality for $x\ge x_\epsilon$ and
-$(2+\epsilon)\sqrt x\log^2x/(8\pi)\le y\le x$; that conditional range is
-recorded here and is not part of this page's scope. The paper is compiled
-at
+$(2+\epsilon)\sqrt x\log^2x/(8\pi)\le y\le x$. The Riemann hypothesis is a
+theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so that range holds
+unconditionally as well; this page's acceptance covers the range of
+Theorem 1.1, and its extension to the range of Corollary 1.2 awaits the
+sign-off of this project's reviewer. The paper is compiled at
 [[../library/primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/_index|its card]],
 whose statements were read clause by clause on arXiv v1 with the proofs of
 Section 2 followed.

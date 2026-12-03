@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:13:56Z
+updated: 2026-11-29T07:20:43Z
 ---
 
 # Problem 579
@@ -44,7 +44,7 @@ the same statement (an elementary check made here: erdosproblems.com's claim
 says that for every $\delta$ some $c$ makes
 $\mathrm{RT}(n;K_{2,2,2};cn)<\delta n^2$ for large $n$, and
 $\theta(K_{2,2,2})=0$, with
-$\theta(H)=\lim_{\epsilon\to0}\lim_{n\to\infty}\mathrm{RT}(n,H,\epsilon n)/n^2$,
+$\theta(H)=\lim_{\epsilon\to0}\limsup_{n\to\infty}\mathrm{RT}(n,H,\epsilon n)/n^2$,
 says the same with $\epsilon$ for $c$). The related
 [[problems/extremal_graph_theory/E0533/_index|Problem 533]] forbids $K_5$ and asks
 for a large triangle-free set instead of an independent set.
@@ -104,8 +104,12 @@ Conjectures.io's statement. It contains no `sorry`, `axiom`, `native_decide`,
 `unsafe` or `set_option`. Acceptance rests on this corpus's rebuild of the file
 on the repository's pinned toolchain (Lean v4.34.1), after two lemma renames,
 its kernel replay of everything the target depends on with only the standard
-axioms, and its check of the target against the Statement, as the claim page
-records. The corpus has not recomputed the construction.
+axioms, and a graded fresh-context review of 2026-11-29 that found the target
+to say that the Statement is false, as the claim page records. The Formulation
+above differs from the text that review read in one place, the correction its
+grade gives: the definition of $\theta$ takes the upper limit in $n$,
+`\limsup` where the reviewed text had `\lim`. The corpus has not recomputed the
+construction.
 
 What the refereed literature establishes is unchanged. Theorem 1 of Erdős,
 Hajnal, Sós and Szemerédi (Combinatorica 3 (1983), 69--81, refereed) gives
@@ -177,8 +181,8 @@ https://www.erdosproblems.com/579, accessed 2026-09-18.
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/579.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/579.lean)
-of formal-conjectures (main as fetched 2026-09-18, the link pinned to that
-revision) defines `octahedron` as
+of formal-conjectures (Apache License 2.0; main as fetched 2026-09-18, the link
+pinned to that revision) defines `octahedron` as
 `completeMultipartiteGraph (fun _ : Fin 3 => Fin 2)` and declares
 `erdos_579 : answer(sorry) ↔ ∀ δ : ℝ, 0 < δ → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, ∀ G : SimpleGraph (Fin n), octahedron.Free G → δ * (n : ℝ) ^ 2 ≤ G.edgeFinset.card → c * n ≤ (G.indepNum : ℝ)`
 under `category research open`, with proof `sorry`; the variant
@@ -200,8 +204,8 @@ the bounty site Conjectures.io certified on 6 October 2026 (Status above and the
 the statement fails at $\delta=3/2048$. The record's review was pending on 3
 October 2026, when its kernel verification completed, and the record was
 certified on 6 October 2026; that certification is reported, not counted. The
-frontmatter rests on this corpus's kernel replay of the file and its check of
-the target against the Statement (Status). The search below records what the
+frontmatter rests on this corpus's kernel replay of the file and a graded review
+of the target against the Statement (Status). The search below records what the
 literature held before the record.
 
 **The question (erdosproblems.com formulation of 2026-09-18).** The statement
@@ -313,9 +317,10 @@ cites, [Er90] and [Er91], enter the page only as the erdosproblems.com source
 keys; [Er93] (p.
 340) states the question in Erdős's own words, quoted in its reference entry,
 and adds no result. (2) Proof coverage: Theorem 1 is paged at claims checked;
-its proof and the proof of (1.14) (Section 5) were not read; nothing is
+its proof and the proof of (1.14) (Section 5) were not read; no proof is
 independently reviewed by this corpus, and the certified refutation rests on
-this corpus's kernel replay and Statement check, not on a review. (3) The
+this corpus's kernel replay and a graded review of its statement, not on a
+review of its proof. (3) The
 formal-conjectures file is a statement, not a proof; the certified refutation is
 a separate file on Conjectures.io (Status above).
 

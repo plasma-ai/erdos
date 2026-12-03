@@ -20,7 +20,7 @@ tier: 0
 depends_on:
 - L198
 created: 2026-10-15T15:58:15Z
-updated: 2026-10-15T15:58:15Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # The long-block exponent is a sums–differences exponent
@@ -71,7 +71,7 @@ with their reading depth here, are on the
 blocks]]. They are not used in this claim.
 
 This is author-recorded work by Plasma AI at tier 0, with no independent
-review or Lean proof and no novelty claim. The upper bound uses the prime
+review or Lean proof, and no claim of priority. The upper bound uses the prime
 number theorem. Verify it by checking the lower-bound projection argument,
 the injectivity of the tensor-power differences and the averaging over
 $q$ in the proof. It determines no value of $G_\alpha(u)$, no exponent

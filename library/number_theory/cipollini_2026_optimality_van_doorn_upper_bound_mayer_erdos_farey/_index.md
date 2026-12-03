@@ -8,7 +8,7 @@ desc: |
   erdosproblems.com and not refereed.
 license: CC-BY-4.0
 created: 2026-09-18T16:10:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # number_theory/cipollini_2026_optimality_van_doorn_upper_bound_mayer_erdos_farey
@@ -132,9 +132,11 @@ review exists here.
   of 10 September 2026): 175,924 bytes, 2,557 lines, `import Mathlib`, a
   header naming Lean `v4.28.0`, this manuscript and the erdosproblems.com
   problem, and attributing the formalization to an automated proof system (named
-  there). It defines `IsFarey n q` ($0\le q\le1$, `q.den ≤ n`),
+  there). It defines `IsFarey n q` ($0\le q\le1$ with denominator at most $n$),
   `betweenCount n x y` (the number of Farey fractions strictly between),
-  `BadlyOrdered n x y` (`x < y`, `x.num < y.num`, `y.den < x.den`) and
+  `BadlyOrdered n x y` ($x$ and $y$ such fractions with $x<y$, the numerator of
+  $x$ less than that of $y$ and the denominator of $y$ less than that of $x$)
+  and
   `fVal n` (the infimum of `betweenCount` over badly ordered pairs), and
   proves at line 2551
   `theorem erdos_1005 : Tendsto (fun n : ℕ => (fVal n : ℝ) / n) atTop (nhds (1 / 4))`
@@ -142,7 +144,8 @@ review exists here.
   (line 825) and `fVal_lower_bound` (for every $\varepsilon>0$, eventually
   $(1/4-\varepsilon)n\le$ `fVal n`; line 2530). The file contains no
   `sorry` and no `axiom` declaration; its closing `#print axioms erdos_1005`
-  (line 2555) carries no recorded output.
+  (line 2555) carries no recorded output. The repository states no license; this
+  card's term, CC BY 4.0, is the paper's.
 - The repository the erdosproblems.com proof-claims tab links,
   `mrricky22/erdos-1005-lean`, head `b0b308115cd6502baae120c085b09861e45e7d1e`
   (4 July 2026): a Lake project whose `RequestProject/` folder holds fourteen

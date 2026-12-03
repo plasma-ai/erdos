@@ -7,7 +7,7 @@ desc: |
   asking for their density, counting function, gaps or growth, including
   covering-congruence and sieve questions.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T10:48:26Z
+updated: 2026-11-29T05:11:12Z
 ---
 
 # Sequences and Densities of Integers
@@ -17,8 +17,8 @@ updated: 2026-10-18T10:48:26Z
 [[problems/integer_sequences/E0012/_index|E0012/]]: Asks how large an infinite
 set with no element dividing the sum of two larger elements can be, in terms of
 its counting function, its density and its reciprocal sum. The first two
-questions are answered by a refereed construction of 2026, and the
-reciprocal-sum question is open.
+questions are answered by a refereed construction of 2026, and the third by a
+kernel-checked Lean proof of 2026 that the reciprocal sum always converges.
 
 [[problems/integer_sequences/E0013/_index|E0013/]]: Asks whether a subset of
 $\{1,\ldots,N\}$ with no element dividing the sum of two larger elements has

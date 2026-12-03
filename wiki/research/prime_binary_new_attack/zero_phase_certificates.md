@@ -5,12 +5,12 @@ desc: |
   For Problem 251, one congruence among K+1 consecutive primes would force
   a large following tail under rationality; a two-cutoff count turns this
   into a criterion, the counts that known cluster theorems supply fall short
-  of it, and under the Riemann hypothesis a frequency bound for the
+  of it, and with Selberg's second-moment bound a frequency bound for the
   congruence alone would suffice.
 tags: []
 sources: []
 created: 2026-10-16T14:53:50Z
-updated: 2026-10-16T14:53:50Z
+updated: 2026-11-25T10:59:05Z
 ---
 
 ***
@@ -584,27 +584,37 @@ $H_{n+K}\ge2^K/d$, while at least $c2^{-K}N_X>c2^{-K}X/(2\log X)$ starts have
 zero phase. The first bound is smaller than the second once
 $2^K>(2+o(1))C_0d^2(\log X)^{B+1}/c$, a contradiction. $\square$
 
-Under the Riemann hypothesis, Selberg's bound $\ll x(\log x)^3$, recorded on
-[[../library/primes/stadlmann_2022_mean_square_gap_between_primes/theorem_1|the mean-square gap page]],
-gives $B=3$. The zero-phase event does not involve $d$, so under the Riemann
-hypothesis it would suffice that for one $c>0$, one $A>4$ and arbitrarily
-large $X$, at least $c2^{-K}N_X$ starts in $I_X$ have zero phase of length
-$K=\lceil A\log_2\log X\rceil$; this would exclude every odd $d$ at once. In
-the model of the second remark after Lemma Z1 that frequency is $2^{-K}$. No
-unconditional lower bound of order $2^{-K}N_X$ for zero-phase starts is known
-at any growing length; the constant strings of Theorem 3.3 above are far
-rarer. With Stadlmann's unconditional bound $x^{1.23+\varepsilon}$ on the
-same page, the condition on $K$ would require $2^K$ to exceed a power of $X$,
-a prefix of about $0.23\log_2X$ gaps. Obstruction O4 of the obstruction record
-makes the same use of the second moment for mispredicted starts.
+Selberg proved $\sum_{p_m\le x}g_m^2\ll x(\log x)^3$ under the Riemann
+hypothesis, as recorded on
+[[../library/primes/stadlmann_2022_mean_square_gap_between_primes/theorem_1|the mean-square gap page]].
+The Riemann hypothesis is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so Selberg's bound holds
+unconditionally and Proposition Z8 applies with $B=3$. The zero-phase event
+does not involve $d$, so it would suffice that for one $c>0$, one $A>4$ and
+arbitrarily large $X$, at least $c2^{-K}N_X$ starts in $I_X$ have zero phase
+of length $K=\lceil A\log_2\log X\rceil$; this would exclude every odd $d$ at
+once. In the model of the second remark after Lemma Z1 that frequency is
+$2^{-K}$. No unconditional lower bound of order $2^{-K}N_X$ for zero-phase
+starts is known at any growing length; the constant strings of Theorem 3.3
+above are far rarer. With Stadlmann's unconditional bound
+$x^{1.23+\varepsilon}$ on the same page, the condition on $K$ would require
+$2^K$ to exceed a power of $X$, a prefix of about $0.23\log_2X$ gaps.
+Obstruction O4 of the obstruction record makes the same use of the second
+moment for mispredicted starts.
 
-**Conditional half-plane comparison.** Suppose that $\zeta(s)$ has no zeros
-in $\operatorname{Re}s>\theta$, with $1/2<\theta<1$; the proposed
-$\theta=7/8$ case is treated only as an unconfirmed hypothesis. No improvement
-on the cited unconditional second-moment bound from this hypothesis and
-zero-density estimates is established here, so the bound available for this
-comparison remains $\ll_\varepsilon x^{1.23+\varepsilon}$. Repeating Z8's
-count comparison gives the sufficient threshold
+**Half-plane comparison.** The hypothesis that $\zeta(s)$ has no zeros in
+$\operatorname{Re}s>\theta$ holds for every $\theta$ with $1/2<\theta<1$, the
+proposed $\theta=7/8$ included: $\zeta$ is the $L$-function of the trivial
+character modulo $1$, and no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]). Selberg's bound $\ll x(\log x)^3$ also holds,
+as stated above, so Proposition Z8 with $B=3$ supersedes this comparison. It
+records only the threshold that Stadlmann's bound
+$\ll_\varepsilon x^{1.23+\varepsilon}$ gives by itself: repeating Z8's count
+comparison with that bound gives the sufficient threshold
 
 $$
 2^K>C_{\varepsilon,d,c}X^{0.23+\varepsilon}\log X,
@@ -613,12 +623,13 @@ K>(0.23+\varepsilon)\log_2X+\log_2\log X+
 \log_2 C_{\varepsilon,d,c},
 $$
 
-for a sufficiently large constant $C_{\varepsilon,d,c}$. The half-plane
-hypothesis permits, but does not assert, zeros between $1/2$ and $\theta$;
-the power of $X$ here is a limitation of the bound used, not a necessity
-theorem for every consequence of that hypothesis. Even under RH, or the
-stronger GRH, the zero-phase frequency estimate required above remains
-unproved.
+for a sufficiently large constant $C_{\varepsilon,d,c}$. The power of $X$
+here is a limitation of Stadlmann's bound: with Selberg's, Z8 needs only
+$K=\lceil A\log_2\log X\rceil$ with $A>4$. The Riemann hypothesis and the
+generalized Riemann hypothesis for Dirichlet $L$-functions, both theorems, do
+not give the zero-phase frequency estimate required above, which remains
+unproved; nor is it known to follow from the generalized Riemann hypothesis
+for other $L$-functions.
 
 ## A large-gap count removes the continuation
 
@@ -741,10 +752,10 @@ required window of original gaps for the same mean-based count.
 
 - Lemmas Z1, Z2, Z3, Z5, Z6, Z6b and Z6c, Corollary Z2 and Proposition Z4 are proved
   here from Lemma B and (T); they are author-recorded. Proposition Z8 is
-  proved from its stated second-moment hypothesis; with Selberg's bound it is
-  conditional on the Riemann hypothesis. Proposition Z8′ is proved from
-  (LG) and its separate phase-frequency hypothesis, with the finite and far
-  tails both accounted for.
+  proved from its stated second-moment hypothesis; with Selberg's bound,
+  which holds unconditionally, it needs only the zero-phase frequency count.
+  Proposition Z8′ is proved from (LG) and its separate phase-frequency
+  hypothesis, with the finite and far tails both accounted for.
 - Proposition Z7 is proved for the stated counts of the named theorems, read
   at statement depth; it is a cost bound for those inputs, not an
   impossibility theorem for the route.
@@ -759,6 +770,7 @@ required window of original gaps for the same mean-based count.
   tail. No restriction forbidding large distant gaps is asserted.
 - ZPC($d$) is open for every $d$. It is true in the model above and not
   known to be false. Reopening this route needs a lower bound for zero-phase
-  starts of order $2^{-K}N_X$ with conditional control of the next
-  $\log_2\log X+O_d(1)$ gaps, or any family meeting $(Z4)$ with its own
-  certified length.
+  starts of order $2^{-K}N_X$, either with conditional control of the next
+  $\log_2\log X+O_d(1)$ gaps or, by Proposition Z8 with Selberg's bound,
+  alone at length $K=\lceil A\log_2\log X\rceil$ with $A>4$; or any family
+  meeting $(Z4)$ with its own certified length.

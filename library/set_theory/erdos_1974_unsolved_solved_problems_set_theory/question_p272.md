@@ -6,7 +6,7 @@ desc: |
   for every ξ < ω_2, is consistent with GCH, posed after Hajnal's two negative
   consistency results and with the authors' ω_2 → (ω_1 + n)^2_2 for finite n.
 created: 2026-10-08T15:35:23Z
-updated: 2026-10-08T15:35:23Z
+updated: 2026-11-25T11:27:07Z
 ---
 
 ***
@@ -65,8 +65,8 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/set_theory/E1172/_index|Problem 1172]]: the question is
-  the problem's consistency part, in the same words: whether
+- [[../wiki/problems/set_theory/E1172/_index|Problem 1172]]: the question
+  gives the problem's two consistency parts in the same words: whether
   $\omega_2\to(\omega_1+\omega)^2_2$, or even $\omega_2\to(\xi)^2_2$ for all
   $\xi<\omega_2$, is consistent with GCH. The survey poses it and gives no
   answer. The problem's three GCH relations do not appear in the survey.

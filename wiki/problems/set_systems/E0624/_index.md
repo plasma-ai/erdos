@@ -7,15 +7,17 @@ desc: |
   subsets of every set that large onto $X$.
 tags:
 - Combinatorics
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T11:43:50Z
 ---
 
 # Problem 624
 
 [[problems/set_systems/_index|..]]
+
+[[problems/set_systems/E0624/claims/_index|claims/]]: The 1 claim page of Problem 624, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -33,7 +35,10 @@ $$
 H(n)-\log_2 n \to \infty.
 $$
 
-**Status.** Open.
+**Status.** Open. A pending Lean disproof by Howe, Huffman, Kohlmeyer and Kruer
+([[problems/set_systems/E0624/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|its claim page]])
+claims that $H(n)-\log_2n$ does not tend to infinity, so the standing derived
+from the claim pages is claimed.
 
 **Source.** [erdosproblems.com/624](https://www.erdosproblems.com/624), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #624,
@@ -55,6 +60,19 @@ It uses the unrestricted map in the Statement. The argument is
 author-recorded, supplies only a unit gap on powers of two, and does not
 prove the gap diverges. The source's outside-the-input map convention is
 not silently identified with this one. No wider standing search is supplied.
+
+Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer's Lean proof, which,
+as Conjectures.io's record states, its kernel verified on Lean `v4.35.0-rc2` and
+Conjectures.io certified, claims $H(2^{100k})\le100k+1217$ for every $k\ge2000$,
+so $H(n)-\log_2n$ stays at most $1217$ along an unbounded sequence and does not
+tend to infinity. It is a pending full claim that the Statement is false, on
+[[problems/set_systems/E0624/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|its claim page]],
+and the problem's standing is claimed. Like the Statement, the proof lets $f(A)$
+be any element of $X$. Requiring $f(A)\in X\setminus A$, as the source does,
+changes $H(n)$ by at most $1$ (an observation of this page: a map that works for
+every set of size $m$, changed only where $f(A)\in A$, works under the
+convention for every set of size $m+1$), so the claim, if true, also refutes the
+conjecture as Erdős and Hajnal state it.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

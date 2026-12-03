@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 304
@@ -45,8 +45,8 @@ mathematics release's manuscript of 25 September 2026 gives
 $N(b)\le c_2\log\log b$ for every $b\ge b_0$. So $N(b)\ll\log\log b$, and with
 Erdős's lower bound of 1950, $N(b)\asymp\log\log b$. The claim is accepted on
 `formalized` evidence alone, namely the Lean declarations that the corpus's
-verification built and audited,
-as [[problems/unit_fractions/E0304/claims/2026_09_25_openai|its claim page]]
+verification built and audited, as
+[[problems/unit_fractions/E0304/claims/2026_09_25_openai|its claim page]]
 records. It has no outside review and no refereed publication. The curator's
 blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
@@ -56,7 +56,14 @@ formalized. A second full claim,
 [[problems/unit_fractions/E0304/claims/2026_10_09_van_doorn|van Doorn's write-up of 9 October 2026]],
 gives the explicit bound $N(b)\le(16/\log2+o(1))\log\log b$ by a simplified form
 of the argument in Section 8 of the release's manuscript. It is pending and does
-not change the standing.
+not change the standing. Thomas Bloom and Wouter van Doorn's expository note
+*Optimal bounds for the length and number of unit fraction representations* (14
+October 2026, [PDF](https://www.erdosproblems.com/static/UnitFractions.pdf),
+retrieved 2026-11-25) offers a further simplified proof of $N(b)\ll\log\log b$,
+its Theorem 1, along the same route, computes the constant $61/\log2+o(1)$ for
+it and sketches $16/\log2+o(1)$ (Section 5). It presents itself as an exposition
+of the release's proofs and has no claim page of its own; an edit to the forum
+post that submitted van Doorn's write-up links it.
 
 The earlier bounds have accepted partial claim pages on their refereed papers.
 [[problems/unit_fractions/E0304/claims/1950_01_01_erdos|Erdős's 1950 bounds]]
@@ -100,11 +107,12 @@ discussion comment and no proof claim. Cite as: T. F. Bloom, Erdős Problem
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/304.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d1a0188d60ac0e8ea40e19455a5df6db8f6e8760/FormalConjectures/ErdosProblems/304.lean)
-of formal-conjectures, at the linked commit of 18 September 2026, defines
+of formal-conjectures (Apache License 2.0), at the linked commit of 18
+September 2026, defines
 `unitFractionExpressible a b` as the set of sizes of finite sets of integers
 above $1$ whose reciprocals sum to $a/b$, `smallestCollection a b` as its
-infimum and `smallestCollectionTo b` as the supremum over `a ∈ Finset.Ico 1
-b`, and declares `upper_bound : answer(sorry) ↔ (fun b : ℕ =>
+infimum and `smallestCollectionTo b` as the supremum over
+`a ∈ Finset.Ico 1 b`, and declares `upper_bound : answer(sorry) ↔ (fun b : ℕ =>
 (smallestCollectionTo b : ℝ)) =O[atTop] (fun b : ℕ => Real.log (Real.log
 b))` under `category research open`, with the Erdős 1950 bounds and the Vose
 bound as `research solved` variants whose proofs are `sorry`. Since that

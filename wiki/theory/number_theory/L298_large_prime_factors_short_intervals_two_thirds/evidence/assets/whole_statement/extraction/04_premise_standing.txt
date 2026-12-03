@@ -1,0 +1,27 @@
+==== library/primes/schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/corollary_1.md ====
+
+[Extraction cut: all of the page before its paragraph "Read status." removed here; file 03_premises.txt holds its kept text.]
+
+**Read status.** Unread at the source: the statement is taken from two papers
+on the library's cards that restate it with a citation,
+[[primes/axler_2018_new_estimates_some_functions_defined_over_primes/_index|Axler's
+refereed 2018 paper]], display (3.4) in §3.1 ("[33, Corollary 1]"), and
+[[primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/_index|Chahal
+et al.'s preprint]], display (1.8) in §1 ("as shown by Schoenfeld [19]",
+without a label), both with $<$ and $x\ge2657$; Büthe (arXiv:1410.7015v4,
+introduction) states it with $\le$ for $x>2657$. The corrigendum (Math. Comp.
+30 (1976), 900) was not read, and nothing here is independently reviewed.
+
+[Extraction cut: all of the page after its paragraph "Read status." removed here; file 03_premises.txt holds its kept text.]
+
+==== library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md ====
+
+[Extraction cut: all of the page before its section "Standing" removed here; file 03_premises.txt holds its kept text.]
+
+## Standing
+
+Accepted on the public verification records named on the source card,
+without a rebuild or kernel replay here. The joint statement of the Lean FRO
+and the Mathlib Initiative certifies this theorem's statement and proof.
+
+[Extraction cut: all of the page after its section "Standing" removed here; file 03_premises.txt holds its kept text.]

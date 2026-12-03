@@ -29,9 +29,10 @@ construction recorded in
 [[../library/extremal_graph_theory/erdos_1978_problems_results_combinatorial_analysis_combinatorial_number/_index|Erdős's 1978 paper]],
 Section 6, Theorem 1 and its lemma. The argument is given in full here,
 using the prime number theorem and the Chinese remainder theorem.
-This exposition and extension to arbitrary $u$ are author-recorded by
-Plasma AI, with no novelty, independent review or Lean proof claimed.
-The [[problems/primes/E1143/claims/1978_01_01_erdos_selfridge|earlier square-case claim]]
+This exposition and extension to arbitrary $u$ are author-recorded by Plasma AI,
+which makes no claim of priority for them, with no independent review or Lean
+proof claimed. The
+[[problems/primes/E1143/claims/1978_01_01_erdos_selfridge|earlier square-case claim]]
 keeps its own credit and standing.
 
 For [[problems/primes/E1143/_index|Problem 1143]], this determines the

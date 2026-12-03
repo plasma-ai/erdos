@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-09-09T02:22:43Z
-updated: 2026-10-14T07:06:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # A strict useful-supply obstruction to distinct covers
@@ -119,8 +119,8 @@ The complete proof and its subprofile consequence are author-recorded at
 tier 0, with no independent whole-claim acceptance or formal verification.
 They use only finite counting, the elementary coprime congruence argument
 given in the proof, and a finite geometric sum. No other native claim or
-source-result premise is consumed. No novelty, prior-art assessment, or
-resolution of an erdosproblems.com problem is asserted.
+source-result premise is consumed. No prior-art assessment or resolution of an
+erdosproblems.com problem is asserted, and this page makes no claim of priority.
 
 The supplied proof has no identified gap. Its verification requires only
 this statement and [proof](_proof.md), with no mathematical programs,

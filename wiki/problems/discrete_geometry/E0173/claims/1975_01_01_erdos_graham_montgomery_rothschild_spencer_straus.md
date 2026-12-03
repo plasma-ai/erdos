@@ -24,7 +24,7 @@ links:
 - url: https://www.erdosproblems.com/173
   kind: discussion
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-07T22:00:22Z
+updated: 2026-11-26T04:44:03Z
 ---
 
 ***
@@ -45,7 +45,14 @@ rational occurs in all four colorings) prove $R(K)$ for the families the
 paper lists: triangles with a side ratio $2\sin(\theta/2)$ for $\theta$
 equal to $30$, $72$, $90$ or $120$ degrees, triangles with an angle of $30$ or
 $150$ degrees, the degenerate triples $(a,2a,3a)$, and right triangles with
-$b^2/a^2$ rational. Conjecture 3 of the paper is the statement of
+$b^2/a^2$ rational. The paper prints the angle $72$ degrees there, but $36$
+is meant, as Rauch-Müller and Sagdeev's preprint
+([[problems/discrete_geometry/E0173/claims/2026_11_09_rauch_muller_sagdeev|its claim page]])
+also says: the isosceles triangle with angles of $36$, $72$ and $72$
+degrees is the case $\alpha=36^\circ$ of family (v) of the paper's Theorem
+9, on which its Corollary 10 and the list rest, while the isosceles
+triangle with vertical angle $72$ degrees lies in none of that theorem's
+families. Conjecture 3 of the paper is the statement of
 [[problems/discrete_geometry/E0173/_index|Problem 173]] in the form that
 $R(K)$ holds for every non-equilateral triangle, equivalent by Theorem 1 to
 Conjecture 2, that a coloring avoiding the equilateral triangle of side $d$

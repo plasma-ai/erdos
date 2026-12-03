@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-29T06:48:05Z
 ---
 
 # Problem 272
@@ -43,8 +43,8 @@ partial claim on
 Szabó's linear-error question asks whether $t(N)=N^2/2+O(N)$. It is the second
 of the two questions in Section 6 of the 1999 paper. It has an affirmative Lean
 proof, which the bounty site Conjectures.io verified on 9 September 2026 and
-approved on 11 September 2026. That proof settles a variant, not the
-erdosproblems.com question. It is recorded as an accepted partial claim on
+approved on 11 September 2026. That proof gives a bound on the Statement's own
+$t(N)$, not its exact value. It is recorded as an accepted partial claim on
 [[problems/additive_combinatorics/E0272/claims/2026_09_09_jenw1n|its claim page]]
 (see Current assessment).
 
@@ -126,8 +126,8 @@ catalog's shared definition: exactly $l$ elements of the form $a+nd$, $n<l$, so
 nonempty, with one- and two-element sets counted as progressions, as
 erdosproblems.com's own $\binom N2+1$ example presumes), and
 `maxArithInterCard N` the attained supremum of $|A|$, the statement is
-$t(N)-N^2/2=O(N)$ read clause for clause. This is a variant of the
-erdosproblems.com question: it improves Szabó's error term to linear but gives
+$t(N)-N^2/2=O(N)$ read clause for clause. This is a bound on the Statement's
+own quantity $t(N)$: it improves Szabó's error term to linear but gives
 neither the exact value nor the kernel conjecture; the bounty site's review note
 itself says that the approval concerns only the unrestricted linear-error
 asymptotic and asserts neither an exact extremal formula nor that every extremal
@@ -156,17 +156,17 @@ proof claim, and the formal-conjectures catalog labeled the variant
 Acceptance rests on this corpus's rebuild of the proof file, unchanged, on the
 repository's pinned toolchain (Lean v4.34.1), its kernel replay of everything
 the target depends on with only `propext`, `Classical.choice` and `Quot.sound`,
-and its check that the target is the variant, as the claim page records. The
-file's target, header and the reduction chain named above agree with
-Conjectures.io's statement; the 12,791-line file contains no `sorry`, `axiom`,
-`native_decide`, `unsafe`, `implemented_by`, `extern`, `partial`, `opaque`,
-`set_option` or `import`; its header declares no author and no AI system, and
-one comment says a lemma comes "from the third supplied proof". The
-formal-conjectures commit the bounty task pinned was not reachable in the
-formal-conjectures repository on 2026-09-27; the default branch's `szabo_strong`
-statement is identical, and the replay reproduced the pinned commit, which
-Conjectures.io builds from a public formal-conjectures commit and an audit
-patch.
+and a graded fresh-context review of 2026-11-29 that found the target to be the
+variant, as the claim page records. The file's target, header and the reduction
+chain named above agree with Conjectures.io's statement; the 12,791-line file
+contains no `sorry`, `axiom`, `native_decide`, `unsafe`, `implemented_by`,
+`extern`, `partial`, `opaque`, `set_option` or `import`; its header declares no
+author and no AI system, and one comment says a lemma comes
+"from the third supplied proof". The formal-conjectures commit the bounty task
+pinned was not reachable in the formal-conjectures repository on 2026-09-27; the
+default branch's `szabo_strong` statement is identical, and the replay
+reproduced the pinned commit, which Conjectures.io builds from a public
+formal-conjectures commit and an audit patch.
 
 Search scope, 2026-09-27 and 2026-09-28: erdosproblems.com (the page, its
 discussion thread and its proof-claims thread), the community database,

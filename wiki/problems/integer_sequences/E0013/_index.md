@@ -133,7 +133,8 @@ https://www.erdosproblems.com/13, accessed 2026-09-18.
 **Formalization.** erdosproblems.com's (LEAN) suffix is an erdosproblems.com
 label; see "Formalization and the Lean label" below for the Lean files. The file
 [`ErdosProblems/13.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/13.lean)
-of formal-conjectures, at the linked revision of 17 September 2026, defines
+of formal-conjectures (Apache License 2.0), at the linked revision of 17
+September 2026, defines
 `IsForbiddenTripleFree (A : Finset ℕ) : Prop := ∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, a < min b c → ¬ (a ∣ b + c)`
 and declares
 `erdos_13 : ∃ C : ℝ, ∀ N : ℕ, ∀ A ⊆ Icc 1 N, IsForbiddenTripleFree A → (A.card : ℝ) ≤ (N : ℝ) / 3 + C`

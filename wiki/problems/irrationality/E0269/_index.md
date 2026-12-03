@@ -7,17 +7,17 @@ desc: |
   finite set of at least two primes.
 tags:
 - Irrationality
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T03:06:13Z
+updated: 2026-11-25T11:43:50Z
 ---
 
 # Problem 269
 
 [[problems/irrationality/_index|..]]
 
-[[problems/irrationality/E0269/claims/_index|claims/]]: The 2 claim pages of Problem 269, one per claimant's result; the problem's standing derives from them.
+[[problems/irrationality/E0269/claims/_index|claims/]]: The 3 claim pages of Problem 269, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -32,7 +32,11 @@ $$
 where $[a_1,\ldots,a_n]$ is the lowest common multiple of $a_1,\ldots,a_n$,
 irrational?
 
-**Status.** Open.
+**Status.** Open. A pending Lean proof submitted to Conjectures.io under the
+handle JenW1N
+([[problems/irrationality/E0269/claims/2026_11_20_jenw1n|its claim page]])
+claims the answer yes, so the standing derived from the claim pages is claimed;
+the proof was not public when read on 2026-11-25.
 
 **Source.** [erdosproblems.com/269](https://www.erdosproblems.com/269), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #269,
@@ -59,6 +63,15 @@ numbered theorem's normalization and hypotheses have been checked in the primary
 TeX; its proof has not been independently examined. Repeated running-lcm values
 are retained in the sum. This answers only the two-prime case and does not
 determine the question for larger finite prime sets.
+
+Conjectures.io's record states that its kernel accepted, on 20 November 2026 on
+Lean `v4.35.0-rc2`, a Lean proof submitted under the handle JenW1N against a
+formal statement that the sum is irrational for every finite set of at least two
+primes; read here, that statement is the whole question. The proof was not
+public when read on 2026-11-25, so its argument could not be read. It is a
+pending full claim on
+[[problems/irrationality/E0269/claims/2026_11_20_jenw1n|its claim page]], and
+the problem's standing is claimed.
 
 For three distinct primes, the
 [[research/smooth_lcm_three_prime/_index|three-prime analysis]] retains every

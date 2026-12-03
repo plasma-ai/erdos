@@ -5,7 +5,7 @@ desc: "The cubic-root problem, its counting lower bound, and the Ruzsa benchmark
 tags: []
 sources: []
 created: 2026-09-23T01:53:50Z
-updated: 2026-10-15T11:57:22Z
+updated: 2026-11-29T05:11:12Z
 ---
 
 # Small maximal Sidon sets
@@ -34,13 +34,15 @@ $$
 
 [The counting bound](foundations/lower_bound.md) gives the cubic-root lower
 scale. [Ruzsa's lifting argument](foundations/ruzsa_and_carries.md) gives
-$O((N\log N)^{1/3})$. The logarithm-free question remains open. At
-$p^3\asymp N$, the [uniform-coverage test](uniform_coverage.md) proves that a
+$O((N\log N)^{1/3})$. The logarithm-free question is answered yes by an accepted
+claim,
+[[problems/additive_bases/E0156/claims/2026_11_03_howe_huffman_kohlmeyer_kruer|a Lean proof by Howe, Huffman, Kohlmeyer and Kruer]].
+At $p^3\asymp N$, the [uniform-coverage test](uniform_coverage.md) proves that a
 Singer lift leaving $O(p)$ targets outside the Singer classes unblocked
-completes to a maximal set of size $O(N^{1/3})$. The complete
-bounded-dependence argument in
+completes to a maximal set of size $O(N^{1/3})$. The complete bounded-dependence
+argument in
 [[theory/additive_bases/L125_random_singer_lift_residual/_index|L125, tier 0]]
-proves that uniform independent lifts leave a linear residual with
-probability tending to one at that scale. Exceptional structured lifts and
-coordinated $O(p)$ repairs remain open; a large initial residual is not a
-lower bound on completion size.
+proves that uniform independent lifts leave a linear residual with probability
+tending to one at that scale. Exceptional structured lifts and coordinated
+$O(p)$ repairs remain open; a large initial residual is not a lower bound on
+completion size.

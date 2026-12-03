@@ -1,10 +1,10 @@
 ---
 name: problems/polynomials/E1132/claims
-desc: The 1 claim page of Problem 1132, one per claimant's result; the problem's standing derives from them.
+desc: The 2 claim pages of Problem 1132, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-03T01:48:06Z
 ---
 
 # problems/polynomials/E1132/claims
@@ -15,5 +15,11 @@ updated: 2026-10-11T22:24:14Z
 $\limsup_n L_n(x)/\log n\ge2/\pi$ almost everywhere. It also claims, with a
 constant $C(x)$ depending on the point, a dense set where
 $L_n(x)>(2/\pi)\log n-C(x)$ infinitely often.
+
+[[problems/polynomials/E1132/claims/2026_12_01_plasma_ai|2026_12_01_plasma_ai]]: Plasma AI's Lean-checked theorem that, for every sequence of distinct nodes
+in $[-1,1]$, the excess $L_n(x)-\frac2\pi\log n$ is unbounded above at every
+point of a comeager subset of $(-1,1)$; this answers the first question yes
+with the absolute constant $0$. Accepted on its replayed Lean proof and a
+graded statement review.
 
 ***

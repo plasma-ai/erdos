@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 85
@@ -134,8 +134,13 @@ https://www.erdosproblems.com/85, accessed 2026-09-18.
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/85.lean`](https://github.com/google-deepmind/formal-conjectures/blob/62fbe629b211d6b14ce65c56df0ec92866d2af42/FormalConjectures/ErdosProblems/85.lean)
-of formal-conjectures (main, fetched 2026-09-18T10:41Z) defines
-`f (n : ℕ) : ℕ := sInf {k : ℕ | ∀ (G : SimpleGraph (Fin n)), G.minDegree ≥ k → (cycleGraph 4) ⊑ G}`
+of formal-conjectures (Apache License 2.0; main, fetched 2026-09-18T10:41Z)
+defines, at lines 33--35,
+```lean
+noncomputable def f (n : ℕ) : ℕ :=
+  open scoped Classical in
+  sInf {k : ℕ | ∀ (G : SimpleGraph (Fin n)), G.minDegree ≥ k → (cycleGraph 4) ⊑ G}
+```
 and declares
 `erdos_85 : answer(sorry) ↔ ∀ᶠ n in atTop, f n ≤ f (n + 1)`
 under `category research open`, with proof `sorry`; a comment leaves the

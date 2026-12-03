@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Average radial reserve bounds the escape length
@@ -145,7 +145,7 @@ identity for univalent and bounded analytic functions, the Poisson
 representation and radial limits of functions in the Hardy space $H^2$,
 Rademacher's theorem, and the trace and Green formulas for the Sobolev
 space $H^1$ of the disk. Littlewood's subordination inequality is proved
-where it is used. No novelty is claimed.
+where it is used. This page makes no claim of priority.
 
 The logarithmic form, and with it L286, needs the intermediate inequality
 (8.3) with its constraint $D_0\le1$, not only the first form; Section 10 of

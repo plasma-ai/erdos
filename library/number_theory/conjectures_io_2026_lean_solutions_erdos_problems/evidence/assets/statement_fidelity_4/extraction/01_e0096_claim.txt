@@ -1,0 +1,51 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Superlinearly many unit distances in convex position
+desc: |
+  For every $d\ge2$, Kruer and Kohlmeyer construct $2d^d\,2^{d^{d+1}}$ points in
+  strictly convex position with at least $d/4$ times as many unit-distance pairs
+  as points, so the count is not $O(n)$.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The answer to [[problems/distance_problems/E0096/_index|Problem 96]]
+is no. For a finite set $V$ in the plane let $u(V)$ be the number of
+unordered pairs of points of $V$ at Euclidean distance exactly $1$, and call
+$V$ in strictly convex position when no point lies in the convex hull of the
+others. Theorem 1.1 of Kruer and Kohlmeyer gives, for every integer $d\ge2$,
+a set $V_d$ in strictly convex position with
+
+$$
+|V_d| = N_d := 2d^d\,2^{d^{d+1}}
+\qquad\text{and}\qquad
+u(V_d) \ge \frac{d}{4}\,N_d .
+$$
+
+Hence, for every real $C$ and every size threshold, there is a convex vertex
+set with more than $C$ times as many unit-distance pairs as points (their
+Corollary 1.2), so the maximum number of unit distances among the vertices of
+a convex $n$-gon is not $O(n)$. The ratio of unit pairs to points grows very
+slowly along the sequence $N_d$, which is consistent with the upper bound
+$n\log_2 n+4n$ of Aggarwal and the lower bound $2n-7$ of Edelsbrunner and
+Hajnal that the erdosproblems.com remarks record; the authors do not claim their
+growth rate is optimal.
+[Extraction cut: the page's account of the argument removed here; the proofs are not under review.]
+
+[Extraction cut: the page's Claimant and Acceptance paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject, and authorship is not statement text.]
+**Formal statement.** The task fixed the formal-conjectures statement
+`Erdos96.erdos_96` (`FormalConjectures/ErdosProblems/96.lean` at a pinned
+formal-conjectures commit) with its open answer set to true,
+`True ↔ (fun n => ↑(Erdos96.maxConvexUnitDistances n)) =O[Filter.atTop] fun n => ↑n`,
+where `maxConvexUnitDistances n` is the supremum, over $n$-point finite subsets
+of the Euclidean plane in strict convex position, of the number of unordered
+pairs of distinct points at distance exactly $1$;
+[Extraction cut: the sentence's closing words on what the file proves, and the sentences on how the task's tree is reached and on the replay, removed here; docs/verification.md places verification-record text outside a reviewer's subject, and the assignment names each record's target.]
+In it `ConvexIndep` is strict convex
+position and the count of unit distances runs over unordered pairs of distinct
+points, so the negation the file proves is the answer no to the problem's
+Statement.
+
+[Extraction cut: the page's paragraph on a consequence for another problem, which another claim page carries, and its replay-record paragraph removed here; they are not this claim's statement.]

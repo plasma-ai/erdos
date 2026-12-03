@@ -26,13 +26,10 @@ links:
 - url: https://www.erdosproblems.com/forum/thread/1033#post-8146
   kind: discussion
   date: 2026-07-27
-- url: https://www.erdosproblems.com/forum/thread/1033#post-7244
-  kind: discussion
-  date: 2026-06-27
 - url: https://www.erdosproblems.com/1033
   kind: discussion
 created: 2026-10-07T08:01:27Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-11-29T00:43:37Z
 ---
 
 ***
@@ -100,11 +97,11 @@ $21n/16$ untouched, so $h(n)/n$ would lie in $[1.3125,\,y_0]$.
 
 **Depends on.** Nothing in this wiki.
 
-**The thread claim it optimizes.** The account rickyc posted on 27 June
-2026 that GPT-5.5 Pro, as the post names the system, had disproved the
+**The thread claim it optimizes.** The
+[[problems/extremal_graph_theory/E1033/claims/2026_06_27_cipollini|original counterexample reported by Ricky Cipollini]]
+was posted on 27 June 2026. The post states that GPT-5.5 Pro had disproved the
 proposed lower bound with an explicit construction, linking a chat
-transcript and no manuscript (that thread claim is disclosed here and has
-no page of its own). A comment of 26 July 2026 (the account Johan Land)
+transcript and no manuscript. A comment of 26 July 2026 (the account Johan Land)
 reported that the construction holds up and gives
 $h(n)\le1.46393\,n+O(1)$. The write-up's author then posted the optimized
 constant on 27 July 2026; two replies the same day (rickyc) report that
@@ -115,20 +112,26 @@ it optimal within several restricted classes. The AI systems are named as
 the posts and the write-up name them; no chat transcript is cited.
 
 **Standing.** Claimed. Neither the write-up's sketch nor the thread's
-constructions were checked here, and on 2026-09-18 the routes in the problem
-page's search scope showed no paper or preprint beyond the write-up;
+sharper numerical bounds have a whole-proof verification here. The template
+has the local verification described below. On 2026-09-18 the routes in the
+problem page's search scope showed no paper or preprint beyond the write-up;
 erdosproblems.com had not adopted the claim (its statement and commentary are
 unchanged since 3 April 2026, and its proof-claim tab is empty), and the
 community database records the problem as open. The thread's separate reports of
 1 and 7 August 2026 (the account RealBelgian) that Fan's lower bound improves by
-flag algebra to about $1.45016$ and then to about $1.4525$, with a note to
-follow, are an improvement of a bound, not an answer to either question, and are
-recorded on the problem page as a lead.
+flag algebra to about
+[[problems/extremal_graph_theory/E1033/claims/2026_08_01_realbelgian|1.45016]]
+and then to about
+[[problems/extremal_graph_theory/E1033/claims/2026_08_07_realbelgian|1.4525]],
+with a note to follow, have pending partial claim pages. They narrow the gap
+toward the asymptotic constant without determining it.
 
-**Local consequence.** The
-[[research/graph_ramsey_interfaces/butterfly_degree_sum_certificate/_index|rational butterfly certificate]]
-gives an author-recorded realization of this template with the weaker bound
-$h(n)<183n/125$ for every $n\ge10^{13}$. Its explicit bipartite residue
-construction and exact arithmetic do not use the claimed optimization or
-certify the value $1.463878$. The local argument has no independent review,
-and this claim's standing is unchanged.
+**Local verification.** Plasma AI's
+[[theory/combinatorics/L113_butterfly_triangle_degree_sum/_index|rational butterfly certificate L113]]
+rounds the parameters in this write-up and verifies the weaker bound
+$h(n)<183n/125$ for every $n\ge10^{13}$. Its independent review and limits
+are recorded on the separate
+[[problems/extremal_graph_theory/E1033/claims/2026_10_19_plasma_ai|Plasma AI claim page]].
+The certificate does not use the claimed optimization or certify the sharper
+value $1.463878$, so acceptance of that bound remains pending. Neither result
+determines the actual asymptotic constant of $h(n)$.

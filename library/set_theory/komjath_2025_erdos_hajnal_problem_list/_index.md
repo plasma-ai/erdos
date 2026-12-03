@@ -5,7 +5,7 @@ desc: |
   Erdos-Hajnal problem list, recording which remain open.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-07T15:37:17Z
+updated: 2026-11-26T23:40:42Z
 ---
 
 # set_theory/komjath_2025_erdos_hajnal_problem_list
@@ -54,8 +54,10 @@ the material current-status source (Problem 53); for 1170 it supplies context
 on Problem 10 without resolving it; for 1172 it states no answer, but its two
 Laver passages would make omega_2 -> (omega_1 + omega)^2_2 consistent with GCH
 from a huge cardinal if the ideal in Laver's GCH model is normal, a point
-Laver's paper (Logic Colloquium '80, 1982, pp. 173--180; not in the library)
-must settle; for 1171 its Problem 13 commentary and Problem 54 discussion
+[[set_theory/laver_1982_saturated_ideal_omega1/_index|Laver's paper]] settles
+only in part: its ideal is normal, but it states only 2^aleph_0 = aleph_1 and
+2^aleph_1 = aleph_2 in its model, not GCH; for 1171 its Problem 13 commentary
+and Problem 54 discussion
 record the ZFC theorem omega_1^2 -> (omega_1 omega, 3, 3)^2 of
 Baumgartner-Hajnal, that CH gives omega_1^2 not -> (omega_1 omega, 4)^2, the
 attribution of omega_1^2 -> (omega_1 alpha, 3)^2 for alpha < omega_1 to

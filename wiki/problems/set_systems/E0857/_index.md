@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T11:43:50Z
 ---
 
 # Problem 857
 
 [[problems/set_systems/_index|..]]
 
-[[problems/set_systems/E0857/claims/_index|claims/]]: The 1 claim page of Problem 857, one per claimant's result; the problem's standing derives from them.
+[[problems/set_systems/E0857/claims/_index|claims/]]: The 2 claim pages of Problem 857, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -51,14 +51,14 @@ https://www.erdosproblems.com/857.
 The erdosproblems.com formulation (accessed 2026-09-04) asks for an estimate, or
 an asymptotic formula, for $m(n,k)$, the least $m$ such that any $m$ subsets of
 $\{1,\ldots,n\}$ contain $k$ with pairwise equal intersections;
-erdosproblems.com calls this the weak sunflower problem and labeled it OPEN. The
-only bound its commentary credits is for $k=3$:
+erdosproblems.com called this the weak sunflower problem and labeled it OPEN.
+On that date the only bound its commentary credited was for $k=3$:
 [[problems/set_systems/E0857/claims/2016_06_30_naslund_sawin|Naslund and Sawin]]
 prove $m(n,3)\le(3/2^{2/3})^{(1+o(1))n}$, with $3/2^{2/3}=1.889\ldots$, by
 the polynomial method, refereed in Forum Math. Sigma
 ([[../library/set_systems/naslund_2017_upper_bounds_sunflower_free_sets/_index|card]]).
 That claim is accepted and partial; a bound for one $k$ settles no estimate
-of $m(n,k)$, so the problem's standing stays open. erdosproblems.com also notes
+of $m(n,k)$, so the problem's standing stays open. erdosproblems.com also noted
 the connection, observed by Alon, Shpilka and Umans [ASU13]
 ([[../library/set_systems/alon_2013_sunflowers_matrix_multiplication/_index|card]]),
 between the case $k=3$ and the cap set problem, the largest subset of
@@ -66,10 +66,27 @@ $\mathbb F_3^n$ with no three-term arithmetic progression; Naslund and
 Sawin's [[../library/set_systems/naslund_2017_upper_bounds_sunflower_free_sets/theorem_8|Theorem 8]]
 quantifies that reduction as $\mu_3^S\le\sqrt{1+C}$, $C$
 the cap set capacity, which with the Ellenberg-Gijswijt bound $C\le2.7552$
-gives only $1.938$. erdosproblems.com credits no asymptotic formula and no bound
-for $k\ge4$. Erdős's 1970 formulation [Er70]
+gives only $1.938$. On that date erdosproblems.com credited no asymptotic
+formula and no bound for $k\ge4$. Erdős's 1970 formulation [Er70]
 ([[../library/divisors/erdos_1970_extremal_problems_combinatorial_number_theory/_index|card]])
 asks the equivalent question with unions in place of intersections.
+
+Matija Bucić, Fankang He and Hyunwoo Lee's preprint of 19 October 2026
+([[problems/set_systems/E0857/claims/2026_10_19_bucic_he_lee|claim page]])
+claims that for every $k\ge3$ and $n\ge1$ a family of distinct subsets of
+$\{1,\ldots,n\}$ with no $k$ members of pairwise equal intersections has at most
+$3(2-1/(16k^3))^n$ members, so $m(n,k)\le c_k^n$ with $c_k<2$ for all large $n$.
+For $k\ge4$ the paper cites no earlier base below $2$, its best earlier bound
+being $2^{n-\Omega(n/\log n)}$; for $k=3$ its base $2-1/432$ is weaker than
+Naslund and Sawin's. Its Lean formalization, on Lean `v4.35.0-rc2`, is
+registered with the Palomar registry. The claim is pending and partial: it gives
+no asymptotic formula, so the problem's standing stays open. Pull request 505 of
+the community database teorth/erdosproblems, merged on 22 November 2026, marked
+the problem proved; the pull request reports that erdosproblems.com reworded the
+problem on 20 October 2026 to ask whether $m(n,k)\le(2-c_k)^n$ and credits
+$m(n,k)\ll(2-1/(16k^3))^n$ to an account by Bucić, He and Lee. The Statement
+above is the wording accessed on 2026-09-04; the reported rewording has not been
+read here, and under it this claim would be full and the problem claimed.
 
 A thread post of 26 February 2026 reports a Lean 4 development
 (github.com/SproutSeeds/sunflower-lean) that certifies exact values of its

@@ -30,7 +30,7 @@ links:
   kind: preprint
   date: 2026-09-14
 created: 2026-10-07T06:03:15Z
-updated: 2026-10-18T10:11:03Z
+updated: 2026-11-29T07:05:34Z
 ---
 
 ***
@@ -85,7 +85,18 @@ formal-conjectures included, and accepted them all. The target's axioms are
 exactly `propext`, `Classical.choice` and `Quot.sound`. Its type, and every
 definition its statement reaches, are identical to the formal-conjectures
 statement of Conjectures.io's task; **Formal statement.** below checks it
-against the problem's Statement. Acceptance rests on this replay and that check.
+against the problem's Statement. The
+[[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_4/_index|graded fresh-context review of the statement]]
+of 2026-11-29, by a reviewer and a distinct grader, both Claude Opus 5.5 agents
+working from fresh contexts, found the target faithful: it says what
+**Formal statement.** below reads, the negation of the formal statement, and
+that is the answer no to the problem's Statement (the record's claim F1: verdict
+refutation-failed, graded pass). The grade accepts the claim for this corpus's
+replay, where the answer marker is `True`, and does not accept that the task
+fixed it. The review did not read the Lean statements of the theorem with
+explicit sizes or of its corollary, which are this page's own reading. This
+page's title, description, Claim and Formal statement are as the review read
+them. Acceptance rests on the replay and that review.
 
 The certification by the bounty site Conjectures.io, linked above as the record,
 is reported, not counted. The Conjectures.io Lean kernel verified the proof

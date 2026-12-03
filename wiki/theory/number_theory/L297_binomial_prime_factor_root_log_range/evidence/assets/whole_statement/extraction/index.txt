@@ -1,0 +1,81 @@
+Index of the frozen extraction for the whole-claim review of L297
+
+The preparer cut these files on 2026-11-25 (UTC) from the commit of the
+corpus repository committed at 2026-11-25T13:23:02Z, reading each page with
+git show <that commit>:<path>.
+
+Each file holds the text of one page at that commit, or in 03_premises.txt
+and 04_premise_standing.txt the text of two pages, unchanged except where
+text was removed. Each removal is replaced by one line that begins
+"[Extraction cut:" and says what was removed and why. Every removal is of
+whole lines, so each marker stands on its own line. In 03_premises.txt and
+04_premise_standing.txt each page's text is preceded by one header line,
+beginning "==== Premise page", that gives the page's corpus path and the
+commit, and one blank line separates the two pages; these header lines and
+that blank line are the only text the preparer added. Nothing else was added.
+
+The premise pages are the library result pages that the proof cites, in the
+order in which the proof cites them. The claim has no evidence folder at that
+commit, so no evidence file is part of the extraction.
+
+Files, each with the repository-relative path and the commit it was cut from,
+and its cut rule:
+
+1. wiki/theory/number_theory/L297_binomial_prime_factor_root_log_range/evidence/assets/whole_statement/extraction/01_card.txt
+   cut from wiki/theory/number_theory/L297_binomial_prime_factor_root_log_range/_index.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   Cut rule: kept the front-matter fields title, desc, id, statement and
+   depends_on with the front-matter delimiters, the page's heading and rule,
+   and the section "Statement"; removed the front-matter fields name, tags,
+   sources, status and tier and the created and updated stamps, the generated
+   rows (the navigation link and the line repeating the proof page's
+   description), and the sections "Significance", "Proof outline", "How to
+   verify" and "Current standing" with its Dependency roles paragraph.
+
+2. wiki/theory/number_theory/L297_binomial_prime_factor_root_log_range/evidence/assets/whole_statement/extraction/02_proof.txt
+   cut from wiki/theory/number_theory/L297_binomial_prime_factor_root_log_range/_proof.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   Cut rule: kept the front-matter fields title and desc with the
+   front-matter delimiters, and the whole body; removed the front-matter
+   fields name, tags and sources and the created and updated stamps. The page
+   has no generated rows.
+
+3. wiki/theory/number_theory/L297_binomial_prime_factor_root_log_range/evidence/assets/whole_statement/extraction/03_premises.txt
+   cut from library/primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/theorem_5.md
+   (premise page 1) and from
+   library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md
+   (premise page 2)
+   at the commit of 2026-11-25T13:23:02Z
+
+   Cut rule: for each page, kept the front-matter fields title and desc with
+   the front-matter delimiters, the page's rule, the Source paragraph, the
+   section "Statement" with its sentences on the discharge of the hypothesis,
+   and the sections "Proof pointer" and "Dependencies" where the page has
+   them (page 1 has both, page 2 neither); removed the front-matter field name
+   and the created and updated stamps, the Read status paragraph, the section
+   "Standing" (page 2 only), and the section "Bears on".
+
+4. wiki/theory/number_theory/L297_binomial_prime_factor_root_log_range/evidence/assets/whole_statement/extraction/04_premise_standing.txt
+   cut from library/primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/theorem_5.md
+   (premise page 1) and from
+   library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md
+   (premise page 2)
+   at the commit of 2026-11-25T13:23:02Z
+
+   Cut rule: for each page, kept its Read status paragraph verbatim, and for
+   the Lean result page (page 2) also its section "Standing" verbatim;
+   removed everything else.
+
+5. wiki/theory/number_theory/L297_binomial_prime_factor_root_log_range/evidence/assets/whole_statement/extraction/05_problem.txt
+   cut from wiki/problems/factorials_binomials/E0683/_index.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   Cut rule: kept the page's heading and rule and its Statement and
+   Formulation paragraphs (the page has no "Statement (modified)" or "Notes"
+   paragraph); removed the front matter, the generated rows (the navigation
+   link and the line on the problem's claim pages), the Status, Source,
+   References and Formalization paragraphs, and the section "Current
+   assessment" and everything after it, including the generated list of
+   linked library material.

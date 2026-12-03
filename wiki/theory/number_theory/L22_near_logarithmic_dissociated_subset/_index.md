@@ -24,7 +24,7 @@ tier: 2
 depends_on: []
 lean: Erdos.L22.claim
 created: 2026-09-28T02:43:51Z
-updated: 2026-10-16T07:31:20Z
+updated: 2026-11-26T19:47:03Z
 ---
 
 # Finite real sets have near-logarithmically large dissociated subsets
@@ -152,7 +152,12 @@ meaning: its declaration `Erdos.L22.statement`, every definition it reaches, its
 manifest row over every field both rows carry except `module`, and the
 `statement:` field above. A later change under `lean/` does not lower this card;
 only a change that ends coverage is listed here, with what it touched, until the
-claim is re-graded, and none is listed. The carry-forward check last ran on 2026-10-16, over that day's tree, and found the statement unchanged in meaning. Any change to the `statement` field, to
+claim is re-graded, and none is listed. A later change removed one
+line of code from the claim's Lean file, `set_option autoImplicit false`, which
+repeated the project's own setting: the statement and the proofs are unchanged,
+and the inputs are unchanged. The
+carry-forward check last ran on 2026-11-26, over that day's tree, and found the
+statement unchanged in meaning. Any change to the `statement` field, to
 `Erdos.L22.statement` or to a definition it reaches is a new subject the grade
 does not cover. The proof page's standing phrase changed with this promotion,
 and the module map the audit compared is unchanged. The

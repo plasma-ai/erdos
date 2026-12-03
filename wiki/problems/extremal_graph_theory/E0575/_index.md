@@ -13,7 +13,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-11-26T23:08:58Z
 ---
 
 # Problem 575
@@ -144,7 +144,8 @@ reads "Formalised statement? No", and the community database (fetched
 2026-09-18) records the problem as disproved (last update 31 August 2025)
 and unformalized, with no formal proof. The external file
 [`CompactnessAndDegeneracy.lean`](https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/CompactnessAndDegeneracy.lean)
-of `openai/ten-proofs` (linked at the repository's head of 2026-09-18; the
+of `openai/ten-proofs` (Apache License 2.0; linked at the repository's head of
+2026-09-18; the
 revision the thread pins, lines 9361--9378, is no longer served by the
 repository) formalizes route (2) under the name of Problem 180: its
 namespace `CompactnessConjecture` defines
@@ -154,8 +155,9 @@ namespace `CompactnessConjecture` defines
 (line 33; `IsCyclicFamily` requires every member to be non-acyclic), proves
 `theorem proposedFamily_not_compact : ¬ IsCompactFamily proposedFamily`
 (line 8962) and `theorem not_erdos_180 : ¬ CompactnessConjectureStatement`
-(line 8967) for `proposedFamily := {finiteCycle 4, finiteCycle 6} ∪ jQuotients ∪ kQuotients`
-(line 654), and ends its section `MainTheorem` (lines 9277--9373) with three
+(line 8967) for
+`noncomputable def proposedFamily : Finset FiniteGraph := by classical exact {finiteCycle 4, finiteCycle 6} ∪ jQuotients ∪ kQuotients`
+(lines 654--656), and ends its section `MainTheorem` (lines 9277--9373) with three
 summary theorems, `checkedManuscriptCounterexample`,
 `quantitativeCompactnessCounterexample` and
 `compactnessCounterexample_bigO`, each recording that the family is

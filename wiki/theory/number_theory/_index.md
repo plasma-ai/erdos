@@ -4,7 +4,7 @@ desc: Original claims on number-theory problems, with proof and verification sta
 tags: []
 sources: []
 created: 2026-09-28T02:43:51Z
-updated: 2026-10-15T16:33:51Z
+updated: 2026-11-25T17:16:58Z
 ---
 
 # theory/number_theory
@@ -56,6 +56,21 @@ set of natural density zero.
 [[theory/number_theory/L24_powerful_sum_bound/_index|L24_powerful_sum_bound/]]: A quadratic norm count and dyadic interpolation give at most N^(2/5+o(1)) ordered representations of N as a sum of two positive powerful integers.
 
 [[theory/number_theory/L270_recentered_pivot_obstruction/_index|L270_recentered_pivot_obstruction/]]: For every R > 1, a positive odd set of ratio below R and size 2^(k-1)+1 can have no recentered graded certificate with k companions. A 65-element example nevertheless contains eight dissociated elements.
+
+[[theory/number_theory/L296_reciprocal_prime_distance_sum_half/_index|L296_reciprocal_prime_distance_sum_half/]]: For every large n, the sum of 1/(n - p) over the primes p < n is at least
+1/2 - O(log log n / log n), so its limit inferior is at least 1/2, from
+the prime number theorem in intervals of length sqrt(n) (log n)^3, which
+the Riemann hypothesis, a theorem, gives.
+
+[[theory/number_theory/L297_binomial_prime_factor_root_log_range/_index|L297_binomial_prime_factor_root_log_range/]]: If 1 + (22/25) sqrt(n) log n <= k <= n/2, then binom(n, k) has a prime
+factor between n - k + 1 and n, by the prime-gap theorem of Carneiro,
+Milinovich and Soundararajan, proved under the Riemann hypothesis, which is
+a theorem.
+
+[[theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/_index|L298_large_prime_factors_short_intervals_two_thirds/]]: The integers m in (x, x + k] whose largest prime factor exceeds k number
+k log(log x / log k) + O(k / log x) when x^(2/3+delta) <= k <= x^(1-delta),
+which gives Problem 1184 for 1 < alpha < 3/2 and Problem 685 for
+n^(2/3+eps) <= k <= n^(1-eps).
 
 [[theory/number_theory/L34_exceptional_widths_for_omega/_index|L34_exceptional_widths_for_omega/]]: A second-moment estimate permits widths to be enlarged on a density-zero set while keeping every normalized local count bounded.
 

@@ -45,10 +45,10 @@ is self-contained: a linear independent-representative criterion and a
 maximal dimension-deficit argument construct the required subspace.
 
 The independent-representative criterion is the classical linear version
-of Hall's condition. No novelty is claimed for that criterion or for the
-structured sunflower bound without a fuller literature comparison. No
-external theorem or other project claim is a premise: the needed
-selection argument is proved in full.
+of Hall's condition. No novelty is claimed for that criterion, and this page
+makes no claim of priority for the structured sunflower bound, without a fuller
+literature comparison. No external theorem or other project claim is a premise:
+the needed selection argument is proved in full.
 
 ## Significance and scope
 

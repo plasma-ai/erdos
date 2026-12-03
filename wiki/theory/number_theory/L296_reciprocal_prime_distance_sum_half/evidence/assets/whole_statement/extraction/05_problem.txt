@@ -1,0 +1,31 @@
+[Extraction cut: the page's frontmatter removed here; it is page metadata and status, not the problem's statement.]
+
+# Problem 950
+
+[Extraction cut: a generated navigation link removed here; it is not the problem's statement.]
+
+***
+
+**Statement.** Let
+
+$$
+f(n) = \sum_{p<n}\frac{1}{n-p}.
+$$
+
+Is it true that
+
+$$
+\liminf f(n)=1
+$$
+
+and
+
+$$
+\limsup f(n)=\infty?
+$$
+
+Is it true that $f(n)=o(\log\log n)$ for all $n$?
+
+[Extraction cut: the Status, Source and Formalization paragraphs removed here; the cut keeps only the problem's statement.]
+
+[Extraction cut: the "Current assessment" section and every later section (including the generated list of linked library material) removed here, to the end of the page; the cut keeps only the problem's statement.]

@@ -14,7 +14,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-14T15:30:27Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # An explicit threshold for cube refinements
@@ -31,7 +31,7 @@ numerical-semigroup estimate with the subgroup and reduced-fraction strategy
 recorded in
 [[../library/integer_sequences/zeng_2026_collective_coprimality_threshold/partial_threshold_theorem|Zeng's gcd-threshold argument]].
 That source is comparison and attribution: the proof below supplies every
-arithmetic step it needs. No novelty is claimed.
+arithmetic step it needs. This page makes no claim of priority.
 
 For [[problems/discrete_geometry/E0769/_index|Problem 769]], this gives a
 negative answer only to the proposed uniform lower bound $c(d)\gg d^d$.

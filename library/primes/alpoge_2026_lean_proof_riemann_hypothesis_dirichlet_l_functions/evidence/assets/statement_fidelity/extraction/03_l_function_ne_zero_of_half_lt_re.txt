@@ -1,0 +1,43 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: "LFunction_ne_zero_of_half_lt_re: no Dirichlet L-function vanishes in Re s > 1/2"
+desc: |
+  For every modulus N >= 1, every Dirichlet character chi mod N and every s
+  with Re s > 1/2, L(s, chi) is nonzero, except for the trivial character at
+  its pole s = 1; in particular no Dirichlet L-function has a real zero in
+  (1/2, 1).
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+[Extraction cut: the page's Source paragraph removed here; this review's subject keeps each page's title, description, quoted Lean and reading of the statement, and the assignment names the Lean files and commits.]
+
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+
+## Statement
+
+For every integer $N\ge1$, every Dirichlet character $\chi$ modulo $N$ with
+complex values and every complex $s$ with $\operatorname{Re}s>1/2$,
+$L(s,\chi)\ne0$ unless $\chi$ is the trivial character and $s=1$. Here
+$L(s,\chi)$ is Mathlib's `DirichletCharacter.LFunction χ s`, the function on
+$\mathbb C$ that equals $\sum_{n\ge1}\chi(n)n^{-s}$ for
+$\operatorname{Re}s>1$ and continues it elsewhere: for an imprimitive $\chi$
+it is the $L$-function of $\chi$ itself, and for $N=1$ it is the Riemann
+zeta function. In particular no Dirichlet $L$-function has a real zero in
+$(1/2,1)$.
+
+The declaration, quoted from `src/Main.lean` without its proof, and the
+definition its type names, quoted from `src/Statements.lean`, read:
+
+```lean
+theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf
+
+def DirichletLNonvanishingRightOfHalf : Prop :=
+```
+
+[`DirichletLNonvanishingRightOfHalf` is defined in `src/Statements.lean` of the development, at the pinned commit `fcb6eac7534875d32d68030967e2deae6d686151` as at the archive commit; its header line is quoted above, it says that for every N ≥ 1, every Dirichlet character χ modulo N with complex values and every complex s with Re s > 1/2, L(s, χ) ≠ 0 (L(s, χ) Mathlib's `DirichletCharacter.LFunction χ s`) unless χ is the trivial character and s = 1, and its full text is to be read at the source.]
+
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+
+[Extraction cut: the "Bears on" section removed here; it concerns other pages of the corpus, not the statements under review.]

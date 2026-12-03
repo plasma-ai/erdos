@@ -16,7 +16,7 @@ problems:
 research_state: blocked
 review_status: unreviewed
 created: 2026-10-16T14:53:50Z
-updated: 2026-10-17T23:52:10Z
+updated: 2026-11-26T22:51:07Z
 ---
 
 # Irrationality of the Prime Binary Series
@@ -222,7 +222,9 @@ has divergent reference expectation. Its two costs are located as follows.
 Bounding the roots with more than $5K/4$ later survivors through the centered
 survivor moment (VM) would imply a law of large numbers for sums of about
 $(6/5)K$ consecutive gaps after almost every prime, for which no proof is known
-here, even under the Riemann hypothesis. The survivor-moment note shows
+here, even with the Riemann hypothesis, which is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]). The survivor-moment note shows
 that (VM) differs from its prime-rooted version by only $O(N_X)$, and
 that composites change the bounded event by $O(N_X/K)$. Its lower-cutoff
 base moment has order $K^2N_X$, so the exact signed transport must cancel
@@ -252,9 +254,13 @@ bounds for joint statistics of about $\log\log X$ consecutive gaps. The known th
 consecutive primes, including bounded gaps, dense clusters, congruent strings
 and long gaps, stop at stated inequalities on the sketch's pages: they control
 fixed lengths, constant residue patterns or rare clusters whose proved counts
-fall short of the required count. Under the Riemann hypothesis, a lower bound
-for the frequency of zero phases alone at length $A\log_2\log X$, $A>4$, would
-suffice. Proposition Z8′ instead uses an explicit large-gap count
+fall short of the required count. Selberg proved a second-moment bound for the
+prime gaps under the Riemann hypothesis, which is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so the bound holds unconditionally.
+With it, a lower bound for the frequency of zero phases alone at length
+$A\log_2\log X$, $A>4$, would suffice (Proposition Z8). Proposition Z8′
+instead uses an explicit large-gap count
 $N(x,H)\ll x(\log x)^{B'}/H^2$ and proves the implication for $A>B'+1$,
 with its far tail controlled. That conditional refinement does not supply
 the zero-phase count. The conditional claims on the problem page assume

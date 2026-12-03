@@ -10,7 +10,7 @@ desc: |
   obstruction; no rate. Bears on Problem 604.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-18T10:20:12Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # distance_problems/openai_2026_weak_pinned_planar_distance_theorem
@@ -76,7 +76,8 @@ statement file it names for this manuscript is
 fiber, the rich ordered pairs, the pair fraction and $F(n,s)$ (as a supremum
 over `Finset` configurations of cardinality $n$ in `EuclideanSpace ℝ (Fin 2)`,
 set to $0$ for $n<2$) and states
-`main (s : ℝ) (hs : 0 < s) : Tendsto (fun n => F n s) atTop (𝓝 0)` with a
+`theorem main (s : ℝ) (hs : 0<s) : Tendsto (fun n : ℕ => F n s) atTop (𝓝 0)`
+with a
 `sorry` body; the JSON permits the axioms `propext`, `Quot.sound` and
 `Classical.choice`; the solution tree `lean/OAI/Geometry/PinnedDistances/`
 holds 48 Lean files. The same page says the family's separate unit-distance

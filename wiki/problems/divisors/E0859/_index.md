@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-29T06:48:05Z
 ---
 
 # Problem 859
@@ -41,12 +41,13 @@ to make the Conjectures.io claim known, without verifying it. The frontmatter
 standing derives from the accepted claim page
 [[problems/divisors/E0859/claims/2026_09_18_kruer_kohlmeyer|Kruer and Kohlmeyer's Lean disproof]].
 Its acceptance rests on this corpus's rebuild and kernel replay of the file on
-the repository's pinned toolchain (Lean v4.34.1) and on a check of its target
-against the Statement. The certification by the bounty site Conjectures.io (Lean
-kernel verification on 18 September 2026, review approval on 21 September 2026
-and certification on 23 September 2026) is reported, not counted. The subject is
-the literal erdosproblems.com wording quoted above, and the answer is no. The
-density $d_t$ exists for every $t$, and for no constants $c_1,c_2>0$ is
+the repository's pinned toolchain (Lean v4.34.1) and on a graded fresh-context
+review of 2026-11-29 that found its target to be the answer no to the Statement.
+The certification by the bounty site Conjectures.io (Lean kernel verification on
+18 September 2026, review approval on 21 September 2026 and certification on 23
+September 2026) is reported, not counted. The subject is the literal
+erdosproblems.com wording quoted above, and the answer is no. The density $d_t$
+exists for every $t$, and for no constants $c_1,c_2>0$ is
 $d_t\sim c_1/(\log t)^{c_2}$. The reason is that $-\log d_t/\log\log t$ has
 lower limit exactly $\delta=1-(1+\log\log 2)/\log 2=0.0860\ldots$, while
 $(\log t)^{\delta}d_t\to0$.
@@ -103,28 +104,28 @@ neither direction: Ford [Fo08] gives the order of the integers with a divisor in
 a given interval with the same exponent $\delta$ but never estimates $d_t$.
 
 **Acceptance and its limits.** Acceptance rests on this corpus's kernel replay
-and Statement check, as the claim page records. The bounty site's certification
-is reported, not counted. Its kernel verified the proof, its review approved the
-record under its policy v3 after two agent assessments and a human reviewer's
-authorization, and it certified the record and paid the bounty; its own decision
-text says the approval is neither a novelty certification nor an independent
-kernel replay, and its verification report records that only one kernel
-implementation ran. No refereed publication exists; erdosproblems.com listed the
-problem as open, and its only proof-claim entry is the curator's notice of
-2026-09-27, which misstates the direction of the claim and links a different
-file (next paragraph). That notice lists the claimant as conjectures.io with the
-system given as unknown, and the curator says in it that they have neither
-verified nor looked into the proof, that the notice is no endorsement of the
-Conjectures.io program, which in the curator's view uses the problems for its
-own ends without explaining its proofs or engaging with the mathematical
-community, and that the program is not transparent about who runs the problems
-through an AI system, for how long, or with which one. Which AI system, if any,
-generated the proof is therefore not disclosed. The formal-conjectures statement
-file, at the formal-conjectures commit of 18 September 2026 linked above, marks
-the statement research open with proof `sorry`. In September 2026 the
-erdosproblems.com problem page badge said the bounty was paid while the record
-page said it was pending; by 2026-10-07 the record shows the bounty as paid,
-with the certification dated 23 September 2026.
+and a graded review of the statement, as the claim page records. The bounty
+site's certification is reported, not counted. Its kernel verified the proof,
+its review approved the record under its policy v3 after two agent assessments
+and a human reviewer's authorization, and it certified the record and paid the
+bounty; its own decision text says the approval is neither a novelty
+certification nor an independent kernel replay, and its verification report
+records that only one kernel implementation ran. No refereed publication exists;
+erdosproblems.com listed the problem as open, and its only proof-claim entry is
+the curator's notice of 2026-09-27, which misstates the direction of the claim
+and links a different file (next paragraph). That notice lists the claimant as
+conjectures.io with the system given as unknown, and the curator says in it that
+they have neither verified nor looked into the proof, that the notice is no
+endorsement of the Conjectures.io program, which in the curator's view uses the
+problems for its own ends without explaining its proofs or engaging with the
+mathematical community, and that the program is not transparent about who runs
+the problems through an AI system, for how long, or with which one. Which AI
+system, if any, generated the proof is therefore not disclosed. The
+formal-conjectures statement file, at the formal-conjectures commit of 18
+September 2026 linked above, marks the statement research open with proof
+`sorry`. In September 2026 the erdosproblems.com problem page badge said the
+bounty was paid while the record page said it was pending; by 2026-10-07 the
+record shows the bounty as paid, with the certification dated 23 September 2026.
 
 **A Lean contribution that is not a claim.** The file the curator's forum
 entry links, a contribution of 1 September 2026 in the Conjectures.io

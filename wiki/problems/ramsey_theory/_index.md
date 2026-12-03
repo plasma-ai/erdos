@@ -7,7 +7,7 @@ desc: |
   of Schur and Rado type; Euclidean Ramsey problems and colorings of the
   plane are filed with discrete geometry.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T23:59:17Z
+updated: 2026-11-27T21:16:39Z
 ---
 
 # Ramsey Theory
@@ -323,7 +323,8 @@ most $\sqrt n$ vertices spanning $\gg\sqrt n\log n$ edges.
 the fewest colors that make every $C_{2k+1}$ rainbow in some $n$-vertex graph
 with $\lfloor n^2/4\rfloor+1$ edges is asymptotically $n^2/8$. Proved by two
 independent Lean developments built and audited here: the project's claim L17,
-published first, and Asad Shahab's, filed first on erdosproblems.com.
+public on GitHub from 24 September 2026, and Asad Shahab's, filed on
+erdosproblems.com on 27 September 2026.
 
 [[problems/ramsey_theory/E0810/_index|E0810/]]: Asks whether there is an
 $\epsilon>0$ such that, for all large $n$, some graph on $n$ vertices with at

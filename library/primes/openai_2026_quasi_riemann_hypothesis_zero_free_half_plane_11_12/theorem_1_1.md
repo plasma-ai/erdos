@@ -7,7 +7,7 @@ desc: |
   L-function and not the zeta function, has a zero with real part above 11/12,
   proved from a mean-square bound for sextic-twisted Möbius sums.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-19T04:18:48Z
+updated: 2026-11-25T10:59:20Z
 ---
 
 ***
@@ -36,6 +36,16 @@ step" (p. 2) to the exponent $7/8$ of its companion
 [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s)>7/8]],
 and states in the abstract and in Section 1.1 that it rules out
 Landau--Siegel zeros.
+
+The assertions for $\zeta$ and for every Dirichlet $L$-function are contained
+in
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]], since $\operatorname{Re}s>1/2$ contains
+$\operatorname{Re}s>11/12$. That theorem excludes every real zero in
+$(1/2,1)$, and with it Landau--Siegel zeros. The assertion for the
+finite-order Hecke $L$-functions over $K$ is not among the Lean theorems and
+stays the manuscript's unverified claim.
 
 **Source.** OpenAI, *The Quasi-Riemann Hypothesis*, OpenAI Math Release
 preprint, folder `preprints/The-Quasi-Riemann-Hypothesis-October-5-2026`;
@@ -142,12 +152,20 @@ The manuscript names no Erdős problem; each row is a proposed relation, the
 claim is unverified here, and each page's status rests on its own acceptance
 evidence.
 
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: the page's result
-  for question 3 stops at $\epsilon>1/2$ (its criterion $C(p)>n$ needs
+- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: Zeng's partial
+  result on the page stops at $\epsilon>1/2$ (its criterion $C(p)>n$ needs
   $p>\sqrt n$); the manuscript states (cited, unproved in the text) only the
   quadratic polylogarithmic nonresidue bound as a consequence of this theorem.
   Neither the manuscript nor the page records a deduction from this theorem
-  for the problem.
+  for the problem. The page also records Korsky's pending partial claim,
+  whose bound the notes of his 5 August 2026 proof-claim post on Problem 769
+  state under the generalized Riemann hypothesis for Dirichlet
+  $L$-functions, which is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]); on
+  the unrefereed argument of Korsky's manuscript as applied in the notes,
+  which was not checked here, the claim would cover every fixed
+  $\epsilon>0$.
 - [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: a uniform zero-free
   half-plane for every Dirichlet $L$-function is the hypothesis under which a
   prime primitive root below $p$ has been approached; the manuscript draws no
@@ -160,9 +178,12 @@ evidence.
   of the unaccepted claim the page records only through the exponent; the
   claim's write-up was not read here, and nothing is stated in the manuscript.
 - [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]] and
-  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the manuscript's claim that
-  this theorem rules out Landau--Siegel zeros would make the conditional
-  Siegel-zero constructions on
+  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the "infinitely many
+  Siegel zeros" hypothesis of the conditional constructions on
   [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Granville's card]],
-  which bears on both pages, vacuous; it proves nothing about either
-  question.
+  which bears on both pages, is false outright
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]), so they are vacuous; the manuscript's claim to
+  rule out Landau--Siegel zeros would, if correct, also exclude them. The
+  manuscript proves nothing about either question.

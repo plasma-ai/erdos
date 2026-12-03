@@ -6,21 +6,23 @@ desc: |
   graph on $n$ vertices with more than $n^2/4$ edges, and whether
   $h(n)\ge(2(\sqrt3-1)-o(1))n$, about $1.464n$. A reviewed rational
   butterfly construction refutes that proposed constant and gives
-  $h(n)<183n/125$ for $n\ge10^{13}$; the optimum remains undetermined.
+  $h(n)<183n/125$ for $n\ge10^{13}$. Unverified forum claims would narrow the
+  asymptotic constant to about 1.4525–1.463877; the optimum remains
+  undetermined.
 tags:
 - Graph theory
-status: claimed
-claim: disproved
-parts: [conjectured_bound]
+status: open
+claim: none
+parts: [asymptotic_constant, conjectured_bound]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T10:09:26Z
+updated: 2026-11-29T00:48:56Z
 ---
 
 # Problem 1033
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E1033/claims/_index|claims/]]: The 2 claim pages of Problem 1033, one per claimant's result; the problem's standing derives from them.
+[[problems/extremal_graph_theory/E1033/claims/_index|claims/]]: The 5 claim pages of Problem 1033, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -40,30 +42,55 @@ triangle of $G$; every such graph has a triangle by Mantel's theorem. In the
 sources' notation it is Fan's $f(n,e)$ at $e=\lfloor n^2/4\rfloor+1$ (the
 function is nondecreasing in the edge count, so the minimum is attained at the
 fewest edges) and Bollobás and Nikiforov's $\Delta_3(n,m)$ at
-$m=\lfloor n^2/4\rfloor+1=t_2(n)+1$. The page-level question is the estimate;
-the "in particular" question is yes or no, and its constant
-$2(\sqrt3-1)\approx1.4641$ is the value of the construction below, so it
-asks whether that construction is asymptotically best. The independently
+$m=\lfloor n^2/4\rfloor+1=t_2(n)+1$. The page-level question asks for an
+estimate with no stated target. Its main question is to determine the
+asymptotic constant, $c$ in $h(n)=(c+o(1))n$, which the limit argument below
+shows exists; it is the part `asymptotic_constant`. The "in particular"
+question is yes or no, and its constant $2(\sqrt3-1)\approx1.4641$ is the
+value of the construction below, so it asks whether that construction is
+asymptotically best; it is the part `conjectured_bound`. The independently
 reviewed [[theory/combinatorics/L113_butterfly_triangle_degree_sum/_index|L113]]
-answers that definite question negatively. The thread's sharper constant
-remains a separate unreviewed claim, recorded below and on its claim page.
-The second question is the part `conjectured_bound`. The first asks for an
-estimate of $h(n)$ without a specified target, so it is open-ended and does not
-block the derived standing.
+answers that question negatively; refuting the proposed constant leaves the
+main question unresolved. The thread's sharper constant remains a separate
+unreviewed claim, recorded below and on its claim page. An authored argument,
+not reviewed, shows that the limit exists: for any fixed $m\ge3$, take a graph
+attaining $h(m)$, replace each vertex by an independent set of
+$\lfloor n/m\rfloor$ vertices, replace each edge by the complete bipartite
+graph between its two sets, and add fewer than $m$ isolated vertices.
+The original strict edge surplus ensures more than $n^2/4$ edges for all
+sufficiently large $n$, while every triangle degree sum is at most
+$h(m)\lfloor n/m\rfloor$. Hence
+$\limsup_{n\to\infty}h(n)/n\le h(m)/m$ for every $m\ge3$, so the limit
+equals $\inf_{m\ge3}h(m)/m$.
 
-**Status.** Claimed: the pending claims settle the definite part
-`conjectured_bound`; the open-ended estimate does not block this standing.
-The separate
+**Status.** Open: the asymptotic constant is undetermined. The counterexample
+claims answer only the "in particular" question, and the reported lower-bound
+improvements narrow the constant without determining it. Their acceptance
+would not solve the problem. The
+[[problems/extremal_graph_theory/E1033/claims/2026_06_27_cipollini|original counterexample was reported by Ricky Cipollini]],
+with the construction credited to GPT-5.5 Pro. The
+[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|refinement by Wouter CvB]]
+optimizes its parameters and supplies a write-up, which credits the template
+to rickyc and ChatGPT. The separate
 [[problems/extremal_graph_theory/E1033/claims/2026_10_19_plasma_ai|Plasma AI claim]]
-records the exact rational realization and all-order padding, with the
-butterfly construction and parameters credited to Wouter CvB. Its catalog
-acceptance remains pending.
+records an exact rational realization and all-order padding, which verify a
+weaker bound from that construction. Acceptance of Wouter CvB's sharper bound
+remains pending.
 The explicit proposed asymptotic lower bound is refuted by the
 independently reviewed
 [[theory/combinatorics/L113_butterfly_triangle_degree_sum/_index|rational butterfly construction]].
 The bounds recorded here are $\frac{21}{16}n<h(n)<183n/125$ for
 $n\ge10^{13}$, with $21/16=1.3125$ and $183/125=1.464$. The optimum and
 a complete asymptotic evaluation are not established.
+
+The account RealBelgian's reported flag-algebra lower bounds of about
+[[problems/extremal_graph_theory/E1033/claims/2026_08_01_realbelgian|1.45016]]
+and then
+[[problems/extremal_graph_theory/E1033/claims/2026_08_07_realbelgian|1.4525]]
+are pending partial claims. Together with Wouter CvB's claimed upper bound,
+they would narrow the constant to approximately
+$1.4525\le c\le1.463877226961$. Neither the flag-algebra computations nor
+the sharper upper bound have been verified here.
 
 The lower bound is Fan's Theorem 1 with its Corollary 1.1 (J. Graph Theory 12
 (1988), refereed). Every graph with $n$ vertices and $e>n^2/4$ edges has a
@@ -316,12 +343,14 @@ about $m=\lfloor n^2/4\rfloor+1$, where $2rm/n=3n/2+O(1/n)$ and the bounds
 above place $h(n)$ between $1.3125n$ and $1.4641n+O(1)$. Read depth for
 [BoNi05]: claims checked; Theorem 3's proof read for structure.
 
-**The thread (a pending partial claim and leads).** Nine
+**The thread (partial claims and leads).** Nine
 comments, from the discussion page, accessed 2026-09-18, none adopted into the
 erdosproblems.com statement or commentary (which are unchanged since 3 April
-2026); the claimed refutation of the conjectured lower bound has a claim page
-under the write-up that publishes it,
-[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|2026_07_27_wouter_cvb]]:
+2026). The
+[[problems/extremal_graph_theory/E1033/claims/2026_06_27_cipollini|original counterexample]]
+and
+[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|Wouter CvB's refinement]]
+have separate claim pages, as do RealBelgian's two lower-bound reports:
 
 - 27 June 2026 (the account rickyc): a claim that an explicit construction
   produced by GPT-5.5 Pro, as the post names the system, disproves the
@@ -353,17 +382,15 @@ under the write-up that publishes it,
   four subagents) could not beat the 27 July construction and proved it
   optimal within several restricted classes of constructions.
 
-If the construction holds, the "in particular" question has answer no and
-$h(n)/n$ would lie between about $1.4525$ and $1.463877$; none of this is
-checked here, no paper or preprint carrying it was found, and erdosproblems.com
-had not adopted it. The write-up is the publication carrying the refutation
-claim and has the claim page (`claimed`, `partial`); the 27 June 2026 thread
-claim (rickyc), a thread post with a chat transcript and no manuscript, is
-disclosed on that page and has no page of its own; the flag-algebra
-improvements of the lower bound answer neither question of the statement
-and stay leads here. The claim settles the part `conjectured_bound`, the
-definite part, so the derived standing is claimed; the open-ended question does not block the standing. The AI systems are named as the posts
-name them; no chat transcript is cited.
+The original counterexample answers the "in particular" question no, with
+the weaker rational bound independently verified in L113. If the sharper
+claims hold, $h(n)/n$ would lie between about $1.4525$ and $1.463877$; those
+constants are not verified here. The original forum claim, Wouter CvB's
+write-up, and the two flag-algebra improvements have partial claim pages.
+The restricted-class optimality report remains a lead: it bounds $h(n)$ in
+neither direction and settles no part. None determines the asymptotic constant,
+so the problem remains open.
+The AI systems are named as the posts name them; no chat transcript is cited.
 
 **Search scope.** None of the routes below found a
 refereed source improving either bound or settling the "in particular"
@@ -411,11 +438,12 @@ structure. (2) The construction behind the upper bound is printed in [Fa88]
 what remains is the attribution: Fan, [Er93] and erdosproblems.com credit it to
 [ErLa85], whose six pages contain no such construction, and no earlier
 text printing it is held. (3) The 1982 report of (1) is inconsistent with the
-upper bound and is not resolved. (4) The thread's claimed refutation of the
-conjectured lower bound is a pending partial claim with its own page,
-[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|2026_07_27_wouter_cvb]],
-resting on an unreviewed three-page write-up, and the flag-algebra
-improvements are unreviewed leads; neither has a paper.
+upper bound and is not resolved. (4) The
+[[problems/extremal_graph_theory/E1033/claims/2026_06_27_cipollini|original counterexample]]
+has local verification of a weaker bound. The
+[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|sharper butterfly bound]]
+rests on an unreviewed three-page write-up, and the flag-algebra improvements
+are unreviewed leads.
 (5) [Fa92] is not held; [Er93], pp. 343--344, states both bounds with the
 erdosproblems.com attributions and the guess that the upper bound is the true
 value, without a construction. (6) Proof coverage: [ErLa85]'s two theorems and

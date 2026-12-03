@@ -146,17 +146,29 @@ with no managed block, which the generator omits on a page that no library page
 links. These markers establish generated structure only, not mathematical
 acceptance or review.
 
-The expensive native Lean build, audit, and self-test stamp validation are also
-visibly skipped by default. `--lean` runs `lean/scripts/gate.sh` and, when it
-passes, refreshes the validated-tree receipt `lean/.lake/validated.json`; a
-missing launcher, a failed stamp check, or the launcher's refusal of a cold
-`lean/.lake` cache (no compiled Mathlib objects) before any build fails the
-requested leg. `--lean-if-changed` runs the launcher only when the prospective
-`lean/` tree differs from the receipt's, written after a passing run whose
-inputs held still; inputs that change while the launcher runs fail the leg. The
-validated-tree receipt is a gate convenience and never an acceptance record.
-`--strict` fails any leg whose required tool (`wiki`, `pre-commit`) is
-unavailable instead of skipping it.
+The expensive native Lean source pass, build, audit, self-test stamp validation,
+and kernel replay are also visibly skipped by default. `--lean` runs
+`lean/scripts/gate.sh` and, when it passes on the tracked text, refreshes the
+validated-tree receipt `lean/.lake/validated.json`: the launcher's last line
+must name the tree it judged, and that tree must be the fingerprint the leg took
+before it ran the launcher. A pass beside edited or untracked files under
+`lean/` counts them and writes no receipt. A missing launcher, a launcher that
+passes without its verdict line, a failed stamp check, or the launcher's refusal
+of a cold `lean/.lake` cache (no compiled Mathlib objects) before any build
+fails the requested leg. `--lean-if-changed` runs the launcher only when the
+prospective `lean/` tree differs from the receipt's, written after a passing run
+whose inputs held still, or while a file under `lean/` outside the build folder
+is one Git does not track, ignored ones included; inputs that change while the
+launcher runs fail the leg. `--lean-wrapper <command>` runs the launcher through
+the command it names, such as a lock wrapper, and only when the Lean leg runs
+it, so a lock the command takes is held exactly while the launcher runs; it
+needs `--lean` or `--lean-if-changed`, and a command that ends without running
+the launcher fails the leg. While `lean/` tracks a name at its top other than
+the nine the launcher admits, a receipt committed under `lean/.lake` among them,
+or a path the launcher refuses by its bytes or by its case, the leg trusts no
+receipt and fails with the launcher's message. The validated-tree receipt is a
+gate convenience and never an acceptance record. `--strict` fails any leg whose
+required tool (`wiki`, `pre-commit`) is unavailable instead of skipping it.
 
 ## Evidence command
 

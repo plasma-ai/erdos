@@ -183,7 +183,7 @@ records `formal_status` Lean, last updated 2026-08-24, and no formal-proof URL.
 The two files below are described at the commits their links pin; nothing was
 built or kernel-checked here, and no local kernel credit is claimed.
 
-**Statement file (`google-deepmind/formal-conjectures`,
+**Statement file (`google-deepmind/formal-conjectures`, Apache License 2.0,
 <https://github.com/google-deepmind/formal-conjectures>).** The file
 [`FormalConjectures/ErdosProblems/395.lean`](https://github.com/google-deepmind/formal-conjectures/blob/568ea401e53e67cdadb1e60064c6dfd520103177/FormalConjectures/ErdosProblems/395.lean)
 is 82 lines at the linked commit of 19 September 2026, titled "Add Erdős
@@ -216,9 +216,10 @@ toolchain `leanprover/lean4:v4.33.0` with Mathlib `v4.33.0`, calls the
 file "a Lean formalization of a solution to Erdős Problem 395", names
 the informal authors as the four authors of [HJNS24] and the formal
 authors as Codex and GPT-5.6 Sol, and cites [HJNS24] under its PDF
-title. It imports Mathlib, defines `sign (b : Bool) : ℝ` as `1` or `-1`,
-`signedSum z ε := ∑ i, (sign (ε i) : ℂ) * z i`, `SignVec m := Fin m →
-Bool` and `uniformProbability P` as the normalized cardinality of the
+title. It imports Mathlib, defines `sign (b : Bool) : ℝ` as $1$ or $-1$,
+`signedSum z ε` as the sum $\sum_i\operatorname{sign}(\varepsilon_i)z_i$,
+`SignVec m` as the functions from `Fin m` to `Bool`, and
+`uniformProbability P` as the normalized cardinality of the
 set where `P` holds, and proves (line 4058) `theorem erdos_395 : ∃ c :
 ℝ, 0 < c ∧ ∀ (n : ℕ), 0 < n → ∀ (z : Fin n → ℂ), (∀ i, ‖z i‖ = 1) → c /
 (n : ℝ) ≤ uniformProbability (fun ε : SignVec n ↦ ‖signedSum z ε‖ ≤

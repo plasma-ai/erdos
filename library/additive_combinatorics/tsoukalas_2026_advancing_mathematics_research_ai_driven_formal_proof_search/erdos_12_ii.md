@@ -6,7 +6,7 @@ desc: |
   the sum of two distinct larger elements and which has at least
   N^(1-epsilon) elements up to N for all large N; built from Behrend spheres.
 created: 2026-10-13T10:06:04Z
-updated: 2026-10-13T10:06:04Z
+updated: 2026-11-27T03:33:30Z
 ---
 
 ***
@@ -45,7 +45,9 @@ does not supply it.
 
 **Lean.** The paper links
 [`erdos_12.parts.ii.lean`](https://github.com/google-deepmind/alphaproof-nexus-results/blob/42f344cfa9d57154f36e6b9bef1f71760a438c54/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean)
-(794 lines), cited at the repository commit of 2026-05-19. Its
+(794 lines; Apache License 2.0, the repository's license for its software;
+this card's term is the paper's), cited at the repository commit of
+2026-05-19. Its
 `target_theorem_0` proves `answer(False)` for formal-conjectures'
 `erdos_12.parts.ii`, that is, it refutes the existence of some $c>0$ such that
 for every set `A` with `IsGood A` the set of $N$ with

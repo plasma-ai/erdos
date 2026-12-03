@@ -1,10 +1,10 @@
 ---
 name: problems/factorials_binomials/E0683/claims
-desc: The 3 claim pages of Problem 683, one per claimant's result; the problem's standing derives from them.
+desc: The 4 claim pages of Problem 683, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-10-13T13:29:21Z
+updated: 2026-12-03T07:48:35Z
 ---
 
 # problems/factorials_binomials/E0683/claims
@@ -25,5 +25,11 @@ $P(\binom nk)\gg\min(n-k+1,k\log k)$.
 961, attested by Erdős's 1976 survey, gives by the 1955 claim's deduction
 $P(\binom nk)\gg\min(n-k+1,k\log k\log\log k/\log\log\log k)$ for
 $k\le n/2$.
+
+[[problems/factorials_binomials/E0683/claims/2026_12_03_plasma_ai|2026_12_03_plasma_ai]]: Plasma AI proves that $\binom nk$ has a prime factor in $[n-k+1,n]$
+whenever $1+\frac{22}{25}\sqrt n\log n\le k\le n/2$, by the prime-gap
+theorem of Carneiro, Milinovich and Soundararajan under the Riemann
+hypothesis, a theorem; tier 1 on an independent whole-claim review and a
+separate passing grade, with catalog acceptance pending.
 
 ***

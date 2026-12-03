@@ -5,7 +5,7 @@ desc: |
   many new partition, set-mapping and free-set problems.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:50:52Z
+updated: 2026-11-25T11:27:07Z
 ---
 
 # set_theory/erdos_1974_unsolved_solved_problems_set_theory
@@ -103,8 +103,8 @@ none of these results itself.
 
 - [[../wiki/problems/set_theory/E1172/_index|#1172]]: the question on p. 272
   ([[set_theory/erdos_1974_unsolved_solved_problems_set_theory/question_p272|question_p272]])
-  is the problem's consistency part in the same words; the survey poses it and
-  gives no answer. The problem's three GCH relations do not appear in the
+  gives the problem's two consistency parts in the same words; the survey poses
+  it and gives no answer. The problem's three GCH relations do not appear in the
   survey.
 - [[../wiki/problems/set_theory/E1173/_index|#1173]]: the entry on Problem 35,
   p. 278

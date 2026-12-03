@@ -16,8 +16,6 @@ equivalence relation `~[atTop]`. The proof of the at-least-edge form belongs to
 for every cycle length, is proved here.
 -/
 
-set_option autoImplicit false
-
 open scoped Asymptotics
 
 namespace Erdos.L17

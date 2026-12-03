@@ -5,12 +5,12 @@ desc: |
   Proof sketch for upper bounds on k(n) in Problem 962: the near-square
   construction gives 2/5 with one multiplier, 11/28 explicitly and
   38/97+epsilon with Bourgain's exponent pair (L250, L251, L253); exact
-  limits of these estimates and the nonresidue reduction locate the gaps.
+  limits of these estimates locate the gaps.
 tags: [E0962, proof, incomplete]
 sources:
 - problems/integer_sequences/E0962
 created: 2026-10-15T22:27:51Z
-updated: 2026-10-15T22:27:51Z
+updated: 2026-11-25T10:59:05Z
 ---
 
 # Smooth integers in every short block, exponent by exponent
@@ -59,7 +59,7 @@ Two targets are kept apart.
 | $k(n)<\max(64,(128n)^{2/5})$ | $2/5$ | L250, explicit form of the above | tier 0 |
 | $k(n)<\max(64,(2^{15}n)^{11/28})$ | $11/28$ | L251, averaged multiplier | tier 0 |
 | $k(n)\ll_\varepsilon n^{38/97+\varepsilon}$ | every exponent above $38/97$ | L253, Bourgain's exponent pair | tier 0 |
-| $k(p)\ge n_2(p)-1$, $p\equiv3\pmod4$ | barrier | L252, after Granville (2008) | tier 0 |
+| $k(p)\ge n_2(p)-1$, $p\equiv3\pmod4$ | lower bound | L252, after Granville (2008) | tier 0 |
 
 Here $n_2(p)$ is the least quadratic nonresidue modulo $p$. The lower bound
 $\log k(n)\ge(1/\sqrt2-o(1))\sqrt{\log n\log\log n}$ and its sources are on
@@ -258,15 +258,19 @@ $\log K=(\log m)^{1/2+o(1)}$, the number of factors must therefore grow
 at least as $(\log m)^{1/2-o(1)}$. No fixed-factor construction can
 establish the displayed question.
 
-**The nonresidue barrier (proved).**
+**The nonresidue comparison (proved).**
 [[theory/integer_sequences/L252_nonresidue_blocks_without_smooth_members/_index|L252 shows k(p) >= n_2(p) - 1 for primes p = 3 (mod 4)]],
-by the argument Granville gives after his Conjecture 4.4.2. So a proof of
-$k(n)\ll n^\theta$ with $\theta<1/(4\sqrt e)=0.1516\ldots$ would improve the
-Burgess--Vinogradov exponent for the least quadratic nonresidue of these
-primes, and the displayed question would give
-$\log n_2(p)\le(\log p)^{1/2+o(1)}$ for them. This measures difficulty and
-refutes nothing; the generalized Riemann hypothesis gives
-$n_2(p)=O((\log p)^2)$.
+by the argument Granville gives after his Conjecture 4.4.2. Lamzouri, Li and
+Soundararajan prove $n_2(p)<(\log p)^2$ for every prime $p\ge5$ under the
+generalized Riemann hypothesis for Dirichlet $L$-functions (Math. Comp. 84
+(2015), Corollary 1.1). That hypothesis is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+their bound holds unconditionally. A bound $k(n)\ll n^\theta$, even with
+$\theta<1/(4\sqrt e)=0.1516\ldots$, below the Burgess--Vinogradov exponent,
+would therefore give only $n_2(p)\ll p^\theta$, and the displayed question
+only $\log n_2(p)\le(\log p)^{1/2+o(1)}$, both weaker than
+$n_2(p)<(\log p)^2$.
 
 ## Gaps and next tests
 
@@ -289,9 +293,9 @@ $n_2(p)=O((\log p)^2)$.
    no such unbounded-factor construction is supplied here.
 3. **The displayed question.** It requires $K=n^{o(1)}$, hence smooth
    members with unboundedly many factors, in every block. By L252 any
-   unconditional exponent below $1/(4\sqrt e)$ already passes through a new
-   bound for quadratic nonresidues; the displayed question is far beyond
-   that. No route toward it is proposed here.
+   unconditional exponent below $1/(4\sqrt e)$ would give a nonresidue bound
+   weaker than the known one; the displayed question is far beyond such an
+   exponent. No route toward it is proposed here.
 
 The conclusions currently supported are the explicit bound
 $k(n)<\max(64,(2^{15}n)^{11/28})$ and the stronger asymptotic bound

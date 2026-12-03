@@ -1,0 +1,115 @@
+==== Page 1 of 2: library/primes/schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/corollary_1.md ====
+---
+[Extraction cut: the frontmatter field name removed here; it is page metadata, not statement or proof text.]
+title: "Corollary 1: under RH, |pi(x) - li(x)| < sqrt(x) log x/(8 pi) for x >= 2657"
+desc: |
+  If the Riemann hypothesis holds, then |pi(x) - li(x)| < sqrt(x) log x/(8 pi)
+  for every x >= 2657, the explicit form of von Koch's bound, as two papers on
+  the library's cards restate it; the paper itself was not read here.
+[Extraction cut: the frontmatter fields created and updated (date stamps) removed here; they are page metadata, not statement or proof text.]
+---
+
+***
+
+## Statement
+
+Schoenfeld's Corollary 1 states, in the form of its restatements: if the
+Riemann hypothesis holds, then
+
+$$
+|\pi(x)-\operatorname{li}(x)|<\frac{1}{8\pi}\sqrt x\log x
+\qquad\text{for every }x\ge2657,
+$$
+
+with natural logarithms, $\pi(x)$ the number of primes up to $x$ and
+$\operatorname{li}(x)$ the logarithmic integral. Axler (2018), which restates
+the corollary under its label, defines $\operatorname{li}(x)$ as the
+principal value of $\int_0^x dt/\log t$; Chahal et al. restate it with
+$\operatorname{li}(x)=\int_2^x du/\log u$, which is smaller by
+$\operatorname{li}(2)=1.045\ldots$. The paper's own definition was not read.
+A difference $\operatorname{li}(y)-\operatorname{li}(x)$ is the same under
+both.
+
+This is the explicit form of von Koch's theorem (Acta Math. 24 (1901),
+159--182) that the Riemann hypothesis gives
+$\pi(x)=\operatorname{li}(x)+O(\sqrt x\log x)$; Axler calls the corollary "an
+explicit version of von Koch's result".
+
+The Riemann hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so the bound holds unconditionally
+for every $x\ge2657$, in the form Axler's restatement gives it. Applied at
+both ends of an interval $(x,y]$ with $2657\le x<y$, and with
+$\sqrt t\log t$ increasing, it gives
+
+$$
+\Bigl|\pi(y)-\pi(x)-\int_x^y\frac{dt}{\log t}\Bigr|<\frac1{4\pi}\sqrt y\log y.
+$$
+
+**Source.** Corollary 1 of L. Schoenfeld, Sharper bounds for the Chebyshev
+functions $\theta(x)$ and $\psi(x)$. II, Math. Comp. 30 (1976), 337--360, the
+paper named on the
+[[primes/schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/_index|source card]];
+its page in the paper is not known here.
+
+[Extraction cut: the page's Read status paragraph removed here; it is the premise's standing, given verbatim in 04_premise_standing.txt.]
+
+## Proof pointer
+
+Not read. Neither restatement describes the proof; Büthe's introduction says
+only that the bound is implied by the Riemann hypothesis, citing the paper.
+
+## Dependencies
+
+The Riemann hypothesis, as a hypothesis, in the restatements' words "if the
+Riemann Hypothesis holds" (Chahal et al.) and "Under the assumption that the
+Riemann hypothesis is true" (Axler); it is proved as `riemannHypothesis`
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), whose statement, that every zero of
+$\zeta$ other than $-2,-4,-6,\ldots$ has real part $1/2$, is the Riemann
+hypothesis in its usual sense.
+
+[Extraction cut: the "Bears on" section removed here, to the end of the page; it concerns other pages of the corpus, not this premise's statement.]
+
+==== Page 2 of 2: library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md ====
+---
+[Extraction cut: the frontmatter field name removed here; it is page metadata, not statement or proof text.]
+title: "riemannHypothesis: the Riemann hypothesis"
+desc: |
+  Every zero of the Riemann zeta function other than the trivial zeros
+  -2, -4, -6, ... has real part 1/2: Mathlib's RiemannHypothesis, proved.
+[Extraction cut: the frontmatter fields created and updated (date stamps) removed here; they are page metadata, not statement or proof text.]
+---
+
+***
+
+**Source.** `theorem riemannHypothesis` in `src/Main.lean` of the
+development on the
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|source card]],
+with the same name and type at both of the card's commits.
+
+[Extraction cut: the page's Read status paragraph removed here; it is standing text, and for a Lean result page the cut keeps only the Standing section, which 04_premise_standing.txt gives.]
+
+## Statement
+
+For every complex $s$ with $\zeta(s)=0$ that is not one of
+$-2,-4,-6,\ldots$, $\operatorname{Re}s=1/2$.
+
+The theorem's type is Mathlib's `RiemannHypothesis`. The declaration, quoted
+from `src/Main.lean` without its proof, and Mathlib's definition, quoted from
+`Mathlib/NumberTheory/LSeries/RiemannZeta.lean` (Apache License 2.0) and the
+same at the Mathlib revisions both of the card's commits pin, read:
+
+```lean
+theorem riemannHypothesis : RiemannHypothesis
+
+def RiemannHypothesis : Prop :=
+  ∀ (s : ℂ) (_ : riemannZeta s = 0) (_ : ¬∃ n : ℕ, s = -2 * (n + 1)) (_ : s ≠ 1), s.re = 1 / 2
+```
+
+The hypothesis $s\ne1$ in Mathlib's definition only excludes the pole, where
+Mathlib gives `riemannZeta` a finite value.
+
+[Extraction cut: the page's Standing section removed here; it is the premise's standing, given verbatim in 04_premise_standing.txt.]
+
+[Extraction cut: the "Bears on" section removed here, to the end of the page; it concerns other pages of the corpus, not this premise's statement.]

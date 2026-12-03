@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-27T00:30:32Z
 ---
 
 # Problem 282
@@ -140,11 +140,12 @@ T. F. Bloom, Erdős Problem #282, https://www.erdosproblems.com/282, accessed
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/282.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/282.lean)
-of formal-conjectures at the linked revision (main on 2026-09-18) defines
+of formal-conjectures (Apache License 2.0) at the linked revision (main on
+2026-09-18) defines
 `greedyUnitFractionRem (A : Set ℕ) (x : ℚ) (t : ℕ) : ℚ`, the remainder after
-$t+1$ greedy steps, each step taking `sInf {n | n ∈ A ∧ 1 / x ≤ n}` and
+$t+1$ greedy steps, each step taking `sInf { n | n ∈ A ∧ 1 / x ≤ n }` and
 continuing with `A \ {n}` (a used denominator is not reused), and declares
-`erdos_282 {x : ℚ} (hx : x ∈ Set.Ioo 0 1) (hx_den : Odd x.den) : greedyUnitFractionRem {n | Odd n} x =ᶠ[atTop] 0`
+`erdos_282 {x : ℚ} (hx : x ∈ Set.Ioo 0 1) (hx_den : Odd x.den) : greedyUnitFractionRem { n | Odd n } x =ᶠ[atTop] 0`
 under `category research open` with proof `sorry`. The same file carries
 the variants `general` (an `answer(sorry)` for the set of terminating pairs
 $(x,A)$), `fibonacci` (termination for $A=\mathbb N$; `category textbook`,

@@ -18,7 +18,8 @@ name = "Erdos"
 globs = ["Erdos.+"]
 
 # The audit tool (kept out of the math lib: Erdos/ contains no
-# metaprogramming beyond the syntax objects that term-level notation mints).
+# metaprogramming and no syntax extension, and the audit refuses the
+# constants that either leaves).
 [[lean_lib]]
 name = "ErdosAudit"
 globs = ["Audit.+"]

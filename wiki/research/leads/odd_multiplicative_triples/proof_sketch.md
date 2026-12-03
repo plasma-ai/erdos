@@ -10,7 +10,7 @@ problems:
 - 436
 review_status: unreviewed
 created: 2026-10-16T15:00:01Z
-updated: 2026-10-16T15:00:01Z
+updated: 2026-11-25T10:59:05Z
 ---
 
 ***
@@ -1555,9 +1555,16 @@ passage to a fixed Furstenberg limit would need control with each fixed $H$
 before $H$ tends to infinity. These growing-interval estimates do not supply
 that interchange of limits. Section 1.2 of the paper describes a possible
 transfer through higher-point decoupling, whose required extension is still
-an additional input. Walsh's cited abstract gives a smaller growing-interval
-range under the generalised Riemann hypothesis, not the desired fixed-scale
-conclusion. Neither result is used as a premise here.
+an additional input. Walsh's preprint claims a smaller growing-interval range
+under the Riemann hypothesis for Dirichlet $L$-functions, which its proof
+uses only to prove one mixing lemma (its Lemma 2.8, through the bound of its
+Lemma 2.7 for prime sums twisted by a Dirichlet character; Section 1.3).
+That hypothesis is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+the preprint claims that range without hypothesis; its proof was not checked
+here. It is not the desired fixed-scale conclusion. Neither result is used as
+a premise here.
 
 Renard's preprint does state higher-point estimates, not merely a pair
 theorem. Its Theorem 1.2 applies to non-pretentious functions for which
@@ -2072,7 +2079,9 @@ cofactor estimate.
   Proposition F is proved independently above, without using that theorem.
 - M. N. Walsh, *Stability under scaling in the local phases of multiplicative
   functions*, [arXiv:2310.07873v1](https://arxiv.org/abs/2310.07873v1):
-  abstract only. Not held; context for Section 11, not a premise.
+  the abstract, Theorem 1.1, the opening paragraph of Section 1.3, the
+  statements of Lemmas 2.7 and 2.8 and the remark before Lemma 7.3. Not
+  held; context for Section 11, not a premise.
 - C. Pilatte, *Improved bounds for the Fourier uniformity conjecture*,
   [arXiv:2604.26564v1](https://arxiv.org/abs/2604.26564v1): the abstract and
   Sections 1.1--1.3, including the statements of Theorems 1.2 and 1.3 and

@@ -6,7 +6,7 @@ desc: |
   report, the task's pinned statement and the public standing of the result
   on 2026-09-28.
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T21:13:16Z
 ---
 
 ***
@@ -43,8 +43,9 @@ declares no AI system.
 
 **Verified statement.** The record page, the problem page and the task
 bundle's `Challenge.lean`
-(`theorem target : fcTypeOfName% "Erdos354.erdos_354.parts.i" := by sorry`
-in `namespace Bounty`, importing `FormalConjectures.ErdosProblems.«354»`)
+(`theorem target : fcTypeOfName% "Erdos354.erdos_354.parts.i"`, stated with
+its proof left as `sorry`, in `namespace Bounty`, importing
+`FormalConjectures.ErdosProblems.«354»`)
 name the target `Erdos354.erdos_354.parts.i` of
 `FormalConjectures/ErdosProblems/354.lean`, printed as
 

@@ -17,7 +17,7 @@ links:
   kind: record
   date: 2026-11-16
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-16T22:47:40Z
+updated: 2026-11-26T20:50:55Z
 ---
 
 ***
@@ -90,7 +90,7 @@ not apply directly to the fan, because they weight $\lvert P'/P\rvert$ by
 $\lvert P\rvert/(1+\lvert P\rvert^2)$ and so see only where $\lvert P\rvert$
 is within a bounded factor of $1$, while the lifts run through every scale
 of $\lvert h\rvert$ near the origin and of $\lvert g\rvert$ near the
-circle. No novelty is claimed.
+circle. This page makes no claim of priority.
 
 **Standing.** Tier 0: the proofs of L278, L279 and L280 are author-recorded
 by Plasma AI, without independent review or a Lean proof. They involve no

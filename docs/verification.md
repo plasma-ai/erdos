@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-10-14T17:41:39Z
+updated: 2026-11-29T22:53:01Z
 ---
 
 # verification
@@ -278,9 +278,9 @@ toolchain pin (`lean-toolchain`), `lean/Manifest.json`, the gate scripts under
 `lean/scripts/` and the tree's ignore file. The carry-forward rule: the warrant
 carries forward over any later change to the build inputs, with no fresh
 non-author clean gate, when two things hold on the new tree: (a) the ordinary
-gate passes, build, axiom audit and self-test stamp; and (b) the claim's
-statement is unchanged in meaning, that is, its statement declaration, every
-definition it reaches, its row in `lean/Manifest.json` and the card's
+gate passes, build, axiom audit, self-test stamp and kernel replay; and (b) the
+claim's statement is unchanged in meaning, that is, its statement declaration,
+every definition it reaches, its row in `lean/Manifest.json` and the card's
 `statement:` field are all unchanged. The row is compared field by field over
 every field both rows carry except `module`, since a module path move is
 mechanical maintenance; a field present on only one side is a schema addition,
@@ -358,16 +358,19 @@ necessary, in these four cases:
   `lean/lake-manifest.json`, `lean/lakefile.toml`, `lean/lean-toolchain` and
   `.pre-commit-config.yaml`; the regenerated fingerprints in
   `lean/Manifest.json`, `lean/scripts/selftest.stamp` and generated Lean module
-  headers; and the arXiv records under `.arxiv/`. A record cites these by name
-  and never copies a value, apart from the Lean and Mathlib versions under the
-  external-version case.
+  headers; the pins that the Lean gate admits, which are the dependency commits
+  in `lean/Audit/Sources.lean` and the manifest's digest in
+  `lean/scripts/gate.sh`; and the arXiv records under `.arxiv/`. A record cites
+  these by name and never copies a value, apart from the Lean and Mathlib
+  versions under the external-version case.
 - Gold data: files whose exact bytes are the object a result is about, because a
   crucial result is generated from them or a certificate certifies exactly them,
   so that a changed byte changes the result. Each is named under "Gold pins" in
   the repository-specific section at the end of this page, with its reason on
   the page that holds it; a new entry joins that list in the change that lands
   it. Only a program that checks gold data refuses to run because a hash
-  changed.
+  changed, with one other case: the Lean gate, which admits its own pins and its
+  self-test stamp.
 - A computed result: the expected digest of an object that a program recomputes
   and the repository does not hold, kept with the program and its page, which
   say what it digests. Every kept digest is listed under "Computed-result
@@ -703,11 +706,25 @@ facts, and none of them is acceptance evidence. Acceptance of such a proof rests
 on the repository's own rebuild of the file on the pinned toolchain, a kernel
 replay from an empty environment of every declaration its target depends on,
 with no axioms beyond `propext`, `Classical.choice` and `Quot.sound`, and a
-check that the target is the problem's Statement, or for a partial claim the
-result the claim states. A port to the pinned toolchain may change proofs, never
-the target's statement. Where the target alone falls short of the Statement,
-acceptance rests on the replayed lemma that meets it. The claim page lists this
-acceptance as `formalized`.
+graded fresh-context review that finds the target to be the problem's Statement,
+or for a partial claim the result the claim states, as [[anatomy]] "Tiers" asks
+of a replayed external formal proof. The claim page's own check of the target is
+not that review. Until the review is filed the claim stays `claimed`, and the
+page reports the replay and its own check as coverage. A port to the pinned
+toolchain may change proofs, never the target's statement. Where the target
+alone falls short of the Statement, acceptance rests on the replayed lemma that
+meets it, and the review covers that lemma's statement. The claim page lists
+this acceptance as `formalized`. A claim accepted on its page's own check of the
+target keeps that standing while its review is pending, and its page says so.
+
+A grade may find the reviewed target or argument sound and still correct the
+page's wording. Where the grade says that its verdict holds once the correction
+is made, the correction is made word for word and disclosed, as "Grading and
+claim standing" provides. Where it does not say so, the page takes the
+correction word for word and says in a line what happened, the claim keeps its
+standing, and a second review, by a fresh reviewer and a distinct grader,
+examines the corrected page. A grade that finds the target is not the problem's
+Statement is the other case: the claim moves to `claimed`.
 
 A focused assessment can check one uncertain step, an application interface, or
 artifact fidelity while assuming stated surrounding premises. It reports only
@@ -955,9 +972,14 @@ assessment of its actual subject; never rewrite it to suggest that it reviewed a
 later repair. A filed report may otherwise be edited: paths maintained, commit
 ids and per-file hashes removed, names of people, agents, sessions and tool
 harnesses removed, wording clarified, as long as its paths, scope, dates and
-verdict are preserved and its index page lists each edit. A changed check is a
-new independent record, or the old record is explicitly retired. A new location,
-reformatted text, or repeated use does not supply a new verdict.
+verdict are preserved and its index page lists each edit. A filed record may
+also be edited in place to leave out a quotation, beyond a declaration's header
+line, of Lean published without a license: the record then names the declaration
+with its file and the pinned commit, gives its header line, states it in
+ordinary mathematics and says that its full text is to be read at the source,
+and its index page lists the edit. A changed check is a new independent record,
+or the old record is explicitly retired. A new location, reformatted text, or
+repeated use does not supply a new verdict.
 
 Use **refutation-failed** when a proof survives the commissioned attacks under
 the full contract, **refuted-as-stated** for a disproof of the frozen statement,

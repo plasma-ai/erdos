@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-10-22T05:53:04Z
+updated: 2026-11-26T17:15:43Z
 ---
 
 # tools
@@ -88,10 +88,10 @@ completed checks with failing findings exit 1.
 
 ## Gate battery contract
 
-The Lean leg, labeled `lean build+audit+stamp` in the summary, delegates build,
-axiom audit, and self-test stamp validation to `lean/scripts/gate.sh`. It is
-heavy and opt-in; skipped legs print SKIPPED visibly — a skipped leg is never
-silently certified.
+The Lean leg, labeled `lean build+audit+stamp` in the summary, delegates the
+source pass, build, axiom audit, self-test stamp validation, and kernel replay
+to `lean/scripts/gate.sh`. It is heavy and opt-in; skipped legs print SKIPPED
+visibly — a skipped leg is never silently certified.
 
 Each leg prints one `[PASS]`, `[FAIL]`, or `[SKIPPED]` line: passing and skipped
 legs and a passing count summary go to stderr, failed legs and a failing count
@@ -120,8 +120,8 @@ tree alone while the gate runs. When a hook modified files and nothing was
 written, another process changed the index or deleted a file. Output that names
 no hook, such as a configuration error, keeps its tail.
 
-- `--lean` always runs the complete Lean gate and, when it passes, refreshes the
-  validated-tree receipt.
+- `--lean` always runs the complete Lean gate and, when it passes on the tracked
+  text, refreshes the validated-tree receipt.
 - `--lean-if-changed` (mutually exclusive with `--lean`) fingerprints the
   prospective `lean/` tree — the tree id a commit made now would record for
   `lean/`, computed in a scratch copy of the index so staged, unstaged,
@@ -132,15 +132,46 @@ no hook, such as a configuration error, keeps its tail.
   pre-commit, so formatter rewrites are already applied. When the receipt names
   that tree the leg reports
   `[SKIPPED] unchanged inputs previously validated (receipt lean/.lake/validated.json)`;
-  a missing, obsolete, malformed, or mismatching receipt runs the full gate.
+  a missing, obsolete, malformed, or mismatching receipt runs the full gate. The
+  leg skips on no receipt while a file under `lean/` outside the build folder is
+  one Git does not track, ignored ones included: Lake compiles such a file, and
+  an ignored one is in no fingerprint, so the launcher runs and counts it.
+  Before it reads the receipt, the leg compares the first path component under
+  `lean/` of every entry `git ls-files` lists with the nine names
+  `lean/scripts/gate.sh` admits at the top of `lean/` (`.gitignore`, `Audit`,
+  `Erdos`, `Manifest.json`, `README.md`, `lake-manifest.json`, `lakefile.toml`,
+  `lean-toolchain`, `scripts`), byte for byte, and judges every such entry by
+  the launcher's rule on tracked names (`lean/README.md` "Tracked Text", T1):
+  only the bytes `A-Z a-z 0-9 . _ / -`, and no two paths equal ignoring ASCII
+  case. While any path is refused, a receipt committed by force under
+  `lean/.lake` among them, it trusts no receipt: the leg fails with the
+  launcher's message
+  (`Error: lean/<name> is not one of the names the gate admits at the top of lean/.`,
+  `Error: lean/<path> has a byte outside A-Z a-z 0-9 . _ / - in its name.` or
+  `Error: lean/<a> and lean/<b> differ only in case.`) and does not skip.
   Outside a Git checkout, or when Git cannot produce the prospective tree (a
   `lean/` holding no trackable content), the leg runs, its detail states the
   reason, and no receipt is written.
 - The receipt `lean/.lake/validated.json` (`{"version": 2, "tree": "<sha>"}`,
   relative paths only, so it travels between worktrees with identical `lean/`
-  content) is written only after build, audit, and stamp validation pass and the
-  fingerprint recomputed afterwards equals the one taken before. Inputs that
-  changed during validation fail the leg with
+  content) is written only after build, audit, stamp validation, and kernel
+  replay pass and the fingerprint recomputed afterwards equals the one taken
+  before, and only for the tracked text: the launcher's last line must name the
+  tree it judged (`Lean gate passed on tree <id>.`), and that id must equal the
+  fingerprint the leg took before it ran the launcher. The leg's detail then
+  reads
+  `build, audit, self-test stamp, and kernel replay checked on tree <id>; receipt written (lean/.lake/validated.json)`.
+  When the launcher compiled edited or untracked files, its last line counts
+  them, and the leg passes with
+  `..., not on the tracked text: <n> tracked files edited, <m> untracked; no receipt written`;
+  when it names another tree, the leg passes with
+  `...; a commit made now would record tree <id>; no receipt written`. Either
+  way the next conditional run runs the whole Lean leg; a hook that runs before
+  its commit is staged can hand the battery a copy of the index with `lean/`
+  staged into it (`GIT_INDEX_FILE`). A launcher that passes without one of its
+  three last lines (`lean/README.md` "Tracked Text") fails the leg with
+  `the launcher ended without its verdict line`. Inputs that changed during
+  validation fail the leg with
   `inputs under lean/ changed during validation; rerun the gate (no receipt written)`,
   since the validated bytes are not the bytes the commit would record; like any
   failure, that writes nothing. A commit made without running the gate still
@@ -153,10 +184,24 @@ no hook, such as a configuration error, keeps its tail.
   carries forward, whatever a record's own wording, when a change touches only
   Markdown, license texts or attribution records under `lean/`, or only comments
   in a Lean file (`docs/verification.md`).
+- `--lean-wrapper <command>` runs the launcher through a command the caller
+  names, such as a lock wrapper, whenever the Lean leg runs it and only then:
+  the command's words, split as a shell splits them, run from the repository
+  root with `bash lean/scripts/gate.sh` as their arguments, and the command must
+  run those and exit with their status. A lock the command takes is therefore
+  held exactly while the launcher runs, and a leg the receipt skips never starts
+  it. A wait inside the command counts as validation time, so inputs that change
+  meanwhile fail the leg. A command that exits without running the launcher
+  fails the leg: with the tail of its output when it exits nonzero, and with
+  `the launcher ended without its verdict line` when it exits zero. Without the
+  option the launcher runs directly. The option given without `--lean` or
+  `--lean-if-changed`, or naming no command, is a usage error, since a caller
+  would believe the launcher runs through a wrapper that never starts.
 - The launcher refuses a cold `lean/.lake` cache before any build (see
-  `lean/README.md`); a missing `lake` binary fails it at `lake build` with the
-  shell's command-not-found exit (127), also before any build. Either way a
-  requested leg fails outright, never a skip.
+  `lean/README.md`); a missing `lake` binary fails it at its first Lake call
+  (`lake build audit` in place) with the shell's command-not-found exit (127),
+  before any corpus file is compiled. Either way a requested leg fails outright,
+  never a skip.
 - The launcher and the self-test harness export `LEAN_NUM_THREADS` (default 4)
   before any Lake command, capping the concurrent compiles, and each refuses a
   value that is not a positive whole number (exit 2); `lean/README.md`
@@ -585,8 +630,9 @@ The gate checks:
     Symlinks are not followed, and deleted paths are absent from the
     working-file check. Its formatters can modify the selected files; review the
     resulting diff and rerun. The gate does not stage changes.
-11. The native Lean build, universal audit and self-test stamp when `--lean` or
-    `--lean-if-changed` is selected. Otherwise this leg reports `SKIPPED`.
+11. The native Lean build, universal audit, self-test stamp and kernel replay
+    when `--lean` or `--lean-if-changed` is selected. Otherwise this leg reports
+    `SKIPPED`.
 
 The reference lint, the `reflint` leg, reads every Markdown page of the
 repository among the tracked and non-ignored untracked files, except the
@@ -687,43 +733,45 @@ The required `problem claims` gate leg reads every problem page (an `_index.md`
 under `wiki/problems/` carrying a `status`) and the claim pages of its `claims/`
 folder, and checks them against the claims schema in [[anatomy]] "Problems and
 claims": the keys and their vocabularies (`tags` against `PROBLEM_TAGS` in
-`tools/constants.py` when that constant closes the vocabulary), the claim page
-name `<YYYY_MM_DD>_<claimant>.md`, with a roman suffix `_i`, `_ii`, ... up to
-`_x` on every one of a claimant's same-day public pages and on no lone page (a
-pending page's temporary name is not checked against the rule), and the page's
-`published` (the earliest day the result was public, not a journal's date, as
-`YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only the month or the year is known,
-just before `submitted`, equal to the name's date once its missing parts are
-filled with `01`; or `null` while the claim is not yet public, when the name's
-date is the filing day and is not compared), the `authors` list (distinct
-nonempty names after `desc` and before `status`; a claim page without it is
-counted in the leg's detail and is a finding with `--settled`), the evidence
-list's fixed order, its presence on an accepted claim and its absence from a
-pending one, `links` nonempty, or `[]` only while `published` is `null`, each
-link's `url`-first shape, kind and date (`YYYY-MM-DD`, or `YYYY-MM` or `YYYY`
-when only the month or the year is known), the `submitted` date (a calendar
-date, or `null`), the optional `claim_id` (a nonempty string just after
-`submitted`, absent rather than `null`, and carried by no other claim page, a
-page outside a `--problem` selection included), the **Covers.** paragraph of a
-partial claim, the **Depends on.** wikilinks (wiki pages, each resolving, none
-unaccepted under an accepted claim; or library result pages, each resolving,
-reported as a note with the page's read status and never counted toward the
-standing, a card in place of a result page being a finding), the optional
-`parts` list (distinct short labels) and each partial claim's `settles` labels
-(only on partial claims, only labels the problem lists), and the derivation of
-the problem's `status` and `claim` from its claims, part by part where parts are
-listed. A `not_provable` or `not_disprovable` claim states one side of an
-independence result and must be partial: on its own it leaves the problem, or
-the part it settles, open, and one accepted claim of each kind settles it as
-`independent`. A problem with no claim page keeps its provisional standing:
-unless that standing is `open` with claim `none`, the leg counts such problems
-in its detail and passes; with `--settled` each is a finding. `--settled` is the
-release mode: it requires every such standing to rest on a claim page and every
-claim page to list its authors. The default mode only counts them, so a problem
-page that `scripts/build_problems.py` creates from a settled erdosproblems.com
-label can land before its claim page is written. `erdos problem-claims` runs the
-same check standalone, and `erdos problem-claims --write` sets the derived
-values on every problem that has claim pages before checking; repeatable
+`tools/constants.py` when that constant closes the vocabulary, and the optional
+`PROBLEM_LABEL_KEY` of a problem page against `PROBLEM_LABELS`, never read for
+the standing), the claim page name `<YYYY_MM_DD>_<claimant>.md`, with a roman
+suffix `_i`, `_ii`, ... up to `_x` on every one of a claimant's same-day public
+pages and on no lone page (a pending page's temporary name is not checked
+against the rule), and the page's `published` (the earliest day the result was
+public, not a journal's date, as `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only
+the month or the year is known, just before `submitted`, equal to the name's
+date once its missing parts are filled with `01`; or `null` while the claim is
+not yet public, when the name's date is the filing day and is not compared), the
+`authors` list (distinct nonempty names after `desc` and before `status`; a
+claim page without it is counted in the leg's detail and is a finding with
+`--settled`), the evidence list's fixed order, its presence on an accepted claim
+and its absence from a pending one, `links` nonempty, or `[]` only while
+`published` is `null`, each link's `url`-first shape, kind and date
+(`YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only the month or the year is known),
+the `submitted` date (a calendar date, or `null`), the optional `claim_id` (a
+nonempty string just after `submitted`, absent rather than `null`, and carried
+by no other claim page, a page outside a `--problem` selection included), the
+**Covers.** paragraph of a partial claim, the **Depends on.** wikilinks (wiki
+pages, each resolving, none unaccepted under an accepted claim; or library
+result pages, each resolving, reported as a note with the page's read status and
+never counted toward the standing, a card in place of a result page being a
+finding), the optional `parts` list (distinct short labels) and each partial
+claim's `settles` labels (only on partial claims, only labels the problem
+lists), and the derivation of the problem's `status` and `claim` from its
+claims, part by part where parts are listed. A `not_provable` or
+`not_disprovable` claim states one side of an independence result and must be
+partial: on its own it leaves the problem, or the part it settles, open, and one
+accepted claim of each kind settles it as `independent`. A problem with no claim
+page keeps its provisional standing: unless that standing is `open` with claim
+`none`, the leg counts such problems in its detail and passes; with `--settled`
+each is a finding. `--settled` is the release mode: it requires every such
+standing to rest on a claim page and every claim page to list its authors. The
+default mode only counts them, so a problem page that
+`scripts/build_problems.py` creates from a settled erdosproblems.com label can
+land before its claim page is written. `erdos problem-claims` runs the same
+check standalone, and `erdos problem-claims --write` sets the derived values on
+every problem that has claim pages before checking; repeatable
 `--problem E<nnnn>` selections scope the write and the check alike. The leg's
 detail shows the first ten findings and the number of dependences on library
 result pages; `erdos problem-claims`, with `--settled` when the gate ran in

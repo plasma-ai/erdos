@@ -27,7 +27,7 @@ depends_on:
 - L284
 - L285
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Reduction of the worst escape length to unit roots
@@ -112,7 +112,7 @@ Tier 0: the proof is author-recorded by Plasma AI, without independent
 review or a Lean proof. It consumes three native claims, all tier 0
 (listed below), and no literature result directly; the literature premises
 of L283 and L284, including the unread Pommerenke premises of L283, are
-inherited through them. No novelty is claimed. The claim does
+inherited through them. This page makes no claim of priority. The claim does
 not determine the growth of $S_T(n)$, and Problem 1120 remains open.
 Relative to those inherited premises, no obligation remains inside the
 stated scope. By this claim the

@@ -1,0 +1,29 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 18
+desc: |
+  Asks how small $h(m)$ can be, the number of distinct divisors of a practical
+  number $m$ that always suffice to write each smaller integer as a sum,
+  especially for $m=n!$.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 18
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** We call $m$ practical if every integer $1\leq n<m$ is the sum of
+distinct divisors of $m$. If $m$ is practical then let $h(m)$ be such that
+$h(m)$ many divisors always suffice.
+
+Are there infinitely many practical $m$ such that
+
+$$
+h(m) < (\log\log m)^{O(1)}?
+$$
+
+Is it true that $h(n!)<n^{o(1)}$? Or perhaps even $h(n!)<(\log n)^{O(1)}$?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

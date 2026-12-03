@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # An explicit square-root bound for lemniscate escape
@@ -142,7 +142,7 @@ modulus principle, local inversion at a zero of finite order, covering
 spaces over simply connected sets, the change-of-variables formula,
 Tonelli's theorem and the Cauchy–Schwarz inequality). The comparison with
 the reflected product is credited to Pendyala, whose result is not used.
-No novelty is claimed. The bound determines no order of growth
+This page makes no claim of priority. The bound determines no order of growth
 for $S(n)$, and Problem 1120 remains open. There is no remaining
 obligation inside the stated scope; the
 [[research/erdos_1120/inverse_fan_upper|research notes on the upper side]]

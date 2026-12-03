@@ -8,7 +8,7 @@ desc: |
   violations.
 license: reserved
 created: 2026-09-21T00:00:00Z
-updated: 2026-10-08T17:21:06Z
+updated: 2026-11-25T10:59:20Z
 ---
 
 # Axler: Some Results on a Conjecture of Hardy and Littlewood
@@ -153,8 +153,12 @@ $$
 
 The input is Dusart’s RH error estimate in Proposition 7.1. Section 7 compares
 its two endpoint errors against the contribution from $\pi(n)$; inequality (7.1)
-is the main reduction, and (7.2)–(7.4) handle three ranges of $n$. This remains
-a restricted-range implication even under RH.
+is the main reduction, and (7.2)–(7.4) handle three ranges of $n$. The Riemann
+hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so the preprint claims Theorem 1.5
+without hypothesis; its proof was not checked here; it covers only this
+restricted range.
 
 Finally, Section 8 records a conditional obstruction rather than a theorem
 proved unconditionally in this paper. Under the Prime $k$-tuples Conjecture, the
@@ -221,8 +225,8 @@ by symmetry. The paper studies the stronger assertion for every integer pair
 $X,Y\ge2$, whereas E855 asks only for a threshold $T$ such that it holds
 whenever both $X,Y\ge T$.
 
-The most useful unconditional reduction is Theorem 1.3: any integer
-counterexample must satisfy
+The most useful reduction the preprint claims without the Riemann hypothesis
+is Theorem 1.3, which states that any integer counterexample must satisfy
 
 $$
 Y< c_0X/\log^2X,
@@ -230,11 +234,21 @@ Y< c_0X/\log^2X,
 $$
 
 Theorem 1.1 additionally excludes the balanced cone $Y\ge X/1950$, and
-Proposition 2.4 excludes every pair with $X+Y\le39\,708\,229\,123$. Thus the
-unresolved part of E855 is the highly unbalanced, unbounded region in which the
-smaller argument is large in absolute terms but can be arbitrarily small
-relative to $X/\log^2X$. Proposition 5.1 could enter an E855 argument as a
-general mechanism for converting sharper explicit upper and lower bounds for
+Proposition 2.4 excludes every pair with $X+Y\le39\,708\,229\,123$. The
+Riemann hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so the preprint's Theorem 1.5
+claims, without hypothesis, that any counterexample satisfies
+
+$$
+Y<\frac{1}{4\pi}\sqrt X\,\log X\,\log(X\log^8X);
+$$
+
+its proof was not checked here. On that claim, the unresolved part of E855 is
+the highly unbalanced, unbounded region in which the smaller argument is large
+in absolute terms but below this bound.
+Proposition 5.1 could enter an E855 argument as a general mechanism for
+converting sharper explicit upper and lower bounds for
 $\pi$ into a wider admissible region; Proposition 3.1 similarly permits
 computer-assisted patching of fixed ratio bands. Lemmas 2.1–2.3 provide a
 prime-index formulation suitable for finite verification, although their stated
@@ -243,7 +257,7 @@ equivalence concerns the full HLC rather than E855’s eventual version.
 Theorem 1.2 does not yield E855: choosing $\varepsilon=Y/X$ makes its lower
 bound for $X$ depend on the pair, and this bound is not uniform as $Y/X\to0$.
 Likewise, Theorem 1.4 has the finite restriction $X+Y\le10^{20}$, while Theorem
-1.5, even under RH, covers only
+1.5 covers only
 
 $$
 Y\ge \frac{1}{4\pi}\sqrt X\,\log X\,\log(X\log^8X).
@@ -275,9 +289,12 @@ cones beyond explicit thresholds
 ([[primes/axler_2019_some_results_conjecture_hardy_littlewood/theorem_1_2|Theorem 1.2]]) and the bounded ranges of
 [[primes/axler_2019_some_results_conjecture_hardy_littlewood/proposition_2_4|Proposition 2.4]] and
 [[primes/axler_2019_some_results_conjecture_hardy_littlewood/theorem_1_4|Theorem 1.4]], with a wider region under the
-Riemann hypothesis ([[primes/axler_2019_some_results_conjecture_hardy_littlewood/theorem_1_5|Theorem 1.5]]); its appendix
-recalls the conditional incompatibility with the prime $k$-tuples
-conjecture. It does not decide the problem.
+Riemann hypothesis ([[primes/axler_2019_some_results_conjecture_hardy_littlewood/theorem_1_5|Theorem 1.5]]). The Riemann
+hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so the preprint claims that region
+without hypothesis. Its appendix recalls the conditional incompatibility with
+the prime $k$-tuples conjecture. It does not decide the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

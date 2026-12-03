@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 148, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:47:56Z
-updated: 2026-10-14T00:16:44Z
+updated: 2026-11-25T06:43:50Z
 ---
 
 # problems/unit_fractions/E0148/claims
@@ -30,6 +30,7 @@ audited.
 release's Corollary 1.2). Wouter van Doorn's forum post of 10 October 2026
 claims that his write-up on Problem 304 gives $v(k)>e^{e^{ck}}$ for Problem
 293 and hence $F(k)>e^{e^{ck}}$, with no value of $c$. The write-up does not
-carry out this step, so the claim is a sketch.
+carry out this step; Bloom and van Doorn's expository note of 14 October
+2026 does, with no value of $c$ either.
 
 ***

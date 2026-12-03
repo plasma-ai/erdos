@@ -1,0 +1,46 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: The first question answered yes on a bounty-site Lean proof
+desc: |
+  A Lean 4 proof credited to the solver handle JenW1N shows that the doubling
+  floors of two reals with irrational ratio form a complete sequence, answering
+  the first question.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** For all $\alpha,\beta>0$ with $\alpha/\beta$ irrational, every
+sufficiently large integer is
+
+$$
+\sum_{s\in S}\lfloor2^s\alpha\rfloor+\sum_{t\in T}\lfloor2^t\beta\rfloor
+$$
+
+for some finite $S,T\subset\mathbb N$: the first question of
+[[problems/additive_bases/E0354/_index|Problem 354]], answered yes in
+erdosproblems.com's own reading, where indices rather than values are used at
+most once, so equal values at different indices count separately and zero terms
+are harmless. The theorem proved is the formal-conjectures statement
+`Erdos354.erdos_354.parts.i` with its answer instantiated to true,
+
+```lean
+True ↔ ∀ α > 0, ∀ β > 0, Irrational (α / β) →
+  IsAddCompleteNatSeq' (Erdos354.FloorMultiples.interleave α β 2)
+```
+
+whose `interleave α β 2` is the sequence
+$\lfloor\alpha\rfloor,\lfloor\beta\rfloor,\lfloor2\alpha\rfloor,\lfloor2\beta\rfloor,\ldots$,
+whose `subseqSums'` sums over finite index sets, and whose
+`IsAddCompleteNatSeq'` asks that every sufficiently large integer be such a
+sum; a finite index set is exactly a pair $(S,T)$.
+[Extraction cut: the Claim section's account of the proof and its pointers to the result page and the source card removed here; the proofs are not under review, and docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+
+**Covers.** The first question only: base $2$, the irrational-ratio
+hypothesis, indexed (multiset) sums, every exponent included. It makes no
+strong-completeness or set-union claim, says nothing about the second question
+(a base $\gamma\in(1,2)$ in place of $2$), and leaves the rational-ratio cases
+of Hegyvári's conjecture untouched.
+
+[Extraction cut: the page's account of the argument, and its authorship, posting, acceptance, certification, replay-record and dependence paragraphs removed here; the proofs are not under review, and docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

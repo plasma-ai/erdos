@@ -4,8 +4,8 @@ title: "Granville: Siegel zeros would make A(k) ~ k log k fail"
 desc: |
   Granville (Acta Arith. 2022, refereed) proves that infinitely many Siegel
   zeros would give admissible sets of $\sim2y/\log y$ elements in $[0,y]$ for
-  arbitrarily large $y$. In that case $A(k)\sim k\log k$ would fail. The result
-  is conditional.
+  arbitrarily large $y$, so that $A(k)\sim k\log k$ would fail. There are no
+  Siegel zeros, so the conditional claim decides nothing.
 authors:
 - A. Granville
 status: accepted
@@ -22,7 +22,7 @@ links:
 - url: https://doi.org/10.4064/aa201002-25-6
   kind: paper
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-07T21:33:46Z
+updated: 2026-11-25T06:01:50Z
 ---
 
 ***
@@ -49,13 +49,17 @@ $A(k)\ge(\tfrac12+o(1))k\log k$, $A(k_j)/(k_j\log k_j)\to1/2$, and
 $A(k)\sim k\log k$, the question of
 [[problems/integer_sequences/E1204/_index|Problem 1204]], fails.
 
-**Hypothesis.** The claim is conditional on the unproved existence of
-infinitely many Siegel zeros: real zeros $\beta_q$ of the $L$-functions
-of real primitive characters of conductor $q$ with
-$(1-\beta_q)\log q\to0$ along a sequence. As it stands the result decides
-nothing; the Siegel zeros it assumes are believed not to exist, and the
-OpenAI release's family 003 manuscripts, which are unreviewed, claim
-results that exclude them.
+**Hypothesis.** The claim is conditional on the existence of infinitely
+many Siegel zeros: real zeros $\beta_q$ of the $L$-functions of real
+primitive characters of conductor $q$ with $(1-\beta_q)\log q\to0$ along
+a sequence. That hypothesis is false: such a zero exceeds $1/2$ once $q$
+is large, and no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]). The corollary is therefore vacuous, and the
+claim shows nothing about $A(k)$; both asymptotic questions of the problem
+stay open.
 
 **Acceptance.** Refereed: Acta Arithmetica 205 (2022). erdosproblems.com does
 not cite the paper.

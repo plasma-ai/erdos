@@ -7,7 +7,7 @@ desc: |
   member's by a power of n, and a connected bipartite 2-degenerate graph
   with extremal number above n to the three halves plus epsilon.
 created: 2026-09-18T06:10:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # Chapter 10 - Counterexamples to the compactness and degeneracy conjectures for extremal numbers
@@ -111,7 +111,8 @@ Statements, definitions and proof pointers only, at claims-checked depth.
 The eight sections of proof were not checked and are not reconstructed; no
 `evidence/` record exists for this chapter. The report's external
 references were not read here. The accompanying Lean file
-`CompactnessAndDegeneracy.lean` in `openai/ten-proofs` was read as text at
+`CompactnessAndDegeneracy.lean` in `openai/ten-proofs` (Apache License 2.0,
+the repository's; this card's term is the report's) was read as text at
 commit `94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6` (the repository's head on
 2026-09-18): its `CompactnessConjecture` namespace ends in
 `not_erdos_180 : ¬ CompactnessConjectureStatement` (line 8967) and three

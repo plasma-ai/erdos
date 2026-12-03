@@ -11,14 +11,14 @@ status: open
 claim: none
 parts: [almost_all, max_asymptotic, equal_maxima, equality_count, h_asymptotic, h_upper_bound]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T12:04:16Z
 ---
 
 # Problem 878
 
 [[problems/arithmetic_functions/_index|..]]
 
-[[problems/arithmetic_functions/E0878/claims/_index|claims/]]: The 1 claim page of Problem 878, one per claimant's result; the problem's standing derives from them.
+[[problems/arithmetic_functions/E0878/claims/_index|claims/]]: The 4 claim pages of Problem 878, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -109,17 +109,40 @@ https://www.erdosproblems.com/878.
 - [Er84e] Erdős, P., On two unconventional number theoretic functions and on
   some related problems. (1984), 113-121.
 
-**Formalization.** No statement in formal-conjectures. Kenta Kitamura's Lean
-development claiming proofs of the first two questions is recorded on
-[[problems/arithmetic_functions/E0878/claims/2026_09_13_kitamura|Kitamura 2026]].
+**Formalization.** The formal-conjectures file
+`FormalConjectures/ErdosProblems/878.lean`, read on 2026-11-25, states the six
+questions with $F$ as in the Formulation above, splitting the third into its
+forms for all $x$ and for all large $x$. It links Kenta Kitamura's Lean
+development claiming proofs of the first two questions, recorded on
+[[problems/arithmetic_functions/E0878/claims/2026_09_13_kitamura|Kitamura 2026]],
+and Ilia Pauzner's Lean disproof of the third for all large $x$, recorded on
+[[problems/arithmetic_functions/E0878/claims/2026_10_16_pauzner|Pauzner 2026]].
+Rivka Lipkovitz's Lean asymptotics for the fifth and fourth questions are
+recorded on
+[[problems/arithmetic_functions/E0878/claims/2026_11_19_lipkovitz_i|Lipkovitz 2026 on H(x)]]
+and
+[[problems/arithmetic_functions/E0878/claims/2026_11_19_lipkovitz_ii|Lipkovitz 2026 on the equality count]].
 
 ## Current assessment
 
-Bloom's catalog labeled the problem OPEN, and the derived standing is open. One
-pending partial claim,
-[[problems/arithmetic_functions/E0878/claims/2026_09_13_kitamura|Kitamura 2026]],
-reports a Lean proof of the first two questions; this corpus has not built or
-audited it.
+Bloom's catalog labeled the problem OPEN, and the derived standing is open.
+Three pending partial claims and one rejected claim report Lean proofs, none
+built or audited by this corpus.
+[[problems/arithmetic_functions/E0878/claims/2026_09_13_kitamura|Kitamura 2026]]
+claims the answer yes to the first two questions.
+[[problems/arithmetic_functions/E0878/claims/2026_10_16_pauzner|Pauzner 2026]]
+claims the answer no to the third, that the two maxima differ for arbitrarily
+large $x$.
+[[problems/arithmetic_functions/E0878/claims/2026_11_19_lipkovitz_i|Lipkovitz 2026 on H(x)]]
+claims an asymptotic formula for $H(x)$, an explicit sum over the primes up to
+$(\log x)^2$, which would answer the fifth question.
+[[problems/arithmetic_functions/E0878/claims/2026_11_19_lipkovitz_ii|Lipkovitz 2026 on the equality count]]
+claims an asymptotic equivalent for the number of $n<x$ with $f(n)=F(n)$. Its
+main term does not determine the order of growth, so it is recorded as
+rejected, as not improving the best known bound, and is not counted as
+answering the fourth question; its claim page says why, and says nothing
+against its mathematics. No claim settles the fourth or the sixth question, so
+the problem stays open.
 
 Half of the first question already follows from a published bound. Theorem 7
 of [Er84e] (p. 118, on its
@@ -140,12 +163,16 @@ $n$, does not follow from [Er84e], whose Theorem 3 gives only $F(n)/n\to\infty$
 on a set of density one, with no rate. That half and the second question, the
 asymptotic for $\max_{n\le x}f(n)$ for all large $x$, rest on Kitamura's
 pending claim. Theorem 4 of [Er84e] gives the upper limit $1$ for the ratio in
-the second question, so what remains there is the lower limit. Barreto's
-example at $x=210$ (Formulation) refutes the third question for all $x$ only.
-The questions on the number of $n$ with $f(n)=F(n)$ and on $H(x)$ are not
-assessed here beyond the results of [Er84e] on its library pages. Search scope:
-the erdosproblems.com page and its commentary, the [Er84e] library card and
-Kitamura's posts; no wider literature search was made.
+the second question, so what remains there is the lower limit. Barreto's example
+at $x=210$ (Formulation) refutes the third question for all $x$ only; the form
+for all large $x$ rests on Pauzner's pending claim. The questions on the number
+of $n$ with $f(n)=F(n)$ and on $H(x)$ are not assessed here beyond the results
+of [Er84e] on its library pages and the pending claims above. Search scope: the
+erdosproblems.com page and its commentary, the [Er84e] library card and
+Kitamura's posts; no wider literature search was made. The claims of Pauzner and
+Lipkovitz were found in the formal-conjectures catalog and the Palomar registry,
+and searches of arXiv and Hexagon on 2026-11-25 for the problem and the
+claimants found no paper.
 
 ## Prime-support criterion
 
@@ -156,7 +183,7 @@ exact value $F(210)=442$, by checking all partitions of the four prime
 divisors of $210$, and $f(210)=383$. This calculation does not check the
 maximum of $f$ over all $n\le210$. Its finite criterion supplies no
 asymptotic count of equality cases, and the argument has not received
-independent review. The pending 2026 claim above retains its exact scope
+independent review. The pending 2026 claims above retain their exact scope
 and standing.
 <!-- BEGIN problem library links -->
 

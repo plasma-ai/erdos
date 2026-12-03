@@ -146,6 +146,6 @@ premise is Hall's theorem, whose library page proves it in full. The
 lopsided form of the local lemma is that of Erdős and Spencer (Discrete
 Appl. Math. 30 (1991), 151--154); the proof proves the finite symmetric
 case it uses and imports no constant. Part (b) proves an inequality that
-Erdős, Rubin and Taylor stated; no novelty is claimed for (a)
-or (c). No gap remains in the stated proposition. It does not determine
-$n(k)$ for any $k\ge4$, and Problem 629 remains open.
+Erdős, Rubin and Taylor stated; no claim of priority is made for (a) or (c). No
+gap remains in the stated proposition. It does not determine $n(k)$ for any
+$k\ge4$, and Problem 629 remains open.

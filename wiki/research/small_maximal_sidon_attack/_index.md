@@ -12,7 +12,7 @@ sources:
 problems:
 - 156
 created: 2026-10-15T18:15:30Z
-updated: 2026-11-04T23:11:19Z
+updated: 2026-11-29T05:11:12Z
 ---
 
 # Constructing small maximal Sidon sets
@@ -57,12 +57,12 @@ at the cube-root scale.
 ***
 
 This folder records an attack on
-[[problems/additive_bases/E0156/_index|Problem 156]]: for every large $N$,
-find a maximal strong Sidon set in $\{1,\dots,N\}$ of size $O(N^{1/3})$, or
-show that none exists. The conventions, the counting lower bound and the
-Ruzsa benchmark are those of the
-[[research/erdos_156/_index|research guide for Problem 156]]. The problem
-remains open.
+[[problems/additive_bases/E0156/_index|Problem 156]]: for every large $N$, find
+a maximal strong Sidon set in $\{1,\dots,N\}$ of size $O(N^{1/3})$, or show that
+none exists. The conventions, the counting lower bound and the Ruzsa benchmark
+are those of the [[research/erdos_156/_index|research guide for Problem 156]].
+An accepted claim recorded on the problem page solves the problem; this attack
+does not.
 
 The attack has settled the question in three families of finite groups, by
 explicit constructions in which a mixed blocking triple has exactly one

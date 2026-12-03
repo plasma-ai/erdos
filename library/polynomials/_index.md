@@ -3,7 +3,7 @@ name: polynomials
 title: "Polynomials"
 desc: "Sources filed under Polynomials, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-12-02T23:39:55Z
 ---
 
 # Polynomials
@@ -196,6 +196,16 @@ construction plus a correction wave on its gaps. Problems 1150, 228 and 230.
 whose polynomial has modulus between (1-epsilon)sqrt N and (1+epsilon)sqrt N
 on the whole unit circle, by a capped near-unimodular wave construction on
 the circle and discrepancy rounding; bears on Problems 1150, 228 and 230.
+
+[[polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|plasma_ai_2026_nested_interpolation_nodes/]]: Plasma AI's separate Lean development proving that, for the prefixes of
+every sequence of distinct nodes in [-1, 1], the excess of the Lebesgue
+function over (2/pi) log n is unbounded on a comeager set; accepted here on
+its replayed build and a graded statement review.
+
+[[polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/_index|plasma_ai_2026_sum_squared_norms_lagrange_basis/]]: Plasma AI's separate Lean development for the sharp first-order asymptotic
+of the least interpolation integral of Problem 1131, a limit first proved on
+paper in two manuscripts of October 2026; accepted here on its replayed
+build and a graded statement review.
 
 [[polynomials/price_2026_perturbed_lobatto_nodes/_index|price_2026_perturbed_lobatto_nodes/]]: An unsigned write-up, posted by Liam Price, who credits the disproof to
 GPT-5.5 Pro, claiming that the least interpolation integral of Problem 1131

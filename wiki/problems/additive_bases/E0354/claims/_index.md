@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 354, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:51:25Z
-updated: 2026-10-19T10:58:49Z
+updated: 2026-11-29T06:30:44Z
 ---
 
 # problems/additive_bases/E0354/claims
@@ -22,9 +22,9 @@ already complete, proving the formal-conjectures catalog's existential form of
 the second question of Problem 354. The claim is disputed.
 
 [[problems/additive_bases/E0354/claims/2026_09_11_jenw1n|2026_09_11_jenw1n]]: A Lean 4 proof credited to the solver handle JenW1N shows that the doubling
-floors of two reals with irrational ratio form a complete sequence, answering
-the first question. The bounty site Conjectures.io certified the proof and
-paid the bounty in September 2026.
+floors of two positive reals with irrational ratio form a complete sequence,
+answering the first question. The bounty site Conjectures.io certified the
+proof and paid the bounty in September 2026.
 
 [[problems/additive_bases/E0354/claims/2026_09_13_yu_chen|2026_09_13_yu_chen]]: Yu and Chen's unrefereed manuscript of September 2026, with its own Lean
 formalization, claims that the nonzero values of $\lfloor2^n\alpha\rfloor$ and

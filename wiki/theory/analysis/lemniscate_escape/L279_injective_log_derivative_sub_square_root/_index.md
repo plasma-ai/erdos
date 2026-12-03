@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Sub-square-root integrals of injective logarithmic derivatives
@@ -176,7 +176,7 @@ proposition's page do not affect the application (Section 4 of the proof).
 The other inputs are classical: Sard's theorem for $C^2$ functions of two
 variables, the Poincaré inequality on disks, the Lebesgue differentiation
 and density theorems, weak compactness of measures on the Riemann sphere,
-and the change-of-variables formula. No novelty is claimed.
+and the change-of-variables formula. This page makes no claim of priority.
 There is no remaining obligation inside the stated scope; a rate for
 $b(n)\to0$ is open, and the
 [[research/erdos_1120/inverse_fan_upper|research notes on the upper side]]

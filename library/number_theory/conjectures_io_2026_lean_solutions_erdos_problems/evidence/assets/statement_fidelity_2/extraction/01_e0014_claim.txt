@@ -1,0 +1,48 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Lean proofs of both questions at Conjectures.io
+desc: |
+  Two Lean proofs by the Conjectures.io user JenW1N answer the first question
+  yes and the second no, both from one finite obstruction.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** For every $A\subseteq\{0,1,2,\ldots\}$, with $B$ the set of
+integers having exactly one representation as an unordered sum $a_1+a_2$ of
+elements of $A$ (equal summands allowed), the exception count
+$E_A(N)=\lvert\{1,\ldots,N\}\setminus B\rvert$ satisfies
+$12000\,E_A(N)>\sqrt N$ for every $N\ge2\cdot10^{24}$. Hence the first
+question of [[problems/additive_bases/E0014/_index|Problem 14]] has the answer
+yes, $E_A(N)\gg_\epsilon N^{1/2-\epsilon}$ for every $\epsilon>0$, and the
+second has the answer no: no $A$ has $E_A(N)=o(N^{1/2})$. Both answers follow
+from one finite obstruction, $T^2<1000\,(E_A(2T^4)+1)$ for every $A$ and every
+$T\ge10^6$ (the lemma `set_scale_obstruction` of both files), proved by
+counting pairs, a third-moment identity for uniquely represented sums and a
+generating-function bound at $z=1-4/T^4$; the two records are one theorem read two ways. The
+records' targets are the two asymptotic statements; the uniform bound is the
+first file's internal lemma `uniform_sqrt_bound`,
+[Extraction cut: the sentence's closing words on what was replayed removed here; docs/verification.md places verification-record text outside a reviewer's subject.]
+
+[Extraction cut: the page's Submission note removed here: a lead-in and a quotation of the claimant's post, with no statement text of this page's own.]
+[Extraction cut: the page's account of the records and of the bounty site's checks, its acceptance and certification paragraphs and its account of what was built and replayed removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject, and the assignment names each record's target.]
+**Reading.** The formal statements take $A$ among all subsets of
+$\{0,1,2,\ldots\}$, count unordered pairs with equal summands allowed and count
+exceptions in $\{1,\ldots,N\}$; the problem page's Formulation paragraph records
+that this is the natural reading of the erdosproblems.com wording and that the
+larger range of $A$ only strengthens both answers. In the replayed statements,
+`allUniqueSums` counts exactly one unordered pair, equal summands allowed, the
+count runs over $\{1,\ldots,N\}$, and `≫` is big-O in the direction the first
+question asks, so the first record answers the first question yes and the second
+record answers the second no. Neither answer implies the other; both follow from
+the uniform bound above. The problem's claim is `answered`: two questions, one
+answer each, in opposite directions. The refereed literature,
+[[../library/additive_bases/erdos_freud_1991_sums_sidon_sequence/proposition_2|Erdős and Freud's Proposition 2]],
+gives a set with at most $2^{3/2}n^{1/2}$ exceptions up to $n$, and the Remark
+after it conjectures that this cannot be improved to $o(n^{1/2})$. The uniform
+bound proves that Remark for $n\ge2\cdot10^{24}$ and leaves open only the best
+constant, between $1/12000$ and $2^{3/2}$.
+
+[Extraction cut: the page's dependence and replay-record paragraphs removed here; they are not statement text.]

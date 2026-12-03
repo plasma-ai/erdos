@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-28T16:29:39Z
+updated: 2026-11-25T23:56:31Z
 ---
 
 # Problem 940
@@ -183,5 +183,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/number_theory/voight_2021_quaternion_algebras_over_global_fields/theorem_14_3_3|voight_2021_quaternion_algebras_over_global_fields / theorem_14_3_3]]
 - [[../library/number_theory/voight_2021_quaternion_algebras_over_global_fields/theorem_14_3_8|voight_2021_quaternion_algebras_over_global_fields / theorem_14_3_8]]
 - [[../library/number_theory/voight_2021_quaternion_algebras_over_global_fields/theorem_14_6_9|voight_2021_quaternion_algebras_over_global_fields / theorem_14_6_9]]
+- [[../library/primes/mccorvie_2026_lean_formalization_masullo_music_primes/_index|mccorvie_2026_lean_formalization_masullo_music_primes]]
+- [[../library/primes/mccorvie_2026_lean_formalization_masullo_music_primes/hecke_l_zeros_on_line|mccorvie_2026_lean_formalization_masullo_music_primes / hecke_l_zeros_on_line]]
+- [[../library/primes/mccorvie_2026_lean_formalization_masullo_music_primes/tendsto_split_prime_ideal_zeta_sum_div|mccorvie_2026_lean_formalization_masullo_music_primes / tendsto_split_prime_ideal_zeta_sum_div]]
 
 <!-- END problem library links -->

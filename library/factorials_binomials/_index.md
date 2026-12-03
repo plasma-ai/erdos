@@ -3,7 +3,7 @@ name: factorials_binomials
 title: "Factorials and Binomial Coefficients"
 desc: "Sources filed under Factorials and Binomial Coefficients, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-19T05:41:44Z
+updated: 2026-11-25T19:10:07Z
 ---
 
 # Factorials and Binomial Coefficients
@@ -197,10 +197,13 @@ This folder holds sources whose primary subject is
 
 Explicit links to this subject's problems support these cross-references.
 
+- [[arithmetic_functions/erdos_1979_unconventional_problems_number_theory/_index|erdos_1979_unconventional_problems_number_theory]]
+  - [[../wiki/problems/factorials_binomials/E0685/_index|E0685]]
 - [[diophantine_problems/cushing_2016_powerful_numbers_abc_conjecture/_index|cushing_2016_powerful_numbers_abc_conjecture]]
   - [[../wiki/problems/factorials_binomials/E0398/_index|E0398]]
 - [[diophantine_problems/erdos_1976_problems_results_number_theoretic_properties_consecutive/_index|erdos_1976_problems_results_number_theoretic_properties_consecutive]]
   - [[../wiki/problems/factorials_binomials/E0373/_index|E0373]]
+  - [[../wiki/problems/factorials_binomials/E0685/_index|E0685]]
 - [[diophantine_problems/luca_2014_squares_factorials_products_factorials/_index|luca_2014_squares_factorials_products_factorials]]
   - [[../wiki/problems/factorials_binomials/E0373/_index|E0373]]
 - [[diophantine_problems/ulas_2013_note_erdos_straus_erdos_graham/_index|ulas_2013_note_erdos_straus_erdos_graham]]
@@ -209,6 +212,10 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/factorials_binomials/E0397/_index|E0397]]
 - [[extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory]]
   - [[../wiki/problems/factorials_binomials/E0373/_index|E0373]]
+- [[integer_sequences/friedlander_lagarias_1987_short_intervals_smooth_integers/_index|friedlander_lagarias_1987_short_intervals_smooth_integers]]
+  - [[../wiki/problems/factorials_binomials/E0685/_index|E0685]]
+- [[integer_sequences/granville_2008_smooth_numbers_computational_number_theory/_index|granville_2008_smooth_numbers_computational_number_theory]]
+  - [[../wiki/problems/factorials_binomials/E0685/_index|E0685]]
 - [[number_theory/alexeev_2026_short_proofs_combinatorics_number_theory/_index|alexeev_2026_short_proofs_combinatorics_number_theory]]
   - [[../wiki/problems/factorials_binomials/E0684/_index|E0684]]
 - [[number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
@@ -235,7 +242,22 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/factorials_binomials/E0478/_index|E0478]]
   - [[../wiki/problems/factorials_binomials/E0699/_index|E0699]]
   - [[../wiki/problems/factorials_binomials/E1094/_index|E1094]]
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+  - [[../wiki/problems/factorials_binomials/E0683/_index|E0683]]
+  - [[../wiki/problems/factorials_binomials/E0685/_index|E0685]]
+- [[primes/baker_2001_difference_between_consecutive_primes/_index|baker_2001_difference_between_consecutive_primes]]
+  - [[../wiki/problems/factorials_binomials/E0683/_index|E0683]]
+- [[primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/_index|carneiro_et_al_2017_fourier_optimization_prime_gaps]]
+  - [[../wiki/problems/factorials_binomials/E0683/_index|E0683]]
+- [[primes/erdos_1976_problems_results_consecutive_integers/_index|erdos_1976_problems_results_consecutive_integers]]
+  - [[../wiki/problems/factorials_binomials/E0685/_index|E0685]]
 - [[primes/johnston_yang_2022_some_explicit_estimates_error_term_prime_number_theorem/_index|johnston_yang_2022_some_explicit_estimates_error_term_prime_number_theorem]]
   - [[../wiki/problems/factorials_binomials/E0699/_index|E0699]]
+- [[primes/mccorvie_2026_lean_formalization_masullo_music_primes/_index|mccorvie_2026_lean_formalization_masullo_music_primes]]
+  - [[../wiki/problems/factorials_binomials/E0478/_index|E0478]]
+- [[primes/schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/_index|schoenfeld_1976_sharper_bounds_chebyshev_functions_ii]]
+  - [[../wiki/problems/factorials_binomials/E0685/_index|E0685]]
+- [[primes/younis_2024_asymptotics_smooth_numbers_short_intervals/_index|younis_2024_asymptotics_smooth_numbers_short_intervals]]
+  - [[../wiki/problems/factorials_binomials/E0685/_index|E0685]]
 
 <!-- END library subjects -->

@@ -6,7 +6,7 @@ desc: |
   pi(x+y) <= pi(x)+pi(y) for all x >= x_eps and (2+eps)x^{1/2}(log x)^2/(8pi)
   <= y <= x; Remark 1.3 makes the factor 2+eps explicit for x >= 4*10^5.
 created: 2026-10-08T17:06:34Z
-updated: 2026-10-08T17:06:34Z
+updated: 2026-11-25T05:33:18Z
 ---
 
 ***
@@ -42,6 +42,11 @@ authors verified the inequality by computation for all integers
 $2\leq y\leq x\leq x_0'$. The factor tends to $2$ slowly: the paper gives
 $(1+r_1(x_0'))(2+r_2(x_0'))=65.097\ldots$ (p. 4).
 
+The Riemann hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so Corollary 1.2 and Remark 1.3
+hold unconditionally.
+
 ## Proof pointer
 
 §2.2, pp. 7--8. Schoenfeld's bound (1.8) in Theorem 1.1 settles
@@ -66,7 +71,9 @@ reviewed.
 [[primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/theorem_1_1|Theorem 1.1]],
 with Schoenfeld's cited bound (1.8),
 $|\pi(x)-\operatorname{li}(x)|<\frac1{8\pi}\sqrt x\log x$ for $x\geq2657$
-under the Riemann hypothesis.
+under the Riemann hypothesis, which is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]).
 
 **Source.** B. Chahal, E. Elma, N. Fellini, A. Vatwani, D. N. T. Vo, On the
 second Hardy--Littlewood conjecture, arXiv:2503.02766v1 (2025); the edition
@@ -75,9 +82,8 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/primes/E0855/_index|Problem 855]]: conditionally on
-  the Riemann hypothesis, the problem's inequality holds whenever the
-  larger argument $X$ is at least $x_\epsilon$ and the smaller is at least
+- [[../wiki/problems/primes/E0855/_index|Problem 855]]: with the Riemann
+  hypothesis proved, the problem's inequality holds whenever the larger
+  argument $X$ is at least $x_\epsilon$ and the smaller is at least
   $(2+\epsilon)X^{1/2}\log^2X/(8\pi)$. Pairs whose smaller argument lies
-  below that bound are not covered, so the problem is not decided even
-  conditionally.
+  below that bound are not covered, so the problem is not decided.

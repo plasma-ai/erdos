@@ -212,6 +212,15 @@ the greatest prime factor and the number of distinct prime factors of each of
 $\binom ni$ and $\binom nj$ separately, and section 0.2 reports the $u,v$ split whose large part is
 supported on primes $p\geq i$; the paper proves no statement about a prime
 common to both coefficients and gives no case of the problem.
+[[../wiki/problems/factorials_binomials/E0683/_index|#683]]: section 1.1
+(pp. 2--3, read on the page images) concludes from the gap exponent $0.525$
+of
+[[primes/baker_2001_difference_between_consecutive_primes/theorem_1|Baker, Harman and Pintz]]
+that $P(\triangle_1(x,k))$ is the greatest prime among $x,\ldots,x+k-1$ for
+$x<k^{1.9}$ if $k$ is sufficiently large, and the translation of section 1.4
+carries this to a prime factor of $\binom nk$ in $[n-k+1,n]$ whenever
+$n-k+1<k^{1.9}$ and $k$ is large: the problem's inequality holds at those
+pairs for every $c$, and the problem stays open.
 
 **Result pages.**
 

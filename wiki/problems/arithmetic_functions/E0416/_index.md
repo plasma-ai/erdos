@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-11-29T07:05:34Z
 ---
 
 # Problem 416
@@ -118,23 +118,26 @@ the declaration this corpus built; the formal-conjectures catalog's own proofs
 stay `sorry`. `parts.ii` stays `research open`, which the commit message says is
 deliberate, since the main term needs many auxiliary definitions. The
 Conjectures.io proof closes `parts.i` exactly: line 64567 of the accepted file
-is
-`theorem target : fcTypeOfName% "Erdos416.erdos_416.parts.i" := by exact Erdos416Proof.Simplified.doubling_limit`;
+declares `theorem target : fcTypeOfName% "Erdos416.erdos_416.parts.i"`, and
+the target's one-line proof applies the file's `doubling_limit`;
 `doubling_limit` (line 64526) states
 `Tendsto (fun x => V (2*x)/V x) atTop (𝓝 2)` under a `letI` binding of a
-`Fintype` instance for the proof's core records, so the identity of its type
-with the formal-conjectures catalog's rests on `target` and Conjectures.io's
-"Statement unchanged" gate; the proof's own `V` (line 33) counts the same Finset
+`Fintype` instance for the proof's core records, and the identity of the
+target's type with the formal-conjectures catalog's statement rests on this
+corpus's replay, which found that type, and every definition the statement
+reaches, identical to the task's (the receipt linked from the claim page); the
+proof's own `V` (line 33) counts the same Finset
 as the formal-conjectures catalog's and `V_eq_standard_count` (line 79) is
-`rfl`; permitted axioms `propext`, `Quot.sound` and `Classical.choice`; a text
+proved by reflexivity; permitted axioms `propext`, `Quot.sound` and `Classical.choice`; a text
 scan of the 64,775-line file found no `sorry`, no axiom declaration, no
 `native_decide`, no `unsafe` and no import (the word "axiom" occurs once in a
 comment, and the only `set_option` is commented out); Conjectures.io's second
 kernel (Nanoda) was not run. This corpus rebuilt the file on the repository's
 pinned toolchain (Lean v4.34.1) and replayed its target in the kernel with only
-those axioms, and acceptance of the claim rests on that replay and the check of
-the target against the first question; Conjectures.io's certification is
-reported, not counted. `parts.ii` has no accepted proof.
+those axioms, and acceptance of the claim rests on that replay and a graded
+fresh-context review of 2026-11-29 that found the target to be the first
+question; Conjectures.io's certification is reported, not counted. `parts.ii`
+has no accepted proof.
 
 ## Current assessment
 

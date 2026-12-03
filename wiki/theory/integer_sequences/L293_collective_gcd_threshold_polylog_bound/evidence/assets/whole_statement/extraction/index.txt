@@ -1,0 +1,98 @@
+Index of the frozen extraction for the whole-claim review of L293
+
+The preparer cut these files on 2026-11-25 (UTC) from the commit of the
+corpus repository committed at 2026-11-25T19:22:28Z, reading each page with
+git show <that commit>:<path>.
+
+Each file holds the text of one page at that commit, or in 03_premises.txt
+and 04_premise_standing.txt the text of three pages, unchanged except where
+text was removed. Each removal is replaced by one line that begins
+"[Extraction cut:" and says what was removed and why. Every removal is of
+whole lines, so each marker stands on its own line. In 03_premises.txt and
+04_premise_standing.txt each page's text is preceded by one header line,
+beginning "==== Premise page", that gives the page's corpus path and the
+commit, and one blank line separates consecutive pages; these header lines
+and those blank lines are the only text the preparer added. Nothing else was
+added. After filing, a quotation of Lean published without a license was
+replaced in some files by a block of header lines and one bracketed line, as
+the record's index lists. Each cut rule below ends with the page lines that
+the markers replace, numbered as in the page at that commit.
+
+The premise pages are the library result pages that the proof cites, in the
+order in which the proof cites them. The claim has no evidence folder at that
+commit, so no evidence file is part of the extraction.
+
+Files, each with the repository-relative path and the commit it was cut from,
+and its cut rule:
+
+1. wiki/theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/evidence/assets/whole_statement/extraction/01_card.txt
+   cut from wiki/theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/_index.md
+   at the commit of 2026-11-25T19:22:28Z
+
+   Cut rule: kept the front-matter fields title, desc, id, statement and
+   depends_on with the front-matter delimiters, the page's heading and rule,
+   and the section "Statement"; removed the front-matter fields name, tags,
+   sources, status and tier and the created and updated stamps, the
+   generated rows (the navigation link and the line repeating the proof
+   page's description), and the sections "Significance", "Proof outline",
+   "How to verify" and "Current standing" with its Dependency roles
+   paragraph. The markers replace, in order, lines 2, 9-11, 21-22, 24-25,
+   30-36, 64-142, 144-156, 158-165 and 167-182.
+
+2. wiki/theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/evidence/assets/whole_statement/extraction/02_proof.txt
+   cut from wiki/theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/_proof.md
+   at the commit of 2026-11-25T19:22:28Z
+
+   Cut rule: kept the front-matter fields title and desc with the
+   front-matter delimiters, and the whole body; removed the front-matter
+   fields name, tags and sources and the created and updated stamps. The
+   page has no generated rows. The markers replace, in order, lines 2 and
+   10-14.
+
+3. wiki/theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/evidence/assets/whole_statement/extraction/03_premises.txt
+   cut from library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/theorem_1_1.md
+   (premise page 1), from
+   library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re.md
+   (premise page 2) and from
+   library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md
+   (premise page 3)
+   at the commit of 2026-11-25T19:22:28Z
+
+   Cut rule: for each page, kept the front-matter fields title and desc with
+   the front-matter delimiters, the page's rule, the Source paragraph, the
+   section "Statement" with its sentences on the discharge of the
+   hypotheses, and the sections "Proof pointer" and "Dependencies" where the
+   page has them (page 1 has both, pages 2 and 3 neither); removed the
+   front-matter field name and the created and updated stamps, the Read
+   status paragraph, the section "Standing" (pages 2 and 3 only), and the
+   section "Bears on". The markers replace, in order, lines 2, 9-10, 54-58
+   and 91-106 of page 1; lines 2, 7-8, 20-23, 45-51 and 53-104 of page 2;
+   and lines 2, 7-8, 18-20, 42-46 and 48-128 of page 3.
+
+4. wiki/theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/evidence/assets/whole_statement/extraction/04_premise_standing.txt
+   cut from library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/theorem_1_1.md
+   (premise page 1), from
+   library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re.md
+   (premise page 2) and from
+   library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md
+   (premise page 3)
+   at the commit of 2026-11-25T19:22:28Z
+
+   Cut rule: for each page, kept its Read status paragraph verbatim, and for
+   the two Lean result pages (pages 2 and 3) also their section "Standing"
+   verbatim; removed everything else. The markers replace, in order, lines
+   1-53 and 59-106 of page 1; lines 1-19, 25-43 and 53-104 of page 2; and
+   lines 1-17, 22-40 and 48-128 of page 3.
+
+5. wiki/theory/integer_sequences/L293_collective_gcd_threshold_polylog_bound/evidence/assets/whole_statement/extraction/05_problem.txt
+   cut from wiki/problems/integer_sequences/E0770/_index.md
+   at the commit of 2026-11-25T19:22:28Z
+
+   Cut rule: kept the page's heading and rule and its Statement, Statement
+   (modified), Notes and Formulation paragraphs (the page has no References
+   paragraph); removed the front matter, the generated rows (the navigation
+   link and the line on the problem's claim pages), the Status, Source and
+   Formalization paragraphs, and the section "Current assessment" and
+   everything after it, including the generated list of linked library
+   material. The markers replace, in order, lines 1-13, 17-19, 101-129,
+   131-134, 136-138 and 140-397.

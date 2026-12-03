@@ -7,7 +7,7 @@ desc: |
   argument erdosproblems.com accepted for Problem 694.
 license: Apache-2.0
 created: 2026-09-21T06:26:33Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-11-27T03:33:30Z
 ---
 
 # arithmetic_functions/gpt_5_5_pro_2026_totient_fibre_extremes
@@ -109,7 +109,8 @@ values, as the erdosproblems.com parenthetical does.
   VERSION ... Trust boundary: Mathlib core (propext, Classical.choice,
   Quot.sound) + mertens_product + linnik_dvd", both declared as `axiom`
   (lines 417 and 430); `R (x : ℕ) : ℝ` (line 1116), the supremum over
-  totient values `n ∈ Set.Icc 1 x` of `sSup {m | φ m = n} / sInf {m | φ m = n}`;
+  totient values `n ∈ Set.Icc 1 x` of
+  $\sup\{m:\varphi(m)=n\}/\inf\{m:\varphi(m)=n\}$;
   `theorem totient_fibre_extremes : Tendsto (fun x : ℕ => R x / (Real.exp Real.eulerMascheroniConstant * Real.log (Real.log x))) atTop (𝓝 1)`
   (line 2648); `permanence_step` and `infinitely_many_collisions` (Section
   3, whose header comment, line 2702, reads "This section is fully proved
@@ -151,9 +152,10 @@ values, as the erdosproblems.com parenthetical does.
   modulo each prime divisor of $A$, coefficient $e^\gamma D/(D+1)$ for each
   $D$).
 - `google-deepmind/formal-conjectures`, `FormalConjectures/ErdosProblems/694.lean`
-  (2,489 bytes): `erdos_694`, a `sorry` statement quantifying `fmax`,
-  `fmin` with `IsGreatest` and `IsLeast` hypotheses and asserting
-  `sSup {...} = (exp eulerMascheroniConstant + o x) * log (log x)`; not
+  (2,489 bytes, the file at commit `c252a410`; under the Apache License 2.0):
+  `erdos_694`, a `sorry` statement quantifying `fmax`, `fmin` with `IsGreatest`
+  and `IsLeast` hypotheses and asserting, with its set left out,
+  `sSup { … } = (exp eulerMascheroniConstant + o x) * log (log (x : ℝ))`; not
   textually the `Tendsto` theorem (the problem page records the reading).
 
 None was built, kernel-checked or audited here; the `#print axioms` outputs

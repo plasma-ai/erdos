@@ -7,7 +7,7 @@ desc: |
   and for the triangles satisfying any of four stated polynomial relations
   among the sides.
 created: 2026-10-08T16:27:37Z
-updated: 2026-10-08T16:27:37Z
+updated: 2026-11-26T04:51:32Z
 ---
 
 ***
@@ -46,7 +46,10 @@ circumradius, matching the configuration on p. 571.
 
 After the theorem the paper notes (p. 572) that the list includes the
 isosceles triangles with vertical angle $\theta=30^\circ$, $72^\circ$,
-$108^\circ$, $120^\circ$, $150^\circ$.
+$108^\circ$, $120^\circ$, $150^\circ$. The printed $72^\circ$ is a misprint
+for $36^\circ$: the isosceles triangle with angles $36^\circ$, $72^\circ$,
+$72^\circ$ is the case $\alpha=36^\circ$ of (v), and the isosceles triangle
+with vertical angle $72^\circ$ is in none of (i) to (vii).
 
 The introduction's partial list (p. 562) prints the relation of (vi) with a
 final term $b^2c^2$ where Theorem 9 and the configuration on p. 571 print

@@ -5,7 +5,7 @@ desc: |
   Every fraction a/b with b large is a sum of at most 2c0 (log log b)^2
   distinct unit fractions; claimed, bears on Problem 304.
 created: 2026-09-28T03:05:00Z
-updated: 2026-10-07T20:23:45Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 ***
@@ -43,7 +43,10 @@ $h(n)\le c_0(\log\log b)^2-1$, so $N(a,b)\le2h(n)<2c_0(\log\log b)^2$.
 `∃ b₀ : ℕ, ∀ b a : ℕ, b₀ ≤ b → 0 < a → a < b → ∃ A : Finset ℕ, (∀ d ∈ A, 0 <
 d) ∧ (A.card : ℝ) ≤ 2 * c0 * (Real.log (Real.log b)) ^ 2 ∧ ∑ d ∈ A, (1 : ℚ)
 / d = (a : ℚ) / (b : ℚ)`. A `Finset` has distinct elements, and $1\notin A$
-since $a/b<1$, so this is the theorem as stated. Not built here.
+since $a/b<1$, so this is the theorem as stated. Not built here. The quotation is the
+repository's Lean file at commit `56b455ae6949b76f41292d35829034ebb8663241`, its
+head when read on 2026-11-27; that commit, of 16 September 2026, is its last and
+is older than this card's reading.
 
 ## Dependencies
 

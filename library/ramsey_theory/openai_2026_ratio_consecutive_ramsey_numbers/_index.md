@@ -7,7 +7,7 @@ desc: |
   at OpenAI and erdosproblems.com accepts it as the resolution of Problem 1014.
 license: unstated
 created: 2026-09-18T02:25:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # ramsey_theory/openai_2026_ratio_consecutive_ramsey_numbers
@@ -138,8 +138,10 @@ with $q=k^2$ and is recorded on the Remark 1 page as a discrepancy of form.
   `f44f24789d9ed422b6ac2bb3e69e523d311b40a0` (committer date
   2026-04-29T07:23:46Z; repository created 2026-04-25; read
   2026-09-18T02:11:13Z), toolchain `leanprover/lean4:v4.28.0-rc1` with
-  Mathlib at the matching tag. `RamseyRatio/Basic.lean` defines `ramsey k ℓ`
-  as `sInf {N | HasRamseyProperty N k ℓ}`; `RamseyRatio/MainTheorem.lean`
+  Mathlib at the matching tag; its license file is the MIT License, and this
+  card's term, unstated, is the manuscript's. `RamseyRatio/Basic.lean` defines
+  `ramsey k ℓ` as `sInf { N : ℕ | HasRamseyProperty N k ℓ }`;
+  `RamseyRatio/MainTheorem.lean`
   (849 lines, no `sorry`) proves
   `ramsey_ratio_quantitative (k : ℕ) (hk : 2 ≤ k) : ∃ c > (0 : ℝ), ∀ᶠ ℓ : ℕ in atTop, (R(k, ℓ + 1) : ℝ) / R(k, ℓ) ≤ 1 + (ℓ : ℝ) ^ (-c)`
   (Remark 1) and

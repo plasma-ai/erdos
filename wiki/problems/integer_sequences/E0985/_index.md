@@ -6,15 +6,17 @@ desc: |
   $q<p$. The erdosproblems.com wording also includes $p=2$, where it fails.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:19:28Z
+updated: 2026-11-29T04:08:45Z
 ---
 
 # Problem 985
 
 [[problems/integer_sequences/_index|..]]
+
+[[problems/integer_sequences/E0985/claims/_index|claims/]]: Claims about the existence of a smaller prime primitive root for every odd prime modulus.
 
 ***
 
@@ -45,8 +47,13 @@ of every prime $p>2$ be smaller than $p$; Artin's conjecture, which the
 erdosproblems.com commentary cites, concerns a fixed base instead, and asks for
 infinitely many primes $p$ to which that base is a primitive root.
 
-**Status.** Open. The erdosproblems.com label was OPEN, which describes the
-modified Statement. No claim page is recorded.
+**Status.** Claimed for the modified Statement. The erdosproblems.com label
+was OPEN.
+[[problems/integer_sequences/E0985/claims/2015_08_21_mcgown_trevino_trudgian|McGown, Treviño and Trudgian's explicit bound]]
+holds unconditionally by the Riemann hypothesis theorem for Dirichlet
+$L$-functions. Their proof uses the published computation by Cohen, Oliveira
+e Silva and Trudgian. A direct check covers the odd primes through $2791$. The
+claim's sign-off is pending.
 
 **Source.** [erdosproblems.com/985](https://www.erdosproblems.com/985), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #985,
@@ -71,11 +78,9 @@ https://www.erdosproblems.com/985.
 
 ## Current assessment
 
-**Scope.** The page carried the erdosproblems.com label (OPEN, accessed
-2026-09-04), which describes the modified Statement, and its references on
-Artin's conjecture; no status search is recorded. The notes below record the
-literature on the least prime primitive root and the release's manuscripts that
-bear on the question.
+**Scope.** The pending claim covers the modified Statement for all odd
+primes. The literature below also gives asymptotic results on the least prime
+primitive root and results on fixed-base primitive roots.
 
 **The least prime primitive root.** Under the generalized Riemann hypothesis,
 Shoup (*Searching for primitive roots in finite fields*, Math. Comp. 58
@@ -88,12 +93,10 @@ every sufficiently large $p$. Unconditionally, Nongkynrih (*On prime primitive
 roots*, Acta Arith. 72 (1995), 45-53) bounds the least prime primitive root by
 $(\log p)^{O(\log_3 p/\log_4 p)}$ for almost all $p$, and Martin's Theorem 1
 improves this to a fixed power of $\log p$ for all prime powers up to $Y$
-outside a set of $O(Y^\varepsilon)$ of them. Neither result has a claim page:
-the conditional bound carries an inexplicit constant, so it covers only primes
-beyond an uncomputed threshold, and the almost-all bounds name no prime, so
-neither settles an instance of the question. Computations of the least prime
-primitive root up to $10^{14}$ reported on the erdosproblems.com thread cite no
-published source, so they are not recorded here.
+outside a set of $O(Y^\varepsilon)$ of them. The published asymptotic bounds
+give either an unspecified threshold or an exceptional set. The explicit
+bound and the finite checks covering every odd prime are recorded on the
+pending claim page.
 
 **The release on Artin's conjecture.** The OpenAI mathematics release's
 manuscript *Primitive roots for every admissible integer base* (4 October
@@ -143,6 +146,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/openai_2026_primitive_roots_admissible_integer_base/theorem_1_2|openai_2026_primitive_roots_admissible_integer_base / theorem_1_2]]
 - [[../library/integer_sequences/openai_2026_simultaneous_primitive_roots_conditional_lower_bound_prime_bases/_index|openai_2026_simultaneous_primitive_roots_conditional_lower_bound_prime_bases]]
 - [[../library/integer_sequences/openai_2026_simultaneous_primitive_roots_conditional_lower_bound_prime_bases/theorem_1_1|openai_2026_simultaneous_primitive_roots_conditional_lower_bound_prime_bases / theorem_1_1]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / l_function_eq_zero_re]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/corollary_1_2|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12 / corollary_1_2]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/theorem_1_1|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12 / theorem_1_1]]

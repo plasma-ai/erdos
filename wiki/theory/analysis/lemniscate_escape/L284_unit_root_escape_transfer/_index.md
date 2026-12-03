@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Escape paths survive moving the roots onto the unit circle
@@ -132,7 +132,7 @@ theorem, and from $\operatorname{diam}E\le4\operatorname{cap}E$. The proof
 uses the Corollary only in the weakened form
 $\sup_E\lvert P'\rvert\le4d^2\sup_E\lvert P\rvert/\operatorname{diam}E$.
 Its other inputs are classical (Taylor's formula, Cauchy's estimate and the
-maximum modulus principle). No novelty is claimed. There is
+maximum modulus principle). This page makes no claim of priority. There is
 no remaining obligation inside the stated scope. Through L286, the claim
 lets the
 [[research/erdos_1120/barrier_lower_route|research notes on the lower side]]

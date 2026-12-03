@@ -8,7 +8,7 @@ desc: |
   O(x^{7/8} log^{3/4} x) under the Riemann Hypothesis; the paper conjectures
   that there are finitely many.
 created: 2026-10-08T17:07:37Z
-updated: 2026-10-08T17:07:37Z
+updated: 2026-11-25T07:03:43Z
 ---
 
 ***
@@ -40,6 +40,13 @@ convex primes up to $x$ is $O(x^{7/8}\log^{3/4}x)$.
 **Conjecture 3.1** (p. 8). There are only finitely many edge convex primes.
 The computation to $10^{13}$ found exactly five, namely $5,13,23,31,43$
 (pp. 8, 12).
+
+Theorem 3.3 assumes the Riemann Hypothesis, which is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann Hypothesis]]), so the bound
+$O(x^{7/8}\log^{3/4}x)$ for the edge convex primes up to $x$ holds
+unconditionally as the author's assertion; no proof is printed. It does not
+settle Conjecture 3.1.
 
 **Read depth.** Claims checked: Conjecture 3.1 and Theorems 3.2 and 3.3 were
 read clause by clause on the page images of the preprint. The proof of

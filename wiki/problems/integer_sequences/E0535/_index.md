@@ -7,17 +7,17 @@ desc: |
   are all equal, for $r\ge3$.
 tags:
 - Number theory
-status: open
-claim: none
+status: solved
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-03T06:58:14Z
 ---
 
 # Problem 535
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0535/claims/_index|claims/]]: The 2 claim pages of Problem 535, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0535/claims/_index|claims/]]: The 5 claim pages of Problem 535, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -38,7 +38,37 @@ $n$ contain $t$ with pairwise the same greatest common divisor, one more than
 the largest admissible size, so every bound below transfers with a change of at
 most one. Abbott and Gardner write $f(n,k)$ for the largest size.
 
-**Status.** The erdosproblems.com label was Open. Three bounds are in hand.
+**Status.** Solved, in this sense: the upper bound that Erdős conjectured,
+$f_r(N)\le N^{C_r/\log\log N}$, of the order of his 1964 lower bound, holds.
+That bound is not Plasma AI's. It follows from
+Erdős's 1964 reduction and OpenAI's fixed-base sunflower theorem of 24
+November 2026, and it was first proved formally in
+[[problems/integer_sequences/E0535/claims/2026_11_25_hughes|a Lean file of 25 November 2026 listed under the name Lynn Hughes]]
+and in
+[[problems/integer_sequences/E0535/claims/2026_11_26_kitamura|Kenta Kitamura's Lean development of 26 November 2026]],
+each from OpenAI's Lean proof of that theorem.
+[[problems/integer_sequences/E0535/claims/2026_12_01_plasma_ai|Plasma AI's Lean development]],
+public since 2026-12-01, proves the bound again and adds what is new: the
+limit $\log f_r(N)\cdot\log\log N/\log N\to\log b_r$, where $b_r$ is the
+optimal exponential base for families of $m$-element sets without an
+$r$-sunflower, and, for Erdős's stronger variant, the bound $(1+b_r)^k$ and
+the exact exponential rate $1+b_r$. All three claims rest on OpenAI's Lean
+proof of the sunflower theorem; Plasma AI's development vendors it in a ported
+copy in which two proofs differ from upstream. The constant $b_r$ is not known
+in closed form: that is the sunflower problem, Problem 20. Plasma AI's claim
+is accepted here, on the grounds its claim page gives. The two earlier claims
+are recorded as claimed: this corpus opened those developments at their final
+statements and has not built or reviewed them.
+
+The erdosproblems.com page for the problem showed no status label on
+2026-12-03: the site no longer shows statuses, as the Erdős Problem a Day page
+for the problem says, and the page's problem box, which carried the label OPEN
+in this corpus's copy of 2026-09-04, now carries none. The page was last
+edited on 29 April 2026 and showed nine comments and no proof claim. The
+community database at teorth/erdosproblems, read on 2026-12-03 at its commit of
+2026-12-01, records the problem as open, with a last update of 2025-08-31.
+
+Before these claims three bounds were in hand.
 Erdős's 1964 theorem gives $N^{c_r/\log\log N}<f_r(N)<N^{3/4+\varepsilon}$ for
 every fixed $r\ge3$ and $\varepsilon>0$
 ([[problems/integer_sequences/E0535/claims/1964_03_20_erdos|Erdős (1964)]]).
@@ -51,7 +81,7 @@ inserting the Alweiss–Lovett–Wu–Zhang sunflower bound into Erdős's 1964
 argument. The corpus has not checked that derivation. Erdős conjectured that the
 lower bound gives the right order. No source determining the order of $f_r(N)$,
 and no proof claim, was found in the search dated 2026-09-18 UTC whose scope the
-Current assessment records. This is a bounded negative finding, not a
+Current assessment records. That was a bounded negative finding, not a
 certificate of openness.
 
 **Source.** [erdosproblems.com/535](https://www.erdosproblems.com/535),
@@ -141,6 +171,14 @@ all bodies are `sorry` and no `formal_proof` attribute is present. The community
 database, read 2026-09-18, lists the problem open as of its last update on 31
 August 2025, the statement formalized since 17 April 2026 and no formal proof.
 The erdosproblems.com page marks the statement as formalized. Nothing was built.
+Since that reading, Plasma AI's separate Lean development
+([[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/_index|card]])
+states `erdos_535` and the stronger sunflower variant as formal-conjectures
+writes them, with three further theorems, and proves all five. Its README
+reports two earlier public Lean proofs of `erdos_535`, by Lynn Hughes (25
+November 2026) and by Kenta Kitamura (26 November 2026). This corpus built
+Plasma AI's development at its pinned commit on 2026-12-03. It opened the two
+earlier developments at their final statements and did not build them.
 
 ## Current assessment
 
@@ -284,7 +322,52 @@ $(Cr\log(wr))^w$). The corpus has not checked either calculation; the page
 records the derivation as erdosproblems.com's and the note's. A positive answer
 to Problem 20 would replace the factor $\log\log\log N$ by a constant, matching
 the lower bound at the exponential scale up to the constant in the exponent, as
-Erdős's display (7) already says.
+Erdős's display (7) already says. The OpenAI mathematics release's manuscript
+*An exponential bound for sunflowers* (24 November 2026) claims that positive
+answer, a base $B_r$ for families of sets of size at most $k$, with a Lean proof
+that some base exists (see
+[[problems/set_systems/E0020/claims/2026_11_25_openai|its pending claim on
+Problem 20]]); that proof is checked here only in the ported copy that
+Plasma AI's development vendors. The manuscript
+names neither this problem nor greatest common divisors. Its bound is for
+families of sets of size at most $k$, the form of sunflower bound the
+derivation above uses, and through that derivation, which the corpus has not
+checked, the claim would give $f_r(N)\le N^{C_r/\log\log N}$, the order Erdős
+conjectured. On that basis Conjectures.io retired its two targets for this
+problem, the conjectured upper bound and its case $r=3$, on 25 November 2026
+([retirement notes](https://github.com/conjectures-io/conjectures-tasks/blob/1626be8827695d251601ba51afb304d3b4ac90c6/tiers/tier-1/RETIREMENTS.md)),
+saying that its review checked the reduction and did not replay the Lean proof.
+
+**The sharp growth rate (Plasma AI, December 2026).**
+[[problems/integer_sequences/E0535/claims/2026_12_01_plasma_ai|Plasma AI's Lean development]]
+states five theorems for every $r\ge3$. Write $b_r$ for the supremum over
+$m\ge1$ of $S_r(m)^{1/m}$, where $S_r(m)$ is the largest size of a family of
+$m$-element sets without an $r$-sunflower. The first two theorems are the
+conjectured upper bound $f_r(N)\le N^{c/\log\log N}$ and the limit
+$\log f_r(N)\cdot\log\log N/\log N\to\log b_r$, which is the limit Erdős's
+display (8) asks about; the other three concern the stronger variant (4.3) of
+[Er73], with $H_r(k)\le(1+b_r)^k$ and $H_r(k)^{1/k}\to1+b_r$ for its extremal
+function. All five use OpenAI's Lean proof that $b_r$ is finite, which the
+development vendors. Its README says who proved what: the conjectured upper
+bound follows from Erdős's 1964 reduction and OpenAI's theorem, and two earlier
+public Lean files prove it, Lynn Hughes's of 25 November 2026 and Kenta
+Kitamura's of 26 November 2026; the two limits and the explicit bound for the
+variant are Plasma AI's, stated as new to its authors' knowledge after a search
+of 27 November 2026 whose scope the claim page gives. The lower bound in the
+limit is credited to Abbott's 1966 construction [Ab66]. The value of $b_r$ is
+not addressed, so the limit is determined only through the sunflower problem.
+The claim is accepted: Comparator accepted the five theorems with the three
+standard axioms, and the development builds at its pinned commit
+([[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/comparator_record|record]]).
+This corpus read the Lean statements clause by clause against the claim page and
+did not read the proofs. A
+[[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 2026-12-03 found that the Lean statements say what the claim says and that
+they answer the question in full, in the sense the claim page states. The
+question asks for an estimate. The conjectured upper bound is the estimate Erdős
+proposed, and the claim, like the two earlier claims of that bound, is recorded
+as full: the problem counts as solved when the conjectured order holds, whatever
+the value of $b_r$.
 
 **Forum and AI-assisted items (leads with provenance, not status).** The note
 announced in the thread on 27 April 2026, *Equal pairwise greatest common
@@ -344,7 +427,16 @@ at statement level: the 1964 theorem is compiled with a proof pointer, the
 sunflower theorem as a statement; nothing is independently reviewed. (5) The
 passages of [Er73] (Section 4) and [Er69] (display (11)) are quoted above with
 their locators; the [Er69] card and the [Er73] card carry their rows for this
-problem.
+problem. (6) The proofs of Plasma AI's Lean development were not read line by
+line here, and the written proofs in its blueprint are accepted by no check of
+this corpus. (7) The two
+earlier Lean developments that prove the conjectured upper bound, Hughes's and
+Kitamura's, are pending claims: each was opened at its final statements and
+neither is built or reviewed here. The search of 2026-09-18 has not been
+repeated, so an earlier public claim of the bound than Hughes's cannot be
+excluded. (8) OpenAI's sunflower theorem is checked here only inside Plasma
+AI's development, in a ported copy in which two proofs differ from upstream;
+its own claim, on Problem 20, is pending.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -364,6 +456,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1964_problem_elementary_number_theory_combinatorial_problem/theorem_p644|erdos_1964_problem_elementary_number_theory_combinatorial_problem / theorem_p644]]
 - [[../library/integer_sequences/erdos_1969_applications_graph_theory_number_theory/_index|erdos_1969_applications_graph_theory_number_theory]]
 - [[../library/integer_sequences/erdos_1969_applications_graph_theory_number_theory/inequality_11|erdos_1969_applications_graph_theory_number_theory / inequality_11]]
+- [[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/_index|plasma_ai_2026_sets_without_equal_pairwise_gcds]]
+- [[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/growth_rate|plasma_ai_2026_sets_without_equal_pairwise_gcds / growth_rate]]
+- [[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/strong_variant|plasma_ai_2026_sets_without_equal_pairwise_gcds / strong_variant]]
 - [[../library/set_systems/alweiss_2020_improved_bounds_sunflower_lemma/_index|alweiss_2020_improved_bounds_sunflower_lemma]]
 - [[../library/set_systems/alweiss_2020_improved_bounds_sunflower_lemma/theorem_1_4|alweiss_2020_improved_bounds_sunflower_lemma / theorem_1_4]]
 

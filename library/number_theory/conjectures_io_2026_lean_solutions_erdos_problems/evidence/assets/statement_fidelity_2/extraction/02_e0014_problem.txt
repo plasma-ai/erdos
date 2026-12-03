@@ -1,0 +1,57 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 14
+desc: |
+  Asks whether, for every $A$, the integers up to $N$ lacking a unique
+  representation as a sum of two elements of $A$ number
+  $\gg_\epsilon N^{1/2-\epsilon}$, and whether they can number $o(N^{1/2})$.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 14
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Let $A\subseteq \mathbb{N}$. Let $B\subseteq \mathbb{N}$ be the
+set of integers which are representable in exactly one way as the sum of two
+elements from $A$.
+
+Is it true that for all $\epsilon>0$ and large $N$
+
+$$
+\lvert \{1,\ldots,N\}\backslash B\rvert \gg_\epsilon N^{1/2-\epsilon}?
+$$
+
+Is it possible that
+
+$$
+\lvert \{1,\ldots,N\}\backslash B\rvert =o(N^{1/2})?
+$$
+
+**Formulation.** The erdosproblems.com wording (page last edited 14 September
+2025). The wording does not say whether $a+a$ counts as a representation of
+$2a$, nor whether $0\in\mathbb{N}$. The formal statement
+(`Erdos14.erdos_14.parts.i` and `Erdos14.erdos_14.parts.ii` in
+`FormalConjectures/ErdosProblems/14.lean`),
+[Extraction cut: words that name who else reads the statement this way, and what a site's review recorded, removed here; docs/verification.md places acceptance and review-report text outside a reviewer's subject.]
+read $B$ as the set of integers
+$n$ with exactly one unordered pair $\{a_1,a_2\}\subseteq A$, $a_1=a_2$ allowed,
+with $a_1+a_2=n$, and count the exceptions in $\{1,\ldots,N\}$; there $A$ ranges
+over all subsets of $\{0,1,2,\ldots\}$, a superset of the subsets of the
+positive integers, which only strengthens both answers below. This is the
+natural reading of "the sum of two elements from $A$" and the one adopted here.
+[ErFr91], the paper erdosproblems.com cites, takes $A$ among the positive
+integers ($1\le a_1<\cdots<a_k\le n$) and counts the sums $a_i+a_j$ over
+$i\le j$, equal summands allowed (its count of $\binom{k+1}2$ formal sums, pp.
+196 and 205); its Proposition 2 (p. 204) constructs a set under which all but
+$2^{3/2}n^{1/2}$ numbers up to $n$ have a unique representation, and the
+Remark after it states the authors' expectation for the finite analogue of
+the second question, with one set inside $[1,n]$ for each $n$ (a negative
+answer there implies the answer no to the second question itself): "We think
+that the term $2^{3/2}n^{1/2}$ cannot be replaced by $o(n^{1/2})$ in
+Proposition 2, but we cannot prove this even if we take a much larger set of
+$Cn^{1/2}$ elements in the interval $[1,n]$" (p. 204; see the References).
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

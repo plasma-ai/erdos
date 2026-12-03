@@ -147,15 +147,15 @@ external file named by the attribute, at the lean-proofs commit of 15 September
 `leanprover/lean4:v4.29.1 mathlib v4.29.1`, importing `Mathlib`, naming Phillip
 Harris as informal author and Aristotle, ChatGPT and Boris Alexeev as formal
 authors, and linking the erdosproblems.com thread. It defines the parts
-`S1 = {1, 2, 3}`, `S2 = {4, 5, 6}`, `S3 = {7, 8, 9}`, the edge set
-`counterexample_edges` (the transversal triples and `extra_edge = {1, 2, 3}`)
-and
-`has_subgraph E v e := ∃ s, s ⊆ V_set ∧ s.card = v ∧ (E.filter (· ⊆ s)).card ≥ e`
-with `V_set = Finset.Icc 1 9`; proves `counterexample_disproves_conjecture`
+`S1`, `S2`, `S3` (the sets $\{1,2,3\}$, $\{4,5,6\}$, $\{7,8,9\}$), the edge set
+`counterexample_edges` (the transversal triples and the extra edge
+$\{1,2,3\}$, `extra_edge`) and `has_subgraph E v e`, that some $v$-element
+subset of $\{1,\ldots,9\}$ (`V_set`) contains at least $e$ edges of `E`;
+proves `counterexample_disproves_conjecture`
 (every edge has three elements, at least $3^3+1$ edges, no `(4, 3)` and no
 `(5, 7)` subgraph) by `decide`; defines its own predicate `erdos_794` (for all
-`n`, every `V` with `V.card = 3 * n` and every 3-uniform `E` with
-`E.card ≥ n ^ 3 + 1` has a `(4, 3)` or `(5, 7)` subgraph) and proves
+$n$, every `V` with $|V|=3n$ and every 3-uniform `E` with $|E|\ge n^3+1$ has
+a `(4, 3)` or `(5, 7)` subgraph) and proves
 `not_erdos_794 : ¬ erdos_794` by instantiating `n = 3`; a closing comment
 records `#print axioms` as `propext`, `Classical.choice` and `Quot.sound`. The
 file contains no `sorry`, `axiom`, `native_decide` or `unsafe`. Two observations

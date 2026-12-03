@@ -7,7 +7,7 @@ desc: |
   list and ordinary, chromatic number O_r(Delta/log Delta). Claims checked
   only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-19T06:04:51Z
+updated: 2026-11-29T21:56:51Z
 ---
 
 ***
@@ -147,7 +147,8 @@ page, not stated in the manuscript and not verified here.
   At $r=4$ the theorem bears on the lower bound for $f(n)$ through the
   neighborhood argument written out on
   [[extremal_graph_theory/shearer_1995_independence_number_sparse_graphs/corollary_1|Shearer's Corollary 1 page]];
-  no claim page applies it to this problem. The page derives
-  $f(n)\ge c\sqrt{n\log n}$ from Corollary 2 of Joret, Micek, Reed and Smid,
-  subject to the gap claim recorded on Problem 610. Nothing here bears on the
-  open upper bound. Unverified.
+  no claim page applies it to this problem. The problem page records that
+  Corollary 2 of Joret, Micek, Reed and Smid would give
+  $f(n)\ge c\sqrt{n\log n}$, and that the published proof behind it has the
+  gap written out on Problem 610. Nothing here bears on the open upper bound.
+  Unverified.

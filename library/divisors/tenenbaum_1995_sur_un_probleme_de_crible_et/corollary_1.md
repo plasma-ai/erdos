@@ -6,7 +6,7 @@ desc: |
   {1,...,n} has between (n/log n)(log log n)^{-gamma}, for any fixed
   gamma > 5/3, and (n/log n)(log log n)^2 vertices, up to constants.
 created: 2026-10-08T18:17:13Z
-updated: 2026-10-08T18:17:13Z
+updated: 2026-11-25T07:03:43Z
 ---
 
 ***
@@ -30,7 +30,11 @@ estimate of Saias, obtained independently and by a different method, in which
 the power of $\log_2n$ is replaced by a factor of type
 $\exp\{-c\sqrt{\log_2n}\}$ with $c>0$; and that under the Riemann Hypothesis
 the exponent $\gamma$ can be replaced by $1+\varepsilon$, a conditional form
-for which no proof is printed here.
+for which no proof is printed here. The Riemann Hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann Hypothesis]]), so that form,
+$\frac n{\log n}(\log_2n)^{-1-\varepsilon}\ll f(n)$ for every
+$\varepsilon>0$, holds unconditionally as the author's assertion.
 
 ## Proof pointer
 

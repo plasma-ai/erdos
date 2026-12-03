@@ -24,7 +24,7 @@ links:
   kind: formalization
   date: 2026-10-06
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 ***
@@ -70,12 +70,15 @@ full claim. The manuscript is carded at
 `OAI.TotientAsymptotic.totient_asymptotic_formula` in
 `lean/OAI/NumberTheory/TotientAsymptotic/UnconditionalMain.lean` at the
 pinned revision proves, as its first three conjuncts, the uniform
-convergence of `AH H (fun _ => 1)` to `A (fun _ => 1)` on `Set.Ico 0 1`,
-positive lower and finite upper bounds for `A (fun _ => 1)` there, and
-`Tendsto (fun x => V x / mainTerm x) atTop (nhds 1)` with
-`mainTerm x = x / Real.log x * G x (m x) * A (fun _ => 1) (theta x)`; the
-comparator challenge `lean/ComparatorChallenges/TotientAsymptotic.lean`
-defines every constant above. The same declaration was built by this
+convergence of `AH H (fun _ => 1)` to `A (fun _ => 1)` on
+`Set.Ico (0 : ℝ) 1`, positive lower and finite upper bounds for
+`A (fun _ => 1)` there, and `Tendsto (fun x => V x/mainTerm x) atTop (nhds 1)`
+(lines 14--18) with
+`def mainTerm (x : ℝ) : ℝ := x / Real.log x * G x (m x) * A (fun _ => 1) (theta x)`
+(line 104 of the comparator challenge
+`lean/ComparatorChallenges/TotientAsymptotic.lean`, which defines every
+constant above; the release is under the Apache License 2.0). The same
+declaration was built by this
 corpus's verification with the axioms `propext`, `Classical.choice` and
 `Quot.sound` only, as the accepted partial page records. This corpus's
 verification found that the main term uses no junk value: an empty root set

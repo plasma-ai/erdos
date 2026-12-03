@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T19:09:42Z
 ---
 
 # Problem 852
@@ -96,7 +96,21 @@ $\pi(t)-\pi(t-t^{13/25})\gg t^{13/25}/\log t$ of Li (arXiv:2308.04458,
 Theorem 3) holds; the post says that Li's estimate is not an established
 result, that GPT-5.6 Sol found no major issue in Li's paper, and that the
 Baker-Harman-Pintz estimate gives $h(x)\ll x^{0.2625+o(1)}$ unconditionally.
-Neither sketch is reviewed.
+Neither sketch is reviewed. The note results/0852 of Manan Gupta's
+[[../library/number_theory/gupta_2026_erdos_problem_notes/_index|erdos-notes collection]],
+first public on 23 November 2026, states
+$h(x)\le4\sqrt2\,x^{1/4}(\log x)^{3/4}+12\log x+140$ for every $x\ge50$. It
+credits its template to the two posts above, the bound on the sum of the
+gaps to the post of 15 April 2026 and the packing of short intervals to the
+post of 4 August 2026. Its intervals have the form $(t-w,t+w)$ with $w$
+about $\frac32\sqrt t\log t$, and Theorem 1.1 of Dudek, Grenié and Molteni
+(arXiv:1503.05403v2), which they state under the Riemann hypothesis for
+$\zeta$, a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), puts at least $\sqrt t$ primes in
+each. The collection is AI-assisted and unrefereed, and the proof was not
+checked here. The bound answers neither particular question, so it has no
+claim page.
 
 **Heuristics.** Chojecki's post reports the guess $h(x)\sim1.32323\log x$,
 and Turturean's post derives the constant as the root $c_0$ of $I_0(c)=1$ in
@@ -123,6 +137,9 @@ The author-recorded [[research/covering_prime_interfaces/prime_gap_statistics|pr
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
 - [[../library/primes/erdos_1985_my_problems_number_theory_i_would/_index|erdos_1985_my_problems_number_theory_i_would]]
 - [[../library/primes/erdos_1985_my_problems_number_theory_i_would/question_p79_distinct_gaps|erdos_1985_my_problems_number_theory_i_would / question_p79_distinct_gaps]]
 - [[../library/primes/stadlmann_2022_mean_square_gap_between_primes/_index|stadlmann_2022_mean_square_gap_between_primes]]

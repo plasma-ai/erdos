@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-11-26T20:50:55Z
 ---
 
 # Problem 158
@@ -68,7 +68,8 @@ different hypotheses described under Known Results.
 no manuscript, theorem statement or venue, so its scope is unknown.
 
 L2 and L4 are author-recorded at tier 0, with no independent acceptance,
-formal-verification, novelty or record credit. Neither answers the
+formal-verification or record credit, and
+no claim of priority. Neither answers the
 square-root question, and no accepted project solution is recorded. The
 lemmas of the exponent-frontier notes are unproved and their calculations
 are unverified.
@@ -117,7 +118,8 @@ holds research on a balanced schedule for that loss term; it is not a claim
 and alters no L4 statement, status or tier.
 
 Since $3/7<\gamma<1/2$, neither result answers the square-root question
-above. Neither makes a novelty, optimality or current-record claim. Their
+above. Neither makes a claim of priority,
+of optimality or of a current record. Their
 shifted discrete-logarithm methods are related to
 [[../library/additive_bases/cilleruelo_2014_infinite_sidon_sequences/_index|Cilleruelo's construction]],
 while the capacity-two selection arguments are proved in the native claims.

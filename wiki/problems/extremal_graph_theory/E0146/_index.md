@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-27T00:30:32Z
 ---
 
 # Problem 146
@@ -158,20 +158,30 @@ under `category research solved` with proof `sorry`, and the variant
 also `research solved` and `sorry`, with a `formal_proof` attribute naming
 the file
 [`CompactnessAndDegeneracy.lean`](https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/CompactnessAndDegeneracy.lean)
-of `openai/ten-proofs` at the commit linked (file-level, no line anchor);
+of `openai/ten-proofs` (Apache License 2.0) at the commit linked (file-level,
+no line anchor);
 its docstring says "The answer is no" and credits [OpenAI26]. That external
 file at that commit (the repository's head on 2026-09-18, committed
 2 August 2026) has 18,588 lines, `import Mathlib` as its only import, and
 no occurrence of `sorry`, `axiom` or `native_decide`. Its namespace
-`TwoDegenerateGraphs` defines
-`IsDegenerate (r : ℕ) (G : SimpleGraph V) : Prop := ∀ s : Finset V, s.Nonempty → ∃ v ∈ s, (neighborsWithin G s v).card ≤ r`
-(line 11871) and
-`DegeneracyConjectureStatement : Prop := ∀ (r q : ℕ) (H : SimpleGraph (Fin q)), 0 < r → H.IsBipartite → IsDegenerate r H → Asymptotics.IsBigO Filter.atTop (fun n : ℕ => (SimpleGraph.extremalNumber n H : ℝ)) (fun n : ℕ => (n : ℝ) ^ (((2 : ℕ) : ℝ) - 1 / (r : ℝ)))`
-(line 11878); `theorem twoDegenerateExtremalCounterexample` (line 18441)
+`TwoDegenerateGraphs` defines, at lines 11871--11873 and 11878--11883,
+```lean
+def IsDegenerate {V : Type*} (r : ℕ) (G : SimpleGraph V) : Prop :=
+  ∀ s : Finset V, s.Nonempty →
+    ∃ v ∈ s, (neighborsWithin G s v).card ≤ r
+
+def DegeneracyConjectureStatement : Prop :=
+  ∀ (r q : ℕ) (H : SimpleGraph (Fin q)),
+    0 < r → H.IsBipartite → IsDegenerate r H →
+      Asymptotics.IsBigO Filter.atTop
+        (fun n : ℕ => (SimpleGraph.extremalNumber n H : ℝ))
+        (fun n : ℕ => (n : ℝ) ^ (((2 : ℕ) : ℝ) - 1 / (r : ℝ)))
+```
+Its `theorem twoDegenerateExtremalCounterexample` (line 18441)
 asserts a `q` and `H : SimpleGraph (Fin q)` with `H.Connected`,
 `H.IsBipartite`, `IsTwoDegenerate H`, every $2$-coloring having on each
 side a vertex of degree above $2$, and `c ε > 0` with
-`∀ᶠ n, c * n ^ (3/2 + ε) ≤ extremalNumber n H`; and
+$c\,n^{3/2+\varepsilon}\le$ `extremalNumber n H` for all large $n$; and
 `theorem not_erdos_146 : ¬ DegeneracyConjectureStatement` (lines 18543--18585)
 derives the negation by instantiating the statement at `r = 2` and comparing
 the two bounds. The file's `IsDegenerate` is its own definition, not the

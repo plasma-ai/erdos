@@ -1,0 +1,38 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: "LFunction_eq_zero_re: the Riemann hypothesis for every Dirichlet L-function"
+desc: |
+  For every modulus N >= 1 and every Dirichlet character chi mod N, primitive
+  or not, every zero of L(s, chi) with 0 < Re s < 1 has real part 1/2.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+[Extraction cut: the page's Source paragraph removed here; this review's subject keeps each page's title, description, quoted Lean and reading of the statement, and the assignment names the Lean files and commits.]
+
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+
+## Statement
+
+For every integer $N\ge1$, every Dirichlet character $\chi$ modulo $N$ with
+complex values and every complex $s$ with $0<\operatorname{Re}s<1$ and
+$L(s,\chi)=0$, $\operatorname{Re}s=1/2$. Here $L(s,\chi)$ is Mathlib's
+`DirichletCharacter.LFunction χ s`, the continuation of
+$\sum_{n\ge1}\chi(n)n^{-s}$ for $\chi$ itself, so the statement covers every
+character, primitive or not, and for $N=1$ the Riemann zeta function.
+
+The declaration, quoted from `src/Main.lean` without its proof, and the
+definition its type names, quoted from `src/Statements.lean`, read:
+
+```lean
+theorem LFunction_eq_zero_re : DirichletLZerosOnLine
+
+def DirichletLZerosOnLine : Prop :=
+```
+
+[`DirichletLZerosOnLine` is defined in `src/Statements.lean` of the development, at the pinned commit `fcb6eac7534875d32d68030967e2deae6d686151` as at the archive commit; its header line is quoted above, it says that for every N ≥ 1, every Dirichlet character χ modulo N with complex values and every complex s with 0 < Re s < 1 and L(s, χ) = 0 (L(s, χ) Mathlib's `DirichletCharacter.LFunction χ s`), Re s = 1/2, and its full text is to be read at the source.]
+
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+
+[Extraction cut: the "Bears on" section removed here; it concerns other pages of the corpus, not the statements under review.]

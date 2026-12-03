@@ -7,7 +7,7 @@ desc: |
   names no Erdős problem and deduces a polylogarithmic least-nonresidue bound.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-19T06:04:51Z
+updated: 2026-11-26T00:27:42Z
 ---
 
 # primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8
@@ -259,71 +259,154 @@ is no `verification/` folder.
 
 The manuscript names no Erdős problem. Every row below records an input or an
 obstruction removal inferred on this card; none is stated in the manuscript,
-none is verified here, and each page's status rests on its own acceptance
-evidence.
+and each page's status rests on its own acceptance evidence. Where a row says
+that an input or a bound holds or that a hypothesis is false, it does so
+through the Lean proof of the Riemann hypothesis and of the generalized
+Riemann hypothesis for Dirichlet $L$-functions
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]] and
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]),
+whose theorems contain the $\zeta$ and Dirichlet parts of Theorem 1.1, and not
+through the manuscript, whose own claims stay unverified here.
 
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: input to a claimed resolution. Plasma AI's 2026 preprint
+- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: input to an accepted resolution. Plasma AI's 2026 preprint
   ([[arithmetic_functions/plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|its card]]) uses the Dirichlet part of Theorem 1.1 as the
   analytic input to its quantitative rectangle estimate for the prime factors
   of $p-1$, which removes the Elliott--Halberstam-type hypothesis from the
   Erdős--Granville--Pomerance--Spiro normal order of the number of totient
-  iterations. The claim rests on Theorem 1.1, unverified here, and is
-  pending this corpus's review.
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: background
-  only: neither the manuscript nor the page records a deduction from Theorem
-  1.1 for this problem. The page's recorded results on the third question stop
-  at $\epsilon>1/2$ (Zeng's claim) and, by the notes of Korsky's 5 August
-  2026 proof-claim post on Problem 769, at $\epsilon>1/(4\sqrt e)$
-  unconditionally. Unverified.
+  iterations. That input, the half-plane $\operatorname{Re}s>7/8$ for every
+  Dirichlet $L$-function, is contained in
+  [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]. The problem page records the claim as accepted
+  on its Lean formalization, which this corpus rebuilt and replayed in the
+  kernel.
+- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: input.
+  The manuscript does not name the problem. The page records Plasma AI's
+  claim
+  ([[../wiki/problems/integer_sequences/E0770/claims/2026_10_12_plasma_ai|its claim page]]),
+  whose text of 12 October 2026 takes the Dirichlet part of Theorem 1.1 as a
+  hypothesis and states $h(n)\le\max\{P(n),\lceil C(\log n)^8\rceil\}$ for
+  some $C$ and all large $n$, and so the answer yes to the third question
+  for every fixed $\epsilon>0$, with a sketched argument; it is a pending
+  partial claim, not reviewed here. A note posted to Zenodo on 24 October
+  2026 under the name Dr Vengy
+  ([[../wiki/problems/integer_sequences/E0770/claims/2026_10_24_dr_vengy|its claim page]])
+  states the same bound with the half-plane as a hypothesis. The page's
+  other recorded results on the third question, none reviewed, cover
+  $\epsilon>1/2$ (Zeng's claim) and, by the notes of Korsky's 5 August 2026
+  proof-claim post on Problem 769, $\epsilon>1/(4\sqrt e)$ unconditionally
+  and every fixed $\epsilon>0$ under the generalized Riemann hypothesis for
+  Dirichlet $L$-functions. That hypothesis is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+  the notes claim, on the unrefereed argument of Korsky's manuscript as they
+  apply it, that $P(n)>n^\epsilon$ implies $h(n)=P(n)$ for all large $n$ and
+  every fixed $\epsilon>0$; that argument was not checked here, and the page
+  records the claim as a pending partial claim.
 - [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: background only:
   a uniform Dirichlet zero-free half-plane (the Dirichlet part of Theorem
   1.1) is the kind of hypothesis under which small prime primitive roots are
   usually studied; neither the manuscript nor the page records any
   deduction, and the page is uncompiled. Unverified.
 - [[../wiki/problems/diophantine_problems/E0969/_index|Problem 969]]: the $\zeta$ case
-  of Theorem 1.1 would make $1/\zeta(2s)$ holomorphic in
+  of Theorem 1.1, which holds since the Riemann hypothesis is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+  Lean proof of the Riemann hypothesis]]), makes $1/\zeta(2s)$ holomorphic in
   $\operatorname{Re}s>7/16$, the standard route from the series
   $\zeta(s)/\zeta(2s)$ to a power saving below the classical $x^{1/2}$ in the
-  error term $E(x)$; this would be a partial improvement, not the order of
-  magnitude the page asks for, and the manuscript does not state it.
-  Unverified here.
-- [[../wiki/problems/discrete_geometry/E0769/_index|Problem 769]]: Corollary 1.2 is a
-  claimed unconditional polylogarithmic least-nonresidue bound; the second
-  unaccepted partial claim the page records (Korsky's, submitted 2026-08-05)
-  has the Burgess exponent $1/(4\sqrt e)$ in its unconditional form and a
-  polylogarithmic factor under GRH, which suggests the least nonresidue as its input, but that write-up is
-  not held and its dependence was not checked. A possible input to an
-  unaccepted claim; unverified.
+  error term $E(x)$, which the manuscript does not state. It improves
+  nothing: Liu's $E(x)\ll x^{11/35+\varepsilon}$, stated under the Riemann
+  hypothesis, holds unconditionally for the same reason, and the page records
+  that a half-plane at $7/8$ gives a weaker power saving than Liu's. Neither
+  reaches the order of magnitude the page asks for.
+- [[../wiki/problems/discrete_geometry/E0769/_index|Problem 769]]: Korsky's
+  unaccepted partial claim on the page (submitted 2026-08-05) has the
+  Burgess exponent $1/(4\sqrt e)$ in its unconditional form and a
+  polylogarithmic factor under the generalized Riemann hypothesis for
+  Dirichlet $L$-functions, which suggests the least nonresidue as its input,
+  but that write-up is not held and its dependence was not checked. That
+  hypothesis is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+  Korsky's manuscript claims the polylogarithmic factor without hypothesis;
+  its argument was not checked here. Corollary 1.2, a polylogarithmic
+  least-nonresidue bound of the kind that factor suggests as input, holds
+  independently of the manuscript: Lamzouri, Li and Soundararajan prove
+  $n(p)<(\log p)^2$ for every prime $p\ge5$ under that hypothesis (Math.
+  Comp. 84 (2015), 2391--2412, Corollary 1.1), as
+  [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/corollary_1_2|the corollary's page]]
+  records.
 - [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: Theorem 1.1 says
-  nothing about $A(k)$ or $B(k)$; if correct it would falsify the hypothesis
-  "infinitely many Siegel zeros" of the conditional route, recorded on the
-  Granville card linked from the page, to $A(k_j)/(k_j\log k_j)\to1/2$ along
-  a sequence. Obstruction removal only; unverified.
-- [[../wiki/problems/primes/E0855/_index|Problem 855]]: likewise Theorem 1.1 would
-  remove the Siegel-zero hypothesis behind the conditional interval
-  constructions the Granville card records for this page; it says nothing
-  about $\pi(x+y)\le\pi(x)+\pi(y)$ itself. Unverified.
+  nothing about $A(k)$ or $B(k)$. The conditional route to
+  $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, recorded on the Granville
+  card linked from the page, assumes infinitely many Siegel zeros. That
+  hypothesis is false outright: Siegel zeros lie above $1/2$ once the
+  conductor is large, and no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]). The route therefore proves nothing. Theorem
+  1.1, unverified here, would also exclude those zeros if correct.
+  Obstruction removal only.
+- [[../wiki/problems/primes/E0855/_index|Problem 855]]: the Siegel-zero
+  hypothesis behind the conditional interval constructions the Granville card
+  records for this page is false outright, by the same Lean proof, so those
+  constructions are vacuous. Theorem 1.1, unverified here, would also remove
+  that hypothesis if correct, and says nothing about
+  $\pi(x+y)\le\pi(x)+\pi(y)$ itself.
 - [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Granville, Sieving intervals and Siegel zeros]]:
   the card's Corollaries 1--3 and Proposition 2 assume infinitely many Siegel
   zeros, real zeros $\beta_q$ of primitive real characters with
-  $1-\beta_q\to0$ along the sequence; Theorem 1.1 forbids every real zero in
-  $(7/8,1)$, so it would contradict that hypothesis and leave those results
-  vacuous. Unverified.
+  $1-\beta_q\to0$ along the sequence. That hypothesis is false outright: such
+  zeros lie above $1/2$ once $q$ is large, and no Dirichlet $L$-function
+  vanishes in $\operatorname{Re}s>1/2$
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]). Those results are vacuous. Theorem 1.1, which
+  forbids every real zero in $(7/8,1)$, would also contradict the hypothesis
+  if correct; it is unverified here.
 - [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Blomer and Granville, representation numbers of quadratic forms]]:
   the card records Theorem 5's sharper form "when there are no Siegel
-  zeros"; Theorem 1.1 would supply that hypothesis. The exact form of the
-  hypothesis in that source was not read here. Unverified.
+  zeros" (its (1.15), on real primitive characters); that hypothesis holds
+  for any $c_0<(\log3)/2$, since no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]), so that form is unconditional without the
+  manuscript. The problem that card bears on is already disproved, so no
+  status is affected.
 - [[integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/unconditional_good_moduli|Fan and Pollack, unconditional good moduli]]:
   that page's construction deletes a possible exceptional conductor with a
   zero in $\operatorname{Re}s>1-1/W$, $W\to\infty$; once $W>8$ that region
-  lies inside the half-plane Theorem 1.1 claims, so the deletion would become
-  unnecessary, while the source's GRH-conditional bound (which needs the
-  full Riemann hypothesis for the characters involved, all zeros on
-  $\operatorname{Re}s=1/2$, which a half-plane does not give) is not reached
-  and its unconditional constant $0.6736\log 2$ is unchanged. Unverified.
+  lies inside the half-plane Theorem 1.1 claims, which is unverified here;
+  the deletion is unnecessary already for large $x$, since the region lies in
+  $\operatorname{Re}s>1/2$ once $W>2$, where no Dirichlet $L$-function
+  vanishes
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]). The source's GRH-conditional bound needs the full
+  Riemann hypothesis for the characters involved, all zeros on
+  $\operatorname{Re}s=1/2$, which a half-plane does not give. That
+  hypothesis, the generalized Riemann hypothesis for Dirichlet $L$-functions,
+  is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+  the bound holds; the unconditional constant $0.6736\log 2$ is the paper's
+  other bound.
 - [[integer_sequences/zeng_2026_collective_coprimality_threshold/least_quadratic_nonresidue|Zeng, least quadratic nonresidue lemma]]:
-  Corollary 1.2 is a claimed asymptotically stronger bound (for all
-  sufficiently large $p$; the constant $C$ is not made explicit) on the
-  quantity this elementary lemma bounds; the lemma is used only in the
-  threshold theorem's odd-$n$ case, where $P(n)=2$, so the stronger bound
-  changes none of that theorem's conclusions. Unverified.
+  Corollary 1.2 is an asymptotically stronger bound (for all sufficiently
+  large $p$) on the quantity this elementary lemma bounds, and it holds
+  independently of the manuscript: Lamzouri, Li and Soundararajan's
+  $n(p)<(\log p)^2$ for every prime $p\ge5$ (Math. Comp. 84 (2015),
+  2391--2412, Corollary 1.1), proved under the generalized Riemann hypothesis
+  for Dirichlet $L$-functions, holds unconditionally, since that hypothesis is
+  a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]];
+  [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/corollary_1_2|the corollary's page]]).
+  The lemma is used only in the threshold theorem's odd-$n$ case, where
+  $P(n)=2$, so the stronger bound changes none of that theorem's
+  conclusions.

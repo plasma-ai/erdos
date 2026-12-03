@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-29T07:05:34Z
 ---
 
 # Problem 653
@@ -36,8 +36,9 @@ true that $g(n) \geq (1-o(1))n$?
 rests on a Lean proof certified by the bounty site Conjectures.io after its
 kernel check and review; that certification is reported, not counted. Acceptance
 rests on this corpus's rebuild of the proof on the repository's pinned toolchain
-(Lean v4.34.1), its kernel replay of everything the target depends on, and its
-check of the target against the Statement. That proof is the accepted claim on
+(Lean v4.34.1), its kernel replay of everything the target depends on, and a
+graded fresh-context review of 2026-11-29 that found the target to be the answer
+yes to the Statement. That proof is the accepted claim on
 [[problems/distance_problems/E0653/claims/2026_09_15_gus|gus's claim page]].
 erdosproblems.com has not credited it. The erdosproblems.com page labeled the
 problem open. It records the literature bounds $g(n)>\tfrac{7}{10}n$ and
@@ -50,11 +51,14 @@ through a Zenodo preprint.
 https://www.erdosproblems.com/653.
 
 **Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/653.lean),
-marked research open at the formal-conjectures commit of 2026-09-18. The
-Lean proof certified by Conjectures.io targets that statement with its answer
-fixed to true; what the formal statement says, how it matches the question,
-and what the corpus did and did not check are recorded on
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/7d1a8c9912747679d0093f6d1216420c33ee5ffa/FormalConjectures/ErdosProblems/653.lean),
+marked research open at the formal-conjectures commit of 2026-09-01, from which
+Conjectures.io builds the commit its task pins. The Lean proof certified by
+Conjectures.io targets that statement with its answer fixed to true. Its
+per-point count includes the zero self-distance; a formal-conjectures commit of
+2 September 2026 changed the count to leave it out, which gives the same number
+of distinct values. What the formal statement says, how it matches the
+question, and what the corpus did and did not check are recorded on
 [[problems/distance_problems/E0653/claims/2026_09_15_gus|gus's claim page]].
 
 ## Current assessment
@@ -66,8 +70,9 @@ and what the corpus did and did not check are recorded on
   which gives, for every $\delta>0$ and every large $n$, a set whose counts
   take at least $(1-\delta)n$ values; with $g(n)\le n$ this is
   $g(n)=(1-o(1))n$. The acceptance evidence is the corpus's kernel replay of
-  the proof file on the pinned toolchain and its check of the target against
-  the Statement, listed as `formalized`; the bounty site's certification of
+  the proof file on the pinned toolchain and a graded review that found the
+  target to be the Statement's question answered yes, listed as `formalized`;
+  the bounty site's certification of
   September 2026 is reported, not counted. No refereed publication, no
   erdosproblems.com acceptance and no formal-conjectures agreement exist. A
   reported fidelity defect or a kernel rejection on replay would return the

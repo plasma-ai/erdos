@@ -13,7 +13,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-29T07:05:34Z
 ---
 
 # Problem 96
@@ -37,9 +37,10 @@ on 10 September 2026 and certified on 14 September 2026; that certification is
 reported, not counted. The proof is accepted on
 [[problems/distance_problems/E0096/claims/2026_09_10_kruer_kohlmeyer|its claim page]]
 on this corpus's rebuild and kernel replay of the file on the repository's
-pinned toolchain (Lean v4.34.1) and a check of its target against the Statement.
-There is no refereed publication and no acceptance by erdosproblems.com. A
-stronger disproof by Kruer, Kohlmeyer and Price is pending on
+pinned toolchain (Lean v4.34.1) and a graded fresh-context review of 2026-11-29
+that found its target to be the answer no to the Statement. There is no refereed
+publication and no acceptance by erdosproblems.com. A stronger disproof by
+Kruer, Kohlmeyer and Price is pending on
 [[problems/distance_problems/E0096/claims/2026_09_13_kruer_kohlmeyer_price|its claim page]].
 It is a manuscript with a Lean file of 13 September 2026 that gives
 $\Omega(n\log\log n)$ unit distances, and it was posted as a proof claim under

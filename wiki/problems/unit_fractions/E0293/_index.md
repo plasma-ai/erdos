@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-13T12:25:21Z
+updated: 2026-11-26T22:33:12Z
 ---
 
 # Problem 293
@@ -80,7 +80,13 @@ curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the release's claims on this problem and on Problems 148
 and 304, as claims and not an endorsement, and says that their proofs have been
-formalized. The best upper bound remains $v(k)\le c_0^{(2/5+o(1))2^k}$, where
+formalized. Thomas Bloom and Wouter van Doorn's expository note of 14 October
+2026 presents a shorter human-written proof of the lower bound, its Theorem 3,
+$\log\log v(k)\gg k$, as an exposition and simplification of the release's
+proofs (see Connection to Problem 304 below). The erdosproblems.com page, read
+on 2026-11-25 (last edited 16 October 2026), lists the note as the problem's
+proof exposition and says that $v(k)$ "grows doubly exponentially with $k$".
+The best upper bound remains $v(k)\le c_0^{(2/5+o(1))2^k}$, where
 $c_0=1.26408\ldots$ is the Vardi constant. It comes from van Doorn and Tang's
 inequality (1.2) and the Elsholtz–Planitzer count. The paper prints
 $(1/5+o(1))2^k$ (see the Upper bound below). Whether the slope tends to $\log2$,
@@ -172,9 +178,10 @@ $\exp(k^A)$ deduction below, and rules out the monograph's $2^{2^{\sqrt n}}$
 guess; its upper bound is weaker than the recorded one. The fourth,
 [[problems/unit_fractions/E0293/claims/2026_10_10_van_doorn|van Doorn's forum claim of 10 October 2026]],
 status rejected, claim proved: $v(k)>e^{e^{ck}}$ for some $c>0$, stated as a
-consequence of his write-up on Problem 304 and a sketch (see Connection to
-Problem 304 below); with no value of $c$ it does not improve the best known
-bound, Corollary 1.3's $e^{e^{k/600}}$.
+consequence of his write-up on Problem 304, which does not carry out the step
+that Bloom and van Doorn's expository note of 14 October 2026 carries out (see
+Connection to Problem 304 below); with no value of $c$ it does not improve the
+best known bound, Corollary 1.3's $e^{e^{k/600}}$.
 
 **Bounds.** The known bounds are two-sided: $e^{e^{k/600}}\le v(k)\le
 c_0^{(2/5+o(1))2^k}$ for all large $k$, with $c_0=1.26408\ldots$ the Vardi
@@ -259,22 +266,34 @@ does not bear on the growth question.
 
 **Connection to Problem 304.**
 [[../library/unit_fractions/doorn_2025_smallest_denominator_not_contained_unit_fraction/section_3|Section 3 of the paper]]:
-if $b<v(k)$ then $b\in D_k$, and removing $1/b$ from a $k$-term
-representation of $1$ gives $N(b-1,b)\le k-1$, so lower bounds for $v$ give
-upper bounds for $N(b-1,b)$; conversely the authors write that if the
-conjecture $N(b)\ll\log\log b$ of Problem 304 holds, "it seems likely" that
-their method gives $v(k)\ge e^{e^{ck}}$. The first direction is a two-line
-argument; the second is a stated expectation that the release's Corollary 1.3
-realizes by its own route (the claim page above). Neither changes the status.
-Erdős's own proof of the lower bound $N(b-1,b)>\log\log b-1$
+if $b<v(k)$ then $b\in D_k$, and removing $1/b$ from a $k$-term representation
+of $1$ gives $N(b-1,b)\le k-1$, so lower bounds for $v$ give upper bounds for
+$N(b-1,b)$; conversely the authors write that if the conjecture
+$N(b)\ll\log\log b$ of Problem 304 holds, "it seems likely" that their method
+gives $v(k)\ge e^{e^{ck}}$. The first direction is a two-line argument; the
+second is a stated expectation that the release's Corollary 1.3 realizes by its
+own route (the claim page above). Neither changes the status. Erdős's own proof
+of the lower bound $N(b-1,b)>\log\log b-1$
 ([[../library/unit_fractions/erdos_1950_az_egyenlet_egesz_szamu_megoldasairol_diophantine/theorem_2|Theorem 2 of 1950]])
 already runs through the same link. Van Doorn's forum post of 10 October 2026
 announcing the write-up recorded on
 [[problems/unit_fractions/E0304/claims/2026_10_09_van_doorn|Problem 304's claim page]]
 states $v(k)>e^{e^{ck}}$ as a consequence of running its greedy start on
-$(b-1)/b$ without ever taking $1/b$, but the write-up itself proves only the
-bound for $N(b)$ and does not carry out this step; with no value of $c$ the
-post's claim does not improve Corollary 1.3, and it is recorded as rejected on
+$(b-1)/b$ without ever taking $1/b$, but the write-up itself gives a proof only
+of the bound for $N(b)$ and does not carry out this step. Thomas Bloom and
+Wouter van Doorn's expository note *Optimal bounds for the length and number of
+unit fraction representations* (14 October 2026,
+[PDF](https://www.erdosproblems.com/static/UnitFractions.pdf), retrieved
+2026-11-25) carries it out: its Theorem 3, $\log\log v(k)\gg k$, takes van Doorn
+and Tang's Lemma 2.1 to reduce to writing $(b-1)/b$ as $O(\log\log b)$ distinct
+unit fractions none of which is $1/b$, and obtains these by greedy steps that
+skip the denominator $b$, stopped once the remainder is below $1/b$, followed by
+its Theorem 1 on the remainder, whose unit fractions are then all below $1/b$
+(Section 4). The note calls itself an exposition and simplification of the
+release's proofs and gives no explicit constant for this bound; its Section 5
+only remarks, without proof, that a constant $c$ in its Theorem 1 would give
+$1/c$ in Theorems 2 and 3. With no value of $c$ the post's claim does not
+improve Corollary 1.3, and it is recorded as rejected on
 [[problems/unit_fractions/E0293/claims/2026_10_10_van_doorn|its claim page]].
 
 **Finite values (unreviewed leads).** No refereed source tabulates $v(k)$.

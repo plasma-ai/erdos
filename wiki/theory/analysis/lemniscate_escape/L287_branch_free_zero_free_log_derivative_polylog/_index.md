@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Polylogarithmic logarithmic-derivative integrals for zero-free polynomials
@@ -169,7 +169,7 @@ one variable). The proof cites a textbook source for the Cauchy–Crofton
 formula, which it uses quantitatively to bound the lengths of arcs of
 real algebraic curves. It uses the semialgebraic facts only qualitatively,
 as classical facts, and proves every count it needs directly. The constant
-$21000$ is not optimized. No novelty is claimed. The claim
+$21000$ is not optimized. This page makes no claim of priority. The claim
 does not bound the early half of the fan, and Problem 1120 remains open.
 There is no remaining obligation inside the stated scope.
 

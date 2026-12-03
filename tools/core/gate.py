@@ -6,8 +6,10 @@ Mathematical evidence is never discovered or executed. Native Lean validation is
 expensive and therefore opt-in, with an explicit visible skip otherwise:
 ``--lean`` runs it, ``--lean-if-changed`` runs it unless the validated-tree
 receipt (``lean/.lake/validated.json``) already names the prospective ``lean/``
-tree, ``--intake`` skips the repository tests for a merge whose later full
-battery runs them, and ``--strict`` fails a leg whose required tool is
+tree and no file under ``lean/`` outside the build folder is one Git does not
+track, ``--lean-wrapper`` runs its launcher through a caller's command such as a
+lock wrapper, ``--intake`` skips the repository tests for a merge whose later
+full battery runs them, and ``--strict`` fails a leg whose required tool is
 unavailable instead of skipping it.
 """
 
@@ -78,6 +80,33 @@ _LEAN_RECEIPT = 'lean/.lake/validated.json'
 _LEAN_RECEIPT_VERSION = 2
 # runtime content kept out of the lean/ fingerprint
 _LEAN_RUNTIME = ('lean/.lake',)
+# the names lean/scripts/gate.sh admits at the top of lean/, compared byte for
+# byte; the launcher carries the same list
+_LEAN_TOP_NAMES = frozenset(
+    name.encode()
+    for name in (
+        '.gitignore',
+        'Audit',
+        'Erdos',
+        'Manifest.json',
+        'README.md',
+        'lake-manifest.json',
+        'lakefile.toml',
+        'lean-toolchain',
+        'scripts',
+    )
+)
+# a byte outside those a tracked lean/ path may hold, as the launcher judges it
+_UNSAFE_LEAN_BYTE = re.compile(rb'[^A-Za-z0-9._/-]')
+# the launcher's verdict on the tracked text, naming the lean/ tree it judged
+_ON_TREE = re.compile(r'Lean gate passed on tree ([0-9a-f]+)\.')
+# the launcher's verdict on a tree with unstaged edits or untracked files
+_NOT_TRACKED = re.compile(
+    r'Lean gate passed, (not on the tracked text:'
+    r' \d+ tracked files edited, \d+ untracked)\.'
+)
+# the launcher's verdict outside a checkout, where it has no tree to name
+_NO_TREE = 'Lean gate passed.'
 
 
 @dataclasses.dataclass(frozen=True)
@@ -103,6 +132,7 @@ def run_gate(
     problems: tuple[str, ...] = (),
     lean: bool = False,
     lean_if_changed: bool = False,
+    lean_wrapper: tuple[str, ...] = (),
     precommit: bool = True,
     intake: bool = False,
     strict: bool = False,
@@ -112,7 +142,10 @@ def run_gate(
 
     ``lean`` runs the Lean leg unconditionally and refreshes its validated-tree
     receipt; ``lean_if_changed`` runs it only when the prospective ``lean/``
-    tree differs from the receipt's; ``intake`` skips the repository tests, a
+    tree differs from the receipt's or a file under ``lean/`` outside the build
+    folder is one Git does not track; ``lean_wrapper``, the words of a command
+    such as a lock wrapper, runs the Lean launcher through that command, only
+    when the leg runs it; ``intake`` skips the repository tests, a
     deliberate skip, for a merge whose later full battery runs them; ``strict``
     fails a leg whose required tool is unavailable instead of skipping it;
     ``settled`` makes a problem whose provisional standing rests on no claim
@@ -172,7 +205,11 @@ def run_gate(
         )
         legs.append(_command_leg('pytest', pytest))
     legs.append(_precommit_leg(root, enabled=precommit))
-    legs.append(_lean_leg(root, lean=lean, lean_if_changed=lean_if_changed))
+    legs.append(
+        _lean_leg(
+            root, lean=lean, lean_if_changed=lean_if_changed, wrapper=lean_wrapper
+        )
+    )
     # fail, instead of skipping, any leg whose required tool was missing
     if strict:
         legs = [_strict(leg) for leg in legs]
@@ -599,17 +636,34 @@ def _lean_leg(
     *,
     lean: bool,
     lean_if_changed: bool,
+    wrapper: tuple[str, ...],
 ) -> LegResult:
     """Run the opt-in Lean launcher, keeping the validated-tree receipt.
 
-    The launcher owns the build, audit, and stamp checks. The prospective
+    The launcher owns the build, audit, stamp, and replay checks. The prospective
     ``lean/`` tree is fingerprinted first; when there is none (no Git checkout,
     or Git cannot produce the tree) the launcher simply runs and the detail says
     why. When only ``lean_if_changed`` is requested and the receipt already
-    names that tree, the leg skips. After the launcher passes, the receipt is
-    written only when the fingerprint recomputed afterwards still matches:
-    inputs that changed during validation fail the leg, since the validated
-    bytes are not the bytes a commit would record, and leave no receipt behind.
+    names that tree, the leg skips, unless ``lean/`` tracks a path the launcher
+    refuses by its name: a receipt committed under ``lean/.lake`` is one, and
+    the leg then fails with the launcher's message, trusting no receipt.
+    Otherwise the launcher runs from ``root``, through ``wrapper`` when one is
+    given: the wrapper, a lock wrapper say, runs exactly when the launcher
+    does, and one that ends without running it fails the leg. The
+    launcher's last line says what it judged: the ``lean/`` tree of the index
+    when nothing under ``lean/`` is edited or untracked, two counts when
+    something is, and neither outside a checkout; the detail repeats it, and a
+    launcher that passes without one of the three fails the leg, as does the
+    bare line where the leg took a fingerprint, since in a checkout it judged
+    no tracked file. The receipt is written only when the line names a tree and
+    that tree is the fingerprint taken before the launcher ran. Inputs that
+    changed during validation, a wait in the wrapper included, fail the leg,
+    since the validated bytes are not the bytes a commit would record, and
+    leave no receipt behind.
+
+    No conditional leg skips on the receipt beside a file under ``lean/``
+    outside the build folder that Git does not track, ignored ones included:
+    the launcher would count it, so the launcher runs.
     """
     # disclose the opt-in boundary
     name = 'lean build+audit+stamp'
@@ -624,20 +678,37 @@ def _lean_leg(
         )
     # fingerprint the prospective lean/ tree, runtime content excluded
     before, reason = _fingerprint(root)
-    # honor a receipt naming exactly this tree
+    # trust no receipt while a path the launcher refuses by its name is tracked
     conditional = lean_if_changed and not lean
-    if conditional and before is not None and before == _read_receipt(root):
+    if conditional:
+        refused = _refused_lean_path(root)
+        if refused is not None:
+            return LegResult(name=name, state='FAIL', detail=refused)
+    # skip on no receipt beside a file the launcher would count: one that Git
+    # does not track under lean/, ignored or not, is compiled by Lake and is in
+    # no fingerprint when Git ignores it
+    untracked = conditional and bool(
+        tools.core.files.untracked_paths(root, 'lean', exclude=_LEAN_RUNTIME)
+    )
+    # honor a receipt naming exactly this tree
+    if (
+        conditional
+        and before is not None
+        and before == _read_receipt(root)
+        and not untracked
+    ):
         return LegResult(
             name=name,
             state='SKIPPED',
             detail=f'unchanged inputs previously validated (receipt {_LEAN_RECEIPT})',
         )
 
-    # run the authoritative Lean launcher
+    # run the authoritative Lean launcher, through the caller's wrapper if any,
+    # from the root, where a wrapper named by a relative path is found
     launcher = root / 'lean' / 'scripts' / 'gate.sh'
     if not launcher.is_file():
         return LegResult(name, 'FAIL', 'missing lean/scripts/gate.sh')
-    result = _run_binary('bash', 'scripts/gate.sh', cwd=root / 'lean')
+    result = _run_binary(*wrapper, 'bash', 'lean/scripts/gate.sh', cwd=root)
     if result.returncode:
         return LegResult(
             name=name,
@@ -645,7 +716,19 @@ def _lean_leg(
             detail=_tail(result),
             unavailable=result.returncode == 127,
         )
-    checked = 'build, audit, and self-test stamp checked'
+    checked = 'build, audit, self-test stamp, and kernel replay checked'
+
+    # read from the launcher's last line what it judged
+    lines = result.stdout.splitlines()
+    verdict = lines[-1] if lines else ''
+    on_tree = _ON_TREE.fullmatch(verdict)
+    not_tracked = _NOT_TRACKED.fullmatch(verdict)
+    if on_tree is not None:
+        checked = f'{checked} on tree {on_tree[1]}'
+    elif not_tracked is not None:
+        checked = f'{checked}, {not_tracked[1]}'
+    elif verdict != _NO_TREE:
+        return LegResult(name, 'FAIL', 'the launcher ended without its verdict line')
 
     # record the validated tree only when there is one and the inputs held still
     if before is None:
@@ -658,6 +741,27 @@ def _lean_leg(
             detail=(
                 'inputs under lean/ changed during validation; rerun the gate'
                 ' (no receipt written)'
+            ),
+        )
+    # the receipt names the tree the launcher said it judged, and no other
+    if not_tracked is not None:
+        return LegResult(name, 'PASS', f'{checked}; no receipt written')
+    if on_tree is None:
+        return LegResult(
+            name=name,
+            state='FAIL',
+            detail=(
+                'the launcher named no tree and gave no counts in a checkout:'
+                ' it judged no tracked file'
+            ),
+        )
+    if on_tree[1] != before:
+        return LegResult(
+            name=name,
+            state='PASS',
+            detail=(
+                f'{checked}; a commit made now would record tree {before};'
+                ' no receipt written'
             ),
         )
     _write_receipt(root, before)
@@ -681,6 +785,51 @@ def _fingerprint(root: pathlib.Path) -> tuple[Optional[str], str]:
     if tree is None:
         return None, 'not a git checkout'
     return tree, ''
+
+
+def _refused_lean_path(root: pathlib.Path) -> Optional[str]:
+    """Return the launcher's message for a tracked ``lean/`` path it refuses.
+
+    Every path ``git ls-files`` lists under ``lean/`` is judged as
+    ``lean/scripts/gate.sh`` judges it in a checkout, byte for byte: its first
+    component must be one of the admitted names (D2), it must be made only of
+    the bytes ``A-Z a-z 0-9 . _ / -``, and no two may be equal ignoring ASCII
+    case (T1). ``None`` when none is refused; outside a Git checkout nothing is
+    tracked, and ``None`` is returned.
+    """
+    listing = subprocess.run(
+        ['git', 'ls-files', '-z', '--', 'lean/'],
+        cwd=root,
+        capture_output=True,
+    )
+    if listing.returncode != 0:
+        return None
+    paths = [
+        path.removeprefix(b'lean/') for path in listing.stdout.split(b'\0') if path
+    ]
+    for path in paths:
+        top = path.split(b'/', 1)[0]
+        if top not in _LEAN_TOP_NAMES:
+            return (
+                f'Error: lean/{os.fsdecode(top)} is not one of the names the gate'
+                ' admits at the top of lean/.'
+            )
+    for path in paths:
+        if _UNSAFE_LEAN_BYTE.search(path):
+            return (
+                f'Error: lean/{os.fsdecode(path)} has a byte outside'
+                ' A-Z a-z 0-9 . _ / - in its name.'
+            )
+    seen: dict[bytes, bytes] = {}
+    # a path listed once for each stage of an unmerged entry is one path
+    for path in sorted(set(paths)):
+        other = seen.setdefault(path.lower(), path)
+        if other != path:
+            return (
+                f'Error: lean/{os.fsdecode(other)} and lean/{os.fsdecode(path)}'
+                ' differ only in case.'
+            )
+    return None
 
 
 def _read_receipt(root: pathlib.Path) -> Optional[str]:

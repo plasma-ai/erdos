@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-15T20:31:18Z
-updated: 2026-10-15T20:31:18Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Sparse small changes of the totient give the binary series any value
@@ -83,8 +83,8 @@ series.
 
 ## Current standing and verification
 
-The complete proof is author-recorded at tier 0, with no independent
-acceptance, formal verification, or novelty claim. No native L-claim is
+The complete proof is author-recorded at tier 0, with no independent acceptance
+or formal verification, and no claim of priority. No native L-claim is
 consumed. The proof uses only $0<\varphi(n)\le n$, rounding to the nearest
 integer, and absolute convergence. Check 6 of the
 [research evidence](../../../research/totient_binary_new_attack/evidence/main.py)

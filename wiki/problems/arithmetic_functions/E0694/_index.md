@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-11-26T23:08:58Z
 ---
 
 # Problem 694
@@ -119,9 +119,19 @@ docstring credits GPT-5.5 Pro and names Price as the prompter.
 is an erdosproblems.com label. The collection's statement is a `sorry` body. Two
 external developments exist, and a third repository carries versions of them;
 this corpus has built, kernel-checked or audited none of them, so they give no
-formalized evidence.
+formalized evidence. The axiom `linnik_dvd` of the `Shashi456` file and of the
+`Jayyhk` revision of 2026-06-04 follows in one step, at statement level, from
+Linnik's theorem as an inner statement of Alpöge's Lean development states it,
+a conditional premise, not accepted for use
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/linnik|its page writes out the step]]);
+the two have not been joined in one build, their toolchains differ (Lean
+`v4.27.0` and `v4.28.0` at the revisions the claim page links, `v4.37.0-rc1`
+at the commit of that development where the statement was read), and the
+problem's standing, which rests on the note and its use of Linnik's published
+theorem, does not change.
 
-- `Shashi456/erdos-formalizations`, `Erdos/P694/Proof.lean` (143,271
+- `Shashi456/erdos-formalizations` (Apache License 2.0),
+  `Erdos/P694/Proof.lean` (143,271
   bytes, 2,817 lines; the repository's revision of 2026-05-14, linked on the
   claim page): header
   "STANDALONE VERSION ... Trust boundary: Mathlib core (propext,
@@ -129,9 +139,16 @@ formalized evidence.
   declared with `axiom` (lines 417 and 430: Mertens' product asymptotic in
   `Tendsto` form, and Linnik's theorem as
   `∃ C : ℝ, ∃ L : ℕ, 1 ≤ C ∧ 1 ≤ L ∧ ∀ M : ℕ, 1 ≤ M → ∃ ℓ : ℕ, Nat.Prime ℓ ∧ M ∣ ℓ - 1 ∧ (ℓ : ℝ) ≤ C * (M : ℝ) ^ L`);
-  defines `R (x : ℕ) : ℝ` as the supremum over totient values
-  `n ∈ Set.Icc 1 x` of `sSup {m | Nat.totient m = n} / sInf {m | Nat.totient m = n}`
-  (line 1116); proves
+  defines, at lines 1116--1120,
+  ```lean
+  noncomputable def R (x : ℕ) : ℝ :=
+    ⨆ n ∈ {n | n ∈ Set.Icc 1 x ∧ ∃ m, Nat.totient m = n},
+      let mmax := sSup {m | Nat.totient m = n}
+      let mmin := sInf {m | Nat.totient m = n}
+      (mmax : ℝ) / mmin
+  ```
+  the supremum, over the totient values $n\le x$, of the ratio of the largest
+  to the smallest preimage of $n$; proves
   `theorem totient_fibre_extremes : Tendsto (fun x : ℕ => R x / (Real.exp Real.eulerMascheroniConstant * Real.log (Real.log x))) atTop (𝓝 1)`
   (line 2648), `permanence_step`, `infinitely_many_collisions` and the
   alias `erdos_694_asymptotic`; ends with eleven `#print axioms` lines whose
@@ -237,5 +254,7 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/arithmetic_functions/gpt_5_5_pro_2026_totient_fibre_extremes/_index|gpt_5_5_pro_2026_totient_fibre_extremes]]
 - [[../library/arithmetic_functions/gpt_5_5_pro_2026_totient_fibre_extremes/theorem_2_1|gpt_5_5_pro_2026_totient_fibre_extremes / theorem_2_1]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/linnik|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / linnik]]
 
 <!-- END problem library links -->

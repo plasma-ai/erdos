@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:08:58Z
 ---
 
 # Problem 1080
@@ -139,11 +139,12 @@ accessed 2026-09-18.
 **Formalization.** The suffix (LEAN) of the erdosproblems.com label was an
 erdosproblems.com label. The file
 [`ErdosProblems/1080.lean`](https://github.com/google-deepmind/formal-conjectures/blob/f5f23b44304be14f7caf502e4fecb7beecdcfa73/FormalConjectures/ErdosProblems/1080.lean)
-of formal-conjectures, at the commit the link pins, declares
+of formal-conjectures (Apache License 2.0), at the commit the link pins,
+declares
 `erdos_1080 : answer(False) ↔ ∃ c > (0 : ℝ), ∀ (V : Type) [Fintype V] [Nonempty V] (G : SimpleGraph V) (X Y : Set V), IsBipartition G X Y → X.ncard = ⌊(Fintype.card V : ℝ) ^ (2/3 : ℝ)⌋₊ → G.edgeSet.ncard ≥ c * Fintype.card V → ∃ (v : V) (walk : G.Walk v v), walk.IsCycle ∧ walk.length = 6`
 under `category research solved, AMS 5`, with proof `sorry`, where
-`IsBipartition G X Y` is
-`Disjoint X Y ∧ X ∪ Y = Set.univ ∧ ∀ u v, G.Adj u v → (u ∈ X ↔ v ∈ Y)`; its
+`IsBipartition G X Y` is (line 39)
+`Disjoint X Y ∧ X ∪ Y = Set.univ ∧ ∀ ⦃u v⦄, G.Adj u v → (u ∈ X ↔ v ∈ Y)`; its
 `formal_proof` attribute names the file
 `src/v4.24.0/ErdosProblems/Erdos1080.lean` in the repository `plby/lean-proofs`
 on its `main` branch (unpinned; the file is a formalization link on

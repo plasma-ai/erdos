@@ -1,0 +1,18 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 156
+desc: |
+  Asks whether $\{1,\ldots,N\}$ contains a maximal Sidon set of size
+  $O(N^{1/3})$.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 156
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Does there exist a maximal Sidon set $A\subset \{1,\ldots,N\}$ of
+size $O(N^{1/3})$?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

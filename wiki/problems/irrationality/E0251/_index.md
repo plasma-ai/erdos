@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-17T22:11:11Z
+updated: 2026-11-26T21:12:26Z
 ---
 
 # Problem 251
@@ -175,7 +175,8 @@ implication, not the irrationality, and would leave the status `open`.
   "no proof-assistant verification is claimed"; the repository's terminal
   theorem `Erdos251.erdos251_conditional (hK :
   UniformHardyLittlewoodConjecture) : Irrational Erdos251.realSeries`, with
-  `realSeries = ∑' n, (p n : ℝ) / 2^(n+1)` and zero-based `p`, encodes $S$
+  `realSeries` the sum of $p_n/2^{n+1}$ over $n\ge0$ for the zero-based
+  sequence `p` of the primes, encodes $S$
   exactly; the repository's README reports an author-run build and axiom
   audit. No proof claim is registered on erdosproblems.com. Claimed, unreviewed.
 - S. Ringer, manuscript dated 11 September 2026, erdosproblems.com's single

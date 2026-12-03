@@ -1,0 +1,81 @@
+[
+  {
+    "id": "26196195552",
+    "type": "PushEvent",
+    "actor": {
+      "id": 322680021,
+      "login": "lkruer",
+      "display_login": "lkruer",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lkruer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/322680021?"
+    },
+    "repo": {
+      "id": 1369113364,
+      "name": "lkruer/conjectures",
+      "url": "https://api.github.com/repos/lkruer/conjectures"
+    },
+    "payload": {
+      "repository_id": 1369113364,
+      "push_id": 48777056965,
+      "ref": "refs/heads/erdos-156-submission-2026-11-02",
+      "head": "61249a91ced08b025a9bc5ea4093f630f419911c",
+      "before": "bb0951eb0c8155f10fddb74fa66162f4b5cb0668"
+    },
+    "public": true,
+    "created_at": "2026-11-03T03:52:21Z"
+  },
+  {
+    "id": "26181567663",
+    "type": "PushEvent",
+    "actor": {
+      "id": 322680021,
+      "login": "lkruer",
+      "display_login": "lkruer",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lkruer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/322680021?"
+    },
+    "repo": {
+      "id": 1369113364,
+      "name": "lkruer/conjectures",
+      "url": "https://api.github.com/repos/lkruer/conjectures"
+    },
+    "payload": {
+      "repository_id": 1369113364,
+      "push_id": 48777082423,
+      "ref": "refs/heads/erdos-156-submission-2026-11-02",
+      "head": "340bbfa72a9a5cb9b622beb79c8852b2d18e2d70",
+      "before": "61249a91ced08b025a9bc5ea4093f630f419911c"
+    },
+    "public": true,
+    "created_at": "2026-11-03T03:52:41Z"
+  },
+  {
+    "id": "26171293444",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 322680021,
+      "login": "lkruer",
+      "display_login": "lkruer",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lkruer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/322680021?"
+    },
+    "repo": {
+      "id": 1369113364,
+      "name": "lkruer/conjectures",
+      "url": "https://api.github.com/repos/lkruer/conjectures"
+    },
+    "payload": {
+      "ref": "erdos-156-submission-2026-11-02",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/erdos-156-submission-2026-11-02",
+      "master_branch": "main",
+      "description": "Research manuscripts and Lean formalizations for Erdős and Green problems, organized for review and submission.",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-11-03T03:48:19Z"
+  }
+]

@@ -7,17 +7,17 @@ desc: |
 tags:
 - Polynomials
 - Analysis
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-04T23:06:40Z
+updated: 2026-11-26T22:33:12Z
 ---
 
 # Problem 114
 
 [[problems/polynomials/_index|..]]
 
-[[problems/polynomials/E0114/claims/_index|claims/]]: The 7 claim pages of Problem 114, one per claimant's result; the problem's standing derives from them.
+[[problems/polynomials/E0114/claims/_index|claims/]]: The 8 claim pages of Problem 114, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -26,14 +26,20 @@ then is the length of the curve $\{ z\in \mathbb{C} : \lvert p(z)\rvert=1\}$
 maximised when $p(z)=z^n-1$?
 
 **Status.** Falsifiable. The erdosproblems.com label was FALSIFIABLE (page last
-edited 2026-01-23): open, but refutable by a finite counterexample. Seven
-partial claims are recorded, and none settles the question. Degree $2$ is
+edited 2026-01-23): open, but refutable by a finite counterexample. Eight
+claim pages are recorded. Zhang's arXiv preprint of 9 November 2026 claims the
+whole question, every degree with its equality cases
+([[problems/polynomials/E0114/claims/2026_11_09_zhang|Zhang 2026]]); its
+degrees $4$ to $255$ rest on computer-assisted estimates and its degree $3$ on
+Dahlke's manuscript. The claim is pending, so the standing derived from the
+claim pages is claimed. The other seven claims are partial, and none settles
+the question. Degree $2$ is
 proved twice, by Wang
 ([[problems/polynomials/E0114/claims/1998_01_01_wang|Wang 1998]], accepted,
 refereed) and by Eremenko and Hayman
 ([[problems/polynomials/E0114/claims/1999_09_01_eremenko_hayman|Eremenko–Hayman 1999]],
-accepted, refereed). Tao proves all sufficiently large degrees in an arXiv
-preprint ([[problems/polynomials/E0114/claims/2025_12_13_tao|Tao 2025]],
+accepted, refereed). Tao gives a proof for all sufficiently large degrees in an
+arXiv preprint ([[problems/polynomials/E0114/claims/2025_12_13_tao|Tao 2025]],
 pending). Degree $3$ has three pending claims. No review or acceptance of
 Dahlke's or Chatelet's is recorded; Plasma AI's
 ([[problems/polynomials/E0114/claims/2026_10_19_plasma_ai|Plasma AI 2026]]) has
@@ -96,8 +102,10 @@ https://www.erdosproblems.com/114.
 - [Wa98] Wang, Chunjie, The arc length of the lemniscate $\lvert w^2+c\rvert=1$.
   Acta Math. Sci. (Chin. Ed.) 18 (1998), no. 3, 297–301; Zbl 0926.31001.
 
-**Formalization.** None recorded: on 2026-10-07 formal-conjectures held no
-statement file for the problem.
+**Formalization.** Statement in
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/114.lean),
+added on 9 October 2026. Zhang's Lean development is described on
+[[problems/polynomials/E0114/claims/2026_11_09_zhang|his claim page]].
 
 ## Current assessment
 
@@ -142,7 +150,11 @@ the erdosproblems.com references, its proof-claims tab and its discussion thread
 (nine comments, the last of 2026-09-05), the Zenodo records of Dahlke and
 Mendoza, the Mendoza repository and its issue #4, Chatelet's Zenodo record and
 repository, and the zbMATH record of Wang 1998; no wider literature search is
-recorded. This source assessment supplies no independent acceptance of
+recorded. Zhang's arXiv preprint of 9 November 2026, outside that search,
+claims every degree with its equality cases; in its arXiv text the degree-$3$
+case rests on Dahlke's manuscript. It is pending
+([[problems/polynomials/E0114/claims/2026_11_09_zhang|Zhang 2026]]). This
+source assessment supplies no independent acceptance of
 those external submissions; the project cubic deduction and its retained
 whole-claim examination are described below.
 

@@ -1,0 +1,35 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Lean disproof
+[Extraction cut: the title's words on who certified the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+desc: |
+  Conjectures.io credits the solver Jordan with a Lean construction of
+  $K_{2,2,2}$-free graphs with edge density $3/2048$ and sublinear independence
+  number.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The statement of
+[[problems/extremal_graph_theory/E0579/_index|Problem 579]] is false. For every
+$c>0$ and every threshold $N$ there is a $K_{2,2,2}$-free graph on some
+$n\ge N$ vertices with at least $(3/2048)n^2$ edges and independence number
+below $cn$. So no constant $c(\delta)$ exists for any $\delta\le3/2048$, and in
+the sources' language $\mathrm{RT}(n;K_{2,2,2};o(n))$ is not $o(n^2)$: the
+question of Balogh and Lenz whether $\theta(K_{2,2,2})=0$, and Problem C of
+Liu, Reiher, Sharifzadeh and Staden, are answered in the negative. Together
+with Theorem 1 of Erdős, Hajnal, Sós and Szemerédi (1983), which gives the
+statement for $\delta>1/8$, the Ramsey--Turán density $\theta(K_{2,2,2})$ lies
+in $[3/2048,1/8]$.
+
+**The result.** The claim is a Lean 4 file submitted to the bounty site
+Conjectures.io against its task for this problem (task type disprove). The
+formal target is the formal-conjectures statement `Erdos579.erdos_579`, quoted
+under Formalization on the problem page, with its open answer fixed to true;
+the problem page's Formulation paragraph reads that statement as the problem's
+Statement clause for clause.
+[Extraction cut: the Claim section's account of the proof and of the record's authorship removed here; the proofs are not under review, and authorship is not statement text.]
+
+[Extraction cut: the page's dependence, acceptance, certification and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

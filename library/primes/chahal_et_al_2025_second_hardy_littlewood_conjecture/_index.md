@@ -7,7 +7,7 @@ desc: |
   sqrt(x)(log x)^2 under the Riemann hypothesis.
 license: reserved
 created: 2026-09-21T00:00:00Z
-updated: 2026-10-08T17:25:16Z
+updated: 2026-11-25T09:05:01Z
 ---
 
 # Chahal et al.: On the Second Hardy-Littlewood Conjecture
@@ -147,14 +147,22 @@ $$
 \ll \frac{X^2 e^{-0.2123(\log 2X)^{3/5}(\log\log 2X)^{-1/5}}\log^2X}{\log\log X},
 $$
 
-and, under RH, $\ll X^{3/2}\log^2X$. These are density estimates and do not show
-that the exceptional set is finite.
+and, under RH, $\ll X^{3/2}\log^2X$. The Riemann hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so this bound holds unconditionally.
+These are density estimates and do not show that the exceptional set is
+finite.
 
 Remark 1.6 sketches, rather than states as a proved numbered theorem, analogous
 results for subsets of the primes and for primes in a reduced residue class.
 From the cited uniform estimate (1.10), the authors indicate that (1.11) holds
-in the range (1.12); under GRH, for $q\leq x^{1/2-\epsilon}$, they indicate the
-range $\varphi(q)x^{1/2}\log^2x\ll y\leq x$.
+in the range (1.12); under the generalized Riemann hypothesis for all Dirichlet
+$L$-functions, for $q\leq x^{1/2-\epsilon}$, they indicate the range
+$\varphi(q)x^{1/2}\log^2x\ll y\leq x$. That hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]);
+since the remark is a sketch and prints no proof, the range holds
+unconditionally only as the authors' assertion.
 
 The introduction distinguishes the paper’s theorems from conjectural context: it
 cites Hensley–Richards for the incompatibility of the prime-tuple conjecture
@@ -189,22 +197,27 @@ N\leq Y<\frac{3C R(2X)\log^2X}{\log\log X}
 $$
 
 for all sufficiently large $X$, after fixing a suitable $N$. With the cited
-unconditional error term (1.7), the unresolved boundary is still of size roughly
-$X$ times a subexponentially decaying factor, up to logarithms. Under RH,
+unconditional error term (1.7), this boundary is of size roughly $X$ times a
+subexponentially decaying factor, up to logarithms. Under RH,
 Corollary 1.2 reduces the unresolved region to
 
 $$
 N\leq Y<\frac{(2+\varepsilon)\sqrt{X}\log^2X}{8\pi}.
 $$
 
+The Riemann hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so this reduction holds
+unconditionally.
+
 Corollary 1.4 can similarly certify part of the large-$Y$ region from a finite
 verification of RH, provided its explicit height condition is met.
 
 Corollary 1.5 is useful for a density formulation: among pairs
 $2\leq Y\leq X\leq T$, possible counterexamples have density tending to zero,
-with the stated unconditional and RH-conditional quantitative bounds. It cannot
-be promoted to E855, since an exceptional set of density zero may still contain
-infinitely many pairs with both coordinates tending to infinity.
+with the quantitative bounds stated above, both of which hold unconditionally.
+It cannot be promoted to E855, since an exceptional set of density zero may
+still contain infinitely many pairs with both coordinates tending to infinity.
 
 Most importantly, E855 asks for one fixed threshold $N$ working for every
 $u,v\geq N$. The paper’s lower bound on $Y$ grows with $X$, so it leaves
@@ -223,7 +236,10 @@ reviewed.
 **Bears on.** [[../wiki/problems/primes/E0855/_index|#855]]:
 [[primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/theorem_1_1|Theorem 1.1]] (p. 3) proves the inequality for $x\geq x_0$
 and $3CR(2x)\log^2x/\log\log x\leq y\leq x$, and under the Riemann
-hypothesis [[primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/corollary_1_2|Corollary 1.2]] (p. 3) proves it for
+hypothesis, which is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]),
+[[primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/corollary_1_2|Corollary 1.2]] (p. 3) proves it for
 $x\geq x_\epsilon$ and $(2+\epsilon)x^{1/2}\log^2x/(8\pi)\leq y\leq x$;
 [[primes/chahal_et_al_2025_second_hardy_littlewood_conjecture/corollary_1_4|Corollary 1.4]] (p. 4) proves it in the explicit range of
 Remark 1.3 for $x\geq4\cdot10^5$ assuming the Riemann hypothesis only up to a
@@ -231,8 +247,7 @@ height $T_0$, which for a fixed $T_0$ covers finitely many pairs; [[primes/chaha
 (p. 4) bounds the exceptions with $2\leq y\leq x\leq X$ by
 $\ll XR(2X)\log^2X/\log\log X$, which is $o(X^2)$. Every range has a lower
 end growing with $x$, and a density-zero exceptional set may contain pairs
-with both arguments large, so none of these decides the problem, even under
-the Riemann hypothesis.
+with both arguments large, so none of these decides the problem.
 
 **Results.**
 

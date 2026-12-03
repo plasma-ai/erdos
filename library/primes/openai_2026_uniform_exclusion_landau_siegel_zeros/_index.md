@@ -7,7 +7,7 @@ desc: |
   determinant; names no Erdős problem, touches pages via Siegel-zero inputs.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T03:52:50Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # primes/openai_2026_uniform_exclusion_landau_siegel_zeros
@@ -65,11 +65,13 @@ the same bound as Theorem 1, for both parities of the character, with no
 explicit constant and no statement about real zeros elsewhere in $(0,1)$;
 the same page lists the $7/8$ half-plane results of the companion
 manuscript. The comparator statement file it names,
-`lean/ComparatorChallenges/SiegelZeros.lean`, states two challenge theorems
+`lean/ComparatorChallenges/SiegelZeros.lean`, read at revision `adc7f124`,
+states two challenge theorems
 with `sorry` placeholders, quantified over `DirichletCharacter ℂ q` with
-`χ.IsPrimitive`, `χ ≠ 1`, every value of zero imaginary part, and
-`χ.LFunction β = 0` for `0 < β < 1`, concluding
-`c ≤ (1 - β) * Real.log q`; its configuration permits the axioms `propext`,
+`χ.IsPrimitive`, `χ ≠ 1`, every value of zero imaginary part, and, for real
+$\beta$ with $0<\beta<1$, `χ.LFunction (β : ℂ) = 0` (the first theorem's form;
+the second writes `DirichletCharacter.LFunction χ (β : ℂ) = 0`), concluding
+`c ≤ (1 - β) * Real.log (q : ℝ)`; its configuration permits the axioms `propext`,
 `Classical.choice` and `Quot.sound`. All of this is read statically from the
 release's catalogue; not built, replayed or audited for fidelity in this
 repository. The release presents this comparator statement as its
@@ -219,48 +221,77 @@ and no verification folder.
 The manuscript names no Erdős problem, and the release's catalog records
 none for it. Its only point of contact with the problem pages below is the
 Siegel-zero hypothesis or input on which a source whose card bears on those
-pages rests. Every relation stated here is to an unverified claim; no page's
-status rests on it, and each page's status continues to rest on its own
-acceptance evidence.
+pages rests. Theorem 1 holds with $c=(\log3)/2$ by the Lean proof
+([[primes/openai_2026_uniform_exclusion_landau_siegel_zeros/theorem_1|the
+theorem page]]); only the manuscript's own proof of it is unverified here. No
+page's status rests on Theorem 1, and each page's status continues to rest on
+its own acceptance evidence. Where a row says that a hypothesis is false,
+that a zero does not exist or that a conditional branch holds, it does so
+through the Lean proof
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]] and
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), not
+through Theorem 1.
 
 - [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: would remove a
   conditional obstruction, not progress. The contact runs through
-  Granville's card, whose Bears-on row targets the page; the page itself does
-  not cite it. That card's Corollary 3 assumes "infinitely many Siegel
+  Granville's card, which the page cites and whose Bears-on row targets the
+  page. That card's Corollary 3 assumes "infinitely many Siegel
   zeros", defined in Granville's Section 2 as a sequence of real zeros with
   $(1-\beta_j)\log q_j\le\kappa$ for every $\kappa>0$, and the card derives
   from it, in its section on the conditional consequence for the problem,
   $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, which would refute
-  $A(k)\sim k\log k$. Theorem 1 claims that no
-  such sequence exists, so that conditional refutation would rest on a false
-  hypothesis; the manuscript proves nothing about $A(k)$ or $B(k)$. The
-  claim is unverified here and the page's status is unchanged.
+  $A(k)\sim k\log k$. That hypothesis is false outright: such zeros exceed
+  $1/2$ once $q_j$ is large, and no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]), so the conditional refutation is vacuous.
+  Theorem 1, which holds with $c=(\log3)/2$, also excludes such a sequence;
+  the manuscript proves nothing about $A(k)$ or $B(k)$, and the page's status
+  is unchanged.
 - [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same conditional
-  obstruction. Granville's interval constructions, recorded on Granville's card
-  whose Bears-on row targets the page (the page itself does not cite it),
-  assume hypotheses Theorem 1 claims to refute: Corollary 1 outright, and
-  Proposition 2 only in its cases with $1-\beta$ smaller than $c/\log q$;
-  nothing about $\pi(x+y)\le\pi(x)+\pi(y)$ follows either way. Unverified
-  here; the page's status rests on its own evidence.
+  obstruction. Granville's interval constructions, recorded on Granville's card,
+  which the page cites and whose Bears-on row targets the page, assume
+  hypotheses that Theorem 1 refutes: Corollary 1 outright, and
+  Proposition 2 only in its cases with $1-\beta$ smaller than $c/\log q$.
+  Both hypotheses are false outright, since each puts real zeros above $1/2$
+  once the conductor is large, and no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$ (the same Lean proof); the constructions are
+  vacuous. Nothing about $\pi(x+y)\le\pi(x)+\pi(y)$ follows either way.
+  The manuscript's proof of Theorem 1 is unverified here; the page's status
+  rests on its own evidence.
 - [[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]: background
   through the Fan--Pollack card. The unconditional construction behind the
   page's $H(n)$ lower bound deletes one prime from a possible exceptional
   conductor below $\exp(\eta(\log x)^{3/4})$ carrying a zero with real part
   above $1-((2/5)\log x)^{-3/4}$, a zero the classical exceptional-zero
   statement makes real and attached to a real character, so that Theorem 1
-  applies to it; Theorem 1 would exclude such a zero once the free constant
-  $\eta$ is at most $c(2/5)^{3/4}$, a deduction made here and not in the
-  manuscript, depending on the unspecified $c$. The
-  zero-density input and the bound $0.6736$ recorded on the page are
-  unchanged, and the GRH branch is not reached. Unverified here.
+  applies to it; Theorem 1, which holds with $c=(\log3)/2$, excludes such a
+  zero once the free constant $\eta$ is at most $c(2/5)^{3/4}$, a deduction
+  made here and not in the manuscript. The zero does not exist for any
+  $\eta$: its real part exceeds $1-((2/5)\log x)^{-3/4}$, which is above
+  $1/2$ once $x$ is large, and no
+  Dirichlet $L$-function vanishes in $\operatorname{Re}s>1/2$
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]). The zero-density input and the bound $0.6736$
+  recorded on the page are unchanged by Theorem 1, and Fan and Pollack's GRH
+  branch, proved under the generalized Riemann hypothesis for Dirichlet
+  $L$-functions, holds, since that hypothesis is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]).
 - [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: does not apply.
   The third question asks whether $P(n)>n^\epsilon$ forces $h(n)=P(n)$, and
-  the recorded partial result turns on the least quadratic nonresidue, that
-  is, on small primes with $\chi(p)=-1$. Theorem 1 constrains real zeros
+  the recorded partial results turn on nonresidues: Zeng's on the least
+  quadratic nonresidue, that is, on small primes with $\chi(p)=-1$, and
+  Korsky's on a small prime outside a proper subgroup of
+  $\mathbf F_q^\times$. Theorem 1 constrains real zeros
   near $s=1$ and supplies no bound on character sums or nonresidues; any
   route to this page runs through the companion half-plane manuscript, not
-  through this result. Nothing on the page depends on this unverified
-  claim.
+  through this result. Nothing on the page depends on Theorem 1.
 - [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: does not apply.
   A prime $q<p$ that is a primitive root modulo $p$ calls for bounds on
   character sums over primes, which Theorem 1 does not give; any such route
@@ -270,45 +301,68 @@ acceptance evidence.
   apply. The error term $E(x)$ is governed by the zeros of $\zeta$ through
   the Möbius function; Theorem 1 concerns real zeros of real nonprincipal
   Dirichlet $L$-functions and says nothing about $\zeta$. Nothing on the page
-  depends on this unverified claim.
+  depends on Theorem 1.
 - [[../wiki/problems/discrete_geometry/E0769/_index|Problem 769]]: does not apply.
   The partial claims the page records rest on collective gcd arguments and
   on the least quadratic nonresidue (the Burgess exponent, or $(\log n)^2$
-  under GRH); Theorem 1 supplies no nonresidue or character-sum bound.
-  Nothing on the page depends on this unverified claim.
+  under the generalized Riemann hypothesis for Dirichlet $L$-functions, which
+  is a theorem); Theorem 1 supplies no nonresidue or character-sum bound.
+  Nothing on the page depends on Theorem 1.
 - [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Granville, Sieving intervals and Siegel zeros]]:
   contradicts that paper's standing hypothesis, display (3) of its Section 2
-  as numbered in the arXiv v1 text read for that card (the card's own
-  locators follow the published version), that for every $\kappa>0$
-  there is a sequence of primitive real characters and real zeros with
-  $(1-\beta_j)\log q_j\le\kappa$. Theorem 1 asserts the negation for every
-  $\kappa<c$, so Corollaries 1 and 3, and Corollary 2 for $B\ge2$, would be
+  as numbered in the arXiv v1 text read for that card, that for every
+  $\kappa>0$ there is a sequence of primitive real characters and real zeros
+  with $(1-\beta_j)\log q_j\le\kappa$. Theorem 1 asserts the negation for
+  every $\kappa<c$, so Corollaries 1 and 3, and Corollary 2 for $B\ge2$, are
   conditional on a false hypothesis. Corollary 2 with $B=1$ assumes
-  $1-\beta<1/\log q$ along a sequence, and Propositions 1--2 (the first not
-  on that card) assume exceptional zeros in Landau's fixed-constant sense,
+  $1-\beta<1/\log q$ along a sequence, and Propositions 1--2 assume
+  exceptional zeros in Landau's fixed-constant sense,
   $\beta\ge1-c'/\log Q$ for moduli $q\le Q$, with Landau's constant $c'$;
   Theorem 1 excludes these only when its $c$ is at least the constant in
-  question. Unverified here; the card's read status is unchanged.
+  question. The card's read status is unchanged. All of these hypotheses
+  are false outright: each puts real zeros above $1/2$ once the conductor is
+  large (in Landau's sense once $\log Q>2c'$), and no
+  Dirichlet $L$-function vanishes in $\operatorname{Re}s>1/2$
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]). Granville's conditional results are therefore
+  vacuous, whatever the standing of the manuscript's proof.
 - [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Blomer and Granville, Estimates for representation numbers of quadratic forms]]:
   supplies, up to constants, the hypothesis (1.15) of that paper's Theorem 5,
   that $L(\sigma,\chi_\delta)\ne0$ for $\sigma\ge1-c_0/\log D$ and every
   fundamental discriminant $\delta\mid D$, for "a certain constant $c_0>0$"
   (p. 7):
-  Theorem 1 gives $1-\beta\ge c/\log|\delta|\ge c/\log D$ for every real
-  zero, so (1.15) follows when their $c_0$ may be taken smaller than the
-  manuscript's $c$; neither constant is explicit. The card's Corollary 2,
-  which that card offers as the sharpest recorded bounds for Problem 1081,
-  is unconditional already, so nothing there changes. Unverified here.
+  Theorem 1, which holds with $c=(\log3)/2$, gives
+  $1-\beta\ge c/\log|\delta|\ge c/\log D$ for every real zero, so (1.15)
+  holds for any $c_0<(\log3)/2$. It holds without Theorem 1 as well: for
+  $D\ge3$ and $c_0<(\log3)/2$ the range $\sigma\ge1-c_0/\log D$ lies in
+  $\operatorname{Re}s>1/2$, where no Dirichlet $L$-function vanishes
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]). Theorem 5's sharper form (1.16), which the
+  paper asks only for "a certain constant $c_0>0$", therefore holds without
+  hypothesis. The card's Corollary 2, which that card offers as the sharpest
+  recorded bounds for Problem 1081, is unconditional already, so nothing
+  there changes.
 - [[integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/_index|Fan and Pollack, The maximal order of the shifted-prime divisor function]]:
   bears on the exceptional-zero input of that card's unconditional
   good-modulus construction, which allows one primitive character of
   conductor below $V=\exp(\eta(\log x)^{3/4})$ with a zero in
   $\operatorname{Re}s>1-1/W$, $W=((2/5)\log x)^{3/4}$, and deletes a prime
   of its conductor. The classical exceptional-zero statement makes the one
-  possible zero in that window a real zero of a real character, so Theorem 1
-  applies to it and bounds it by $1-\beta\ge c/\log V$, outside that window
-  once $\eta\le c(2/5)^{3/4}$;
-  the construction leaves $\eta$ free to decrease, so the deletion would
-  become unnecessary, while the zero-density input, the constant $0.6736$
-  and the GRH branch are unchanged. This deduction is made here, not in the
-  manuscript, and is unverified.
+  possible zero in that window a real zero of a real character, so Theorem 1,
+  which holds with $c=(\log3)/2$, applies to it and bounds it by
+  $1-\beta\ge c/\log V$, outside that window once $\eta\le c(2/5)^{3/4}$;
+  the construction leaves $\eta$ free to decrease, so for such $\eta$ the
+  deletion is unnecessary, while the zero-density input and the constant
+  $0.6736$ are unchanged. This deduction is made here, not in the
+  manuscript. The deletion is unnecessary for any $\eta$: the window lies in
+  $\operatorname{Re}s>1/2$ once $W>2$, and no Dirichlet $L$-function
+  vanishes there
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]). The GRH branch, proved under the generalized
+  Riemann hypothesis for Dirichlet $L$-functions, holds, since that
+  hypothesis is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]).

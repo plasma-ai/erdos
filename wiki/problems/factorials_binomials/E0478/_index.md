@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T23:33:05Z
+updated: 2026-11-25T23:56:31Z
 ---
 
 # Problem 478
@@ -123,5 +123,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/factorials_binomials/trudgian_2013_there_are_no_socialist_primes_less/condition_3|trudgian_2013_there_are_no_socialist_primes_less / condition_3]]
 - [[../library/factorials_binomials/trudgian_2013_there_are_no_socialist_primes_less/conjecture_p4|trudgian_2013_there_are_no_socialist_primes_less / conjecture_p4]]
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
+- [[../library/primes/mccorvie_2026_lean_formalization_masullo_music_primes/_index|mccorvie_2026_lean_formalization_masullo_music_primes]]
+- [[../library/primes/mccorvie_2026_lean_formalization_masullo_music_primes/dedekind_zeta_zeros_on_line|mccorvie_2026_lean_formalization_masullo_music_primes / dedekind_zeta_zeros_on_line]]
 
 <!-- END problem library links -->

@@ -7,7 +7,7 @@ desc: |
   measure-geometric obstruction to five labels; bears on Problem 508.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:50:25Z
+updated: 2026-11-26T06:19:26Z
 ---
 
 # discrete_geometry/openai_2026_euclidean_plane_not_five_colorable
@@ -278,13 +278,68 @@ verification directory for this manuscript.
   classes assumed, so $\chi(\mathbb R^2)\ge6$, and seven colors suffice, so
   $\chi(\mathbb R^2)\le7$. The record is kept on the claim page of
   [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]].
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: does not apply.
-  The manuscript names no progression problem and says nothing about
-  red-blue colorings or unit-step progressions; Theorem 1.3 transfers
-  unit-pair constraints only. Nothing on the page is supplied or
-  contradicted, and the page's status rests on its own acceptance evidence.
+- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: input to three
+  pending partial claims. The manuscript names no progression problem and
+  says nothing about red-blue colorings or unit-step progressions, but three
+  claims of the lower bound $K_*\ge8$ on the page use its Theorem 2.3, that
+  every rotation-invariant law on the characters of the algebraic plane that
+  gives the continuous characters no mass is Haar measure, on which
+  [[discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/theorem_1_3|Theorem 1.3]]
+  rests. Plasma AI's claim
+  ([[../wiki/problems/discrete_geometry/E0188/claims/2026_10_29_plasma_ai|its claim page]])
+  takes that theorem and the manuscript's invariant-mean input in the Lean
+  form of OpenAI's formalization; Hoff, Hu and Liu's preprint
+  ([[../wiki/problems/discrete_geometry/E0188/claims/2026_11_10_hoff_hu_liu|its claim page]])
+  cites the theorem to set aside the characters that do not extend
+  continuously to the plane; and Henry Bass's manuscript
+  ([[../wiki/problems/discrete_geometry/E0188/claims/2026_11_15_bass|its claim page]])
+  cites the averaging of the manuscript's §2.2 and the theorem, to write the
+  red-red correlation as a constant plus an integral of $J_0$. None of the
+  three claims is verified here, and the page's status rests on acceptance
+  evidence.
+- [[../wiki/problems/discrete_geometry/E0173/_index|Problem 173]]: input to two
+  claims. The manuscript names no triangle problem and says nothing about
+  monochromatic triangles, but the accepted full claim of Plasma AI
+  ([[../wiki/problems/discrete_geometry/E0173/claims/2026_10_19_plasma_ai|its claim page]])
+  rests on its Theorem 2.3, which it extends from the algebraic numbers to the
+  algebraic closure of $\mathbb Q(x)$ for every real $x$ by replacing the
+  number-field step of the proof, and on the projection onto the continuous
+  vectors of its Lemma 4.1 and Proposition 4.2, which the claim's binary
+  transfer follows; its Lean proof uses the theorem in the Lean form of
+  OpenAI's formalization, generalized over a carrier field. Henry Bass's
+  manuscript
+  ([[../wiki/problems/discrete_geometry/E0173/claims/2026_11_15_bass|its claim page]])
+  cites the theorem to write the correlation of the colors as a constant plus
+  an integral of $J_0$, in its Theorem 2.1 and its proof, and samples as in
+  the manuscript's Section 4 in the proof, headed "Sketch", of its theorem of
+  equivalence with measurable colorings. Rauch-Müller and Sagdeev's
+  preprint
+  ([[../wiki/problems/discrete_geometry/E0173/claims/2026_11_09_rauch_muller_sagdeev|its claim page]])
+  cites the manuscript and does not use it. Plasma AI's claim is accepted on
+  its Lean formalization; the other two are not verified here.
 - [[../wiki/problems/discrete_geometry/E0704/_index|Problem 704]]: comparison only.
   The manuscript treats the plane, the case $n=2$ of $\chi(G_n)$, and says
   nothing about the dimension $n$ or the growth questions the page asks;
   Theorem 1.1 would place $\chi(G_2)$ in $\{6,7\}$. The claim is unverified
   here and the page's status rests on acceptance evidence.
+- [[../wiki/problems/graph_coloring/E0706/_index|Problem 706]]: input to three
+  pending claims, two full and one conditional. The manuscript uses only the
+  single forbidden distance one and names no problem on several distances,
+  but three claims that the answer to the page's polynomial question is no
+  rest on its Theorem 2.3, on which
+  [[discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/theorem_1_3|Theorem 1.3]]
+  rests. Carson Crocker's note
+  ([[../wiki/problems/graph_coloring/E0706/claims/2026_10_10_crocker|its claim page]])
+  assumes the theorem as the condition of its claim and extends the transfer
+  of Theorem 1.3 to sets of algebraic distances in every dimension; Sergi
+  Galán's manuscript
+  ([[../wiki/problems/graph_coloring/E0706/claims/2026_11_04_galan|its claim page]])
+  extends that transfer to sets of algebraic distances in the plane by the
+  same proof, with a Lean form built on OpenAI's formalization, both of which
+  the Lean proof of Howe, Huffman, Kohlmeyer and Kruer recorded there keeps;
+  and Henry Bass's
+  manuscript
+  ([[../wiki/problems/graph_coloring/E0706/claims/2026_11_15_bass|its claim page]])
+  cites its companion paper's extension of the transfer, whose Lean form
+  builds on OpenAI's formalization. None of the three claims is verified
+  here, and the page's status rests on acceptance evidence.

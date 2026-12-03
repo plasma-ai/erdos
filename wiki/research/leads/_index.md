@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T21:20:20Z
-updated: 2026-10-18T03:08:34Z
+updated: 2026-11-29T05:11:12Z
 ---
 
 # research/leads
@@ -47,6 +47,14 @@ failed mechanisms and finite diagnostics are retained.
 concentric regular polygons for 3 <= m <= 32 or the specified diagonal
 stretches of regular polygons for 8 <= n <= 24, by an author-recorded
 exact critical-parameter census over each full positive parameter domain.
+
+[[research/leads/congruent_triangle_counts/_index|congruent_triangle_counts/]]: Proof sketch for Problem 634. The cited classification reduces the
+question to the classical counts and thirteen rows with count form D t^2.
+Seven rows have a constructive tail for every tile; five have one only
+in recorded ranges, and the double-angle row has no known every-integer
+tail. Exact scale spectra remain unresolved.
+Boundary rigidity for small inflations survives the structural attack,
+but mixed seams and the missing extraction theorem leave the main gap.
 
 [[research/leads/consecutive_gap_bounds_coincident_points/_index|consecutive_gap_bounds_coincident_points/]]: Extends the 2026 lower bounds for the de Bruijn–Erdős consecutive-gap
 constants from sequences of distinct points to the erdosproblems.com family
@@ -143,7 +151,8 @@ reduction to odd primitive sets, biased smooth guards, a bound
 O(log log N), a whole sketch whose one open step is the joint guard
 budget, and certified congruence-block bounds with explicit counting
 errors. Mixed constraints and an unproved inverse estimate retain the
-missing global charge. The reciprocal-sum question remains open.
+missing global charge. An accepted claim on the problem page answers the
+reciprocal-sum question yes.
 
 [[research/leads/quintic_powerful_identity_route/_index|quintic_powerful_identity_route/]]: Reduces the finiteness question of Problem 939 at r = 5 to the existence of
 a rational four-term identity of 5-powerful binary forms of the shape the

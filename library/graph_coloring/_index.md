@@ -3,7 +3,7 @@ name: graph_coloring
 title: "Graph Coloring"
 desc: "Sources filed under Graph Coloring, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-18T10:18:06Z
+updated: 2026-11-29T21:56:51Z
 ---
 
 # Graph Coloring
@@ -267,6 +267,11 @@ graph that stays k-chromatic after deleting any r of its edges.
 [[graph_coloring/mohar_2015_dichromatic_number_fractional_chromatic_number/_index|mohar_2015_dichromatic_number_fractional_chromatic_number/]]: Proves a fractional version of the Erdos-Neumann-Lara conjecture, bounding
 fractional dichromatic number below in terms of fractional chromatic number.
 
+[[graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/_index|molloy_2019_list_chromatic_number_graphs_small_clique_number/]]: Molloy's entropy-compression proof that every triangle-free graph of large
+maximum degree Δ has list chromatic number at most (1 + ε)Δ/ln Δ, with the
+bound 200rΔ ln ln Δ/ln Δ for K_r-free graphs; the proof that the paper on
+the clique chromatic number behind Problem 610 adapts.
+
 [[graph_coloring/naslund_2023_chromatic_number_r_n_multiple_forbidden/_index|naslund_2023_chromatic_number_r_n_multiple_forbidden/]]: Improves the exponential lower bound for the m-distance chromatic number of
 n-dimensional Euclidean space, with an explicit constant near 0.79983.
 
@@ -349,6 +354,8 @@ Explicit links to this subject's problems support these cross-references.
 - [[discrete_geometry/alexeev_2026_short_proofs_combinatorics_probability_number_theory/_index|alexeev_2026_short_proofs_combinatorics_probability_number_theory]]
   - [[../wiki/problems/graph_coloring/E1091/_index|E1091]]
 - [[discrete_geometry/erdos_1981_applications_graph_theory_combinatorial_methods_number/_index|erdos_1981_applications_graph_theory_combinatorial_methods_number]]
+  - [[../wiki/problems/graph_coloring/E0706/_index|E0706]]
+- [[discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/_index|openai_2026_euclidean_plane_not_five_colorable]]
   - [[../wiki/problems/graph_coloring/E0706/_index|E0706]]
 - [[distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/_index|feng_2026_semi_autonomous_mathematics_discovery_gemini_case]]
   - [[../wiki/problems/graph_coloring/E0075/_index|E0075]]

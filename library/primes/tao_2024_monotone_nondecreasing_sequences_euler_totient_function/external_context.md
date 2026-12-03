@@ -5,7 +5,7 @@ desc: |
   Separate the source’s historical bounds, conditional comparisons and
   unperformed finite computations from the compiled proof chain.
 created: 2026-09-05T18:36:03Z
-updated: 2026-10-07T20:23:45Z
+updated: 2026-11-25T07:03:43Z
 ---
 
 ***
@@ -49,9 +49,13 @@ $$
 $$
 under the Riemann hypothesis. Its cited application estimates how many
 prime-square insertions can arise from the specified prime gaps.
+The Riemann hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so Selberg's estimate and Tao's
+counting consequence of it hold unconditionally.
 The Selberg theorem and that ancillary counting consequence are kept as
 an external pointer here. In particular, this is not a theorem
-$M(x)-\pi(x)=O(\log^3x)$ under RH.
+$M(x)-\pi(x)=O(\log^3x)$.
 
 **Prime-tuples domain.** The introductory statement on published p.812
 claims a positive singular series for prime pairs $p,ap+b$ assuming

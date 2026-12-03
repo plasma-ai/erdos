@@ -9,7 +9,7 @@ desc: |
   corollaries are not; background for Problem 178.
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T13:41:40Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem
@@ -76,7 +76,7 @@ unit-ball vectors, and, when the sum is zero, a permutation with the same bound
 on unsigned prefixes, with repeated and zero vectors included and no online
 algorithm supplied. The comparator statement file it names,
 `lean/ComparatorChallenges/SteinitzBergstrom.lean`, states
-`∃ C, SignedPrefixBound C ∧ OrderingPrefixBound C` over
+`theorem main : ∃ C : ℝ, SignedPrefixBound C ∧ OrderingPrefixBound C` over
 `EuclideanSpace ℝ (Fin d)` for $d,N\ge1$ (the two predicates restate
 [[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/theorem_1_1|Theorem 1.1]]
 and

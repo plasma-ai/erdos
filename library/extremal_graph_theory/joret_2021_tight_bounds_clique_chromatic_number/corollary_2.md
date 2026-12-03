@@ -7,7 +7,7 @@ desc: |
   erdosproblems.com's resolution of Problem 610 through the complement of the
   largest color class.
 created: 2026-09-19T07:35:00Z
-updated: 2026-10-07T19:30:53Z
+updated: 2026-11-29T21:56:51Z
 ---
 
 ***
@@ -34,8 +34,9 @@ the proof on pp. 2--3. The edition is identified in the
 
 **Read depth.** Claims checked: the statement was read clause by clause on the
 page image, and the half-page proof was read and followed; it rests entirely on
-Theorem 1, whose proof was read for structure only. Nothing here is
-independently reviewed.
+[[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/theorem_1|Theorem 1]],
+whose published proof has the gap that page records, so the corollary is
+without a complete proof. Nothing here is independently reviewed.
 
 ## Proof pointer
 

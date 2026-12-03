@@ -12,8 +12,6 @@ are local to this claim; the proof belongs to `Erdos.Research.Problem774`,
 whose definitions coincide with these by unfolding.
 -/
 
-set_option autoImplicit false
-
 namespace Erdos.L21
 
 /-- The complex roots of unity, as a subset of the additive group of `ℂ`. -/

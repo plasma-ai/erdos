@@ -5,9 +5,10 @@ desc: |
   The prime number theorem in arithmetic progressions with an absolute
   effective error term x^{11/12} log x, uniform over all moduli q ≤ x, stated
   as a consequence of Theorem 1.1 by the explicit formula and not proved in
-  the manuscript, checked at claims level only and unverified here.
+  the manuscript, checked at claims level only; the bound holds independently
+  of the manuscript.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T10:59:20Z
 ---
 
 ***
@@ -31,6 +32,24 @@ manuscript introduces it with "By a standard explicit-formula argument (see
 [6, Chapters 19–20]), Theorem 1.1 gives the following quantitative form of
 the prime number theorem in arithmetic progressions." (p. 2); reference [6]
 is Davenport's *Multiplicative Number Theory*.
+
+The corollary's displayed bound holds independently of the manuscript. Under
+the generalized Riemann hypothesis for Dirichlet $L$-functions, the classical
+explicit-formula estimate for primes in progressions (Davenport,
+*Multiplicative Number Theory*, Chapter 20) bounds the error in the prime
+number theorem for every progression modulo $q\le x$ by an absolute constant
+times $x^{1/2}(\log x)^2$, which is $O(x^{11/12}\log x)$, and that hypothesis
+is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]).
+The manuscript's own route is not needed: its input, the Dirichlet part of
+Theorem 1.1 (no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>11/12$), is contained in
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]], and its explicit-formula derivation from that
+input, which the manuscript refers to Davenport without giving it, was not
+checked here.
 
 **Source.** OpenAI, *The Quasi-Riemann Hypothesis*, OpenAI Math Release
 preprint, folder `preprints/The-Quasi-Riemann-Hypothesis-October-5-2026`;
@@ -57,9 +76,16 @@ truncation parameters nor the handling of the range $q$ close to $x$.
 ## Dependencies
 
 [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/theorem_1_1|Theorem 1.1]]
-of the manuscript (unverified here) and the explicit formula with the standard
+of the manuscript (unverified here), whose Dirichlet part, the only part the
+corollary uses, holds as a special case of `LFunction_ne_zero_of_half_lt_re`
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]); and the explicit formula with the standard
 zero-counting estimates for Dirichlet $L$-functions as in Davenport, Chapters
-19--20. Neither the deduction nor the external inputs were checked here.
+19--20. Neither the deduction nor the external inputs were checked here. The
+displayed bound also follows, with $x^{1/2}(\log x)^2$ in place of
+$x^{11/12}\log x$, from the classical estimate under the generalized Riemann
+hypothesis and the Lean proof (see the Statement).
 
 ## Bears on
 

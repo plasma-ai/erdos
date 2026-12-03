@@ -8,15 +8,17 @@ desc: |
 tags:
 - Number theory
 - Primes
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-29T04:08:45Z
 ---
 
 # Problem 462
 
 [[problems/primes/_index|..]]
+
+[[problems/primes/E0462/claims/_index|claims/]]: Claims about the weighted sum of least prime factors in short intervals.
 
 ***
 
@@ -48,7 +50,11 @@ This page's standing concerns the erdosproblems.com wording, which includes
 primes. A prime $n$ contributes $p(n)/n=1$, so an affirmative answer for
 composites alone gives an affirmative answer as worded.
 
-**Status.** Open.
+**Status.** Claimed for the erdosproblems.com wording, which counts primes.
+[[problems/primes/E0462/claims/1920_01_01_cramer|Cramér's prime-gap bound]]
+holds unconditionally by the Riemann hypothesis theorem. It gives a prime in
+the required window, contributing one to the sum. The claim's sign-off is
+pending.
 
 **Source.** [erdosproblems.com/462](https://www.erdosproblems.com/462), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #462,
@@ -59,8 +65,8 @@ https://www.erdosproblems.com/462.
 
 ## Current assessment
 
-**Open; no claim page.** The one result recorded is X. Zhang, On the sum of
-least prime factors in short intervals, arXiv:2608.24930, submitted 22 August
+**Composite-only results.** X. Zhang's *On the sum of least prime factors
+in short intervals*, arXiv:2608.24930, was submitted 22 August
 2026 and linked from the erdosproblems.com discussion thread on 18
 September 2026. No journal publication or outside review of it is recorded, and
 the preprint treats composite $n$ only. Unconditionally, it claims $c=8$ in the
@@ -84,14 +90,14 @@ Michigan Math. J. 32 (1985), 221--225, stated for every fixed $N>2$ in
 gives, for $N=3$, a $\delta_3>0$ and arbitrarily large $y$ with
 $\pi(y+(\log y)^3)-\pi(y)>(1+\delta_3)(\log y)^2$. Restricting the hypothesis to
 the $A=2$ instance the proof uses does not avoid this. So Theorem 1.8 decides
-nothing, and the preprint has no claim page; the problem has no claim.
+nothing about the composite-only variant, and the preprint has no claim page.
 
-Search scope: the erdosproblems.com page and its discussion thread (two comments
-by 2026-10-07, of 2025-09-28 and 2026-09-18), the formal-conjectures statement
-file at its 2026-09-18 commit (no formal proof recorded) and the arXiv record of
-the preprint.
+The search for Zhang's result covered the erdosproblems.com page and its
+discussion thread (two comments by 2026-10-07, of 2025-09-28 and 2026-09-18),
+the formal-conjectures statement file at its 2026-09-18 commit (no formal proof
+recorded) and the arXiv record of the preprint.
 
-## Exact local reduction and remaining uniformity
+## Exact local reduction for prime-free windows
 
 A prime contributes one to the sum as worded. In a prime-free window of length
 $H=C\sqrt x(\log x)^2$, set $y=\sqrt x/(\log x)^3$. The contribution from least
@@ -113,5 +119,17 @@ almost-every-window estimate does not remove exceptional windows, and its
 manuscript was not inspected. The held
 [[../library/primes/granville_1995_harald_cramer_distribution_prime_numbers/_index|statement
 of Maier's irregularity theorem]] supports the already-recorded objection to
-the quoted uniform prime-count hypothesis, not a disproof of this question. The
-missing input is uniform weighted semiprime mass in every window.
+the quoted uniform prime-count hypothesis. An argument using composites in
+prime-free windows would need a uniform lower bound on their weighted
+semiprime mass.
+<!-- BEGIN problem library links -->
+
+## Linked library material
+
+These entries are derived from explicit links on library pages. They are
+navigation only and do not by themselves record mathematical progress.
+
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
+
+<!-- END problem library links -->

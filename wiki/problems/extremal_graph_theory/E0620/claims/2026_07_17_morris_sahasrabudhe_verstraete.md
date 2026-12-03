@@ -23,7 +23,7 @@ links:
   kind: discussion
   date: 2026-09-07
 created: 2026-10-07T06:54:28Z
-updated: 2026-10-19T06:04:51Z
+updated: 2026-11-29T21:56:47Z
 ---
 
 ***
@@ -56,12 +56,15 @@ The lower half of the claim is the preprint's deduction from that refereed
 theorem, filed in the library under
 [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/_index|its card]];
 in a $K_4$-free graph every triangle is a maximal clique, so each color class
-of a clique coloring is triangle-free. A thread post of 26 August 2026 on
-Problem 610 reports an unexamined claim of a gap in the proof of Theorem 1
-of that paper, from which its coloring bound follows, and names this
-preprint among the works using it, as
-[[problems/extremal_graph_theory/E0610/_index|Problem 610]]'s page records.
-The new part of the claim is the upper bound.
+of a clique coloring is triangle-free. The published proof of Theorem 1 of
+that paper, from which its coloring bound follows, has a gap, written out on
+[[problems/extremal_graph_theory/E0610/_index|Problem 610]]'s page, and that
+theorem's claim is pending there; a thread post of 26 August 2026 on Problem
+610 names this preprint among the works using the bound. The lower bound
+itself does not rest on that paper alone: at $s=3$ it also follows from the
+theorem accepted on Problem 802, as
+[[problems/extremal_graph_theory/E0620/_index|the problem page]] records. The
+new part of the claim is the upper bound.
 
 **Standing.** Claimed. The preprint is unrefereed (arXiv v1 only, no journal
 reference on the arXiv record on 2026-10-07 and no Crossref record on

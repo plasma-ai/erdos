@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 567
@@ -123,11 +123,14 @@ T. F. Bloom, Erdős Problem #567, https://www.erdosproblems.com/567, accessed
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/567.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/567.lean)
-of formal-conjectures (main, fetched 2026-09-18) declares three theorems
-`erdos_567.parts.i`, `erdos_567.parts.ii` and `erdos_567.parts.iii`, each
-`answer(sorry) ↔ IsRamseySizeLinear G` for `Q3 := hypercube 3`,
-`K33 := completeBipartiteGraph (Fin 3) (Fin 3)` and
-`H5 := cycleGraph 5 ⊔ edge 0 2 ⊔ edge 1 3` (two vertex-disjoint chords, as
+of formal-conjectures (Apache License 2.0; main, fetched 2026-09-18) declares
+three theorems `erdos_567.parts.i`, `erdos_567.parts.ii` and
+`erdos_567.parts.iii`, each `answer(sorry) ↔ IsRamseySizeLinear G` for
+`abbrev Q3 : SimpleGraph (Fin 3 → Bool) := hypercube 3` (line 41),
+`def K33 : SimpleGraph (Fin 3 ⊕ Fin 3) := completeBipartiteGraph (Fin 3) (Fin 3)`
+(line 44) and
+`def H5 : SimpleGraph (Fin 5) := .cycleGraph 5 ⊔ .edge 0 2 ⊔ .edge 1 3`
+(lines 48--49; two vertex-disjoint chords, as
 erdosproblems.com says; the docstring also names $K_4^*$), under
 `category research open` with proof `sorry`. The community database (read
 2026-09-18) records the problem open (last changed 31 August 2025), the
@@ -175,13 +178,15 @@ or unsafe options, and no second-kernel run. The file (759 lines, 37,650 bytes,
 matching Conjectures.io's printed proof digest) has not been built here; its
 final theorems are `not_isRamseySizeLinear_Q3 : ¬ IsRamseySizeLinear Q3` (line
 727), `main : ¬ (True ↔ IsRamseySizeLinear Q3)` (line 755) and
-`target : ¬ (fcTypeOfName% "Erdos567.erdos_567.parts.i") := main` (line 759).
+`target : ¬ (fcTypeOfName% "Erdos567.erdos_567.parts.i")` (line 759), whose
+one-term proof applies `main`.
 The pinned blob Conjectures.io links was not reachable on 2026-09-27, so
 the frozen definition is taken from the diff of the fix of 9 September 2026
-against its parent, and from the proof itself, which at line 751 rewrites
-`F.edgeSet.ncard = sizeRamsey Q3 (⊤ : SimpleGraph (Fin n))` into the
-`IsRamseySizeLinear` bound as a definitional identity, which typechecks only
-against the size-Ramsey definition. Statement only remains the standing of the
+against its parent, and from the proof itself, which at line 751 rewrites the
+equality of the edge count of a graph with the size Ramsey number of `Q3`
+against the complete graph on $n$ vertices into the `IsRamseySizeLinear` bound
+as a definitional identity, which typechecks only against the size-Ramsey
+definition. Statement only remains the standing of the
 erdosproblems.com question.
 
 **Provenance of the proof file.**

@@ -1,0 +1,54 @@
+---
+[Extraction cut: page metadata removed here (the name field); it is not statement or proof text.]
+title: A prime factor of binom(n, k) in [n - k + 1, n] when 1 + (22/25) sqrt(n) log n <= k <= n/2
+desc: |
+  If 1 + (22/25) sqrt(n) log n <= k <= n/2, then binom(n, k) has a prime
+  factor between n - k + 1 and n, by the prime-gap theorem of Carneiro,
+  Milinovich and Soundararajan, proved under the Riemann hypothesis, which is
+  a theorem.
+[Extraction cut: page metadata removed here (the tags and sources fields); it is not statement text.]
+id: L297
+statement: |
+  Let n and k be integers with 1 + (22/25) sqrt(n) log n <= k <= n/2, with
+  the natural logarithm. Then binom(n, k) has a prime factor p with
+  n - k + 1 <= p <= n. Consequently, writing P(m) for the largest prime
+  factor of m, P(binom(n, k)) >= n - k + 1 >= min(n - k + 1, k^(1+c)) for
+  every c > 0.
+[Extraction cut: the status and tier fields removed here; docs/verification.md places a card's status and front-matter tier outside a reviewer's subject.]
+depends_on: []
+[Extraction cut: page metadata removed here (the created and updated stamps); it is not statement or proof text.]
+---
+
+# A prime factor of binom(n, k) in [n - k + 1, n] when 1 + (22/25) sqrt(n) log n <= k <= n/2
+
+[Extraction cut: the generated rows removed here (a navigation link and the generated line that repeats the proof page's description); they are navigation, and 02_proof.txt holds the proof page.]
+
+***
+
+## Statement
+
+Let $n$ and $k$ be integers with
+
+$$
+1+\tfrac{22}{25}\sqrt n\,\log n\le k\le\frac n2 ,
+$$
+
+with the natural logarithm. Then $\binom nk$ has a prime factor $p$ with
+$n-k+1\le p\le n$. Consequently, with $P(m)$ the largest prime factor of $m$,
+
+$$
+P\Bigl(\binom nk\Bigr)\ge n-k+1\ge\min\bigl(n-k+1,k^{1+c}\bigr)
+\qquad\text{for every }c>0,
+$$
+
+so every such pair $(n,k)$ satisfies the inequality of
+[[problems/factorials_binomials/E0683/_index|Problem 683]] for every constant
+$c>0$.
+
+[Extraction cut: the section "Significance" removed here; docs/verification.md item 3 limits the subject to the statement, the proof, the evidence and the premises.]
+
+[Extraction cut: the section "Proof outline" removed here; it is the author's summary of the proof, which 02_proof.txt holds in full.]
+
+[Extraction cut: the section "How to verify" removed here; it is the author's guide to reading the proof, which 02_proof.txt holds in full.]
+
+[Extraction cut: the section "Current standing", with its Dependency roles paragraph, removed here; docs/verification.md places a card's standing outside a reviewer's subject.]

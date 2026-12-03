@@ -27,7 +27,7 @@ links:
   kind: record
   date: 2026-07-28
 created: 2026-10-07T05:38:16Z
-updated: 2026-10-08T02:31:50Z
+updated: 2026-11-26T23:08:58Z
 ---
 
 ***
@@ -91,35 +91,38 @@ remain; the repository's `VERIFICATION.md` likewise states that the
 development does not claim to resolve the problem as erdosproblems.com states
 it. It is recorded here as partial for those reasons.
 [[problems/integer_sequences/E0361/claims/2026_07_25_beyer_de_ryke|Beyer de Ryke's note]],
-posted in the same thread two days later, proves the same non-convergence with
-explicit limits along arithmetic subsequences.
+posted in the same thread two days later, gives a proof of the same
+non-convergence with explicit limits along arithmetic subsequences.
 
 **The formalization.** The `erdos361/` directory at the commit of 9 September
-2026 linked above: a Lean 4 project pinned to Lean v4.31.0 and Mathlib v4.31.0,
+2026 linked above (the repository is under the Apache License 2.0): a Lean 4
+project pinned to Lean v4.31.0 and Mathlib v4.31.0,
 whose `Challenge.lean` states, over the definitions `Avoids`, `F M n` (the
-largest size of a subset of $[1,M]$ avoiding $n$) and `Fc c n = F ⌊cn⌋ n`,
+largest size of a subset of $[1,M]$ avoiding $n$) and
+`noncomputable def Fc (c : ℝ) (n : ℕ) : ℕ := F ⌊c * n⌋₊ n` (line 38),
 the theorems `erdos361_cge1`, that $F(M,n)=M-\lceil n/2\rceil$ for
 $1\le n\le M$,
 and `erdos361_irregular`, that for real $0<c<1$ no $L$ has $F_c(n)/n\to L$;
-`Solution.lean` proves both by term assignment from the development, and a
-comparator configuration is meant to check that the proved statements are the
-stated ones. The README and `VERIFICATION.md` (dated 28 July 2026) report both
-theorems with the axiom list `propext`, `Classical.choice`, `Quot.sound`,
-Alon's theorem proved in the project over a prime modulus from a restricted
-sumset bound built on Mathlib's combinatorial Nullstellensatz, and the
-irregularity assembled along $n=2p$ for primes $p$; the tree's
-`formalization.yaml` still describes the irregularity as conditional on an
-axiom stating Alon's theorem, an earlier state of the development, so the
-tree's records disagree with each other. The same record calls the build and
-the comparator continuous-integration operations that were not run on the
-authoring platform, and reports no run of either, while the repository's root
-README at the same commit calls the project Comparator-certified on CI. A third
-theorem, `basile71_unconditional`, states that for $\varepsilon>0$ and large
-$E$ every $A\subseteq[1,E]$ with $|A|\ge(1/3+\varepsilon)E$ has a subset summing
-to each even $t\in(2E,3E)$ with $3\nmid t$, which with $E=\lfloor cn\rfloor$
-gives $f_c(n)=(c/3+o(1))n$ along even $n$ not divisible by $3$ for
-$1/3<c<1/2$, a result on the first question that the records call Part 1 and
-Problem 7.1 of Beyer de Ryke's note; it has its own
+`Solution.lean` states both, with a Lean proof not built here, by term
+assignment from the development, and a comparator configuration is meant to
+check that the proved statements are the stated ones. The README and
+`VERIFICATION.md` (dated 28 July 2026) report both theorems with the axiom list
+`propext`, `Classical.choice`, `Quot.sound`, Alon's theorem proved in the
+project over a prime modulus from a restricted sumset bound built on Mathlib's
+combinatorial Nullstellensatz, and the irregularity assembled along $n=2p$ for
+primes $p$; the tree's `formalization.yaml` still describes the irregularity as
+conditional on an axiom stating Alon's theorem, an earlier state of the
+development, so the tree's records disagree with each other. The same record
+calls the build and the comparator continuous-integration operations that were
+not run on the authoring platform, and reports no run of either, while the
+repository's root README at the same commit calls the project
+Comparator-certified on CI. A third theorem, `basile71_unconditional`, states
+that for $\varepsilon>0$ and large $E$ every $A\subseteq[1,E]$ with
+$|A|\ge(1/3+\varepsilon)E$ has a subset summing to each even $t\in(2E,3E)$ with
+$3\nmid t$, which with $E=\lfloor cn\rfloor$ gives $f_c(n)=(c/3+o(1))n$ along
+even $n$ not divisible by $3$ for $1/3<c<1/2$, a result on the first question
+that the records call Part 1 and Problem 7.1 of Beyer de Ryke's note; it has its
+own
 [[problems/integer_sequences/E0361/claims/2026_08_08_principia_math|claim page]].
 This
 description rests on the statement files and the records; nothing was built,

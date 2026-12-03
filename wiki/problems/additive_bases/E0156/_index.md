@@ -6,22 +6,29 @@ desc: |
   $O(N^{1/3})$.
 tags:
 - Sidon sets
-status: open
-claim: none
+status: solved
+claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-11-29T05:11:12Z
 ---
 
 # Problem 156
 
 [[problems/additive_bases/_index|..]]
 
+[[problems/additive_bases/E0156/claims/_index|claims/]]: The 1 claim page of Problem 156, one per claimant's result; the problem's standing derives from them.
+
 ***
 
 **Statement.** Does there exist a maximal Sidon set $A\subset \{1,\ldots,N\}$ of
 size $O(N^{1/3})$?
 
-**Status.** Open.
+**Status.** Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer
+constructed, for every large $N$, a maximal Sidon set in $\{1,\ldots,N\}$ with
+$O(N^{1/3})$ elements, and proved it in Lean. Their
+[[problems/additive_bases/E0156/claims/2026_11_03_howe_huffman_kohlmeyer_kruer|claim page]]
+records how the proof was checked.
 
 **Source.** [erdosproblems.com/156](https://www.erdosproblems.com/156), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #156,
@@ -38,9 +45,22 @@ https://www.erdosproblems.com/156.
 
 ## Current assessment
 
-No current assessment is recorded. The status above is imported from the dated
-erdosproblems.com record. This page records no current literature search or
-independent assessment of proof coverage.
+Every maximal Sidon set $A\subseteq\{1,\ldots,N\}$ has at least
+$(N/3)^{1/3}$ elements, since maximality forces
+$\{1,\ldots,N\}\subseteq A\cup(A+A-A)\cup\frac12(A+A)$; the question asks
+whether this order is attained. Ruzsa [Ru98b] constructed maximal Sidon sets of
+size $O((N\log N)^{1/3})$.
+
+Howe, Huffman, Kohlmeyer and Kruer removed the logarithm in 2026. For a prime
+$p\asymp N^{1/3}$ they start from the quadratic Sidon set
+$\{t+2p\langle t^2\rangle_p:0\le t<p\}$ and add anchors along a Sidon ruler,
+labeled by one periodic word over a finite alphabet of translates. The labels
+are chosen so that the set stays Sidon and blocks every point of
+$\{1,\ldots,N\}$ outside two intervals of length $O(p^2)$ and the multiples of
+$p$, so any maximal completion adds only $O(p)$ elements. The constants are not
+computed. The proof is a self-contained Lean file with a manuscript,
+*Small maximal integer Sidon sets by finite phase colorings*, that explains the
+construction; it has not been refereed.
 
 ## Research
 
@@ -75,6 +95,14 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/erdos_1994_sum_sets_sidon_sets_i/_index|erdos_1994_sum_sets_sidon_sets_i]]
 - [[../library/additive_bases/erdos_1994_sum_sets_sidon_sets_i/problem_7|erdos_1994_sum_sets_sidon_sets_i / problem_7]]
 - [[../library/additive_bases/erdos_1994_sum_sets_sidon_sets_i/theorem_3|erdos_1994_sum_sets_sidon_sets_i / theorem_3]]
+- [[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/_index|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings]]
+- [[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/lemma_6_1|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings / lemma_6_1]]
+- [[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/lemma_8_2|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings / lemma_8_2]]
+- [[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/proposition_1_2|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings / proposition_1_2]]
+- [[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/proposition_4_2|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings / proposition_4_2]]
+- [[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/proposition_5_1|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings / proposition_5_1]]
+- [[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/proposition_7_1|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings / proposition_7_1]]
+- [[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/theorem_1_1|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings / theorem_1_1]]
 - [[../library/additive_bases/huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144/_index|huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144]]
 - [[../library/additive_bases/huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144/lemma_12_1|huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144 / lemma_12_1]]
 - [[../library/additive_bases/huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144/lemma_2_2|huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144 / lemma_2_2]]

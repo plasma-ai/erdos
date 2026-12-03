@@ -1,0 +1,19 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: "Replay receipt: Conjectures.io record 86e606de (Problem 12, third question)"
+[Extraction cut: the receipt's record of the build, the replay and its checks removed here; docs/verification.md places verification-record text outside a reviewer's subject. Only the title and the Lean text of the uniform form are kept.]
+---
+
+***
+
+[Extraction cut: the receipt's record of the build, the replay and its checks removed here; docs/verification.md places verification-record text outside a reviewer's subject. Only the title and the Lean text of the uniform form are kept.]
+```lean
+theorem uniformCheck : ∃ C : ℝ, ∀ A : Set ℕ,
+    (∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, a ∣ b + c → a < b → a < c → b = c) →
+      Summable (fun n : A => (1 / n : ℝ)) ∧ (∑' n : A, (1 / n : ℝ)) ≤ C :=
+  Erdos12Proof.uniform_bound_implies_strong_statement
+    (Erdos12Proof.odd_primitive_bound_implies_uniform
+      (Erdos12Proof.prefix_score_bound_implies_odd_primitive_bound
+        Erdos12Proof.prefix_score_bound))
+```
+[Extraction cut: the receipt's record of the build, the replay and its checks removed here; docs/verification.md places verification-record text outside a reviewer's subject. Only the title and the Lean text of the uniform form are kept.]

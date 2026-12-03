@@ -107,3 +107,10 @@ and [7]), cited where used.
   [[divisors/cambie_2025_resolution_erdos_problems_about_unimodularity/theorem_3|Theorem 3]]
   page lists Theorem 1 among its dependencies, using it to place a prime in
   each of many short intervals of length of order $X^{0.525}$.
+- [[../wiki/problems/factorials_binomials/E0683/_index|Problem 683]]:
+  [[factorials_binomials/shorey_tijdeman_2007_prime_factors_arithmetic_progressions_binomial_coefficients/binomial_greatest_prime_factor_p5|Shorey and Tijdeman's survey]]
+  (§1.1, pp. 2--3) concludes from Theorem 1 that the greatest prime factor of
+  $x(x+1)\cdots(x+k-1)$ is the greatest prime among these integers for
+  $x<k^{1.9}$ and $k$ large. With $x=n-k+1$ (its §1.4), $\binom nk$ then has a
+  prime factor in $[n-k+1,n]$, so the problem's inequality holds at those
+  pairs for every $c>0$. The problem is not decided.

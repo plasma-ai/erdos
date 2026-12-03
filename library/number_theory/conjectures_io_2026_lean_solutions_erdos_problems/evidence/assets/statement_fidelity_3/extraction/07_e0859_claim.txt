@@ -1,0 +1,57 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Kruer and Kohlmeyer's Lean disproof of the density asymptotic
+desc: |
+  Kruer and Kohlmeyer give a
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+that the density of integers whose distinct divisors can
+  sum to $t$ exists for every $t$ but is asymptotic to no constant times a power
+  of $\log t$.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** For $t\ge1$ let $d_t$ be the natural density of the integers $n$ for
+which $t$ is a sum of distinct divisors of $n$. The answer to the question is
+no: $d_t$ exists and is positive for every $t$, and there are no constants
+$c_1,c_2>0$ with $d_t\sim c_1/(\log t)^{c_2}$. The proof gives two estimates
+that no such asymptotic can satisfy at once. With
+$\delta=1-(1+\log\log2)/\log2=0.0860\ldots$, the exponent in Ford's theorem on
+integers with a divisor in a dyadic interval, the lower limit of
+$-\log d_t/\log\log t$ equals $\delta$ exactly, while
+$(\log t)^{\delta}d_t\to0$. The first forces the exponent $c_2$ of any
+asymptotic to be $\delta$, and the second forces its constant $c_1$ to be $0$.
+The upper estimate follows Erdős's 1970 split of the integers counted by $d_t$
+into those with a divisor in a short interval below $t$ and a remainder of
+density $O(1/\log t)$, an exact product-measure law for the capped valuations at
+the primes up to $t$, and a Ford-type bound with a $(\log\log t)^{-5/4}$ saving
+that pays for a dyadic union; the lower estimate builds practical seeds and a
+tilted prime-pattern law, bounds a harmonic average of the densities from below
+through Hölder's inequality, and passes to a single $t$ because a weighted
+average has a term at least as large. The density exists because membership of
+$n>0$ depends only on $n$ modulo $t!$, so $d_t$ is the average of the indicator
+over one period.
+
+**The formal statement.** The Lean file proves the negation of the
+formal-conjectures statement `Erdos859.erdos_859`
+([`FormalConjectures/ErdosProblems/859.lean`](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/859.lean)
+at the formal-conjectures commit of 18 September 2026; the record pins a
+formal-conjectures commit that the public repository does not contain, and the
+statement it displays is the one in this file):
+
+```lean
+∃ c₁ > 0, ∃ c₂ > 0, ∃ d, (∀ t > 0, (Erdos859.DivisorSumSet t).HasDensity (d t)) ∧
+  Asymptotics.IsEquivalent Filter.atTop (fun t => d t) fun t => c₁ / Real.log ↑t ^ c₂
+```
+
+Here `DivisorSumSet t` is the set of $n$ with a subset of the positive divisors
+of $n$ summing to $t$, `HasDensity` is the natural density (the limit of the
+proportion of members below $N$), the existential over `d` with the density
+conjunct packages "let $d_t$ be the density" (the natural density is unique when
+it exists), and `Real.log ↑t ^ c₂` is $(\log t)^{c_2}$ with a real exponent, so
+the formal statement is the erdosproblems.com wording clause for clause and its
+negation is the disproof.
+[Extraction cut: the section's account of how the file proves the statement, of the file itself and of its rebuild removed here; the proofs are not under review, and docs/verification.md places verification-record text outside a reviewer's subject.]
+
+[Extraction cut: the page's authorship, acceptance, certification and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

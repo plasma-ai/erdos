@@ -15,7 +15,7 @@ parts:
 - positive_density
 - squares
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T10:11:14Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 318
@@ -133,8 +133,9 @@ Problem #318, https://www.erdosproblems.com/318, accessed 2026-09-18.
 **Formalization.** Lean proofs of all three parts exist outside this corpus;
 none has been built or audited here. The statement file
 [`ErdosProblems/318.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/318.lean)
-of formal-conjectures at the linked commit (main on 2026-09-18; copyright
-header 2026) defines `P₁ (A : Set ℕ)` as: every `f : ℕ → ℝ` with range in
+of formal-conjectures (Apache License 2.0) at the linked commit (main on
+2026-09-18; copyright header 2026) defines `P₁ (A : Set ℕ)` as: every
+`f : ℕ → ℝ` with range in
 `{1, -1}` that is not constantly `1` or constantly `-1` on `A \ {0}` admits a
 non-empty `S : Finset ℕ` with `↑S ⊆ A \ {0}` and `∑ n ∈ S, f n / n = 0`. It
 declares `erdos_318.parts.ii : answer(True) ↔ P₁ ({n | IsSquare n} \ {1})`

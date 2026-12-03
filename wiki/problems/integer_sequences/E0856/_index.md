@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-11-25T08:54:35Z
 ---
 
 # Problem 856
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0856/claims/_index|claims/]]: The 4 claim pages of Problem 856, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0856/claims/_index|claims/]]: The 5 claim pages of Problem 856, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -29,9 +29,9 @@ Estimate $f_k(N)$.
 
 **Status.** Open. The erdosproblems.com label was OPEN (page last edited 18
 January 2026). The standing in the frontmatter is open. It derives from the
-pending partial claims, since no full claim is recorded. Four pending partial
-claims are recorded. Two of them bound $f_k(N)$ without determining its order.
-The first is Erdős's bound $f_k(N)\ll_k\log N/\log\log N$ of 1970
+pending partial claims, since no full claim is recorded. Five pending partial
+claims are recorded. Three of them bound $f_k(N)$ without determining its
+order. The first is Erdős's bound $f_k(N)\ll_k\log N/\log\log N$ of 1970
 ([[problems/integer_sequences/E0856/claims/1970_01_01_erdos|claim page]]). The
 second is the pair of bounds of Tang and Zhang of December 2025,
 $(\log N)^{c_k-o(1)}\le f_k(N)\ll(\log N)^{\mu_k^S-1+o(1)}$, with $\mu_k^S$ the
@@ -39,8 +39,12 @@ sunflower-free capacity. Tang and Zhang also prove that
 $f_k(N)=(\log N)^{1-o(1)}$ exactly when the sunflower conjecture of
 [[problems/set_systems/E0857/_index|Problem 857]] fails at $k$
 ([[problems/integer_sequences/E0856/claims/2025_12_23_tang_zhang|claim page]]).
+The third is Bucić, He and Lee's bound $f_k(N)\ll_k(\log N)^{1-1/(16k^3)}$ of
+October 2026, derived from their bound for sunflower-free families
+([[problems/integer_sequences/E0856/claims/2026_10_19_bucic_he_lee|claim page]]).
+For $k\ge4$ it is the first bound below $(\log N)^{1-o(1)}$.
 
-Two later claims each assert $f_k(N)=(\log N)^{\gamma_k+o(1)}$, with an exponent
+Two other claims each assert $f_k(N)=(\log N)^{\gamma_k+o(1)}$, with an exponent
 defined by an extremal problem and not evaluated. One is a note of 15 April 2026
 posted in the discussion thread and written with GPT-5.4 Pro. Its exponent is
 the infimum over $z>0$ of the growth rate of a weighted sunflower-free partition
@@ -58,7 +62,7 @@ value is left open on the claimants' own account. The note says that computing
 $\gamma_k$ remains open, and the manuscript's authors tie it to the sunflower
 conjecture. What each covers is stated on its page. The erdosproblems.com
 curator restated the first of them in the thread without checking it. The second
-has no comment on the tab. None of the four claims has a journal record, and
+has no comment on the tab. None of the five claims has a journal record, and
 nothing is reviewed here.
 
 **Source.** [erdosproblems.com/856](https://www.erdosproblems.com/856), accessed

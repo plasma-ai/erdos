@@ -42,7 +42,7 @@ links:
   kind: code
   date: 2026-09-15
 created: 2026-10-07T07:47:49Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-11-29T06:48:05Z
 ---
 
 ***
@@ -122,7 +122,25 @@ definition its statement reaches, are identical to the formal-conjectures
 statement of Conjectures.io's task. In that statement `HasMonotoneAP` asks for a
 progression at increasing indices, and the reversed list covers decreasing ones,
 so it is the problem's Statement as the problem page's Status compares it clause
-by clause. Acceptance rests on this replay and that check.
+by clause. The
+[[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_3/_index|graded fresh-context review of the statement]]
+of 2026-11-29, by a reviewer and a distinct grader, both Claude Opus 5.5 agents
+working from fresh contexts, found the target faithful: it says what **Claim.**
+above reads, the negation of the formal statement, and that is the problem's
+question answered no (the record's claim F1: verdict refutation-failed, graded
+pass). The review also attacked each sentence of the problem page's
+clause-by-clause comparison, and each holds. The grade covers the answer
+marker's value in this corpus's replay only, and it does not cover the sentence
+on [DEGS77]. This page's title, description and Claim are as the review read
+them. Acceptance rests on the replay and that review. The polarity turns on the
+answer marker, which is `True` here: the replay's port of the pinned
+formal-conjectures commit to the toolchain removes the library
+`FormalConjecturesAnswerPostpone`, which builds the same problem files with the
+answer option set to postpone, so they are built only in the default mode, in
+which formal-conjectures' answer elaborator fills the marker with `True`; the
+target's axioms, which contain no `sorryAx`, agree. The replay index's list of
+what the ports change omits this removal; its wording on this point is
+superseded.
 
 The bounty site Conjectures.io certified the result; the certification is
 reported, not counted. Its decision finds that the submission refutes the exact

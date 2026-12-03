@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-13T12:25:21Z
+updated: 2026-11-25T11:32:11Z
 ---
 
 # Problem 148
@@ -48,12 +48,20 @@ curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the release's claims on this problem and on Problems 293
 and 304, as claims and not an endorsement, and says that their proofs have been
-formalized. The lower half is new and replaces the published bound
+formalized. Thomas Bloom and Wouter van Doorn's expository note *Optimal bounds
+for the length and number of unit fraction representations* (14 October 2026,
+[PDF](https://www.erdosproblems.com/static/UnitFractions.pdf), retrieved
+2026-11-25) presents a shorter human-written proof of the lower half, its
+Theorem 2, as an exposition and simplification of the release's proofs (see
+Lower bound below). The erdosproblems.com page, read on 2026-11-25 (last edited
+16 October 2026), lists the note as the problem's proof exposition and says that
+the bound $\log\log F(k)\gg k$ determines "the order of growth of $F(k)$ up to
+constant factors". The lower half is new and replaces the published bound
 $\exp(\exp(ck/\log k))$. The upper half was known from explicit bounds of the
 form $c^{2^k}$. The best of these are due to Browning and Elsholtz and to
 Elsholtz and Planitzer (see Upper bound below). No asymptotic formula, no
-estimate up to constant factors and no value of the constant in $\log\log F(k)$
-is known.
+estimate of $F(k)$ itself up to constant factors and no value of the constant in
+$\log\log F(k)$ is known.
 
 **Source.** [erdosproblems.com/148](https://www.erdosproblems.com/148), accessed
 2026-09-17: the problem page (OPEN; last edited 27 September 2025; source keys
@@ -139,8 +147,9 @@ Elsholtz–Planitzer. The fourth,
 [[problems/unit_fractions/E0148/claims/2026_10_10_van_doorn|van Doorn's forum claim of 10 October 2026]],
 is rejected because it does not improve the best known bound: it states
 $F(k)>e^{e^{ck}}$ for some $c>0$, the form of Corollary 1.2's lower half with
-no value of $c$, as a consequence of his write-up on Problem 304, and is a
-sketch (see Lower bound below).
+no value of $c$, as a consequence of his write-up on Problem 304, which does
+not carry out the step; Bloom and van Doorn's expository note of 14 October
+2026 carries it out (see Lower bound below).
 
 **Origin.** Printed p. 32 of the 1980 monograph defines $\mathcal X_n$ as the
 sets $\{x_1,\ldots,x_n\}$ with $\sum1/x_k=1$ and $0<x_1<\cdots<x_n$, says "it
@@ -202,8 +211,16 @@ October 2026 announcing the write-up recorded on
 states $F(k)>e^{e^{ck}}$ as a consequence, through Problem 293's
 $v(k)>e^{e^{ck}}$ from a greedy start that never takes $1/b$, but the
 write-up itself proves only the bound for $N(b)$ of Problem 304 and does not
-carry out this step; with no value of $c$ the post's claim does not improve
-Corollary 1.2, and it is recorded as rejected on
+carry out this step. Bloom and van Doorn's expository note of 14 October 2026
+carries it out: its Theorem 3 states $\log\log v(k)\gg k$ (Section 4, recorded
+under [[problems/unit_fractions/E0293/_index|Problem 293]]), and its Theorem 2,
+$\log\log F(k)\gg k$, follows from $F(k)\ge(v(k)-2)/k$ or from a second
+argument that applies its Theorem 1 to $(Q-1)/Q$ for a product $Q$ of odd
+primes within Konyagin's strategy (Section 3). The note proves no explicit
+constant for these bounds; its Section 5 only remarks, without proof, that a
+constant $c$ in its Theorem 1 would give $1/c$ in Theorems 2 and 3. With no
+value of $c$ the post's claim does not improve Corollary 1.2, and it is
+recorded as rejected on
 [[problems/unit_fractions/E0148/claims/2026_10_10_van_doorn|its claim page]].
 
 **Upper bound.**

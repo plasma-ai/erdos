@@ -1,0 +1,175 @@
+==== Premise page 1 of 3: library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/theorem_1_1.md, at the commit of 2026-11-25T19:22:28Z ====
+---
+[Extraction cut: page metadata removed here (the name field); it is not statement or proof text.]
+title: "Theorem 1.1 (§1.1): under GRH, a small prime outside a proper subgroup of (Z/qZ)^*"
+desc: |
+  Under the generalized Riemann hypothesis, for q >= 3000 and a proper
+  subgroup H of (Z/qZ)^*, the least prime l not dividing q and outside H is
+  at most (log q + B(q))^2, and if no prime below (log q)^2 divides q some
+  prime l <= (log q)^2 lies outside H.
+[Extraction cut: page metadata removed here (the created and updated stamps); it is not statement or proof text.]
+---
+
+***
+
+## Statement
+
+**Theorem 1.1** (§1.1). "Assume GRH. Let $q\geq3000$ be an integer, and let
+$H$ be a proper subgroup of $G=({\mathbb Z}/q{\mathbb Z})^{*}$."
+
+1. Put $A(q)=\max(0,2\log\log q-8/5-\sum_{p\mid q}(\log p)/(p-1))$ and
+   $B(q)=\max(0,2\log\log q+3+2\omega(q)(\log\log q)^2/\log q-2A(q))$,
+   where $\omega(q)$ is the number of distinct prime factors of $q$. The
+   least prime $\ell$ with $\ell\nmid q$ and $\ell\notin H$ satisfies
+   $\ell\le(\log q+B(q))^2$.
+2. "Suppose $q$ is not divisible by any prime below $(\log q)^{2}$. Then
+   there is a prime $\ell\leq(\log q)^{2}$ with $\ell$ not lying in the
+   subgroup $H$."
+
+Logarithms are natural. GRH is the paper's standing hypothesis in the form
+of §2: for a primitive Dirichlet character $\chi$, every zero of the
+completed function $\xi(s,\chi)$ has real part $1/2$, these zeros being
+"precisely the non-trivial zeros of $L(s,\chi)$". The proof of part (2)
+(§3.2) uses Lemmas 2.1 and 2.4, stated under "Assume RH", for $\zeta$, and
+Lemmas 2.2 and 2.3, stated under "Assume GRH" for a primitive character,
+for the primitive character that induces a nonprincipal character modulo
+$q$ trivial on $H$.
+
+Both hypotheses are theorems
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]],
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), as Dependencies below says, so the
+theorem holds unconditionally. For a prime $q\ge3000$ part (2) applies to
+every proper subgroup of $\mathbf F_q^\times$, since $(\log q)^2<q$.
+
+**Source.** Y. Lamzouri, X. Li, K. Soundararajan, Conditional bounds for the
+least quadratic non-residue and related problems, arXiv:1309.3595v1 (2013)
+and v3 (2016); Math. Comp. 84 (2015), no. 295, 2391--2412,
+doi:10.1090/S0025-5718-2015-02925-1. Labels and sections are those of the
+arXiv copies named on the
+[[primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|source card]]:
+the theorem in §1.1, the convention in §2, the proof in §3.
+
+[Extraction cut: the Read status paragraph removed here; 04_premise_standing.txt gives it verbatim.]
+
+## Proof pointer
+
+§3. Lemma 3.1, unconditional, bounds the contribution of the powers of the
+primes dividing $q$. Supposing that every prime $\ell\le X$ with
+$\ell\nmid q$ lies in $H$, the authors take a nonprincipal character $\chi$
+modulo $q$ trivial on $H$, which exists because $H$ is proper, and compare
+upper and lower bounds for the real part of
+$S(X,\chi)=\sum_{n\le X}\Lambda(n)\chi(n)\log(X/n)$: §3.1 with
+$X=(\log q+B(q))^2$ for part (1), and §3.2 with $X\ge(\log q)^2$ for part
+(2), where the lemmas of §2 apply to the primitive character $\tilde\chi$
+inducing $\chi$.
+
+## Dependencies
+
+- The generalized Riemann hypothesis in the paper's form above, as a
+  hypothesis ("Assume GRH"), through Lemmas 2.2 and 2.3 in §3.2. It is
+  proved by `LFunction_eq_zero_re`
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]),
+  which gives real part $1/2$ for every zero of $L(s,\chi)$ with
+  $0<\operatorname{Re}s<1$, every character $\chi$, together with the
+  classical fact that for primitive $\chi$ every zero of $\xi(s,\chi)$ lies
+  in $0<\operatorname{Re}s<1$, as the
+  [[primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/corollary_1_2|Corollary
+  1.2 page]] explains.
+- The Riemann hypothesis, as a hypothesis ("Assume RH", Lemmas 2.1 and
+  2.4). It is proved as `riemannHypothesis`
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+  Lean proof of the Riemann hypothesis]]).
+- Lemma 3.1, unconditional.
+
+[Extraction cut: the section "Bears on" removed here; it concerns other pages of the corpus, not this premise's statement.]
+
+==== Premise page 2 of 3: library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re.md, at the commit of 2026-11-25T19:22:28Z ====
+---
+[Extraction cut: page metadata removed here (the name field); it is not statement or proof text.]
+title: "LFunction_eq_zero_re: the Riemann hypothesis for every Dirichlet L-function"
+desc: |
+  For every modulus N >= 1 and every Dirichlet character chi mod N, primitive
+  or not, every zero of L(s, chi) with 0 < Re s < 1 has real part 1/2.
+[Extraction cut: page metadata removed here (the created and updated stamps); it is not statement or proof text.]
+---
+
+***
+
+**Source.** `theorem LFunction_eq_zero_re` in `src/Main.lean` of the
+development on the
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|source card]],
+with its type `DirichletLZerosOnLine` defined in `src/Statements.lean`; the
+theorem's name and type and the definition are the same at both of the
+card's commits.
+
+[Extraction cut: the Read status paragraph removed here; 04_premise_standing.txt gives it verbatim.]
+
+## Statement
+
+For every integer $N\ge1$, every Dirichlet character $\chi$ modulo $N$ with
+complex values and every complex $s$ with $0<\operatorname{Re}s<1$ and
+$L(s,\chi)=0$, $\operatorname{Re}s=1/2$. Here $L(s,\chi)$ is Mathlib's
+`DirichletCharacter.LFunction χ s`, the continuation of
+$\sum_{n\ge1}\chi(n)n^{-s}$ for $\chi$ itself, so the statement covers every
+character, primitive or not, and for $N=1$ the Riemann zeta function.
+
+The declaration, quoted from `src/Main.lean` without its proof, and the
+definition its type names, quoted from `src/Statements.lean`, read:
+
+```lean
+theorem LFunction_eq_zero_re : DirichletLZerosOnLine
+
+def DirichletLZerosOnLine : Prop :=
+```
+
+[`DirichletLZerosOnLine` is defined in `src/Statements.lean` of the development, at the pinned commit `fcb6eac7534875d32d68030967e2deae6d686151` as at the archive commit; its header line is quoted above, it says that for every N ≥ 1, every Dirichlet character χ modulo N with complex values and every complex s with 0 < Re s < 1 and L(s, χ) = 0 (L(s, χ) Mathlib's `DirichletCharacter.LFunction χ s`), Re s = 1/2, and its full text is to be read at the source.]
+
+[Extraction cut: the section "Standing" removed here; 04_premise_standing.txt gives it verbatim.]
+
+[Extraction cut: the section "Bears on" removed here; it concerns other pages of the corpus, not this premise's statement.]
+
+==== Premise page 3 of 3: library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md, at the commit of 2026-11-25T19:22:28Z ====
+---
+[Extraction cut: page metadata removed here (the name field); it is not statement or proof text.]
+title: "riemannHypothesis: the Riemann hypothesis"
+desc: |
+  Every zero of the Riemann zeta function other than the trivial zeros
+  -2, -4, -6, ... has real part 1/2: Mathlib's RiemannHypothesis, proved.
+[Extraction cut: page metadata removed here (the created and updated stamps); it is not statement or proof text.]
+---
+
+***
+
+**Source.** `theorem riemannHypothesis` in `src/Main.lean` of the
+development on the
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|source card]],
+with the same name and type at both of the card's commits.
+
+[Extraction cut: the Read status paragraph removed here; 04_premise_standing.txt gives it verbatim.]
+
+## Statement
+
+For every complex $s$ with $\zeta(s)=0$ that is not one of
+$-2,-4,-6,\ldots$, $\operatorname{Re}s=1/2$.
+
+The theorem's type is Mathlib's `RiemannHypothesis`. The declaration, quoted
+from `src/Main.lean` without its proof, and Mathlib's definition, quoted from
+`Mathlib/NumberTheory/LSeries/RiemannZeta.lean` (Apache License 2.0) and the
+same at the Mathlib revisions both of the card's commits pin, read:
+
+```lean
+theorem riemannHypothesis : RiemannHypothesis
+
+def RiemannHypothesis : Prop :=
+  ∀ (s : ℂ) (_ : riemannZeta s = 0) (_ : ¬∃ n : ℕ, s = -2 * (n + 1)) (_ : s ≠ 1), s.re = 1 / 2
+```
+
+The hypothesis $s\ne1$ in Mathlib's definition only excludes the pole, where
+Mathlib gives `riemannZeta` a finite value.
+
+[Extraction cut: the section "Standing" removed here; 04_premise_standing.txt gives it verbatim.]
+
+[Extraction cut: the section "Bears on" removed here; it concerns other pages of the corpus, not this premise's statement.]

@@ -8,7 +8,7 @@ desc: |
   up to powers of log log x.
 license: reserved
 created: 2026-09-17T10:33:45Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-11-25T10:59:20Z
 ---
 
 # diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms
@@ -48,8 +48,8 @@ beta-th moments of r(n) up to x agree within a factor
 [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/theorem_5|theorem_5]]: Blomer and Granville's order of the sum over n up to x of r_f(n)^beta for
 every real beta >= 0 in the range where h/g = (log x)^(kappa log 2) with
 kappa <= L: it is x (log x)^(E(kappa,beta) + o(1)) for an explicit
-piecewise exponent E, and, if there are no Siegel zeros, it is
-x (log x)^E(kappa,beta) / g up to a factor (log log x)^O(1).
+piecewise exponent E, and, if there are no Siegel zeros, a hypothesis that
+holds, it is x (log x)^E(kappa,beta) / g up to a factor (log log x)^O(1).
 
 [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/theorem_6|theorem_6]]: Blomer and Granville's bounds for the number N_f(x) of integers up to x
 represented by a form f: under the assumptions of Theorem 5, with kappa
@@ -124,10 +124,17 @@ itself consumes no statement from this source.
   this the range $D\le(\log x)^L$); in the same range, if there are no Siegel
   zeros in the sense of (1.15),
   $\sum_{n\le x}r_f(n)^\beta=x(\log x)^{E(\kappa,\beta)}(\log\log x)^{O(1)}/g$
-  (Theorem 5, p. 7); the upper bounds in (1.1)--(1.3) in their
-  stated ranges and the lower bound in (1.1) for $0\le\kappa\le1/2-\varepsilon$
-  once $D$ is large in terms of $\varepsilon$, under the assumptions of
-  Theorem 5 with $\kappa$ as in the setting above (Theorem 6, p. 8).
+  (Theorem 5, p. 7), and (1.15), the nonvanishing of $L(\sigma,\chi_\delta)$
+  for $\sigma\ge1-c_0/\log D$, holds for every $c_0<(\log3)/2$, since for
+  $D\ge3$ that range lies in $\operatorname{Re}s>1/2$, where no Dirichlet
+  $L$-function vanishes
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]), so this form, (1.16), holds unconditionally;
+  the upper bounds in (1.1)--(1.3) in their stated ranges and the lower bound
+  in (1.1) for $0\le\kappa\le1/2-\varepsilon$ once $D$ is large in terms of
+  $\varepsilon$, under the assumptions of Theorem 5 with $\kappa$ as in the
+  setting above (Theorem 6, p. 8).
 - Corollary 2 (p. 8; proof in section 9.3, pp. 38--41): with $V(x)$ the
   count of $n\le x$ expressible as a sum of two powerful numbers,
   $$

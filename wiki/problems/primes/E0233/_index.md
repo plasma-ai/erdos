@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T09:04:40Z
 ---
 
 # Problem 233
@@ -59,15 +59,23 @@ independent assessment of proof coverage.
 
 The erdosproblems.com commentary (last edited 18 January 2026) records three
 bounds, none of which settles the question. Cramér [Cr36] proved, under the
-Riemann hypothesis, that $\sum_{n\le N}d_n^2\ll N(\log N)^4$. Selberg [Se43]
-sharpened this slightly, again under the Riemann hypothesis, to
-$\sum_{n\le N}d_n^2/n\ll(\log N)^4$. In the other direction the prime number
-theorem gives $\sum_{n\le N}d_n^2\gg N(\log N)^2$, so the conjectured bound
-would be sharp. The conjectured bound would imply $d_n\ll n^{1/2}\log n$ for
-every $n$, which is known only under the Riemann hypothesis. Guy [Gu04],
-Section A8, records the conjecture and Erdős's view that a proof is out of
-reach. None of these results is a claim on the problem, since none proves or
-refutes the upper bound.
+Riemann hypothesis, that $\sum_{p_n\le x}d_n^2\ll x(\log x)^{3+\epsilon}$ for
+every $\epsilon>0$ (printed p. 45), which the commentary records as
+$\sum_{n\le N}d_n^2\ll N(\log N)^4$. Selberg [Se43] sharpened this slightly,
+again under the Riemann hypothesis, to
+$\sum_{n\le N}d_n^2/n\ll(\log N)^4$. The Riemann hypothesis is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so both bounds hold
+unconditionally; neither reaches the conjectured $N(\log N)^2$. In the
+other direction the prime number theorem gives
+$\sum_{n\le N}d_n^2\gg N(\log N)^2$, so the conjectured bound would be
+sharp. The conjectured bound would imply $d_n\ll n^{1/2}\log n$ for every
+$n$; the Riemann hypothesis gives Cramér's
+$d_n\ll\sqrt{p_n}\log p_n$
+([[../library/primes/cramer_1936_order_magnitude_difference_between_consecutive_prime/_index|Cramér's card]]).
+Guy [Gu04], Section A8, records the conjecture and Erdős's view that a proof
+is out of reach. None of these results is a claim on the problem, since none
+proves or refutes the upper bound.
 
 The author-recorded [[research/covering_prime_interfaces/prime_gap_statistics|prime-gap comparison]] isolates the support, moment or uniform limiting information needed for this question and proves the stated elementary reductions. It does not establish the requested prime-gap law.
 
@@ -79,6 +87,8 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
 - [[../library/primes/cramer_1936_order_magnitude_difference_between_consecutive_prime/_index|cramer_1936_order_magnitude_difference_between_consecutive_prime]]
 
 <!-- END problem library links -->

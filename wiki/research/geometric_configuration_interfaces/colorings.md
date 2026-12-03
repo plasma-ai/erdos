@@ -3,7 +3,7 @@ name: research/geometric_configuration_interfaces/colorings
 title: "Finite geometric colorings and nonuniform witness sizes"
 desc: "Compactness supplies finite witnesses for fixed forbidden configurations, but equilateral witness sizes cannot stay bounded near equal scales."
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-19T03:51:30Z
+updated: 2026-11-26T05:30:05Z
 ---
 
 ***
@@ -49,13 +49,23 @@ The two-scale question is settled on
 lead]]. Missing an equilateral side $r$ forces correlation $-1/3$ at distance
 $r$, and a Bessel bound excludes the ratios $x\ge3/2$ and $x\le2/3$ for
 measurable colorings; a unit-circle argument at boundary points excludes the
-remaining ratios $x\ne1$ for measurable colorings. The lead's
+remaining ratios $x\ne1$ for measurable colorings (an unpublished proof of
+the statement this gives for measurable colorings, and of the conjecture, is
+reported:
+[[problems/discrete_geometry/E0173/claims/2026_11_09_bernshteyn_kaul|Bernshteyn and Kaul's claim page]]).
+The lead's
 [[research/leads/equilateral_two_scale/rigidity_extension|rigidity extension]]
 and binary transfer extend this to arbitrary colorings for every real
 $x\ne1$: no two-coloring of the plane misses the equilateral triangles of two
 different sides, so every three distinct points that are not the vertices of
 an equilateral triangle, collinear ones included, have a monochromatic
-congruent copy. The result has a tier-1 independent review with a separate
+congruent copy. Henry Bass's manuscript, in files of 14 October 2026,
+carries two-color, three-point constraints from a coloring to its averaged
+law, with a proof, in its Theorem 2.1, and states the binary transfer for
+triangles with algebraic side ratios as a theorem of equivalence with
+measurable colorings whose proof is headed "Sketch"
+([[problems/discrete_geometry/E0173/claims/2026_11_15_bass|his claim page]]).
+The result has a tier-1 independent review with a separate
 passing grade and an external Lean formalization, and it is the accepted
 Plasma AI claim on Problem 173, on
 [[problems/discrete_geometry/E0173/claims/2026_10_19_plasma_ai|the claim page]].

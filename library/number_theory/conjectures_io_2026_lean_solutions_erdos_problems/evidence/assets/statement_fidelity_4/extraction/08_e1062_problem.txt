@@ -1,0 +1,22 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 1062
+desc: |
+  Asks for the size $f(n)$ of the largest subset of $\{1,\ldots,n\}$ in which no
+  element divides two other distinct elements, and whether $\lim f(n)/n$ is
+  irrational.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 1062
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Let $f(n)$ be the size of the largest subset $A\subseteq
+\{1,\ldots,n\}$ such that there are no three distinct elements $a,b,c\in A$ such
+that $a\mid b$ and $a\mid c$. How large can $f(n)$ be? Is $\lim f(n)/n$
+irrational?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

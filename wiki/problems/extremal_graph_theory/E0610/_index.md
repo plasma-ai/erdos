@@ -3,15 +3,15 @@ name: problems/extremal_graph_theory/E0610
 title: Problem 610
 desc: |
   Asks for estimates of the clique transversal number of an $n$-vertex graph.
-  Proved under erdosproblems.com's PROVED (LEAN) label, with the answer
-  $n-\Theta(\sqrt{n\log n})$: the Joret–Micek–Reed–Smid clique-coloring bound
-  gives the upper bound and Kim's triangle-free graphs the lower bound.
+  Claimed: erdosproblems.com labels it PROVED (LEAN) on the
+  Joret–Micek–Reed–Smid clique-coloring bound, which would give the answer
+  $n-\Theta(\sqrt{n\log n})$, but the published proof of that bound has a gap.
 tags:
 - Graph theory
-status: solved
+status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-29T23:13:01Z
 ---
 
 # Problem 610
@@ -56,38 +56,41 @@ have $\alpha(G)\le9\sqrt{n\log n}$, so $T(n)\ge n-9\sqrt{n\log n}$ for large
 $n$. The erdosproblems.com label PROVED (LEAN) carries a suffix
 explained under Formalization.
 
-**Status.** PROVED (LEAN), the erdosproblems.com label, whose suffix is an
-erdosproblems.com label explained under Formalization. Both displayed questions
-are proved: $T(n)=n-\Theta(\sqrt{n\log n})$. The status-defining source is
+**Status.** Claimed, not established. erdosproblems.com labeled the problem
+PROVED (LEAN) (read 2026-09-19; the suffix is explained under Formalization) on
 Corollary 2 of Joret, Micek, Reed and Smid (Electron. J. Combin. 28 (2021),
-P3.51, refereed and open access). The result and its acceptance evidence are
-recorded on the claim page
-[[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|Joret--Micek--Reed--Smid]],
-from which the frontmatter is derived. The corollary says that every $n$-vertex
-graph has clique chromatic number $O(\sqrt{n/\log n})$, that is, a coloring with
-that many colors in which no clique is monochromatic. The transfer to clique
-transversals is one line, written out below as an authored deduction. The
-complement of a largest color class meets every clique, so
+P3.51, refereed and open access): every $n$-vertex graph has clique chromatic
+number $O(\sqrt{n/\log n})$, that is, a coloring with that many colors in which
+no clique is monochromatic. The transfer to clique transversals is one line,
+written out below as an authored deduction. The complement of a largest color
+class meets every clique, so the corollary would give
 $\tau(G)\le n-\lceil n/\chi_c(G)\rceil\le n-c\sqrt{n\log n}$ for large $n$ and
-some $c>0$. This answers the second question with $c$ and the first with
-$\omega(n)=c\sqrt{\log n}$. The lower bound $T(n)\ge n-9\sqrt{n\log n}$ is Kim's
-Theorem 1.1 (1995, refereed) with the 1992 paper's Lemma 1(b). The 1992 paper's
-own bound is its Theorem 1, $\tau(G)\le n-\sqrt{2n}+\frac32$.
+some $c>0$. That would answer the second question with $c$ and the first with
+$\omega(n)=c\sqrt{\log n}$, and with Kim's lower bound it would give
+$T(n)=n-\Theta(\sqrt{n\log n})$. But the corollary rests entirely on the paper's
+Theorem 1, and the published proof of Theorem 1 has a gap, written out under
+"The gap in the proof of Theorem 1" in the Current assessment: the step that
+reconstructs a run of the coloring algorithm from its log is not justified, and
+an explicit run, due to Ivan Melnyk, shows that it fails as written. Theorem 1
+is not refuted, no correction has been published, and no repair or second proof
+is known. So the result is recorded as a pending claim on
+[[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|Joret--Micek--Reed--Smid]],
+from which the frontmatter is derived. What is proved is the lower bound
+$T(n)\ge n-9\sqrt{n\log n}$ for large $n$ (Kim's Theorem 1.1, 1995, refereed,
+with the 1992 paper's Lemma 1(b)) and the 1992 paper's upper bound
+$\tau(G)\le n-\sqrt{2n}+\sqrt2$ (its Theorem 3; its Theorem 1 gives
+$n-\sqrt{2n}+\frac32$). No complete proof of either displayed question was
+found.
 
-The frontmatter keeps `proved` on the refereed theorem with three
-qualifications, each written out in the Current assessment. First,
-erdosproblems.com's "(LEAN)" suffix attaches to a company-hosted Lean file that
-declares the two theorems it uses (the 2021 corollary and Kim's theorem) with
-`sorry`. So the file is a kernel-checkable derivation of the statement from
-unproved inputs, not a kernel-checked proof of the statement. Second, the
-resolution reached erdosproblems.com through an unrefereed four-page note that a
-thread post credits to GPT-5.4 Pro, while the theorem it rests on is refereed.
-The note and the file are the pending claim on
-[[problems/extremal_graph_theory/E0610/claims/2026_04_21_przemek_chojecki|its own claim page]].
-Third, a thread post of 26 August 2026 reports that GPT-5.6 Sol claims a gap in
-the proof of Theorem 1 of the 2021 paper, from which Corollary 2 is derived. The
-report gives no argument on the page and is examined by no published source. On
-the thread it is unanswered beyond a note that the authors were contacted.
+Two further qualifications do not depend on the gap. First, erdosproblems.com's
+"(LEAN)" suffix attaches to a company-hosted Lean file that declares the two
+theorems it uses (the 2021 corollary and Kim's theorem) with `sorry`. So the
+file is a kernel-checkable derivation of the statement from unproved inputs, not
+a kernel-checked proof of the statement. Second, the resolution reached
+erdosproblems.com through an unrefereed four-page note that a thread post
+credits to GPT-5.4 Pro. The note and the file are the pending claim on
+[[problems/extremal_graph_theory/E0610/claims/2026_04_21_przemek_chojecki|its own claim page]],
+which rests on the same corollary.
 
 **Source.** [erdosproblems.com/610](https://www.erdosproblems.com/610),
 accessed 2026-09-19: the problem page (PROVED
@@ -164,7 +167,11 @@ Erdős Problem #610, https://www.erdosproblems.com/610, accessed 2026-09-19.
   number. J. Combin. Theory Ser. B 134 (2019), 264--284; arXiv:1701.09133
   (v1 31 January 2017, v2 29 June 2018). [JMRS21]'s reference [11], whose
   Theorem 1 is quoted as their Theorem 3 and whose proof theirs adapts; the
-  thread's 18 May 2026 post points to it. Not held.
+  thread's 18 May 2026 post points to it. Read in the second arXiv version;
+  not held. Library home:
+  [[../library/graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/_index|molloy_2019_list_chromatic_number_graphs_small_clique_number]];
+  paged at
+  [[../library/graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/lemma_8|lemma_8]].
 - [LMW23] Lichev, L., Mitsche, D. and Warnke, L., The jump of the clique
   chromatic number of random graphs. Random Structures Algorithms 62 (2023),
   no. 4, 1016--1034, doi:10.1002/rsa.21128 (Crossref record read 2026-09-19);
@@ -251,24 +258,25 @@ Theorem 1 and giving each removed vertex a common new color and its removed
 neighborhood a color of its own (pp. 2--3, followed here). The proof of
 Theorem 1 (pp. 3--7) adapts the proof of Molloy's list-coloring theorem for
 triangle-free graphs ("we make only a few minor adjustments"; the
-acknowledgment thanks Molloy "for most of the proof"); it was read for
-structure only. Acceptance evidence: the Electronic Journal of Combinatorics
-is refereed; the paper was accepted 21 July 2021 and published 10 September
-2021 (its first page and the Crossref record), the Crossref record lists no
-correction, and OpenAlex lists two citing works (2023, both on random
-graphs), neither a correction. Read depth: claims checked for Theorem 1 and
-Corollary 2; Corollary 2's derivation followed; Theorem 1's proof not
-checked.
+acknowledgment thanks Molloy "for most of the proof"). Publication record: the
+Electronic Journal of Combinatorics is refereed; the paper was accepted 21 July
+2021 and published 10 September 2021 (its first page and the Crossref record),
+the Crossref record lists no correction, and OpenAlex lists two citing works
+(2023, both on random graphs), neither a correction. Read depth: claims checked
+for Theorem 1 and Corollary 2; Corollary 2's derivation followed; of Theorem 1's
+proof, the reconstruction step (Lemma 7, p. 6) was checked against Molloy's
+proof and found unjustified, as "The gap in the proof of Theorem 1" below
+records, and the rest was read for structure only.
 
 **The transfer (authored deduction).** Let $q=\chi_c(G)$ and let
 $V(G)=V_1\cup\dots\cup V_q$ be a clique coloring, so that no clique (maximal,
 at least two vertices) lies inside one class. Some class, say $V_1$, has at
 least $\lceil n/q\rceil$ vertices. Every clique has vertices of two colors,
 hence a vertex outside $V_1$, so $V(G)\setminus V_1$ is a clique transversal
-and $\tau(G)\le n-\lceil n/q\rceil$. By Corollary 2 there are $A$ and $n_0$
-with $q\le A\sqrt{n/\log n}$ for $n\ge n_0$, so
-$\tau(G)\le n-\frac1A\sqrt{n\log n}$: the second question has the answer yes
-with any $c<1/A$ for all large $n$, and the first with
+and $\tau(G)\le n-\lceil n/q\rceil$. Corollary 2 gives $A$ and $n_0$ with
+$q\le A\sqrt{n/\log n}$ for $n\ge n_0$, so under the corollary
+$\tau(G)\le n-\frac1A\sqrt{n\log n}$: the second question would have the answer
+yes with any $c<1/A$ for all large $n$, and the first with
 $\omega(n)=c\sqrt{\log n}$. This is the step the erdosproblems.com commentary
 states, the union of every color class but the largest, and Lemma 2 of the note;
 it is written here independently, is elementary, and carries no independent
@@ -282,7 +290,8 @@ large $n$ has a triangle-free graph on $n$ vertices with independence number
 at most $9\sqrt{n\log n}$. In a triangle-free graph the cliques are the
 edges and a clique transversal is a vertex cover, so $\tau(G)=n-\alpha(G)$
 (Lemma 1(b) of [EGT92], p. 282); hence $T(n)\ge n-9\sqrt{n\log n}$ for large
-$n$, and $T(n)=n-\Theta(\sqrt{n\log n})$. This is the sharpness the
+$n$, and with the upper bound from Corollary 2 it would be
+$T(n)=n-\Theta(\sqrt{n\log n})$. This is the sharpness the
 erdosproblems.com commentary asserts. The 1992 paper's own results are
 [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/theorem_1|Theorem 1]],
 $\tau(G)\le n-\sqrt{2n}+\frac32$ (p. 283;
@@ -301,8 +310,8 @@ proofs in [JMRS21] adapt those of Molloy's paper (linking arXiv:1701.09133),
 where a proper formalization should start; a post of 17 July 2026 by the
 same account says that for this reason erdosproblems.com should not call the
 problem proved in Lean. The label was erdosproblems.com's on 2026-09-19; the
-frontmatter's `proved` rests on the refereed theorem, and the suffix is recorded
-as erdosproblems.com's.
+frontmatter's `proved` is the value of the pending claims, and the suffix is
+recorded as erdosproblems.com's.
 
 **The resolution's route (leads with provenance, not status).** The thread,
 oldest first. A post of 21 April 2026 by Przemek Chojecki says that the problem
@@ -323,30 +332,84 @@ credit for solving the problem belongs to the four authors. The note itself
 (the transfer) and Lemma 5 (the triangle-free equality), quotes [JMRS21] and
 [Ki95] as its Theorems 3 and 6 without proof, and closes with Remark 8 that "The
 argument above does not settle" the Erdős--Gallai--Tuza conjecture
-$\tau(G)\le n-f(n)$. The standing rests on [JMRS21] and [Ki95] directly, with
-the transfer written above; the note is the route by which erdosproblems.com
-adopted the answer.
+$\tau(G)\le n-f(n)$. The claimed answer rests on [JMRS21] and [Ki95] directly,
+with the transfer written above; the note is the route by which
+erdosproblems.com adopted it.
 
-**The disputed input (a lead with provenance, not status).** A post of 26
-August 2026 reports that GPT-5.6 Sol claims a gap in the proof of Theorem 1
-of Joret, Micek, Reed and Smid [JMRS21]; it notes that Corollary 2, which
-gives $\chi_c(G)=O(\sqrt{n/\log n})$ and is the result used here to deduce
-$\tau(G)\le n-c\sqrt{n\log n}$, follows from Theorem 1, and that the proofs
-of [LMW23] and [MSV26] use the [JMRS21] bounds as inputs. The post's link
-for the claimed gap is a chat transcript, which is not cited here; the post
-gives no argument on the page and names no step. A post of 15 September 2026
-asks whether the affected authors were contacted, and a reply the same day
-says they were, some time before. No published source examines the claimed gap:
-the proof of Theorem 1 was read for structure only, no erratum or correction
-to [JMRS21] appears in the Crossref record, and the two papers named as
-affected are not held. If a gap were confirmed and not repaired, Corollary 2
-would lose its proof and with it the problem's standing, since no other
-source for $\chi_c(G)=O(\sqrt{n/\log n})$ was found. On 2026-09-19 the
-erdosproblems.com label and commentary had been unchanged since 28 May 2026.
+**The gap in the proof of Theorem 1.** The proof of Theorem 1 ([JMRS21], pp.
+3--7) runs the recoloring algorithm FIX of [Mo19] with one change: when the
+neighborhood $N(v)$ of a flaw's vertex $v$ is recolored, each $u\in N(v)$ draws
+its color uniformly from the list $L^v_u$, which holds Blank and the colors not
+appearing on $N(u)\setminus N(v)$ (p. 4). Termination is proved as in [Mo19], by
+showing that a run can be reconstructed from its last coloring and a short log
+(Lemma 7 of [JMRS21], which is Lemma 8 of [Mo19]) and counting the logs (Lemma
+8, which is Lemma 9 of [Mo19]). In [Mo19] the log records the coloring that a
+step erases on $N(v)$ as an index into the set of assignments from the current
+lists for which one of the two flaws at $v$ holds (arXiv:1701.09133v2, p. 10),
+and the count rests on that set having fewer than $2\Delta^{-4}$ times as many
+members as there are assignments from the lists (p. 11). Molloy's Remark (1) on
+p. 7 points out that his probability lemma is applied to the coloring that was
+on $N(v)$ before the recoloring. In a triangle-free graph the erased coloring is
+an assignment from the lists, because the partial coloring is proper. [JMRS21]
+replaces the lists by $L^v_u$ and checks that these lists do not change during
+the step (p. 6). It does not check that the erased coloring is an assignment
+from them, and it need not be: two adjacent vertices recolored in the same
+earlier step may share a color, so a vertex $u\in N(v)$ can carry a color that
+also appears on $N(u)\setminus N(v)$.
 
-**Search scope.** None of the routes below found a
-correction or retraction of [JMRS21], a published response to the gap claim,
-a second proof of the corollary, or a change of the erdosproblems.com label.
+A run in which this happens: let $q$ be the number of colors and $\Delta$ be
+large. Take independent sets $X$ of $q$ vertices and $U$ of $\Delta-q$ vertices
+with every edge between them, a vertex $b$ joined to all of $X\cup U$, and a
+vertex $v$ joined to all of $U$. The maximum degree is $\Delta$, and the
+cliques are the triangles $\{b,u,x\}$ and the edges $\{v,u\}$. In the all-blank
+coloring the flaw $Z_b$ holds. Its step recolors $N(b)=X\cup U$, where every
+list is full, and with positive probability gives $X$ all $q$ colors and $U$
+all $q$ colors; this is a partial clique coloring, since $b$ and $v$ are blank.
+Now $B_v$ holds, and it is the least flaw in the order of [Mo19] when $v$ has
+the least label. For every $u\in U$ the set $N(u)\setminus N(v)=X\cup\{b,v\}$
+carries all $q$ colors, so $L^v_u=\{\text{Blank}\}$ and the step blanks $U$.
+The coloring it erases is not an assignment from these lists. The set that the
+log indexes is empty, because the only assignment from the lists is all-blank
+and has neither flaw. With $X$ colored in one way, every coloring of $U$ that
+uses all $q$ colors leads to the same coloring after the second step and the
+same sequence of flaws. So the reconstruction fails for this run, and the count
+of Lemma 8 is not justified. Both arXiv versions of the paper have the same
+step.
+
+This is a gap in the proof, not a counterexample to Theorem 1: the run shows
+that the log cannot record what the step erases, not that the algorithm fails
+to stop, and the graph of the run has clique chromatic number 2. The run says
+nothing against the probability bound (Lemma 6) or the fact that every
+recoloring leaves a partial clique coloring (p. 4). Corollary 2 has no proof in
+the paper other than through Theorem 1.
+
+No repair was found here, none is published, and no published source examines
+the gap. The three paragraphs above were reviewed on 2026-11-29 by a reviewer
+and a distinct grader, both Claude Opus 5.5 agents working from fresh contexts,
+with a charge to refute them: the verdict was refutation-failed and the grade
+pass, in a
+[[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/evidence/verify/proof_gap/_index|record]]
+on the paper's library card. The review read the paper in its three editions
+and [Mo19] in its second arXiv version. It covers this one step, as the
+paragraphs describe it, and warrants no tier. The second paragraph differs from
+the reviewed text in one place, the words "the same coloring after the second
+step", a clarification the grade allows. The written argument for the gap and
+the explicit run are Ivan Melnyk's, from his unpublished two-page note *A gap in
+the proof of Theorem 1 of "Tight Bounds on the Clique Chromatic Number"*, sent
+to the maintainers of this corpus: the note's text names no author, the
+attribution is the author's own as given to the maintainers, and the note says
+that it does not claim Theorem 1 false. Earlier, a thread post of 26 August 2026
+reported that GPT-5.6 Sol claimed a gap in this proof and named [LMW23] and
+[MSV26] as works whose proofs use the [JMRS21] bounds; its link is a chat
+transcript, which is not cited here, and it gives no argument on the page. A
+post of 15 September 2026 asks whether the affected authors were contacted, and
+a reply the same day says they were, some time before. On 2026-11-29 the thread
+stood at those eight posts, the Crossref record listed no correction, and the
+arXiv record had no version after the second.
+
+**Search scope.** None of the routes below found a correction or retraction of
+[JMRS21], a published account of the gap, a repair, or a second proof of the
+corollary or of the transversal bound.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab,
   accessed 2026-09-19; the formal-conjectures repository (main, 2026-09-19; no
@@ -368,43 +431,55 @@ a second proof of the corollary, or a change of the erdosproblems.com label.
   to 2025, none on the general bound); the Rényi archive's index (papers to
   1989; [Er94] and [Er99] absent).
 - The primary sources: [JMRS21] pp. 1--8; [EGT92] pp. 279--283 and 285;
-  Kim's Theorem 1.1 as its result page records it.
+  Kim's Theorem 1.1 as its result page records it; [Mo19] in its second arXiv
+  version, pp. 1--13, for the reconstruction step; both arXiv versions of
+  [JMRS21], compared with the journal text at that step.
+- Readings of 2026-11-29: the erdosproblems.com problem page and thread (eight
+  posts, the last of 15 September 2026; the page last edited 28 May 2026); the
+  Crossref record of doi:10.37236/9659 (no update); the arXiv records of
+  2006.11353 (two versions) and 2607.16118 (one version); the community
+  database (proved (Lean), its record last updated 7 June 2026); Semantic
+  Scholar's list of works citing [JMRS21] (six: three on random graphs and
+  three preprints of July 2026 on Erdős--Rogers functions, [MSV26] among them),
+  none a correction or a second proof by its title.
 
-Not searched: MathSciNet, zbMATH, Google Scholar, Semantic Scholar, X. Not
-held: [Er94], [Er99], [Mo19], [LMW23], [MSV26], the arXiv version of
-[JMRS21].
+Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Er94], [Er99],
+[Mo19], [LMW23], [MSV26], the arXiv versions of [JMRS21].
 
-**Remaining gaps.** (1) The gap claim of 26 August 2026 is examined by no
-published source and unresolved on the thread; reopening condition: a published
-correction or
-retraction of [JMRS21], or a written argument for the gap, after which the
-status is re-assessed (a second proof of $\chi_c(G)=O(\sqrt{n/\log n})$ would
-also settle it). (2) The "(LEAN)" label's artifact leaves both inputs
+**Remaining gaps.** (1) The published proof of Theorem 1 of [JMRS21] is
+incomplete at its reconstruction step, so Corollary 2 and both displayed
+questions are without a complete proof. The standing is re-assessed on a
+published correction or repair, a second proof of
+$\chi_c(G)=O(\sqrt{n/\log n})$ or of the transversal bound, or a refutation of
+Theorem 1. (2) The "(LEAN)" label's artifact leaves both inputs
 unproved, and the corpus holds no build of it. (3) [Er94] and [Er99], two of
 erdosproblems.com's three
 source keys, are not held (no open copy identified), so the problem's
 statement in Erdős's own words is known only through the graphs problem
 collection's rendering; [AKS80]'s Theorem 3 is recorded at statement depth
 (the $H(n)$ lower bound is used here only as context).
-(4) Proof coverage: Corollary 2's derivation followed,
-Theorem 1's proof read for structure, Kim's theorem at claims checked on its
-page; the transfer and the triangle-free equality are elementary deductions
-without independent review; no constant is explicit. (5) The journal text of
-[JMRS21] was not compared with the arXiv versions.
+(4) Proof coverage: Corollary 2's derivation followed; of Theorem 1's proof,
+the reconstruction step checked and the rest read for structure; Kim's theorem
+at claims checked on its page; the transfer and the triangle-free equality are
+elementary deductions without independent review; no constant is explicit.
+(5) The journal text of [JMRS21] was compared with the arXiv versions only at
+the reconstruction step, and [Mo19] was read in its second arXiv version, not
+in the journal's.
 
 ## Known results
 
 - [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/corollary_2|Joret--Micek--Reed--Smid 2021, Corollary 2]]
-  (refereed; the accepted
+  (refereed; the pending
   [[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|claim page]]):
-  $\chi_c(G)=O(\sqrt{n/\log n})$; with the transfer above,
-  $\tau(G)\le n-c\sqrt{n\log n}$ for large $n$: both displayed questions
-  answered yes. Derived from
+  $\chi_c(G)=O(\sqrt{n/\log n})$; with the transfer above it would give
+  $\tau(G)\le n-c\sqrt{n\log n}$ for large $n$ and answer both displayed
+  questions. Derived from
   [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/theorem_1|Theorem 1]],
-  the object of the 2026 gap claim.
+  whose published proof has the gap recorded above.
 - [[../library/ramsey_theory/kim_1995_ramsey_number_has_order_magnitude/theorem_1_1|Kim 1995, Theorem 1.1]]
   (refereed) with Lemma 1(b) of [EGT92]: $T(n)\ge n-9\sqrt{n\log n}$
-  for large $n$, so $T(n)=n-\Theta(\sqrt{n\log n})$.
+  for large $n$, which with the corollary would give
+  $T(n)=n-\Theta(\sqrt{n\log n})$.
 - [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/theorem_1|Erdős--Gallai--Tuza 1992, Theorem 1]]
   (refereed): $\tau(G)\le n-\sqrt{2n}+\frac32$; Theorem 3 (card):
   $n-\sqrt{2n}+\sqrt2$ in linear time;
@@ -431,6 +506,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/_index|joret_2021_tight_bounds_clique_chromatic_number]]
 - [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/corollary_2|joret_2021_tight_bounds_clique_chromatic_number / corollary_2]]
 - [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/theorem_1|joret_2021_tight_bounds_clique_chromatic_number / theorem_1]]
+- [[../library/graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/_index|molloy_2019_list_chromatic_number_graphs_small_clique_number]]
+- [[../library/graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/lemma_8|molloy_2019_list_chromatic_number_graphs_small_clique_number / lemma_8]]
+- [[../library/graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/theorem_1|molloy_2019_list_chromatic_number_graphs_small_clique_number / theorem_1]]
 - [[../library/ramsey_theory/ajtai_1980_note_ramsey_numbers/_index|ajtai_1980_note_ramsey_numbers]]
 - [[../library/ramsey_theory/ajtai_1980_note_ramsey_numbers/theorem_3|ajtai_1980_note_ramsey_numbers / theorem_3]]
 - [[../library/ramsey_theory/kim_1995_ramsey_number_has_order_magnitude/_index|kim_1995_ramsey_number_has_order_magnitude]]

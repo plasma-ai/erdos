@@ -1,0 +1,35 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: The Grechuk variant
+[Extraction cut: the title's words on who certified the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+desc: |
+  A Lean 4 proof that infinitely many even integers are not a prime plus at most
+  three powers of $2$, the Grechuk variant.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** Let $S_k$ be the set of natural numbers that are a prime plus at
+most $k$ powers of $2$, with the summand $2^0=1$ and repeated powers allowed.
+The even numbers outside $S_3$ form an infinite set. The theorem proved is the
+formal-conjectures catalog's `Erdos10.erdos_10.variants.grechuk`,
+`({n | Even n} \ Erdos10.sumPrimeAndTwoPows 3).Infinite`, the formal target the
+bounty site Conjectures.io published for the parenthetical remark of the
+erdosproblems.com commentary on
+[[problems/additive_bases/E0010/_index|Problem 10]], credited there to Bogdan
+Grechuk. What it shows about the question is that $k=3$, and so every $k\le3$,
+fails, so any $k$ answering it yes is at least $4$; since the question asks
+whether some $k$ exists, the result is a partial no, the answer no for every
+$k\le3$, which the claim value records. It does not decide whether a larger $k$
+exists.
+
+**Covers.** The Grechuk variant only: infinitely many even integers cannot be
+written as a prime plus at most three powers of $2$, in the convention of the
+formal-conjectures catalog's `sumPrimeAndTwoPows` (exponent zero and repeated
+exponents allowed, which only enlarges the representable set); hence the lower
+bound $k\ge4$ on any $k$ answering the question. Whether any $k$ exists is
+untouched.
+
+[Extraction cut: the page's account of the argument, and its authorship, posting, acceptance, certification, replay-record and dependence paragraphs removed here; the proofs are not under review, and docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

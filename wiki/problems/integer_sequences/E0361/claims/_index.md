@@ -1,10 +1,10 @@
 ---
 name: problems/integer_sequences/E0361/claims
-desc: The 4 claim pages of Problem 361, one per claimant's result; the problem's standing derives from them.
+desc: The 5 claim pages of Problem 361, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-11-25T09:29:52Z
 ---
 
 # problems/integer_sequences/E0361/claims
@@ -29,5 +29,10 @@ formula for $c\ge1$.
 summing to $sT$, so for $c=x/s$ the extremal size is
 $(c/\operatorname{snd}(s)+o(1))n$ along multiples $n$ of $s$ not divisible by
 $\operatorname{snd}(s)$. The Lean files state the $s=2$ bound for $1/3<c<1/2$.
+
+[[problems/integer_sequences/E0361/claims/2026_11_12_matijasevick|2026_11_12_matijasevick]]: Mateo Matijasevick's arXiv preprint of 12 November 2026, with a Lean
+development of part of it, claims that $f_c(n)/n$ has limsup $c/2$ for
+$0<c\le1$, and claims its limits along the $n$ whose least non-divisor is a
+suitable prime power. It is unrefereed and pending.
 
 ***

@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-26T00:27:26Z
 ---
 
 # Problem 428
@@ -58,7 +58,19 @@ Will Sawin observed that the prime number theorem in all intervals
 $[n-n^\delta,n]$, $\delta>0$, would give the answer no. Fan combined that
 argument with the Guth–Maynard prime number theorem in intervals of length
 $x^{\theta}$, $\theta>17/30$, to obtain unconditionally
-$\liminf A(x)/\pi(x)\le17/30$ for every such set.
+$\liminf A(x)/\pi(x)\le17/30$ for every such set. The note results/0428 of
+Manan Gupta's
+[[../library/number_theory/gupta_2026_erdos_problem_notes/_index|erdos-notes collection]],
+first public on 23 November 2026, states $\liminf A(x)/\pi(x)\le1/2$ for
+every such set. It runs Sawin's and Fan's argument with an upper bound for
+the number of primes in a window of length about $\sqrt n(\log n)^3$ below
+$n$, which the Riemann hypothesis for $\zeta$, a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), supplies through Büthe's form of
+Schoenfeld's bound, and calls the result "a two-line consequence of the
+Sawin–Fan forum argument". The collection is AI-assisted and unrefereed, and
+the proof was not checked here. The bound settles no instance of the
+question, so it has no claim page.
 
 ## Known Results
 
@@ -99,5 +111,8 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
+- [[../library/number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
 
 <!-- END problem library links -->

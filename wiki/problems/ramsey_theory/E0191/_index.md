@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T23:40:18Z
 ---
 
 # Problem 191
@@ -250,11 +250,11 @@ label is `src/latest/ErdosProblems/Erdos191.lean` in Boris Alexeev's
 Formalization (committer date 15 September 2026): a file of 62,820 bytes and
 1,403 lines for Lean and Mathlib v4.33.0 that names Rödl as its informal author
 and Codex and GPT-5.6 Sol as its formal authors, imports Mathlib and a
-repository utility module (`Util.Ramsey`), defines `Vertices n` as the subtype
-of `Finset.Icc 2 n`, `weight x` as `(Real.log x)⁻¹`, `Monochromatic G X` as "`X`
-is a clique or an independent set of the simple graph `G`" and
+repository utility module (`Util.Ramsey`), defines `Vertices n` as the integers
+from $2$ to $n$, `weight x` as $1/\log x$, `Monochromatic G X` as "`X` is a
+clique or an independent set of the simple graph `G`" and
 `HasLargeMonochromaticSet C n` as "every simple graph on `Vertices n` has a
-finset `X` that is monochromatic with `C ≤ ∑ x ∈ X, weight x.1`", and states
+finite set `X` that is monochromatic with total weight at least `C`", and states
 `erdos_191 : ∀ C : ℝ, 0 < C → ∃ N : ℕ, ∀ n ≥ N, HasLargeMonochromaticSet C n`
 (line 1272), for which it claims a proof. Its module comment describes the proof
 as "a qualitative finite specialization of the block argument of Rödl and

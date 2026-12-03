@@ -10,7 +10,7 @@ desc: |
   of $\mathbb Q(x)$ for every real $x$.
 license: Apache-2.0
 created: 2026-10-18T02:18:16Z
-updated: 2026-10-19T03:51:30Z
+updated: 2026-11-26T05:30:25Z
 ---
 
 # discrete_geometry/plasma_ai_2026_monochromatic_triangles_two_colorings_plane
@@ -52,6 +52,12 @@ made by `git archive 4a368a6 | gzip -n`.
 ```
 
 The result is credited to Plasma AI, as the README and the blueprint state.
+Henry Bass's manuscript, in files of 14 October 2026, carries two-color,
+three-point constraints from a coloring to its averaged law, with a proof,
+in its Theorem 2.1, and states the binary transfer below for triangles with
+algebraic side ratios as a theorem of equivalence with measurable colorings
+whose proof is headed "Sketch"
+([[../wiki/problems/discrete_geometry/E0173/claims/2026_11_15_bass|his claim page]]).
 The repository's `formalization.yaml` names Jacob Parish as the
 formalization's author, Jacob Parish and Andrew Turner as its responsible
 maintainers, and records that it was written with Claude Code (model

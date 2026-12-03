@@ -6,7 +6,7 @@ desc: |
   W(k+1) - W(k) tends to infinity, by extending a coloring greedily; this is
   Erdős's difference question of 1981, not the problem's main request.
 created: 2026-10-13T10:06:04Z
-updated: 2026-10-13T10:06:04Z
+updated: 2026-11-27T03:33:30Z
 ---
 
 ***
@@ -31,7 +31,9 @@ so $W(k+1)-W(k)\to\infty$ (pp. 35--36).
 
 **Lean.** The paper (p. 36) gives
 [`erdos_138.variants.difference.lean`](https://github.com/google-deepmind/alphaproof-nexus-results/blob/42f344cfa9d57154f36e6b9bef1f71760a438c54/APNOutputs/ErdosProblems/erdos_138.variants.difference.lean)
-(918 lines), cited at the repository commit of 2026-05-19, as the Lean proof.
+(918 lines; Apache License 2.0, the repository's license for its software;
+this card's term is the paper's), cited at the repository commit of 2026-05-19,
+as the Lean proof.
 Its `target_theorem_0` proves `answer(True)` for formal-conjectures'
 `erdos_138.variants.difference`, that `W (k + 1) - W k` tends to infinity,
 with `W` defined as the infimum of the $N$ whose two-colorings of

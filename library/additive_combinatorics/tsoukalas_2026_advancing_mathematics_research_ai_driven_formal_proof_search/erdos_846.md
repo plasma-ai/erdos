@@ -7,7 +7,7 @@ desc: |
   point per edge of the infinite complete graph and the infinite Ramsey
   theorem.
 created: 2026-10-13T10:06:04Z
-updated: 2026-10-13T10:06:04Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 ***
@@ -29,8 +29,10 @@ $\epsilon=1/2$.
 
 **Lean.** The paper (p. 42) gives
 [`erdos_846.lean`](https://github.com/google-deepmind/alphaproof-nexus-results/blob/42f344cfa9d57154f36e6b9bef1f71760a438c54/APNOutputs/ErdosProblems/erdos_846.lean)
-(923 lines), cited at the repository commit of 2026-05-19, as the Lean proof.
-Its `target_theorem_0` proves
+(923 lines; Apache License 2.0, the repository's license for its software;
+this card's term is the paper's), cited at the repository commit of
+2026-05-19, as the Lean proof. Its `target_theorem_0` proves, with the two
+marker comments around the value left out,
 `answer(False) ↔ ∀ᵉ (A : Set ℝ²) (ε > 0), A.Infinite → NonTrilinearFor A ε → WeaklyNonTrilinear A`,
 the statement `erdos_846` of formal-conjectures, whose `NonTrilinearFor A ε`
 asks every finite subset to contain an $\epsilon$-fraction with no three on a

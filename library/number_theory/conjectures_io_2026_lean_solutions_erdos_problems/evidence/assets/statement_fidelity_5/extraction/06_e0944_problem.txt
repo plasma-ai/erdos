@@ -1,0 +1,23 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 944
+desc: |
+  Asks whether, for every $k\geq4$ and $r\geq1$, some $k$-chromatic graph has
+  every vertex critical but no critical set of at most $r$ edges.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 944
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** A critical vertex, edge, or set of edges, is one whose deletion
+lowers the chromatic number.
+
+Let $k\geq 4$ and $r\geq 1$. Must there exist a graph $G$ with chromatic number
+$k$ such that every vertex is critical, yet every critical set of edges has size
+$>r$?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

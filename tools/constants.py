@@ -29,6 +29,27 @@ LEAN_MANIFEST = 'lean/Manifest.json'
 #: the tag vocabulary problem pages draw from; ``None`` leaves the strings to
 #: the site they are copied from, a tuple closes the vocabulary
 PROBLEM_TAGS: tuple[str, ...] | None = None
+#: the optional problem-page key that records the label erdosproblems.com showed
+#: up to 6 October 2026, when it stopped showing labels; ``None`` disables the key
+PROBLEM_LABEL_KEY: str | None = 'erdosproblems_label'
+#: the labels that key takes: Bloom's catalog's labels in lowercase, each bare
+#: or with the Lean or formalized qualifier erdosproblems.com printed beside it
+PROBLEM_LABELS: tuple[str, ...] = tuple(
+    label + qualifier
+    for label in (
+        'open',
+        'proved',
+        'disproved',
+        'solved',
+        'decidable',
+        'verifiable',
+        'falsifiable',
+        'not provable',
+        'not disprovable',
+        'independent',
+    )
+    for qualifier in ('', ' (Lean)', ' (formalized)')
+)
 #: the lead page's required target fields (here the problem numbers a lead attacks)
 LEAD_TARGET_FIELDS = ('problems',)
 #: the keys a lead page must not carry (the lead metadata replaces the status word)

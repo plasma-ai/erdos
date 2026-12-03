@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T23:01:43Z
-updated: 2026-11-04T23:01:43Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Three exponent classes cover the monomials of one linear relation
@@ -118,7 +118,7 @@ verifies, whereas those of the set $\{32^a33^b\}$ span a space of
 dimension at most ten, since they lie in the relation space of fifteen
 vectors spanning a space of dimension five.
 
-**Literature.** No novelty is claimed. Two papers on
+**Literature.** This page makes no claim of priority. Two papers on
 divisibility by polynomials with bounded coefficients treat related
 questions.
 P. Drungilas, J. Jankauskas and J. Šiurys, *On Newman and Littlewood

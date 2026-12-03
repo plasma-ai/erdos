@@ -8,7 +8,7 @@ desc: |
   of solutions for r at least 6 with positive summands.
 license: reserved
 created: 2026-09-28T03:04:00Z
-updated: 2026-10-14T07:41:33Z
+updated: 2026-11-26T21:13:16Z
 ---
 
 # Conjectures.io: the Erdős 939 Lean submission and its formalization-defect review
@@ -66,7 +66,7 @@ type the result page prints as
 True ↔ ∀ r ≥ 4, (Erdos939.Erdos939Sums r).Nonempty
 ```
 
-At that commit formal-conjectures defines
+At that commit formal-conjectures, under the Apache License 2.0, defines
 
 ```lean
 def Erdos939Sums (r : ℕ) :=
@@ -87,8 +87,8 @@ $\{0,1\}$.
 
 The 736-line file has two parts.
 
-Lines 1–677, headed "Infinite r-Powerful Sums", define
-`IsPowerful r n := ∀ p, p.Prime → p ∣ n → p ^ r ∣ n` and prove
+Lines 1–677, headed "Infinite r-Powerful Sums", define `IsPowerful r n`, which
+says that $p^r\mid n$ for every prime $p\mid n$, and prove
 
 ```lean
 theorem infinite_rpowerful_sums (r : ℕ) (hr : 6 ≤ r) :

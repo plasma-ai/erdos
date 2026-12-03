@@ -6,7 +6,7 @@ desc: |
   in some k-term decomposition of one, for large k; claimed, bears on
   Problem 293.
 created: 2026-09-28T03:05:00Z
-updated: 2026-10-07T20:23:45Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 ***
@@ -50,7 +50,10 @@ $1$ that uses $b$ and has at most $2h(n)+1<2c_0(\log\log b)^2\le k$ terms.
 (Real.sqrt ((k : ℝ) / (2 * c0)))) → ∃ A : Finset ℕ, A.card = k ∧ (∀ d ∈ A, 0
 < d) ∧ b ∈ A ∧ ∑ d ∈ A, (1 : ℚ) / d = 1`. Every $b$ in the range lies in the
 set of $k$-term denominators, so $v(k)$ exceeds the bound; $1\notin A$ for
-$k\ge2$. Not built here.
+$k\ge2$. Not built here. The quotation is the
+repository's Lean file at commit `56b455ae6949b76f41292d35829034ebb8663241`, its
+head when read on 2026-11-27; that commit, of 16 September 2026, is its last and
+is older than this card's reading.
 
 ## Dependencies
 

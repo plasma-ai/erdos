@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T06:09:14Z
+updated: 2026-11-29T21:56:47Z
 ---
 
 # Problem 620
@@ -88,12 +88,14 @@ and the deduction is written out on the corollary's result page.
 No refereed source determining the order was found in the search whose scope the
 Current assessment records. The July 2026 preprint that the search found is the
 claim above, which erdosproblems.com had not adopted. This is a bounded negative
-finding about the refereed record, not a certificate of openness. Refereed
-results give more than they print. Corollary 2 of [JMRS21] yields
-$f(n)\ge c\sqrt{n\log n}$ in one line, as the Current assessment records, so the
-gap they leave is of order $(\log n)^{1/2}$. This is subject to the unexamined
-claim of a gap in that paper's Theorem 1, recorded on
-[[problems/extremal_graph_theory/E0610/_index|Problem 610]].
+finding about the refereed record, not a certificate of openness. Corollary 2
+of [JMRS21] would yield $f(n)\ge c\sqrt{n\log n}$ in one line, as the Current
+assessment records, leaving a gap of order $(\log n)^{1/2}$. But the published
+proof of that paper's Theorem 1, from which the corollary is derived, has a
+gap, recorded on
+[[problems/extremal_graph_theory/E0610/_index|Problem 610]]. Theorem 1.1 of
+[OAI26] gives the same lower bound through the neighborhood argument, as the
+Current assessment also records.
 
 **Source.** [erdosproblems.com/620](https://www.erdosproblems.com/620),
 accessed 2026-09-18: the problem page (labeled open, with the note that no
@@ -381,8 +383,8 @@ only the paragraph proving [BoHi91]'s Theorem 1 and the paragraph proving
   print as "observed in [10]", their [10] being [DM14], which prints it with
   this argument (arXiv p. 2), larger by a factor $(\log\log n)^{1/2}$ and
   the best lower bound a refereed paper prints for $f(n)$ (Corollary 2 of
-  [JMRS21] gives more, as recorded under Claims (2026)). Both follow from the
-  corollary as printed (checked on the result page); the two secondary
+  [JMRS21] would give more, as recorded under Claims (2026)). Both follow from
+  the corollary as printed (checked on the result page); the two secondary
   statements differ only in the choice of threshold, and erdosproblems.com
   follows [MuVe24]. Acceptance: Random Structures and Algorithms is refereed.
   The one-paragraph proof of Corollary 1 is followed in full on the result page;
@@ -401,9 +403,14 @@ of [OAI26] states that for each $r\ge4$ there is a constant $c_r>0$ such that
 every $K_r$-free graph on $n$ vertices with average degree $d\ge2$ has
 $\alpha(G)\ge c_rn\ln d/d$. It is accepted with formalized evidence on
 [[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|Problem 802's claim page]];
-the manuscript is unrefereed. No claim page applies it to this problem. The
-lower bound $f(n)\ge c\sqrt{n\log n}$ it bears on already follows in one line
-from Corollary 2 of [JMRS21], subject to the gap claim recorded on Problem 610,
+the manuscript is unrefereed. No claim page applies it to this problem. With it
+in place of Shearer's Corollary 1, the neighborhood argument gives
+$f(n)\ge c\sqrt{n\log n}$ for large $n$: a vertex of degree at least
+$\sqrt{n\log n}$ has a triangle-free neighborhood, since the graph is
+$K_4$-free, and a $K_4$-free graph whose degrees are all below $\sqrt{n\log n}$
+has an independent set of at least $c\sqrt{n\log n}$ vertices by the theorem
+(a deduction made here, not reviewed). The same bound would follow in one line
+from Corollary 2 of [JMRS21], whose proof has the gap recorded on Problem 610,
 and it is the lower half of the pending [MSV26] claim.
 
 **Claims (2026).** One claim postdates the refereed record and is the
@@ -416,16 +423,17 @@ source of this page's derived standing; it is not accepted.
   vertices in which every set of at least $C(s)\sqrt{n\log n}$ vertices
   contains a $K_s$, and the lower bound deduced from the Joret--Micek--Reed--Smid
   theorem on the clique chromatic number. At $s=3$ this determines the order
-  of $f(n)$ up to constants. The lower half is one line from refereed work:
-  Corollary 2 of [JMRS21], accepted on
+  of $f(n)$ up to constants. The lower half would be one line from a refereed
+  paper: Corollary 2 of [JMRS21], pending on
   [[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|Problem 610's claim page]],
   gives every graph on $n\ge n_0$ vertices a coloring with at most
   $A\sqrt{n/\log n}$ colors in which no maximal clique of size at least two
   is monochromatic; every triangle of a $K_4$-free graph is a maximal clique,
   so a largest color class spans no triangle and $f(n)\ge\sqrt{n\log n}/A$.
-  No refereed paper prints this deduction, and it inherits the unexamined
-  claim, recorded on Problem 610's page, of a gap in the proof of the theorem
-  behind the corollary. The new part of the claim is the upper bound. A
+  No refereed paper prints this deduction, and it inherits the gap, recorded
+  on Problem 610's page, in the published proof of the theorem behind the
+  corollary; the lower bound itself also follows from Theorem 1.1 of [OAI26],
+  as recorded above. The new part of the claim is the upper bound. A
   discussion comment of 7 September 2026 reports the preprint as a solution;
   the erdosproblems.com label was OPEN (accessed 2026-09-18) and the page
   carried no update note. The preprint is unrefereed (no journal reference on
@@ -481,9 +489,10 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [DRR14],
 [BoHi91] and [Wo13] were filed after the search.
 
 **Remaining gaps.** (1) Refereed papers print bounds on $f(n)$ between
-$c\sqrt{n\log n/\log\log n}$ and $2^{300}\sqrt n\log n$; Corollary 2 of
-[JMRS21] gives $f(n)\ge c\sqrt{n\log n}$ in one line (subject to the gap
-claim recorded on Problem 610's page), so the open part is a factor
+$c\sqrt{n\log n/\log\log n}$ and $2^{300}\sqrt n\log n$; Theorem 1.1 of
+[OAI26] gives $f(n)\ge c\sqrt{n\log n}$ through the neighborhood argument, and
+Corollary 2 of [JMRS21] would give it in one line (its proof has the gap
+recorded on Problem 610's page), so the open part is a factor
 $(\log n)^{1/2}$. [MSV26] claims the matching upper bound $O(\sqrt{n\log n})$;
 what would settle the order is the refereed publication or documented
 independent acceptance of [MSV26], after which its theorem would be paged and
@@ -541,12 +550,13 @@ journal texts of [MuVe24] and [Kr94] are not compared with the editions read.
   threshold balanced, first printed by
   [[problems/extremal_graph_theory/E0620/claims/2013_08_21_dudek_mubayi|Dudek and Mubayi]],
   the best lower bound a refereed paper prints; Corollary 2 of [JMRS21]
-  gives $f(n)\gg\sqrt{n\log n}$ in one line (Current assessment).
+  would give $f(n)\gg\sqrt{n\log n}$ in one line (Current assessment).
 - [[../library/extremal_graph_theory/openai_2026_logarithmic_independence_bound_clique_free_graphs/theorem_1_1|OpenAI, Theorem 1.1]]
   (2026, unrefereed; accepted with formalized evidence on
   [[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|Problem 802's claim page]]):
   $\alpha\ge c_rn\ln d/d$ for $K_r$-free graphs of average degree $d\ge2$,
-  $r\ge4$; no claim page applies it to this problem (Current assessment).
+  $r\ge4$; with the neighborhood argument it gives $f(n)\gg\sqrt{n\log n}$,
+  and no claim page applies it to this problem (Current assessment).
 - [[problems/extremal_graph_theory/E0620/claims/2026_07_17_morris_sahasrabudhe_verstraete|Morris--Sahasrabudhe--Verstraëte 2026]]
   (claimed, unrefereed): $f(n)=\Theta(\sqrt{n\log n})$.
 - Related: [[problems/extremal_graph_theory/E0533/_index|Problem 533]] uses the

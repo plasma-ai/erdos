@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-11-29T07:51:22Z
 ---
 
 # Problem 354
@@ -291,8 +291,9 @@ and the record was certified on 16 September 2026 with the bounty paid;
 Conjectures.io's second, independent kernel was not run, so the kernel verdict
 rests on one implementation. That certification is reported, not counted: the
 first question is recorded as answered on this corpus's rebuild and kernel
-replay of the file on the repository's pinned toolchain (Lean v4.34.1) and its
-check of the target against the first question, as the claim page records,
+replay of the file on the repository's pinned toolchain (Lean v4.34.1) and a
+graded fresh-context review of 2026-11-29 that found the target to be the first
+question, as the claim page records,
 without refereeing, erdosproblems.com acceptance or formal-conjectures catalog
 agreement (on 2026-09-28 the erdosproblems.com page labeled the problem OPEN,
 last edited 1 December 2025, its proof-claims tab listed one later full-proof
@@ -305,17 +306,19 @@ Erdős 354(levelIndex) proposition", 130 `Source: <name>.lean` sections in
 namespace `Erdos354Formal`, final theorem `target` at line 10148; the
 library card
 [[../library/additive_bases/jenw1n_2026_erdos_354_part_i_lean_proof/_index|jenw1n_2026_erdos_354_part_i_lean_proof]]
-records it. The record page pins the formal-conjectures statement at commit
-`8432eac9` and the task bundle at `6a786f99`, both with the same source type
-hash; neither commit was publicly retrievable on 2026-09-28, so the identity of
-the pinned statement rests on the task bundle's printed type and docstring
-(identical to the default-branch file's, which tags both parts
-`research open`), the shared source type hash, and the proof's own lemmas
-`interleave_even` and `interleave_odd`, which unfold the formal-conjectures
-catalog's `interleave` by `simp` into the two floor sequences and compile only
-against the corrected `n / 2` definition of 3 December 2025, so the kernel
-acceptance itself shows the pinned definition is the corrected one. This
-corpus rebuilt the proof file and replayed its target in the kernel. The file's
+records it. The record's task pins the formal-conjectures statement at commit
+`8432eac9`, through the task bundle at conjectures-tasks commit `275ef482`; a
+bundle of the same statement at conjectures-tasks commit `2a58149e` pins
+`6a786f99`, with the same source type hash. Neither formal-conjectures commit
+was publicly retrievable on 2026-09-28. Conjectures.io builds `8432eac9` from
+the public formal-conjectures commit of 1 September 2026 and an audit patch;
+this corpus's replay reproduced it exactly, rebuilt the proof file and
+replayed its target in the kernel, and found the target's type, and every
+definition its statement reaches, identical to the task's statement (the
+receipt linked from the claim page). The identity of the pinned statement
+rests on that comparison; the pinned `interleave` is the corrected `n / 2`
+definition of 3 December 2025, which the proof's own lemmas `interleave_even`
+and `interleave_odd` unfold by `simp` into the two floor sequences. The file's
 final theorem rests on a reduction chain (a scaling to $\alpha,\beta\ge1$, then
 two criteria on the binary digits of $\alpha$ and $\beta$); the file contains no
 `sorry`, `axiom`, `native_decide`, `unsafe`, `set_option`, `implemented_by`,
@@ -392,8 +395,8 @@ answers, so their unresolved interpretation leaves the problem open.
 comments, proof-claims tab); the community database copy
 (entry 354); conjectures.io (results listing, record `815c1d5f`, its
 solution page and download, the task page, the problems listing with no part
-(ii) task, the conjectures-tasks bundle at the revision pinned on the claim
-page and the conjectures-contribution index);
+(ii) task, the conjectures-tasks bundle of the same statement at commit
+`2a58149e` and the conjectures-contribution index);
 google-deepmind/formal-conjectures (`354.lean` and `AdditivelyComplete.lean`
 on `main`, the revision of 2026-09-27 pinned above; issues and PRs #1309,
 #1330, #1519, #2890, #5243, #5286, #6431, #6433, #6542 through the GitHub

@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T18:27:22Z
+updated: 2026-11-27T00:30:32Z
 ---
 
 # Problem 742
@@ -136,8 +136,8 @@ Problem #742, https://www.erdosproblems.com/742, accessed 2026-09-19.
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/742.lean`](https://github.com/google-deepmind/formal-conjectures/blob/5657b3b9ae1c174fdbab9d9d600b018238ba573c/FormalConjectures/ErdosProblems/742.lean)
-of formal-conjectures, linked at the commit that was the head of `main` on
-2026-09-19 (the file is 5,062 bytes), defines
+of formal-conjectures (Apache License 2.0), linked at the commit that was the
+head of `main` on 2026-09-19 (the file is 5,062 bytes), defines
 `IsDiameter2Critical (G : SimpleGraph V) : Prop := G.diam = 2 ∧ ∀ e ∈ G.edgeSet, (G.deleteEdges {e}).diam ≠ 2`
 and declares
 `erdos_742 : answer(sorry) ↔ ∀ (V : Type*) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsDiameter2Critical G → G.edgeFinset.card ≤ (Fintype.card V) ^ 2 / 4`
@@ -274,7 +274,8 @@ spans $25\le n\le n_0$ except $n=26$, with $n_0$ unknown.
   `plby/lean-proofs`, at its head of 15 September 2026 (the commit Füredi's
   claim page links), holds `src/latest/ErdosProblems/Erdos742.lean`
   (196,156 bytes, 4,376 lines), the file the collection's `furedi_bound`
-  attribute names at its line 4279. Its header says "Informal authors:
+  attribute names at its line 4279. Its header says "Original license: Apache
+  2.0. Note: This file has been modified." and "Informal authors:
   Zoltán Füredi; Statement authors: Formal Conjectures authors; Formal
   authors: Codex, GPT-5.6 Sol" and describes the
   file as "Füredi's sufficiently-large resolution of the Murty--Simon
@@ -284,7 +285,8 @@ spans $25\le n\le n_0$ except $n=26$, with $n_0$ unknown.
   begins by fixing constants ($M=10^8$, $\varepsilon=10^{-10}$) and taking
   $n_0$ as the maximum of $10^6$ and a threshold obtained from an
   "eventually" statement, so it makes no explicit threshold available
-  either; the file ends with an `alias furedi_bound := erdos_742` and a
+  either; the file ends with an alias (line 4376) that also names
+  `Erdos742.erdos_742` as `Erdos742.furedi_bound`, and a
   `#print axioms Erdos742.erdos_742` command whose output is not recorded in
   the file; the file contains no `sorry`. This corpus has not built, audited
   or kernel-checked the development and claims no credit for it; the

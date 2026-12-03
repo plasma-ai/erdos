@@ -5,21 +5,22 @@ desc: |
   Asks how large an infinite set with no element dividing the sum of two larger
   elements can be, in terms of its counting function, its density and its
   reciprocal sum. The first two questions are answered by a refereed
-  construction of 2026, and the reciprocal-sum question is open.
+  construction of 2026, and the third by a kernel-checked Lean proof of 2026
+  that the reciprocal sum always converges.
 tags:
 - Number theory
-status: open
-claim: none
+status: solved
+claim: answered
 parts: [liminf, density, reciprocal_sum]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T22:19:33Z
+updated: 2026-11-29T05:11:12Z
 ---
 
 # Problem 12
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0012/claims/_index|claims/]]: The 6 claim pages of Problem 12, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0012/claims/_index|claims/]]: The 7 claim pages of Problem 12, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -61,10 +62,11 @@ function of order at least $N^{1/2}$ along every $N$; the second asks whether
 every such set is thinner than $N^{1-c}$ infinitely often, for one absolute $c$;
 the third whether the reciprocal sum always converges.
 
-**Status.** Open; the erdosproblems.com label was OPEN. The standing derives
-from the problem's three parts. The first two, the liminf and density questions,
-are answered by an accepted claim and a pending one. The third, the reciprocal
-sum, has no standing claim.
+**Status.** Solved: yes, no and yes; the erdosproblems.com label was OPEN. The
+standing derives from the problem's three parts. The first two, the liminf and
+density questions, are answered by an accepted claim and a pending one. The
+third, the reciprocal sum, is answered yes by an accepted claim: every infinite
+set with property P has $\sum_{n\in A}1/n<\infty$.
 
 There are sets with property P and
 $|A\cap\{1,\ldots,N\}|\ge N/(\log N)^{O(\log\log\log N)}$ for all large $N$.
@@ -99,10 +101,20 @@ and
 [[problems/integer_sequences/E0012/claims/2004_10_08_baier|Baier's claim page]],
 and they answer the second question for that subclass only.
 
-For the third question nothing is proved either way. Every known construction
-has convergent reciprocal sum, and a comment in the thread explains why
-congruence constructions cannot reach divergence. The one proof claim on it for
-every set, of 30 July 2026, is recorded as a rejected partial claim on
+The third question is answered by Will Howe, Grant Huffman, Jensen Kohlmeyer and
+Liam Kruer [HHKK26], in a Lean proof submitted on 6 November 2026 to the bounty
+site Conjectures.io with a manuscript. They prove that one absolute constant
+bounds $\sum_{n\in A}1/n$ for every set with property P, the form Erdős and
+Sárközy conjectured in 1970, so every infinite such set has a convergent
+reciprocal sum. The proof reduces to sets of primes with property P and bounds
+their reciprocal sums uniformly by sieve methods. Conjectures.io certified it on
+11 November 2026. It is recorded as an accepted partial claim on
+[[problems/integer_sequences/E0012/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|its claim page]],
+on this corpus's rebuild and kernel replay of the file and a graded review of
+its formal statement against the question; it is not refereed. Every earlier
+construction has convergent reciprocal sum, and a comment in the thread explains
+why congruence constructions cannot reach divergence. The earlier proof claim on
+the question, of 30 July 2026, is recorded as a rejected partial claim on
 [[problems/integer_sequences/E0012/claims/2026_07_30_ndikum_ndikum|the Ndikums' claim page]].
 Plasma AI proves that the reciprocal sum converges for several classes of sets.
 Among them are the sets whose shared primes, those dividing two elements, have
@@ -111,8 +123,9 @@ bounded pairwise greatest common divisors. It also bounds the partial sums
 $\sum_{a\in A,\,a\le N}1/a$ of every set with property P by $O(\log\log N)$,
 which does not give convergence. This is recorded as a pending partial claim on
 [[problems/integer_sequences/E0012/claims/2026_10_19_plasma_ai|its claim page]],
-author-recorded at tier 0, and settles no part. Neither claim changes the
-standing.
+author-recorded at tier 0, and settles no part; the uniform bound above implies
+its convergence and its $O(\log\log N)$ bound, though not its explicit
+constants. Neither of these two claims changes the standing.
 
 **Source.** [erdosproblems.com/12](https://www.erdosproblems.com/12), accessed
 2026-09-18: the problem page (OPEN, a label erdosproblems.com glosses as open
@@ -199,22 +212,39 @@ Erdős Problem #12, https://www.erdosproblems.com/12, accessed 2026-09-18.
   [drive.google.com](https://drive.google.com/file/d/15oHXNPNx68spt4QttwNx7bCfX7g_7MoO/view);
   Theorems 5.1 and 5.2 and Remark 1.2. Recorded on
   [[problems/integer_sequences/E0012/claims/2026_04_07_sothanaphan|its claim page]].
+- [HHKK26] Howe, W., Huffman, G., Kohlmeyer, J. and Kruer, L., The three parts
+  of Erdős Problem 12: counting functions and reciprocal sums. Manuscript dated
+  5 November 2026, 16 pp., supplied with the Conjectures.io record of their
+  Lean proof of the third part; Theorem 1.3, with its proof in Sections 3--8,
+  gives the uniform reciprocal bound, and Theorems 1.1 and 1.2 expose the first
+  two answers with attribution to [TKS26]. Library home:
+  [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/_index|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums]];
+  result page
+  [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/theorem_1_3|Theorem 1.3]].
+  Recorded on
+  [[problems/integer_sequences/E0012/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|its claim page]].
 
-**Formalization.** Statement only here. The file
+**Formalization.** Statement only in this repository's Lean project; an
+outside Lean proof of the third part has been replayed here (below). The file
 [`ErdosProblems/12.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/12.lean)
-of formal-conjectures, at the commit the link pins (main on 2026-09-18), defines
+of formal-conjectures (Apache License 2.0), at the commit the link pins (main on
+2026-09-18), defines
 `IsGood (A : Set ℕ) : Prop := A.Infinite ∧ ∀ᵉ (a ∈ A) (b ∈ A) (c ∈ A), a ∣ b + c → a < b → a < c → b = c`
 and declares the three parts:
-`erdos_12.parts.i : answer(True) ↔ ∃ A, IsGood A ∧ 0 < liminf (|A ∩ [1,N]| / √N)`
+`erdos_12.parts.i`, that `answer(True)` holds if and only if some $A$ with
+`IsGood A` has $\liminf_N\lvert A\cap[1,N]\rvert/\sqrt N>0$,
 and
-`erdos_12.parts.ii : answer(False) ↔ ∃ c > 0, ∀ A, IsGood A → {N | |A ∩ [1,N]| < N^(1-c)}.Infinite`,
+`erdos_12.parts.ii`, that `answer(False)` holds if and only if some $c>0$ has,
+for every $A$ with `IsGood A`, $\lvert A\cap[1,N]\rvert<N^{1-c}$ for infinitely
+many $N$,
 both `category research solved` with proof `sorry` and a `formal_proof`
 attribute pointing into the fork `mo271/formal-conjectures` at pinned commits,
 [part i at line 810](https://github.com/mo271/formal-conjectures/blob/8d872b465955e46e2d28bc165d186ea41fd0da9e/FormalConjectures/ErdosProblems/12.lean#L810)
 and
 [part ii at line 740](https://github.com/mo271/formal-conjectures/blob/118a6a60df73a9f47d6c89f3cdb3786eaa2e8d0a/FormalConjectures/ErdosProblems/12.lean#L740),
 and
-`erdos_12.parts.iii : answer(sorry) ↔ ∀ A, IsGood A → Summable (fun n : A ↦ 1/n)`,
+`erdos_12.parts.iii`, that `answer(sorry)` holds if and only if
+$\sum_{n\in A}1/n$ converges for every $A$ with `IsGood A`,
 `category research open`. Six further declarations record the 1970 theorems and
 examples and the Schoen and Baier bounds as `research solved` variants with
 `sorry` bodies, and `isGood_example` (the $p^2$ set) as a `textbook` item with a
@@ -222,7 +252,13 @@ examples and the Schoen and Baier bounds as `research solved` variants with
 2026-09-18) records the problem open and the statement formalized, both with
 last update 31 August 2025, and `formal_status` unformalized, without a date; it
 has no field for a formal proof's location. The fork files are described below;
-this corpus has built neither.
+this corpus has built neither. Conjectures.io's task for the third part uses the
+same `IsGood`, at the public commit
+[`7d1a8c99`](https://github.com/google-deepmind/formal-conjectures/blob/7d1a8c9912747679d0093f6d1216420c33ee5ffa/FormalConjectures/ErdosProblems/12.lean)
+with an audit patch that drops the answer marker, so that it states
+`∀ A, IsGood A → Summable (fun n : A ↦ (1/n : ℝ))`; the proof of it that this
+corpus replayed in Lean's kernel is recorded on
+[[problems/integer_sequences/E0012/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|the Howe, Huffman, Kohlmeyer and Kruer claim page]].
 
 ## Current assessment
 
@@ -387,9 +423,28 @@ first builds its set from congruence conditions alone, without the
 progression-free blocks the paper's prose describes. They were read statically,
 not built.
 
-**The third question.** Open. Every construction above has
-$\sum_{n\in A}1/n<\infty$; the thread's barrier remark says why congruence
-blocks cannot do otherwise, and erdosproblems.com's author expects convergence.
+**The third question.** Answered yes, as Erdős and Sárközy conjectured. Every
+construction above has $\sum_{n\in A}1/n<\infty$; the thread's barrier remark
+says why congruence blocks cannot do otherwise, and erdosproblems.com's author
+expects convergence. [HHKK26], Theorem 1.3, proves an absolute constant $C$ with
+$\sum_{n\in A}1/n\le C$ for every set with property P, and a Lean file of 18,875
+lines, submitted with it to Conjectures.io and certified there on 11 November
+2026, proves the formal-conjectures statement of the question and, within the
+same closure, that uniform bound. The argument reduces a finite property-P set
+to an odd primitive one, splits that by largest prime factor into prime fibers
+with property P, and sums the fibers with a random model of prime-factor
+prefixes. The least primes of earlier fibers act as guards that restrict later
+fibers to one class of each opposite residue pair, and sets of primes under $k$
+such guards have reciprocal mass $O(2^{-k}(1+k))$ at the right scale, by
+Brun–Titchmarsh, the large sieve and an incompatibility between separated blocks
+of rough elements; an adapted schedule activates the guards so that the expected
+costs sum. The manuscript credits the reduction to odd primitive sets and the
+guard problem to this wiki's composite-modulus sieve lead, below. This corpus
+rebuilt the file on its pinned toolchain, replayed it in Lean's kernel from an
+empty environment and checked its target against the question, which it implies,
+in both readings of property P; the manuscript's proofs have been read but not
+checked line by line. It is recorded as an accepted partial claim on
+[[problems/integer_sequences/E0012/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|its claim page]].
 The proof-claim tab holds one partial claim, submitted 30 July 2026 by Philip
 Ndikum and Serge Ndikum with Libertas Superintelligence, the system the tab
 names, asserting convergence for every good set through a block decomposition
@@ -405,13 +460,18 @@ a rejected partial claim that does not change the standing; the rest of the
 argument has not been examined.
 
 **Search scope.** The routes below found one refereed account of the 2026
-constructions, [TKS26], and no proof or disproof of the reciprocal-sum
-question or bound for general sets beyond those above.
+constructions, [TKS26], one proof of the reciprocal-sum question, the
+Conjectures.io record with its manuscript [HHKK26], and no other proof or
+disproof of it or bound for general sets beyond those above.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab;
   formal-conjectures at the pinned commit and the two fork files at their
   pinned commits; the community database; the claim repository's head
   commit.
+- Conjectures.io, accessed 2026-11-17: the problem page of part (iii), its
+  record, solution file and attached manuscript, and the task bundle, admission
+  audit and reinstatement log in conjectures-tasks; erdosproblems.ai: the
+  problem's discussion endpoint (no outside claim).
 - arXiv: the API records of 1609.07935 (v1 only; DOI to Monatsh. Math.),
   2301.07065 and 2605.22763 (v2, 8 June 2026); the queries
   `abs:"property P" AND (Sárközy OR Sarkozy OR "two larger")` (two
@@ -430,14 +490,15 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Er95c],
 [Er97], [Er97e], [Er98].
 
 **Remaining gaps.** (1) The answers to the first two questions rest on the
-refereed publication of [TKS26], whose Science text and supplement were not
-read here (the account follows arXiv v2), and on Lean files not built by this
-corpus; this corpus has not reviewed the arguments. (2) The third question is
-open; the only claim on it for every set rests on a false declared axiom and
-is rejected. (3) Four Erdős problem papers erdosproblems.com cites are not
-held; [Er97b] restates the three questions without new results. (4) Proofs are
-compiled as statements only, except Schoen's, followed step by step but not
-independently reviewed.
+refereed publication of [TKS26], whose Science text and supplement were not read
+here (the account follows arXiv v2), and on Lean files not built by this corpus;
+this corpus has not reviewed the arguments. (2) The answer to the third question
+rests on one Lean file, replayed here in Lean's kernel only (Conjectures.io ran
+no second kernel either), and on an unrefereed manuscript, [HHKK26], whose
+proofs have been read but not checked line by line. (3) Four Erdős problem
+papers erdosproblems.com cites are not held; [Er97b] restates the three
+questions without new results. (4) Proofs are compiled as statements only,
+except Schoen's, followed step by step but not independently reviewed.
 
 ## Research
 
@@ -463,8 +524,9 @@ is visible in their block residues and whose blocks have ratio at most $3/2$,
 the kind recorded above, have reciprocal sum at most $\log(3/2)$ plus an
 explicit counting error. An odd-modulus extension and an unproved inverse
 estimate retain that error: certification alone does not give a bound for
-arbitrary sets. Its arguments are author-recorded and unreviewed, and
-neither the uniform bound nor its failure is proved.
+arbitrary sets. Its arguments are author-recorded and unreviewed. The uniform
+bound itself is proved by the Lean file recorded on
+[[problems/integer_sequences/E0012/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|the Howe, Huffman, Kohlmeyer and Kruer claim page]].
 
 <!-- BEGIN problem library links -->
 
@@ -488,6 +550,14 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]
 - [[../library/integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics/_index|erdos_1997_some_old_new_problems_various_branches_combinatorics]]
 - [[../library/integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics/section_9|erdos_1997_some_old_new_problems_various_branches_combinatorics / section_9]]
+- [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/_index|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums]]
+- [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/lemma_3_1|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums / lemma_3_1]]
+- [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/lemma_4_1|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums / lemma_4_1]]
+- [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/lemma_5_1|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums / lemma_5_1]]
+- [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/lemma_5_2|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums / lemma_5_2]]
+- [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/lemma_6_2|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums / lemma_6_2]]
+- [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/proposition_7_3|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums / proposition_7_3]]
+- [[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/theorem_1_3|howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums / theorem_1_3]]
 - [[../library/integer_sequences/schoen_2001_problem_erdos_sarkozy/_index|schoen_2001_problem_erdos_sarkozy]]
 - [[../library/integer_sequences/schoen_2001_problem_erdos_sarkozy/theorem|schoen_2001_problem_erdos_sarkozy / theorem]]
 - [[../library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]

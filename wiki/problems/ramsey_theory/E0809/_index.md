@@ -5,15 +5,15 @@ desc: |
   Asks whether, for every $k\ge3$, the fewest colors that make every $C_{2k+1}$
   rainbow in some $n$-vertex graph with $\lfloor n^2/4\rfloor+1$ edges is
   asymptotically $n^2/8$. Proved by two independent Lean developments built and
-  audited here: the project's claim L17, published first, and Asad Shahab's,
-  filed first on erdosproblems.com.
+  audited here: the project's claim L17, public on GitHub from 24 September
+  2026, and Asad Shahab's, filed on erdosproblems.com on 27 September 2026.
 tags:
 - Graph theory
 - Ramsey theory
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-27T21:16:39Z
 ---
 
 # Problem 809
@@ -54,17 +54,17 @@ every $k\ge4$ and records nothing for $k=3$. The frontmatter standing is derived
 from the claim pages. Two accepted full claims settle the problem on
 `formalized` evidence. Each is a Lean proof of the full statement for every
 $k\ge3$ that this corpus built and audited. No outside review of either proof is
-known. One is Asad Shahab's claim, filed on erdosproblems.com first
-(erdosproblems.com's proof claim 358, before the project's 367, both on 27
-September 2026). It is a seven-cycle proof with a Lean development for every
+known. One is Asad Shahab's claim, filed on erdosproblems.com on 27 September
+2026 (erdosproblems.com's proof claim 358, before the project's 367 of the same
+day). It is a seven-cycle proof with a Lean development for every
 $k\ge3$. That development was built here at its pinned commit and audited clause
 by clause against the Statement (see the Formalization paragraph)
 ([[problems/ramsey_theory/E0809/claims/2026_09_27_shahab|claim page]]). The
 other is the project's claim
 [[theory/ramsey_theory/L17_rainbow_odd_cycle_threshold/_index|L17]], a
 kernel-checked Lean proof of the full statement for every $k\ge3$, public on
-GitHub from 24 September 2026, before Shahab's (see "Outside claims and
-priority"). Its statement was audited by the project's fidelity review and grade
+GitHub from 24 September 2026 (see "Outside claims and dates"). Its statement
+was audited by the project's fidelity review and grade
 of 2026-10-02 (see the Formalization paragraph)
 ([[problems/ramsey_theory/E0809/claims/2026_09_24_plasma_ai|claim page]]). Its
 tier-2 standing is the project's own verification, not community acceptance.
@@ -82,7 +82,7 @@ $\chi_S(n,\lfloor n^2/4\rfloor+1,C_7)\ge cn^2$ and the two-clique coloring that
 its authors say would make $c=1/8$ best possible. No refereed source found
 determines the $C_7$ constant. Shahab's preprint arXiv:2609.38286 (29 September
 2026), unrefereed and not read here, states it (see "Outside claims and
-priority").
+dates").
 
 **Source.** [erdosproblems.com/809](https://www.erdosproblems.com/809),
 accessed 2026-09-18: the problem page (OPEN, marked by erdosproblems.com as not
@@ -126,7 +126,7 @@ formalized, with no formal proof (record last updated 31 August 2025).
 
 Two Lean developments prove the full statement for every $k\ge3$, and this
 corpus built and audited both. Asad Shahab's, posted with erdosproblems.com's
-proof claim 358, filed first there (27 September 2026), proves it as
+proof claim 358, filed there on 27 September 2026, proves it as
 `Erdos809.erdos_809` in the repository `Asad-Shahab/erdos-809-lean`, which this
 corpus built at its pinned commit, the head of 27 September 2026, on 2026-10-08
 (Lean `v4.28.0`, Mathlib `v4.28.0`; exit 0, no errors); the theorem's axioms are
@@ -182,12 +182,12 @@ acceptance; neither the fidelity review nor its grade read the Bucić–Chen–M
 paper, and the $k\ge4$ branch is a closed native proof whose truth does not rest
 on that attribution.
 
-**Outside claims and priority.** On 2026-10-05 Bloom's catalog labeled the
+**Outside claims and dates.** On 2026-10-05 Bloom's catalog labeled the
 problem OPEN (last edited 1 April 2026), credited Bucić, Chen and Ma for $k\ge4$
 only, and its proof-claims tab listed two full proof claims, each a proof of the
 $C_7$ case with a Lean development for every $k\ge3$, both dated 27
-September 2026. Asad Shahab's, erdosproblems.com's proof claim 358, was filed
-first; its Lean development (`Asad-Shahab/erdos-809-lean`) states
+September 2026. Asad Shahab's is erdosproblems.com's proof claim 358; its Lean
+development (`Asad-Shahab/erdos-809-lean`) states
 `Erdos809.erdos_809` for all $k\ge3$, and this corpus built it at its pinned
 commit and audited its statement (see the Formalization paragraph). Shahab's
 preprint arXiv:2609.38286v1 (29 September 2026, "The Burr-Erdős-Graham-Sós
@@ -200,14 +200,13 @@ development as its formal proof. This project's, erdosproblems.com's proof claim
 public on GitHub since 24 September 2026 and registered on the Palomar registry
 on 30 September 2026 as `PALOMAR-2026-09-30-000004` (`plasma-ai/erdos-809`,
 theorem `Erdos809.main_result`, trust level high, automated review outcome
-neutral). The two proofs are independent, and the project's was public first.
+neutral). The two proofs are independent.
 The repository `plasma-ai/erdos-809` was created public on 24 September 2026,
 and its first push, at 23:25 UTC that day, held the whole development: the
 seven-cycle proof assembled with the formalized cases $k\ge4$ into the statement
 for every $k\ge3$. Shahab's repository `Asad-Shahab/erdos-809-lean` was created
 public on 27 September 2026 at 03:47 UTC (GitHub's event records of the two
-repositories, read on 2026-10-14). So the project published first, and Shahab
-filed first on erdosproblems.com. Neither claim has comments, neither is
+repositories, read on 2026-10-14). Neither claim has comments, neither is
 refereed, and the erdosproblems.com label on that date was OPEN; none of this
 changes the standing of L17, whose tier rests on the filed records above and not
 on priority or community acceptance. This corpus has not read Shahab's preprint,
@@ -232,7 +231,7 @@ and Simonovits that the commentary cites as reported in [BEGS89]; it points
 to Problem 810. The thread has one comment (20 March 2026) pointing to
 [BCM26] for $k\ge4$, after which erdosproblems.com was updated; the proof-claim
 tab was empty on 2026-09-18, and on 2026-10-05 it listed two proof claims dated
-27 September 2026 (see "Outside claims and priority"). The community database
+27 September 2026 (see "Outside claims and dates"). The community database
 record says open.
 
 **Origin ([BEGS89]).** The paper defines
@@ -300,7 +299,7 @@ the lower bound $cn^2$ of Theorem 5.1, and the two-clique coloring, which the
 the upper-bound example; no refereed source found states the asymptotic
 constant. Shahab's preprint arXiv:2609.38286 (29 September 2026), unrefereed and
 not read here, states it, and the two Lean developments behind the accepted
-claims prove it (see "Outside claims and priority"). The three papers citing
+claims prove it (see "Outside claims and dates"). The three papers citing
 [BCM26] in the citation index on 2026-09-18 are 2026 preprints on the $P_4$
 version of the problem (two) and on posets (one); by their titles, none concerns
 $C_7$.
@@ -334,10 +333,11 @@ independent review, whose $k\ge4$ instances L17 and Shahab's development both
 formalize; this corpus has not read its proof. (2) $C_7$ is settled in no
 refereed source found, and the search did not cover arXiv abstracts; Shahab's
 preprint arXiv:2609.38286 states the constant but is unrefereed and not read
-here, and the case's proofs are this repository's claim L17 (item 6), published
-first, and Shahab's independent claim, filed first on erdosproblems.com (item
-7). A refereed version of that preprint or of [BCM26] would change the
-literature account above. (3) [Er91], erdosproblems.com's second source, is not
+here, and the case's proofs are this repository's claim L17 (item 6), public on
+GitHub from 24 September 2026, and Shahab's independent claim, filed on
+erdosproblems.com on 27 September 2026 (item 7). A refereed version of that
+preprint or of [BCM26] would change the literature account above. (3) [Er91],
+erdosproblems.com's second source, is not
 held; its p. 398 passage is second-hand. (4) The exact $C_5$ value is attributed
 by the 1989 paper to a paper "to appear" that is not identified here. (5) Proof
 coverage is statements only: claims checked for Theorems 4.1, 5.1 and 1.2 and
@@ -352,10 +352,10 @@ Formalization paragraph), so the claim stands at tier 2 under the fidelity
 review and grade of 2026-10-02 named there, and the frontmatter standing derives
 through its claim page and Shahab's (item 7), each accepted on a formalized
 proof; the literature qualifications in items (1) to (5) are unchanged. (7)
-Priority: the project's development was public on GitHub first, from 24
-September 2026, and Shahab's independent claim, a $C_7$ proof with a Lean
-development for every $k\ge3$, was filed on erdosproblems.com first, as proof
-claim 358 before the project's 367, both on 27 September 2026 (the
+Dates: the project's development was public on GitHub from 24 September 2026,
+and Shahab's independent claim, a $C_7$ proof with a Lean development for every
+$k\ge3$, was filed on erdosproblems.com on 27 September 2026, as proof claim 358
+before the project's 367 of the same day (the
 outside-claims paragraph above); this corpus built Shahab's development at its
 pinned commit and audited its statement on 2026-10-08, and the claim is accepted
 on that formalized proof. L17's standing does not rest on priority.

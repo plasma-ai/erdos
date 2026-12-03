@@ -1,0 +1,19 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 10
+desc: |
+  Asks whether some fixed $k$ makes every large integer the sum of a prime and
+  at most $k$ powers of 2.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 10
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Is there some $k$ such that every large integer is the sum of a
+prime and at most $k$ powers of 2?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

@@ -1,0 +1,16 @@
+Index of the frozen extraction for the proof-gap review
+
+The preparer cut this file on 2026-11-29 (UTC) from the commit of the
+corpus repository committed at 2026-11-29T22:02:20Z, reading the page with
+git show <that commit>:<path>.
+
+The file holds the text of one page at that commit, unchanged except where
+text was removed. Each removal is replaced by one line that begins
+"[Extraction cut:" and says why the text was removed. Every removal is of
+whole lines. Nothing else was added.
+
+Files, each with the repository-relative path and the commit it was cut from:
+
+1. library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/evidence/assets/proof_gap/extraction/01_e0610_problem.txt
+   cut from wiki/problems/extremal_graph_theory/E0610/_index.md
+   at the commit of 2026-11-29T22:02:20Z

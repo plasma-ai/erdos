@@ -6,7 +6,7 @@ desc: |
   character, conductor and height, for finite-order Hecke L-functions over
   Q(sqrt(-3)) and for all Dirichlet L-functions. Claims checked only.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-19T04:18:48Z
+updated: 2026-11-26T00:27:42Z
 ---
 
 ***
@@ -35,6 +35,16 @@ $\operatorname{Re}s=7/8$ is not claimed, and any real zero in $(7/8,1)$ of any
 Dirichlet $L$-function is excluded. The text adds: "The theorem does not
 establish the Riemann hypothesis or its generalized versions, which place
 nontrivial zeros on $\Re s=1/2$" (p. 4).
+
+The assertions for $\zeta$ and for every Dirichlet $L$-function are contained
+in
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]], since $\operatorname{Re}s>1/2$ contains
+$\operatorname{Re}s>7/8$, and so are those of
+[[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_3_1|Theorem 3.1]]
+at $11/12$. The assertion for the finite-order Hecke $L$-functions over $F$
+is not among the Lean theorems and stays the manuscript's unverified claim.
 
 **Source.** OpenAI, *The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane
 Re(s)>7/8*, release folder
@@ -132,33 +142,76 @@ sums is cited and explicitly not used.
 
 The manuscript names no Erdős problem; the rows below are inputs or
 obstruction removals inferred on this page and not stated in the manuscript,
-all unverified here, and each page's status rests on its own acceptance
-evidence.
+and each page's status rests on its own acceptance evidence. Where a row says
+that a bound holds or that a hypothesis is false, it does so through the Lean
+proof of the Riemann hypothesis and of the generalized Riemann hypothesis for
+Dirichlet $L$-functions
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]] and
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), and
+not through the manuscript, whose own claims stay unverified here.
 
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: background
-  only: neither the manuscript nor the page records a deduction from the
-  Dirichlet part for this problem.
+- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: input.
+  The manuscript does not name the problem. Plasma AI's text of 12 October
+  2026
+  ([[../wiki/problems/integer_sequences/E0770/claims/2026_10_12_plasma_ai|its claim page]])
+  takes the Dirichlet part as a hypothesis and states
+  $h(n)\le\max\{P(n),\lceil C(\log n)^8\rceil\}$ for some $C$ and all large
+  $n$, and so the answer yes to the third question for every fixed
+  $\epsilon>0$, with a sketched argument, and a Zenodo note of 24 October
+  2026 under the name Dr Vengy
+  ([[../wiki/problems/integer_sequences/E0770/claims/2026_10_24_dr_vengy|its claim page]])
+  states the same bound under it. The problem page records both as pending
+  partial claims, not reviewed here.
 - [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: background only:
   the Dirichlet part is a claimed zero-free half-plane uniform in the
   modulus, the kind of hypothesis under which small prime primitive roots
   are usually studied; neither the manuscript nor the page records any
   deduction.
 - [[../wiki/problems/diophantine_problems/E0969/_index|Problem 969]]: the $\zeta$
-  case would make $1/\zeta(2s)$ holomorphic in $\operatorname{Re}s>7/16$, the
-  standard route to a power saving below $x^{1/2}$ in $E(x)$; a partial
-  improvement at most, not stated in the manuscript.
+  case, which holds since the Riemann hypothesis is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+  Lean proof of the Riemann hypothesis]]), makes $1/\zeta(2s)$ holomorphic in
+  $\operatorname{Re}s>7/16$, the standard route to a power saving below
+  $x^{1/2}$ in $E(x)$, not stated in the manuscript. The page records that
+  this half-plane gives a weaker power saving than Liu's
+  $E(x)\ll x^{11/35+\varepsilon}$, stated under the Riemann hypothesis and so
+  unconditional.
 - [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]] and
-  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the theorem forbids every
-  real zero in $(7/8,1)$ and so would falsify the "infinitely many Siegel
-  zeros" hypothesis of the conditional constructions on
+  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the "infinitely many
+  Siegel zeros" hypothesis of the conditional constructions on
   [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|the Granville card]]
-  that both pages link; it says nothing about either question itself.
+  that both pages link is false outright
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]); the theorem, which forbids every real zero in
+  $(7/8,1)$, would also exclude those zeros if correct; it says nothing about
+  either question itself.
 - [[integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/unconditional_good_moduli|Fan and Pollack, unconditional good moduli]]:
-  would make that page's exceptional-conductor deletion unnecessary once its
-  $W$ exceeds $8$; the source's GRH-conditional bound (which needs the full
-  Riemann hypothesis for the characters involved, all zeros on
-  $\operatorname{Re}s=1/2$, which a half-plane does not give) is not reached
-  and its unconditional constant $0.6736\log 2$ is unchanged.
+  once that page's $W$ exceeds $8$, the window of its exceptional-conductor
+  deletion lies inside the half-plane Theorem 1.1 claims, which is unverified
+  here; the deletion is unnecessary already for large $x$, since the window
+  lies in $\operatorname{Re}s>1/2$ once $W>2$, where no Dirichlet
+  $L$-function vanishes
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]). The source's GRH-conditional bound needs the
+  full Riemann hypothesis for the characters involved, all zeros on
+  $\operatorname{Re}s=1/2$, which a half-plane does not give; that bound
+  holds, since the generalized Riemann hypothesis for Dirichlet
+  $L$-functions is a theorem
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]);
+  $0.6736\log 2$ is the paper's other bound.
 - [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Blomer and Granville]]:
-  would supply the "no Siegel zeros" hypothesis of Theorem 5 as that card
-  records it; the hypothesis's exact form in the source was not read here.
+  the card's Theorem 5 has a sharper form "when there are no Siegel zeros"
+  (its (1.15), on real primitive characters); that hypothesis holds for any
+  $c_0<(\log3)/2$, since no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+  Lean proof that no Dirichlet $L$-function vanishes in
+  $\operatorname{Re}s>1/2$]]), so that form is unconditional without the
+  manuscript. The problem that card bears on is already disproved, so no
+  status is affected.

@@ -25,7 +25,7 @@ links:
   kind: formalization
   date: 2026-04-21
 created: 2026-10-07T06:54:14Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-11-29T21:56:47Z
 ---
 
 ***
@@ -65,10 +65,12 @@ community database lists that status as of its record's last update of
 is unrefereed, its Lean file proves nothing about the two inputs, and two thread
 posts of 18 May and 17 July 2026 say the formalization essentially assumes what
 it needs to prove and that erdosproblems.com should not call the problem proved
-in Lean. The mathematics the note assembles is that of the accepted claim
+in Lean. The mathematics the note assembles is that of the claim
 [[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|Joret--Micek--Reed--Smid]],
-which carries the problem's standing; the 26 August 2026 gap claim against
-that paper's Theorem 1, recorded there, bears on this claim equally.
+on which the problem's standing rests. That claim is itself pending: the
+published proof of the paper's Theorem 1, from which the corollary is derived,
+has a gap, recorded there and on the problem page. This claim cannot be
+accepted before that one.
 
 **Depends on.**
 [[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|Joret--Micek--Reed--Smid]],

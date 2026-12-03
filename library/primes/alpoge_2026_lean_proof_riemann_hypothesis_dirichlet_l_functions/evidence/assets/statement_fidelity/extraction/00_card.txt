@@ -1,0 +1,108 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: "Alpöge: Lean proof of the Riemann hypothesis and of GRH for Dirichlet L-functions"
+desc: |
+  A Lean 4 development released on 20 November 2026 with a short untitled
+  announcement and no paper, proving the Riemann hypothesis and the
+  generalized Riemann hypothesis for every Dirichlet L-function.
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+  it covers no other L-functions.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Alpöge: Lean proof of the Riemann hypothesis and of GRH for Dirichlet L-functions
+
+[Extraction cut: a navigation link removed here; it does not say what the five theorems are or what they cover.]
+
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|l_function_eq_zero_re]]: For every modulus N >= 1 and every Dirichlet character chi mod N, primitive
+or not, every zero of L(s, chi) with 0 < Re s < 1 has real part 1/2.
+
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re_of_is_primitive|l_function_eq_zero_re_of_is_primitive]]: For every modulus N >= 1 and every primitive Dirichlet character chi mod N,
+every zero of L(s, chi) with 0 < Re s < 1 has real part 1/2: the primitive
+case of LFunction_eq_zero_re.
+
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|l_function_ne_zero_of_half_lt_re]]: For every modulus N >= 1, every Dirichlet character chi mod N and every s
+with Re s > 1/2, L(s, chi) is nonzero, except for the trivial character at
+its pole s = 1; in particular no Dirichlet L-function has a real zero in
+(1/2, 1).
+
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|riemann_hypothesis]]: Every zero of the Riemann zeta function other than the trivial zeros
+-2, -4, -6, ... has real part 1/2: Mathlib's RiemannHypothesis, proved.
+
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_zeta_eq_zero_re|riemann_zeta_eq_zero_re]]: Every zero s of the Riemann zeta function with s not equal to -2(n+1) for
+any natural number n and s not equal to 1 has real part 1/2: the Riemann
+hypothesis with Mathlib's definition unfolded.
+
+***
+
+Levent Alpöge, a Lean 4 development proving the Riemann hypothesis and the
+generalized Riemann hypothesis for Dirichlet $L$-functions, released on 20
+November 2026 as a fourteen-part archive,
+<https://alpo.ge/lean.tar.gz.part01> to
+<https://alpo.ge/lean.tar.gz.part14>, with a four-page announcement,
+<https://alpo.ge/remark.pdf>.
+[Extraction cut: sentences on the publication form and on what the corpus holds removed here; they do not say what the five theorems are or what they cover.]
+
+## Source and versions
+
+[Extraction cut: the Authorship paragraph removed here; it does not say what the five theorems are or what they cover.]
+
+**Name of this card.** The work has no title. This card names it by what it
+proves, the Riemann hypothesis and the generalized Riemann hypothesis for
+Dirichlet $L$-functions, so that its name claims nothing beyond the five
+theorems below.
+
+**The unmodified archive.** Commit
+`40e56bab026552e089d7afcfeff08d2defb9c005` of
+[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis),
+the head of its branch `original` (20 November 2026), holds the submission's
+175,187 Lean modules with their Lake configuration, pinned to Lean
+`v4.33.1` and Mathlib `v4.33.1`; the repository's README calls it the
+unmodified copy of the submission.
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+
+**The cleanup.** The same repository's `main` at commit
+`fcb6eac7534875d32d68030967e2deae6d686151` (25 November 2026) is a community
+cleanup on Lean `v4.37.0-rc1` that merges and renames files. The five
+theorems keep their names and types, and the four definitions in
+`src/Statements.lean` that state them are unchanged from the archive.
+Declaration names and paths cited in this library are read at this commit;
+since paths differ between the two commits, every citation names a
+declaration.
+
+[Extraction cut: the Terms paragraph (licensing and quotation terms) removed here; it does not say what the five theorems are or what they cover.]
+
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+
+## Scope
+
+The theorems concern the Riemann zeta function and the Dirichlet
+$L$-functions $L(s,\chi)$ of every modulus and every character, primitive or
+not, and nothing else. Through the classical factorization of the Dedekind
+zeta function of an abelian number field into Dirichlet $L$-functions, they
+also place the zeros of those zeta functions in the critical strip on
+$\operatorname{Re}s=1/2$. They say nothing about Dedekind zeta functions of
+non-abelian number fields, Hecke $L$-functions of number fields other than
+$\mathbb Q$, or Artin, Hasse--Weil and other automorphic $L$-functions, except
+where such a function is a product of Dirichlet $L$-functions. A result whose
+hypothesis concerns one of those stays conditional.
+
+## The five theorems
+
+All five are declared in `src/Main.lean`, with the propositions they prove
+defined in `src/Statements.lean` or, for the first, in Mathlib.
+
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|riemannHypothesis]]:
+  every zero of $\zeta$ other than $-2,-4,-6,\ldots$ has real part $1/2$.
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_zeta_eq_zero_re|riemannZeta_eq_zero_re]]:
+  the same statement with Mathlib's definition written out.
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|LFunction_ne_zero_of_half_lt_re]]:
+  no Dirichlet $L$-function vanishes in $\operatorname{Re}s>1/2$, apart from
+  the pole of the trivial character at $s=1$.
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|LFunction_eq_zero_re]]:
+  every zero of a Dirichlet $L$-function with $0<\operatorname{Re}s<1$ has
+  real part $1/2$.
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re_of_is_primitive|LFunction_eq_zero_re_of_isPrimitive]]:
+  the same for primitive characters.
+
+[Extraction cut: the "Bears on" section removed here; it concerns other pages of the corpus, not the statements under review.]

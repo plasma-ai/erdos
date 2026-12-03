@@ -1,0 +1,58 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Lean disproof at girth five and seven colors
+desc: |
+  Kohlmeyer and Kruer's
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+gives finite graphs of arbitrarily large
+  chromatic number whose four-cycle-free subgraphs are $6$-colorable. Hence no
+  $f(7,5)$ exists.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The answer is no. For every $M$ there is a finite graph $G$ with
+$\chi(G)>M$ such that every subgraph of $G$ containing no four-cycle is
+$6$-colorable. The graphs are triangle-free, so their subgraphs of girth at
+least $5$ are exactly their four-cycle-free subgraphs; hence no finite $f(7,5)$
+exists, the universal question fails at $r=5$ and $k=7$, and the same family
+refutes every $r\ge5$ with $k\ge7$. The $r=4$ case is Rödl's theorem
+([[problems/graph_coloring/E0108/claims/1977_06_01_rodl|its claim page]]),
+and the cases $r\ge5$ with $2\le k\le6$ are not decided by this result; a
+later expository note sharpens the bound to $3$ (see the
+[[problems/graph_coloring/E0108/claims/2026_09_30_nguyen_walczak|Nguyen–Walczak
+page]]).
+
+[Extraction cut: the page's Submission note removed here: a lead-in and a quotation of a forum post, with no statement text of this page's own.]
+[Extraction cut: the page's account of the argument removed here; the proofs are not under review.]
+[Extraction cut: the page's paragraph on the claimants and their postings removed here; authorship and postings are not statement text.]
+**Formal statement.** The file's final theorem is the negation of the
+statement `Erdos108.erdos_108` of formal-conjectures (the
+[formal-conjectures
+file](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/108.lean)
+at its revision of 18 September 2026; the formal-conjectures commit the
+Conjectures.io record names does not resolve in the public repository, and the
+record page displays the same statement), whose Lean form matches the wording
+clause by clause. Its $r$, $k$ and $f$ are natural numbers: $k$ and $f$ carry
+natural-number annotations, and $r$ occurs only in $r\ge4$ and in a comparison
+with Mathlib's `SimpleGraph.girth`, which is natural-number valued (Mathlib's
+`Mathlib/Combinatorics/SimpleGraph/Girth.lean`, the definition `girth`, at the
+revision `lean/lake-manifest.json` pins); the extended-natural girth is
+Mathlib's separate `egirth`, which the statement does not use. `girth` is the
+length of a shortest cycle, with the value $0$ for an acyclic graph, where the
+wording's convention gives a forest infinite girth. The two differ only on
+acyclic subgraphs, whose chromatic number is at most $2$: for $k\ge3$ the
+difference is immaterial, and at $k=2$ both forms hold, since a graph of
+chromatic number at least $r$ contains a cycle of length at least $r$. So the
+negation the target states is the negation of the Statement, a non-trivial
+disproof. The proof instantiates $r=5$ and $k=7$, and its counterexamples are
+finite graphs lifted to every universe, so the refutation holds under both a
+finite-graph and an all-graphs reading of "every graph".
+
+[Extraction cut: the opening of the page's Acceptance paragraph (the rebuild, the replay, the axioms and the check of the target's type) removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+The file derives the target from the lemma
+`Bounty.counterexample_family`, which the kernel replayed with it: for every $M$
+it gives a graph of chromatic number at least $M$ all of whose subgraphs of
+girth at least $5$ are $6$-colorable.
+[Extraction cut: the rest of the page's Acceptance paragraph and its certification, forum and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

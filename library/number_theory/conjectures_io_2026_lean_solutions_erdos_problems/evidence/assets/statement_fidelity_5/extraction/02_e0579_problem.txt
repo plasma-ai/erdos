@@ -1,0 +1,50 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 579
+desc: |
+  Asks whether, for fixed $\delta>0$ and large $n$, every $K_{2,2,2}$-free graph
+  on $n$ vertices with at least $\delta n^2$ edges has an independent set of
+  size $\gg_\delta n$.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 579
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Let $\delta>0$. If $n$ is sufficiently large and $G$ is a graph
+on $n$ vertices with no $K_{2,2,2}$ and at least $\delta n^2$ edges then $G$
+contains an independent set of size $\gg_\delta n$.
+
+**Formulation.** The erdosproblems.com wording, accessed 2026-09-18 (the page
+shows no last-edited date). $K_{2,2,2}$ is the complete tripartite graph with
+three classes of two vertices, the octahedron graph (the 1983 source calls it
+"the two by two Turán graph"). The statement claims: for every $\delta>0$ there
+is $c(\delta)>0$ such that every $K_{2,2,2}$-free graph on $n$ vertices with at
+least $\delta n^2$ edges has independence number at least $c(\delta)n$ once $n$
+is large. In the sources' language this is the assertion that the Ramsey--Turán
+number $\mathrm{RT}(n;K_{2,2,2};o(n))$, the largest number of edges of a
+$K_{2,2,2}$-free graph on $n$ vertices with independence number $o(n)$, is
+$o(n^2)$: the critical number $c(K_{2,2,2})$ of the 1983 paper, the
+$\theta(K_{2,2,2})$ of Balogh and Lenz and the Problem C of Liu, Reiher,
+Sharifzadeh and Staden ("Is $\mathrm{RT}_2(n,K_{2,2,2},o(n))=o(n^2)$?") all
+ask whether this quantity divided by $n^2$ tends to $0$. The two forms are
+the same statement (an elementary check made here: erdosproblems.com's claim
+says that for every $\delta$ some $c$ makes
+$\mathrm{RT}(n;K_{2,2,2};cn)<\delta n^2$ for large $n$, and
+$\theta(K_{2,2,2})=0$, with
+$\theta(H)=\lim_{\epsilon\to0}\lim_{n\to\infty}\mathrm{RT}(n,H,\epsilon n)/n^2$,
+says the same with $\epsilon$ for $c$). The related
+[[problems/extremal_graph_theory/E0533/_index|Problem 533]] forbids $K_5$ and asks
+for a large triangle-free set instead of an independent set.
+
+[Extraction cut: the page's Status, Provenance, Source and References paragraphs removed here; docs/verification.md places status and standing text outside a reviewer's subject, and the rest is not the Statement or its formulation.]
+**Formalization.** Statement only. The file
+[`ErdosProblems/579.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/579.lean)
+of formal-conjectures (Apache License 2.0; main as fetched 2026-09-18, the link
+pinned to that revision) defines `octahedron` as
+`completeMultipartiteGraph (fun _ : Fin 3 => Fin 2)` and declares
+`erdos_579 : answer(sorry) ↔ ∀ δ : ℝ, 0 < δ → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, ∀ G : SimpleGraph (Fin n), octahedron.Free G → δ * (n : ℝ) ^ 2 ≤ G.edgeFinset.card → c * n ≤ (G.indepNum : ℝ)`
+[Extraction cut: the rest of the page's Formalization paragraph (the declaration's catalog tags, a variant, outside databases and the record) and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject.]

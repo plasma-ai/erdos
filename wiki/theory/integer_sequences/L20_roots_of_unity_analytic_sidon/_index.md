@@ -25,7 +25,7 @@ tier: 2
 depends_on: []
 lean: Erdos.L20.claim
 created: 2026-09-25T22:01:44Z
-updated: 2026-10-16T07:31:20Z
+updated: 2026-11-26T19:47:03Z
 ---
 
 # The complex roots of unity form an analytic Sidon set
@@ -146,7 +146,12 @@ meaning: its declaration `Erdos.L20.statement`, every definition it reaches, its
 manifest row over every field both rows carry except `module`, and the
 `statement:` field above. A later change under `lean/` does not lower this card;
 only a change that ends coverage is listed here, with what it touched, until the
-claim is re-graded, and none is listed. The carry-forward check last ran on 2026-10-16, over that day's tree, and found the statement unchanged in meaning. Any change to the `statement` field, to
+claim is re-graded, and none is listed. A later change removed one
+line of code from the claim's Lean file, `set_option autoImplicit false`, which
+repeated the project's own setting: the statement and the proofs are unchanged,
+and the inputs are unchanged. The
+carry-forward check last ran on 2026-11-26, over that day's tree, and found the
+statement unchanged in meaning. Any change to the `statement` field, to
 `Erdos.L20.statement` or to a definition it reaches is a new subject the grade
 does not cover. The
 [[theory/integer_sequences/L20_roots_of_unity_analytic_sidon/evidence/verify/statement_fidelity/_index|record]]

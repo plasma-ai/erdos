@@ -1,0 +1,50 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Lean proof of Szabó's linear-error asymptotic for Problem 272
+desc: |
+  A Lean proof,
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+  shows that the largest family with pairwise nonempty progression intersections
+  has $N^2/2+O(N)$ members. This answers Szabó's linear-error question but does
+  not give the exact value.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** Let $t(N)$ be the largest number of subsets of $\{1,\ldots,N\}$
+whose pairwise intersections are all nonempty arithmetic progressions, the
+quantity [[problems/additive_combinatorics/E0272/_index|Problem 272]] asks
+for. The Lean proof establishes
+
+$$
+t(N)=\frac{N^2}{2}+O(N),
+$$
+
+through the bounds $\binom N2+1\le t(N)\le\binom N2+22051N$ for all large
+$N$. This answers yes Szabó's linear-error question, the second of the two
+questions in Section 6 of Szabó's 1999 paper
+([[problems/additive_combinatorics/E0272/claims/1999_07_01_szabo|Szabó's claim page]]),
+whether $t(N)=\binom N2+O(N)$, and sharpens Szabó's error term
+$O(N^{5/3}(\log N)^3)$ to a linear one. The formal statement proved is the
+variant `Erdos272.erdos_272.variants.szabo_strong` of the
+formal-conjectures file for the problem, at the formal-conjectures commit the
+bounty task pinned: with `IsArithInterSet N A` requiring
+$A\subseteq\mathcal P(\{1,\ldots,N\})$ and every pair of distinct members to
+intersect in a progression of some length $l>0$ (one- and two-element sets
+counted as progressions, as erdosproblems.com's own $\binom N2+1$ example
+presumes) and `maxArithInterCard N` the attained supremum of $|A|$, the
+statement is that $t(N)-N^2/2=O(N)$ with real subtraction and a two-sided big-O.
+[Extraction cut: the Claim section's account of the proof and of the record's authorship removed here; the proofs are not under review, and authorship is not statement text.]
+
+**Covers.** The linear-error asymptotic $t(N)=N^2/2+O(N)$ alone. The exact
+value of $t(N)$ for general $N$, which the erdosproblems.com question asks for
+and which is reported only for $3\le N\le12$ (by computations posted on the
+erdosproblems.com discussion thread in August 2025 for $N\le9$, and by Yang's
+unrefereed preprint, which adds $N=10,11,12$; see
+[[problems/additive_combinatorics/E0272/claims/2026_07_25_yang|Yang's claim page]]),
+and Szabó's kernel conjecture, that every extremal family has a common
+element, are not addressed;
+[Extraction cut: the sentence's closing words on what a site's review note says, and a sentence on the problem's standing, removed here; docs/verification.md places review-report and standing text outside a reviewer's subject.]
+
+[Extraction cut: the page's dependence, acceptance, certification and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

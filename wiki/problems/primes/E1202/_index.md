@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T03:43:48Z
+updated: 2026-10-14T01:26:25Z
 ---
 
 # Problem 1202
@@ -116,8 +116,12 @@ authors; imports
 `BoundedGaps.PrimeNumberTheorem.Analytic.PrimeCounting` and Mathlib;
 defines `survivors n p A` as the integers in `Finset.Icc 1 n` outside every
 `A i` modulo `p i`, and
-`def Erdos1202Statement : Prop := ∀ ε η : ℝ, 0 < ε → 0 < η → ∃ k : ℕ, 0 < k ∧ ∀ (n : ℕ) (p : Fin k → ℕ) (A : (i : Fin k) → Finset (ZMod (p i))), (∀ i, (p i).Prime) → StrictMono p → (∀ i, (p i : ℝ) < (n : ℝ) ^ (1 - ε)) → (∀ i, (A i).card = (p i - 1) / 2) → ((survivors n p A).card : ℝ) ≤ ε * n`
-(lines 48--56), with the docstring "The source quantifies both `ε` and
+`def Erdos1202Statement : Prop` (lines 48--56), that for all
+$\varepsilon,\eta>0$ there is $k\ge1$ such that for every $n$, every increasing
+sequence of $k$ primes $p_i<n^{1-\varepsilon}$ and every choice of
+$(p_i-1)/2$ residues modulo each $p_i$, at most $\varepsilon n$ integers of
+$[1,n]$ (`survivors n p A`) avoid every chosen class, with the docstring "The
+source quantifies both `ε` and
 `η`, but its displayed upper bound uses `ε`; we preserve that quantifier
 structure exactly"; defines `upperHalf p`, the residues whose least
 nonnegative representative is at least `(p + 1) / 2`, of cardinality

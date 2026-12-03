@@ -13,7 +13,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-11-29T06:48:05Z
 ---
 
 # Problem 18
@@ -131,9 +131,9 @@ every real $\varepsilon>0$, for all sufficiently large $n$ (`∀ᶠ … in atTop
 $h(n!)<n^{\varepsilon}$ with a real power of the cast. `practicalH` is $h$ under
 the fresh-set reading, so this is exactly question (b), and it says nothing
 about $(\log n)^{O(1)}$ or about general practical $m$. In the accepted file,
-`theorem exact_target_type` at line 4 proves by `rfl` that the target type is
-this proposition; `theorem target` at line 14040 closes it as
-`erdos18b_of_weighted_dyadic_mixing weighted_dyadic_mixing`, where
+`theorem exact_target_type` at line 4 proves by reflexivity that the target type
+is this proposition; `theorem target` at line 14040 closes it by applying
+`erdos18b_of_weighted_dyadic_mixing` to `weighted_dyadic_mixing`, where
 `WeightedDyadicMixing` (line 2472) is a Fourier-decay property of product
 measures built from sets of odd integers on the cyclic groups $\mathbb Z/2^J$,
 `erdos18b_of_weighted_dyadic_mixing` (line 2580) derives the target from it and
@@ -157,11 +157,12 @@ its verdict rests on a single kernel; its kernel check, review, certification
 and payment are reported, not counted. Acceptance rests on this corpus's rebuild
 of the file on the repository's pinned toolchain (Lean v4.34.1), its kernel
 replay of everything the target depends on with only `propext`,
-`Classical.choice` and `Quot.sound`, and its check that the target is the second
-question, as for the Conjectures.io proofs recorded for Problems 14, 96, 653 and
-859; no refereed publication exists, and the erdosproblems.com curator's post of
-27 September 2026 on the erdosproblems.com proof-claims tab is explicitly not a
-verification. The result is recorded as an accepted partial claim on
+`Classical.choice` and `Quot.sound`, as for the Conjectures.io proofs recorded
+for Problems 14, 96, 653 and 859, and a graded fresh-context review of
+2026-11-29 that found the target to be the second question; no refereed
+publication exists, and the erdosproblems.com curator's post of 27 September
+2026 on the erdosproblems.com proof-claims tab is explicitly not a verification.
+The result is recorded as an accepted partial claim on
 [[problems/divisors/E0018/claims/2026_09_16_jenw1n|its claim page]]; the
 page-level standing stays open because the third question is not settled.
 

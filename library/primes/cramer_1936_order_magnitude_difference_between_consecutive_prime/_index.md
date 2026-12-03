@@ -5,7 +5,7 @@ desc: |
   p)^2) and proves conditional bounds limiting how often large gaps occur.
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-07T20:53:40Z
+updated: 2026-11-25T07:03:43Z
 ---
 
 # primes/cramer_1936_order_magnitude_difference_between_consecutive_prime
@@ -45,6 +45,13 @@ Theorem III (printed p. 45) he derives on RH that sum_{p_n <= x} (p_{n+1} -
 p_n)^2 = O(x (log x)^{3+epsilon}) for every epsilon > 0, the conditional bound
 that Problem 233 on the sum of the squared prime gaps asks to improve.
 
+The Riemann hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so Cramer's results proved on it hold
+unconditionally: p_{n+1} - p_n = O(sqrt(p_n) log p_n), the frequency bounds of
+Theorem II, the convergence in Theorem III(b) for lambda > 4 and the
+square-sum bound.
+
 Source: <https://matwbn.icm.edu.pl/ksiazki/aa/aa2/aa212.pdf>.
 
 **Bears on.** [[../wiki/problems/primes/E0233/_index|#233]]
@@ -56,10 +63,13 @@ Source: <https://matwbn.icm.edu.pl/ksiazki/aa/aa2/aa212.pdf>.
 - Theorem II: Under the Riemann hypothesis, an upper bound for the frequency of
   prime intervals with p_{n+1} - p_n > p_n^a (log p_n)^b, for 0 <= a <= 1/2 and
   b >= 0; in particular the sum of gaps exceeding (log p_n)^3 over p_n <= x is
-  O(x / log log x) = o(x).
+  O(x / log log x) = o(x); the Riemann hypothesis is a theorem, so this holds
+  unconditionally.
 - Theorem III(b): The series sum (p_{n+1}-p_n)^2 / (p_n (log p_n)^lambda)
   diverges for lambda <= 2, and on the Riemann hypothesis it converges for
-  lambda > 4.
+  lambda > 4; the Riemann hypothesis is a theorem, so the convergence holds
+  unconditionally.
 - Square sum (printed p. 45, from (57)): On the Riemann hypothesis,
   sum_{p_n <= x} (p_{n+1} - p_n)^2 = O(x (log x)^{3+epsilon}) for every
-  epsilon > 0.
+  epsilon > 0; the Riemann hypothesis is a theorem, so this holds
+  unconditionally.

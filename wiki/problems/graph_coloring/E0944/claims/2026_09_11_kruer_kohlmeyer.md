@@ -30,7 +30,7 @@ links:
   kind: preprint
   date: 2026-09-18
 created: 2026-10-07T07:57:32Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-11-29T07:20:43Z
 ---
 
 ***
@@ -54,10 +54,18 @@ clause: chromatic number equal to $k$, every vertex critical (deleting it
 strictly lowers the chromatic number) and every set of edges whose deletion
 strictly lowers the chromatic number of cardinality greater than $r$. Its one
 looser clause is the object, since the existential ranges over graphs on any
-type while the problem's convention is finite graphs; it is not exploited,
-because every witness in the proof is a finite graph, so the finite-graph
-reading is established as well. The proof also covers $r=0$, which the wording
-does not ask.
+type while the problem's convention is finite graphs. The looseness is only
+apparent: every graph that satisfies the formal predicate is finite. Its
+chromatic number is the finite number $k$, so it is not $(k-1)$-colorable,
+and by the de Bruijn–Erdős theorem some finite set $F$ of its vertices induces
+a subgraph that is not $(k-1)$-colorable. A vertex $v$ outside $F$ would leave
+that subgraph inside $G-v$, so $G-v$ would still have chromatic number at least
+$k$, against the criticality of $v$. So every vertex lies in $F$, and the formal
+statement is the finite-graph question. This argument uses only the predicate's
+first two clauses, chromatic number $k$ and every vertex critical; it is this
+corpus's own remark, author-recorded; no source was searched for it. Every
+witness in the proof is a finite graph as well. The proof also covers $r=0$,
+which the wording does not ask.
 
 **The proof.** All three cases, $k=4$, $k=5$ and $k\ge6$, pass through one
 bridge lemma: a finite graph in which every vertex admits a $(k-1)$-coloring
@@ -103,9 +111,21 @@ formal-conjectures included, and accepted them all. The target's axioms are
 exactly `propext`, `Classical.choice` and `Quot.sound`. Its type, and every
 definition its statement reaches, are identical to the formal-conjectures
 statement of Conjectures.io's task, displayed under **The theorem.** above.
-There `IsCritical` and `IsCriticalEdges` say what the wording says, and the
-finite-graph reading rests on the finiteness of the proof's witnesses, which
-**The theorem.** records. Acceptance rests on this replay and that check.
+There `IsCritical` and `IsCriticalEdges` say what the wording says, and every
+graph the statement admits is finite, by the remark under **The theorem.** The
+[[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_5/_index|graded fresh-context review of the statement]]
+of 2026-11-29, by a reviewer and a distinct grader, both Claude Opus 5.5 agents
+working from fresh contexts, found the target faithful: it says what
+**The theorem.** above states and quotes, and that is the problem's question
+answered yes (the record's claim F4: verdict refutation-failed, graded pass).
+The review found the remark under **The theorem.**, that every graph the formal
+predicate admits is finite, to be right. The grade does not cover the sentences
+on the proof's witnesses, on $r=0$ or on what is new. This page's title,
+description and theorem section are as the review read them. Acceptance rests on
+the replay and that review. The replay receipt's Statement check says that the
+finite-graph reading rests on the finiteness of the proof's witnesses, which the
+replay did not recheck; its wording on this point is superseded by that remark,
+under which no such recheck is needed.
 
 The bounty site Conjectures.io holds the record
 `e7afff2c-bb07-4fa8-92b6-67a530aaad70`, attacked as Prove; its certification is

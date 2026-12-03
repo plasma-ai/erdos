@@ -20,6 +20,8 @@ __all__ = [
     'test_accepted_claims_differing_on_one_part_disagree',
     'test_parts_and_settles_are_checked',
     'test_a_provisional_standing_without_claims_is_debt_until_settled',
+    'test_a_source_label_is_optional_and_never_the_standing',
+    'test_a_source_label_stays_beside_a_standing_it_differs_from',
     'test_a_claim_page_without_authors_is_debt_until_settled',
     'test_an_empty_authors_list_records_an_unknown_name',
     'test_a_published_date_gives_only_what_is_known',
@@ -734,6 +736,96 @@ def test_a_provisional_standing_without_claims_is_debt_until_settled(
     assert findings == [
         "wiki/problems/alpha/p1/_index.md: provisional 'solved'/'proved' with no claim page"
     ]
+
+
+@pytest.mark.parametrize(
+    ('key', 'line', 'expected'),
+    [
+        ('source_label', None, []),
+        ('source_label', 'source_label: open', []),
+        ('source_label', 'source_label: proved (Lean)', []),
+        (
+            'source_label',
+            'source_label: OPEN',
+            [
+                "wiki/problems/alpha/p1/_index.md: source_label 'OPEN' is not in the vocabulary"
+            ],
+        ),
+        (
+            'source_label',
+            'source_label: claimed',
+            [
+                "wiki/problems/alpha/p1/_index.md: source_label 'claimed' is not in the vocabulary"
+            ],
+        ),
+        (None, 'source_label: anything', []),
+    ],
+)
+def test_a_source_label_is_optional_and_never_the_standing(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    key: str | None,
+    line: str | None,
+    expected: list[str],
+) -> None:
+    """The optional source label is checked against its vocabulary and leaves the derived standing alone."""
+    monkeypatch.setattr(tools.core.problem_claims, 'PROBLEM_LABEL_KEY', key)
+    monkeypatch.setattr(
+        tools.core.problem_claims, 'PROBLEM_LABELS', ('open', 'proved (Lean)')
+    )
+    _problem(
+        tmp_path,
+        'alpha/p1',
+        status='open',
+        claim='none',
+        extra=(line,) if line else (),
+    )
+    findings, _ = lint_problem_claims(tmp_path)
+    assert findings == expected
+
+
+# the label of a problem that an accepted claim settles, and of one a pending claim would
+@pytest.mark.parametrize(
+    ('frontmatter', 'status'),
+    [
+        (_CLAIM, 'solved'),
+        (
+            _without(
+                _replace(_CLAIM, 'status:', 'status: claimed'),
+                'evidence:',
+                '- refereed',
+            ),
+            'claimed',
+        ),
+    ],
+    ids=['accepted', 'pending'],
+)
+def test_a_source_label_stays_beside_a_standing_it_differs_from(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    frontmatter: tuple[str, ...],
+    status: str,
+) -> None:
+    """A label that differs from the derived standing is no finding, and writing the derivation keeps its line."""
+    monkeypatch.setattr(tools.core.problem_claims, 'PROBLEM_LABEL_KEY', 'source_label')
+    monkeypatch.setattr(
+        tools.core.problem_claims, 'PROBLEM_LABELS', ('open', 'proved (Lean)')
+    )
+    page = _problem(
+        tmp_path,
+        status='open',
+        claim='none',
+        extra=('source_label: open',),
+    )
+    _claim(tmp_path, frontmatter=frontmatter)
+    before = page.read_text(encoding='utf-8')
+    assert write_derived(tmp_path) == ['wiki/problems/alpha/p1/_index.md']
+    after = page.read_text(encoding='utf-8')
+    assert after == before.replace('status: open', f'status: {status}').replace(
+        'claim: none', 'claim: proved'
+    )
+    assert 'source_label: open\n' in after
+    assert lint_problem_claims(tmp_path)[0] == []
 
 
 # an outside claimant's page, and the project's own, which lists the project

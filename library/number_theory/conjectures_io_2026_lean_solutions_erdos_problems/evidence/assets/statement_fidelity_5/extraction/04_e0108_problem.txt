@@ -1,0 +1,20 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 108
+desc: |
+  Asks whether, for every $r\ge 4$ and $k\ge 2$, large enough chromatic number
+  forces a subgraph of girth $\ge r$ and chromatic number $\ge k$;
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 108
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** For every $r\geq 4$ and $k\geq 2$ is there some finite $f(k,r)$
+such that every graph of chromatic number $\geq f(k,r)$ contains a subgraph of
+girth $\geq r$ and chromatic number $\geq k$?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

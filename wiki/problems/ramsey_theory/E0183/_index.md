@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-25T18:23:33Z
 ---
 
 # Problem 183
@@ -245,6 +245,28 @@ This elementary upper implication has independently reviewed
 premise-relative proof coverage only. It does not change the accepted
 lower route, the solved status or any verification tier, and does not
 revalidate current-record wording.
+
+Milos Tatarevic's preprint *An upper bound of 60 for the Ramsey number
+R(3,3,3,3)* (arXiv:2610.36648; version 1 of 27 October 2026 claims
+$R(3;4)\le61$, version 2 of 6 November 2026 claims $R(3;4)\le60$) claims that
+every four-coloring of the edges of $K_{60}$ has a monochromatic triangle. The
+repository it cites, github.com/milostatarevic/r3333-upper-bound (read
+2026-11-25), stated the bound $61$ from its first commit, of 23 September
+2026, and the bound $60$ from 31 October 2026. The proof combines a global
+incidence count, classifications of small neighborhoods and 296,081
+propositional formulas, each reported refuted by two SAT solvers. The Lean
+formalization in that repository (Lean `v4.32.1` at its commit of 9 November
+2026) ends in a theorem whose premise is the unsatisfiability of those
+formulas, so, as the paper says, the kernel checks the classification
+certificates but not the SAT exclusions. The paper says that AI tools
+assisted extensively with the mathematics, the counterexample analysis, the
+implementation, the experiments and the formalization: GPT 5.6 in Codex and
+Fable 5 in Claude Code contributed reductions, as did GPT-6 Astra in Codex,
+and GPT-6 Pro provided mathematical proposals and analysis and helped
+prepare and edit the manuscript; the author takes responsibility for the
+result. It is unrefereed and was not checked here. Accepted, it would lower
+the finite premise $R(3;4)\le62$ of the upper route above to $60$; it bears
+on no question of this problem, which is solved, so it has no claim page.
 
 ## Formalization and assessment limits
 

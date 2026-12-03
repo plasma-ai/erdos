@@ -53,7 +53,8 @@ https://www.erdosproblems.com/205.
 erdosproblems.com label; see "Formalization and the Lean label" below for what
 the files state. The file
 [`ErdosProblems/205.lean`](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/205.lean)
-of formal-conjectures (pinned at its commit of 2026-09-18, 4,190 bytes) defines
+of formal-conjectures (Apache License 2.0; pinned at its commit of 2026-09-18,
+4,190 bytes) defines
 `IsRepresentable (f : ℕ → ℝ) (n : ℕ) : Prop := ∃ k m : ℕ, n = 2 ^ k + m ∧ (Ω m : ℝ) < f m`
 and states the three clauses of the question as `erdos_205.parts.i`, `.ii` and
 `.iii`, each `answer(False)`, `category research solved` and `sorry`; the
@@ -109,11 +110,12 @@ prove the quantified variant, not the three clauses directly. The
 Terence Tao, Boris Alexeev and ChatGPT as informal authors and ChatGPT,
 Aristotle and Boris Alexeev as formal authors; imports Mathlib and
 `PrimeNumberTheoremAnd.Consequences`; defines
-`def Omega (n : ℕ) : ℕ := n.primeFactorsList.length` and
-`noncomputable def pntRate (n : ℕ) : ℝ := Real.sqrt (Real.log (n : ℝ) / Real.log (Real.log (n : ℝ)))`;
-builds, for `E ≥ 10`, an integer `n_E E hE` (line 298) by the Chinese
-remainder theorem with `n_E ≡ 0 [MOD 2 ^ E]`, `n_E ≡ 0 [MOD 3]` and
-`n_E ≡ 2 ^ k [MOD Q_k E k]` for `k < E`, where `Q_k E k` (line 90) is a
+`def Omega (n : ℕ) : ℕ`, the number of prime factors of $n$ counted with
+multiplicity, and `noncomputable def pntRate (n : ℕ) : ℝ`,
+$\sqrt{\log n/\log\log n}$; builds, for $E\ge10$, an integer `n_E E hE`
+(line 298) by the Chinese remainder theorem with $n_E\equiv0\pmod{2^E}$,
+$n_E\equiv0\pmod3$ and $n_E\equiv2^k$ modulo `Q_k E k` for $k<E$, where
+`Q_k E k` (line 90) is a
 product of `E` odd primes chosen with the prime number theorem
 (`nth_prime_asymp`, used at line 59); proves
 `theorem Omega_lower_bound (E : ℕ) (hE : E ≥ 10) (k : ℕ) (hk : 2 ^ k ≤ n_E E hE) : Omega (n_E E hE - 2 ^ k) ≥ E`
@@ -121,8 +123,9 @@ product of `E` odd primes chosen with the prime number theorem
 `2 ^ E`), `main_inequality_eventually` (line 785), and
 `theorem not_erdos_205 : ∃ c : ℝ, 0 < c ∧ {n : ℕ | is_counterexample c n}.Infinite`
 (line 813) with
-`def is_counterexample (c : ℝ) (n : ℕ) : Prop := ∀ k, 2^k ≤ n → (Omega (n - 2^k) : ℝ) ≥ c * pntRate n`
-(line 804); its closing `#print axioms not_erdos_205` comment records
+`def is_counterexample (c : ℝ) (n : ℕ) : Prop` (line 804), that
+$\Omega(n-2^k)\ge c\cdot{}$`pntRate n` for every $k$ with $2^k\le n$; its
+closing `#print axioms not_erdos_205` comment records
 `propext`, `Classical.choice`, `Quot.sound`, and an alias names the theorem
 `infinitely_many_counterexamples`. No `sorry`, no `axiom`.
 
@@ -146,7 +149,7 @@ Strict versus inclusive boundary. The collection's variant quantifies over
 two differ only when $n$ is a power of two, where `Omega (n - 2 ^ k)` is
 `Omega 0 = 0`, so the community statement is the stronger one and entails
 the collection's; the community file proves `n_E` is not a power of two
-(`n_E_not_pow_two`, line 368, from `n_E ≡ 0 [MOD 3]`). The erdosproblems.com
+(`n_E_not_pow_two`, line 368, from $n_E\equiv0\pmod3$). The erdosproblems.com
 statement writes no range for $k$ beyond $k\ge0$.
 
 Conditional to unconditional. The construction's prime-counting input is

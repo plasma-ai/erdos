@@ -75,7 +75,11 @@ def SecondConjecture : Prop :=
 
 and names `erdos_1183 : FirstConjecture ∧ SecondConjecture` as the theorem
 proving both; it describes these as stated in the form of the problem page,
-a correspondence that is unchecked. The README says that every statement it
+a correspondence that is unchecked. The quotation above is the README's. The
+deposit is under CC BY 4.0: the repository's citation file `CITATION.cff`
+gives `license: CC-BY-4.0` and its Zenodo record `.zenodo.json` gives
+`"license": "cc-by-4.0"`; the README's own License section says "Paper: CC BY
+4.0." The README says that every statement it
 lists is proved without `sorry` and that `Check.lean` prints the axioms of
 51 theorems, each using only `propext`, `Classical.choice` and
 `Quot.sound`; the Zenodo deposit v2.1.0 says that every theorem,

@@ -13,7 +13,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-14T12:38:34Z
-updated: 2026-10-14T12:38:34Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # A lower bound on a universal blocking-set cap
@@ -26,8 +26,8 @@ updated: 2026-10-14T12:38:34Z
 
 The [proof](_proof.md) counts point-line incidences and ordered point pairs.
 It is a complete author-recorded argument by Plasma AI, at tier 0, without
-independent review or Lean proof. No computation or other native claim is
-used, and no novelty claim is made.
+independent review or Lean proof. No computation or other
+native claim is used, and this page makes no claim of priority.
 
 This is a necessary condition for
 [[problems/set_systems/E1159/_index|Problem 1159]], not an upper bound or

@@ -6,7 +6,7 @@ desc: |
   triangles.
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T16:39:21Z
+updated: 2026-11-26T04:51:32Z
 ---
 
 # discrete_geometry/erdos_1975_euclidean_ramsey_theorems_iii
@@ -23,7 +23,8 @@ Theorem 1 it is equivalent to Conjecture 2, that a coloring missing the
 equilateral triangle of one side has those of every other side.
 
 [[discrete_geometry/erdos_1975_euclidean_ramsey_theorems_iii/corollary_10|corollary_10]]: States R(K) for every triangle in which the ratio of two sides is
-2 sin(theta/2), with theta one of 30, 72, 108, 120 and 150 degrees.
+2 sin(theta/2), with theta one of 30, 72 (a misprint for 36), 108, 120 and
+150 degrees.
 
 [[discrete_geometry/erdos_1975_euclidean_ramsey_theorems_iii/corollary_20|corollary_20]]: States that in every proper two-coloring of the plane every right
 triangle whose acute angle alpha has alpha/90 degrees rational with even
@@ -100,8 +101,9 @@ shows the exceptional set T_f is totally disconnected in E^3. Robinson's
 Theorem 8 (five points with only distances a, b, c, d where d occurs once)
 yields the seven families of Theorem 9 and Corollary 10, among them triangles
 with a 30- or 150-degree angle, triangles with a side ratio 2 sin(theta/2)
-for theta = 30, 72, 108, 120, 150 degrees, and degenerate (a, 2a, 3a)
-triples. The 'ladder' and 'roulette' methods (Theorems 6 and 7) and Theorem
+for theta = 30, 72 (a misprint for 36), 108, 120, 150 degrees, and
+degenerate (a, 2a, 3a) triples. The 'ladder' and 'roulette' methods
+(Theorems 6 and 7) and Theorem
 14 (in every proper 2-coloring a right triangle with b^2/a^2 rational occurs
 in all four colorings; Corollary 15 adds side ratio sqrt(2)) yield right
 triangles: Theorem 17 proves R(K) for every right triangle with an angle a

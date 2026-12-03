@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:55:41Z
+updated: 2026-11-27T00:30:32Z
 ---
 
 # Problem 948
@@ -283,15 +283,16 @@ most $nf(n)\le2^{G(k)}$ for suitable $G$), and repeating this on disjoint
 index intervals with separated digit blocks produces every color. The Lean
 file ([Le26]) opens with a header naming the informal authors as the
 contributor and GPT-5.5 Pro and the formal authors as Codex and GPT-5.6
-Sol, a docstring stating the note's Theorem ("For
+Sol, a docstring stating the note's Theorem (for
 every $f:\mathbb{N}\to\mathbb{N}$ there is a colouring
 $\chi_f:\mathbb{Z}\to\mathbb{N}$ such that for every strictly increasing
 sequence $a$ of integers with $a_n<f(n)$ for infinitely many $n$, the image
-$\chi_f(FS(a))$ is all of $\mathbb{N}$") and Corollary (the same for every
-$k\ge2$ colors), and defines the envelope `Fenv f n = max 2 (max_{j ≤ n} f j)`,
-the growth function `Gfun f L = L + 1 + max_{j ≤ L} ⌈log₂ Fenv f (2^(j+3))⌉`,
-a greedy cluster counter `rho` on the binary support and the coloring
-`chi f x = rho (Gfun f) x.toNat - 1` for $x>0$. Its two main lemmas are a
+$\chi_f(FS(a))$ is all of $\mathbb{N}$) and Corollary (the same for every
+$k\ge2$ colors), and defines the envelope `Fenv`,
+$F(n)=\max(2,\max_{j\le n}f(j))$, the growth function `Gfun`,
+$G(L)=L+1+\max_{j\le L}\lceil\log_2F(2^{j+3})\rceil$, a greedy cluster counter
+`rho` on the binary support and the coloring `chi f`, one less than `rho` at
+$x$ for $x>0$. Its two main lemmas are a
 block lemma (pigeonhole on the partial sums over $2^L+1$ indices gives a
 block sum divisible by $2^L$ and below $2^{G(L)}$, so its binary digits lie
 in $[v,G(v))$ for its own $2$-adic valuation $v\ge T$) and a chain lemma
@@ -301,7 +302,8 @@ Its theorems are
 `finite_int` and `finite` (the same with colors in `ZMod k` for $k\ge2$ and
 in `Fin k` for $k>0$), `finite_nat` (colorings and sequences on `ℕ`), the
 definitions `Erdos948NatStatement` and `Erdos948Statement` ("The positive
-assertion asked in Problem 948", with `∃ omitted : Fin k, ∀ I : Finset ℕ, colouring (∑ i ∈ I, a i) ≠ omitted`),
+assertion asked in Problem 948", that some color is omitted by the sums over
+every finite index set),
 `erdos_948_nat : ¬ Erdos948NatStatement` and
 `not_erdos_948`, the negation of the integer statement written out, followed
 by `#print axioms not_erdos_948` (whose output is not recorded in the file)

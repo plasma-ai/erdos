@@ -5,7 +5,7 @@ desc: "Source notes for Problem 617: Kara: Machine verification of the fixed r=5
 tags: []
 sources: []
 created: 2026-09-24T22:18:26Z
-updated: 2026-09-24T22:18:26Z
+updated: 2026-11-27T00:30:32Z
 ---
 
 # Kara: Machine verification of the fixed r=5 case of Erdős Problem 617
@@ -155,8 +155,16 @@ for infinitely many $r$, and it supplies no counterexample to E617. Its
 constants, equality classifications, 26 neighborhood types, and 89 SAT
 branches are specific to $r=5$; the paper does not derive a parameterized
 analogue of the density propagation or certificate split. Remark 1.2 and
-Sections 8 and 10 explicitly distinguish `Problem617At 5` from
-`Problem617 := ∀ r, 3 ≤ r → Problem617At r`. Accordingly, the paper supports
+Sections 8 and 10 explicitly distinguish `Problem617At 5` from `Problem617`,
+which `formal/lean/Erdos617/Basic.lean` of the repository
+`RamazanKara/erdos-617-r5-formal-verification` defines, at lines 65--66 of
+commit `eba152930ec1161ced75fe1f743682d6866bfca3` (the paper and its
+repository are under the Apache License 2.0), as
+```lean
+def Problem617 : Prop :=
+  ∀ r : ℕ, 3 ≤ r → Problem617At r
+```
+Accordingly, the paper supports
 the recorded positive status at $r=5$ but does not resolve E617’s all-$r$
 alternative. It also describes the result as machine-verified rather than
 independently expert-reviewed.

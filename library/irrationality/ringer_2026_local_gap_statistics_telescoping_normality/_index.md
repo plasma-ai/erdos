@@ -8,7 +8,7 @@ desc: |
   erdosproblems.com's partial proof claim and the author-run Lean report.
 license: CC-BY-4.0
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-27T00:08:46Z
 ---
 
 # Local gap statistics, telescoping, and normality (Ringer, 2026)
@@ -141,6 +141,9 @@ example `corePrime_local_classification_of_kuperberg` with hypothesis
 ```lean
 Irrational (CoreCyclic.coreCyclicFullSeries B hk phase (fun n ↦ ↑(primeGap n)) F)
 ```
+
+The quoted Lean is under the repository's root license, the Apache License 2.0;
+this card's term, CC BY 4.0, is the paper's.
 
 ## Reported verification
 

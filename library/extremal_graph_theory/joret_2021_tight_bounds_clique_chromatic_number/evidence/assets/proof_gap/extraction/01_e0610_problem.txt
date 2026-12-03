@@ -1,0 +1,73 @@
+---
+[Extraction cut: page metadata removed here (the page's name); it is not text of the argument.]
+title: Problem 610
+[Extraction cut: the page's description, metadata and navigation, and its Statement, Formulation, Status and Source paragraphs removed here; the Statement and its formulation are not under review, and docs/verification.md places status and standing text outside a reviewer's subject.]
+- [JMRS21] Joret, G., Micek, P., Reed, B. and Smid, M., Tight bounds on the
+  clique chromatic number. Electron. J. Combin. 28 (2021), no. 3, Paper No.
+  P3.51, 8 pp., doi:10.37236/9659 (submitted 19 June 2020, accepted 21 July
+  2021, published 10 September 2021; CC BY-ND); arXiv:2006.11353 (v1 19 June
+  2020, v2 25 August 2021; not held). Theorem 1 and Corollary 2, p. 2; the
+  proof of Corollary 2, pp. 2--3; the proof of Theorem 1, pp. 3--7. Library
+  home:
+  [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/_index|joret_2021_tight_bounds_clique_chromatic_number]];
+  paged at
+  [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/theorem_1|theorem_1]]
+  and
+  [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/corollary_2|corollary_2]].
+[Extraction cut: other reference entries removed here; the kept text does not cite them.]
+- [Mo19] Molloy, M., The list chromatic number of graphs with small clique
+  number. J. Combin. Theory Ser. B 134 (2019), 264--284; arXiv:1701.09133
+  (v1 31 January 2017, v2 29 June 2018). [JMRS21]'s reference [11], whose
+  Theorem 1 is quoted as their Theorem 3 and whose proof theirs adapts; the
+  thread's 18 May 2026 post points to it. Read in the second arXiv version;
+  not held. Library home:
+  [[../library/graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/_index|molloy_2019_list_chromatic_number_graphs_small_clique_number]];
+  paged at
+  [[../library/graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/lemma_8|lemma_8]].
+[Extraction cut: the remaining reference entries, the Formalization paragraph and the earlier paragraphs of the Current assessment removed here; they are not the argument under review, and docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject.]
+**The gap in the proof of Theorem 1.** The proof of Theorem 1 ([JMRS21], pp.
+3--7) runs the recoloring algorithm FIX of [Mo19] with one change: when the
+neighborhood $N(v)$ of a flaw's vertex $v$ is recolored, each $u\in N(v)$ draws
+its color uniformly from the list $L^v_u$, which holds Blank and the colors not
+appearing on $N(u)\setminus N(v)$ (p. 4). Termination is proved as in [Mo19], by
+showing that a run can be reconstructed from its last coloring and a short log
+(Lemma 7 of [JMRS21], which is Lemma 8 of [Mo19]) and counting the logs (Lemma
+8, which is Lemma 9 of [Mo19]). In [Mo19] the log records the coloring that a
+step erases on $N(v)$ as an index into the set of assignments from the current
+lists for which one of the two flaws at $v$ holds (arXiv:1701.09133v2, p. 10),
+and the count rests on that set having fewer than $2\Delta^{-4}$ times as many
+members as there are assignments from the lists (p. 11). Molloy's Remark (1) on
+p. 7 points out that his probability lemma is applied to the coloring that was
+on $N(v)$ before the recoloring. In a triangle-free graph the erased coloring is
+an assignment from the lists, because the partial coloring is proper. [JMRS21]
+replaces the lists by $L^v_u$ and checks that these lists do not change during
+the step (p. 6). It does not check that the erased coloring is an assignment
+from them, and it need not be: two adjacent vertices recolored in the same
+earlier step may share a color, so a vertex $u\in N(v)$ can carry a color that
+also appears on $N(u)\setminus N(v)$.
+
+A run in which this happens: let $q$ be the number of colors and $\Delta$ be
+large. Take independent sets $X$ of $q$ vertices and $U$ of $\Delta-q$ vertices
+with every edge between them, a vertex $b$ joined to all of $X\cup U$, and a
+vertex $v$ joined to all of $U$. The maximum degree is $\Delta$, and the
+cliques are the triangles $\{b,u,x\}$ and the edges $\{v,u\}$. In the all-blank
+coloring the flaw $Z_b$ holds. Its step recolors $N(b)=X\cup U$, where every
+list is full, and with positive probability gives $X$ all $q$ colors and $U$
+all $q$ colors; this is a partial clique coloring, since $b$ and $v$ are blank.
+Now $B_v$ holds, and it is the least flaw in the order of [Mo19] when $v$ has
+the least label. For every $u\in U$ the set $N(u)\setminus N(v)=X\cup\{b,v\}$
+carries all $q$ colors, so $L^v_u=\{\text{Blank}\}$ and the step blanks $U$.
+The coloring it erases is not an assignment from these lists. The set that the
+log indexes is empty, because the only assignment from the lists is all-blank
+and has neither flaw. With $X$ colored in one way, every coloring of $U$ that
+uses all $q$ colors leads to the same final coloring and the same sequence of
+flaws. So the reconstruction fails for this run, and the count of Lemma 8 is
+not justified. Both arXiv versions of the paper have the same step.
+
+This is a gap in the proof, not a counterexample to Theorem 1: the run shows
+that the log cannot record what the step erases, not that the algorithm fails
+to stop, and the graph of the run has clique chromatic number 2. The run says
+nothing against the probability bound (Lemma 6) or the fact that every
+recoloring leaves a partial clique coloring (p. 4). Corollary 2 has no proof in
+the paper other than through Theorem 1.
+[Extraction cut: the page's paragraph on searches, on how the step was checked, on where the run comes from and on a forum thread, and every later section, removed here; docs/verification.md places standing and review-report text outside a reviewer's subject, and provenance and search reports are not part of the argument.]

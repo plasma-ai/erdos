@@ -1,0 +1,27 @@
+[Extraction cut: the frontmatter removed here; it is page metadata, not the problem's statement.]
+
+# Problem 1184
+
+[Extraction cut: the generated rows removed here (a navigation link, and the row for the problem's claims folder); they are navigation.]
+
+***
+
+**Statement.** Let $f(n,k)$ count the number of $1\leq i\leq k$ such that
+$P(n+i)>k$ (where $P(m)$ is the largest prime divisor of $m$). Is it true that,
+if $\alpha>1$ is such that $n=k^{\alpha+o(1)}$, then
+
+$$
+f(n,k)=(1-\rho(\alpha)+o(1))k,
+$$
+
+where $\rho$ is the Dickman function?
+
+[Extraction cut: the paragraph "Status." removed here; it is the problem's standing, outside a reviewer's subject.]
+
+[Extraction cut: the paragraph "Source." removed here; it gives the problem's origin and citation, not its statement.]
+
+[Extraction cut: the paragraph "References." with its list removed here; it lists the problem's literature, not its statement.]
+
+[Extraction cut: the paragraph "Formalization." removed here; it is not the problem's statement.]
+
+[Extraction cut: the section "Current assessment" and every later section removed here; they hold the problem's assessment and generated links, outside a reviewer's subject.]

@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:01:57Z
+updated: 2026-11-26T03:14:39Z
 ---
 
 # Problem 981
@@ -275,9 +275,19 @@ $n_2(p)=f_1(p)\le\ell\le c_0(3\lceil\log_2p\rceil+23)^{20000000}$ for every
 sufficiently large $p$: a pointwise bound on the $\epsilon=1$ threshold,
 conditional on the cited Theorem 11.1 (the deduction is the result page's,
 not the manuscript's, which states nothing about $f_\epsilon(p)$, $n_2(p)$
-or character sums). A pointwise bound says nothing about the mean in (80),
-so the manuscript is recorded as background only, has no claim page, and
-leaves the standing unchanged. Nothing of it was checked here.
+or character sums). In this corpus's reading, the case $q=2$ needs that strip
+only for the Dedekind zeta functions of $\mathbb Q(\mu_{24})$ and
+$\mathbb Q(\mu_{24},\sqrt p)$, two fields abelian over $\mathbb Q$, where the
+accepted Lean theorem for Dirichlet $L$-functions
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|LFunction_ne_zero_of_half_lt_re]])
+gives it, and the bound claims nothing new for the problem, being far weaker
+than the bound $n_2(p)<(\log p)^2$ for every prime $p\ge5$ of Lamzouri, Li and
+Soundararajan's Corollary 1.1
+([[../library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|their card]]),
+proved under the generalized Riemann hypothesis for Dirichlet $L$-functions,
+which the accepted theorems give. A pointwise bound says nothing about the mean
+in (80), so the manuscript is recorded as background only, has no claim page,
+and leaves the standing unchanged. Nothing of it was checked here.
 
 **Search scope.** None of the routes below found a dispute
 of Elliott's result, a copy of the paper, or a further result on the

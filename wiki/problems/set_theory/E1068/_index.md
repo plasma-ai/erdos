@@ -8,15 +8,17 @@ tags:
 - Graph theory
 - Set theory
 - Chromatic number
-status: open
-claim: none
+status: solved
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-29T05:11:12Z
 ---
 
 # Problem 1068
 
 [[problems/set_theory/_index|..]]
+
+[[problems/set_theory/E1068/claims/_index|claims/]]: The 1 claim page of Problem 1068, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -32,10 +34,17 @@ infinite, infinitely connected subgraph. Bowler and Pitz pose it so in Remark
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1068.lean)
 requires at least two vertices in its definition of infinite connectivity, and
 two vertices joined by infinitely many disjoint paths need infinitely many
-vertices, so the formal statement is not trivial. The open status concerns that
-reading.
+vertices, so the formal statement is not trivial. The answer recorded below
+concerns that reading.
 
-**Status.** Open.
+**Status.** Disproved: the answer is no. A Lean proof by Will Howe, Grant
+Huffman, Jensen Kohlmeyer and Liam Kruer, submitted in November 2026 to the
+bounty site Conjectures.io under the handle JenW1N, constructs a graph of
+chromatic number $\aleph_1$ in which no subgraph on at least two vertices,
+countable or not, is infinitely connected. Its
+[[problems/set_theory/E1068/claims/2026_11_15_howe_huffman_kohlmeyer_kruer|claim page]]
+records how the proof was checked. erdosproblems.com labeled the problem open up
+to 6 October 2026, when it stopped showing labels.
 
 **Source.** [erdosproblems.com/1068](https://www.erdosproblems.com/1068),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1068,
@@ -57,13 +66,39 @@ https://www.erdosproblems.com/1068.
 
 ## Current assessment
 
-The countably infinite formulation remains open in the held accounts. The
-[[../library/set_theory/bowler_2024_note_uncountably_chromatic_graphs/remark_3|Bowler–Pitz question]]
-asks exactly for that size. Their obstruction concerns uncountable infinitely
-connected subgraphs; it does not supply a negative answer here. The following
-author-recorded check of their explicit construction makes the distinction
-concrete. This is a scoped source-fit check, not a current literature survey or
-an independent review of the whole paper.
+Before 2026 the uncountable case was settled and the countable one was open.
+Soukup [So15] constructed in ZFC a graph of chromatic number $\aleph_1$ with no
+uncountable infinitely connected set of vertices
+([[../library/set_theory/soukup_2015_trees_ladders_graphs/theorem_3_5|Theorem 3.5]]),
+and Bowler and Pitz [BoPi24] gave a simpler graph with
+[[../library/set_theory/bowler_2024_note_uncountably_chromatic_graphs/theorem_p1|the same property]].
+Soukup's 2015 problem handout notes that the known examples contain countably
+infinite complete subgraphs, which are infinitely connected; the section below
+checks this for the Bowler–Pitz graph.
+Soukup asked whether every graph of chromatic number $\aleph_1$ has an
+infinitely connected set of vertices
+([[../library/set_theory/soukup_2015_trees_ladders_graphs/problem_6_4|Problem 6.4]]),
+and Bowler and Pitz asked for a countably infinite one
+([[../library/set_theory/bowler_2024_note_uncountably_chromatic_graphs/remark_3|Remark (3)]]).
+
+Howe, Huffman, Kohlmeyer and Kruer's 2026 graph answers both in the negative,
+and it is the graph that the conjecture credited to Erdős and Hajnal in
+[[../library/set_theory/soukup_2015_open_problems_around_uncountable_graphs/conjecture_1_1|Soukup's 2015 problem handout]]
+asks for, read as asking for infinite subgraphs. Its vertices are pairs of a
+node of a tree of height $\omega_1$, whose entries are finite sequences of
+subsets of $\mathbb N$, and a sequence $b$ of subsets of $\mathbb N$; the vertex
+over the node $t$ with sequence $b$ is joined, for each $n$, to one vertex above
+$t$ that continues $t$ with the entry $(b(0),\ldots,b(n-1))$, chosen by the set
+$b(n)$ through an enumeration of all such vertices. Coloring by height uses
+$\aleph_1$ colors. Against a coloring by $\mathbb N$, a node above which every
+occurring color keeps occurring, and a sequence $b$ chosen by diagonalization,
+give an edge with both ends of one color. In any set $W$ of vertices inducing a
+connected subgraph, a vertex of least height is the only vertex of $W$ at its
+node and separates neighbors that continue that node by different entries, so
+the subgraph is not infinitely connected. The graph has continuum many vertices.
+The authors' manuscript, *A counterexample to Erdős problem 1068* (dated 11
+November 2026), has not been refereed; the research notes below give a written
+account of the proof, made from the Lean file.
 
 ## A countable clique in the Bowler–Pitz graph
 
@@ -88,9 +123,14 @@ Conversely, obtaining an $n$-connected subgraph separately for every finite
 $n$ does not by itself give an infinite one. The disjoint union of finite
 cliques of unbounded orders has the former property and no infinite connected
 subgraph. Its chromatic number is only $\aleph_0$, so it is an obstruction
-to that quantifier exchange, not a counterexample to this problem. A route
-using finite connectivity still needs compatible subgraphs or another
-argument producing a single infinite object.
+to that quantifier exchange, not a counterexample to this problem.
+
+## Research
+
+[[research/erdos_1068/lean_counterexample_reconstruction|A written account of the counterexample]]
+reconstructs the Lean proof as a mathematical argument, step by step, with a
+map from each step to the declaration that proves it.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material

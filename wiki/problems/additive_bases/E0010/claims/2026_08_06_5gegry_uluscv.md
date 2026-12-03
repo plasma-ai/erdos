@@ -2,10 +2,10 @@
 name: problems/additive_bases/E0010/claims/2026_08_06_5gegry_uluscv
 title: The Grechuk variant certified at Conjectures.io
 desc: |
-  A Lean 4 proof that infinitely many even integers are not a prime plus at most
-  three powers of $2$, the Grechuk variant. It is credited to the solver address
-  5GeGrY…uLUScV and was certified and paid by the bounty site Conjectures.io on
-  6 August 2026.
+  A Lean 4 proof that infinitely many even natural numbers are not a prime plus
+  at most three powers of $2$, the Grechuk variant. It is credited to the solver
+  address 5GeGrY…uLUScV and was certified and paid by the bounty site
+  Conjectures.io on 6 August 2026.
 authors: []
 status: accepted
 claim: disproved
@@ -25,7 +25,7 @@ links:
   kind: formalization
   date: 2026-08-06
 created: 2026-10-07T10:51:47Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-11-29T06:30:44Z
 ---
 
 ***
@@ -95,7 +95,19 @@ and its `10.lean` is byte-identical to the file at the formal-conjectures commit
 of Conjectures.io's later tasks, whose port to the pinned toolchain the file was
 built against. In that statement `sumPrimeAndTwoPows 3` is the set of primes
 plus at most three powers of $2$, exponent zero and repeats allowed, so the
-target is the claim above. Acceptance rests on this replay and that check.
+target is the claim above. The
+[[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_2/_index|graded fresh-context review of the statement]]
+of 2026-11-29, by a reviewer and a distinct grader, both Claude Opus 5.5 agents
+working from fresh contexts, found the target faithful: it says the result that
+**Claim.** above states, in the convention given there, and that result bears on
+the question as this page says, no $k\le3$ working and nothing decided for
+larger $k$ (the record's claim F4: verdict refutation-failed, graded pass). The
+grade does not cover the attribution of the variant to the erdosproblems.com
+commentary or this page's claim value. This page's title, Claim and Covers
+paragraph are as the review read them. Its description differs in one place:
+"infinitely many even integers" now reads
+"infinitely many even natural numbers", an optional correction that the grade
+gives word for word. Acceptance rests on the replay and that review.
 
 The bounty site Conjectures.io documented its acceptance of the exact statement;
 that certification is reported, not counted. Its Lean kernel accepted the proof

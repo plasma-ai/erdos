@@ -6,7 +6,7 @@ desc: |
   kappa(G) <= 2 ceil(sqrt n) for every graph G on n vertices, with Kotlov's
   sharper floor(sqrt(2n)) reported from a personal communication.
 created: 2026-10-08T16:49:52Z
-updated: 2026-10-08T16:49:52Z
+updated: 2026-11-29T21:56:51Z
 ---
 
 ***
@@ -28,7 +28,8 @@ The paper reports (p. 369), from a personal communication, that Kotlov proved
 $\kappa(n)\le\lfloor\sqrt{2n}\rfloor$, and says that it does not know whether
 the largest clique-chromatic number of an $n$-vertex graph divided by
 $\sqrt{2n}$ tends to a constant or to $0$. The later bound
-$O(\sqrt{n/\log n})$ of Joret, Micek, Reed and Smid is recorded at
+$O(\sqrt{n/\log n})$ of Joret, Micek, Reed and Smid, whose published proof has
+a gap, is recorded at
 [[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/corollary_2|their Corollary 2]].
 
 **Source.** Gábor Bacsó, Sylvain Gravier, András Gyárfás, Myriam Preissmann

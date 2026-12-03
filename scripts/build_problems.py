@@ -57,6 +57,11 @@ _STANDING = {
     'not_provable': ('open', 'none'),
     'independent': ('solved', 'independent'),
 }
+# the optional frontmatter key that records the site's label, and how it spells
+# the qualifier the site printed beside a label; the schema check reads the same
+# key and its vocabulary from tools/constants.py, and a test holds the two together
+LABEL_KEY = 'erdosproblems_label'
+_LABEL_QUALIFIERS = {'lean': 'Lean', 'formalized': 'formalized'}
 
 
 def route(tags: list[str], number: str, taxonomy: dict) -> str:
@@ -181,6 +186,17 @@ def normalize_status(status: str) -> str:
         raise ValueError(f'Unknown mathematical status: {status!r}') from error
 
 
+def label_value(status: str) -> str:
+    """Return the site's label as the label key records it: lowercase, with its qualifier, e.g. ``proved (Lean)``."""
+    # an unknown label or qualifier is refused here, as for the standing
+    normalize_status(status)
+    value = re.sub(r'\s+', ' ', status).strip().lower()
+    head, separator, tail = value.partition(' (')
+    if not separator:
+        return head
+    return f'{head} ({_LABEL_QUALIFIERS[tail[:-1].strip()]})'
+
+
 def wrap_body(text: str) -> str:
     """Return ``text`` with prose paragraphs hard-wrapped at 80 columns, math blocks untouched."""
     out = []
@@ -203,6 +219,9 @@ def render_page(number: str, folder: str, record: dict, accessed: str) -> str:
         raise ValueError(f'problem {number} has no mathematical status')
     status_value = normalize_status(status)
     page_status, page_claim = standing(status_value)
+    # the label key records the site's own label; a status the record takes from
+    # the community database is not the site's label and is left out
+    label = [f"{LABEL_KEY}: {label_value(record['status'])}"] if record.get('status') else []
     lines = [
         '---',
         f'name: problems/{folder}/{page_id}',
@@ -212,6 +231,7 @@ def render_page(number: str, folder: str, record: dict, accessed: str) -> str:
         *[f'- {quote(tag)}' for tag in record['tags']],
         f'status: {page_status}',
         f'claim: {page_claim}',
+        *label,
         '---',
         '',
         f'# Problem {number}',

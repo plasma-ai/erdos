@@ -1,0 +1,72 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Howe, Huffman, Kohlmeyer and Kruer's Lean proof that the reciprocal sum always converges
+desc: |
+  Howe, Huffman, Kohlmeyer and Kruer prove that one absolute constant bounds
+  the reciprocal sum of every set with property P, answering the third
+  question yes, in a Lean proof
+[Extraction cut: the description's words on who verified the proof and its acceptance sentence removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The third question of
+[[problems/integer_sequences/E0012/_index|Problem 12]] has the answer yes: if
+$A$ is an infinite set of positive integers in which no element divides the sum
+of two distinct larger elements, then
+
+$$
+\sum_{n\in A}\frac1n<\infty.
+$$
+
+In fact there is an absolute constant $C$ with $\sum_{a\in A}1/a\le C$ for
+every such set $A$, finite or infinite. That is the manuscript's Theorem 1.3,
+the absolute-constant form Erdős and Sárközy conjectured in 1970 (p. 98: "in
+fact $\sum1/a_i<c$ where $c$ is an absolute constant"); the constant is
+existential and not computed. The proof is a Lean file of 18,875 lines with no
+import statement, submitted under the handle JenW1N to the bounty site
+Conjectures.io, which had published the question as the formal-conjectures
+declaration `Erdos12.erdos_12.parts.iii` with its answer stated as yes. The
+file's final theorem, `Bounty.target`, takes the type of that declaration and
+is closed by `Erdos12Proof.erdos_12_iii`, with no hypothesis left. The
+manuscript
+[[../library/integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/_index|*The three parts of Erdős Problem 12: counting functions and reciprocal sums*]]
+(dated 5 November 2026, 16 pages), supplied with the record, gives the
+argument.
+
+**The formal statement.** The task is the formal-conjectures declaration
+`Erdos12.erdos_12.parts.iii`
+([`FormalConjectures/ErdosProblems/12.lean`](https://github.com/google-deepmind/formal-conjectures/blob/7d1a8c9912747679d0093f6d1216420c33ee5ffa/FormalConjectures/ErdosProblems/12.lean))
+at the commit Conjectures.io's task pins, which is that public commit with
+Conjectures.io's audit patch applied:
+
+```lean
+∀ (A : Set ℕ), Erdos12.IsGood A → Summable fun (n : A) ↦ (1 / n : ℝ)
+```
+
+where `IsGood A` says that $A$ is infinite and that $a\mid b+c$, $a<b$ and $a<c$
+for $a,b,c\in A$ force $b=c$. The audit patch removes the open answer marker,
+so that the declaration states the answer yes, and leaves `IsGood` as it was.
+Since $a<b$ and $a<c$ already make $a$ distinct from $b$ and $c$, `IsGood` is
+property P with three distinct elements, the reading of the problem page's
+**Formulation** and of the manuscript. The sum is over the real numbers, and
+`Summable` of a family of nonnegative reals is convergence of its sum. The
+statement quantifies over all sets of natural numbers, $0$ allowed, a wider
+class than the sets of positive integers the question asks about, and the term
+$1/0$ is $0$ in Lean, so the formal statement implies the question. It also
+covers the other reading, in which the two larger elements may coincide
+(Problem 13's), since a set with that stronger property has property P in this
+one. That reading of the statement is this page's, from the definitions at the
+formal-conjectures commit the task pins, which the replay reproduced.
+
+[Extraction cut: the page's account of the argument removed here; the proofs are not under review.]
+**Covers.** The third question only, for sets in erdosproblems.com's reading
+(two distinct larger elements) and a fortiori in the reading where the larger
+elements may coincide. The manuscript also gives attributed expositions of the
+first two answers (Theorems 1.1 and 1.2), which it credits to the AlphaProof
+Nexus work recorded on
+[[problems/integer_sequences/E0012/claims/2026_04_03_deepmind|the DeepMind claim page]];
+they are not part of this claim.
+
+[Extraction cut: the page's account of the argument, and its authorship, standing, acceptance, certification, replay-record and dependence paragraphs removed here; the proofs are not under review, and docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

@@ -10,7 +10,7 @@ desc: |
   and was replayed in the kernel here, and no refereed publication exists.
 license: reserved
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T21:13:16Z
 ---
 
 # JenW1N: Lean proof of Problem 354 part (i), Conjectures.io record 815c1d5f
@@ -143,8 +143,9 @@ formal-conjectures' default branch keeps both parts `research open`.
 ## Route of the proof file
 
 The final theorem `target : fcTypeOfName% "Erdos354.erdos_354.parts.i"`
-(line 10148) closes by `exact full_target_of_symbolic_digit_criteria`
-applied to `symbolicallyDisjoint_of_boundedZeroRuns` (line 8921) and
+(line 10148) is proved in one line, which applies
+`full_target_of_symbolic_digit_criteria` to
+`symbolicallyDisjoint_of_boundedZeroRuns` (line 8921) and
 `forwardTransport_of_not_symbolicallyDisjoint` (line 10122). Its chain:
 
 - `full_target_of_normalized` (line 346) reduces $\alpha,\beta>0$ to

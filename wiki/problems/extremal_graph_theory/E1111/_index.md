@@ -7,17 +7,17 @@ desc: |
   El-Zahar–Erdős problem, open beyond the case of chromatic number $3$.
 tags:
 - Graph theory
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-11-25T08:54:35Z
 ---
 
 # Problem 1111
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E1111/claims/_index|claims/]]: The 2 claim pages of Problem 1111, one per claimant's result; the problem's standing derives from them.
+[[problems/extremal_graph_theory/E1111/claims/_index|claims/]]: The 3 claim pages of Problem 1111, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -48,7 +48,10 @@ implication from $d(c,c)<\infty$ to $d(t,c)<\infty$ for all $t$. The statement
 is a conjecture; the erdosproblems.com label OPEN marks a problem that is open
 and not settled by a finite computation.
 
-**Status.** Open. The most recent refereed treatment is
+**Status.** Open. Liu and Meng's pending full claim
+([[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|their claim page]])
+claims the answer no, so the standing derived from the claim pages is claimed.
+The most recent refereed treatment is
 [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/problem_1_1|Problem 1.1]]
 of [NSS24] (J. Combin. Theory Ser. B 165 (2024), 211--222; cited in the arXiv v1
 text of March 2023). It restates the statement in erdosproblems.com's letters
@@ -82,6 +85,14 @@ $K_{t,t}$ excluded instead of $K_t$. Neither settles an instance of the
 statement, so neither is a claim. No proof or disproof was found in the search
 whose scope the Current assessment records. This is a bounded negative finding,
 not a certificate of openness.
+
+After that search, Liu and Meng's arXiv preprint of 18 November 2026, with a
+Lean proof, claimed a negative answer: triangle-free graphs of arbitrarily
+large chromatic number in which every anticomplete pair has a side of
+chromatic number at most $6$, so the statement fails for $t=3$ and $c=7$. It
+is recorded as the pending full claim on
+[[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|Liu and Meng's claim page]],
+which leaves the cases $c=4,5,6$ undecided.
 
 **Source.** [erdosproblems.com/1111](https://www.erdosproblems.com/1111),
 accessed 2026-09-18: the problem page
@@ -153,11 +164,14 @@ https://www.erdosproblems.com/1111, accessed 2026-09-18.
   cites as its [5] is a plausible identification made by title only, not
   checked.
 
-**Formalization.** None. No file `ErdosProblems/1111.lean` exists in
+**Formalization.** No file `ErdosProblems/1111.lean` existed in
 google-deepmind/formal-conjectures (main on 2026-09-18); the erdosproblems.com
-indicator shows no formalized statement, and the community database
+indicator showed no formalized statement, and the community database
 (teorth/erdosproblems, `data/problems.yaml`, read 2026-09-18) records the
 problem open (last changed 7 December 2025), unformalized, with no formal proof.
+formal-conjectures added the statement file `ErdosProblems/1111.lean` on 22
+October 2026, and Liu and Meng's Lean disproof is described on
+[[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|their claim page]].
 
 ## Current assessment
 
@@ -350,8 +364,9 @@ from Conjecture 4.1 to the problem is announced in [NSS24] and, by title only,
 appears to have been published in [NSS23], which is not held. (4) Proof
 coverage is statements only: Theorems 1--2 of 1985 were read with their proofs
 for structure; results 1.2--1.3 of 2024 at claims checked. (5) The journal
-text of [NSS24] was not compared with the arXiv preprint. (6) There is no
-Lean statement of the problem.
+text of [NSS24] was not compared with the arXiv preprint. (6) The Lean
+statements of the problem, in formal-conjectures and in Liu and Meng's
+development, have not been built or audited here.
 
 ## Known results
 

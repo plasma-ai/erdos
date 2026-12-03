@@ -20,6 +20,7 @@ __all__ = [
     'test_same_line_authored_suffix_is_not_an_end_marker',
     'test_folder_problem_link_in_a_library_page_is_refused',
     'test_bare_problem_link_in_a_library_page_is_refused',
+    'test_a_link_quoted_in_code_is_a_mention_not_a_link',
     'test_bare_library_link_in_a_problem_page_is_refused',
 ]
 

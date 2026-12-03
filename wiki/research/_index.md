@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T05:59:37Z
-updated: 2026-11-04T23:07:02Z
+updated: 2026-11-17T17:04:44Z
 ---
 
 # research
@@ -44,6 +44,8 @@ the sharper maximum and error term remain undetermined.
 [[research/divisor_interval_window_thresholds|divisor_interval_window_thresholds]]: Exact periodic feasibility and endpoint-sensitive finite discrepancy reduction for uniform divisor-window density bounds.
 
 [[research/erdos_1045/_index|erdos_1045/]]: Exact calculations check the four-point improvement and the radius needed for a diameter-two regular odd polygon, without certifying further global optimizers.
+
+[[research/erdos_1068/_index|erdos_1068/]]: An exposition of the 2026 counterexample: a graph of chromatic number aleph_1 with no infinitely connected subgraph.
 
 [[research/erdos_1120/_index|erdos_1120/]]: Research on the worst shortest escape S(n) from 0 to the unit circle
 inside {|F| <= 1}: inverse fans and the early-half bottleneck on the upper
@@ -170,6 +172,12 @@ useful witnesses, and limits on their mathematical conclusions.
 [[research/four_point_sidon_certificates/_index|four_point_sidon_certificates/]]: An exact fourteen-point certificate attains the known ratio four sevenths, and a source-qualified transversal bound identifies sixteen as the first possible improving order.
 
 [[research/geometric_configuration_interfaces/_index|geometric_configuration_interfaces/]]: Incidence, coloring, area, dissection and distance-subset arguments with exact scope and source boundaries.
+
+[[research/graham_small_set_search/_index|graham_small_set_search/]]: An audit of the computer search behind the claimed sizes up to twenty
+for Graham's problem in abelian groups: omitted branches, skipped
+recorded collisions, childless branches counted as closed and rational
+certificates, with exact replica measurements and a complete search
+that confirms the zero-sum lifting step up to size ten.
 
 [[research/graph_ramsey_interfaces/_index|graph_ramsey_interfaces/]]: Author-recorded deductions and obstructions that distinguish exact graph thresholds from nearby asymptotic, coloring and Ramsey results.
 

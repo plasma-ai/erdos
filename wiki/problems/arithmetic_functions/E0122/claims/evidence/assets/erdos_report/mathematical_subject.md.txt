@@ -1,0 +1,96 @@
+# Mathematical subject
+
+Frozen 2026-12-03T02:29:38Z.
+
+## wiki/problems/arithmetic_functions/E0122/claims/1997_01_01_erdos_pomerance_sarkozy.md
+
+**Claim.** In *Problems in number theory*, New Zealand J. Math. 26 (1997),
+155--160, Problem 2 (p. 155, the last eight lines, to p. 156, line 5), Erdős
+reports results of his with Pomerance and Sárközy for two functions: the
+number of distinct prime factors, which he writes $v$ and this page writes
+$\omega$, and the number of divisors, which he writes $d$ and this page
+writes $\tau$. He first reports, as proved "in a forthcoming paper", that the
+number of solutions $n$ of $n+f(n)=t$ is unbounded for each of the two. He
+then considers a function $f$ that grows slowly, "slower than
+$(\log n)^{1-\varepsilon}$", and has a normal order $F$, and reports for each
+of the two that there is, for infinitely many $x$, an interval $(u,u+h(u))$,
+where $h(u)$ "tends to infinity faster than does $F(x)$", such that the number
+of integers $n+f(n)$ in $(u,u+h(u))$, divided by $h(u)$, tends to infinity. He
+adds that this "probably fails" for $\phi$ and $\sigma$. The passage gives no
+argument. It quantifies no width universally, and it asks no question. The
+line that defines the normal order prints $f(x)/F(x)\to0$ for almost all
+$n<x$, where a normal order has ratio tending to $1$. erdosproblems.com cites
+the same report from *Some of my favourite unsolved problems*, Math. Japon. 46
+(1997), 527--537, p. 533. That article was not read for this page: the one
+copy located, in the digital collections of Japan's National Diet Library,
+opens only to registered readers.
+
+**Covers.** The functions $\omega$ and $\tau$, for the property that [Er97]
+prints: the existence of intervals, wider than the normal order of $f$, whose
+normalized counts tend to infinity. Every other function is outside the
+report, including $\phi$ and $\sigma$, for which Erdős expected the property
+to fail. The report covers no instance of the modified Statement.
+
+**Why it is rejected.** It answers a variant, not the Statement. The reported
+property is the existence of intervals, wider than the normal order of $f$,
+whose normalized counts tend to infinity. The modified Statement of
+[[problems/arithmetic_functions/E0122/_index|Problem 122]], which follows the
+erdosproblems.com curator's reading, asks whether the normalized counts are
+large at every width that tends to infinity and is small against $f$ for
+almost all $n$. The report does not assert that property for any function,
+and the problem page's Notes set the two wordings side by side with their
+locators. The erdosproblems.com commentary (page last edited 2026-04-01)
+repeats the report as a proof of its own wording for $\tau$ and $\omega$,
+which is why the report has a claim page. Under the modified Statement the
+property fails for both functions: the accepted
+[[problems/arithmetic_functions/E0122/claims/2026_12_01_plasma_ai|claim of December 2026]]
+gives, for each of $\omega$ and $\tau$, a width that tends to infinity, is
+small against $f$ outside a set of density zero, and has bounded normalized
+counts. That does not contradict the report, which is about other, wider
+intervals.
+
+## wiki/problems/arithmetic_functions/E0122/_index.md
+
+**Statement.** For which number theoretic functions $f$ is it true that, for any
+$F(n)$ such that $F(n)/f(n)\to 0$ for almost all $n$, there are infinitely many
+$x$ such that
+
+$$
+\frac{\#\{ n\in \mathbb{N} : n+f(n)\in (x,x+F(x))\}}{F(x)}\to \infty?
+$$
+
+**Statement (modified).** For which number theoretic functions $f$ is it true
+that, for any $F(n)$ with $F(n)\to\infty$ such that $F(n)/f(n)\to 0$ for almost
+all $n$, there are infinitely many $x$ such that
+
+$$
+\frac{\#\{ n\in \mathbb{N} : n+f(n)\in (x,x+F(x))\}}{F(x)}\to \infty?
+$$
+
+## wiki/problems/arithmetic_functions/E0122/claims/2026_12_01_plasma_ai.md
+
+**Claim.** Let $f$ be a real-valued function on the positive integers with
+$f(n)\ge0$ for every $n$. For real $x$ and $h$ let $Q_f(x,h)$ be the number of
+integers $n\ge1$ with $x<n+f(n)<x+h$, each $n$ counted once. Call
+$F:\mathbb R\to\mathbb R$ *admissible* for $f$ if $F(x)>0$ for $x>0$,
+$F(x)\to\infty$ as $x\to\infty$ through the reals, and there is one set $S$ of
+natural numbers of natural density zero such that, for every positive integer
+$m$, $mF(u)\le f(u)$ for all sufficiently large integers $u\notin S$. Say that
+$f$ *clusters* if, for every admissible $F$ and all $C$ and $N$, there is a
+real $x\ge N$ with $Q_f(x,F(x))>C\,F(x)$. Then:
+
+1. $f$ clusters if and only if, for every integer $C\ge2$, there are integers
+   $L,m\ge1$ such that the set of integers $u\ge1$ with $Q_f(u,w)>Cw$ for
+   every integer $w$ with $L\le w\le f(u)/m$ does not have natural density
+   zero.
+2. None of $\omega$, $\Omega$, $\phi$, $\sigma$ and $\tau$ clusters: for each
+   of them there is an admissible $F$ and there are $C$ and $N$ with
+   $Q_f(x,F(x))\le C\,F(x)$ for every real $x\ge N$.
+3. For every nondecreasing $B:\mathbb N\to\mathbb R$ with $B(n)\to\infty$
+   there is a positive integer-valued $f$ with $f(n)\to\infty$ and
+   $f(n)\le B(n)$ for all large $n$ that clusters.
+4. No nondecreasing positive integer-valued $f$ with $f(n)\to\infty$ clusters.
+
+In item 1 a set has natural density zero when its counts in $[0,n)$ are
+$o(n)$, and an integer $u$ for which no integer $w$ lies in the range belongs
+to the set.

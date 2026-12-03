@@ -12,7 +12,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-10-14T18:42:37Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Strong completeness at roots of the dyadic base
@@ -28,8 +28,8 @@ The [proof](_proof.md) is a short deduction by Plasma AI from the
 The input is consumed at its recorded acceptance standing. Its statement
 and indexed-sum convention have been inspected; its long proof is not
 reconstructed here. The independent examination and separate grade below
-accept the deduction at this external-source boundary. No Lean proof of
-L33 or novelty assertion is recorded.
+accept the deduction at this external-source boundary. No Lean
+proof of L33 is recorded, and this page makes no claim of priority.
 
 Taking $m=2$ supplies the existential-base reading of
 [[problems/additive_bases/E0354/_index|Problem 354(ii)]] using either one

@@ -9,7 +9,7 @@ desc: |
   refereed publication and Conjectures.io's kernel check not repeated here.
 license: reserved
 created: 2026-09-28T02:57:24Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-27T03:33:30Z
 ---
 
 # JenW1N: Lean proof of Szabó's linear-error asymptotic for Problem 272
@@ -64,7 +64,10 @@ commit `8432eac9` (its source type SHA-256 is identical on the record page and
 in the task bundle). In formal-conjectures, `IsArithInterSet N A` requires
 $A\subseteq\mathcal P(\{1,\ldots,N\})$ and every pair of distinct members to
 intersect in a set that `IsAPOfLength l` for some $l>0$; the shared definition
-`Set.IsAPOfLengthWith s l a d` is `ENat.card s = l ∧ s = {a + n • d | n < l}`,
+`Set.IsAPOfLengthWith s l a d` is
+`ENat.card s = l ∧ s = {a + n • d | (n : ℕ) (_ : n < l)}`
+(`FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean`, under the Apache
+License 2.0, at commit `d5ba143c`, the default branch on 2026-09-18),
 so the intersection has exactly $l\geq1$ elements of the form $a+nd$, nonempty,
 with one- and two-element sets counted as progressions, as erdosproblems.com's
 own $\binom N2+1$ example presumes. `maxArithInterCard N` is the supremum of
@@ -105,7 +108,8 @@ formal-conjectures' default branch labels the variant `research open`.
 
 The file's final theorem is
 `theorem target : fcTypeOfName% "Erdos272.erdos_272.variants.szabo_strong"`,
-proved as `target_of_structural_reduction structural_reduction`. Its chain:
+whose one-line proof applies `target_of_structural_reduction` to
+`structural_reduction`. Its chain:
 
 - `lower_bound`: $\binom N2+1\leq t(N)$ for $N\geq1$, from $\{1\}$ and all
   two- and three-element sets containing $1$.

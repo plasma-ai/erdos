@@ -1,0 +1,41 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: "riemannZeta_eq_zero_re: the Riemann hypothesis, written out"
+desc: |
+  Every zero s of the Riemann zeta function with s not equal to -2(n+1) for
+  any natural number n and s not equal to 1 has real part 1/2: the Riemann
+  hypothesis with Mathlib's definition unfolded.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+[Extraction cut: the page's Source paragraph removed here; this review's subject keeps each page's title, description, quoted Lean and reading of the statement, and the assignment names the Lean files and commits.]
+
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+
+## Statement
+
+For every complex $s$ with $\zeta(s)=0$, $s\ne-2(n+1)$ for every natural
+number $n$, and $s\ne1$: $\operatorname{Re}s=1/2$.
+
+This is the same statement as
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|riemannHypothesis]]
+with Mathlib's definition of `RiemannHypothesis` unfolded. The declaration,
+quoted from `src/Main.lean` without its proof, and the definition its type
+names, quoted from `src/Statements.lean`, read:
+
+```lean
+theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine
+
+def RiemannZetaZerosOnLine : Prop :=
+```
+
+[`RiemannZetaZerosOnLine` is defined in `src/Statements.lean` of the development, at the pinned commit `fcb6eac7534875d32d68030967e2deae6d686151` as at the archive commit; its header line is quoted above, it says that every complex s with ζ(s) = 0 (ζ Mathlib's `riemannZeta`), s ≠ −2(n + 1) for every integer n ≥ 0, and s ≠ 1 has Re s = 1/2, and its full text is to be read at the source.]
+
+As in Mathlib's definition, the hypothesis $s\ne1$ only excludes the pole,
+where Mathlib gives `riemannZeta` a finite value.
+
+[Extraction cut: standing, read-status, acceptance or verification-record text removed here; docs/verification.md places it outside a reviewer's subject.]
+
+[Extraction cut: the "Bears on" section removed here; it concerns other pages of the corpus, not the statements under review.]

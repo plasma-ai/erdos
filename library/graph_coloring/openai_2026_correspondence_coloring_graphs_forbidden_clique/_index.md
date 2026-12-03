@@ -8,7 +8,7 @@ desc: |
   forbidden subgraph; it names no Erdős problem.
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-19T06:04:51Z
+updated: 2026-11-29T21:56:51Z
 ---
 
 # graph_coloring/openai_2026_correspondence_coloring_graphs_forbidden_clique
@@ -261,9 +261,10 @@ the page's status rests on its own acceptance evidence.
   a vertex of degree at least $D$ has a triangle-free neighborhood, and
   otherwise a $K_4$-free graph of maximum degree below $D$ has a large
   independent set. Theorem 1.1 at $r=4$ bears on that second step; no claim
-  page applies it to this problem. The page derives $f(n)\ge c\sqrt{n\log n}$
-  in one line from Corollary 2 of Joret, Micek, Reed and Smid, subject to the
-  gap claim recorded through Problem 610; that bound is the lower half of the
-  pending Morris--Sahasrabudhe--Verstraëte claim. Nothing here touches the
+  page applies it to this problem. The problem page records that Corollary 2
+  of Joret, Micek, Reed and Smid would give $f(n)\ge c\sqrt{n\log n}$ in one
+  line, and that the published proof behind it has the gap written out on
+  Problem 610; that bound is the lower half of the pending
+  Morris--Sahasrabudhe--Verstraëte claim. Nothing here touches the
   open upper bound $O(\sqrt{n\log n})$, the new part of the pending claim, or
   determines the order of $f(n)$. Unverified.

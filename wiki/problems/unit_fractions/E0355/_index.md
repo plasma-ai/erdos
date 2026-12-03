@@ -193,8 +193,8 @@ Aristotle from Harmonic, proves
 under doubling), and finally
 `theorem erdos_355 : ∃ A : ℕ → ℕ, IsLacunary A ∧ ∃ u v : ℝ, u < v ∧ ∀ q : ℚ, ↑q ∈ Set.Ioo u v → q ∈ {∑ a ∈ A', (1 / a : ℚ) | (A' : Finset ℕ) (_ : A'.toSet ⊆ Set.range A)}`,
 the formal-conjectures statement, deduced from `Theorem_1` at $\lambda=3/2$ with
-the interval $(0,1)$; here
-`IsLacunary a := ∃ λ > 1, ∀ i ≥ 1, (a (i + 1) : ℝ) / a i ≥ λ`. The file ends
+the interval $(0,1)$; here `IsLacunary a` says that some $\lambda>1$ has
+$a(i+1)/a(i)\ge\lambda$ for every $i\ge1$. The file ends
 with `#print axioms` commands for the five theorems whose outputs are not
 recorded in it. The thread's comments of 30 January and 13 March 2026 describe
 the route: Kovač's simplified version at $\lambda=1.01$, given to Gemini3 (as

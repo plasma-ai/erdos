@@ -12,7 +12,7 @@ status: claimed
 claim: disproved
 parts: [n_to_n]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T10:28:03Z
+updated: 2026-11-25T07:57:11Z
 ---
 
 # Problem 769
@@ -87,7 +87,10 @@ links that proof.
   $S(n)=\lfloor\sqrt{4n}\rfloor+1$, and
   [[problems/discrete_geometry/E0769/claims/2026_08_05_korsky|Korsky's manuscript]]
   claims $c(n)\le n^{(1/(4\sqrt e)+\varepsilon)n}$ for large odd $n$, with a
-  polylogarithmic base under the generalized Riemann hypothesis, and
+  polylogarithmic base under the generalized Riemann hypothesis for Dirichlet
+  $L$-functions, which is a theorem
+  ([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), and
   $c(n)\ge((1-1/\log_23)n-\log_2n-O(1))2^n$ for even $n$. Each claim gives
   $c(n)=o(n^n)$ along the odd integers, so if any one holds the uniform bound
   $c(n)\gg n^n$ fails; none is reviewed; Zeng and Korsky call theirs partial,
@@ -134,10 +137,14 @@ links that proof.
   a zero-free half-plane $\operatorname{Re}s>7/8$ (or $11/12$) for every
   Dirichlet $L$-function and a uniform gap for real zeros. They name no Erdős
   problem
-  and say nothing about $c(n)$; such a half-plane would be an input to the
-  character-nonresidue step of Korsky's argument, whose exponent rests on
-  Pollack's Burgess-scale estimate, but no one has written that deduction, so
-  the item is background here and gives no claim page.
+  and say nothing about $c(n)$. Korsky's manuscript claims the
+  polylogarithmic form of its bound under the generalized Riemann hypothesis
+  for Dirichlet $L$-functions, which implies that half-plane for every
+  Dirichlet $L$-function and is a theorem
+  ([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+  the half-plane adds nothing to Korsky's argument; the item is background
+  here and gives no claim page.
 - **Status search.** The erdosproblems.com page and proof-claims tab, the
   formal-conjectures catalog and the community database (which lists the
   problem as formalized) are the sources of the claims above. No broader
@@ -168,6 +175,8 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/_index|erdos_1974_remarks_problems_number_theory]]
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/lemma_p199|erdos_1974_remarks_problems_number_theory / lemma_p199]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / l_function_eq_zero_re]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/theorem_1_1|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12 / theorem_1_1]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8]]

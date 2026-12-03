@@ -10,12 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T10:59:05Z
 ---
 
 # Problem 969
 
 [[problems/diophantine_problems/_index|..]]
+
+[[problems/diophantine_problems/E0969/claims/_index|claims/]]: The 1 claim page of Problem 969, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -27,8 +29,8 @@ Q(x)=\frac{6}{\pi^2}x+E(x).
 $$
 
 **Status.** Open. The erdosproblems.com label was OPEN. The page was last edited
-on 2025-10-19, and its proof-claims tab was empty on 2026-10-06. No claim page
-is recorded.
+on 2025-10-19, and its proof-claims tab was empty on 2026-10-06. One partial
+claim page records Liu's bound below.
 
 **Source.** [erdosproblems.com/969](https://www.erdosproblems.com/969), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #969,
@@ -49,18 +51,23 @@ https://www.erdosproblems.com/969.
 
 erdosproblems.com formulation (last edit 2025-10-19): determine the order of
 magnitude of $E(x)=Q(x)-\frac{6}{\pi^2}x$. The question was open
-on erdosproblems.com and no claim about it is on record. The erdosproblems.com
-summary of the literature leaves a gap between an omega result and the upper
-bounds. Evelyn and Linfoot [EvLi31] proved $E(x)=\Omega(x^{1/4})$:
-$|E(x)|\ge c\,x^{1/4}$ for some $c>0$ and arbitrarily large $x$
-(erdosproblems.com writes this as $E(x)\gg x^{1/4}$; $E(x)$ changes sign, so it
-is not a lower bound at every $x$), and $x^{1/4}$ is the expected true order.
-From above, no unconditional bound saves a power over the elementary
-$E(x)\ll x^{1/2}$, the prime number theorem giving $o(x^{1/2})$ and Walfisz
-[Wa63] only $x^{1/2}$ divided by a subpolynomial factor. The gap persists under
-the Riemann Hypothesis: that hypothesis gives $E(x)\ll x^{11/35+o(1)}$ (Liu
-[Li16]), the best conditional bound, and erdosproblems.com records that the true
-order of magnitude is unknown even assuming it; in the other direction,
+on erdosproblems.com and no claim about it was on record there. The
+erdosproblems.com summary of the literature leaves a gap between an omega
+result and the upper bounds. Evelyn and Linfoot [EvLi31] proved
+$E(x)=\Omega(x^{1/4})$: $|E(x)|\ge c\,x^{1/4}$ for some $c>0$ and arbitrarily
+large $x$ (erdosproblems.com writes this as $E(x)\gg x^{1/4}$; $E(x)$ changes
+sign, so it is not a lower bound at every $x$), and $x^{1/4}$ is the expected
+true order.
+From above, without the Riemann Hypothesis no bound saving a power over the
+elementary $E(x)\ll x^{1/2}$ was proved: the prime number theorem gives
+$o(x^{1/2})$ and Walfisz [Wa63] only $x^{1/2}$ divided by a subpolynomial
+factor. Liu [Li16] states $E(x)\ll x^{11/35+o(1)}$ under the Riemann
+Hypothesis; the Riemann Hypothesis is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann Hypothesis]]), so this bound holds unconditionally
+([[problems/diophantine_problems/E0969/claims/2015_01_01_liu|pending partial claim]]).
+The gap persists: erdosproblems.com recorded that the true order of magnitude
+was unknown even assuming the Riemann Hypothesis, and in the other direction
 $E(x)\ll x^{1/4}$ would imply the Riemann Hypothesis. The literature is not
 compiled on this page, and no status search beyond the erdosproblems.com record
 is recorded.
@@ -98,14 +105,12 @@ by the classical Perron argument,
 $M(x)=\sum_{n\le x}\mu(n)\ll x^{\theta+\varepsilon}$, and since
 $Q(x)=\sum_d\mu(d)\lfloor x/d^2\rfloor$, the standard split of this sum gives
 $E(x)\ll x^{1/(3-\theta)+\varepsilon}$: that is $x^{8/17+\varepsilon}$ for
-$\theta=7/8$ and $x^{12/25+\varepsilon}$ for $\theta=11/12$, a power saving
-the unconditional literature above does not have. That deduction is this
-repository's own, not the release's, and the release's theorems are recorded
-on the cards at claims level only. No claim page is written for the release:
-the release asserts nothing about Problem 969, and even a verified power
-saving $E(x)\ll x^{1/2-\delta}$ would not determine the order of magnitude,
-so it would settle no instance of the question. The connection is recorded
-as context.
+$\theta=7/8$ and $x^{12/25+\varepsilon}$ for $\theta=11/12$, both weaker than
+Liu's bound above. That deduction is this repository's own, not the release's,
+and the release's theorems are recorded on the cards at claims level only. No
+claim page is written for the release: the release asserts nothing about
+Problem 969, and the bounds deduced here from its half-planes are weaker than
+Liu's. The connection is recorded as context.
 
 ## Route analysis
 
@@ -121,6 +126,8 @@ E(x)=O(D+xD^(theta-2)); balance D=x^(1/(3-theta)).
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/theorem_1_1|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12 / theorem_1_1]]
 - [[../library/primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8]]

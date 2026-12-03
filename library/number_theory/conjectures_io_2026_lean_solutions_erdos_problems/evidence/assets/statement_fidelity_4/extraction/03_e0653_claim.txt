@@ -1,0 +1,53 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: gus's Lean construction
+[Extraction cut: the title's words on who certified the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+desc: |
+  A Lean proof submitted to Conjectures.io under the name gus shows that for
+  every $\delta>0$ and large $n$, some $n$ planar points have at least
+  $(1-\delta)n$ distinct distance counts, so the answer is yes.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The answer to
+[[problems/distance_problems/E0653/_index|Problem 653]] is yes: for every
+$\delta>0$ and every sufficiently large $n$ there is a set of $n$ points in
+the plane whose $n$ counts $R(x_i)$ of distinct distances to the other points
+take at least $(1-\delta)n$ different values, so $g(n)\ge(1-o(1))n$; with the
+trivial $g(n)\le n$ this gives $g(n)=(1-o(1))n$.
+[Extraction cut: the Claim section's account of the proof and of the record's authorship removed here; the proofs are not under review, and authorship is not statement text.]
+
+[Extraction cut: the page's Submission note removed here: a lead-in and a quotation of a forum post, with no statement text of this page's own.]
+**The formal statement.** Conjectures.io attacked the formal-conjectures
+statement `Erdos653.erdos_653` ([`FormalConjectures/ErdosProblems/653.lean` at
+the formal-conjectures commit of
+2026-09-01](https://github.com/google-deepmind/formal-conjectures/blob/7d1a8c9912747679d0093f6d1216420c33ee5ffa/FormalConjectures/ErdosProblems/653.lean),
+the public commit from which Conjectures.io builds the commit its task pins,
+with an audit patch and, in the replay, a port that touch neither this file nor
+the definitions it reaches) with its open answer fixed to true: there is a
+function $o$ with $o(n)\to0$ such that
+eventually $(1-o(n))\,n\le$ `maximalDistinctDistancesFrom n`, where the
+latter is the supremum, over $n$-point finite subsets $X$ of the Euclidean
+plane, of the number of distinct values of the per-point count of distinct
+distances from a point of $X$ to the points of $X$. At that commit the count,
+`distinctDistancesFrom` in `FormalConjecturesForMathlib/Geometry/Metric.lean`,
+includes the zero self-distance and so equals $R(x_i)+1$ for every point, which
+leaves the number of distinct values unchanged, and the proof file proves this
+equality; the ordering of the $R(x_i)$ in the problem's wording carries no
+content for that number; the supremum is a maximum since $g(n)\le n$; and the
+eventually-with-$o(n)\to0$ form is the asymptotic wording, finitely many $n$
+being absorbable into $o$. So the formal statement is the problem's
+question clause for clause. A formal-conjectures commit of 2 September 2026
+changed the count to leave the point itself out, so that at later commits,
+such as [the commit of
+2026-09-18](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/653.lean),
+it equals $R(x_i)$; the two counts differ by one at every point, so they give
+the same number of distinct values, and the statement there is equivalent to
+the one proved.
+[Extraction cut: the section's account of how the file proves the statement, of the file itself and of its rebuild removed here; the proofs are not under review, and docs/verification.md places verification-record text outside a reviewer's subject.]
+
+[Extraction cut: the page's account of the argument removed here; the proofs are not under review.]
+[Extraction cut: the page's dependence, acceptance, certification and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

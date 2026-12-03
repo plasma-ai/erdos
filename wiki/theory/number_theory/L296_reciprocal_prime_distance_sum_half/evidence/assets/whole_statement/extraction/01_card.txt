@@ -1,0 +1,41 @@
+---
+[Extraction cut: the frontmatter field name removed here; it is page metadata, not statement or proof text.]
+title: The sum of 1/(n - p) over primes p < n is at least 1/2 - o(1)
+desc: |
+  For every large n, the sum of 1/(n - p) over the primes p < n is at least
+  1/2 - O(log log n / log n), so its limit inferior is at least 1/2, from
+  the prime number theorem in intervals of length sqrt(n) (log n)^3.
+[Extraction cut: the frontmatter fields tags and sources removed here; they are page metadata, not statement or proof text.]
+id: L296
+statement: |
+  For an integer n >= 2 let f(n) be the sum of 1/(n - p) over the primes
+  p < n. There are absolute constants C and n_0 such that
+  f(n) >= 1/2 - C log log n / log n for every integer n >= n_0, with natural
+  logarithms. Consequently liminf_{n -> infinity} f(n) >= 1/2.
+[Extraction cut: the frontmatter fields status and tier removed here; docs/verification.md "Independence and the assignment", item 3, places a card's status and tier outside a reviewer's subject.]
+depends_on: []
+[Extraction cut: the frontmatter fields created and updated (date stamps) removed here; they are page metadata, not statement or proof text.]
+---
+
+# The sum of 1/(n - p) over primes p < n is at least 1/2 - o(1)
+
+[Extraction cut: two generated rows removed here: a navigation link, and the generated listing of the proof page, which repeats that page's description (kept in 02_proof.txt).]
+
+***
+
+## Statement
+
+For an integer $n\ge2$ let $f(n)=\sum_{p<n}\frac1{n-p}$, the sum over primes.
+There are absolute constants $C$ and $n_0$ such that
+
+$$
+f(n)\ge\frac12-C\,\frac{\log\log n}{\log n}\qquad(n\ge n_0),
+$$
+
+with natural logarithms. Consequently $\liminf_{n\to\infty}f(n)\ge1/2$, a
+lower bound for the quantity that the first question of
+[[problems/primes/E0950/_index|Problem 950]] asks to equal $1$; the claim does
+not decide that question, the question on $\limsup f(n)$, or whether
+$f(n)=o(\log\log n)$.
+
+[Extraction cut: the sections "Significance", "Proof outline", "How to verify" and "Current standing" (with its Dependency roles paragraph) removed here, to the end of the page; the cut keeps only a card's frontmatter statement fields and its Statement section, and docs/verification.md "Independence and the assignment", item 3, places a card's standing outside a reviewer's subject.]

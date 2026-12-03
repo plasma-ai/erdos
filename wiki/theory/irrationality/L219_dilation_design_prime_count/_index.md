@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-15T20:31:18Z
-updated: 2026-10-15T20:31:18Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Signed dilation designs cancelling K levels need K+1 primes
@@ -74,7 +74,8 @@ minimum number of primes for general $K$ is not determined.
 ## Current standing and verification
 
 The complete [proof](_proof.md) is author-recorded at tier 0, with no
-independent acceptance, formal verification, or novelty claim. No native
+independent acceptance or formal verification,
+and no claim of priority. No native
 L-claim is consumed, and no computation is required. The proof uses only
 that a prime dividing a product divides one of its factors and that distinct
 primes do not divide one another.

@@ -7,7 +7,7 @@ desc: |
   of Problem 617, checked in Lean 4 with LRAT certificates, as a preprint
   claim.
 created: 2026-10-08T14:36:14Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-11-27T00:08:46Z
 ---
 
 ***
@@ -50,8 +50,10 @@ $|S|=k$ and a color absent on it; `R5Upper` is
 `Problem617At 5 ↔ R5Upper` by reflexivity. Edges are modelled by
 `SimpleGraph.TopEdgeLabeling`, so loops carry no color and an edge has one
 color in both orientations. Remark 1.2 (p. 2) separates this from the full
-problem, defined as `Problem617 := ∀ r, 3 ≤ r → Problem617At r`: the
-exported theorem has type `Problem617At 5`, not `Problem617`.
+problem, defined as
+$\mathrm{Problem617}:=\forall r,\ 3\le r\longrightarrow\mathrm{Problem617At}(r)$:
+the exported theorem has type $\mathrm{Problem617At}(5)$, not
+$\mathrm{Problem617}$.
 
 ## Proof pointer
 

@@ -15,7 +15,12 @@ import tempfile
 from collections.abc import Callable
 from typing import Optional
 
-__all__ = ['repository_files', 'precommit_coverage', 'prospective_tree']
+__all__ = [
+    'repository_files',
+    'precommit_coverage',
+    'prospective_tree',
+    'untracked_paths',
+]
 
 #: the pre-commit configuration whose top-level filters decide hook coverage
 _PRECOMMIT_CONFIG = '.pre-commit-config.yaml'
@@ -202,6 +207,26 @@ def prospective_tree(
         # write the prefix's subtree and return its id
         written = _git('write-tree', f'--prefix={prefix}/', cwd=root, env=env)
         return written.stdout.strip()
+
+
+def untracked_paths(
+    root: pathlib.Path, prefix: str, *, exclude: tuple[str, ...] = ()
+) -> list[str]:
+    """Return the paths under ``prefix`` that Git does not track, ignored ones included.
+
+    The ``exclude`` pathspecs (runtime content) are left out. Outside a Git
+    checkout, or when Git cannot list them, the list is empty.
+    """
+    excluded = [f':(exclude){path}' for path in exclude]
+    try:
+        listing = _git(
+            'ls-files', '-z', '--others', '--', prefix, *excluded, cwd=root, check=False
+        )
+    except RuntimeError:
+        return []
+    if listing.returncode != 0:
+        return []
+    return [path for path in listing.stdout.split('\0') if path]
 
 
 # ------ helper functions

@@ -1,0 +1,29 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 859
+desc: |
+  Asks whether the density $d_t$ of the integers $n$ for which $t$ is a sum of
+  distinct divisors of $n$ satisfies $d_t\sim c_1/(\log t)^{c_2}$ for some
+  constants $c_1,c_2>0$.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 859
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Let $t\geq 1$ and let $d_t$ be the density of the set of integers
+$n\in\mathbb{N}$ for which $t$ can be represented as the sum of distinct
+divisors of $n$.
+
+Do there exist constants $c_1,c_2>0$ such that
+
+$$
+d_t \sim \frac{c_1}{(\log t)^{c_2}}
+$$
+
+as $t\to \infty$?
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

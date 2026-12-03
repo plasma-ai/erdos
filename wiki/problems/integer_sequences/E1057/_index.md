@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-13T12:25:21Z
+updated: 2026-11-29T07:20:43Z
 ---
 
 # Problem 1057
@@ -27,12 +27,14 @@ $[1,x]$. Is it true that $C(x)=x^{1-o(1)}$?
 **Status.** Bloom's catalog labeled the problem OPEN (page last edited 16
 January 2026). The derived standing is solved. It comes from one accepted full
 claim: a Lean proof of the affirmative answer, submitted to the bounty site
-Conjectures.io under the handle JenW1N and recorded on
+Conjectures.io under the handles JenW1N and gus and recorded on
 [[problems/integer_sequences/E1057/claims/2026_10_10_jenw1n|its claim page]].
 Acceptance rests on this corpus's rebuild and kernel replay of the file on the
-repository's pinned toolchain (Lean v4.34.1) and on a check of its target
-against the Statement. The bounty site approved the record but had not certified
-it when read on 13 October 2026; its approval is reported, not counted.
+repository's pinned toolchain (Lean v4.34.1) and on a graded fresh-context
+review of 2026-11-29 that found its target to be the Statement's question
+answered yes. The bounty site approved the record and certified it on
+14 October 2026 (record read on 26 November 2026); its approval and
+certification are reported, not counted.
 
 **Source.** [erdosproblems.com/1057](https://www.erdosproblems.com/1057),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1057,
@@ -66,10 +68,11 @@ https://www.erdosproblems.com/1057.
 
 ## Current assessment
 
-**Scope.** The question, status and literature are not assessed here: the
-page carried the erdosproblems.com label (OPEN, accessed 2026-09-04) and its
-references, and no status search is recorded. The authored notes are the two
-below.
+**Scope.** The question and its status rest on the Lean proof below, whose
+target this corpus checked against the Statement and replayed in the kernel.
+The literature is not assessed: the references are those of the
+erdosproblems.com page (accessed 2026-09-04), and no status search is
+recorded. The authored notes are the two below.
 
 **Two release manuscripts on smooth shifted primes.** Two manuscripts of the
 OpenAI mathematics release, both dated 24 September 2026, *Weighted dilation
@@ -98,8 +101,9 @@ in either manuscript is verified in this corpus, and neither has a claim
 page.
 
 **A Lean proof of the full statement.** A Lean 4 file submitted to the bounty
-site Conjectures.io under the handle JenW1N, verified by Conjectures.io's kernel
-on 10 October 2026 and approved by its review on 12 October 2026, proves the
+site Conjectures.io under the handles JenW1N and gus, verified by
+Conjectures.io's kernel on 10 October 2026 and approved by its review on 12
+October 2026, proves the
 affirmative answer: its final theorem is the formal-conjectures statement that
 $\log C(x)/\log x\to1$, with no hypothesis left, and that statement is the
 question above with the same quantity, limit and polarity
@@ -110,8 +114,9 @@ $\operatorname{Re}s>23/24$ for the nonprincipal Dirichlet $L$-functions, derived
 from the OpenAI release's Lean formalization of its zero-free half-plane work,
 and a supply of primes with smooth predecessors, which the file proves itself;
 it names neither manuscript above. The record was approved on 12 October 2026
-but not certified when read on 13 October 2026, and that approval is reported,
-not counted; no refereed publication or review outside the bounty site exists.
+and certified on 14 October 2026, and that approval and certification are
+reported, not counted; no refereed publication or review outside the bounty
+site exists.
 This corpus rebuilt the file, unchanged, on the repository's pinned toolchain,
 replayed the whole closure of its target in the kernel with only `propext`,
 `Classical.choice` and `Quot.sound`, and checked the target against the

@@ -1,0 +1,87 @@
+Index of the frozen extraction for the whole-claim review of L298
+
+The preparer cut these files on 2026-11-25 (UTC) from the commit of the
+corpus repository committed at 2026-11-25T13:23:02Z (the freeze), reading
+each page with git show <that commit>:<path>. The cut is the one that
+docs/verification.md, section "Independence and the assignment", item 3,
+gives for a claim card: the card's statement, the proof, the evidence (the
+claim's folder holds none), the statements of the premise pages the proof
+cites and their standing rows, and nothing else; never the card's standing
+or tier. The problem pages on which the statement's consequences bear are
+cut to their statements.
+
+Each file holds the text of its page at that commit, unchanged except where
+text was removed. Each removal is replaced by one line that begins
+"[Extraction cut:" and says what was removed. Nothing else was added, except
+in the two files that hold two pages (03_premises.txt and
+04_premise_standing.txt): there each page is headed by one line
+"==== <the page's repository-relative path> ====" followed by one empty line,
+and one empty line separates the two pages.
+
+Files, each with the repository-relative path and the commit it was cut
+from, and its cut rule:
+
+1. wiki/theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/evidence/assets/whole_statement/extraction/01_card.txt
+   cut from wiki/theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/_index.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   Kept: the frontmatter fields title, desc, id, statement and depends_on;
+   the page heading and separator; the section "Statement". Removed: the
+   frontmatter fields name, tags, sources, status and tier and the stamps
+   created and updated; the generated rows (a navigation link and the row
+   for the proof page); the sections "Significance", "Proof outline", "How
+   to verify", and "Current standing" with its paragraph "Dependency roles.".
+
+2. wiki/theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/evidence/assets/whole_statement/extraction/02_proof.txt
+   cut from wiki/theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/_proof.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   Kept: the frontmatter fields title and desc, and the whole body. Removed:
+   the frontmatter fields name, tags and sources and the stamps created and
+   updated. The page has no generated rows.
+
+3. wiki/theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/evidence/assets/whole_statement/extraction/03_premises.txt
+   cut from library/primes/schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/corollary_1.md
+   and from library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   The two library result pages that the proof cites, in the order in which
+   its Section 1 cites them, each headed by its path. Kept, for each: the
+   frontmatter fields title and desc; the separator; the paragraph
+   "Source."; the section "Statement" with its discharge sentences; the
+   sections "Proof pointer" and "Dependencies" where the page has them (the
+   first page has both, the second neither, and neither has a "Proof
+   sketch"). Removed: the frontmatter field name and the stamps created and
+   updated; the paragraph "Read status."; the section "Standing" (on the
+   second page only); the section "Bears on".
+
+4. wiki/theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/evidence/assets/whole_statement/extraction/04_premise_standing.txt
+   cut from library/primes/schoenfeld_1976_sharper_bounds_chebyshev_functions_ii/corollary_1.md
+   and from library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   The same two pages, in the same order, each headed by its path. Kept,
+   verbatim: the first page's paragraph "Read status."; for the second page,
+   a Lean result page, its section "Standing". Removed: everything else.
+
+5. wiki/theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/evidence/assets/whole_statement/extraction/05_problem.txt
+   cut from wiki/problems/primes/E1184/_index.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   Kept: the page heading and separator, and the paragraph "Statement.".
+   The page has no paragraph "Statement (modified).", "Notes." or
+   "Formulation.". Removed: the frontmatter; the generated rows (a
+   navigation link and the row for the problem's claims folder); the
+   paragraphs "Status.", "Source.", "References." and "Formalization."; the
+   section "Current assessment" and every later section.
+
+6. wiki/theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/evidence/assets/whole_statement/extraction/06_problem.txt
+   cut from wiki/problems/factorials_binomials/E0685/_index.md
+   at the commit of 2026-11-25T13:23:02Z
+
+   Kept: the page heading and separator, and the paragraph "Statement.".
+   The page has no paragraph "Statement (modified).", "Notes." or
+   "Formulation.". Removed: the frontmatter; the generated rows (a
+   navigation link and the row for the problem's claims folder); the
+   paragraphs "Status.", "Source." and "Formalization."; the section
+   "Current assessment" and every later section.

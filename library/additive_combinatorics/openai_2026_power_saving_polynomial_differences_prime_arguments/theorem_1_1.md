@@ -8,7 +8,7 @@ desc: |
   most C_h N^(1-c_h) elements; the proof rests on the release's claimed 7/8
   zero-free half-plane. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-14T07:41:33Z
+updated: 2026-11-25T06:50:52Z
 ---
 
 ***
@@ -51,7 +51,12 @@ differences $p^2$.
 The statement carries no hypothesis beyond these, but its proof takes as a
 theorem input the release's claimed zero-free half-plane for Dirichlet
 $L$-functions (Theorem 5.1; see Dependencies), so the theorem is
-established in the manuscript only given that claim.
+established in the manuscript only given that claim. That input is contained
+in
+[[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]], so Theorem 1.1 rests only on this manuscript's
+own argument, which nothing in this corpus has reviewed.
 
 **Source.** OpenAI, *A Power Saving for Polynomial Differences at Prime
 Arguments*, release folder
@@ -139,8 +144,11 @@ External inputs, taken at statement level; none was checked here.
 Theorem 5.1, the zero-free half-plane: every Dirichlet $L$-function, for every
 modulus and every character, imprimitive ones and $\zeta$ included, has no
 zero in $\operatorname{Re}s>7/8$, with the principal pole at $s=1$ allowed.
-It is the Dirichlet part of Theorem 1.1 of the release's *The Quasi-Riemann
-Hypothesis*, filed at
+It holds, as a special case of `LFunction_ne_zero_of_half_lt_re`
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]). It is the Dirichlet part of Theorem 1.1 of the
+release's *The Quasi-Riemann Hypothesis*, filed at
 [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|the 7/8 card's Theorem 1.1]],
 whose read status there is claims checked only and which nothing in this
 corpus has reviewed; the manuscript says only that assertion is needed, so

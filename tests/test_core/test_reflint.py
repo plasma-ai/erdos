@@ -33,6 +33,7 @@ __all__ = [
     'test_lint_requires_the_repository_root',
     'test_a_page_that_is_not_utf_8_is_an_error',
     'test_cited_standings_must_agree_with_the_ledger',
+    'test_a_status_citation_negated_in_its_own_clause_is_not_live',
 ]
 
 #: the hooks' top-level exclude, in the shape of the repository's own

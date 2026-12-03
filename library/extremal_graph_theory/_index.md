@@ -3,7 +3,7 @@ name: extremal_graph_theory
 title: "Extremal and Structural Graph Theory"
 desc: "Sources filed under Extremal and Structural Graph Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-11T20:37:43Z
+updated: 2026-11-29T21:56:51Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -1499,6 +1499,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/extremal_graph_theory/E0064/_index|E0064]]
   - [[../wiki/problems/extremal_graph_theory/E0065/_index|E0065]]
   - [[../wiki/problems/extremal_graph_theory/E0072/_index|E0072]]
+- [[graph_coloring/molloy_2019_list_chromatic_number_graphs_small_clique_number/_index|molloy_2019_list_chromatic_number_graphs_small_clique_number]]
+  - [[../wiki/problems/extremal_graph_theory/E0610/_index|E0610]]
 - [[graph_coloring/openai_2026_correspondence_coloring_graphs_forbidden_clique/_index|openai_2026_correspondence_coloring_graphs_forbidden_clique]]
   - [[../wiki/problems/extremal_graph_theory/E0620/_index|E0620]]
 - [[integer_sequences/erdos_1938_sequences_integers_no_one_which_divides/_index|erdos_1938_sequences_integers_no_one_which_divides]]

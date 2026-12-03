@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-27T00:30:32Z
 ---
 
 # Problem 793
@@ -149,9 +149,12 @@ category with a `formal_proof` attribute naming the file
 itself a formalization of the manuscript's result (informal authors GPT-5.6
 Sol Ultra prompted by Chojecki, formal authors Aristotle and Wouter van Doorn,
 the prime number theorem dependency integrated from the PrimeNumberTheoremAnd
-project by a named contributor), proves `erdos_793` as
-`second_order_asymptotic_of_PNT _root_.pi_alt` from an imported lower-bound
-module, and records in a comment that `#print axioms` lists `propext`,
+project by a named contributor, and a head comment saying that no license was
+supplied for the problem-specific proof), proves `erdos_793` by applying the
+lemma `second_order_asymptotic_of_PNT` of an imported lower-bound module to
+`pi_alt` from the imported PrimeNumberTheoremAnd library, and records in a
+comment that `#print axioms` lists
+`propext`,
 `Classical.choice` and `Quot.sound`; it is linked from the claim page and
 not counted as `formalized`, since nothing was built here. The community
 database (teorth/erdosproblems, 2026-09-18) recorded the problem as
@@ -285,11 +288,13 @@ prover of Harmonic; it imports Mathlib and calls itself self-contained apart
 from the prime number theorem, introduced as `pi_alt`. It declares exactly one
 axiom,
 `pi_alt : ∃ c : ℝ → ℝ, c =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ ∀ x : ℝ, Nat.primeCounting ⌊x⌋₊ = (1 + c x) * x / log x`,
-defines `Strongly2Primitive A` as
-`∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, a ≠ b → a ≠ c → ¬ a ∣ b * c` and `F n` as the
-largest size of such a subset of `Finset.Icc 1 n`, and proves
+defines `Strongly2Primitive A`, that no $a\in A$ divides $bc$ for any
+$b,c\in A$ other than $a$, and `F n` as the largest size of such a subset of
+`Finset.Icc 1 n`, and proves
 `theorem main : Tendsto (fun n : ℕ => ((F n : ℝ) - Nat.primeCounting n) / ((n : ℝ) ^ ((2:ℝ)/3) / (Real.log n) ^ 2)) atTop (𝓝 (27/2))`
-as `second_order_asymptotic_of_PNT pi_alt`; it contains no `sorry` and ends with
+by applying its lemma `second_order_asymptotic_of_PNT` to `pnt_hypothesis`,
+which is the axiom `pi_alt`;
+it contains no `sorry` and ends with
 `#print axioms main` whose output is not recorded in the file. Nothing was built
 or kernel-checked here, and the prime number theorem enters as a declared axiom,
 so the development proves the theorem relative to that axiom. The port of this

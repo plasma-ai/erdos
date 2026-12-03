@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-15T21:48:35Z
-updated: 2026-10-15T21:48:35Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Totient comparisons preserving finitely many prime laws fill an interval
@@ -62,8 +62,8 @@ prime factors above $y$, then propagates each change through multiplication
 by integers supported on primes up to $y$. Rounding uses the complete
 contribution of each such orbit, including all its multiples.
 
-The result is Plasma AI's, recorded at tier 0 without independent review
-or a novelty claim. Its proof is elementary and consumes no native claim.
+The result is Plasma AI's, recorded at tier 0 without independent review or
+a claim of priority. Its proof is elementary and consumes no native claim.
 It neither proves nor disproves
 [[problems/irrationality/E0249/_index|the irrationality asked for in
 Problem 249]]. The

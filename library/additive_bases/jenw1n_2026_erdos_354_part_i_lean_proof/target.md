@@ -6,7 +6,7 @@ desc: |
   of Problem 354 with its answer instantiated to true, unfolded to the
   erdosproblems.com wording, with the proof's reduction chain.
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-11-26T21:13:16Z
 ---
 
 ***
@@ -69,14 +69,15 @@ completeness (deleting finitely many terms) or about the set-union reading.
 
 ## Proof pointer
 
-`target` closes by `exact full_target_of_symbolic_digit_criteria` applied
-to `symbolicallyDisjoint_of_boundedZeroRuns` (line 8921) and
+The one-line proof of `target` applies
+`full_target_of_symbolic_digit_criteria` to
+`symbolicallyDisjoint_of_boundedZeroRuns` (line 8921) and
 `forwardTransport_of_not_symbolicallyDisjoint` (line 10122). The file
-writes `height α n` for `FloorMultiples α 2 n` (line 84) and
-`digit α n` for `height α (n+1) - 2 * height α n` (line 87), that is
+defines `height α n` (line 84) as $\lfloor2^n\alpha\rfloor$, through
+formal-conjectures' `FloorMultiples`, and `digit α n` (line 87) as
 $\lfloor2^{n+1}\alpha\rfloor-2\lfloor2^n\alpha\rfloor\in\{0,1\}$, the
-$(n+1)$-st binary digit of $\alpha$ after the point; `Ones α n` is the
-predicate `digit α n = 1` (line 92). The chain:
+$(n+1)$-st binary digit of $\alpha$ after the point; `Ones α n` (line 92)
+says that this digit is $1$. The chain:
 
 - `full_target_of_normalized` (line 346): if `CompletePair α β` (line
   264: every sufficiently large $z\in\mathbb Z$ is

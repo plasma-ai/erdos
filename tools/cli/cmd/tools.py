@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import pathlib
 import re
+import shlex
 from typing import Optional
 
 import typer
@@ -76,21 +77,32 @@ def gate(app: typer.Typer) -> typer.Typer:
     )
     # lean flag
     lean_help = (
-        'Run lean/scripts/gate.sh (build, audit, and self-test stamp) and refresh'
-        ' its validated-tree receipt (mutually exclusive with --lean-if-changed).'
+        'Run lean/scripts/gate.sh (build, audit, self-test stamp, and kernel'
+        ' replay) and refresh its validated-tree receipt (mutually exclusive with'
+        ' --lean-if-changed).'
     )
     lean = typer.Option(False, '--lean', help=lean_help)
     # lean-if-changed flag
     lean_if_changed_help = (
         'Run lean/scripts/gate.sh only when the prospective lean/ tree differs'
-        ' from the validated-tree receipt lean/.lake/validated.json (mutually'
-        ' exclusive with --lean).'
+        ' from the validated-tree receipt lean/.lake/validated.json or a file'
+        ' under lean/ outside the build folder is one Git does not track'
+        ' (mutually exclusive with --lean).'
     )
     lean_if_changed = typer.Option(
         False,
         '--lean-if-changed',
         help=lean_if_changed_help,
     )
+    # lean-wrapper option
+    lean_wrapper_help = (
+        'Run lean/scripts/gate.sh, when the Lean leg runs it, through this'
+        ' command, such as a lock wrapper, its words split as a shell splits'
+        ' them and run from the repository root with the launcher as its'
+        ' arguments; it needs --lean or --lean-if-changed and a command'
+        ' (default: the launcher runs directly).'
+    )
+    lean_wrapper = typer.Option(None, '--lean-wrapper', help=lean_wrapper_help)
     # precommit flag
     precommit_help = 'Run pre-commit on working files (on by default).'
     precommit = typer.Option(
@@ -124,6 +136,7 @@ def gate(app: typer.Typer) -> typer.Typer:
         problem: list[str] = problem,
         lean: bool = lean,
         lean_if_changed: bool = lean_if_changed,
+        lean_wrapper: Optional[str] = lean_wrapper,
         precommit: bool = precommit,
         intake: bool = intake,
         strict: bool = strict,
@@ -136,9 +149,13 @@ def gate(app: typer.Typer) -> typer.Typer:
         Mathematical evidence is not run. Lean validation is opt-in and a skip
         is reported visibly: `--lean` always runs it and refreshes the
         validated-tree receipt (lean/.lake/validated.json); `--lean-if-changed`
-        skips it while the receipt names the prospective lean/ tree and runs it
-        otherwise. The receipt is a gate convenience, never an acceptance
-        record. With `--intake`, the repository tests are skipped visibly, for
+        skips it while the receipt names the prospective lean/ tree and no file
+        under lean/ outside the build folder is one Git does not track, and runs
+        it otherwise. The receipt is a gate convenience, never an acceptance
+        record. With `--lean-wrapper`, the Lean launcher runs through the
+        command it names, such as a lock wrapper, and only when the leg runs
+        it, so a lock the wrapper takes is held exactly while the launcher runs.
+        With `--intake`, the repository tests are skipped visibly, for
         a merge whose later full battery runs them. With `--strict`, a leg
         whose required tool (wiki, pre-commit) is unavailable fails instead of
         skipping. With `--settled`, the problem claims leg fails on a problem
@@ -152,6 +169,23 @@ def gate(app: typer.Typer) -> typer.Typer:
         if lean and lean_if_changed:
             raise typer.BadParameter(
                 '--lean and --lean-if-changed are mutually exclusive.'
+            )
+        # split the launcher's wrapper as a shell would; a wrapper with no Lean
+        # leg to wrap, or one naming no command, would leave the caller believing
+        # the launcher runs through it
+        if lean_wrapper is not None and not (lean or lean_if_changed):
+            raise typer.BadParameter(
+                '--lean-wrapper needs --lean or --lean-if-changed: without a Lean'
+                ' leg nothing would run through the wrapper.'
+            )
+        try:
+            wrapper = tuple(shlex.split(lean_wrapper or ''))
+        except ValueError as e:
+            raise typer.BadParameter(f'--lean-wrapper: {e}.') from None
+        if lean_wrapper is not None and not wrapper:
+            raise typer.BadParameter(
+                '--lean-wrapper names no command: the launcher would run without'
+                ' a wrapper.'
             )
         invalid = {value for value in problem if not _PROBLEM_ID.fullmatch(value)}
         if invalid:
@@ -168,6 +202,7 @@ def gate(app: typer.Typer) -> typer.Typer:
             problems=tuple(problem),
             lean=lean,
             lean_if_changed=lean_if_changed,
+            lean_wrapper=wrapper,
             precommit=precommit,
             intake=intake,
             strict=strict,

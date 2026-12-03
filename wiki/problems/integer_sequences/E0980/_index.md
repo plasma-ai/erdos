@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-11-26T03:14:39Z
 ---
 
 # Problem 980
@@ -127,7 +127,20 @@ primitive roots, bounds on the size of a prime $\ell$ modulo which a given
 large prime $p$ is not a $q$th power. It concerns individual primes, not the
 averaged asymptotic this problem asks for, and it states no result on this
 problem; it is background here, nothing in it is verified in this corpus, and
-it has no claim page.
+it has no claim page. In this corpus's reading, the case $q=2$, which by
+quadratic reciprocity bounds $n_2(p)$, needs that strip only for the Dedekind
+zeta functions of two fields abelian over $\mathbb Q$, $\mathbb Q(\mu_{24})$
+and $\mathbb Q(\mu_{24},\sqrt p)$, where the accepted Lean theorem for Dirichlet
+$L$-functions
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|LFunction_ne_zero_of_half_lt_re]])
+gives it, while for odd $q$ the field $\mathbb Q(\mu_{12q},p^{1/q})$ is not
+abelian and the proposition stays conditional; the case claims nothing new for
+the problem, its bound for $n_2(p)$ being far weaker than the bound
+$n_2(p)<(\log p)^2$ for every prime $p\ge5$ of Lamzouri, Li and
+Soundararajan's Corollary 1.1
+([[../library/primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|their card]]),
+proved under the generalized Riemann hypothesis for Dirichlet $L$-functions,
+which the accepted theorems give.
 
 <!-- BEGIN problem library links -->
 
@@ -142,5 +155,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1961_szamelmeleti_megjegyzesek/equation_3|erdos_1961_szamelmeleti_megjegyzesek / equation_3]]
 - [[../library/number_theory/openai_2026_deterministic_polynomial_factorization_over_prime_fields/_index|openai_2026_deterministic_polynomial_factorization_over_prime_fields]]
 - [[../library/number_theory/openai_2026_deterministic_polynomial_factorization_over_prime_fields/proposition_11_3|openai_2026_deterministic_polynomial_factorization_over_prime_fields / proposition_11_3]]
+- [[../library/primes/mccorvie_2026_lean_formalization_masullo_music_primes/_index|mccorvie_2026_lean_formalization_masullo_music_primes]]
+- [[../library/primes/mccorvie_2026_lean_formalization_masullo_music_primes/hecke_l_zeros_on_line|mccorvie_2026_lean_formalization_masullo_music_primes / hecke_l_zeros_on_line]]
 
 <!-- END problem library links -->

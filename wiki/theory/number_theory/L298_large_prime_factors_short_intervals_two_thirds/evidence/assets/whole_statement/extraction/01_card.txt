@@ -1,0 +1,70 @@
+---
+[Extraction cut: the frontmatter field name removed here; it is page metadata.]
+title: Large prime factors in intervals of length k beyond x^(2/3)
+desc: |
+  The integers m in (x, x + k] whose largest prime factor exceeds k number
+  k log(log x / log k) + O(k / log x) when x^(2/3+delta) <= k <= x^(1-delta),
+  which gives Problem 1184 for 1 < alpha < 3/2 and Problem 685 for
+  n^(2/3+eps) <= k <= n^(1-eps).
+[Extraction cut: the frontmatter fields tags and sources removed here; they are page metadata.]
+id: L298
+statement: |
+  For an integer m >= 1 let P(m) be its largest prime factor, with P(1) = 1.
+  For every delta in (0, 1/6) there are constants x_0(delta) and C(delta)
+  such that, for every real x >= x_0(delta) and every integer k with
+  x^(2/3 + delta) <= k <= x^(1 - delta), the number of integers m with
+  x < m <= x + k and P(m) > k differs from k log(log x / log k) by at most
+  C(delta) k / log x, with natural logarithms. Consequently:
+  (a) for every fixed alpha in (1, 3/2), if k tends to infinity and
+  n = k^(alpha + o(1)), then the number f(n, k) of i in {1, ..., k} with
+  P(n + i) > k satisfies f(n, k) = (1 - rho(alpha) + o(1)) k, where rho is
+  the Dickman function, which equals 1 - log u for 1 <= u <= 2;
+  (b) for every fixed eps in (0, 1/3), the number omega(binom(n, k)) of
+  distinct prime factors of binom(n, k) satisfies
+  omega(binom(n, k)) = (1 + O_eps(1 / log n)) k sum_{k < p < n} 1/p as n
+  tends to infinity, uniformly for integers k with
+  n^(2/3 + eps) <= k <= n^(1 - eps).
+[Extraction cut: the frontmatter fields status and tier removed here; the claim's status and tier are outside a reviewer's subject under docs/verification.md.]
+depends_on: []
+[Extraction cut: the frontmatter stamps created and updated removed here; they are page metadata.]
+---
+
+# Large prime factors in intervals of length k beyond x^(2/3)
+
+[Extraction cut: the generated rows removed here (a navigation link, and the row for the proof page, which repeats that page's description); they are navigation.]
+
+***
+
+## Statement
+
+For an integer $m\ge1$ let $P(m)$ be its largest prime factor, with $P(1)=1$.
+For every $\delta\in(0,1/6)$ there are constants $x_0(\delta)$ and $C(\delta)$
+such that, for every real $x\ge x_0(\delta)$ and every integer $k$ with
+$x^{2/3+\delta}\le k\le x^{1-\delta}$,
+
+$$
+\Bigl|\#\{m\in\mathbb Z:x<m\le x+k,\ P(m)>k\}-k\log\frac{\log x}{\log k}\Bigr|
+\le C(\delta)\,\frac{k}{\log x},
+$$
+
+with natural logarithms. Consequently:
+
+- (a) for every fixed $\alpha\in(1,3/2)$, if $k\to\infty$ and
+  $n=k^{\alpha+o(1)}$, then $f(n,k)=\#\{1\le i\le k:P(n+i)>k\}$ satisfies
+  $f(n,k)=(1-\rho(\alpha)+o(1))k$, with $\rho$ Dickman's function, equal to
+  $1-\log u$ on $[1,2]$: the assertion of
+  [[problems/primes/E1184/_index|Problem 1184]] for these $\alpha$;
+- (b) for every fixed $\epsilon\in(0,1/3)$, uniformly for integers $k$ with
+  $n^{2/3+\epsilon}\le k\le n^{1-\epsilon}$,
+  $\omega\bigl(\binom nk\bigr)=\bigl(1+O_\epsilon(1/\log n)\bigr)
+  k\sum_{k<p<n}\frac1p$ as $n\to\infty$: the asymptotic of
+  [[problems/factorials_binomials/E0685/_index|Problem 685]] in that range
+  of $k$.
+
+[Extraction cut: the section "Significance" removed here; it is commentary outside a reviewer's subject under docs/verification.md.]
+
+[Extraction cut: the section "Proof outline" removed here; it summarizes the proof, which file 02_proof.txt holds in full.]
+
+[Extraction cut: the section "How to verify" removed here; it is a reading guide outside a reviewer's subject under docs/verification.md.]
+
+[Extraction cut: the section "Current standing", with its paragraph "Dependency roles.", removed here; the card's standing is outside a reviewer's subject under docs/verification.md.]

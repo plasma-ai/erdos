@@ -1,0 +1,63 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Howe, Huffman, Kohlmeyer and Kruer's Lean proof of maximal Sidon sets of size O(N^{1/3})
+desc: |
+  Howe, Huffman, Kohlmeyer and Kruer construct maximal Sidon sets in
+  $\{1,\ldots,N\}$ of size $O(N^{1/3})$, answering the question yes, in a Lean
+  proof
+[Extraction cut: the description's words on who verified the proof and its acceptance sentence removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The answer to
+[[problems/additive_bases/E0156/_index|Problem 156]] is yes: there are absolute
+constants $C>0$ and $N_0$ such that for every $N\ge N_0$ some maximal Sidon set
+$A\subseteq\{1,\ldots,N\}$ has $|A|\le CN^{1/3}$. Here a Sidon set is one whose
+pair sums $a+b$, diagonal sums $2a$ included, are distinct up to order, and
+maximal means maximal under inclusion among the Sidon subsets of
+$\{1,\ldots,N\}$. This is the manuscript's Theorem 1.1. With its Proposition
+1.2, the counting bound $|A|\ge(N/3)^{1/3}$ for every maximal Sidon set in
+$\{1,\ldots,N\}$, it gives the order $N^{1/3}$ exactly, improving Ruzsa's
+$O((N\log N)^{1/3})$ [Ru98b]. The proof is a Lean 4 file submitted under the
+handle JenW1N to the bounty site Conjectures.io, which had published the problem
+as the formal-conjectures declaration `Erdos156.erdos_156` with its answer left
+open. The file's final theorem, `Bounty.target`, takes the type of that
+declaration with the answer `True` and is closed by
+`target_iff_small_maximal_sets.mpr` applied to
+`Construction.eventual_small_maximal_sets`, with no hypothesis left. The
+manuscript "Small maximal integer Sidon sets by finite phase colorings" (dated 2
+November 2026, 12 pages), supplied with the record, gives the argument and a
+table matching its steps to the file's declarations. The source card is
+[[../library/additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/_index|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings]].
+
+[Extraction cut: the page's Submission note removed here: a lead-in and a quotation of the claimant's post, with no statement text of this page's own.]
+**The formal statement.** The task is the formal-conjectures declaration
+`Erdos156.erdos_156`
+([`FormalConjectures/ErdosProblems/156.lean` at the formal-conjectures commit of 2026-09-01](https://github.com/google-deepmind/formal-conjectures/blob/7d1a8c9912747679d0093f6d1216420c33ee5ffa/FormalConjectures/ErdosProblems/156.lean))
+with its open answer fixed to true:
+
+```lean
+True ↔ (fun N => ↑(Erdos156.minMaximalSidonSet N)) =O[Filter.atTop] fun N => ↑N ^ (1 / 3)
+```
+
+`minMaximalSidonSet N` is the infimum of the sizes of the finite sets $A$ with
+`Set.IsMaximalSidonSetIn A N`, which
+([`FormalConjecturesForMathlib/Combinatorics/Basic.lean`](https://github.com/google-deepmind/formal-conjectures/blob/7d1a8c9912747679d0093f6d1216420c33ee5ffa/FormalConjecturesForMathlib/Combinatorics/Basic.lean)
+at the same commit)
+says that $A\subseteq\{1,\ldots,N\}$, that $A$ is Sidon, and that $A\cup\{x\}$
+is not Sidon for any $x\in\{1,\ldots,N\}\setminus A$. Its `IsSidon` is the
+definition above, diagonal sums included. The big-O is over the natural numbers
+$N\to\infty$ with the real exponent $1/3$, so the target says that the least
+size of a maximal Sidon set in $\{1,\ldots,N\}$ is $O(N^{1/3})$, which is the
+question with the same quantity and polarity. The file proves
+`target_iff_small_maximal_sets`, which identifies the target with the existence
+of $C>0$ such that every large $N$ has a maximal Sidon set of size at most
+$CN^{1/3}$; for this it shows that the infimum is attained, by extending the
+empty set to a maximal Sidon set, so the set of sizes is never empty and the
+infimum is not the default value $0$. That reading of the statement is this
+page's, from the definitions at the formal-conjectures commit Conjectures.io's
+task pins, which the replay reproduced.
+
+[Extraction cut: the page's account of the argument, and its authorship, standing, acceptance, certification, replay-record and dependence paragraphs removed here; the proofs are not under review, and docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

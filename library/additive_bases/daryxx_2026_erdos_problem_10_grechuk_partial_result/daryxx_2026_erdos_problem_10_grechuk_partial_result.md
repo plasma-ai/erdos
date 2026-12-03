@@ -6,7 +6,7 @@ desc: |
   with its tool disclosure omitted, and identifies the Lean file by its size
   and final theorem only.
 created: 2026-09-28T03:02:00Z
-updated: 2026-10-07T20:53:39Z
+updated: 2026-11-26T20:33:49Z
 ---
 
 ***
@@ -30,8 +30,9 @@ raw URLs at that revision (HTTP 200):
 - `Main.lean`, 2,289 lines, 100,643 bytes, with SHA-256 matching the digest
   the write-up and the erdosproblems.com proof claim state. It is not held here.
   Its final declaration (lines 2287-2289) is `theorem target :`
-  `Set.Infinite ({n : ℕ | Even n} \ Erdos10.sumPrimeAndTwoPows 3)`, closed
-  by `exact CrockerCRTAssembly.erdos10_grechuk`. A text scan found no
+  `Set.Infinite ({n : ℕ | Even n} \ Erdos10.sumPrimeAndTwoPows 3)`, whose
+  one-line proof applies the file's theorem
+  `CrockerCRTAssembly.erdos10_grechuk`. A text scan found no
   `sorry`, `native_decide`, `axiom`, `unsafe`, `import` or `set_option`. The
   file was read as text and not built; Conjectures.io's kernel acceptance of it
   (Conjectures.io record `ce95887b-8b61-4a89-9069-9131a58906e0`) is recorded

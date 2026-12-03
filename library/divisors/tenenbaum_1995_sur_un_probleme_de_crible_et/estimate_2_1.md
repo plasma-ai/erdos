@@ -6,7 +6,7 @@ desc: |
   F(n) <= yn, valid for x >= y >= 2 with the exponent gamma > 5/3 in place of
   the earlier lambda > 4.20001, which repairs the 1986 proof.
 created: 2026-10-08T18:17:13Z
-updated: 2026-10-08T18:17:13Z
+updated: 2026-11-25T07:03:43Z
 ---
 
 ***
@@ -58,7 +58,11 @@ noted, that the lower bound of (1.3) can be improved, and it redefines, for
 every $\varepsilon>0$, $L^*(u,y)=(\log 2u)^{-1-\varepsilon}$ for
 $2\le y\le(\log x)^{2+\varepsilon}$ and $L^*(u,y)=1$ for
 $y>(\log x)^{2+\varepsilon}$. No proof of the conditional form is printed
-here.
+here. The Riemann Hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann Hypothesis]]), so the lower bound
+$D'(x,y)\gg\frac xu\,L^*(u,y)$ with this $L^*$ holds unconditionally as the
+author's assertion.
 
 ## Proof pointer
 

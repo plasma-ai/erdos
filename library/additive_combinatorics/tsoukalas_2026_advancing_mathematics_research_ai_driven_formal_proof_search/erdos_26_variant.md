@@ -6,7 +6,7 @@ desc: |
   the multiples of A + k have upper density below 3/4, refuting Tenenbaum's
   variant; the Lean file states a lower-density bound instead.
 created: 2026-10-13T10:06:04Z
-updated: 2026-10-13T10:06:04Z
+updated: 2026-11-27T04:06:42Z
 ---
 
 ***
@@ -42,13 +42,16 @@ resolved (pp. 38, 40).
 **Discrepancy: the Lean file states a different bound.** The paper (p. 40)
 gives
 [`erdos_26.variants.tenenbaum.lean`](https://github.com/google-deepmind/alphaproof-nexus-results/blob/42f344cfa9d57154f36e6b9bef1f71760a438c54/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean)
-(1,066 lines), cited at the repository commit of 2026-05-19, as the Lean proof.
+(1,066 lines; Apache License 2.0, the repository's license for its software;
+this card's term is the paper's), cited at the repository commit of 2026-05-19,
+as the Lean proof.
 Its `target_theorem_0` proves `answer(False)` for formal-conjectures'
 `erdos_26.variants.tenenbaum`, that every strictly increasing thick
-`A : ℕ → ℕ` has, for every $\varepsilon>0$, a shift `k` with
-`1 - ε ≤ (MultiplesOf (A · + k)).lowerDensity`. It refutes the statement with
+`A : ℕ → ℕ` has, for every $\varepsilon>0$, a shift `k` with `IsWeaklyBehrend
+(A · + k) ε`, where formal-conjectures defines `IsWeaklyBehrend A ε` as `1 - ε
+≤ (MultiplesOf A).lowerDensity`. It refutes the statement with
 its own sequence `seqA` and $\varepsilon=1/2$, through `seqA_density_bound`:
-for every `k`, zero included, the multiples of `seqA + k` have lower density
+for every `k`, zero included, the multiples of `seqA` shifted by `k` have lower density
 below $1/2$ (the file counts at most $\tfrac{37}{90}N$ of them up to every
 $N\ge1$). The prose's bound is on the upper density with $\epsilon=1/4$; both
 refute the variant. Read statically, not built.

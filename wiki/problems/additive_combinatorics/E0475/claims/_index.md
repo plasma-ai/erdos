@@ -1,10 +1,10 @@
 ---
 name: problems/additive_combinatorics/E0475/claims
-desc: The 6 claim pages of Problem 475, one per claimant's result; the problem's standing derives from them.
+desc: The 7 claim pages of Problem 475, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-10-29T16:09:03Z
 ---
 
 # problems/additive_combinatorics/E0475/claims
@@ -39,5 +39,11 @@ partial sums.
 [[problems/additive_combinatorics/E0475/claims/2026_02_17_pham_sauermann|2026_02_17_pham_sauermann]]: Pham and Sauermann (2026) claim a medium-range theorem that, together with the
 small range of Bedert and Kravitz and the large ranges of Bedert, Bucić,
 Kravitz, Montgomery and Müyesser, proves the conjecture for all large primes.
+
+[[problems/additive_combinatorics/E0475/claims/2026_03_21_costa_della_fiore_fontana_vena|2026_03_21_costa_della_fiore_fontana_vena]]: Costa, Della Fiore, Fontana and Vena claim, by a recursive computer search,
+that every set of at most twenty nonzero elements of an abelian group, and
+every zero-sum set of at most twenty-two, is sequenceable. The search, as
+reported, omits branches of its case split and closes branches by rational
+certificates, so it does not establish the claim.
 
 ***

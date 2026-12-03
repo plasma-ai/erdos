@@ -1,0 +1,43 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: The Conjectures.io Lean proof of an irrational limit
+desc: |
+  A Lean proof submitted to the bounty site Conjectures.io under the username
+  JenW1N proves that $f(n)/n$ converges to an irrational limit.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** The limit $\lim f(n)/n$ exists and is irrational, where $f(n)$ is
+the largest size of a subset of $\{1,\ldots,n\}$ in which no element divides two
+other distinct elements. The accepted formal statement is the
+formal-conjectures clause `Erdos1062.erdos_1062.parts.ii` with its open answer
+fixed to true: there is an $l$ with $f(n)/n\to l$ and $l$ irrational. The same
+file proves on the way an exact closed formula for $f(n)$ for every $n$,
+summing over the integers $q\le n$ coprime to $6$ the largest fork-free set of
+$\{2,3\}$-smooth numbers up to $n/q$ with a correction at finitely many scales
+per $q$, and identifies the limit as an explicit series,
+$0.6729656511994\ldots$, inside Lebensold's bracket $[0.6725,0.6736]$; the
+irrationality comes from a finiteness theorem for small integer combinations of
+numbers $2^a3^b$ (a parametric Subspace Theorem for the places $\infty$, $2$
+and $3$) proved inside the file. The
+[[problems/integer_sequences/E1062/_index|problem page]] states the formula,
+the series and the proof's four steps in full.
+
+[Extraction cut: the page's Submission note and its Claimant paragraph removed here: a quotation of a forum post and an account of the record's authorship, with no statement text of this page's own.]
+[Extraction cut: the page's Acceptance and Formalization paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]
+**Scope.** Full for the erdosproblems.com wording, which asks how large $f(n)$
+can be and whether $\lim f(n)/n$ is irrational. The replayed target asserts that
+$f(n)/n$ converges to an irrational limit. It settles the second question
+exactly: the limit exists and is irrational. It answers the first question only
+in asymptotic form, $f(n)=(l+o(1))n$ for that irrational $l$, with no bound on
+the error term. The claim value is `answered`, a yes to the irrationality
+question together with a determination of the size in asymptotic form; the
+erdosproblems.com curator read the asymptotic the same way when writing, on 4
+May 2026, that Davis's result is not a full solution because the irrationality
+question remains.
+[Extraction cut: the paragraph's closing sentence, on what the rebuild and a site's review examined and on what the standing rests on, removed here; docs/verification.md places standing and verification-record text outside a reviewer's subject.]
+
+[Extraction cut: the page's replay-record paragraph removed here; it is not statement text.]

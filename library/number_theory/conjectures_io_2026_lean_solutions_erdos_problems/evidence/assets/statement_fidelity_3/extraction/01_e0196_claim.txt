@@ -1,0 +1,31 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Kruer and Kohlmeyer's permutation without a monotone 4-term progression
+desc: |
+  Kruer and Kohlmeyer give a Lean-checked permutation of the natural numbers
+  with no four-term arithmetic progression at increasing or decreasing indices.
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**Claim.** There is a permutation of $\mathbb{N}$ with no indices $i<j<k<l$
+or $i>j>k>l$ whose values form an arithmetic progression, so not every
+permutation of $\mathbb{N}$ contains a monotone four-term arithmetic
+progression. This answers the question as Bloom's catalog words it in the
+negative; [DEGS77] had shown that a monotone three-term progression is
+unavoidable and a five-term one is not, so four was the open length.
+
+[Extraction cut: the page's account of the argument removed here; the proofs are not under review.]
+The formal statement proved is the negation of the
+formal-conjectures catalog's `Erdos196.erdos_196`
+(`FormalConjectures/ErdosProblems/196.lean` at the formal-conjectures commit the
+bounty site pinned) with its open answer fixed to true, that is, of
+`∀ f : ℕ ≃ ℕ, HasMonotoneAP f 4`; the problem page's Status records the
+clause-by-clause comparison of that statement with the erdosproblems.com wording
+(both directions, bijections as permutations, the shift from positive to
+zero-based naturals).
+[Extraction cut: the section's closing sentences on how the pinned tree is built, on the replay and on how a site's record prints the target removed here; docs/verification.md places verification-record text outside a reviewer's subject.]
+
+[Extraction cut: the page's Submission note and its posting, acceptance, certification, dependence and replay-record paragraphs removed here; docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject, and the rest is not statement text.]

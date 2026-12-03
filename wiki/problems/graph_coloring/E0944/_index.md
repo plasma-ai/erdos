@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-11-29T07:20:43Z
 ---
 
 # Problem 944
@@ -35,8 +35,9 @@ The Lean proof of Kruer and Kohlmeyer answers the question for every $k\geq4$
 and $r\geq1$. Conjectures.io certified it on 16 September 2026; that
 certification is reported, not counted. Acceptance rests on this corpus's
 rebuild and kernel replay of the file on the repository's pinned toolchain (Lean
-v4.34.1) and on a check of its target against the Statement. The standing
-derives from the
+v4.34.1) and on a graded fresh-context review of 2026-11-29 that found its
+target to be the Statement's question answered yes. The standing derives from
+the
 [[problems/graph_coloring/E0944/claims/2026_09_11_kruer_kohlmeyer|claim page]].
 
 **Source.** [erdosproblems.com/944](https://www.erdosproblems.com/944), accessed
@@ -77,8 +78,9 @@ Kohlmeyer, certified by the bounty site Conjectures.io on 16 September 2026,
 proves the formal-conjectures statement of the problem for every such $k$ and
 $r$, and the frontmatter derives its standing through the
 [[problems/graph_coloring/E0944/claims/2026_09_11_kruer_kohlmeyer|claim page]],
-which records the theorem, this corpus's kernel replay and Statement check on
-which the acceptance rests, and Conjectures.io's verification and review. The
+which records the theorem, this corpus's kernel replay and the graded statement
+review on which the acceptance rests, and Conjectures.io's verification and
+review. The
 proof treats $k=4$, $k=5$ and $k\ge6$ through one bridge lemma; its $k\ge5$
 witnesses follow the circulant construction of [SkSt25], which it credits, and
 its $k=4$ witness is a new graph on $\mathbb{Z}/n$, a circulant augmented by

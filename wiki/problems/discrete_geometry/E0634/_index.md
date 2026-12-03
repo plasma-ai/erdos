@@ -9,14 +9,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-29T01:44:01Z
 ---
 
 # Problem 634
 
 [[problems/discrete_geometry/_index|..]]
 
-[[problems/discrete_geometry/E0634/claims/_index|claims/]]: The 9 claim pages of Problem 634, one per claimant's result; the problem's standing derives from them.
+[[problems/discrete_geometry/E0634/claims/_index|claims/]]: The 11 claim pages of Problem 634, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -25,9 +25,10 @@ be cut into $n$ congruent triangles.
 
 **Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 30
 December 2025) and has adopted none of the claims below. Its proof-claims thread
-carries two partial claims, posted 17 and 24 July 2026. Seven further partial
+carries two partial claims, posted 17 and 24 July 2026. Nine further partial
 claims, each with a claim page below, come from the literature the
-erdosproblems.com remarks credit and from manuscripts posted elsewhere.
+erdosproblems.com remarks credit and from manuscripts, records and a
+repository posted elsewhere.
 
 **Source.** [erdosproblems.com/634](https://www.erdosproblems.com/634), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #634,
@@ -86,7 +87,7 @@ restates; Harries's first manuscript cites it for those restatements,
 Harries's second as corroboration only, and Beeson's prime manuscript among
 its inputs; George's does not cite it.
 
-Nine partial claims are recorded, none adopted by erdosproblems.com; one of
+Eleven partial claims are recorded, none adopted by erdosproblems.com; one of
 them, the rep-tiling theorem of Snover, Waiveris and Williams, is accepted on
 its refereed publication. Four are the results the erdosproblems.com remarks
 credit:
@@ -158,14 +159,56 @@ load-bearing input of Harries's first manuscript (its Theorems 6 and 8), of
 Beeson's prime manuscript (Theorem 5(iii)) and of the branch completeness in
 Harries's second manuscript; each page records the issue.
 
+Three October 2026 sources go further than the versions the July claim pages
+pin; the second and the third have claim pages of their own.
+Version 2 of Beeson's prime preprint (arXiv:2607.23453v2, 16 October 2026,
+with G. Roșu) replaces the inputs from the withdrawn arXiv:2607.19572 and the
+Group 1 proofs, which its abstract says were retracted, by a geometric
+argument, claimed to show that the isosceles target
+$(\beta,\beta,3\alpha)$ of the group $3\alpha+2\beta=\pi$ has no tiling at
+scale one, from which the triquadratic target follows; it was read in full,
+and Plasma AI's step-by-step reading of that proof, an ungraded author reading
+that found no gap, is recorded in the research below; versions 3 of 21 October
+and 4 of 10 November 2026 were not compared with it. Bonfioli's work as of 18
+October 2026
+([[problems/discrete_geometry/E0634/claims/2026_10_15_bonfioli|claim page]]; Zenodo record of 15 October)
+reports a Lean theorem, said to take no hypotheses, that a prime $p$ is a tile
+count exactly when $p=3$ or $p\not\equiv3\pmod4$, and a decision of every
+$N\le200$: such an $N$ is a tile count exactly when it is $k^2$,
+$3k^2$, $6k^2$, $k^2(a^2+b^2)$, $7m^2$ or $11m^2$ with $m\ge2$, or $k^2s$
+with $s\in\{77,84,88,126,143,189\}$, the exclusions resting on kernel-checked
+search certificates; these were read in its README and main paper and not
+checked, and no reader outside that project has audited the Lean development.
+D. Paliy's research repository
+([[problems/discrete_geometry/E0634/claims/2026_09_29_paliy|claim page]];
+github.com/DenisUkranian/erdos-634-tilings, public since 29 September 2026,
+state of 17 October), developed with ChatGPT assistance, reduces every
+non-classical tiling to thirteen target families with explicit count forms, constructs tilings with $240$, $264$, $312$, $990$
+and $4830$ tiles among others, excludes $21$, $60$, $105$, $135$ and $154$
+by computer-assisted proofs with exact certificates, and decides whole square
+classes, among them $15m^2$ (exactly $m\ge4$), $14m^2$ (exactly $m\ge3$) and
+$78m^2$ (exactly $m$ even); its prime-case proof is labeled a candidate. It
+was read in its status ledger, roadmap and reduction note; its certificates
+were not replayed, except that the $4830$-tiling was re-checked exactly. None
+of the three claims the full characterization, and none of their claims is
+reviewed here.
+
 The search scope is the erdosproblems.com page export of 2026-09-04 and its
 proof-claims thread through 6 October 2026, the arXiv records of the Beeson
 and Zhang preprints, the repositories of George, Harries and Bonfioli at the
-commits the claim pages pin, and the two library cards above; Soifer's book
-and Beeson's earlier preprints are not carded, and no further literature
-search is recorded.
+commits the claim pages pin, the two library cards above, the three October
+sources at the versions just described, and the erdosproblems.com page as read
+on 2026-10-22; Soifer's book and Beeson's
+earlier preprints are not carded.
 
 ## Route analysis
+
+The [[research/leads/congruent_triangle_counts/_index|lead on congruent
+triangle counts]] keeps the proof sketch of the classification route: the
+reduction to thirteen families with count forms, constructions at all large
+scales for every tile in seven of them and in recorded ranges in five more,
+and the open link, the exact scales of every family and tile, with the first
+open instances and a reading of the prime-case chain.
 
 The [[research/geometric_configuration_interfaces/areas_and_tilings|area
 constraints and congruent tilings]] account records the following scope. Any

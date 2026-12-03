@@ -12,14 +12,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-16T22:41:57Z
+updated: 2026-11-26T00:28:34Z
 ---
 
 # Problem 188
 
 [[problems/discrete_geometry/_index|..]]
 
-[[problems/discrete_geometry/E0188/claims/_index|claims/]]: The 5 claim pages of Problem 188, one per claimant's result; the problem's standing derives from them.
+[[problems/discrete_geometry/E0188/claims/_index|claims/]]: The 8 claim pages of Problem 188, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -73,15 +73,37 @@ The erdosproblems.com commentary, last edited 14 October 2025, does not cite the
 Currier–Mody–Xie–Zhang bound. These are the compiled source-backed bounds, not
 the outcome of an exhaustive literature census.
 
-Two pending partial claims, by different arguments, improve both bounds. Carson
-Crocker's computer-assisted deposit of 7 October 2026 claims
-$7\le K_*\le60$
-([[problems/discrete_geometry/E0188/claims/2026_10_07_crocker|claim page]]),
-and a partial claim by Plasma AI, proved in Lean, claims $8\le K_*\le42$
-([[problems/discrete_geometry/E0188/claims/2026_11_16_plasma_ai|claim page]]);
-the README of Plasma AI's formalization repository states that its bounds were
-obtained independently of Crocker's work. Neither has outside review, and
-neither determines $K_*$.
+Five pending partial claims improve the bounds; each claim page says how its
+date is known, and they are listed here in the order of those dates. Carson
+Crocker's computer-assisted deposit, first posted on Zenodo on 7 October
+2026, claims $7\le K_*\le60$
+([[problems/discrete_geometry/E0188/claims/2026_10_07_crocker|claim page]]).
+A partial claim by Plasma AI, with a Lean proof not built here, in a
+repository made public on 29 October 2026 by GitHub's event list, states
+$8\le K_*\le42$
+([[problems/discrete_geometry/E0188/claims/2026_10_29_plasma_ai|claim page]]).
+Ryan Hoff, Gary Hu and Yumo Liu's preprint, submitted to arXiv on 10
+November 2026, claims $K_*\ge8$, by the same method as Plasma AI's claim
+with a different local inequality and kernel, and announces $K_*\le42$ as
+forthcoming work of Hu and Liu; its code repository holds the scripts that
+check the local inequality and the kernel of its proof of $K_*\ge8$ in
+files dated from 15 September 2026 by GitHub's records, and the day that
+repository became public is not on record
+([[problems/discrete_geometry/E0188/claims/2026_11_10_hoff_hu_liu|claim page]]).
+Gary Hu's repository l2-lines states $K_*\le42$ with an explicit disk
+coloring, different from Plasma AI's, and a verifier, in files dated from 21
+September 2026 by GitHub's records; the day it became public is not on
+record, and its claim page is dated by the preprint
+([[problems/discrete_geometry/E0188/claims/2026_11_10_hu|claim page]]).
+Henry Bass's repository euclidean-chromatic-transfer states
+$8\le K_*\le49$, the lower bound by the same method as Plasma AI's claim, in
+files dated 14 October 2026 by GitHub's records; the day it became public is
+not on record, and its claim page is dated 15 November 2026, the earliest
+day on which a public record found shows it cited in public
+([[problems/discrete_geometry/E0188/claims/2026_11_15_bass|claim page]]).
+By the dates of the files, Hoff, Hu and Liu's are the earliest for the
+lower bound $8$ and Hu's for an upper bound below $60$, then Bass's, then
+Plasma AI's. None has outside review, and none determines $K_*$.
 
 **Source.** [erdosproblems.com/188](https://www.erdosproblems.com/188), accessed
 2026-09-05, together with the discussion and empty proof-claim thread. Cite as:
@@ -145,18 +167,59 @@ explains why the omitted step restriction is necessary.
   base to $6.79$ through spherical codes. It leaves the planar $6330$
   endpoint unchanged.
 - Crocker's
-  [[problems/discrete_geometry/E0188/claims/2026_10_07_crocker|deposit]]
-  claims $7\le K_*\le60$: a periodic coloring by red cells of several sizes
-  in the Currier–Mody–Xie–Zhang framework, checked by exact and interval
+  [[problems/discrete_geometry/E0188/claims/2026_10_07_crocker|deposit]],
+  first posted on Zenodo on 7 October 2026, claims $7\le K_*\le60$: a
+  periodic coloring by red cells of several sizes in the
+  Currier–Mody–Xie–Zhang framework, checked by exact and interval
   arithmetic, and a lower bound by Arman and Tsaturian's method finished by
   SAT certificates. It was not checked here.
 - Plasma AI's
-  [[problems/discrete_geometry/E0188/claims/2026_11_16_plasma_ai|claim]]
-  gives $8\le K_*\le42$ with a Lean proof against the formal-conjectures
-  statement: a spectral argument built on OpenAI's rigidity theorem for the
-  lower bound, and an explicit periodic disk coloring with kernel-checked
-  finite certificates for the upper bound. Comparator has not been run and no
-  review is recorded.
+  [[problems/discrete_geometry/E0188/claims/2026_10_29_plasma_ai|claim]],
+  in a repository made public on 29 October 2026 by GitHub's event list,
+  states $8\le K_*\le42$ with a Lean proof against the formal-conjectures
+  statement. For the lower bound it gives a local inequality on fourteen
+  points and a Bessel kernel of its own in the harmonic-analysis
+  linear-programming method for sets avoiding unit distances, which the
+  library's card on
+  [[../library/discrete_geometry/ambrus_2023_density_planar_sets_avoiding_unit_distances/_index|Ambrus, Csiszárik, Matolcsi, Varga and Zsámboki]]
+  records as that of Székely, of de Oliveira Filho and Vallentin, of
+  Keleti, Matolcsi, de Oliveira Filho and Ruzsa and of Ambrus and Matolcsi,
+  with OpenAI's rigidity theorem and invariant mean; for the upper bound, a
+  periodic disk coloring on the triangular lattice of scale $21/100$ with
+  period $59$, different from Hu's, with kernel-checked finite
+  certificates. Comparator has not been run and no review is recorded.
+- Hoff, Hu and Liu's
+  [[problems/discrete_geometry/E0188/claims/2026_11_10_hoff_hu_liu|preprint]]
+  claims $K_*\ge8$: a quadratic inequality on an eighteen-point
+  triangular-lattice strip, with coefficients from a linear program, averaged
+  against an invariant measure on colorings of the plane over the real
+  algebraic numbers, with OpenAI's rigidity theorem for its spectral measure.
+  It was submitted to arXiv on 10 November 2026 and was not checked here. The
+  two scripts of its code repository that check that inequality and the
+  Bessel-function kernel of the proof are dated from 15 September 2026 by
+  GitHub's records; the day the repository became public is not on record.
+  Its introduction announces forthcoming work of Hu and Liu with a
+  computer-assisted coloring that has no blue $42$-term unit progression,
+  the bound of Hu's repository below.
+- Gary Hu's
+  [[problems/discrete_geometry/E0188/claims/2026_11_10_hu|repository l2-lines]]
+  states $K_*\le42$: a periodic coloring by $65$ closed red disks per period
+  on a lattice close to triangular, with a C++ verifier that checks the red
+  separation in exact rational arithmetic and replays a proof tree that
+  covers every start and direction with interval arithmetic. Its files are
+  dated from 21 September 2026 by GitHub's records; the day it became public
+  is not on record, and its claim page is dated 10 November 2026 by the
+  preprint above. It was not checked here.
+- Henry Bass's
+  [[problems/discrete_geometry/E0188/claims/2026_11_15_bass|repository euclidean-chromatic-transfer]]
+  states $8\le K_*\le49$ in an unrefereed manuscript: for the lower bound,
+  an inequality on a $2\times12$ strip of the triangular lattice in the same
+  method, with OpenAI's averaging and rigidity theorem, and for the upper
+  bound a periodic coloring by $27$ red disks of radius $1/2$ per period,
+  each checked by two programs of its own. Its files are dated 14 October
+  2026 by GitHub's records; the day it became public is not on record, and
+  its claim page is dated 15 November 2026 by a public record that cites
+  it. It was not checked here.
 
 The linked modern and historical source units retain reconstructed proof
 chains, with the Currier paper's external theorem inputs stated separately.
@@ -193,12 +256,14 @@ earlier proof; that separate optimization is not reconstructed here. The old
 estimate near $10^7$ in the Erdős–Graham book was given without a proof in the
 cited discussion.
 
-The erdosproblems.com discussion thread, when read, held three comments: a
-correction to an arXiv lemma's side length, a Conlon–Fox constant calculation,
-and a warning about an older formalized statement. The published Tsaturian
-version corrects the triangle side length; its remaining color slips
-are documented in the source digest. No proof claim or linked exposition
-appeared in the checked thread.
+The erdosproblems.com discussion thread, as cached on 13 October 2026, held
+four comments: a correction to an arXiv lemma's side length (13 October
+2025), a Conlon–Fox constant calculation (15 February 2026), a warning about
+an older formalized statement (16 February 2026), and a note that Currier,
+Mody, Xie and Zhang reduced the upper bound to $6330$ (17 September 2026).
+The published Tsaturian version corrects the triangle side length; its
+remaining color slips are documented in the source digest. No proof claim or
+linked exposition appeared in the checked thread.
 
 The
 [[../library/discrete_geometry/tsaturian_2017_euclidean_ramsey_result_plane/_index|Tsaturian source record]]

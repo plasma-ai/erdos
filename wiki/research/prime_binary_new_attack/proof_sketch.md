@@ -9,7 +9,7 @@ desc: |
   exact failure log distinguish the held reductions from the missing
   arithmetic estimate.
 created: 2026-10-15T18:43:21Z
-updated: 2026-10-17T23:52:10Z
+updated: 2026-11-26T22:51:07Z
 ---
 
 ***
@@ -681,7 +681,10 @@ survivor count and a truncated compatible-subset count, neither proved.
 The first cost would follow from the centered survivor moment (VM), but
 Proposition S4 shows that (VM) implies a law of large numbers for sums of
 about $(6/5)K$ consecutive gaps after almost every prime, (S12), for
-which no proof is known here, even under the Riemann hypothesis. The
+which no proof is known here, even with the Riemann hypothesis, which is a
+theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]). The
 [[research/prime_binary_new_attack/survivor_moments|survivor-moment
 calculation]] removes the rough composites: they change (VM) by only
 $O(N_X)$ and change either bounded local event by $O(N_X/K)$.
@@ -918,10 +921,11 @@ condition. Condition (AC) and Corollary U4 of the upper-count note give
 other upper-count alternatives. None of these comparisons with the
 actual primes follows from the model computations. Proposition G gives a
 pointwise alternative: infinitely many
-exceptions to the rule at length $J_m$, for each odd $d$. Under the Riemann
-hypothesis, Proposition Z8 of the zero-phase analysis replaces step 5 by a
-lower bound for the frequency of zero-phase starts alone, at length
-$A\log_2\log X$ with $A>4$.
+exceptions to the rule at length $J_m$, for each odd $d$. With Selberg's
+bound for the second moment of the prime gaps, which holds unconditionally,
+Proposition Z8 of the zero-phase analysis replaces step 5 by a lower bound
+for the frequency of zero-phase starts alone, at length $A\log_2\log X$ with
+$A>4$.
 
 - **Held links.** The digit lemma, the step lemma, Lemmas A, B and E, the
   rule (P), Theorems C and F, Corollary D and Proposition G are proved on this
@@ -1009,8 +1013,12 @@ $A\log_2\log X$ with $A>4$.
   These arguments are all author-recorded.
 - **Provisional premises.** The stated sufficient prime-block estimates
   are unproved hypotheses, not held facts. Theorems U2 and U8 prove
-  implications from them. Proposition Z8 similarly proves an implication
-  from a second-moment bound, which is known under the Riemann hypothesis.
+  implications from them. Proposition Z8 proves an implication from a
+  second-moment bound and a zero-phase frequency count. Selberg proved such
+  a bound under the Riemann hypothesis; that hypothesis is a theorem
+  ([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+  Lean proof of the Riemann hypothesis]]), so the bound holds
+  unconditionally, and the frequency count remains an unproved premise.
   Z8′ uses its stated large-gap count and the separate, unproved
   zero-phase frequency; neither hypothesis follows from the tail cutoff.
 - **Gap.** The prime-block upper estimate in step 5, or one of the stated
@@ -1358,9 +1366,15 @@ with its scope.
   $0.525\log_2p_m$ gaps at one index. Proved limitation of that input.
 - **Weighted means (O4).** Bounded weights never ask for less, and sieve
   weights ask for more. A second moment of the strength the Cramér model
-  predicts would lower the proportion needed; the known bounds, Selberg's
-  under the Riemann hypothesis and Stadlmann's unconditional one, need longer
-  blocks. Proved comparison.
+  predicts would lower the proportion needed; the known bounds need longer
+  blocks. Selberg's bound $x(\log x)^3$ under the Riemann hypothesis holds
+  unconditionally because the Riemann hypothesis is a theorem
+  ([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+  Lean proof of the Riemann hypothesis]]); with it the route needs
+  $4^K\gg(\log X)^4$, which is longer than the critical length, so the
+  obstruction stands. With Stadlmann's $x^{1.23+\varepsilon}$, proved
+  without the Riemann hypothesis, it needs a power of $X$. Proved
+  comparison.
 - **Bounded tails with infinitely many values.** A lattice has only finitely
   many points in a bounded range, so infinitely many distinct values of
   $G_n$ below a fixed bound $B$ would exclude every rational value; this is
@@ -1540,11 +1554,10 @@ with its scope.
   show that the binary expansion of $S$ does not terminate.
 - The discriminating test for the zero-phase route: a lower bound of order
   $2^{-K}N_X$ for zero-phase starts at a length $K$ that grows with $X$, even
-  without the continuation. Under the Riemann hypothesis this alone would
-  suffice at length $A\log_2\log X$ with $A>4$ (Proposition Z8);
-  unconditionally it would still need the conditional continuation of
-  ZPC($d$). Proposition Z8′ gives the alternative threshold $A>B'+1$
-  under its explicit large-gap count; improving that tail input alone
+  without the continuation. With Selberg's bound, which holds
+  unconditionally, this alone would suffice at length $A\log_2\log X$ with
+  $A>4$ (Proposition Z8). Proposition Z8′ gives the alternative threshold
+  $A>B'+1$ under its explicit large-gap count; improving that tail input alone
   does not prove the phase frequency. A theorem of this shape is not
   supplied at any growing length.
 - An upper bound, within any fixed factor, for the number of starts whose

@@ -7,7 +7,7 @@ desc: |
   of integers free of primes up to z, the loss depending on how close
   beta is to 1, in four regimes.
 created: 2026-10-08T16:16:06Z
-updated: 2026-10-08T16:16:06Z
+updated: 2026-11-25T06:02:11Z
 ---
 
 ***
@@ -54,6 +54,15 @@ there are no Siegel zeros; and the case
 $1-\beta=\exp(-(\log q)^{1/2+o(1)})$ gives Selberg's examples with
 $S\ge\frac{2y}{\log y}(1-c(\log\log y)^2/\log y)$ for $u\le3$.
 
+Granville proved Proposition 2 assuming an infinite sequence of exceptional
+zeros of real primitive characters. That hypothesis is false: no Dirichlet
+$L$-function vanishes in $\operatorname{Re}s>1/2$
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]), and such zeros lie above $1/2$ once the
+conductor is large. The proposition is vacuous: it proves nothing about
+$S(X,y,z)$.
+
 ## Proof pointer
 
 Pp. 12--13, headed "More than the proof of Proposition 2". The case
@@ -81,7 +90,10 @@ rederived. Nothing here is independently reviewed.
 [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/proposition_1|Proposition 1]]
 (its proof) and the interval transfer of
 [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/corollary_1|Corollary 1]]'s
-proof.
+proof. The hypothesis, an infinite sequence of exceptional zeros, is false
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]).
 
 **Source.** A. Granville, Sieving intervals and Siegel zeros, Acta Arith.
 205 (2022), 1--19, doi:10.4064/aa201002-25-6; labels and pages are those of

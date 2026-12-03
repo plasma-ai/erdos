@@ -14,8 +14,6 @@ belongs to `Erdos.Problem963`, whose final theorem has this type by
 unfolding.
 -/
 
-set_option autoImplicit false
-
 namespace Erdos.L22
 
 /-- Every nonempty finite real set `A` has a dissociated subset of size at

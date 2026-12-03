@@ -17,7 +17,13 @@ import pathlib
 import re
 from typing import Any, Optional, TypeGuard
 
-from tools.constants import LIBRARY_DIR, MATH_DIR, PROBLEM_TAGS
+from tools.constants import (
+    LIBRARY_DIR,
+    MATH_DIR,
+    PROBLEM_LABEL_KEY,
+    PROBLEM_LABELS,
+    PROBLEM_TAGS,
+)
 
 __all__ = [
     'CLAIM_SCOPES',
@@ -540,7 +546,7 @@ def _metadata(path: pathlib.Path) -> dict[str, Any]:
 
 
 def _problem_issues(metadata: dict[str, Any]) -> list[str]:
-    """Return one issue per defect in a problem page's standing keys."""
+    """Return one issue per defect in a problem page's standing and vocabulary keys."""
     issues = []
     for key, vocabulary in (('status', PROBLEM_STATUSES), ('claim', PROBLEM_CLAIMS)):
         words = ', '.join(vocabulary)
@@ -562,6 +568,11 @@ def _problem_issues(metadata: dict[str, Any]) -> list[str]:
         unknown = [tag for tag in tags if tag not in PROBLEM_TAGS]
         if unknown:
             issues.append('tags not in the vocabulary: ' + ', '.join(unknown))
+    # the optional label of the source catalog, which never enters the standing
+    if PROBLEM_LABEL_KEY is not None and PROBLEM_LABEL_KEY in metadata:
+        label = metadata[PROBLEM_LABEL_KEY]
+        if label not in PROBLEM_LABELS:
+            issues.append(f'{PROBLEM_LABEL_KEY} {label!r} is not in the vocabulary')
     # the parts of a multi-part problem, short labels without repeats
     if 'parts' in metadata and not _valid_parts(metadata['parts']):
         issues.append(

@@ -160,8 +160,8 @@ audited here as the
 [[problems/integer_sequences/E0970/claims/2026_09_25_openai|claim page]]
 records; no formalization reaches the order-of-magnitude question. The file
 [`ErdosProblems/970.lean`](https://github.com/google-deepmind/formal-conjectures/blob/fe0601160638ba1feedc32858970070c326b7534/FormalConjectures/ErdosProblems/970.lean)
-of formal-conjectures at the linked commit (the head of `main` on 2026-09-18)
-defines
+of formal-conjectures (Apache License 2.0) at the linked commit (the head of
+`main` on 2026-09-18) defines
 `IsJacobsthalBound (k m : ℕ) : Prop := ∀ n : ℕ, 0 < n → n.primeFactors.card ≤ k → ∀ a : ℤ, ∃ i : ℕ, i < m ∧ (a + i).natAbs.Coprime n`
 and `jacobsthalFunction (k : ℕ) : ℕ := sInf {m : ℕ | IsJacobsthalBound k m}`,
 erdosproblems.com's $h(k)$ with distinct prime factors, and declares

@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-11-27T00:30:32Z
 ---
 
 # Problem 796
@@ -119,11 +119,11 @@ accessed 2026-09-18.
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/796.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/796.lean)
-of formal-conjectures at the commit linked (its main branch on 2026-09-18)
-defines `repCount A m` as the number of
-pairs `a.1 < a.2` in `A` with product `m`, `g k n` as the largest size of a
-subset of `Finset.Icc 1 n` with every `repCount` below `k`, and
-`normalizedError n = ((g 3 n : ℝ) - n * log (log n) / log n) / (n / log n)`,
+of formal-conjectures (Apache License 2.0) at the commit linked (its main branch
+on 2026-09-18) defines `repCount A m` as the number of pairs `a.1 < a.2` in `A`
+with product `m`, `g k n` as the largest size of a subset of `Finset.Icc 1 n`
+with every `repCount` below `k`, and (lines 47--48)
+`noncomputable def normalizedError (n : ℕ) : ℝ := ((g 3 n : ℝ) - (n : ℝ) * Real.log (Real.log n) / Real.log n) / ((n : ℝ) / Real.log n)`,
 and declares `erdos_796 : answer(True) ↔ ∃ c : ℝ, Tendsto normalizedError atTop (𝓝 c)`
 under `category research solved` with proof `sorry` and a `formal_proof`
 attribute naming the file `Research/CanonicalTail.lean` of an `erdos-796`
@@ -245,7 +245,8 @@ page, and the problem's standing is `claimed` through them:
   a constant $c$ between $1$ and $15$ exists, by Erdős's 1964 techniques
   carried one order deeper through an optimization over families of
   cofactors, starting from Tang's note; a paper PDF and the repository
-  `rishigajjala/erdos-796-lean` ([Ga26], at its commit of 15 July 2026).
+  `rishigajjala/erdos-796-lean` ([Ga26], at its commit of 15 July 2026;
+  Apache License 2.0).
   Its README states
   the main formal theorem as
   $g_3(n)=n\log\log n/\log n+(1+M+\Gamma+o(1))\,n/\log n$, with $M$ the
@@ -279,12 +280,12 @@ page, and the problem's standing is `claimed` through them:
   project was substituted for the vendored copy omitted from the Star Fleet
   bundle; the formal-conjectures commit that added the attribute (7 August
   2026) is titled as adding Star Fleet Math formal-proof links. In the
-  development, `Research/Basic.lean` defines
-  `Statement : Prop := ∃ c : ℝ, Filter.Tendsto normalizedError Filter.atTop (nhds c)`
-  ("A faithful formalization of the affirmative answer to Erdős Problem
-  796"), and `Research/CanonicalTail.lean` proves
-  `theorem erdos796_statement : Statement := remainderGates_imply_statement smoothRemainderGate_proved extractedTailGate_proved`;
-  `Audit.lean` is `#print axioms Erdos796.erdos796_statement`. None of the
+  development, `Research/Basic.lean` defines `Statement : Prop`, that
+  `normalizedError` converges to some real $c$ (its docstring calls it a
+  faithful formalization of the affirmative answer), and
+  `Research/CanonicalTail.lean` proves `theorem erdos796_statement : Statement`
+  from two gate theorems of the development; `Audit.lean` prints the axioms of
+  `Erdos796.erdos796_statement`. None of the
   development's 44 Lean files declares an `axiom` or contains `sorry`; ten
   proofs in five modules use `native_decide`; the development imports
   Mathlib and an external Lean project on the prime number theorem. Whether

@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-09-17T06:05:14Z
-updated: 2026-09-17T06:05:14Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Nonzero summable totient kernels do not vanish on a progression
@@ -112,9 +112,10 @@ not prove or disprove that target.
 
 ## Current standing and verification
 
-The complete proof is author-recorded at tier 0. It has no identified
-gap, independent whole-claim acceptance, formal verification, or novelty
-claim. Internal research challenge supplied no independent acceptance.
+The complete proof is author-recorded at tier 0. It has no identified gap,
+independent whole-claim acceptance or formal verification, and this page makes
+no claim of priority. Internal research
+challenge supplied no independent acceptance.
 No native L-claim is consumed. The proof uses the elementary totient
 divisor identity, congruence counting, absolutely convergent series and
 Euler products, the Chinese remainder theorem, and infinitude of primes.

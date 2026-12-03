@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T07:57:11Z
 ---
 
 # Problem 1204
@@ -278,7 +278,7 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [El65],
 
 **Outside results.** The proof-claim tab was empty, and no outside
 claim settles any part of the problem; Granville's conditional disproof of the
-asymptotic has its own
+asymptotic, whose hypothesis is false, has its own
 [[problems/integer_sequences/E1204/claims/2020_10_02_granville|claim page]],
 which leaves the standing open. The OpenAI mathematics release (public
 repository `openai/math`) holds three manuscripts of its family 003, in its
@@ -297,13 +297,17 @@ the
 linked below, assumes infinitely many Siegel zeros and under that hypothesis
 gives admissible sets of size $\sim2y/\log y$ in $[0,y]$ for arbitrarily large
 $y$, and Granville states that under it the belief that the largest admissible
-set of length $y$ has $\sim y/\log y$ elements is untrue; each of the three
-manuscripts, if correct, refutes the hypothesis, and the conditional route then
-proves nothing. None of this is progress on either asymptotic. The manuscripts
-are unreviewed release preprints with no arXiv or journal record known here; the
-release's Lean declarations cover the half-plane and the Siegel bound and no
-application to admissible tuples, and nothing was built or audited in this
-corpus. The verifiable-or-falsifiable question does not arise: the
+set of length $y$ has $\sim y/\log y$ elements is untrue. The hypothesis is
+false outright
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]), whatever the manuscripts' standing, so the
+conditional route proves nothing; each of the three manuscripts, if correct,
+would also refute it. None of this is progress on either asymptotic. The
+manuscripts are unreviewed release preprints with no arXiv or journal record
+known here; the release's Lean declarations cover the half-plane and the Siegel
+bound and no application to admissible tuples, and nothing was built or audited
+in this corpus. The verifiable-or-falsifiable question does not arise: the
 erdosproblems.com note that no finite computation can settle the problem is
 recorded in the Source paragraph, and both asymptotics are statements about all
 large $k$.
@@ -349,6 +353,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/theorem_17|polymath_2014_variants_selberg_sieve_bounded_intervals_containing / theorem_17]]
 - [[../library/integer_sequences/schinzel_1961_remarks_paper_sur_certaines_hypotheses_concernant_les_nombres_premiers/_index|schinzel_1961_remarks_paper_sur_certaines_hypotheses_concernant_les_nombres_premiers]]
 - [[../library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / l_function_ne_zero_of_half_lt_re]]
 - [[../library/primes/hensley_1974_primes_intervals/_index|hensley_1974_primes_intervals]]
 - [[../library/primes/hensley_1974_primes_intervals/lemma_5|hensley_1974_primes_intervals / lemma_5]]
 - [[../library/primes/hensley_1974_primes_intervals/theorem|hensley_1974_primes_intervals / theorem]]

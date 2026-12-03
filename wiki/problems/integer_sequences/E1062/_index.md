@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:13:56Z
+updated: 2026-11-29T07:05:34Z
 ---
 
 # Problem 1062
@@ -40,8 +40,9 @@ accepted). The Conjectures.io Lean kernel verified it on 21 September 2026.
 It was approved in review on 22 September 2026 and certified on 23 September
 2026, and its bounty was paid. That certification is reported, not counted;
 acceptance rests on this corpus's rebuild and kernel replay of the file on the
-repository's pinned toolchain (Lean v4.34.1) and on a check of its target
-against the Statement. The record settles the second question: the limit exists
+repository's pinned toolchain (Lean v4.34.1) and on a graded fresh-context
+review of 2026-11-29 that found its target to settle the second question of the
+Statement. The record settles the second question: the limit exists
 and is irrational. It answers the first only in asymptotic form:
 $f(n)=(l+o(1))\,n$ with $l$ irrational.
 
@@ -104,7 +105,7 @@ Conjectures.io
 kernel-verified on 21 September 2026, approved in review on 22 September 2026
 and certified on 23 September 2026 with its bounty paid; that certification is
 reported, not counted, and the problem's standing rests on this corpus's kernel
-replay of the file and its check of the target against the Statement. The
+replay of the file and a graded review of the target against the Statement. The
 replayed target settles the second question exactly and answers the first in
 asymptotic form only; the exact closed formula for $f(n)$ and the value of the
 limit, $0.6729656511994\ldots$, are intermediate theorems of the accepted file,

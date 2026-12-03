@@ -6,7 +6,7 @@ desc: |
   LRAT-certified finite endpoints and an explicit statement boundary.
 license: Apache-2.0
 created: 2026-09-21T22:33:41Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 # Kara: Machine verification of the fixed r=5 case of Erdős Problem 617
@@ -123,9 +123,10 @@ $H$ on 21 vertices with $e(H)=55$, $\alpha(H)\le4$, $\delta(H)\ge4$, and
 inherited admissibility. The degree-four residual branch peels off another $K_5$
 and strengthens the minimum degree using the order-10 and order-11 endpoints.
 The degree-five branch uses the exact order-15 alternatives, common-avoider and
-cover-transport lemmas, and the six-set edge cap. This proves
-`R5SpecialBrooksObstruction → ¬∃ χ, IsCounterexample 6 χ`, after which the
-semantic equivalences yield Theorem 1.1.
+cover-transport lemmas, and the six-set edge cap. This proves, as the paper
+prints it,
+$\texttt{R5SpecialBrooksObstruction}\longrightarrow\neg\exists\chi,\ \texttt{IsCounterexample}(6,\chi)$,
+after which the semantic equivalences yield Theorem 1.1.
 
 Sections 4–5 prove the special obstruction by exhaustive, kernel-checked finite
 verification. A selected vertex and its five neighbors produce 26 canonical
@@ -149,8 +150,9 @@ coverage of the 26 canonical branches, to `R5SpecialBrooksObstruction`,
 postulated as an axiom.
 
 Section 6 reports a fresh uninterrupted audit of commit
-`d19a0cf786a0fa714289830f276cf406408ab65b`: 89 regenerated cores, 89 C and 89
-Python positive checks, 356 deliberate-corruption rejections, 89 Lean LRAT
+`d19a0cf786a0fa714289830f276cf406408ab65b` (GitHub reported no commit of that
+id in the repository when asked on 2026-11-27): 89 regenerated cores, 89 C and
+89 Python positive checks, 356 deliberate-corruption rejections, 89 Lean LRAT
 imports, 89 semantic closures, eight coverage modules, 192 assumption queries,
 no warnings, and no forbidden-source hits. The final theorem’s reported
 assumptions are exactly `propext`, `Classical.choice`, and `Quot.sound`, with
@@ -197,10 +199,11 @@ infinitely many $r$, and it supplies no counterexample to E617. Its constants,
 equality classifications, 26 neighborhood types, and 89 SAT branches are
 specific to $r=5$; the paper does not derive a parameterized analogue of the
 density propagation or certificate split. Remark 1.2 and Sections 8 and 10
-explicitly distinguish `Problem617At 5` from
-`Problem617 := ∀ r, 3 ≤ r → Problem617At r`, and the paper states that the
-latter remains open. It also describes the result as machine-verified and
-says it has not completed independent expert review (Section 6, p. 8).
+explicitly distinguish $\mathrm{Problem617At}(5)$ from
+$\mathrm{Problem617}:=\forall r,\ 3\le r\longrightarrow\mathrm{Problem617At}(r)$,
+and the paper states that the latter remains open. It also describes the result
+as machine-verified and says it has not completed independent expert review
+(Section 6, p. 8).
 
 The held file is the preprint described above, under the repository's
 Apache-2.0 term, with its transcription beside it.

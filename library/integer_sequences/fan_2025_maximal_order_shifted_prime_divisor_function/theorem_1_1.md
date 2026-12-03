@@ -5,7 +5,7 @@ desc: |
   Proves the unconditional 0.6736 log 2 lower bound and the golden-ratio
   lower bound under GRH.
 created: 2026-09-05T08:30:00Z
-updated: 2026-10-08T14:17:34Z
+updated: 2026-11-25T05:48:45Z
 ---
 
 ***
@@ -43,6 +43,11 @@ $$
 $$
 
 The $o(1)$ is along the constructed sequence of integers.
+
+The generalized Riemann hypothesis for Dirichlet $L$-functions is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]),
+imprimitive characters included, so the second bound holds unconditionally.
 
 ## Common size estimates
 
@@ -197,8 +202,9 @@ $$
 
 for infinitely many $n$, without GRH. $\square$
 
-**External dependency boundary.** The GRH progression theorem and the three
-unconditional analytic inputs are identified on the linked construction
+**External dependency boundary.** The GRH progression theorem, whose
+hypothesis is a theorem, and the three unconditional analytic inputs are
+identified on the linked construction
 pages; standard prime-number-theorem and divisor estimates are displayed
 above. All representation, concentration, exceptional-conductor deletion,
 entropy, parameter optimization, and final asymptotic translations within
@@ -208,4 +214,8 @@ Fan--Pollack are reconstructed.
 (not directly: the unconditional bound is the input to the
 [[integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/h_n_corollary|derived $H(n)$ corollary]],
 which gives $H(n)>\exp(n^{0.6736\log2/\log\log n})$ for infinitely many
-$n$).
+$n$; the second bound, unconditional since its hypothesis is a theorem,
+gives the larger constant $\log((1+\sqrt5)/2)$ for $H(n)$ by the same
+argument, which
+[[../wiki/problems/integer_sequences/E0820/claims/2025_10_15_fan_pollack|a
+pending partial claim]] records).

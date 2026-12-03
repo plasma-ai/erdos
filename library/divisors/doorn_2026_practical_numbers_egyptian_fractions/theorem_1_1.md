@@ -5,7 +5,7 @@ desc: |
   Infinitely many practical n have h(n) at most c0 (log log n)^2 with
   c0 = 14/log 2; claimed, with an author-side Lean statement.
 created: 2026-09-28T03:05:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-27T01:08:16Z
 ---
 
 ***
@@ -41,7 +41,10 @@ stronger version of this theorem).
 
 `∀ N : ℕ, ∃ n : ℕ, N < n ∧ ∀ m : ℕ, 1 ≤ m → m ≤ n → ∃ F ⊆ n.divisors,
 (F.card : ℝ) ≤ c0 * (Real.log (Real.log n)) ^ 2 ∧ ∑ d ∈ F, d = m`, with
-`c0 = 14 / Real.log 2`. This is the theorem with "practical" left implicit:
+`c0` equal to $14/\log 2$. The quotation is the
+repository's Lean file at commit `56b455ae6949b76f41292d35829034ebb8663241`, its
+head when read on 2026-11-27; that commit, of 16 September 2026, is its last and
+is older than this card's reading. This is the theorem with "practical" left implicit:
 every $1\le m\le n$ is represented, and $0$ is the empty sum, which is what
 formal-conjectures' `Nat.IsPractical` asks (defined in formal-conjectures'
 `FormalConjecturesForMathlib`, not in Mathlib). The right side of

@@ -10,7 +10,7 @@ desc: |
   touches Problems 980 and 981, as background.
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T14:21:53Z
+updated: 2026-11-26T03:14:16Z
 ---
 
 # number_theory/openai_2026_deterministic_polynomial_factorization_over_prime_fields
@@ -275,14 +275,36 @@ PDF, its build files and the README, with no verification folder.
   $B=3\lceil\log_2p\rceil+23$, it gives for every prime $p>B^{200000}$ a prime
   $\ell\equiv1\pmod{24}$, $\ell\ne p$, with $p^{(\ell-1)/2}\not\equiv1\pmod\ell$
   and $\ell\le c_0B^{20000000}$, conditional on Theorem 11.1, which the
-  manuscript cites from the companion and does not prove. The page asks for
+  manuscript cites from the companion and does not prove. In this corpus's
+  reading, the case $q=2$ needs the zero-free strip of Theorem 11.1 only for
+  the Dedekind zeta functions of $K=\mathbb Q(\mu_{24})$ and $M=K(\sqrt p)$,
+  two fields abelian over $\mathbb Q$ (both lie in $\mathbb Q(\mu_{24p})$,
+  since $\sqrt p$ lies in $\mathbb Q(\mu_{4p})$), where the accepted theorem
+  [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|LFunction_ne_zero_of_half_lt_re]]
+  for Dirichlet $L$-functions gives it, and it claims nothing new for the
+  problem: by quadratic reciprocity $\ell$ is a quadratic nonresidue modulo
+  $p$, and this bound for $n_2(p)$ is far weaker than the bound
+  $n_2(p)<(\log p)^2$ for every prime $p\ge5$ of Lamzouri, Li and
+  Soundararajan's Corollary 1.1
+  ([[primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|their card]]),
+  proved under the generalized Riemann hypothesis for Dirichlet
+  $L$-functions, which the accepted theorems give. The page asks for
   the asymptotic of $\sum_{p<x}n_k(p)$, which it records as proved by
   Elliott, and nothing here touches that average or the case $k\ge3$.
   Unverified here; the page's status rests on its own acceptance evidence.
 - [[../wiki/problems/number_theory/E0981/_index|Problem 981]]: background only. The
   page's Formulation identifies its threshold at $\epsilon=1$ with the least
   quadratic nonresidue, $f_1(p)=n_2(p)$; the manuscript's only contact is
-  the auxiliary-prime bound of Proposition 11.3 above. The page's question is
+  the auxiliary-prime bound of Proposition 11.3 above. In this corpus's
+  reading, as in the row above, the case $q=2$ of that bound needs the strip
+  of Theorem 11.1 only where the accepted theorem
+  `LFunction_ne_zero_of_half_lt_re` gives it, and it claims nothing new for
+  the problem: its bound for $f_1(p)=n_2(p)$ is far weaker than the bound
+  $n_2(p)<(\log p)^2$ for every prime $p\ge5$ of Lamzouri, Li and
+  Soundararajan's Corollary 1.1
+  ([[primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|their card]]),
+  proved under the generalized Riemann hypothesis for Dirichlet
+  $L$-functions, which the accepted theorems give. The page's question is
   the average $\sum_{p<x}f_\epsilon(p)$ for each $\epsilon$, recorded as proved
   by Elliott, and the manuscript says nothing about character sums or
   averages.

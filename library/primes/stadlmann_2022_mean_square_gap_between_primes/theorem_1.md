@@ -6,7 +6,7 @@ desc: |
   for every eps > 0 the sum over p_n <= x of (p_{n+1} - p_n)^2 is
   O_eps(x^(1.23 + eps)), lowering the exponent 1.25 of Peck and of Maynard.
 created: 2026-10-08T17:07:47Z
-updated: 2026-10-08T17:07:47Z
+updated: 2026-11-25T07:03:43Z
 ---
 
 ***
@@ -30,7 +30,10 @@ theorem gives $\nu=0.23$. The paper records (p. 1) the earlier unconditional
 values $\nu=1/3$ and $\nu=5/18$ of Heath-Brown and $\nu=1/4$ of Peck and of
 Maynard, and the conditional bounds $\ll x\log(x)^3$ of Selberg under the
 Riemann hypothesis and $O_\varepsilon(x^{1+\varepsilon})$ of Yu under the
-Lindelöf hypothesis.
+Lindelöf hypothesis. The Riemann hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]), so Selberg's bound holds
+unconditionally and is stronger than the theorem on this page.
 
 **Source.** Julia Stadlmann, On the mean square gap between primes,
 arXiv:2212.10867v1 (21 December 2022): Theorem 1 on p. 1, the reduction to

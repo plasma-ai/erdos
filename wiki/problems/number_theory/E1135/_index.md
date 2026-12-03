@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-26T23:47:12Z
 ---
 
 # Problem 1135
@@ -166,12 +166,18 @@ https://www.erdosproblems.com/1135, accessed 2026-09-18.
 
 **Formalization.** Statement only. The file
 [`ErdosProblems/1135.lean`](https://github.com/google-deepmind/formal-conjectures/blob/f5f23b44304be14f7caf502e4fecb7beecdcfa73/FormalConjectures/ErdosProblems/1135.lean)
-of formal-conjectures at the commit linked (main, fetched 2026-09-18) declares
+of formal-conjectures (Apache License 2.0) at the commit linked (main, fetched
+2026-09-18) declares
 `theorem erdos_1135 : type_of% CollatzConjecture.collatz_conjecture` under
 `category research open, AMS 11 37`, with proof `sorry`, pointing to the
 collection's `FormalConjectures/Wikipedia/CollatzConjecture.lean` (at the same
-commit), which defines `collatzStep n = if Even n then n / 2 else 3 * n + 1` and
-states `collatz_conjecture (n : ℕ) (hn : n > 0) : ∃ m, collatzStep^[m] n = 1`
+commit), which defines, at lines 40--41,
+```lean
+def collatzStep (n : ℕ) : ℕ :=
+  if Even n then n / 2 else 3 * n + 1
+```
+and states
+`collatz_conjecture (n : ℕ) (hn : n > 0) : ∃ m, collatzStep^[m] n = 1`
 (`research open`, `sorry`): the standard map, whose question is equivalent to
 the page's by the map remark above. The community database
 (teorth/erdosproblems, fetched 2026-09-18) lists the problem as open as of its

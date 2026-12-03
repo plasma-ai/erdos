@@ -6,7 +6,7 @@ desc: |
   d(n!) − d((n−1)!) larger than d(m!) − d((m−1)!) for every m < n, has
   asymptotic density zero.
 created: 2026-10-08T15:58:39Z
-updated: 2026-10-08T15:58:39Z
+updated: 2026-11-25T07:50:26Z
 ---
 
 ***
@@ -37,6 +37,13 @@ $\gg x/\log x$ from the primes, and that the upper density of the set of
 champs is less than $1$ (by the method of Erdős and Pomerance on the largest
 prime factors of $n$ and $n+1$).
 
+The proof uses the Riemann Hypothesis only through Selberg's theorem that,
+under it, the intervals $(n-\frac13\log^3n,n]$ contain a prime for a set of
+$n$ of density $1$. The Riemann Hypothesis is a theorem
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann Hypothesis]]), so the set of champs has asymptotic
+density zero unconditionally, the density statement the authors conjectured.
+
 **Read depth.** Claims checked: the statement was read clause by clause on the
 page image, and the proof on pp. 14--15 was followed. Nothing here is
 independently reviewed.
@@ -59,7 +66,10 @@ density $1$.
 
 [[factorials_binomials/erdos_1996_number_divisors/theorem_2|Theorem 2]] and
 Selberg's theorem on the normal density of primes in short intervals under
-the Riemann Hypothesis.
+the Riemann Hypothesis, which it takes as a hypothesis; the Riemann
+Hypothesis is proved as `riemannHypothesis`
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann Hypothesis]]).
 
 ## Bears on
 

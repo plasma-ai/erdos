@@ -11,14 +11,14 @@ status: open
 claim: none
 parts: [existence, log, liminf]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-25T07:33:24Z
 ---
 
 # Problem 32
 
 [[problems/additive_bases/_index|..]]
 
-[[problems/additive_bases/E0032/claims/_index|claims/]]: The 1 claim page of Problem 32, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_bases/E0032/claims/_index|claims/]]: The 2 claim pages of Problem 32, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -38,15 +38,16 @@ $$
 $$
 
 **Status.** Open, the erdosproblems.com label (OPEN; page last edited 23 January
-2026), which attaches to the three questions together. The first two questions
-are open and the third is answered yes. The parts `existence` and `log` are
-unsettled, so the problem stays open.
+2026), which attaches to the three questions together. The first question is
+open, the second has a pending negative answer and the third is answered yes.
+The part `existence` is unsettled, so the problem stays open.
 
 Erdős [Er54] constructed a set $A$ with
 $\lvert A\cap\{1,\ldots,N\}\rvert\ll(\log N)^2$ such that every large integer is
 $p+a$, improving Lorentz's $(\log N)^3$ [Lo54]. No source reaches
-$o((\log N)^2)$. The $O(\log N)$ question is open even for the almost-all
-variant. For that variant Wolke [Wo96] reached $(\log N)^{1+o(1)}$, Kolountzakis
+$o((\log N)^2)$. For the almost-all variant, in which $p+a$ need cover only a
+set of density one, the $O(\log N)$ question is open. For that variant Wolke
+[Wo96] reached $(\log N)^{1+o(1)}$, Kolountzakis
 [Ko96] $(\log N)\log\log N$ and Ruzsa [Ru98c] $O(\omega(N)\log N)$ for any
 $\omega\to\infty$. The bound $O(\log N)$ is known only when the sumset need have
 lower density at least $1-\varepsilon$ (Ruzsa, Theorem 1).
@@ -57,6 +58,15 @@ every such $A$. This is recorded as the accepted partial claim on
 [[problems/additive_bases/E0032/claims/1998_01_01_ruzsa|Ruzsa's claim page]],
 which settles the part `liminf` on the refereed publication. Erdős offered a
 prize for the second question, as Guy [Gu04] reports it.
+
+Radomskii's arXiv preprint of 9 October 2026 claims a negative answer to the
+second question: every such $A$ has
+$\lvert A\cap\{1,\ldots,N\}\rvert\gg\log N\log\log N$ for all large $N$, so
+the bound $O(\log N)$ cannot be achieved. It is recorded as the pending
+partial claim on
+[[problems/additive_bases/E0032/claims/2026_10_09_radomskii|Radomskii's claim page]],
+which settles the part `log`; a lower bound of this size does not decide the
+part `existence`.
 
 **Source.** [erdosproblems.com/32](https://www.erdosproblems.com/32), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #32,

@@ -11,7 +11,7 @@ status: claimed
 claim: disproved
 parts: [divergence]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T19:40:10Z
+updated: 2026-11-26T21:44:44Z
 ---
 
 # Problem 983
@@ -56,7 +56,14 @@ https://www.erdosproblems.com/983.
   Second Chapel Hill Conf. on Combinatorial Mathematics and its Applications
   (Univ. North Carolina, Chapel Hill, N.C., 1970) (1970), 136-145.
 
-**Formalization.** None recorded.
+**Formalization.** Statement in
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/481e61e870cb9f023794083070c7023229c4c069/FormalConjectures/ErdosProblems/983.lean)
+(pinned at the repository's commit of 2026-11-11; the file was added on
+2026-10-29), which states the two questions as the theorems
+`erdos_983.parts.i` and `erdos_983.parts.ii`, each with proof `sorry`: that
+$2\pi(n^{1/2})-f(\pi(n)+1,n)$ does not tend to infinity, tagged research solved,
+and an asymptotic formula for $f(k,n)$ for every $k=k(n)$ with
+$\pi(n)+1<k(n)=o(n)$, tagged research open.
 
 ## Progress
 

@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T23:33:05Z
+updated: 2026-11-25T19:09:42Z
 ---
 
 # Problem 879
@@ -82,7 +82,17 @@ $G(n)=\sum_{p\le n}p+(1+o(1))\,n\,\pi(n^{1/2})$ ([Er84e], p. 120, display
 (30)). Erdős adds there that their proof gives an upper bound $G(n)<H(n)$ and a
 lower bound that erdosproblems.com states as $G(n)>H(n)-n^{3/2-o(1)}$, and that
 $(H(n)-G(n))/n\to\infty$ is not entirely trivial to prove. These bounds settle
-no instance of the first question.
+no instance of the first question. The note results/0879 of Manan Gupta's
+[[../library/number_theory/gupta_2026_erdos_problem_notes/_index|erdos-notes collection]],
+first public on 23 November 2026, states $G(n)\ge H(n)-6n^{5/4}\log n$ for
+all large $n$, by Hall's theorem applied to intervals and Büthe's form of
+Schoenfeld's bound under the Riemann hypothesis for $\zeta$, a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]). Its exponent $5/4$ lies below the
+$3/2$ that erdosproblems.com reads in Erdős's report, and it settles no
+instance of the first question either, so it has no claim page. The
+collection is AI-assisted and unrefereed, and the proof was not checked
+here.
 
 On the same page Erdős states that, under "plausible (but hopeless)
 assumptions about the distribution of primes" ([Er84e], p. 120), one has
@@ -105,5 +115,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/arithmetic_functions/erdos_1984_two_unconventional_number_theoretic_functions_related/_index|erdos_1984_two_unconventional_number_theoretic_functions_related]]
 - [[../library/arithmetic_functions/erdos_1984_two_unconventional_number_theoretic_functions_related/theorem_1|erdos_1984_two_unconventional_number_theoretic_functions_related / theorem_1]]
 - [[../library/arithmetic_functions/erdos_1984_two_unconventional_number_theoretic_functions_related/theorem_p120|erdos_1984_two_unconventional_number_theoretic_functions_related / theorem_p120]]
+- [[../library/number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
 
 <!-- END problem library links -->

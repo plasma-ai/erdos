@@ -3,7 +3,7 @@ name: number_theory
 title: "Other Number Theory"
 desc: "Sources filed under Other Number Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-18T10:10:48Z
+updated: 2026-11-29T07:51:26Z
 ---
 
 # Other Number Theory
@@ -94,10 +94,11 @@ to the E940 quadratic-compression obstruction.
 intersections of dimension at least three in characteristic zero have only
 constant Brauer classes, an input to the E940 compression obstruction.
 
-[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/_index|conjectures_io_2026_lean_solutions_erdos_problems/]]: Records sixteen Conjectures.io Lean solution files by URL and SHA-256, held
-under reserved terms and so not in the library, and keeps the kernel replay
-of each on the repository's pinned toolchain on which fifteen claim pages
-rest their acceptance.
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/_index|conjectures_io_2026_lean_solutions_erdos_problems/]]: Records nineteen Conjectures.io Lean solution files by URL and SHA-256,
+held under reserved terms and so not in the library, and keeps the kernel
+replay of each on the repository's pinned toolchain, on which eighteen claim
+pages rest their acceptance, each with a graded review of the statement
+that the card also keeps.
 
 [[number_theory/conway_jones_1976_trigonometric_diophantine_equations_vanishing_sums_roots_unity/_index|conway_jones_1976_trigonometric_diophantine_equations_vanishing_sums_roots_unity/]]: A focused E0774 digest with a complete local Markdown reading copy.
 
@@ -233,6 +234,11 @@ density zero, so every orbit does; the (m,d) = (3,2) member with residues
 the n-th binary digit of √2; the theorem behind Problem 482's first
 paragraph, closing with the question whether √3 and cube-root analogs
 behave alike.
+
+[[number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes/]]: An AI-assisted, unrefereed collection of 47 notes on 39 Erdős problems,
+first published on GitHub on 23 November 2026: partial results, exact
+small values, searches, and consequences of the Riemann hypothesis. No
+license; the library holds no file.
 
 [[number_theory/guy_1991_western_number_theory_problems/_index|guy_1991_western_number_theory_problems/]]: The problem set of the December 1991 Asilomar Western Number Theory
 meeting, edited by Richard K. Guy, with problems 91:01 to 91:25 and
@@ -554,6 +560,10 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/number_theory/E0268/_index|E0268]]
 - [[irrationality/peres_2010_two_erdos_problems_lacunary_sequences_chromatic/_index|peres_2010_two_erdos_problems_lacunary_sequences_chromatic]]
   - [[../wiki/problems/number_theory/E0464/_index|E0464]]
+- [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+  - [[../wiki/problems/number_theory/E0981/_index|E0981]]
+- [[primes/lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue/_index|lamzouri_et_al_2013_conditional_bounds_least_quadratic_non_residue]]
+  - [[../wiki/problems/number_theory/E0981/_index|E0981]]
 - [[primes/vardi_1998_prime_percolation/_index|vardi_1998_prime_percolation]]
   - [[../wiki/problems/number_theory/E0952/_index|E0952]]
 - [[unit_fractions/crootiii_1999_questions_erdos_graham_about_egyptian_fractions/_index|crootiii_1999_questions_erdos_graham_about_egyptian_fractions]]

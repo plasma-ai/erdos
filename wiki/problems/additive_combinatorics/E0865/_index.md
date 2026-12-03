@@ -299,8 +299,8 @@ corpus holds no build of either, so neither gives formalized evidence.
 - `Jayyhk/erdos-lean`, `problems/865/Erdos865.lean` (49,606 bytes, 878
   lines; `import Mathlib`, no other import). It defines
   `HasTriple A` (distinct `a b c ∈ A` with the three sums in `A`) and
-  `IsTripleFree A := ¬ HasTriple A`, the folded sets `lowSums`, `highSums`,
-  `collisions`, the hypothesis `FoldedOK`, the folding sets `Xset`, `Yset`,
+  `IsTripleFree A`, the negation of `HasTriple A`, the folded sets `lowSums`,
+  `highSums`, `collisions`, the hypothesis `FoldedOK`, the folding sets `Xset`, `Yset`,
   `Bset`, `Eset`, and proves `folded_additive` (Lemma 2.1),
   `folding_lemma` (Lemma 3.1), `even_bound` (display (6)),
   `erdos865_upper_bound : 8 * A.card ≤ 5 * N + 53` for triple-free

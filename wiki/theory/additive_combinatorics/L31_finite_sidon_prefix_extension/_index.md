@@ -13,7 +13,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-14T15:30:27Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Extending a fixed Sidon prefix at coefficient one over square root two
@@ -29,8 +29,8 @@ of
 [[../library/additive_bases/singer_1938_theorem_finite_projective_geometry_some_applications_number_theory/theorem_p380|Singer's prime-power difference-set theorem]].
 That theorem is consumed as an external premise whose statement has been
 checked; its projective-geometric proof is not reconstructed here. No
-independent review or Lean proof of the specialization is recorded, and no
-novelty is claimed.
+independent review or Lean proof of the specialization
+is recorded, and this page makes no claim of priority.
 
 For [[problems/additive_bases/E0044/_index|Problem 44]], the coefficient
 $1$ is still missing. The

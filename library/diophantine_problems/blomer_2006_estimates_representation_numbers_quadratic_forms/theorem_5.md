@@ -5,10 +5,10 @@ desc: |
   Blomer and Granville's order of the sum over n up to x of r_f(n)^beta for
   every real beta >= 0 in the range where h/g = (log x)^(kappa log 2) with
   kappa <= L: it is x (log x)^(E(kappa,beta) + o(1)) for an explicit
-  piecewise exponent E, and, if there are no Siegel zeros, it is
-  x (log x)^E(kappa,beta) / g up to a factor (log log x)^O(1).
+  piecewise exponent E, and, if there are no Siegel zeros, a hypothesis that
+  holds, it is x (log x)^E(kappa,beta) / g up to a factor (log log x)^O(1).
 created: 2026-10-08T14:53:00Z
-updated: 2026-10-08T14:53:00Z
+updated: 2026-11-25T10:59:20Z
 ---
 
 ***
@@ -62,6 +62,14 @@ $$
 $$
 
 All implicit and explicit constants depend only on $L$ and $\beta$.
+
+The hypothesis (1.15) holds for every $c_0<(\log3)/2$: for $D\ge3$ the range
+$\sigma\ge1-c_0/\log D$ lies in $\operatorname{Re}s>1/2$, where no Dirichlet
+$L$-function vanishes
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
+Lean proof that no Dirichlet $L$-function vanishes in
+$\operatorname{Re}s>1/2$]]). So (1.16) holds unconditionally in the range of
+the theorem.
 
 The paper describes this as a uniform result in the range
 $D\le(\log x)^L$ (p. 7), with Theorem 2 covering $D\ge(\log x)^L$; the

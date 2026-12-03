@@ -1,0 +1,47 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Kruer and Kohlmeyer's Lean proof for every k and r
+desc: |
+  Kruer and Kohlmeyer's Lean 4 proof,
+[Extraction cut: the description's words on who verified, certified or accepted the proof removed here; docs/verification.md places acceptance and verification-record text outside a reviewer's subject.]
+shows that for every $k\ge4$ and $r\ge1$ some $k$-chromatic graph has
+  every vertex critical and no critical set of at most $r$ edges. The case $k=4$
+  with $r\ge2$ is new.
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+***
+
+**The theorem.** For every $k\ge4$ and every $r\ge1$ there is a finite graph
+with chromatic number $k$ in which deleting any one vertex lowers the
+chromatic number while deleting any set of at most $r$ edges does not. This is
+the question as asked, answered yes for every such $k$ and $r$. The proof's
+final theorem is the statement `Erdos944.erdos_944` of
+formal-conjectures (`FormalConjectures/ErdosProblems/944.lean`, at the
+formal-conjectures commit Conjectures.io's task pins) with its answer
+instantiated to true,
+
+```lean
+True ↔ ∀ k ≥ 4, ∀ r ≥ 1, ∃ V G, Erdos944.SimpleGraph.IsErdos944 G k r
+```
+
+[Extraction cut: words on what a site's report records removed here; docs/verification.md places review-report text outside a reviewer's subject.]
+The formal predicate matches the wording clause by
+clause: chromatic number equal to $k$, every vertex critical (deleting it
+strictly lowers the chromatic number) and every set of edges whose deletion
+strictly lowers the chromatic number of cardinality greater than $r$. Its one
+looser clause is the object, since the existential ranges over graphs on any
+type while the problem's convention is finite graphs. The looseness is only
+apparent: every graph that satisfies the formal predicate is finite. Its
+chromatic number is the finite number $k$, so it is not $(k-1)$-colorable,
+and by the de Bruijn–Erdős theorem some finite set $F$ of its vertices induces
+a subgraph that is not $(k-1)$-colorable. A vertex $v$ outside $F$ would leave
+that subgraph inside $G-v$, so $G-v$ would still have chromatic number at least
+$k$, against the criticality of $v$. So every vertex lies in $F$, and the formal
+statement is the finite-graph question. This argument uses only the predicate's
+first two clauses, chromatic number $k$ and every vertex critical; it is this
+corpus's own remark, author-recorded; no source was searched for it. Every
+witness in the proof is a finite graph as well. The proof also covers $r=0$,
+which the wording does not ask.
+
+[Extraction cut: the page's account of the argument, and its authorship, posting, acceptance, certification, replay-record and dependence paragraphs removed here; the proofs are not under review, and docs/verification.md places standing, acceptance and verification-record text outside a reviewer's subject.]

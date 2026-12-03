@@ -6,7 +6,7 @@ desc: |
   rational interpolation theorem preserving residues below the critical
   length, and a comparison with known consecutive-prime theorems.
 created: 2026-10-15T18:43:21Z
-updated: 2026-10-17T22:11:11Z
+updated: 2026-11-25T07:13:49Z
 ---
 
 ***
@@ -169,9 +169,13 @@ $\asymp X\log X$ that the Cramér model predicts, this bound is about
 $4^{1-C}N_X$ at $K=\lceil\log_2(d\log X)\rceil+C$. That would lower the
 proportion CPS($d$) needs from about $2^{-C}$ to about $4^{-C}$, at the same
 critical length. The known bounds are weaker:
-[[../library/primes/stadlmann_2022_mean_square_gap_between_primes/theorem_1|Stadlmann's unconditional $x^{1.23+\varepsilon}$, and the bound $x(\log x)^3$ of Selberg under the Riemann hypothesis recorded on the same page]].
-With Selberg's bound the route needs $4^K\gg(\log X)^4$, which is longer
-than the critical length; with Stadlmann's it needs a power of $X$.
+[[../library/primes/stadlmann_2022_mean_square_gap_between_primes/theorem_1|the bound $x(\log x)^3$ of Selberg under the Riemann hypothesis, recorded on Stadlmann's theorem page]],
+which holds unconditionally because the Riemann hypothesis is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the
+Lean proof of the Riemann hypothesis]]). With it the route needs
+$4^K\gg(\log X)^4$, which is longer than the critical length, so the
+obstruction stands; with Stadlmann's $x^{1.23+\varepsilon}$, proved
+without the Riemann hypothesis, it needs a power of $X$.
 
 ## O5. Integer combinations of tails
 

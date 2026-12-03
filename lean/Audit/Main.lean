@@ -6,11 +6,24 @@ under `Erdos/` from the filesystem (the same set the lakefile glob
 builds -- a module that fails to import is a hard failure, never
 silence), imports them into a fresh environment, and checks:
 
-0. No audit-library imports: no corpus module may import a
-   non-corpus module of this repository (the audit library under
-   `Audit/`, which shares the Lake package) -- such a constant would
-   enter a statement's surface by name and type only, never
-   expanded, so the surface could miss an edit to it.
+0. No imports from outside the checked surface: every module the
+   corpus imports is a corpus module, a built module of the
+   toolchain's library, or a module of a dependency package whose
+   source that package tracks at the commit the manifest pins. That
+   refuses the audit library under `Audit/`, which shares the Lake
+   package -- such a constant would enter a statement's surface by
+   name and type only, never expanded, so the surface could miss an
+   edit to it -- and a stray built module on the search path, in the
+   project's build folder or planted in a package's, whose
+   declarations neither this audit nor the kernel replay checks.
+   And every corpus module's own built file lies in the project's
+   build folder: one planted ahead of it on the search path would be
+   read here in place of what Lake built from the source. No source
+   under `Erdos/` is a symbolic link, nor any folder there. The
+   check runs twice: first on every module read as plain data, before
+   anything is loaded for use and so before any initializer can run,
+   and again on what the load reached, which must be nothing that the
+   first run did not judge.
 1. Universal axiom hygiene: EVERY constant originating in a
    `Erdos.*` module reaches the kernel through at most
    {propext, Classical.choice, Quot.sound} plus the compiler axioms
@@ -27,17 +40,18 @@ silence), imports them into a fresh environment, and checks:
    silence.
 2. No foreign primitives: no `axiom` declarations beyond the
    admitted compiler axioms, no `unsafe` constants, no `opaque`
-   constants, no `partial def`s, no `@[implemented_by]` /
-   `@[extern]` / `@[csimp]` attributes in our modules -- an opaque
-   or partial constant is a hole the kernel never fills, so a
-   statement riding one is unfalsifiable while green, and a
+   constants, no `partial def`s, no constants of the quotient kind,
+   no `@[implemented_by]` / `@[extern]` / `@[csimp]` attributes in
+   our modules -- an opaque or partial constant is a hole the kernel
+   never fills, so a statement riding one is unfalsifiable while
+   green, a quotient-kind constant is one the kernel replay does not
+   check against its own name and type, and a
    `@[csimp]` theorem changes what compiled code computes without
    appearing in the kernel's dependency graph, so it could make a
    compiler axiom's re-evaluation circular. And no
    metaprogramming: no constant in `Erdos/` may reference the
-   `Lean.*` compiler API in its signature or body, except the
-   term-category syntax objects that notation mints, which are
-   reported as NOTEs (the README's law, enforced here).
+   `Lean.*` compiler API in its signature or body (the math library
+   contains zero metaprogramming; the README's law, enforced here).
 3. Claim-surface shape: every `Erdos.L<id>.*` namespace has a
    `statement : Prop`; a `claim` must have type syntactically
    `Erdos.L<id>.statement`; a `refutation` must have type
@@ -78,6 +92,7 @@ Exit status: 0 iff every check passes.
 -/
 import Lean
 import Audit.Sha256
+import Audit.Sources
 import Audit.Surface
 
 namespace Audit
@@ -92,8 +107,7 @@ def allowedAxioms : List Name := [``propext, ``Classical.choice, ``Quot.sound]
 not compiler API: `omega`, `grind`, and `ac_rfl` emit auxiliary proof
 terms referencing these namespaces, and every structure's generated
 `injEq` lemma rides `Lean.injEq_helper`. Everything else under
-`Lean.*` is metaprogramming and refused in `Erdos/`, save the
-notation-minted syntax objects that check 2 lists as NOTEs. -/
+`Lean.*` is metaprogramming and refused in `Erdos/`. -/
 def metaExemptPrefixes : List Name :=
   [`Lean.Omega, `Lean.Grind, `Lean.RArray, `Lean.Data.AC, `Lean.injEq_helper]
 
@@ -112,15 +126,23 @@ def pinnedOptions : Options :=
 
 /-! ## Module enumeration -/
 
-/-- All `.lean` files under `dir`, recursively. -/
-partial def leanFilesUnder (dir : System.FilePath) : IO (Array System.FilePath) := do
-  let mut out := #[]
+/-- All `.lean` files under `dir`, recursively, and every symbolic link
+there. A link is not followed: the gate reads sources as files, and
+refuses links. -/
+partial def leanFilesUnder (dir : System.FilePath) :
+    IO (Array System.FilePath × Array System.FilePath) := do
+  let mut files := #[]
+  let mut links := #[]
   for entry in (← dir.readDir) do
-    if (← entry.path.isDir) then
-      out := out ++ (← leanFilesUnder entry.path)
+    if (← entry.path.symlinkMetadata).type == .symlink then
+      links := links.push entry.path
+    else if (← entry.path.isDir) then
+      let (inner, innerLinks) ← leanFilesUnder entry.path
+      files := files ++ inner
+      links := links ++ innerLinks
     else if entry.path.extension == some "lean" then
-      out := out.push entry.path
-  return out
+      files := files.push entry.path
+  return (files, links)
 
 /-- Module name of a source path relative to the project root:
 `Erdos/Core/Maps.lean` becomes `Erdos.Core.Maps`. -/
@@ -262,6 +284,136 @@ structure AuditResult where
   compiler : Array (Name × Name × Name)
   claims : Array ClaimEntry
 
+/-- Whether the resolved path `file` lies under the resolved directory
+`dir`. -/
+def isUnder (dir file : System.FilePath) : Bool :=
+  dir.components.isPrefixOf file.components
+
+/-- The commit the manifest pins for each dependency package, by the
+package's folder name under `.lake/packages`. -/
+def pinnedCommits : IO (Std.HashMap String String) := do
+  let json ← IO.ofExcept (Json.parse (← IO.FS.readFile "lake-manifest.json"))
+  let packages ← IO.ofExcept (json.getObjValAs? (Array Json) "packages")
+  let mut pins := {}
+  for package in packages do
+    let name ← IO.ofExcept (package.getObjValAs? String "name")
+    let commit ← IO.ofExcept (package.getObjValAs? String "rev")
+    pins := pins.insert name commit
+  return pins
+
+/-- The files a dependency package's checkout tracks at `commit`, or
+git's complaint. -/
+def trackedFiles (package : System.FilePath) (commit : String) :
+    IO (Except String (Std.HashSet String)) := do
+  let out ← IO.Process.output
+    { cmd := "git", args := #["-C", package.toString, "ls-tree", "-r", "--name-only", commit] }
+  if out.exitCode != 0 then
+    return .error out.stderr.trimAscii.toString
+  return .ok ((out.stdout.splitOn "\n").foldl (·.insert ·) {})
+
+/-- Check 0: every module the corpus imports is a corpus module, a built
+module of the toolchain's library, or a module of a dependency package
+whose source that package tracks at the commit the manifest pins. Any
+other is built outside what this audit and the kernel replay check: the
+audit library under `Audit/`, which shares the Lake package and whose
+constants would enter a statement's surface by name and type only, never
+expanded, so the fingerprint could miss an edit to it; or a stray built
+module on the search path, in the project's own build folder or planted
+in a package's, whose declarations nothing checks. `modules` are the
+imported modules that are not corpus modules: every one in the built
+environment for the audit, and before the build the ones the sources
+name, for the source pass. The audit runs from `lean/`. -/
+def importFailures (modules : Array Name) : IO (Array String) := do
+  let toolchain ← IO.FS.realPath ((← Lean.findSysroot) / "lib" / "lean")
+  let packagesDir : System.FilePath := ".lake" / "packages"
+  let packages? ←
+    if (← packagesDir.pathExists) then some <$> IO.FS.realPath packagesDir else pure none
+  let pins ← if packages?.isSome then pinnedCommits else pure {}
+  -- each package's tracked files, or `none` once its listing has failed
+  let mut tracked : Std.HashMap String (Option (Std.HashSet String)) := {}
+  let mut failures := #[]
+  for modName in modules do
+    let file ← IO.FS.realPath (← findOLean modName)
+    if isUnder toolchain file then
+      continue
+    let outside := s!"module {modName}: a corpus module imports a module outside the corpus, \
+      the toolchain and the dependency packages"
+    let some packages := packages?
+      | failures := failures.push outside
+        continue
+    unless isUnder packages file do
+      failures := failures.push outside
+      continue
+    -- a package's module: its built file is where Lake puts it, and its
+    -- source is one the package tracks at the pinned commit
+    let package :: ".lake" :: "build" :: "lib" :: "lean" :: path :=
+        file.components.drop packages.components.length
+      | failures := failures.push
+          s!"module {modName}: built at an unexpected place under the dependency packages"
+        continue
+    unless tracked.contains package do
+      match pins[package]? with
+      | none =>
+        failures := failures.push
+          s!"package {package}: under the dependency packages but not in the manifest"
+        tracked := tracked.insert package none
+      | some commit =>
+        match (← trackedFiles (packages / package) commit) with
+        | .ok files => tracked := tracked.insert package (some files)
+        | .error complaint =>
+          failures := failures.push
+            s!"package {package}: its files at the pinned commit cannot be listed ({complaint})"
+          tracked := tracked.insert package none
+    if let some (some files) := tracked[package]? then
+      let source := (System.FilePath.mk ("/".intercalate path)).withExtension "lean"
+      unless files.contains source.toString do
+        failures := failures.push
+          s!"module {modName}: its source is not tracked in the dependency package {package} \
+            at the pinned commit"
+  return failures
+
+/-- Check 0, for the corpus's own modules: each one's built file lies in
+the project's own build folder. The search path puts the dependency
+packages' build folders ahead of the project's, so a built file of a
+corpus module planted in one of them, by any means, would be the one
+this audit and the kernel replay read, while Lake builds the source.
+The check runs before anything is loaded: a folder named for the corpus
+in a package's build folder turns every corpus module there. -/
+def builtFailures (ourModules : Array Name) : IO (Array String) := do
+  let built ← IO.FS.realPath (".lake" / "build" / "lib" / "lean")
+  let mut failures := #[]
+  for modName in ourModules do
+    let inside ← try
+        pure (isUnder built (← IO.FS.realPath (← findOLean modName)))
+      catch _ => pure false
+    unless inside do
+      failures := failures.push
+        s!"module {modName}: its built file is outside the project's build folder"
+  return failures
+
+/-- The first step of check 0, before anything is loaded for use: load
+`roots` and every module they import as plain data, with no
+initializer run and no extension state built, as the toolchain's
+checker loads modules, and judge by `importFailures` every module
+reached that is not a corpus module. Returns the failures and the
+names of all the modules reached. An initializer runs inside this
+audit as soon as a real load reaches its module, and could end the
+audit or speak for it; judged here first, a module that the rule
+refuses is never loaded that way. The step reads built files as data
+and judges names and places: it does not compare a package's built
+file with its source. The loaded data is freed afterwards, so the
+real load can follow in the same process, and nothing of it outlives
+this function: the names are copied. -/
+unsafe def judgeModules (roots ourModules : Array Name) :
+    IO (Array String × Array String) := do
+  let ourModuleSet : NameSet := ourModules.foldl (·.insert ·) {}
+  withImportModules (roots.map ({ module := · })) {} fun env => do
+    -- a name of one part prints as the very string it holds, so each is
+    -- rebuilt from its characters
+    let reached := env.header.moduleNames.map fun name => String.ofList name.toString.toList
+    let outside := (reached.map String.toName).filter (!ourModuleSet.contains ·)
+    return (← importFailures outside, reached)
+
 /-- Run every check over the given modules' constants; collect
 failures, the compiler-axiom notes and the manifest's claim entries. -/
 unsafe def runAudit (ourModules : Array Name) : CoreM AuditResult := do
@@ -276,14 +428,13 @@ unsafe def runAudit (ourModules : Array Name) : CoreM AuditResult := do
         continue
     for constName in env.header.moduleData[modIdx]!.constNames do
       ours := ours.push (constName, modName)
-  -- check 0: no corpus module may import a non-corpus module of this
-  -- repository (the audit library under Audit/ shares the Lake package);
-  -- such a constant would enter a statement's surface by name and type
-  -- only, never expanded, so the fingerprint could miss an edit to it
-  for modName in env.header.moduleNames do
-    if modName.getRoot == `Audit then
-      failures := failures.push
-        s!"module {modName}: a corpus module imports a non-corpus module of this repository"
+  -- check 0: no import from outside the checked surface, and no corpus
+  -- module read from anywhere but the project's own build (checked before
+  -- the load as well, in `main`)
+  let ourModuleSet : NameSet := ourModules.foldl (·.insert ·) {}
+  failures := failures ++
+    (← importFailures (env.header.moduleNames.filter (!ourModuleSet.contains ·)))
+  failures := failures ++ (← builtFailures ourModules)
   -- the corpus constant set, for the kernel dependency walk
   let mut oursSet : NameSet := {}
   for (constName, _) in ours do
@@ -351,6 +502,12 @@ unsafe def runAudit (ourModules : Array Name) : CoreM AuditResult := do
         failures := failures.push s!"{constName} ({modName}): partial def"
       else
         failures := failures.push s!"{constName} ({modName}): opaque constant"
+    -- a constant recorded as a quotient primitive: the kernel replay adds
+    -- the built-in quotient declaration for it without reading its own
+    -- name and type, and no corpus source declares one, so only code run
+    -- at compile time can have written it
+    if cinfo matches .quotInfo _ then
+      failures := failures.push s!"{constName} ({modName}): quotient primitive"
     if let .defnInfo defn := cinfo then
       if defn.safety matches .partial then
         -- a TOTAL def's compiler-generated `._unsafe_rec` execution
@@ -379,36 +536,13 @@ unsafe def runAudit (ourModules : Array Name) : CoreM AuditResult := do
     -- signature or body reaches the `Lean.*` compiler API is a
     -- syntax/elaboration extension, never mathematics. Tactic-support
     -- namespaces under `Lean.*` whose contents are proved lemmas and
-    -- data (referenced by `omega`/`grind` proof terms) are exempt. So are
-    -- the three constants a term-level `notation` (or `infix`, `prefix`,
-    -- `postfix`) mints: its parser descriptor (`termX`, of type
-    -- `Lean.ParserDescr`), its expansion rule (an `_aux_…macroRules…_term…`
-    -- name) and its unexpander (an `_aux_…unexpand…` name). The elaborator
-    -- and pretty-printer consult them; no mathematical constant can
-    -- reference them, so they carry no kernel content. Each is listed in a
-    -- NOTE so the count stays visible. The shapes are the ones any
-    -- term-category `syntax`/`macro` declaration mints too, so those are
-    -- listed as well; term elaborators (`elab_rules`), every other syntax
-    -- category, tactics and anything else reaching `Lean.*` are refused.
-    let rawLast := match constName.componentsRev.headD .anonymous with
-      | .str _ s => s
-      | _ => ""
-    let typeIsParserDescr := cinfo.type.getUsedConstantsAsSet.contains ``Lean.ParserDescr
-      || cinfo.type.getUsedConstantsAsSet.contains ``Lean.TrailingParserDescr
-    let isNotationParser := typeIsParserDescr && rawLast.startsWith "term"
-    let isNotationRule := rawLast.startsWith "_aux_"
-      && (rawLast.splitOn "macroRules").length > 1 && (rawLast.splitOn "_term").length > 1
-    let isUnexpander := rawLast.startsWith "_aux_" && (rawLast.splitOn "unexpand").length > 1
+    -- data (referenced by `omega`/`grind` proof terms) are exempt.
     let metaRefs := cinfo.getUsedConstantsAsSet.toArray.filter fun n =>
       n.getRoot == `Lean && !metaExemptPrefixes.any (·.isPrefixOf n)
-    if isNotationParser || isNotationRule || isUnexpander then
-      unless metaRefs.isEmpty do
-        notes := notes.push s!"{constName} ({modName}): notation syntax object, kernel-inert"
-    else
-      unless metaRefs.isEmpty do
-        failures := failures.push
-          s!"{constName} ({modName}): metaprogramming (references \
-            {metaRefs.toList} in the Lean.* compiler API)"
+    unless metaRefs.isEmpty do
+      failures := failures.push
+        s!"{constName} ({modName}): metaprogramming (references \
+          {metaRefs.toList} in the Lean.* compiler API)"
   -- check 3: the claim surface
   let mut claimDecls : Std.HashMap Nat (Array (Name × Name)) := {}
   for (constName, modName) in ours do
@@ -567,27 +701,57 @@ end Audit
 
 open Audit Lean in
 unsafe def main (args : List String) : IO UInt32 := do
+  -- the source pass's worker: one import environment and its files
+  if let "--sources-worker" :: arguments := args then
+    return ← Sources.worker arguments importFailures
   -- mode
   let mode ← match args with
     | [] => pure "audit"
+    | ["--sources"] => pure "sources"
     | ["--emit"] => pure "emit"
     | ["--check"] => pure "check"
     | ["--print"] => pure "print"
     | _ => do
-      IO.eprintln "usage: lake exe audit [--emit | --check | --print]"
+      IO.eprintln "usage: lake exe audit [--sources | --emit | --check | --print]"
       return 2
   -- enumerate the corpus modules from the filesystem (the lakefile
   -- glob's set); run from lean/
   unless (← System.FilePath.isDir "Erdos") do
     IO.eprintln "audit: Erdos/ not found -- run from the lean project root"
     return 2
-  let files ← leanFilesUnder "Erdos"
+  let (files, links) ← leanFilesUnder "Erdos"
+  unless links.isEmpty do
+    for link in links do
+      IO.println s!"FAIL {link}: a symbolic link; the gate reads sources as files and refuses links"
+    IO.println s!"read no source: {if mode == "sources" then "SOURCES" else "AUDIT"} FAIL"
+    return 1
   let ourModules := (files.map moduleOfPath).qsort Name.lt
+  -- the source pass: before the build, and no corpus module imported
+  if mode == "sources" then
+    Lean.initSearchPath (← Lean.findSysroot)
+    return ← Sources.run (files.map fun file => (moduleOfPath file, file)) (← pinnedCommits)
+      (judgeModules · ourModules)
   -- import them all; a missing or broken module is a hard failure
   Lean.initSearchPath (← Lean.findSysroot)
+  -- check 0 before anything is loaded: first where the corpus's own built
+  -- files lie, then every module they reach, read as plain data
+  let mut early ← builtFailures ourModules
+  let mut judged : Std.HashSet String := {}
+  if early.isEmpty then
+    let (failures, reached) ← judgeModules ourModules ourModules
+    early := failures
+    judged := reached.foldl (·.insert ·) {}
+  unless early.isEmpty do
+    for failure in early do
+      IO.println s!"FAIL {failure}"
+    IO.println s!"read no module: AUDIT FAIL"
+    return 1
   Lean.enableInitializersExecution
   let env ← importModules (ourModules.map ({ module := · })) {}
     (trustLevel := 1024) (loadExts := true)
+  -- the load must reach nothing that the first step did not judge
+  let unjudged := (env.header.moduleNames.filter (!judged.contains ·.toString)).map
+    (s!"module {·}: loaded, but not judged before the load")
   -- audit under the pinned options; the heartbeat budget is per CoreM run
   -- and never resets, so one pass over every corpus constant must run
   -- unbounded (0 disables the deterministic-timeout check)
@@ -595,6 +759,7 @@ unsafe def main (args : List String) : IO UInt32 := do
     fileName := "<audit>", fileMap := default, options := pinnedOptions,
     maxHeartbeats := 0 }
   let (result, _) ← (runAudit ourModules).toIO coreCtx { env }
+  let result := { result with failures := unjudged ++ result.failures }
   for note in result.notes do
     IO.println s!"NOTE {note}"
   for failure in result.failures do

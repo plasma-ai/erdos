@@ -13,7 +13,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-11-29T06:30:44Z
 ---
 
 # Problem 10
@@ -168,10 +168,10 @@ formal-conjectures agreement; the erdosproblems.com proof-claims thread lists
 the same gist as a partial claim (submitted 2026-08-07 10:33:54). The
 certification is reported, not counted: the accepted partial claim page rests on
 this corpus's rebuild and kernel replay of the file on the repository's pinned
-toolchain (Lean v4.34.1) and its check of the target against the claim, listed
-as `formalized`; no refereed publication of the variant exists. The page-level
-standing does not rest on it, since a partial claim settles no question of the
-page.
+toolchain (Lean v4.34.1) and a graded fresh-context review of 2026-11-29 that
+found the target to be the claim, listed as `formalized`; no refereed
+publication of the variant exists. The page-level standing does not rest on it,
+since a partial claim settles no question of the page.
 
 **Reading depth.** The corpus rebuilt the accepted file and replayed its target
 in the kernel, as its claim page records; it has not built the second proof's
@@ -182,23 +182,27 @@ record's solution page
 which matches the proof digest erdosproblems.com prints, and the second proof's
 file in its gist, identified by size on the
 [[../library/additive_bases/daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|gist card]].
-In the accepted file, `theorem target` closes the formal-conjectures catalog's
-own type (`fcTypeOfName% "Erdos10.erdos_10.variants.grechuk"`) by
-`exact local_grechuk_target`, and `SumPrimeThreePows` is an `abbrev` for the
-formal-conjectures catalog's `sumPrimeAndTwoPows 3`, so no definition is
-restated. Neither file contains a `sorry`, `native_decide`, `axiom`, `unsafe`,
-`import` or `set_option` token. The accepted file's structure:
-`CA j = CK * CP (CL j)` with `CL j = 12 * (j + 1)` and
-`CP n = 45592577 * ∏_{i < n, i ≠ 10} F_i` over the Fermat numbers $F_i$, that is
+In the accepted file, `theorem target`, whose type is the formal-conjectures
+catalog's own (`fcTypeOfName% "Erdos10.erdos_10.variants.grechuk"`), is proved
+by applying the file's lemma `local_grechuk_target`, and `SumPrimeThreePows` is an `abbrev`
+for the formal-conjectures catalog's `sumPrimeAndTwoPows 3`, so no definition
+is restated. Neither file contains a `sorry`, `native_decide`, `axiom`,
+`unsafe`, `import` or `set_option` token. The accepted file's structure, in
+this page's notation: the family `CA` is $A_j=K\cdot P(12(j+1))$ for $j\ge0$,
+the index map $j\mapsto12(j+1)$ being `CL`; `CP` is
+$P(n)=45592577\prod_{i<n,\,i\ne10}F_i$ over the Fermat numbers $F_i$, that is
 $(2^{2^n}-1)/G_{10}$ with $G_{10}=(2^{1024}+1)/45592577$, Crocker's choice
-$k=10$ with $2^{12}\cdot11131+1=45592577$, and the constant `CK`, congruent to
-$1$ modulo $16$, in the role of Crocker's $w$; `CA_mod_sixteen`
-(`CA j % 16 = 15`); `CA_not_prime_plus_power` for every exponent $a\ge0$ through
-a covering system of $28$ residue classes whose certificates are checked by
-`decide`; `CA_not_prime_plus_two_positive_powers` through Fermat-number
-divisibility of $2^a+2^b$; and `CN j = CA j + 1`, even and outside the set by
-case analysis on the multiset of at most three exponents. The gist file's final
-`theorem target` closes by `exact CrockerCRTAssembly.erdos10_grechuk`, whose
+$k=10$ with $2^{12}\cdot11131+1=45592577$; and `CK` is a fixed natural-number
+constant $K$, congruent to $1$ modulo $16$, in the role of Crocker's $w$. The
+lemma `CA_mod_sixteen` gives $A_j\equiv15\pmod{16}$;
+`CA_not_prime_plus_power` excludes $A_j=p+2^a$ for every exponent $a\ge0$
+through a covering system of $28$ residue classes whose certificates are
+checked by `decide`; `CA_not_prime_plus_two_positive_powers` excludes
+$A_j=p+2^a+2^b$ with $a,b>0$ through Fermat-number divisibility of $2^a+2^b$;
+and the family `CN`, $N_j=A_j+1$, is even and outside the set by case analysis
+on the multiset of at most three exponents. The gist file's final
+`theorem target` is proved by applying the gist's declaration
+`CrockerCRTAssembly.erdos10_grechuk`, whose
 family is likewise proved congruent to $15$ modulo $16$, greater than $15$ and
 outside `sumPrimeAndTwoPows 2`. Of [Cr71], the basis here is Theorem I, Lemma II
 and the proof of Theorem I; see the result page.
@@ -211,18 +215,25 @@ formal-conjectures catalog's `variants.grechuk_example` carries `sorry`
 
 **Not results on this question.** Johnston and Trudgian, "An update on the
 Linnik–Goldbach problem", arXiv:2605.17825 (v2, 22 July 2026, no journal
-reference), prove under GRH that every sufficiently large even integer is the
-sum of two primes and six powers of $2$; the text does not mention this
-problem, and the formula line of OEIS A387053 that attributes a one-prime
-bound to it is a misreading. Neither has a library card. Gallagher's theorem
-[Ga75] (for every $\epsilon>0$ some $k(\epsilon)$ powers reach a set of lower
-density at least $1-\epsilon$) is stated by erdosproblems.com and has no library
-card; the formal-conjectures catalog's reference line of 2026-09-21 mis-cites it
-as Acta Arith. 29 (1976), 353-370, while the publication record is Invent. Math.
-29 (1975), no. 2, 125-142, DOI 10.1007/BF01390190, as erdosproblems.com and this
-page cite it.
+reference), claim under GRH that every sufficiently large even integer is the
+sum of two primes and six powers of $2$. Their proof uses GRH only through
+the major- and minor-arc estimates for exponential sums over primes (Pintz
+and Ruzsa's Lemma 1 and Hardy and Littlewood's Lemma 9, as Section 3.1 of
+the preprint cites them), that is, for Dirichlet $L$-functions. The Riemann
+hypothesis for every Dirichlet $L$-function is a theorem
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
+the preprint claims that result without hypothesis; its proof was not checked
+here. The text does not mention this problem, and the formula line of OEIS
+A387053 that attributes a one-prime bound to it is a misreading. Neither has
+a library card. Gallagher's theorem [Ga75] (for every $\epsilon>0$ some
+$k(\epsilon)$ powers reach a set of lower density at least $1-\epsilon$) is
+stated by erdosproblems.com and has no library card; the formal-conjectures
+catalog's reference line of 2026-09-21 mis-cites it as Acta Arith. 29 (1976),
+353-370, while the publication record is Invent. Math. 29 (1975), no. 2,
+125-142, DOI 10.1007/BF01390190, as erdosproblems.com and this page cite it.
 
-**Remaining gaps.** The question itself, now for $k\ge4$. The only accepted
+**Remaining gaps.** The question itself, for $k\ge4$. The only accepted
 result on this page is the variant, accepted on this corpus's kernel replay of
 the file Conjectures.io certified.
 
@@ -274,7 +285,13 @@ the file Conjectures.io certified.
   [[../library/additive_bases/granville_1998_binary_additive_problem_erdos_order_2_mod_p_2/_index|granville_1998_binary_additive_problem_erdos_order_2_mod_p_2]]).
 - Not results on this question: Johnston–Trudgian, arXiv:2605.17825 (two
   primes plus six powers of $2$ under GRH), and the OEIS A387053 formula line
-  that misreads it as a one-prime bound.
+  that misreads it as a one-prime bound. Johnston and Trudgian's proof uses
+  GRH only for Dirichlet $L$-functions, and the Riemann hypothesis for every
+  Dirichlet $L$-function is a theorem
+  ([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
+  Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]),
+  so the preprint claims the two-prime result without hypothesis; its proof
+  was not checked here.
 
 ## Limits of the available transfer
 
@@ -300,5 +317,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/crocker_1971_sum_prime_two_powers_two/theorem_i|crocker_1971_sum_prime_two_powers_two / theorem_i]]
 - [[../library/additive_bases/daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|daryxx_2026_erdos_problem_10_grechuk_partial_result]]
 - [[../library/additive_bases/granville_1998_binary_additive_problem_erdos_order_2_mod_p_2/_index|granville_1998_binary_additive_problem_erdos_order_2_mod_p_2]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+- [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / l_function_eq_zero_re]]
 
 <!-- END problem library links -->

@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T23:11:19Z
-updated: 2026-11-04T23:11:19Z
+updated: 2026-11-26T22:04:14Z
 ---
 
 # Two tagged parabolas form a maximal Sidon set in F_q^3 x Z_3
@@ -88,7 +88,7 @@ $\nu$.
 integer intervals: the
 [[research/small_maximal_sidon_attack/integer_transfer|integer transfer
 analysis]] records the additional carry conditions for applying such group
-mechanisms in $\mathbb Z$. No novelty is claimed. A related
+mechanisms in $\mathbb Z$. This page makes no claim of priority. A related
 published construction is
 [[../library/additive_bases/redman_2021_small_maximal_sidon_set_z_2/theorem_3_1|Redman,
 Rose and Walker's theorem]], a small maximal Sidon set with a logarithmic

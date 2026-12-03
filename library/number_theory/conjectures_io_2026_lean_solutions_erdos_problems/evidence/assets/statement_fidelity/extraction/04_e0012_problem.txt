@@ -1,0 +1,55 @@
+---
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+title: Problem 12
+desc: |
+  Asks how large an infinite set with no element dividing the sum of two larger
+  elements can be, in terms of its counting function, its density and its
+  reciprocal sum.
+[Extraction cut: the description's sentence on the problem's standing removed here; docs/verification.md places status and standing text outside a reviewer's subject.]
+[Extraction cut: page metadata removed here (frontmatter fields other than title and desc); it is not statement text.]
+---
+
+# Problem 12
+
+[Extraction cut: navigation links removed here; they are not statement text.]
+***
+
+**Statement.** Let $A$ be an infinite set such that there are no distinct
+$a,b,c\in A$ such that $a\mid (b+c)$ and $b,c>a$. Is there such an $A$ with
+
+$$
+\liminf \frac{\lvert A\cap\{1,\ldots,N\}\rvert}{N^{1/2}}>0?
+$$
+
+Does there exist some absolute constant $c>0$ such that there are always
+infinitely many $N$ with
+
+$$
+\lvert A\cap\{1,\ldots,N\}\rvert<N^{1-c}?
+$$
+
+Is it true that
+
+$$
+\sum_{n\in A}\frac{1}{n}<\infty?
+$$
+
+**Formulation.** The erdosproblems.com wording (page last edited 8 April 2026).
+Three questions about one class of sets: those in which no element divides the
+sum of two *distinct* larger elements, the "property P" of Erdős and Sárközy
+(1970, p. 97: "no term $a_i$ divides the sum of two larger terms", read with
+distinct terms, since the paper's finite conjecture $\max A(x)=[\tfrac13x]+1$ is
+attained by a set containing $2n$ and $3n$ with $2n\mid3n+3n$). Erdős's later
+restatements write the condition as $a_j+a_k\not\equiv0\ (\mathrm{mod}\ a_i)$
+for $i<j<k$ (1975, p. 302), "no $a_i$ divides the sum of two greater $a$'s"
+(1973, p. 132; 1977, p. 52; 1980, p. 113) or "no $a_i$ divides the sum of two
+larger $a$'s" (1992, p. 42). The formal-conjectures statement encodes the same
+reading: a set is good if it is infinite and $a\mid b+c$, $a<b$, $a<c$ force
+$b=c$. The finite version, Problem 13, and Bedert's theorem use the other
+reading, in which the two larger terms may coincide; the two readings differ
+(see Problem 13). The first question asks for one such set with counting
+function of order at least $N^{1/2}$ along every $N$; the second asks whether
+every such set is thinner than $N^{1-c}$ infinitely often, for one absolute $c$;
+the third whether the reciprocal sum always converges.
+
+[Extraction cut: the page's Status, Source, References and Formalization paragraphs and every later section removed here; docs/verification.md places status, current-assessment, standing and review-report text outside a reviewer's subject, and the rest is not the Statement or its formulation.]

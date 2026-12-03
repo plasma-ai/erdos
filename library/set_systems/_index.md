@@ -3,7 +3,7 @@ name: set_systems
 title: "Set Systems, Designs and Hypergraphs"
 desc: "Sources filed under Set Systems, Designs and Hypergraphs, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-28T18:59:47Z
+updated: 2026-12-03T09:01:24Z
 ---
 
 # Set Systems, Designs and Hypergraphs
@@ -439,6 +439,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/set_systems/E0837/_index|E0837]]
 - [[graph_coloring/radhakrishnan_2000_improved_bounds_algorithms_hypergraph_coloring/_index|radhakrishnan_2000_improved_bounds_algorithms_hypergraph_coloring]]
   - [[../wiki/problems/set_systems/E0901/_index|E0901]]
+- [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/_index|plasma_ai_2026_sets_without_equal_pairwise_gcds]]
+  - [[../wiki/problems/set_systems/E0020/_index|E0020]]
 - [[integer_sequences/tang_2025_harmonic_lcm_patterns_sunflower_free_capacity/_index|tang_2025_harmonic_lcm_patterns_sunflower_free_capacity]]
   - [[../wiki/problems/set_systems/E0857/_index|E0857]]
 - [[number_theory/erdos_1961_unsolved_problems/_index|erdos_1961_unsolved_problems]]

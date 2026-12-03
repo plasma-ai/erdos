@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T06:58:14Z
+updated: 2026-12-03T09:01:18Z
 ---
 
 # Problem 535
@@ -326,9 +326,9 @@ Erdős's display (7) already says. The OpenAI mathematics release's manuscript
 *An exponential bound for sunflowers* (24 November 2026) claims that positive
 answer, a base $B_r$ for families of sets of size at most $k$, with a Lean proof
 that some base exists (see
-[[problems/set_systems/E0020/claims/2026_11_25_openai|its pending claim on
-Problem 20]]); that proof is checked here only in the ported copy that
-Plasma AI's development vendors. The manuscript
+[[problems/set_systems/E0020/claims/2026_11_25_openai|its claim on
+Problem 20]], accepted on that Lean theorem); the proof is checked here in the
+ported copy that Plasma AI's development vendors. The manuscript
 names neither this problem nor greatest common divisors. Its bound is for
 families of sets of size at most $k$, the form of sunflower bound the
 derivation above uses, and through that derivation, which the corpus has not
@@ -436,7 +436,8 @@ neither is built or reviewed here. The search of 2026-09-18 has not been
 repeated, so an earlier public claim of the bound than Hughes's cannot be
 excluded. (8) OpenAI's sunflower theorem is checked here only inside Plasma
 AI's development, in a ported copy in which two proofs differ from upstream;
-its own claim, on Problem 20, is pending.
+its own claim, on Problem 20, is accepted on that copy, and the release was
+not built at its own toolchain.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

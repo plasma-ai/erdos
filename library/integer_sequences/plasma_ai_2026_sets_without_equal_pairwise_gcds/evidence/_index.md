@@ -5,14 +5,14 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs, the
   review record and the script that rebuilds and replays the tree.
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-03T07:25:49Z
+updated: 2026-12-03T09:01:24Z
 ---
 
 # integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence
 
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/_index|..]]
 
-[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/_index|verify/]]: Comparator and build record and statement-fidelity record for the five Problem 535 targets.
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/_index|verify/]]: Comparator and build record and statement-fidelity record for the five Problem 535 targets, and the records for the sunflower theorem they rest on.
 
 ***
 
@@ -34,6 +34,19 @@ Comparator's result and the build are recorded in the
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/comparator_record|Comparator and build record]].
 The independent review and grade are filed under
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/statement_fidelity/_index|statement fidelity]].
+
+The development rests on the fixed-base sunflower theorem of the OpenAI
+release, `OAI.Combinatorics.Sunflower.erdosRadoSunflower`, in the ported copy
+under `vendor/OAI/`. That theorem has records of its own, since it is the
+claim on Problem 20. The
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/sunflower_target|target record]]
+shows that its statement is the release's and that its closure lies inside
+the closures Comparator checked; [util/target_check.sh](util/target_check.sh)
+reruns it on the built tree. `assets/sunflower_fidelity/` holds the
+release's own challenge file for the theorem, as `Challenge.lean`, under the
+release's Apache License 2.0, with the mathematical subject and the
+reviewer's assignment, and the independent review and grade are filed under
+[[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/sunflower_fidelity/_index|sunflower fidelity]].
 
 The reproduction script is [util/replay.sh](util/replay.sh). From the corpus
 root, give it a fresh scratch directory:

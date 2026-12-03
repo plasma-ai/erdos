@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 20, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-15T17:09:48Z
-updated: 2026-11-25T11:28:58Z
+updated: 2026-12-03T09:01:18Z
 ---
 
 # problems/set_systems/E0020/claims
@@ -18,8 +18,9 @@ updated: 2026-11-25T11:28:58Z
 [[problems/set_systems/E0020/claims/2026_11_25_openai|2026_11_25_openai]]: The OpenAI release's manuscript of 24 November 2026 claims the full
 statement: for each $r\ge3$ a base $B_r$, with
 $\log B_r=O((\log r)^4(\log\log(2r))^{5/2})$, such that more than $B_r^k$
-distinct sets of size at most $k$ contain an $r$-sunflower. Its Lean states
-that some base exists, the question asked, with a proof the corpus has not
-built.
+distinct sets of size at most $k$ contain an $r$-sunflower. Its Lean theorem
+states that some base exists, the question asked, and is accepted here on
+Comparator's check and a graded statement review; the bound on the base is
+not formalized.
 
 ***

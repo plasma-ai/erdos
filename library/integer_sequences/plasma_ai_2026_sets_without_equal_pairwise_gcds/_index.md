@@ -9,7 +9,7 @@ desc: |
   pinned toolchain and a graded statement review.
 license: Apache-2.0
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-03T06:58:25Z
+updated: 2026-12-03T09:01:24Z
 ---
 
 # Sets without r equal pairwise gcds
@@ -132,7 +132,7 @@ The README's account, which was not checked against the literature here:
   finite. The proof is in the vendored modules and is checked by the same
   build. The corpus records that theorem's own claim on
   [[../wiki/problems/set_systems/E0020/claims/2026_11_25_openai|Problem 20]],
-  where it is pending.
+  where it is accepted.
 
 The README's novelty sentence reads: "To our knowledge, the two sharp
 arithmetic limits and the explicit bound `H_r(k) ≤ (1 + b_r)^k` for every `k`

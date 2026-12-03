@@ -7,10 +7,10 @@ desc: |
   depending on $k$.
 tags:
 - Combinatorics
-status: claimed
+status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T06:58:14Z
+updated: 2026-12-03T09:01:18Z
 ---
 
 # Problem 20
@@ -31,22 +31,26 @@ $$
 
 for some constant $c_k>0$?
 
-**Status.** Claimed, with acceptance pending. Junichiro Fukuyama's
-[[problems/set_systems/E0020/claims/2022_12_27_fukuyama|version-3 preprint]]
-claims the full exponential bound. Its abstract and version record were
-read on 2026-10-15 UTC; no independent proof acceptance is established here.
-The OpenAI mathematics release's manuscript *An exponential bound for
-sunflowers* (24 November 2026) also claims it, with an explicit base for each
-number of petals and a Lean proof that some base exists, which the corpus has
-not built
+**Status.** Solved: for each $k$ there is a constant $c_k$ with
+$f(n,k)<c_k^n$ for every $n\ge1$. The accepted claim is the fixed-base
+sunflower theorem of the OpenAI mathematics release of 24 November 2026
 ([[problems/set_systems/E0020/claims/2026_11_25_openai|its claim page]]).
-Through Erdős's 1964 reduction that bound gives the upper bound conjectured in
-[[problems/integer_sequences/E0535/_index|Problem 535]], and the Lean
-development accepted there vendors a ported copy of that Lean proof, in which
-two proofs differ from upstream. Comparator's check of that development covers
-the copy; the release itself has not been built or reviewed here, and the
-standing of both claims here is unchanged.
-Neither claim is used as an established input to the research below.
+Its Lean theorem states that for each $k\ge3$ some base exists. Comparator
+accepted the Lean development that holds a ported copy of its proof, the
+development for
+[[problems/integer_sequences/E0535/_index|Problem 535]], in which two proofs
+differ from the release and no statement does, and a graded statement review
+found that the theorem answers the Statement in full. The theorem gives no
+bound on the base: the release's manuscript claims an explicit one, which is
+not formalized and is not part of what is accepted. The release was not
+built at its own toolchain here, and its manuscript is not reviewed here.
+Junichiro Fukuyama's
+[[problems/set_systems/E0020/claims/2022_12_27_fukuyama|version-3 preprint]]
+also claims the full exponential bound and stays a pending claim: its
+abstract and version record were read on 2026-10-15 UTC, and no independent
+proof acceptance is established here. Through Erdős's 1964 reduction the
+bound gives the upper bound conjectured in Problem 535. The research below
+uses neither claim as an input.
 
 **Source.** [erdosproblems.com/20](https://www.erdosproblems.com/20), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #20,
@@ -102,6 +106,7 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/additive_combinatorics/petridis_2012_new_proofs_plunnecke_type_estimates/_index|petridis_2012_new_proofs_plunnecke_type_estimates]]
+- [[../library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/sunflower_fidelity/_index|plasma_ai_2026_sets_without_equal_pairwise_gcds / evidence/verify/sunflower_fidelity/_index]]
 - [[../library/set_systems/alon_2013_sunflowers_matrix_multiplication/_index|alon_2013_sunflowers_matrix_multiplication]]
 - [[../library/set_systems/alon_2013_sunflowers_matrix_multiplication/theorem_2_3|alon_2013_sunflowers_matrix_multiplication / theorem_2_3]]
 - [[../library/set_systems/alon_2013_sunflowers_matrix_multiplication/theorem_2_6|alon_2013_sunflowers_matrix_multiplication / theorem_2_6]]

@@ -9,7 +9,7 @@ desc: |
   A counting extension gives Fourier criteria allowing arbitrary cores.
   The general structural inverse remains open.
 created: 2026-10-15T17:54:12Z
-updated: 2026-10-15T17:54:12Z
+updated: 2026-12-03T09:30:15Z
 ---
 
 ***
@@ -17,7 +17,10 @@ updated: 2026-10-15T17:54:12Z
 ## Target and standing
 
 The target is
-[[problems/set_systems/E0020/_index|Problem 20, which the catalog records as open; nothing here changes that]].
+[[problems/set_systems/E0020/_index|Problem 20]]. This corpus records it as
+solved, on the fixed-base sunflower theorem of the OpenAI mathematics release
+of 24 November 2026; erdosproblems.com labeled it open on its page as last
+edited 07 March 2026. Nothing in this note bears on that standing.
 Let $f(n,k)$ be the least number such that every family of at least $f(n,k)$
 distinct $n$-element sets contains a $k$-sunflower: $k$ distinct members whose
 pairwise intersections all equal one set, the core, which may be empty. The
@@ -30,7 +33,10 @@ used for comparison here, for $n\ge2$, is
 $f(n,k)\le(Ck\log n)^n$, from
 [[../library/set_systems/bell_2021_note_sunflowers/theorem_1|Bell–Chueluecha–Warnke's Theorem 1]].
 
-**Problem 20 is not solved.** Every result recorded for this attack is
+**This attack does not solve Problem 20.** The accepted claim on the problem
+is
+[[problems/set_systems/E0020/claims/2026_11_25_openai|the OpenAI release's theorem]],
+which this note does not use. Every result recorded for this attack is
 author-recorded by Plasma AI and carries at most tier 0. The claims
 [[theory/set_systems/L214_spread_intersecting_families/_index|L214]] and
 [[theory/set_systems/L215_spread_large_core_sunflowers/_index|L215]]
@@ -367,7 +373,9 @@ added part can contain an explicit three-sunflower that the chain misses.
 
 ## Remaining obligation
 
-The equivalent assertion SF($k$) is still open. A new core-finding
+The equivalent assertion SF($k$) follows from the accepted theorem on Problem
+20, by the converse direction above; this attack has no proof of it of its
+own. Within this attack, a new core-finding
 argument must handle both the selected link and the members it discards,
 or use a different invariant. Merely bounding the density loss along a
 single maximal-rate chain cannot work. The obstruction uses two

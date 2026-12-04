@@ -6,22 +6,29 @@ desc: |
   can be permuted to avoid monotone three-term arithmetic progressions.
 tags:
 - Arithmetic progressions
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T15:37:31Z
+updated: 2026-12-04T02:58:46Z
 ---
 
 # Problem 197
 
 [[problems/additive_combinatorics/_index|..]]
 
+[[problems/additive_combinatorics/E0197/claims/_index|claims/]]: The 1 claim page of Problem 197, one per claimant's result; the problem's standing derives from them.
+
 ***
 
 **Statement.** Can $\mathbb{N}$ be partitioned into two sets, each of which can
 be permuted to avoid monotone 3-term arithmetic progressions?
 
-**Status.** Open.
+**Status.** Claimed. The GitHub account `humanfia` claims a Lean 4 proof that
+the answer is no: $\mathbb{N}$ cannot be split into two sets, each with an
+enumeration that has no monotone 3-term arithmetic progression. Nothing of it
+has been built or reviewed here, and the
+[[problems/additive_combinatorics/E0197/claims/2026_12_03_humanfia|claim page]]
+records it.
 
 **Source.** [erdosproblems.com/197](https://www.erdosproblems.com/197), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #197,
@@ -29,6 +36,12 @@ https://www.erdosproblems.com/197.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/197.lean).
+It states the existence of such a split, the answer yes, as an open statement
+(read 2026-12-04). The GitHub account `humanfia` states its negation, with the
+same definitions, as `erdos_197` in a separate Lean 4 development whose proof
+has not been built or replayed here; the
+[[problems/additive_combinatorics/E0197/claims/2026_12_03_humanfia|claim page]]
+links it.
 
 ## Progress
 

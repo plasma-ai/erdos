@@ -3,27 +3,34 @@ name: problems/discrete_geometry/E0352
 title: Problem 352
 desc: |
   Asks whether some $c>0$ makes every measurable set $A\subseteq\mathbb{R}^2$ of
-  measure at least $c$ contain the vertices of a triangle of area $1$.
+  measure at least $c$ contain the vertices of a triangle of area $1$. The
+  GitHub account humanfia claims a Lean proof that the answer is yes, which
+  has not been checked here.
 tags:
 - Geometry
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-04T02:58:00Z
 ---
 
 # Problem 352
 
 [[problems/discrete_geometry/_index|..]]
 
-[[problems/discrete_geometry/E0352/claims/_index|claims/]]: The 3 claim pages of Problem 352, one per claimant's result; the problem's standing derives from them.
+[[problems/discrete_geometry/E0352/claims/_index|claims/]]: The 4 claim pages of Problem 352, one per claimant's result; the problem's standing derives from them.
 
 ***
 
 **Statement.** Is there some $c>0$ such that every measurable $A\subseteq
 \mathbb{R}^2$ of measure $\geq c$ contains the vertices of a triangle of area 1?
 
-**Status.** Open.
+**Status.** Claimed. The GitHub account `humanfia` claims a Lean 4 proof that
+the answer is yes, with a constant that is not computed; nothing of it has
+been built or reviewed here, and the
+[[problems/discrete_geometry/E0352/claims/2026_12_03_humanfia|claim page]]
+records it. Apart from that claim the question is open, and the claimed partial results
+below settle special cases only.
 
 **Source.** [erdosproblems.com/352](https://www.erdosproblems.com/352), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #352,
@@ -46,7 +53,14 @@ https://www.erdosproblems.com/352.
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/3d4c73a6c80c4105c14160dba548a09edd3bba37/FormalConjectures/ErdosProblems/352.lean),
 which at that commit states the question as a research-open theorem with no
-proof and no variants.
+proof and no variants. A separate Lean 4 development of the GitHub account
+`humanfia`, public on 2026-12-03, states the same proposition as its theorem
+`EuclideanGeometry.exists_triangle_of_volume_ge`: read on 2026-12-04, it
+repeats the Formal Conjectures statement of that day up to the names of bound
+variables and of the area function, whose definition is the same. Its proof has
+not been built or replayed here; the
+[[problems/discrete_geometry/E0352/claims/2026_12_03_humanfia|claim page]]
+links it.
 
 ## Current assessment
 
@@ -58,9 +72,9 @@ his Scottish Book problems, erdosproblems.com's [Er81b]) and at Oberwolfach in
 1983 ([Er83d], p. 323), speculating that $C=4\pi/\sqrt{27}$ might be the right
 constant: the open disk of radius $2\cdot3^{-3/4}$ has that area and contains
 no triangle of area $1$, since the largest triangle inscribed in a circle is
-equilateral. Bloom's catalog labeled the problem OPEN, and no claim page settles
-it, so the standing is open with claim none; the claimed partial results below
-settle special cases only.
+equilateral. Bloom's catalog labeled the problem OPEN. The standing is claimed
+with claim proved, from the unverified Lean proof claim described under
+Formalization; the claimed partial results below settle special cases only.
 
 Three special cases are recorded as claimed partial results, none accepted,
 since Erdős left the proof of his case to the reader, the other two sources
@@ -106,8 +120,8 @@ formal-conjectures statement file (a research-open theorem with no proof and no
 variants at the commit linked under Formalization), the cited survey and
 chapters and the arXiv listing; on 2026-10-07 the Bulj–Kovač preprint was the
 only paper in them that states the problem and bears on the general case. The
-standing is open with claim none. No formalization and no independent proof
-review is recorded here.
+Lean proof claim appeared later, on 2026-12-03. No formalization has been
+checked and no independent proof review is recorded here.
 
 ## Route analysis
 

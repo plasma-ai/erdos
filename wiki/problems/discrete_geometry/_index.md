@@ -7,7 +7,7 @@ desc: |
   Euclidean Ramsey theory and the colorings of the plane and of R^n descended
   from the Hadwiger-Nelson problem.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-12T00:09:36Z
+updated: 2026-12-04T03:14:58Z
 ---
 
 # Discrete and Convex Geometry
@@ -87,7 +87,8 @@ points in $\mathbb{R}^d$ must include three that determine an obtuse angle.
 
 [[problems/discrete_geometry/E0352/_index|E0352/]]: Asks whether some $c>0$
 makes every measurable set $A\subseteq\mathbb{R}^2$ of measure at least $c$
-contain the vertices of a triangle of area $1$.
+contain the vertices of a triangle of area $1$. The GitHub account humanfia
+claims a Lean proof that the answer is yes, which has not been checked here.
 
 [[problems/discrete_geometry/E0353/_index|E0353/]]: Asks whether a measurable
 set of infinite measure in the plane must contain the vertices of an isosceles

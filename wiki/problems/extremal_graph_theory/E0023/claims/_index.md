@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 23, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/extremal_graph_theory/E0023/claims
@@ -25,6 +25,6 @@ bipartite is exactly $n^2$. Its certificates are not reviewed.
 most 0.2486 or at least 0.3197, boundaries included, can be made bipartite
 by deleting at most n^2 edges, for every n, by a blow-up transfer of
 Balogh, Clemen and Lidický's large-order theorem; author-recorded at tier 0,
-catalog acceptance pending.
+acceptance here pending.
 
 ***

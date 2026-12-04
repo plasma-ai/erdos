@@ -5,7 +5,7 @@ desc: |
   Pins the exact two-page review subject and published source, separates
   every reader's scope, and maps accepted corrections to current pages.
 created: 2026-09-10T21:29:05Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -109,7 +109,7 @@ reviewed files byte for byte; the two context pages as they stood then are not
 retained as copies. The grader's isolated snapshot did not contain the named
 canonical object, even though all four files matched. The native grade
 preserves that discrepancy as a fact about the grader's checkout, not a claim
-that the object is missing from this repository. Its private snapshot identity
+that the object is missing from this repository. Its working snapshot identity
 is not native provenance. The exact assets and the context pages named by path
 and date identify the assessed inputs.
 
@@ -247,7 +247,7 @@ first-person language attributed to its original author (reviewer or grader).
 
 Twelve tables with 87 data rows become labelled lists preserving every
 cell and header association. Prose is rewrapped; private input/checkout
-locators become native paths or roles. The private snapshot identity is
+locators become native paths or roles. The working snapshot identity is
 replaced by its role, preserving the missing-object finding. Original
 section numbering and frozen-subject line citations remain.
 Mathematical code examples and proposed replacements remain historical;
@@ -311,7 +311,7 @@ the grade. The source statement and proof route are unchanged.
 
 8. **Historical record corrections (G5 and other grade findings).**
    Preserve the isolated missing-object discrepancy alongside the native
-   baseline reconciliation; replace private locators with paths/roles.
+   baseline reconciliation; replace working locators with paths/roles.
    The grade also corrects the vocabulary citation to verification line
    99 (not 98), source-fidelity item to line 172 (not 173), and the claim
    that web-citation rules require print-article DOIs. Hasanalizade

@@ -2,9 +2,9 @@
 name: research/erdos_25/protected_set_distortion
 desc: A uniform polynomial lower bound for finite survivor measure when a positive fraction of an interval as long as the largest modulus survives.
 tags: [finite-sieves, distortion, partial-results]
-sources: [balister_2018_erdos_covering_problem_density_uncovered_set]
+sources: [library/covering_systems/balister_2018_erdos_covering_problem_density_uncovered_set]
 created: 2026-09-22T12:32:00Z
-updated: 2026-09-24T22:13:01Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

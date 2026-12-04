@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:53:01Z
-updated: 2026-12-03T23:24:07Z
+updated: 2026-12-04T01:47:33Z
 ---
 
 # Reviews and grade of the Problem 1219 reconstructions
@@ -114,3 +114,7 @@ records) on 2026-09-28, and
 [[research/erdos_1219/evidence/verify/connections_grade|the connections grade]],
 the distinct grade that passes all seven, accepts fourteen corrections and
 assigns no tier.
+
+The lead page
+`wiki/research/leads/triple_canonization_for_hajnal_conjecture/_index.md` that
+the connections grade and the Conjecture 1A review read is not held.

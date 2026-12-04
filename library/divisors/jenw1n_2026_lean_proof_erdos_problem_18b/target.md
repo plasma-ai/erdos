@@ -6,7 +6,7 @@ desc: |
   closed in the accepted file through a dyadic Fourier-mixing property proved
   in the same file.
 created: 2026-09-28T03:05:00Z
-updated: 2026-11-27T03:33:30Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 ***
@@ -16,7 +16,10 @@ updated: 2026-11-27T03:33:30Z
 reducing through `erdos18b_of_weighted_dyadic_mixing` (line 2580) to
 `weighted_dyadic_mixing` (line 14011); provenance and acceptance on the
 [source record](jenw1n_2026_lean_proof_erdos_problem_18b.md). The target and
-its reduction were read; the body was not read; nothing was built here.
+its reduction were read; the body was not read; the file was rebuilt and its
+target replayed in the kernel, as the
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/receipt_e0018_e93a2766|replay receipt]]
+records.
 
 ## Statement
 

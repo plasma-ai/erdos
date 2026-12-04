@@ -5,7 +5,7 @@ desc: |
   Every zero of the Riemann zeta function other than the trivial zeros
   -2, -4, -6, ... has real part 1/2: Mathlib's RiemannHypothesis, proved.
 created: 2026-11-25T05:15:46Z
-updated: 2026-11-29T04:09:10Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 ***
@@ -132,12 +132,14 @@ and the Mathlib Initiative certifies this theorem's statement and proof.
   checked here, and L298's written proof, with Schoenfeld's explicit bound and
   explicit constants, is Plasma AI's.
 
-The rows for Problems 685 and 1184 name a native claim of this corpus. A
-search of 2026-11-25 for earlier statements covered the corpus's own
-library and the problems' sources, the cached erdosproblems.com pages and
-threads, arXiv, the formal-conjectures files, the community database and
-public repositories of AI-assisted work; it did not cover MathSciNet,
+The rows for Problems 683, 685, 950 and 1184 name native claims of this
+corpus. For each, a search of 2026-11-25 for earlier statements covered the
+corpus's own library and the problems' sources, the cached erdosproblems.com
+pages and threads, arXiv, the formal-conjectures files, the community database
+and public repositories of AI-assisted work; it did not cover MathSciNet,
 zbMATH, books or the survey literature outside the library. On Problem 685
 it found the outside claims these rows name, which came first; on Problem
-1184 it found no earlier statement of the asymptotic. The card of L298
-records what it found. No claim of priority is made for L298.
+1184 it found no earlier statement of the asymptotic; on Problem 683 it found
+no statement of L297's range, and on Problem 950 no explicit constant below
+$\liminf f(n)$. The cards of L296, L297 and L298 record what each search
+found. No claim of priority is made for L296, L297 or L298.

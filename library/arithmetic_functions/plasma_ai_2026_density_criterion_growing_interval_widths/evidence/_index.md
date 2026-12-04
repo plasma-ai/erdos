@@ -5,7 +5,7 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs and
   this corpus's verification records.
 created: 2026-12-02T23:15:00Z
-updated: 2026-12-03T01:42:37Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # arithmetic_functions/plasma_ai_2026_density_criterion_growing_interval_widths/evidence
@@ -52,3 +52,6 @@ Mathlib's prebuilt cache the whole run took about nineteen minutes on the
 machine of the receipt; allow several GB of disk. A successful run checks the
 formal proof terms; it does not by itself check that their statements express
 the intended mathematics.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

@@ -28,12 +28,11 @@ links:
   date: 2026-05-01
 - url: https://www.erdosproblems.com/forum/thread/1217
   kind: discussion
-  date: 2026-04-16
 - url: https://www.erdosproblems.com/1217
   kind: discussion
   date: 2026-05-12
 created: 2026-10-07T06:53:08Z
-updated: 2026-10-08T03:54:12Z
+updated: 2026-12-04T02:03:55Z
 ---
 
 ***

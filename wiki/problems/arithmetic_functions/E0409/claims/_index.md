@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 409, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-17T23:31:12Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/arithmetic_functions/E0409/claims
@@ -24,12 +24,12 @@ bound $o(n)$; the claim is pending.
 
 [[problems/arithmetic_functions/E0409/claims/2026_10_19_plasma_ai_i|2026_10_19_plasma_ai_i]]: Plasma AI's tier-0 deduction from a 2005 exceptional-prime theorem shows
 that almost every prime $p$ is reached under $n\mapsto\phi(n)+1$ only from
-$p$ and $2p$, so its basin is finite and has density zero; catalog
-acceptance is pending.
+$p$ and $2p$, so its basin is finite and has density zero; acceptance
+here is pending.
 
 [[problems/arithmetic_functions/E0409/claims/2026_10_19_plasma_ai_ii|2026_10_19_plasma_ai_ii]]: Every $n\ge2$ reaches a prime within $4(\sqrt n-\sqrt2)$ iterations of
 $n\mapsto\phi(n)+1$, and the basins of the primes $2,3,5,7,11$ are finite
 and determined completely, so Guy's lists for $5$ and $7$ are exhaustive;
-author-recorded by Plasma AI at tier 0, catalog acceptance pending.
+author-recorded by Plasma AI at tier 0, acceptance here pending.
 
 ***

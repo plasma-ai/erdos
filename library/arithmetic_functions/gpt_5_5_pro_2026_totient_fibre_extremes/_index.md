@@ -7,7 +7,7 @@ desc: |
   argument erdosproblems.com accepted for Problem 694.
 license: Apache-2.0
 created: 2026-09-21T06:26:33Z
-updated: 2026-11-27T03:33:30Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # arithmetic_functions/gpt_5_5_pro_2026_totient_fibre_extremes
@@ -53,7 +53,7 @@ authors: GPT-5.5 Pro, Liam Price"; the Formal Conjectures docstring says
 sentences as the sources' own and claims no independent check of the
 argument. The erdosproblems.com label for Problem 694 is SOLVED (LEAN); no
 refereed publication, arXiv version or written independent review is held. The
-note states no license, and the repository copy held records none for it.
+note itself states no license.
 
 Read status: claims checked for Lemma 1.1, Theorem 2.1 and Proposition 3.1,
 read clause by clause on the page images of pp. 1--5; the proofs were read

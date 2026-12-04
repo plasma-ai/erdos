@@ -1,8 +1,8 @@
 ---
 name: integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/sunflower_fidelity
 desc: Independent statement-fidelity review and grading for the fixed-base sunflower theorem, the claim on Problem 20.
-created: 2026-12-03T09:02:00Z
-updated: 2026-12-03T09:01:24Z
+created: 2026-12-03T09:01:24Z
+updated: 2026-12-04T01:52:05Z
 ---
 
 # integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/verify/sunflower_fidelity

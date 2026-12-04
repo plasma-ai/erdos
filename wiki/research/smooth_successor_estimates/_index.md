@@ -1,11 +1,11 @@
 ---
 name: research/smooth_successor_estimates
 title: Elementary estimates for the smooth-successor extraction
-desc: "Independently graded elementary smooth-successor estimates: the unrestricted cutoff statement is refuted, while operative z >= 1 and E2–E5 survive under explicit classical premises; P and the catalog conclusion remain unaccepted."
+desc: "Independently graded elementary smooth-successor estimates: the unrestricted cutoff statement is refuted, while operative z >= 1 and E2–E5 survive under explicit classical premises; P and the erdosproblems.com conclusion remain unaccepted."
 problems:
 - 824
 created: 2026-10-15T15:28:45Z
-updated: 2026-10-16T04:55:23Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Elementary estimates for the smooth-successor extraction

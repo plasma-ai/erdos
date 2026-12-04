@@ -124,7 +124,8 @@ These rules catch most first contributions:
 
 3. Run the checks in [AGENTS.md](AGENTS.md) "Checks", ending with
    `uv run --no-sync erdos gate`. Add `--lean` when you change `lean/`. Every
-   leg must pass.
+   leg must pass. [The workflow guide](docs/workflow.md) gives the checks in
+   their order and what each gate run adds.
 
 4. Open a pull request against `main` that says what changed, why, and what you
    checked. Maintainers review it and may ask for changes before merging.

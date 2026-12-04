@@ -6,7 +6,7 @@ desc: |
   appendix proves all nine informally. Cited; no file held.
 license: CC-BY-NC-ND-4.0
 created: 2026-10-13T10:06:04Z
-updated: 2026-10-13T11:56:24Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # additive_combinatorics/tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
@@ -51,12 +51,6 @@ point per edge of the infinite complete graph and the infinite Ramsey
 theorem.
 
 ***
-
-# additive_combinatorics/tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
-
-# additive_combinatorics/tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
-
-# additive_combinatorics/tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
 
 George Tsoukalas, Anton Kovsharov, Sergey Shirobokov, Anja Surina, Moritz
 Firsching, Gergely Bérczi, Francisco J. R. Ruiz, Arun Suggala, Adam Zsolt

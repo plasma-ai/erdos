@@ -2,9 +2,9 @@
 name: research/erdos_644/structural_reductions
 desc: Linear-size trace cores, an exact graph relaxation, fractional restrictions, and obstructions to naive critical-kernel reductions.
 tags: [proved, reductions, limitations]
-sources: [tuza_1985_critical_hypergraphs_intersecting_set_pair_systems]
+sources: [library/set_systems/tuza_1985_critical_hypergraphs_intersecting_set_pair_systems]
 created: 2026-09-22T21:16:40Z
-updated: 2026-09-24T22:12:53Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

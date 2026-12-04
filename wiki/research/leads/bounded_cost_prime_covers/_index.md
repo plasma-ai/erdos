@@ -6,7 +6,7 @@ problems: [1200]
 research_state: ready
 review_status: unreviewed
 created: 2026-10-16T18:15:34Z
-updated: 2026-10-17T01:22:01Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Bounded-cost prime covers: constructions and intermediate-prime obstructions
@@ -1118,7 +1118,7 @@ $$
 =\log3+o(1).
 $$
 
-Thus a uniform construction attaining (22) would prove the catalog
+Thus a uniform construction attaining (22) would prove the erdosproblems.com
 assertion with every fixed $C>\log3$. This deduction is author-recorded;
 no residue construction attaining (22) is known here. The remaining
 problem is to construct the global classes, with the large interactions

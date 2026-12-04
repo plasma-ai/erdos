@@ -5,7 +5,7 @@ desc: |
   Every $n\ge2$ reaches a prime within $4(\sqrt n-\sqrt2)$ iterations of
   $n\mapsto\phi(n)+1$, and the basins of the primes $2,3,5,7,11$ are finite
   and determined completely, so Guy's lists for $5$ and $7$ are exhaustive;
-  author-recorded by Plasma AI at tier 0, catalog acceptance pending.
+  author-recorded by Plasma AI at tier 0, acceptance here pending.
 authors:
 - Plasma AI
 status: claimed
@@ -18,7 +18,7 @@ links:
   kind: record
   date: 2026-10-19
 created: 2026-10-18T03:08:34Z
-updated: 2026-10-18T03:50:39Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 ***
@@ -70,7 +70,7 @@ result was compared with literature beyond the problem page's search.
 **Standing.** Tier 0: both arguments are author-recorded by Plasma AI,
 without independent review or Lean proof. They are written arguments with
 no retained evidence program; the basin page gives the finite enumeration
-that proves each inverse-totient list complete. Catalog acceptance is
+that proves each inverse-totient list complete. Acceptance here is
 pending.
 
 **Depends on.**

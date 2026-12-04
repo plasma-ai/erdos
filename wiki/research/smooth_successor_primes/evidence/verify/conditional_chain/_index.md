@@ -3,7 +3,7 @@ name: research/smooth_successor_primes/evidence/verify/conditional_chain
 title: Examination of the conditional Problem 824 implication
 desc: "Passing whole-contract grade of the eventual real-scale conditional Problem 824 implication, retaining the unrestricted-dyad refutation and exact P and classical premises."
 created: 2026-10-16T04:10:53Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Examination of the conditional Problem 824 implication
@@ -76,5 +76,6 @@ The original reviewer's bootstrap settings were displayed before their identity 
 
 The grade and its reproduction account maintain links to the already filed canonical subjects and keepers; the interface disposition's intended filing paths are updated to these homes. Its preservation wording reflects the declared metadata maintenance. Page separators and wiki metadata are formatting only. No scope, hypothesis, date, mathematical finding or verdict changed.
 
-In the filed report, the names of the run's operating files are replaced by
-neutral phrases; no statement, scope, date or verdict changes.
+In the filed report, the names of the run's operating files and words of its
+vocabulary are replaced by neutral phrases; no statement, scope, date or verdict
+changes.

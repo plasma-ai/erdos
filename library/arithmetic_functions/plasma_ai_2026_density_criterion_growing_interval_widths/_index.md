@@ -9,7 +9,7 @@ desc: |
   review.
 license: Apache-2.0
 created: 2026-12-02T23:15:00Z
-updated: 2026-12-03T01:42:37Z
+updated: 2026-12-04T02:13:42Z
 ---
 
 # A density criterion for growing interval widths
@@ -103,8 +103,8 @@ the
 [[arithmetic_functions/plasma_ai_2026_density_criterion_growing_interval_widths/slow_growth_and_monotone|slow-growth and monotone results]]
 (`exists_clustering_below`, `monotone_not_clustering`).
 
-The README states what the theorems do not address: the catalog's wording
-without $F(x)\to\infty$, which it calls trivial when read literally with
+The README states what the theorems do not address: the erdosproblems.com
+wording without $F(x)\to\infty$, which it calls trivial when read literally with
 integer starts; widths required to be monotone; and the existence of the
 intervals that Erdős reported for $\tau$ and $\omega$, with which a single
 admissible width with bounded ratios is compatible. The widths it builds for

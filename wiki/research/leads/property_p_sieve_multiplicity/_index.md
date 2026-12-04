@@ -14,7 +14,7 @@ problems: [12]
 research_state: blocked
 review_status: unreviewed
 created: 2026-10-16T13:21:37Z
-updated: 2026-12-03T23:24:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Composite-modulus large sieve for property P
@@ -32,10 +32,13 @@ bounds, with exploratory solver maxima kept at their finite scope.
 
 ***
 
-The remaining question in
+The third question of
 [[problems/integer_sequences/E0012/_index|Problem 12]] asks whether every
 infinite $A\subseteq\mathbb N_{>0}$ with property P has
-$\sum_{a\in A}1/a<\infty$. Here property P means that no $a\in A$ divides
+$\sum_{a\in A}1/a<\infty$;
+[[problems/integer_sequences/E0012/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|an
+accepted claim]] answers it yes, and nothing in this note proves it. Here
+property P means that no $a\in A$ divides
 $b+c$ for distinct $b,c\in A$ both greater than $a$.
 
 This note supplies a precise composite-modulus sieve inequality and tests

@@ -6,7 +6,7 @@ desc: >-
   with an independent exact derivation of its compact table, full evidence
   replay, failure-exit probes, scope qualifications, and dependency findings.
 created: 2026-10-15T00:04:51Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Independent examination of four-choosability through order 26
@@ -74,8 +74,8 @@ and checks in `docs/anatomy.md`; all of `docs/verification.md`,
 `docs/evidence.md`, `docs/math_authoring.md`, `docs/weaving.md`,
 the run's operating instructions, and the run's verification guidance; and
 Reading in the run's research guidance. The supplied root `AGENTS.md`, installed
-operating skills, and relevant configuration and step instructions were also
-used. Their identities were checked against the operating manifest before
+operating skills, and relevant configuration and instructions for the steps were
+also used. Their identities were checked against the operating manifest before
 reading. Infrastructure inspection included the imports in `tools/__init__.py`,
 the core and CLI package initializers, constants and utility initializer, and
 the complete `Checker` and `evidence_parser` in `tools/core/harness.py`.

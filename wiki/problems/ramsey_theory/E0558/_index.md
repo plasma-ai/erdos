@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T01:55:27Z
 ---
 
 # Problem 558
@@ -322,6 +322,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/chung_graham_1975_multicolor_ramsey_numbers_complete_bipartite/theorem_4|chung_graham_1975_multicolor_ramsey_numbers_complete_bipartite / theorem_4]]
 - [[../library/ramsey_theory/erdos_1975_partition_theorems_finite_graphs/_index|erdos_1975_partition_theorems_finite_graphs]]
 - [[../library/ramsey_theory/erdos_1975_partition_theorems_finite_graphs/remark_p525|erdos_1975_partition_theorems_finite_graphs / remark_p525]]
+- [[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/_index|lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs]]
+- [[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs / theorem_1]]
 - [[../library/ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/_index|taranchuk_2024_new_lower_bound_multicolor_ramsey_number]]
 - [[../library/ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/theorem_1_2|taranchuk_2024_new_lower_bound_multicolor_ramsey_number / theorem_1_2]]
 - [[../library/ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/theorem_1_3|taranchuk_2024_new_lower_bound_multicolor_ramsey_number / theorem_1_3]]

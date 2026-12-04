@@ -6,7 +6,7 @@ desc: >-
   independence and replay evidence, with the support and metadata limitations
   preserved and independently checked.
 created: 2026-10-15T00:04:51Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Independent grade of the order-26 four-choosability examination
@@ -116,10 +116,11 @@ subscription table alone proves an entire reading history.
 ## Launched assignment and primary evidence
 
 The original standalone commission agrees with the commission in the retained
-rendered template and charter. Its private subject identity agrees with the
-subject manifest and the preserved extraction. It charges refutation of the
-whole conclusion, including every reduction, consequence, and complete checker
-replay. It does not request agreement or supply a preferred verdict.
+rendered template and operating instructions. Its private subject identity
+agrees with the subject manifest and the preserved extraction. It charges
+refutation of the whole conclusion, including every reduction, consequence, and
+complete checker replay. It does not request agreement or supply a preferred
+verdict.
 
 | Assignment requirement | Assessment |
 | --- | --- |
@@ -161,7 +162,7 @@ attestation; the three governing original contracts were independently matched
 through the specifically admitted historical reads.
 
 Archived native settings before and after startup, and at termination, differ
-only by the permitted project-trust addition. The retained effective node
+only by the permitted project-trust addition. The retained effective run
 settings and empty subscription records support the reported sealed,
 unsynchronized assignment. The recorded pause and resumption are operator
 lifecycle events, not mathematical advice. A resource-accounting warning leaves

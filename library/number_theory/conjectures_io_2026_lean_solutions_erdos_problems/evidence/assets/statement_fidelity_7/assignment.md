@@ -63,16 +63,16 @@ page's title and description as its context.
 
 | Claim | The Lean statement                                                                         | Reading (extraction file) | Context (extraction file) | What the sentence states                                   |
 | ----- | ------------------------------------------------------------------------------------------ | ------------------------- | ------------------------- | ---------------------------------------------------------- |
-| F1    | The type of `arc_counterexample_family`, with the definition `FourCycleFree`, in the held file's lines | `01_e0108_claim.txt`      | `02_e0108_problem.txt`    | A family of graphs, one for every $M$, as the sentence says |
+| F1    | The type of `arc_counterexample_family`, with the definition `FourCycleFree`, in the solution file's lines | `01_e0108_claim.txt`      | `02_e0108_problem.txt`    | A family of graphs, one for every $M$, as the sentence says |
 
 The extraction files are in `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_7/extraction/` of the corpus repository.
 
-**Where the Lean statement is.** The record's file is held by the corpus under
-reserved terms. Section 3.3, item 4, names the eleven lines of it that you may
-read: its one `open` line, its universe line, the comment and the three lines
-of the definition `FourCycleFree`, and the two-line comment and the three
-lines of the theorem's statement. In the corpus's replay the file is compiled
-between the two small files `SolutionHeader.lean.txt` and
+**Where the Lean statement is.** The record's file is under reserved terms, so
+the library does not hold it. Section 3.3, item 4, names the eleven lines of it
+that you may read: its one `open` line, its universe line, the comment and the
+three lines of the definition `FourCycleFree`, and the two-line comment and the
+three lines of the theorem's statement. In the corpus's replay the file is
+compiled between the two small files `SolutionHeader.lean.txt` and
 `SolutionFooter.lean.txt` of the task folder, which you may read; the header
 imports the formal-conjectures file of Problem 108 and opens the namespace
 `Bounty`.
@@ -96,8 +96,8 @@ replay environment with the definition and the theorem as the eleven named lines
 state them; the corpus's kernel replay is the check of that. Second, that the
 kept text's words "which the kernel replayed with it" refer to that replay and
 add nothing to it. Third, a statement of the preparer about the lines of the
-held file that you do not read: the preparer searched the file and found that
-it declares no notation, macro, syntax, instance, attribute or option, that
+solution file that you do not read: the preparer searched the file and found
+that it declares no notation, macro, syntax, instance, attribute or option, that
 its line 13 is its only `open`, that `FourCycleFree` is defined once, at line
 61, outside every section and namespace of the file, and that none of its
 declarations is named `Adj`, `Colorable`, `chromaticNumber` or `Nonempty`.
@@ -117,13 +117,16 @@ resolves it.
 The subject is the text of these two pages of the corpus repository, as they
 stood at its commit of 2026-11-29T06:45:23Z, cut on 2026-11-29 (UTC) to a
 reviewer's subject under `docs/verification.md` "Independence and the
-assignment", item 3, and eleven lines of one held file at the same commit:
+assignment", item 3, and eleven lines of one Conjectures.io solution file:
 
 - `wiki/problems/graph_coloring/E0108/claims/2026_09_15_kohlmeyer_kruer.md`
   (the claim page)
 - `wiki/problems/graph_coloring/E0108/_index.md` (Problem 108)
-- `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`, lines 13, 15, 60 to
-  63 and 1763 to 1767 only
+- the solution file of the Conjectures.io record
+  `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+  <https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
+  which the library does not hold, lines 13, 15, 60 to 63 and 1763 to 1767
+  only
 
 You read the two pages only through the frozen extraction. These files are the
 only pages you read from the corpus about the subject:
@@ -151,7 +154,7 @@ These are the external versions this review relies on. All are public.
   (<https://github.com/leanprover-community/batteries>) at revision
   `f2effa3d803fda822b1f97b806c47cf2adfbcbc2`. The source of Lean's core library
   is at the tag `v4.34.1` of <https://github.com/leanprover/lean4>. The
-  theorem's statement uses notions of Mathlib and of the held file only.
+  theorem's statement uses notions of Mathlib and of the solution file only.
 - **formal-conjectures**, <https://github.com/google-deepmind/formal-conjectures>,
   at commit `7d1a8c9912747679d0093f6d1216420c33ee5ffa`, for the one file that
   the solution header imports, `FormalConjectures/ErdosProblems/108.lean`, and
@@ -175,10 +178,12 @@ Judge the statement as it reads in the corpus's replay environment.
    Fetch a file from
    `https://raw.githubusercontent.com/conjectures-io/conjectures-tasks/<commit>/<path>`.
    Nothing else from that repository.
-4. Eleven lines of the held file
-   `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`, read from the working
-   tree you are given with exactly this command, and no other line of it:
-   `sed -n '13p;15p;60,63p;1763,1767p' <that path>`.
+4. Eleven lines of the solution file of the Conjectures.io record
+   `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+   <https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
+   read from the working tree you are given with exactly this command, and no
+   other line of it: `sed -n '13p;15p;60,63p;1763,1767p' <its path there>`.
+
 5. From formal-conjectures at the commit of section 3.2: the file
    `FormalConjectures/ErdosProblems/108.lean`, the two root files
    `FormalConjecturesForMathlib.lean` and `FormalConjecturesUtil.lean`, and any
@@ -221,7 +226,8 @@ and URLs that the pages carry. Do not follow them.
 - The corpus repository's pull requests, issues and their comments.
 - Anything in the working storage that holds this assignment other than this
   assignment, the three extraction files of section 3.1, the eleven named lines of
-  the held file and the files you write yourself.
+  the solution file and the files you write yourself.
+
 - The record's Lean file, in any copy, beyond the eleven lines that item 4 of
   section 3.3 names. The proof is not under review.
 - The earlier review of this claim page, its report, its grade, its assignment
@@ -594,8 +600,8 @@ formal-conjectures, Mathlib and Batteries are published under the Apache
 License 2.0, and you may quote the declarations and definitions you compare.
 From conjectures-tasks and conjectures-validator quote no more than the one
 line that states a target or a declaration's header line, and say the rest in
-words. The held file is under reserved terms: quote from it no more than the
-theorem's header line, its line 1765, and say the rest, the definition
+words. The solution file is under reserved terms: quote from it no more than
+the theorem's header line, its line 1765, and say the rest, the definition
 included, in words. Cite everything else by repository, commit, path and line.
 
 The record's durable home in the corpus is the card's verification folder,

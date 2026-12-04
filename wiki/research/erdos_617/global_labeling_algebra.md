@@ -3,9 +3,9 @@ name: research/erdos_617/global_labeling_algebra
 desc: Exact labeling and third-moment identities, an obstruction to unconditional splitting, and affine-span facts that do not establish exchange connectivity.
 tags: [graph-theory, proved, unsuccessful-approaches, algebra, topology]
 sources:
-  - erdos_gyarfas_1999_split_balanced_colorings_complete_graphs
+  - library/extremal_graph_theory/erdos_gyarfas_1999_split_balanced_colorings_complete_graphs
 created: 2026-09-22T13:15:22Z
-updated: 2026-09-24T22:12:59Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

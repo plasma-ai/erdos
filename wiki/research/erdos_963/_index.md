@@ -5,7 +5,7 @@ desc: "Finite and restricted dissociation bounds; the general logarithmic bound 
 tags: []
 sources: []
 created: 2026-09-18T20:09:25Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Dissociation dimension bounds
@@ -127,7 +127,8 @@ $\lfloor\log_2 n\rfloor$ target stays open.
 [[research/sharp_dissociated_subset/proof_sketch|bounded-ratio and dyadic argument]]
 gives L213's triple-logarithmic loss, at tier 0, with the exact statement and
 source-free proof there. Its recentered-certificate obstruction L270 does not
-disprove the catalog target. No new Lean or independent warrant is supplied.
+disprove the erdosproblems.com target. No new Lean or independent warrant is
+supplied.
 
 The complementary small-dimension recursion
 in [[research/erdos_963/proof_sketch|this folder's proof sketch]] uses

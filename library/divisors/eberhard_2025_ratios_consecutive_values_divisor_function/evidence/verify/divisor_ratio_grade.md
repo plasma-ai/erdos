@@ -5,7 +5,7 @@ desc: |
   Preserves the distinct grader's independent derivation and every finding,
   with later adjudications distinguished from the original verdict.
 created: 2026-09-10T21:29:05Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -30,7 +30,7 @@ verified MR locator. The [density-commentary correction][correction]
 withdraws the necessity claim and its endorsement, not the unit verdict.
 These decisions are attributed beside the original text. The missing
 canonical object in the grader's isolated snapshot is distinguished from
-the resolvable native baseline, without retaining a private snapshot identity.
+the resolvable native baseline, without retaining a working snapshot identity.
 
 The grade is premise-relative to the quoted sieve statement, not a review of
 the GGPY proof, arXiv variants, community Lean file or extension. It supplies
@@ -88,7 +88,7 @@ isolated snapshot. The full canonical baseline is the repository as it stood
 on 2026-09-10T20:31:59Z; the two reviewed subjects are retained as assets, and
 the two context pages as they stood then are not retained as copies. The
 source-reading record supplies that reconciliation without publishing the
-private snapshot's identity or claiming that this grader resolved the
+working snapshot's identity or claiming that this grader resolved the
 canonical object.
 
 ### Files I read

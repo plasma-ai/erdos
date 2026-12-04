@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T22:33:12Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 114
@@ -128,9 +128,10 @@ accepted on their refereeing
 the third pending as an arXiv preprint
 ([[problems/polynomials/E0114/claims/2025_12_13_tao|Tao 2025]]); because the
 erdosproblems.com label was an open one, its remarks are commentary and not
-acceptance. The general upper bounds $f(n)\le 2\pi n$ [Da07] and
-$f(n)\le 2n+O(n^{7/8})$ [FrNa09] precede Tao's result. Among the external
-claims listed here, degrees from $3$ up to Tao's bound lack accepted
+acceptance. Write $f(n)$ for the maximal length of the curve over monic
+polynomials of degree $n$, as erdosproblems.com does. The general upper bounds
+$f(n)\le 2\pi n$ [Da07] and $f(n)\le 2n+O(n^{7/8})$ [FrNa09] precede Tao's
+result. Among the external claims listed here, degrees from $3$ up to Tao's bound lack accepted
 coverage; the separate project cubic result is described below. Two pending
 external claims treat degree 3, Dahlke's
 manuscript ([[problems/polynomials/E0114/claims/2026_05_20_dahlke|Dahlke 2026]])

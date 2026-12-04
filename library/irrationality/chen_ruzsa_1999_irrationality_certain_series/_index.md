@@ -6,7 +6,7 @@ desc: |
   its full text and exact theorem have not been checked here.
 license: reserved
 created: 2026-09-23T00:00:00Z
-updated: 2026-10-08T01:50:18Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # Chen and Ruzsa (1999): Certain irrational series
@@ -22,7 +22,12 @@ The article is cited on [[../wiki/problems/irrationality/E0259/_index|Problem 25
 full text has not been obtained or read here, so no specific theorem or proof
 from it is attributed to that problem.
 
-Source: <https://doi.org/10.1023/A:1004742930674>.
+Source: <https://doi.org/10.1023/A:1004742930674>. The Crossref record for the
+DOI (read 2026-12-04) names only Springer Nature's text-and-data-mining terms
+(https://www.springernature.com/gp/researchers/text-and-data-mining) and no
+Creative Commons license, and the publisher's page was not read; every other
+right reserved. No file of this source is held: no license on record permits
+its redistribution, and the card cites the edition it names above.
 
 **Bears on.** [[../wiki/problems/irrationality/E0259/_index|#259]]
 

@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-04T23:11:19Z
-updated: 2026-11-26T22:04:14Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Two tagged parabolas form a maximal Sidon set in F_q^3 x Z_3
@@ -56,7 +56,9 @@ $2q=(2/3^{1/3})\,|G|^{1/3}\approx1.387\,|G|^{1/3}$ elements, within a
 factor $(4/3)^{1/3}\approx1.10$ of this bound; the sets of L208 are within
 a factor $2^{2/3}\approx1.59$ of it. The construction is explicit and uses
 no probability. It has no bearing on Problem 156 itself, which asks for
-maximal Sidon sets in integer intervals and remains open.
+maximal Sidon sets in integer intervals:
+[[problems/additive_bases/E0156/claims/2026_11_03_howe_huffman_kohlmeyer_kruer|an
+accepted claim]] solves that problem, and this result does not.
 
 **Relation to L208.** The two results are siblings, and neither implies
 the other. L208 works in $\mathbb F_q^3$ for every odd prime power $q$;

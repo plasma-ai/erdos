@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T10:59:56Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 535
@@ -61,9 +61,9 @@ are recorded as claimed: this corpus opened those developments at their final
 statements and has not built or reviewed them.
 
 The erdosproblems.com page for the problem showed no status label on
-2026-12-03: the site no longer shows statuses, as the Erdős Problem a Day page
-for the problem says, and the page's problem box, which carried the label OPEN
-in this corpus's copy of 2026-09-04, now carries none. The page was last
+2026-12-03: erdosproblems.com no longer shows statuses, as the Erdős Problem a
+Day page for the problem says, and the page's problem box, which carried the
+label OPEN in this corpus's copy of 2026-09-04, now carries none. The page was last
 edited on 29 April 2026 and showed nine comments and no proof claim. The
 community database at teorth/erdosproblems, read on 2026-12-03 at its commit of
 2026-12-01, records the problem as open, with a last update of 2025-08-31.
@@ -211,7 +211,8 @@ sunflower bounds now available, inserted into that argument. The proof-claim tab
 is empty. The refereed bounds the commentary credits have their own claim pages,
 [[problems/integer_sequences/E0535/claims/1964_03_20_erdos|Erdős (1964)]] and
 [[problems/integer_sequences/E0535/claims/1970_11_01_abbott_hanson|Abbott and Hanson (1970)]].
-Both are partial, so the standing is open.
+Both are partial. The standing derives from Plasma AI's full claim of 1
+December 2026, accepted on its Lean formalization (below).
 
 **The 1962 and 1964 origins.** Problem 14 of [Er62]
 ([[../library/integer_sequences/erdos_1962_szamelmeleti_megjegyzesek_iv/problem_14|result page]],
@@ -423,9 +424,10 @@ readable copy of Bull. London Math. Soc. 2 (1970), 324--326. (2) The key
 [AbHa67] is dangling on erdosproblems.com; the identification above is a guess.
 (3) The $N^{o(1)}$ upper bound is erdosproblems.com's derivation and the note's
 calculation; no refereed account of the modern bound was found in the search of
-2026-09-18, and the corpus has not redone the arithmetic. (4) Proof coverage is
-at statement level: the 1964 theorem is compiled with a proof pointer, the
-sunflower theorem as a statement; nothing is independently reviewed. (5) The
+2026-09-18, and the corpus has not redone the arithmetic. (4) Proof coverage of
+the library result pages is at statement level: the 1964 theorem is compiled
+with a proof pointer, the sunflower theorem of [ALWZ20] as a statement; neither
+page is independently reviewed. (5) The
 passages of [Er73] (Section 4) and [Er69] (display (11)) are quoted above with
 their locators; the [Er69] card and the [Er73] card carry their rows for this
 problem. (6) The proofs of Plasma AI's Lean development were not read line by

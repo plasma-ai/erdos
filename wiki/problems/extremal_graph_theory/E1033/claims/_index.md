@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 1033, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-11-29T00:48:56Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/extremal_graph_theory/E1033/claims
@@ -22,6 +22,6 @@ fails, and it is unreviewed.
 
 [[problems/extremal_graph_theory/E1033/claims/2026_08_07_realbelgian|2026_08_07_realbelgian]]: The account RealBelgian reports a flag-algebra lower bound of about 1.4525 for the asymptotic triangle degree-sum constant; the computation is unverified here.
 
-[[problems/extremal_graph_theory/E1033/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: A rational certificate, deterministic residue graphs and all-order padding give h(n) below 183n/125 for every n at least ten trillion; catalog acceptance remains pending.
+[[problems/extremal_graph_theory/E1033/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: A rational certificate, deterministic residue graphs and all-order padding give h(n) below 183n/125 for every n at least ten trillion; acceptance here is pending.
 
 ***

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-18T02:15:08Z
-updated: 2026-10-19T06:23:35Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # set_theory/plasma_ai_2026_bipartizing_finite_subgraphs_uncountably_chromatic_graphs/evidence
@@ -30,3 +30,6 @@ statement-fidelity audit of its challenge statements is filed under
 [util/replay.sh](util/replay.sh) rebuilds it at its pinned toolchain under
 [util/build.sb](util/build.sb), checks it with Comparator and replays its three
 theorems in the kernel; the receipt of the run is under `verify/`.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

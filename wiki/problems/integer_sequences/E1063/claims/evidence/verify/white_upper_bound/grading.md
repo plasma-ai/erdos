@@ -6,7 +6,7 @@ desc: |
   upper bound for Problem 1063, accepting the commissioned quantitative
   bound and two consequences under their explicit classical interfaces.
 created: 2026-10-15T11:43:59Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Grade of the White exact-one-failure review
@@ -104,9 +104,9 @@ probe contains the repository instructions and a content-free request to
 reply “ok,” with no tool call or mathematical input. The actual review
 begins with the native operating instructions and commissioned assignment.
 Its subsequent user messages are the next two prescribed steps; their
-commission text agrees exactly with the launched charter. No additional
-mathematical steering or inherited author conversation appears in those
-records.
+commission text agrees exactly with the launched operating instructions. No
+additional mathematical steering or inherited author conversation appears in
+those records.
 
 All recorded tool calls were examined. The primary returns, not only the
 reviewer's assertion, establish reception of the complete mathematical
@@ -122,7 +122,7 @@ claims sections of `docs/anatomy.md`; all of `docs/verification.md`,
 `docs/evidence.md`, `docs/approach_vetting.md`, `docs/math_authoring.md`,
 and `docs/weaving.md`; the run's operating instructions and
 the run's verification guidance; Reading in
-the run's research guidance; the reviewer's own charter, steps,
+the run's research guidance; the reviewer's own commission, steps,
 configuration, template, applicable operating skills, and newly written
 continuation. Other manifest-listed operating files were read as bytes for
 identity checking. Full verification-rule returns agree with the retained

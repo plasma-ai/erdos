@@ -103,10 +103,10 @@ with blind, sealed, local, no-sync settings and no descendants. The actual
 native record contains ordinary operating instructions and the three
 commissioned step prompts, with no author's construction context, prior
 review, or suggested favorable outcome. The step commissions match the
-configured charter after path rendering. The separate readiness check had
-only a content-free request and response. No additional substantive incoming
-message appears in the supplied native record. The model disclosure agrees
-with the accepted settings and actual execution records.
+configured operating instructions after path rendering. The separate readiness
+check had only a content-free request and response. No additional substantive
+incoming message appears in the supplied native record. The model disclosure
+agrees with the accepted settings and actual execution records.
 
 **Actual exposure and permitted actions: PASS.** All recorded read/action
 calls were inspected as data. Mathematical reads are confined to the original

@@ -7,7 +7,7 @@ desc: |
   of the repaired transfer with its grade; every review is conditional on the
   stated external interfaces.
 created: 2026-09-16T20:10:00Z
-updated: 2026-10-07T12:10:39Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 # Verification of the Saff--Sheil-Small chain
@@ -117,3 +117,7 @@ the repaired section survives focused blind review, conditional on Theorem 1 as
 the card states it, with no tier asserted. The transfer section's current text
 is therefore the reviewed text. No formal, acceptance or Kristiansen-route
 credit follows.
+
+In the filed grade of the third-round blind review, words of the run's
+vocabulary are replaced by neutral ones; no statement, scope, date or verdict
+changes.

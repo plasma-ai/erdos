@@ -10,7 +10,7 @@ desc: |
   lead is reviewed once the corrections land, research state ready; no tier is
   assigned.
 created: 2026-10-02T17:38:03Z
-updated: 2026-10-02T17:38:03Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 ***
@@ -129,7 +129,7 @@ A report passes when its subject block resolves (date, paths and the
 extraction's relation to them), it states independence facts and exposures,
 restates the route with its quantifiers, gives a verdict on every mathematical
 statement of the extraction with the verdict words in full, carries the history
-sentence, and names no person, seat, session or harness. **The report passes**,
+sentence, and names no person, agent, session or harness. **The report passes**,
 with the gaps noted here closed by the grader.
 
 - Independence: stated by role and model, with the charge, the allowed and
@@ -149,7 +149,7 @@ with the gaps noted here closed by the grader.
   statement unresolved are written in full at every occurrence.
 - History sentence: present, in the Subject paragraph of "Subject and
   independence".
-- Names: none of a person, seat, session or harness; the model is named as
+- Names: none of a person, agent, session or harness; the model is named as
   the existing records name it.
 - The checklist gives a verdict on all ten items; the three weakest steps
   are re-derived rather than paraphrased; the strongest attack is real

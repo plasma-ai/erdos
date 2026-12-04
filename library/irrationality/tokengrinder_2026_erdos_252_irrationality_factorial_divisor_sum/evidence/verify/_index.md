@@ -7,7 +7,7 @@ desc: |
   outputs and the exposure facts; the first two grades are void for
   independence and the third-round pair is in force as acceptance.
 created: 2026-09-17T08:06:32Z
-updated: 2026-10-18T10:19:57Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 # Verification records for the Problem 252 Lean development
@@ -197,7 +197,9 @@ third-round grade is the graded fresh-context review in force.
 The records were edited in place at filing as `docs/verification.md`
 allows (paths of retained files in place of working paths; the archive hash
 and the paths in place of per-file hash tables). Subject revision, paths,
-scope, dates and verdicts are unchanged.
+scope, dates and verdicts are unchanged. In the fresh fidelity review and the
+fresh grade, words of the run's vocabulary are replaced by neutral ones; no
+statement, scope, date or verdict changes.
 
 ## Scope of the verdict
 

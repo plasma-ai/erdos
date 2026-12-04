@@ -3,10 +3,10 @@ name: research/erdos_617/three_row_structure
 desc: Cap-only independence-three span for r at least six; near-Mantel and row-column arguments give three-clique equality for r at least twelve.
 tags: [graph-theory, proved, stability]
 sources:
-  - kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite
-  - sneiderman_2026_nine_color_case_balanced_coloring
+  - library/extremal_graph_theory/kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite
+  - library/extremal_graph_theory/sneiderman_2026_nine_color_case_balanced_coloring
 created: 2026-09-21T23:52:12Z
-updated: 2026-10-13T05:28:09Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

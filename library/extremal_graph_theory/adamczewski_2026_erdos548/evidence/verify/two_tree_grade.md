@@ -5,7 +5,7 @@ desc: |
   Preserves the distinct grade, independent rederivations, withdrawn link
   finding, exact documentary corrections and bounded acceptance conditions.
 created: 2026-09-10T18:36:35Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -444,8 +444,8 @@ private contextual material" appears in existing corpus review records
 (`library/ramsey_theory/openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/evidence/verify/upper_bound_route_grade.md:32`,
 `library/discrepancy/kesten_1966_bounded_remainder/evidence/verify/anchored_necessity_source_reading.md:112`
 and `:289`). It names no repository, no path and no private location.
-`historical input manifest:85` and `:110` record the private repository path
-`private repository locator`; the proposed wording does not reproduce it, and
+`historical input manifest:85` and `:110` record the working repository path
+`working repository locator`; the proposed wording does not reproduce it, and
 neither does the subject as it stands.
 
 *Truthfulness.* "Two plain-text captures of that thread page" matches the
@@ -586,7 +586,7 @@ PDF, Lean and the network. This matches the isolation contract.
 **Exposure disclosure: candid and specific.** §11 discloses that
 `historical input manifest` interleaves locators with the author's own
 assessment strings, quotes two examples with line numbers, states that the
-private repository path at lines 85 and 110 and the prior triage directory at
+working repository path at lines 85 and 110 and the prior triage directory at
 line 237 were seen but not opened, and judges the exposure immaterial while
 leaving the judgment to the grader. That is the correct handling under
 `docs/verification.md:74–77`, which requires immediate disclosure rather than

@@ -9,7 +9,7 @@ desc: |
   independent acceptance and a repaired assignment with a fresh reviewer is
   needed.
 created: 2026-09-18T08:16:31Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 ***
@@ -207,7 +207,7 @@ limits bullet that currently says the exposures await the grader's ruling:
 > `fidelity_grade_fresh.md`.
 
 The reviewer's independence facts are otherwise sound: no authorship, no
-collaboration, no self-grading, the model disclosed, no person, seat, session
+collaboration, no self-grading, the model disclosed, no person, agent, session
 or harness named.
 
 ## Load-bearing steps rederived by the grader

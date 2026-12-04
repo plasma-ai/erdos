@@ -63,7 +63,7 @@ the run's operating instructions, and the run's verification guidance in full;
 `docs/anatomy.md` at Claims, Evidence, Tiers and Erdos-specific Project
 claims; and only Reading in the run's research guidance.
 `docs/evidence.md`, `docs/math_authoring.md` and `docs/weaving.md` were
-also read in full. The permitted generated charter, three core steps,
+also read in full. The permitted generated commission, three core steps,
 effective settings, command help and runtime/continuation skill documents
 were read; the four supplied scripts were inspected without execution.
 The template's source and pin fields were inspected. The live agent

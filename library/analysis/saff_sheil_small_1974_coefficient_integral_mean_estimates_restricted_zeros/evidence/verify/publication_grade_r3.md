@@ -8,7 +8,7 @@ desc: |
   load-bearing steps rederived, and a scope observation that the excluded Root
   convention paragraph of Problem 225 already carries n at least 1.
 created: 2026-09-18T09:10:26Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 ***
@@ -315,7 +315,7 @@ record's locators check.
   whether a re-freeze needs another review is for the session under
   `docs/verification.md`'s criterion, since every step for $n\ge1$ has now
   been rederived twice.
-- This grade records no tier itself and names no people, seats, sessions or
+- This grade records no tier itself and names no people, agents, sessions or
   harnesses; roles and models only.
 
 ## Limits of this grade

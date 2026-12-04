@@ -6,7 +6,7 @@ desc: |
   construction, its exact chromatic number and vertex count, and its negative
   answer to the first question under both supplied formulations.
 created: 2026-10-14T18:47:32Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 ***
@@ -85,7 +85,7 @@ including Claim scrutiny); `docs/verification.md` in full;
 the run's operating instructions and the run's verification guidance in full;
 the run's research guidance, Reading only; and `docs/math_authoring.md` and
 `docs/weaving.md` in full. Root `AGENTS.md` was supplied as operating
-instructions. The rendered assignment and steps, effective node settings, and
+instructions. The rendered assignment and steps, effective run settings, and
 installed operating instructions for resources, isolation, and continuation
 were also read within their authorized scope. Their identities were checked
 before use. Links and examples in that guidance were not followed to other

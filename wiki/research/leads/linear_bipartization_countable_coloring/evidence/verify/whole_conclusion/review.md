@@ -3,7 +3,7 @@ name: research/leads/linear_bipartization_countable_coloring/evidence/verify/who
 title: Whole-conclusion examination of linear bipartization
 desc: Independent whole-conclusion examination of arbitrary-cardinality countable coloring from linear bipartization and its full E111 implication.
 created: 2026-10-17T09:54:30Z
-updated: 2026-10-17T09:54:30Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Whole-conclusion examination of linear bipartization
@@ -72,7 +72,7 @@ leg or numerical pass claim.
 Operating reading comprised the root repository instructions and README;
 the relevant Claims, Evidence, Tiers, Naming, and Project claims sections
 of `docs/anatomy.md`; `docs/verification.md` in full; the supplied isolated
-review and extraction guidance; the reviewer's own charter, steps,
+review and extraction guidance; the reviewer's own commission, steps,
 configuration and operating skills; the private-delivery and finish guidance; and
 the relevant source-scope and formatting guidance in `docs/evidence.md`,
 `docs/math_authoring.md`, and `docs/weaving.md`. Their links did not enlarge the mathematical read set.

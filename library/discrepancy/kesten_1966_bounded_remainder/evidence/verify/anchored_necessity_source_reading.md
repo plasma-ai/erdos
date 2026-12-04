@@ -4,7 +4,7 @@ desc: |
   Exact historical subjects, separate reading scopes, documentary corrections and
   anchored-only standing.
 created: 2026-09-10T07:54:21Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -64,7 +64,7 @@ and
 retain their full substantive mathematics and findings, with the explicitly
 mapped documentary corrections below. They are edited renditions, not
 byte-identical transcripts or fresh assessments of their own later text.
-Unverified process intervals and private locators are not part of the
+Unverified process intervals and working locators are not part of the
 native warrant.
 
 ## Roles, permitted material and exposure

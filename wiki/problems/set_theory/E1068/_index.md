@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T05:11:12Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 1068
@@ -62,7 +62,12 @@ https://www.erdosproblems.com/1068.
   conference "Paul Erdős and his mathematics", Budapest, July 1999 (1999).
 
 **Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1068.lean).
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/7d1a8c9912747679d0093f6d1216420c33ee5ffa/FormalConjectures/ErdosProblems/1068.lean),
+at the formal-conjectures commit of 2026-09-01, from which Conjectures.io builds
+the commit its task pins. The accepted Lean proof proves the negation of that
+statement with its answer marker read as true;
+[[problems/set_theory/E1068/claims/2026_11_15_howe_huffman_kohlmeyer_kruer|its claim page]]
+records its formal target and this corpus's rebuild and replay of the proof.
 
 ## Current assessment
 

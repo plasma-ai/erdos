@@ -1,10 +1,10 @@
 ---
 name: problems/primes/E0462/claims
-desc: Claims about the weighted sum of least prime factors in short intervals.
+desc: The 1 claim page of Problem 462, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-11-20T17:54:23Z
-updated: 2026-11-29T04:08:45Z
+updated: 2026-12-04T01:39:15Z
 ---
 
 # problems/primes/E0462/claims

@@ -10,7 +10,7 @@ status: solved
 claim: proved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T05:11:12Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 156
@@ -71,7 +71,9 @@ The [[research/small_maximal_sidon_attack/_index|finite-group constructions
 and integer-transfer analysis]] give cubic-root-size maximal strong Sidon
 sets in specified finite groups and author-recorded obstructions to certain
 integer lifts. Carry-compatible completion in intervals remains missing;
-these tier-0 results do not settle the stated integer problem.
+these tier-0 results do not settle the stated integer problem, which the
+accepted claim of Howe, Huffman, Kohlmeyer and Kruer settles by another
+construction.
 
 <!-- BEGIN problem library links -->
 

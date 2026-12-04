@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T07:19:49Z
-updated: 2026-10-03T01:54:44Z
+updated: 2026-12-04T01:47:33Z
 ---
 
 # Review records of the Problem 939 reconstruction
@@ -104,3 +104,8 @@ quintic lead as they stood on 2026-09-28T13:50:48Z, one per
 section, are graded in
 [[research/erdos_939/evidence/verify/connections_grade|the connections grade]],
 which accepts sixteen corrections and assigns no tier.
+
+The claims L18 and L19 are not held: the names that the grade,
+the connections grade, the Problem 940 connections review and the Theorem 1
+review give them, with their cards, ledger rows and proof pages, are history
+and do not resolve.

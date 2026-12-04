@@ -26,7 +26,6 @@ sys.path.insert(0, str(_SCRIPT.parent))
 from lean_comment_only import (  # noqa: E402
     change_verdict,
     code_lines,
-    comment_only,
     strip_lean_comments,
 )
 
@@ -143,7 +142,7 @@ def test_comment_only_edits_pass_and_code_edits_fail(
     before: str, after: str, verdict: bool
 ) -> None:
     """Only comment edits leave the indentation and tokens of every line unchanged."""
-    assert comment_only(before, after) is verdict
+    assert (change_verdict(before, after) is None) is verdict
 
 
 @pytest.mark.parametrize(
@@ -185,13 +184,11 @@ def test_unhandled_constructs_count_as_code_changed(
     """A construct the stripper does not follow is named, and the file counts as code changed."""
     if construct is None:
         assert change_verdict(text, text) is None
-        assert comment_only(text, text) is True
     else:
         assert (
             change_verdict(text, text)
             == f'code changed (unhandled construct: {construct})'
         )
-        assert comment_only(text, text) is False
 
 
 def _run(repo: pathlib.Path, *args: str) -> subprocess.CompletedProcess[str]:

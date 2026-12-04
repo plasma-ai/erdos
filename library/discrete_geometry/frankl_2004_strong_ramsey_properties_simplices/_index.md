@@ -6,7 +6,7 @@ desc: >
   spheres arbitrarily close to their intrinsic circumspheres.
 license: reserved
 created: 2026-09-05T13:27:56Z
-updated: 2026-10-08T14:53:16Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # Strong Ramsey properties of simplices
@@ -63,10 +63,11 @@ printed first page identify volume 139 (2004). The publisher records December
 January 2003. Physical PDF pages 1–22 are printed pages 215–236, without a
 cover. The PDF's 2007 scan-generation metadata is not a later mathematical
 version or publication date. Primary records were checked on 5 September 2026.
-No equivalence to a separate technical-report version is asserted. No notice is
-printed; the publisher's article page shows only the site-level notice "© 2026
-Springer Nature", marks the article as a preview of subscription content and
-names no Creative Commons or open-access license
+No equivalence to a separate technical-report version is asserted. The
+[source record](source_snapshot.json) identifies the version and scope. No
+notice is printed; the publisher's article page shows only the site-level
+notice "© 2026 Springer Nature", marks the article as a preview of subscription
+content and names no Creative Commons or open-access license
 (https://link.springer.com/article/10.1007/BF02787550, read 2026-10-02), every
 other right reserved.
 

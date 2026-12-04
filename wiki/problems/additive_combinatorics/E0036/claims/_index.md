@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 36, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-15T22:28:41Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/additive_combinatorics/E0036/claims
@@ -40,7 +40,7 @@ it is claimed.
 
 [[problems/additive_combinatorics/E0036/claims/2026_10_09_wetch|2026_10_09_wetch]]: Justin Wetch submitted to erdosproblems.ai on 2026-10-09 a partial proof claim
 of computer-assisted bounds $0.380627425<c<0.38085858$ for the minimum overlap
-constant. The site has not reviewed it and no outside review is known, so it
-is claimed.
+constant. erdosproblems.ai has not reviewed it and no outside review is
+known, so it is claimed.
 
 ***

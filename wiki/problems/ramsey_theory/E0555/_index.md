@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T01:55:27Z
 ---
 
 # Problem 555
@@ -317,6 +317,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/erdos_1975_partition_theorems_finite_graphs/theorem_5|erdos_1975_partition_theorems_finite_graphs / theorem_5]]
 - [[../library/ramsey_theory/erdos_1975_partition_theorems_finite_graphs/theorem_6|erdos_1975_partition_theorems_finite_graphs / theorem_6]]
 - [[../library/ramsey_theory/erdos_1981_new_problems_results_graph_theory_other/_index|erdos_1981_new_problems_results_graph_theory_other]]
+- [[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/_index|lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs]]
+- [[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs / theorem_1]]
 - [[../library/ramsey_theory/li_lih_2009_multi_color_ramsey_numbers_even_cycles/_index|li_lih_2009_multi_color_ramsey_numbers_even_cycles]]
 - [[../library/ramsey_theory/li_lih_2009_multi_color_ramsey_numbers_even_cycles/lemma_1|li_lih_2009_multi_color_ramsey_numbers_even_cycles / lemma_1]]
 - [[../library/ramsey_theory/li_lih_2009_multi_color_ramsey_numbers_even_cycles/lemma_4|li_lih_2009_multi_color_ramsey_numbers_even_cycles / lemma_4]]

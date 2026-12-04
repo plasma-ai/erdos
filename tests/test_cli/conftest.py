@@ -14,17 +14,15 @@ import pytest
 
 @functools.cache
 def erdos_binary() -> str:
-    """Resolve the installed ``erdos`` console script, venv-first.
+    """Resolve the installed ``erdos`` console script beside the interpreter.
 
-    Prefers the script beside ``sys.executable`` so the subprocess
+    Takes only the script beside ``sys.executable`` so the subprocess
     runs the same install the suite imports; skips (never fails) when
-    no script is installed.
+    no script is installed there.
     """
-    # resolve beside the running interpreter first
+    # resolve beside the running interpreter
     executable = pathlib.Path(sys.executable)
     result = shutil.which('erdos', path=f'{executable.parent}')
-    if result is None:
-        result = shutil.which('erdos')
     if result is None:
         pytest.skip('erdos console script is not installed')
     return result

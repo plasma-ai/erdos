@@ -5,7 +5,7 @@ desc: |
   Non-blind source reading and independent reconstruction review, grade and
   source provenance, with no accepted whole-proof credit.
 created: 2026-09-10T06:14:59Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:57:07Z
 ---
 
 # Conditional-argument reading and reconstruction reviews
@@ -58,3 +58,7 @@ existing record is not a new review cycle.
 
 In the filed mathematical reading and source-reading record, the run's name is
 replaced by a neutral phrase; no statement, scope, date or verdict changes.
+
+In the filed distinct grade of the reading and the reconstruction's
+source-reading record, the word for the working checkout and worktree is
+neutral; no statement, scope, date or verdict changes.

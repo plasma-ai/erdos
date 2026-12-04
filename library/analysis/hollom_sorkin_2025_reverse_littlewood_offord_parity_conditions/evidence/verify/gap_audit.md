@@ -7,7 +7,7 @@ desc: |
   sound at the stated constant; a reviewer's record without a grader's
   acceptance.
 created: 2026-09-21T06:17:37Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 ***
@@ -159,5 +159,5 @@ byte hashes of the reviewer's working artifacts (visual ledger,
 navigation span map, issue ledger, evidence manifest, correction record)
 and of the reconstruction were removed, since the record identifies its
 subject by path in this folder and the PDF's provenance line stays on the
-source card; the names of seats and sessions were removed; the verdict,
+source card; the names of agents and sessions were removed; the verdict,
 scope, table and mathematical content are as reviewed.

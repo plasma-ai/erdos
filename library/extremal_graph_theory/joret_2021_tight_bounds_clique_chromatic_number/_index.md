@@ -1,13 +1,14 @@
 ---
 name: extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number
 desc: |
-  Proves that every graph of maximum degree Δ has clique chromatic number at
+  States that every graph of maximum degree Δ has clique chromatic number at
   most (1 + ε)Δ/log Δ once Δ is large and, as a corollary, that every graph
-  on n vertices has clique chromatic number O(√(n/log n)); the corollary is
-  the theorem behind erdosproblems.com's resolution of Problem 610.
+  on n vertices has clique chromatic number O(√(n/log n)); the published
+  proof of the theorem has a gap recorded here. The corollary is the theorem
+  behind erdosproblems.com's resolution of Problem 610.
 license: CC-BY-ND-4.0
 created: 2026-09-19T07:35:00Z
-updated: 2026-11-29T22:39:57Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number
@@ -36,8 +37,11 @@ gives the publication date 10 September 2021 and lists no correction or update).
 The first page reads "Submitted: Jun 19, 2020; Accepted: Jul 21, 2021;
 Published: Sep 10, 2021" and "Released under the CC BY-ND license (International
 4.0)". The arXiv version is 2006.11353 (v1 19 June 2020, v2 25 August 2021; the
-arXiv record read 2026-09-19 carries the journal reference); it is not held and
-was not compared with the journal text.
+arXiv record read 2026-09-19 carries the journal reference); it is not held, and
+both its versions were compared with the journal text only at the
+reconstruction step of the proof of Theorem 1 (Lemma 7, p. 6), for Problem
+610's page and in the review filed under
+[evidence/verify/proof_gap/](evidence/verify/proof_gap/_index.md).
 
 The copy read for this card is the journal's PDF, eight A4 pages with a
 complete text layer, 292,961 bytes, read on the rendered page images of pp.

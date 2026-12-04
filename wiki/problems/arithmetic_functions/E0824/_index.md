@@ -13,7 +13,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T22:33:12Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 824
@@ -30,12 +30,11 @@ function.
 
 Is it true that $h(x)>x^{2-o(1)}$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 28
-September 2025). Yao Xu's pending Lean proof claims the answer yes
-([[problems/arithmetic_functions/E0824/claims/2026_10_14_xu|Yao Xu 2026]]), so
-the standing derived from the claim pages is claimed. Pollack and Pomerance
-[PoPo16] proved $h(x)>x^{1.4}$ for all large $x$, which gives
-$h(x)/x\to\infty$. Erdős [Er74b, p. 202] had sketched only
+**Status.** Claimed: Yao Xu's pending Lean proof claims the answer yes
+([[problems/arithmetic_functions/E0824/claims/2026_10_14_xu|Yao Xu 2026]]).
+Bloom's catalog labeled the problem OPEN (page last edited 28 September 2025).
+Pollack and Pomerance [PoPo16] proved $h(x)>x^{1.4}$ for all large $x$, which
+gives $h(x)/x\to\infty$. Erdős [Er74b, p. 202] had sketched only
 $\limsup h(x)/x=\infty$. He wrote that the proof of $h(x)/x\to\infty$ "can be
 produced with a little more trouble".
 

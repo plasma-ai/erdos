@@ -2,9 +2,9 @@
 name: research/erdos_644/certificates_and_obstructions
 desc: Proved conditional upper bounds, including rank-aware adaptive triple certificates and a minimum-edge-size restriction, and limitations of natural lower-bound mechanisms.
 tags: [proved, conditional, methods]
-sources: [fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2]
+sources: [library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2]
 created: 2026-09-22T20:23:03Z
-updated: 2026-10-14T00:26:52Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

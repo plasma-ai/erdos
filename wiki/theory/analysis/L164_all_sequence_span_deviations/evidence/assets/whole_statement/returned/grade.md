@@ -110,7 +110,7 @@ The startup records support a fresh review context rather than a
 continuation of author work. The probe receives only a content-free request
 to reply “ok.” The main examination receives generic operating instructions,
 the supplied AGENTS instructions, and the frozen commission with its three
-core steps. The step prompts match the original charter and steps apart
+core steps. The step prompts match the original commission and steps apart
 from runtime substitutions. The visible native compaction context repeats
 already received material and the reviewer's own continuation. No added
 mathematical encouragement, sibling verdict, author plan or substantive

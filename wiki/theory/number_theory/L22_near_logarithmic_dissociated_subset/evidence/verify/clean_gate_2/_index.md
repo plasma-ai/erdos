@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-13T20:10:07Z
-updated: 2026-10-13T20:10:07Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # The 2026-10-13 non-author clean gate of L22 on Lean v4.34.1
@@ -105,8 +105,10 @@ verbatim. The wrapper `run_clean_gate.sh` is filed under the name
 `run_clean_gate.sh` in the receipt resolves to that file; three of its values
 (the revision, the worktree and the lock's directory) are replaced by
 bracketed descriptions, its source label as in the log, and its opening
-comment, which named the runner's seat and the abbreviated revision of the
+comment, which named the runner and the abbreviated revision of the
 earlier change that moved the project to Lean v4.34.1, reworded to name no
-person, seat, branch or revision. The record names no commit, tree or blob id
+person, agent, branch or revision. The record names no commit, tree or blob id
 and no per-file hash; the receipt quotes the Mathlib and dependency revisions
-as the gate printed them, under the external-version case.
+as the gate printed them, under the external-version case. In the filed
+receipt and wrapper, words of the run's vocabulary are replaced by neutral
+ones; no statement, scope, date or verdict changes.

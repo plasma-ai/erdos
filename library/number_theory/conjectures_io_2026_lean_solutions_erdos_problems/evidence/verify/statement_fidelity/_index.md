@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T05:11:33Z
-updated: 2026-11-29T05:11:33Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 # Statement-fidelity review and grade of three Conjectures.io targets
@@ -224,5 +224,8 @@ formal-conjectures, conjectures-tasks, conjectures-validator, Mathlib and
 Batteries are the external versions the review and the grade rely on.
 
 This is the first statement-fidelity record for the card. It covers the three
-records named above. The card's other fifteen claim pages rest on their own
-check of the target, and no review of theirs is filed here.
+records named above. The card's other fifteen claim pages rest their acceptance
+on its later records: the pages on Problems 14 and 10 on the second, the page
+on Problem 354 on the sixth, the pages on Problems 196, 272, 18 and 859 on the
+third, those on Problems 96, 653, 416 and 1062 on the fourth, and those on
+Problems 579, 108, 944 and 1057 on the fifth.

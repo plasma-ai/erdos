@@ -5,7 +5,7 @@ desc: Improved recursive universal bound from affine extraction and congruence e
 tags: []
 sources: []
 created: 2026-09-18T20:28:04Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 
@@ -31,7 +31,8 @@ contains the author-recorded L212 and L213 proofs, including the universal
 bound $d(A)>\log_2 n-\log_2\log_2\log_2 n-4$ for $n=|A|\ge2^{16}$.
 Those results have tier 0; the separate L22 Lean warrant applies only to its
 own statement. The same sketch records L270's obstruction to a stronger
-recentered odd-set certificate condition, without resolving the catalog target.
+recentered odd-set certificate condition, without resolving the
+erdosproblems.com target.
 
 ## Proved baseline
 

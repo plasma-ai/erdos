@@ -5,7 +5,7 @@ desc: |
   Preserves the thirty findings, two PASS judgments and documentary
   corrections from the distinct grader of the conditional amplifier review.
 created: 2026-09-10T10:45:33Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -461,7 +461,7 @@ These are the historical grader's twelve required corrections.
 12. Trim section 13's operational transcript to the durable facts:
     permitted versus actually read material, the nine PDF pages, and the
     statement that no computation entered the evidence chain. Keep
-    tool-by-tool activity in private working storage, as the verification
+    tool-by-tool activity in working storage, as the verification
     rules direct.
 
 ## Corrections to the candidate pages

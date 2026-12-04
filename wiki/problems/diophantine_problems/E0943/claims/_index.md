@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 943, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-17T23:39:47Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/diophantine_problems/E0943/claims
@@ -18,6 +18,6 @@ $n^{2/5+\varepsilon}$. The claim is unreviewed.
 
 [[problems/diophantine_problems/E0943/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: An author-recorded quadratic-norm count and dyadic interpolation bound the
 number of ordered representations of $N$ as a sum of two positive powerful
-integers by $N^{2/5+o(1)}$; tier 0, catalog acceptance pending.
+integers by $N^{2/5+o(1)}$; tier 0, acceptance here pending.
 
 ***

@@ -5,7 +5,7 @@ desc: |
   Preserves the distinct A-minus grade, faithful-with-corrections verdict and
   exact documentary repair set for the historical Lemma 9.3 candidate.
 created: 2026-09-11T03:20:32Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -406,7 +406,7 @@ than editing the row.
   `docs/math_authoring.md`. Nothing under `evidence/` was opened;
   `evidence/verify/_index.md` was seen only as link text inside `_index.md`
   and `lemma_10_1.md`. Neither the canonical checkout, the other excluded
-  private root nor private working storage was accessed; no private input
+  working root nor working storage was accessed; no private input
   packet, receipt or handoff was opened.
 - The review record was read only after findings 1–16, the Standing section
   and the Index and problem page section had been formed.

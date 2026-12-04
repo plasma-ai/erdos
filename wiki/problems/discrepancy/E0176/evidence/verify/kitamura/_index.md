@@ -3,7 +3,7 @@ name: problems/discrepancy/E0176/evidence/verify/kitamura
 title: Whole-proof record for the two discrepancy bounds
 desc: A distinct PASS grade covers nine precise conclusions from the Kitamura argument, including polynomial bounds, finite minima and exponential consequences; catalog acceptance remains pending.
 created: 2026-10-15T23:59:17Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Whole-proof record for the two discrepancy bounds
@@ -87,9 +87,10 @@ examinations; these disclosed filing changes are non-mathematical. The [submitte
 [submitted grade](../../assets/kitamura/grade.md) retain their assessed text.
 The filed copies maintain relative links to the retained assets and rejoin one wrapped compound word in the report.
 In the filed and submitted grade and report, the names of the run's operating
-files are replaced by neutral phrases; no statement, scope, date or verdict
-changes. The complete original delivery remains retained for custody. No later
-mathematical repair or stronger statement inherits the grade.
+files and words of its vocabulary are replaced by neutral phrases; no statement,
+scope, date or verdict changes. The complete original delivery remains retained
+for custody. No later mathematical repair or stronger statement inherits the
+grade.
 
 The copy of the tools that the rerun ran against,
 `assets/kitamura/reviewed/subject/tools_runtime/` (17 files), is not held. The

@@ -10,7 +10,7 @@ desc: |
   Problem 1221 itself, with its lead), and the absence of a second consumer for
   the span-to-count transfer.
 created: 2026-09-28T05:40:00Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 [[research/erdos_1221/_index|..]]
@@ -349,7 +349,7 @@ incomparable measure); the background transfer of the $1/\log4$ bound to
 the interval, which the card of the note left unreconciled, is proved
 above.
 
-## Problem 1221 itself: the site's family against sequences of distinct points
+## Problem 1221 itself: the erdosproblems.com family against sequences of distinct points
 
 **Target.** [[problems/analysis/E1221/_index|Problem 1221]], status `claimed`,
 claim `proved`, under its mean-normalized reading: whether $\Lambda_r-r$,

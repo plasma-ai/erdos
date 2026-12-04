@@ -5,7 +5,7 @@ desc: |
   Retains the exact finite review and distinguishes its historical runs
   from the observed author runs of the shared-harness adaptation.
 created: 2026-09-10T04:06:38Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Independent checks of the interval comparison
@@ -187,7 +187,7 @@ sentence.
 The original corrected report is the version of the retained copy as first
 filed on 2026-09-10 (at 04:41Z, before the redaction filed at 05:35Z that
 day); that version is not retained. Only its provenance-limit paragraph and
-nonmaterial finding 8 changed at the redaction: private repository commit/path
+nonmaterial finding 8 changed at the redaction: working repository commit/path
 provenance was replaced by the source's public posts
 [8701](https://www.erdosproblems.com/forum/thread/963#post-8701) and
 [8709](https://www.erdosproblems.com/forum/thread/963#post-8709)
@@ -203,6 +203,9 @@ not constitute a new review.
 The completed-record grading's report identities name the original corrected
 report, not the redacted copy; its earlier "no private paths" finding is
 historical, not a current pointer-scan result.
+
+In the filed review and on this page, the word for the working repository and
+its locator is neutral; no statement, scope, date or verdict changes.
 
 The current result preserves the reviewed mathematical sections. Its current
 verification account and appended Bears-on paragraph are documentary changes.

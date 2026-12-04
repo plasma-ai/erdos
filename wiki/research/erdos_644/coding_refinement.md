@@ -2,9 +2,9 @@
 name: research/erdos_644/coding_refinement
 desc: A refined Fano-based affine-code criterion and a forbidden-weight polynomial obstruction to improving the three-quarter coefficient by that criterion.
 tags: [proved, methods, obstruction]
-sources: [fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2]
+sources: [library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2]
 created: 2026-09-22T21:36:22Z
-updated: 2026-10-14T00:26:52Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

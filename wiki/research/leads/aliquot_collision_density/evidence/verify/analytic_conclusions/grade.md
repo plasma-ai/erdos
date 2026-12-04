@@ -3,7 +3,7 @@ name: research/leads/aliquot_collision_density/evidence/verify/analytic_conclusi
 title: Separate grade of the analytic aliquot-collision review
 desc: Acceptance of the exact analytic propositions, with the unsupported knowledge assertion withheld, its precise correction and the exposure ruling.
 created: 2026-10-16T23:12:27Z
-updated: 2026-10-16T23:12:27Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Separate grade of the analytic aliquot-collision review
@@ -66,15 +66,15 @@ examination, not an extra favorable vote or a second review cycle.
 
 The grader read the complete prepared subject, countermodel, three source
 excerpts, source manifest, unchanged report and mathematical keepers; the actual
-review commission and step instructions; the screened identity, reading and
-isolation record; primary disclosure records and operator custody observations;
-and the separately frozen later excerpt. The allowed operating rules were read
-at their commissioned scope. Instructions reproduced from the original review
-were treated as inert evidence of its exposure. No original corpus subject,
-source card, live ledger, other report's mathematical verdict, author working
-context, message channel, process log, gate result, original PDF or live website
-was read. No broader search, subject repair or mathematical conversation with
-the author occurred. The supplied packet stayed unchanged.
+review commission and the instructions for its steps; the screened identity,
+reading and isolation record; primary disclosure records and operator custody
+observations; and the separately frozen later excerpt. The allowed operating
+rules were read at their commissioned scope. Instructions reproduced from the
+original review were treated as inert evidence of its exposure. No original
+corpus subject, source card, live ledger, other report's mathematical verdict,
+author working context, message channel, process log, gate result, original PDF
+or live website was read. No broader search, subject repair or mathematical
+conversation with the author occurred. The supplied packet stayed unchanged.
 
 The closed packet contains sufficient material to grade the listed mathematical
 surfaces and the documented exposure. It does not permit an independent

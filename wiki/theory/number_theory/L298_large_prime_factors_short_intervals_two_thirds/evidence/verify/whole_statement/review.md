@@ -7,7 +7,7 @@ desc: |
   to F5, none of which changes the verdict, a sanity script kept under util/,
   and its limitations on the two external premises.
 created: 2026-11-25T14:24:59Z
-updated: 2026-11-26T01:08:13Z
+updated: 2026-12-04T01:57:07Z
 ---
 
 # Whole-claim review of L298: large prime factors in intervals of length k beyond x^(2/3)
@@ -59,10 +59,10 @@ problem pages' notation ($f(n,k)$; $\omega(\binom nk)$; $\sum_{k<p<n}1/p$).
    line 685 (heading of the references) and line 733 (entry [33]).
 2. B. Chahal, E. Elma, N. Fellini, A. Vatwani and D. N. T. Vo, *On the second
    Hardy–Littlewood conjecture*, arXiv:2503.02766v1, in a transcription of the
-   preprint: line 17 (heading of §1); lines 61–71 (the definition of
-   $\operatorname{li}$ in §1, at lines 63–69); lines 125–135 (display (1.8) in
-   §1, at lines 127–133, with the first line of Corollary 1.2 after it);
-   line 478 (heading of the references) and line 516 (entry [19]).
+   preprint, which the library does not hold: the heading of §1; the definition
+   of $\operatorname{li}$ in §1; display (1.8) in §1, with the first line of
+   Corollary 1.2 after it; the heading of the references and entry [19].
+
 3. J. Büthe, *Estimating $\pi(x)$ and related functions under partial RH
    assumptions*, arXiv:1410.7015v4 (journal reference Math. Comp. 85 (2016),
    2483–2498): the abstract page <https://arxiv.org/abs/1410.7015v4>, for its

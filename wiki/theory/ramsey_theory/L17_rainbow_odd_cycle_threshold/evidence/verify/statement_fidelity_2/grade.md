@@ -8,7 +8,7 @@ desc: |
   tier 2 is asserted for L17 under the tier law, kernel-only, bound to the
   lean/ tree the non-author clean gate of 2026-09-29 checked.
 created: 2026-10-02T20:33:00Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 ***
@@ -279,7 +279,7 @@ record and structurally distinct attacks:
   interfaces at the actual types; verdict with limitations. The verdict words
   are written in full; the record names no commit, tree or blob id and no
   per-file hash (the Mathlib revision is quoted under the external-version
-  case); it names no person, seat, session, channel, tool harness or private
+  case); it names no person, agent, session, channel, tool harness or private
   path, and states its author's role and model and nothing more.
 
 Noted, none a defect of the review:

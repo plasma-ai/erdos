@@ -3,7 +3,7 @@ name: theory/combinatorics/L25_bipartite_four_choosability/evidence/verify
 title: Whole-claim review and grade for L25
 desc: Independently accepted four-choosability through order 25, with the exact arithmetic, least-order reconstruction and execution limits retained.
 created: 2026-10-15T02:28:16Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Whole-claim review and grade for L25
@@ -36,8 +36,8 @@ retained as the grade's subject. The report, grade and snapshots retain
 their delivered mathematical text unchanged; wiki metadata and
 generated navigation are the only publication additions.
 The one exception is that in the filed report and grade and in the submitted
-report, the names of the run's operating files are replaced by neutral
-phrases; no statement, scope, date or verdict changes.
+report, the names of the run's operating files and words of its vocabulary are
+replaced by neutral phrases; no statement, scope, date or verdict changes.
 
 The report's additional elementary construction checks the existence
 implicit in the notation n(4). The grade accepts that disclosed

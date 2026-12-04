@@ -5,7 +5,7 @@ desc: |
   Records the independent deductions, attempted refutation and source
   interfaces for the finite concentration and conditional amplifier proofs.
 created: 2026-09-10T10:45:33Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -26,7 +26,7 @@ establishes the seed, the full main theorem, its phase refinement, local
 kernel replay, catalog status or a native tier.
 
 The full substantive record follows. The unchanged original review and its
-wrapper are retained in private working storage; the correction record
+wrapper are retained in working storage; the correction record
 identifies every documentary change.
 
 ## 1. Inputs verified
@@ -466,7 +466,7 @@ also ≤ $e^{-m/16}$. Both valid; the page's is a genuinely different derivation
   [Documentary correction attributed to the distinct grader, finding 30: both
   incorrect, non-evidential coarse numerical asides are deleted here, not
   replaced by new estimates. They were not proof steps; the unchanged original
-  remains in private working storage.]
+  remains in working storage.]
 
 - Distinctness and cliquehood. $S_{t+1}$ = $N_{H}$ ($v_{t}$) ∩ $S_{t}$ ⊆ $S_{t}$
   (nested) and ∌ $v_{t}$ (no loops). For j > t, $v_{j}$ ∈ $S_{j}$ ⊆ $S_{t+1}$ ⊆
@@ -954,7 +954,7 @@ The reviewer disclosed one arithmetic cross-check on typed constants, not
 mathematical evidence and not used in a verdict. The valid printed-Markov
 comparison remains attributed in section 6.3. Two incorrect coarse numerical
 asides are deleted on the distinct grader's finding 30; the original disclosure
-remains unchanged in private working storage.
+remains unchanged in working storage.
 
 The reviewer inspected PDF page images 1–2, 5 and 46–51: nine pages, exactly the
 set reported in section 2.

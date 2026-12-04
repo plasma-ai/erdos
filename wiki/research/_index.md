@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T05:59:37Z
-updated: 2026-11-17T17:04:44Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # research
@@ -242,7 +242,7 @@ and the unresolved case of larger prime sets.
 cone-partition obstructions, and arithmetic tail identities with the
 remaining irrationality and transcendence gaps.
 
-[[research/smooth_successor_estimates/_index|smooth_successor_estimates/]]: Independently graded elementary smooth-successor estimates: the unrestricted cutoff statement is refuted, while operative z >= 1 and E2–E5 survive under explicit classical premises; P and the catalog conclusion remain unaccepted.
+[[research/smooth_successor_estimates/_index|smooth_successor_estimates/]]: Independently graded elementary smooth-successor estimates: the unrestricted cutoff statement is refuted, while operative z >= 1 and E2–E5 survive under explicit classical premises; P and the erdosproblems.com conclusion remain unaccepted.
 
 [[research/smooth_successor_primes/_index|smooth_successor_primes/]]: Independently graded conditional chain to smooth successor primes and coprime squarefree equal-divisor-sum pairs, using the surviving elementary estimates and explicit unaccepted P and classical premises.
 

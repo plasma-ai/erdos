@@ -5,7 +5,7 @@ desc: |
   Preserves the independent source-fidelity review of the historical Lemma 9.3
   candidate and its exact documentary correction dispositions.
 created: 2026-09-11T03:20:32Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -300,8 +300,8 @@ PDF pages rendered and read: 1, 40, 41, 42, 43, 44, 45, 46.
     are confined to tool-maintained frontmatter.
 
 29. **ok** — No out-of-repository references. A scan of `lemma_9_3.md` for
-    absolute or private paths, legacy-lineage terms, private-storage or
-    checkout references, freeze, capsule, receipt, seat, session identifiers,
+    absolute or working paths, legacy-lineage terms, working-storage or
+    checkout references, freeze, capsule, receipt, agent, session identifiers,
     external URLs, package or
     command tokens returned nothing. "tier" and "claim-manifest" appear only
     inside the internal negative disclaimer at `:116`, which mirrors
@@ -413,7 +413,7 @@ No change is required to `_index.md` or to `E0625.md`.
   excerpts (lines 1–45 and 195–224). Nothing under `evidence/` was opened; the
   path `evidence/verify/_index.md` was seen only as link text inside
   `_index.md` and `lemma_10_1.md`. Neither the canonical checkout nor the
-  other excluded private root was accessed; private working storage was
+  other excluded working root was accessed; working storage was
   accessed only for the two named subject-identity inputs.
 - No code was executed. Commands used: `ls` and `cat`/`sed`/`grep` to read and
   scan text, `shasum -a 256` to compute the digests the original report

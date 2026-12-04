@@ -6,7 +6,7 @@ desc: |
   exact native successor, and maps only the seven accepted documentary
   corrections.
 created: 2026-09-11T02:37:11Z
-updated: 2026-09-11T02:37:11Z
+updated: 2026-12-04T01:57:07Z
 ---
 
 ***
@@ -39,7 +39,7 @@ The immutable independent records, which remain in working storage, are:
 - Review: 580 lines.
 - Grade: 698 lines.
 
-The native renditions replace private checkout or temporary-record paths
+The native renditions replace working checkout or temporary-record paths
 with native paths and roles. They are self-contained and retain the
 reports' arguments, findings, proposed replacements, disclosure and limits.
 

@@ -72,7 +72,7 @@ Formulation says where the page has one.
 | ----- | ----------------------------------------------------------------------------------------------------- | ------------------------- | -------------------------- | ------------------------------------------------------------------------------------ |
 | F1    | The target of the Problem 579 task: the negation of the type of `Erdos579.erdos_579`                  | `01_e0579_claim.txt`      | `02_e0579_problem.txt`     | No: the Statement is false                                                           |
 | F2    | The target of the Problem 108 task: the negation of the type of `Erdos108.erdos_108`                  | `03_e0108_claim.txt`      | `04_e0108_problem.txt`     | No, to the Statement                                                                 |
-| F3    | The lemma of the Problem 108 record: the type of `counterexample_family`, in the held file's lines    | `03_e0108_claim.txt`      | `04_e0108_problem.txt`     | The family that the Claim section states, and with it the answer no at $r=5$, $k=7$  |
+| F3    | The lemma of the Problem 108 record: the type of `counterexample_family`, in the solution file's lines | `03_e0108_claim.txt`      | `04_e0108_problem.txt`     | The family that the Claim section states, and with it the answer no at $r=5$, $k=7$  |
 | F4    | The target of the Problem 944 task: the type of `Erdos944.erdos_944`                                  | `05_e0944_claim.txt`      | `06_e0944_problem.txt`     | Yes, to the Statement                                                                |
 | F5    | The target of the Problem 1057 task: the type of `Erdos1057.erdos_1057`                               | `07_e1057_claim.txt`      | `08_e1057_problem.txt`     | Yes, to the Statement                                                                |
 
@@ -117,10 +117,10 @@ file derives the target from a lemma, which it calls
 keeps that sentence. The claim under F2 is about the target. The claim under
 F3 is that the lemma's type says what that sentence and the Claim section's
 first two sentences say, and that a proof of it answers the Statement no at
-$r=5$ and $k=7$, as the Claim section says. The record's file is held by the
-corpus under reserved terms. Section 3.3, item 7, names the six lines of it
-that you may read: they are the whole of the lemma's statement. In the
-corpus's replay the file is compiled between the two small files
+$r=5$ and $k=7$, as the Claim section says. The record's file is under
+reserved terms, so the library does not hold it. Section 3.3, item 7, names the
+six lines of it that you may read: they are the whole of the lemma's statement.
+In the corpus's replay the file is compiled between the two small files
 `SolutionHeader.lean.txt` and `SolutionFooter.lean.txt` of the task folder,
 which you may read.
 
@@ -148,10 +148,10 @@ environment, and that the file of Problem 108's record compiles there with the
 lemma as its six named lines state it; the corpus's kernel replay is the check
 of that. Second, that the kept text's words "which the kernel replayed with
 it" refer to that replay and add nothing to it. Third, a statement of the
-preparer about the lines of the held file that you do not read: the preparer
-searched the file and found that it declares no notation, macro, syntax,
-instance, attribute or option, that its line 13 is its only `open`, and that
-none of its declarations is named `girth`, `chromaticNumber`, `Colorable`,
+preparer about the lines of the solution file that you do not read: the
+preparer searched the file and found that it declares no notation, macro,
+syntax, instance, attribute or option, that its line 13 is its only `open`, and
+that none of its declarations is named `girth`, `chromaticNumber`, `Colorable`,
 `coe`, `Subgraph` or `Nonempty`. Record all three under the report's Premises
 part.
 
@@ -169,7 +169,7 @@ resolves it.
 The subject is the text of these eight pages of the corpus repository, as they
 stood at its commit of 2026-11-29T06:09:03Z, cut on 2026-11-29 (UTC) to a
 reviewer's subject under `docs/verification.md` "Independence and the
-assignment", item 3, and six lines of one held file at the same commit:
+assignment", item 3, and six lines of one Conjectures.io solution file:
 
 - `wiki/problems/extremal_graph_theory/E0579/claims/2026_10_03_jordan.md` (the
   claim page of F1)
@@ -183,8 +183,11 @@ assignment", item 3, and six lines of one held file at the same commit:
 - `wiki/problems/integer_sequences/E1057/claims/2026_10_10_jenw1n.md` (the
   claim page of F5)
 - `wiki/problems/integer_sequences/E1057/_index.md` (Problem 1057)
-- `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`, lines 13, 15 and 1797
-  to 1800 only (the lemma of F3)
+- the solution file of the Conjectures.io record
+  `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+  <https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
+  which the library does not hold, lines 13, 15 and 1797 to 1800 only (the
+  lemma of F3)
 
 You read the eight pages only through the frozen extraction. These files are
 the only pages you read from the corpus about the subject:
@@ -310,10 +313,12 @@ revisions and the ones a task's own tree pins, say so.
    commit of section 3.2. Nothing else from that repository.
 6. The corpus's three port diffs named in section 3.2, read from the working
    tree you are given, by exactly those paths.
-7. Six lines of the held file
-   `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`, read from the working
-   tree you are given with exactly this command, and no other line of it:
-   `sed -n '13p;15p;1797,1800p' <that path>`.
+7. Six lines of the solution file of the Conjectures.io record
+   `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+   <https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
+   read from the working tree you are given with exactly this command, and no
+   other line of it: `sed -n '13p;15p;1797,1800p' <its path there>`.
+
 8. Mathlib's source files at the three revisions of section 3.2, and the
    source files of Lean's core library at the tags `v4.34.1`, `v4.33.1` and
    `v4.35.0-rc2`, through the public repositories only, fetched the same way.
@@ -352,7 +357,8 @@ and URLs that the pages carry. Do not follow them.
 - The corpus repository's pull requests, issues and their comments.
 - Anything in the working storage that holds this assignment other than this
   assignment, the nine extraction files of section 3.1, the three port diffs,
-  the six named lines of the held file and the files you write yourself.
+  the six named lines of the solution file and the files you write yourself.
+
 - The four records' Lean files, in any copy, beyond the six lines that item 7
   of section 3.3 names. The proofs are not under review.
 - Anything else in formal-conjectures, conjectures-tasks or
@@ -724,9 +730,10 @@ formal-conjectures, Mathlib and Batteries are published under the Apache
 License 2.0, and you may quote the declarations and definitions you compare.
 From conjectures-tasks and conjectures-validator quote no more than the one
 line that states a target or a declaration's header line, and say the rest in
-words. The held file that item 7 of section 3.3 names is under reserved terms:
-quote from it no more than the lemma's header line, its line 1798, and say the
-rest in words. Cite everything else by repository, commit, path and line.
+words. The solution file that item 7 of section 3.3 names is under reserved
+terms: quote from it no more than the lemma's header line, its line 1798, and
+say the rest in words. Cite everything else by repository, commit, path and
+line.
 
 The record's durable home in the corpus is the card's verification folder,
 `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/`, where the record is filed after grading. You write

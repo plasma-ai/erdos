@@ -5,7 +5,7 @@ desc: |
   Preserves the complete corrected reviewer report and separately attributed
   completed-record grading, with maintained native reproduction paths.
 created: 2026-09-10T04:06:38Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -21,7 +21,7 @@ The original corrected report is the version of the
 [retained corrected report](../assets/reviewed_report.md) as first filed on
 2026-09-10 (at 04:41Z); that version is not retained, and the retained copy
 differs from it in its provenance-limit paragraph and nonmaterial finding 8,
-which replace private repository commit/path provenance with the public post
+which replace working repository commit/path provenance with the public post
 anchors, and in the identity edits of 2026-10-02 (paths and dates in place of
 hash values). The same redactions appear below. The mathematical content,
 verdicts and coverage are not revised or extended.
@@ -592,7 +592,7 @@ without affecting the verdict.
    handoff to discover a proof gap, and a corpus page should not point at
    non-durable working storage. The grader recommends deleting the clause.
 8. The reviewer found the original saved-thread locator provenance-only
-   because its repository was not identified. The private locator is redacted
+   because its repository was not identified. The working locator is redacted
    here; see the public post anchors in the premises
    section.
 9. $W_4=\{1,2,4,8\}$ comes from post 8701 and the heredity fact is stated in

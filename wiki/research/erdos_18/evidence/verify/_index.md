@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:35:46Z
-updated: 2026-10-03T01:53:00Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Review records for the Problem 18 reconstructions
@@ -163,3 +163,6 @@ page]] and its two leads on 2026-09-28, and
 records pass or void for each of them, the accepted corrections C1 to C17 and
 the graded verdict of every statement and lead, again with no tier and no status
 change.
+
+In the filed grade of the lead's blind re-review, words of the run's vocabulary
+are replaced by neutral ones; no statement, scope, date or verdict changes.

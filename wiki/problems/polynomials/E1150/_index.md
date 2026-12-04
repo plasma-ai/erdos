@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 # Problem 1150
@@ -174,6 +174,11 @@ acceptance recorded on
 the retained cards linked below. The proof-claims tab is empty; the thread's
 one proof posting, el Abdalaoui's preprint, has the rejected claim page
 above. No wider literature search was made.
+
+## Research
+
+[[research/erdos_1150/_index|Research guide for Problem 1150]]
+collects notes on the sources and audits of their claimed proofs.
 
 <!-- BEGIN problem library links -->
 

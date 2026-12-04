@@ -5,7 +5,7 @@ desc: |
   Records a distinct PASS for the whole-proof report and independence;
   the scope is the analytic attaching reduction, not the final 62-bound.
 created: 2026-09-15T03:50:12Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -51,7 +51,7 @@ excluded author advocacy, sibling verdict or substantive reconciliation.
 The admitted derivative source images are a disclosed limit: their
 independent regeneration was not claimed. Operating instructions do not
 supply mathematical support. The reviewed subject and exact source
-identity remain available without a private checkout or task packet.
+identity remain available without a working checkout or task packet.
 
 The frozen subject `../assets/theorem_3_2_reviewed.txt`, filed on
 2026-09-15T04:29:44Z, carries pending-review standing text at line 5 and lines

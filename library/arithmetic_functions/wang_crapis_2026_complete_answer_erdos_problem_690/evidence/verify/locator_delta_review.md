@@ -6,7 +6,7 @@ desc: |
   source-locator corrections the symbolic review required and carried its
   conditional verdict forward to the unchanged pages.
 created: 2026-09-21T17:35:12Z
-updated: 2026-10-18T10:19:57Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 ***
@@ -37,7 +37,7 @@ full below.
 The report below is the reviewer's text, edited in place under
 `docs/verification.md` "Exact subjects and durable evidence" and `AGENTS.md`
 convention 9 (Paths and dates, not hashes): byte counts and SHA-256 values
-are replaced by the identification above, names of seats and harnesses are
+are replaced by the identification above, names of agents and harnesses are
 removed, private working paths are replaced by repository paths, and the
 commissioning authority is called the lane's commissioner. The scope, dates
 and verdict are unchanged. The first-person readings and judgments belong to

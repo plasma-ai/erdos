@@ -5,7 +5,7 @@ desc: Fourth unverified isolated investigation, preserved below the metadata; ch
 tags: [unverified, archive]
 sources: []
 created: 2026-09-22T15:19:31Z
-updated: 2026-09-22T15:21:22Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 
@@ -984,9 +984,7 @@ does not exclude a packing followed by completion.
 The final obstruction to this particular template route is stronger and
 does not make that assumption: Proposition 1 forbids the
 $2r+1$-vertex independence-two subgraph itself. It therefore rules out
-both exact templates and spanning-template packings. The older affine
-two-line repair arguments in the working notes are superseded by this
-result; they are not additional steps in the main proof.
+both exact templates and spanning-template packings.
 
 An unchanged affine extension fails even more directly. If one color on
 the old $r^2$ vertices is exactly $r$ disjoint $K_r$'s, a new vertex

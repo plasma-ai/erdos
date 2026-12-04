@@ -12,7 +12,7 @@ status: claimed
 claim: disproved
 parts: [three_power]
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T23:47:12Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 817
@@ -116,7 +116,7 @@ deleted post, 23 June to 23 September 2026, on 2026-10-07; new comments
 suspended) and its proof-claim tab with one partial claim (submitted
 2026-09-05 01:48:23) carrying four comments of 5 to 7 September 2026,
 summarized under The 2026 claim below. Cite as: T. F. Bloom, Erdős Problem
-#817, https://www.erdosproblems.com/817, accessed 2026-10-07.
+#817, https://www.erdosproblems.com/817, accessed 2026-09-18.
 
 **References.**
 

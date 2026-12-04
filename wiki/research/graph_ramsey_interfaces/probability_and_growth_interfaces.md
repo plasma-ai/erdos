@@ -3,7 +3,7 @@ name: research/graph_ramsey_interfaces/probability_and_growth_interfaces
 title: Lacunary growth implication for Problem 995
 desc: Ho's accepted p=2 growth theorem contradicts the exact little-o question in Problem 995; the whole-proof review and separate grade are held on the claim page.
 created: 2026-10-14T22:20:00Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-12-04T01:56:57Z
 ---
 
 # Lacunary growth implication for Problem 995
@@ -45,8 +45,8 @@ $\sum_{j\le N}f(n_jx)=o(N\sqrt{\log\log N})$.
 Using a periodic representative identifies $f(n_jx)$ with
 $f(\{n_jx\})$; changing the representative on a null set affects only a
 countable union of null preimages. The factor-two lacunarity and mean-zero
-condition are at least as strong as the catalog hypotheses and match the
-additional centering condition in the formal-conjectures statement.
+condition are at least as strong as the erdosproblems.com hypotheses and match
+the additional centering condition in the formal-conjectures statement.
 
 Thus the displayed little-o question in
 [[problems/discrepancy/E0995/_index|Problem 995]] has a negative answer.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T07:20:47Z
-updated: 2026-12-04T00:40:19Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Statement-fidelity review and grade of the Conjectures.io targets for Problems 579, 108, 944 and 1057
@@ -276,6 +276,12 @@ extraction are as the reviewer read them. The record names no commit, tree or
 blob id of this repository and no per-file hash; the commits of
 formal-conjectures, conjectures-tasks, conjectures-validator, Mathlib and
 Batteries are the external versions the review and the grade rely on.
+
+The assignment, `review.md` and `grade.md` differ from the text as read and
+filed in one respect: each passage on the solution file names it as this page
+does, by its Conjectures.io record and address or as the solution file, and the
+passages that give the subject say that the library does not hold it. No
+statement, scope, date or verdict changes.
 
 This is the fifth statement-fidelity record for the card. It covers the four
 records named above, and each of the four claim pages now rests its acceptance

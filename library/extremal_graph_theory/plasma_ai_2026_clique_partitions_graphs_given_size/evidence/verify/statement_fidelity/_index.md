@@ -4,7 +4,7 @@ desc: Independent statement-fidelity review and grading for the Problem 1017 uni
 tags: []
 sources: []
 created: 2026-11-10T18:20:28Z
-updated: 2026-11-11T20:37:43Z
+updated: 2026-12-04T01:48:22Z
 ---
 
 # extremal_graph_theory/plasma_ai_2026_clique_partitions_graphs_given_size/evidence/verify/statement_fidelity
@@ -51,3 +51,7 @@ corpus root, `uv run --no-sync python -I` with a script's path reruns it. Both
 records are filed as returned, except for added page metadata, the sentences
 locating the scripts, and the grade's two mentions of a working branch's name,
 replaced by a description; no statement, argument, scope or verdict changed.
+
+The claim page that the review and the grade name as
+`wiki/problems/extremal_graph_theory/E1017/claims/2026_11_10_plasma_ai.md` is
+now `wiki/problems/extremal_graph_theory/E1017/claims/2026_11_16_plasma_ai.md`.

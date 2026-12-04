@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T12:38:34Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 # Problem 835
@@ -157,3 +157,8 @@ of divisibility at prime $k+1$, and complement closure for even $k$.
 It distinguishes a single derived $S(4,5,21)$ at $k=16$ from a partition
 of the whole $16$-set layer. These author reconstructions of reported
 necessary conditions exclude no additional parameter here.
+
+## Research
+
+[[research/erdos_835/_index|Research guide for Problem 835]]
+records the current arguments, their scope, and the remaining gap.

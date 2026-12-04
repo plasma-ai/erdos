@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T05:56:07Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-04T02:00:19Z
 ---
 
 # library
@@ -83,8 +83,9 @@ reading aid, unless the card's `transcription` key records why not. When no PDF
 exists — a web page, a forum answer — that markdown file is the source itself
 and records the URL. Where a PDF exists it is canonical: result pages cite it by
 page and theorem number, and when a transcription disagrees with it, the PDF
-wins. Held PDFs and files over 1 MB live in Git LFS, whose pointer records each
-file's size and SHA-256; a smaller held file is identified by its path. The
+wins. Held PDFs, and the data assets that `.gitattributes` lists by exact path,
+live in Git LFS, whose pointer records each file's size and SHA-256; any other
+held file is identified by its path. The
 card's provenance line names which edition the held file is (a publisher PDF, an
 author preprint or a scan) and the URL it was fetched from, where known, and
 gives no retrieval date, since the held bytes identify it; when the held edition
@@ -116,3 +117,10 @@ and claims no redistribution right the record does not establish.
 `erdos license-audit` checks the key against the held files and the arXiv
 records, and each held PDF for its transcription or the reason its card records
 (`docs/tools.md` "License audit contract").
+
+The **survey download set**, named on many cards, is the batch of files the
+repository downloaded in September 2026 in a survey of the problems' sources,
+together with its records: each file's name, the address it came from where
+that was noted, and the listings and publication records read for the sources.
+A card that gives the set as a copy's provenance means the copy is one of those
+files.

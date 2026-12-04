@@ -3,7 +3,7 @@ name: theory/analysis/L165_consecutive_gap_growth_conjunction/evidence/verify/wh
 title: Whole-conclusion examination of L165
 desc: "Passing independent whole-contract grade of the refutation-failed L165 examination and its exact mean-normalized formulation, using the tier-1 L163 and L164 interfaces."
 created: 2026-10-15T23:40:25Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Whole-conclusion examination of L165
@@ -28,4 +28,4 @@ The filing check confirmed that the grading configuration differed from its acce
 
 Mechanical filing maintenance adds wiki navigation and metadata. The grade's paths, dates, scope, findings and verdict are unchanged. No later mathematical repair is represented as examined.
 
-In the filed report, the names of the run's operating files are replaced by neutral phrases; no statement, scope, date or verdict changes.
+In the filed report, the names of the run's operating files and words of its vocabulary are replaced by neutral phrases; no statement, scope, date or verdict changes.

@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-04T01:55:27Z
 ---
 
 # Problem 396
 
 [[problems/factorials_binomials/_index|..]]
 
-[[problems/factorials_binomials/E0396/claims/_index|claims/]]: The 6 claim pages of Problem 396, one per claimant's result; the problem's standing derives from them.
+[[problems/factorials_binomials/E0396/claims/_index|claims/]]: The 7 claim pages of Problem 396, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -28,10 +28,14 @@ $$
 $$
 
 **Status.** Open. Bloom's catalog labeled the problem OPEN. The standing in the
-frontmatter derives from the claim pages. The erdosproblems.com commentary
-points to the OEIS entry A375077 for the least $n$ of each $k$. The entry's
-sixteen terms settle the instances $1\le k\le16$ with the answer yes. They are
-pending partial claims on the pages of their contributors:
+frontmatter derives from the claim pages. Ulas's refereed paper of 2013 printed
+the least $n$ for each $k$ from $2$ to $9$, found by a computer search up to
+$2^{30}$
+([[problems/factorials_binomials/E0396/claims/2013_01_25_ulas|Ulas 2013]]).
+The erdosproblems.com commentary points to the OEIS entry A375077 for the least
+$n$ of each $k$. The entry's sixteen terms settle the instances $1\le k\le16$
+with the answer yes. They are pending partial claims on the pages of their
+contributors:
 [[problems/factorials_binomials/E0396/claims/2024_07_29_stephan|Stephan 2024]]
 ($k\le4$), [[problems/factorials_binomials/E0396/claims/2024_08_01_wu|Wu 2024]]
 ($k=5$),
@@ -42,7 +46,9 @@ pending partial claims on the pages of their contributors:
 [[problems/factorials_binomials/E0396/claims/2026_03_23_dehorty|Dehorty 2026]]
 ($k=12,13,16$) and
 [[problems/factorials_binomials/E0396/claims/2026_04_03_dehorty_kesarwani|Dehorty and Kesarwani 2026]]
-($k=14$).
+($k=14$). The entry's terms for $2\le k\le9$ are Ulas's values; what it adds
+to his table is the least $n=2$ for $k=1$, where the table prints $210$, and
+the terms for $k\ge10$.
 
 **Source.** [erdosproblems.com/396](https://www.erdosproblems.com/396), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #396,
@@ -61,15 +67,18 @@ https://www.erdosproblems.com/396.
 The question, as erdosproblems.com states it: is it true that for every $k$ some
 $n$ has $n(n-1)\cdots(n-k)$ dividing $\binom{2n}{n}$? It is open. The instance
 $k=0$ is trivial, since $n=1$ divides $\binom21=2$. Explicit witnesses settle
-$1\le k\le16$ with the answer yes: the OEIS entry A375077 lists the least $n$
-for each of these $k$, from $2$ for $k=1$ to $20021368432952099$ for $k=16$,
-and each can be checked directly, through Kummer's theorem, by comparing the
-exponent of every prime in $n(n-1)\cdots(n-k)$ with the number of carries when
-$n$ is added to itself in that prime's base. The six claim pages listed in the
-Status sentence record the terms by contributor and date; the minimality of
-the terms for $k\le13$ is certified by an exhaustive search in Dehorty's
-repository, whose completeness rests on a barrier theorem proved in Lean 4
-that this corpus has not built, and the problem asks only for existence, so
+$1\le k\le16$ with the answer yes: Ulas's Table 4 of 2013 printed the least
+$n$ for $2\le k\le9$, and the OEIS entry A375077 lists the least $n$ for each
+of these $k$, with Ulas's values for $2\le k\le9$, from $2$ for $k=1$ to
+$20021368432952099$ for $k=16$; each can be checked directly, through
+Kummer's theorem, by comparing the exponent of every prime in
+$n(n-1)\cdots(n-k)$ with the number of carries when $n$ is added to itself in
+that prime's base. The seven claim pages listed in the Status paragraph record
+the values by contributor and date; the minimality of the terms for
+$8\le k\le13$ is certified by an exhaustive search in Dehorty's repository,
+whose completeness rests on a barrier theorem proved in Lean 4 that this
+corpus has not built. The minimality of the terms for $2\le k\le7$ rests on
+Ulas's search and the entry; the problem asks only for existence, so
 minimality is context. The entry lists no term for $k\ge17$ (accessed
 2026-10-07), and the erdosproblems.com thread records that the terms grow by
 roughly an order of magnitude per step.

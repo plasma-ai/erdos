@@ -10,14 +10,12 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-04T01:39:15Z
 ---
 
 # Problem 510
 
 [[problems/analysis/_index|..]]
-
-[[problems/analysis/E0510/claims/_index|claims/]]: The 0 claim pages of Problem 510, one per claimant's result; the problem's standing derives from them.
 
 ***
 

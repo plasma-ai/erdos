@@ -13,7 +13,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-17
 created: 2026-10-16T15:16:46Z
-updated: 2026-10-19T03:54:15Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Countable Colorings from Linear Bipartization Budgets
@@ -315,7 +315,7 @@ $C$-linear graph $U_C$ with $\chi(U_C)=\aleph_0$.
 
 This conclusion is already attributed to Rödl's 1982 theorem in
 [[problems/graph_coloring/E0074/claims/1982_12_01_rodl|the Problem 74 record]],
-which reports the catalog's attribution and does not hold or verify the
+which reports the erdosproblems.com attribution and does not hold or verify the
 paper's proof. The following direct Borsuk-net argument supplies the needed
 instance here; the conclusion is not claimed as new.
 

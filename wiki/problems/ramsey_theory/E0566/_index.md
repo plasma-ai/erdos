@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:25Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 # Problem 566
@@ -285,6 +285,12 @@ pending claim are partial, so the problem is open. (3) Proof coverage:
 statements checked; the proofs of Theorems 3, 4 and 5 were read for structure;
 nothing is independently reviewed and there is no resolving proof to compile.
 (4) The Lean file is a statement, not a proof.
+
+## Research
+
+[[research/erdos_566/_index|Research guide for Problem 566]]
+records the current arguments, their scope, and the remaining gap.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material

@@ -3,7 +3,7 @@ name: research/distance_multiplicity_interfaces/exact_optimizers
 title: "Exact optimizers and local geometric obstructions"
 desc: "Near-optimal perturbations do not control exact minimizers; local rigidity and finite classifications have precisely limited domains."
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-17T22:11:11Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 ***
@@ -19,8 +19,6 @@ The relevant questions are [[problems/distance_problems/E0091/_index|E0091]],
 [[problems/distance_problems/E0217/_index|E0217]],
 [[problems/distance_problems/E0982/_index|E0982]],
 [[problems/distance_problems/E1082/_index|E1082]].
-
-## Exact optimizers and finite geometric obstructions
 
 ## E0091: one finite nonuniqueness example is not eventual nonuniqueness
 

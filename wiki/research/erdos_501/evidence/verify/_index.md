@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T07:17:15Z
-updated: 2026-10-08T13:55:35Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Reviews and grade of the Problem 501 reconstructions
@@ -88,3 +88,6 @@ grade]], which records pass or void for every report, adjudicates each finding,
 lists the accepted corrections C1--C7 and states the graded verdict per page.
 They are focused reviews under `docs/verification.md` "Review and acceptance":
 each retains its stated scope, carries no tier, and changes no status.
+
+In the filed grade, words of the run's vocabulary are replaced by neutral ones;
+no statement, scope, date or verdict changes.

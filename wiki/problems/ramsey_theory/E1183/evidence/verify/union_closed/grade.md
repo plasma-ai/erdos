@@ -3,7 +3,7 @@ name: problems/ramsey_theory/E1183/evidence/verify/union_closed/grade
 title: "Grade of the frozen union-closed-family examination"
 desc: Independent grade of the unchanged whole-proof examination of the eight specified arXiv v1 union-closed-family bounds, including its primary independence record and external-premise limits.
 created: 2026-10-15T23:59:17Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Grade of the frozen union-closed-family examination
@@ -30,7 +30,7 @@ refer to those retained files; report line numbers refer to this unchanged
 1,054-line report. Its subject was frozen on 2026-10-15 at
 13:17:10.128162 UTC. The later grading packet and the separate operating
 instructions have their own identities: both commissioned pins resolved and
-the grading pin agreed with the rendered charter and recorded configuration.
+the grading pin agreed with the rendered commission and recorded configuration.
 The earlier mathematical pin and report offer were not substituted for the
 grading packet pin. Exact private identities are retained in
 the retained private custody record.

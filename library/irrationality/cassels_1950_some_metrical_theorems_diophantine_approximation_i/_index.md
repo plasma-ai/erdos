@@ -5,7 +5,7 @@ desc: |
   approximation, cited as a precursor to Erdős Problem 1000.
 license: reserved
 created: 2026-09-23T23:27:34Z
-updated: 2026-10-08T01:50:18Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # irrationality/cassels_1950_some_metrical_theorems_diophantine_approximation_i
@@ -23,5 +23,12 @@ Cassels for introducing the quantity $\phi_A$ and obtaining a sequence with
 zero lower limit of the associated averages. The problem asks for a full limit
 of zero, which the entry attributes to Haight. This card records DOI metadata;
 the Cassels paper has not been read here.
+
+The Crossref record for DOI 10.1017/S0305004100025676 (read 2026-12-04) names
+Cambridge University Press as the publisher and carries the publisher's terms
+entry cambridge.org/core/terms, not a Creative Commons license, and the
+publisher's page was not read; every other right reserved. No file of this
+source is held: no license on record permits its redistribution, and the card
+cites the edition it names above.
 
 **Bears on.** [[../wiki/problems/irrationality/E1000/_index|Problem 1000: liminf precursor]].

@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 982, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/distance_problems/E0982/claims
@@ -25,6 +25,6 @@ $\lceil(13n-6)/36\rceil$ distinct distances to the other vertices (Discrete
 Comput. Geom., 2006). The bound equals $\lfloor n/2\rfloor$ for $n=3,4,5,7$
 and $9$.
 
-[[problems/distance_problems/E0982/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: An exact critical-parameter census shows that every strictly convex half-step concentric 2m-gon with 3 <= m <= 32, and every regular n-gon stretched along a coordinate axis with 8 <= n <= 24, has a vertex with at least floor(n/2) distinct distances; author-recorded at tier 0, catalog acceptance pending.
+[[problems/distance_problems/E0982/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: An exact critical-parameter census shows that every strictly convex half-step concentric 2m-gon with 3 <= m <= 32, and every regular n-gon stretched along a coordinate axis with 8 <= n <= 24, has a vertex with at least floor(n/2) distinct distances; author-recorded at tier 0, acceptance here pending.
 
 ***

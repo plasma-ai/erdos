@@ -9,7 +9,7 @@ desc: |
   statement review.
 license: Apache-2.0
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-03T10:58:58Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # Sets without r equal pairwise gcds
@@ -117,7 +117,8 @@ The README's account, which was not checked against the literature here:
   committed on 25 November 2026, and
   [Kenta Kitamura's](https://github.com/KitaKen1/erdos535-equal-pairwise-gcds/blob/962e156cca56704950f55323579858a332c142f2/lean/Erdos535.lean),
   of 26 November 2026, which also proves the existential bound for the strong
-  variant. Both use OpenAI's theorem. Neither file was opened here.
+  variant. Both use OpenAI's theorem. Both were read here at their final
+  statements and not built.
 - **The two limits and the explicit strong bound are Plasma AI's**, the README
   says: $\log f_r(N)\cdot\log\log N/\log N\to\log b_r$,
   $H_r(k)^{1/k}\to1+b_r$, and $H_r(k)\le(1+b_r)^k$ for every $k$. For the first

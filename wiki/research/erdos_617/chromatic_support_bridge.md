@@ -3,9 +3,9 @@ name: research/erdos_617/chromatic_support_bridge
 desc: Neighborhood expansion controls the independence number of a vertex-critical chromatic support; non-Ore density strengthens its order bound.
 tags: [graph-theory, proved, critical-graphs, reductions]
 sources:
-  - kostochka_yancey_2012_ores_conjecture_color_critical_graphs_is_almost_true
+  - library/extremal_graph_theory/kostochka_yancey_2012_ores_conjecture_color_critical_graphs_is_almost_true
 created: 2026-09-22T13:50:00Z
-updated: 2026-09-24T22:12:59Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

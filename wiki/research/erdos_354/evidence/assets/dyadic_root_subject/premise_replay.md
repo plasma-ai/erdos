@@ -34,8 +34,7 @@ measurability proof (26 call sites, internal lemma statements included), the
 side goal `Measure.map_finset_sum` leaves after `rw`, and `eventuallyConst_set'`
 replaced by `Filter.eventuallyEmptyOrUniv_iff'`. The target's statement is
 unchanged, and no `sorry` was introduced. The diff quotes the reserved solution
-file, so it is held privately beside that file; a reader rebuilds the port from
-the held diff, which the driver applies.
+file, so the library does not hold it; the driver stops and names it.
 
 **Command.** [replay.sh](../util/replay.sh)
 `WORKDIR 815c1d5f-3afb-4430-8e2c-260d9038f5b0`, which builds `Challenge` and

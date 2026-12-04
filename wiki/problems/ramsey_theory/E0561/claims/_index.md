@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 561, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-12-04T01:38:40Z
+updated: 2026-12-04T04:57:38Z
 ---
 
 # problems/ramsey_theory/E0561/claims
@@ -40,7 +40,9 @@ star-forest formula holds when every diagonal maximum not attained by an odd
 pair or a single-edge star is followed by a drop of at least three, or of two
 and then at least two. It is unreviewed.
 
-[[problems/ramsey_theory/E0561/claims/2026_12_03_leshner|2026_12_03_leshner]]: Robert Leshner claims the exact size Ramsey number for every pair of
-nonempty star forests in a Lean 4 proof. Independent review is pending.
+[[problems/ramsey_theory/E0561/claims/2026_12_03_leshner|2026_12_03_leshner]]: Robert Leshner's Lean 4 proof gives the exact size Ramsey number for every
+pair of nonempty star forests. The claim is accepted because this corpus
+rebuilt the proof, replayed it in the kernel and had its statement
+reviewed.
 
 ***

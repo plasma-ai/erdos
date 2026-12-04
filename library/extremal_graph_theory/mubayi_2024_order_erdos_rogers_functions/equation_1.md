@@ -8,7 +8,7 @@ desc: |
   the bound is Shearer's Corollary 1, read on the page images of his paper,
   of which no file is held.
 created: 2026-09-18T06:05:00Z
-updated: 2026-11-29T21:56:51Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 ***
@@ -23,7 +23,8 @@ neighborhood of a vertex of degree $d$ is a $K_s$-free induced subgraph.
 Therefore for all $s\ge3$,
 $$
 f_s(n)=\Omega\Bigl(\frac{\sqrt{n\log n}}{\log\log n}\Bigr). \tag{1}
-$$"
+$$
+"
 
 The paper's [19] is J. B. Shearer, *On the independence number of sparse
 graphs*, Random Structures Algorithms 7 (1995), 269--271 (its reference

@@ -31,7 +31,7 @@ The table below names every mathematical input relative to either root.
 The manifest retains mathematical selections; private revision and operating
 identity records are separate from this mathematical report.
 
-The two assigned pins resolved, the charter and recorded subject pin agreed,
+The two assigned pins resolved, the commission and recorded subject pin agreed,
 and the supplied files matched their frozen manifests. The subject remained
 unchanged throughout the examination. The reviewer did not extract a source
 from Git or inspect the full manuscript archive. The manifest's repository
@@ -64,7 +64,7 @@ against an unlisted archive or PDF.
 
 The operating reading was separate: README, the run's operating instructions and
 both verification contracts in full; anatomy at Claims, Evidence, Tiers and
-Project claims; the research guide at Reading only; the permitted charter,
+Project claims; the research guide at Reading only; the permitted commission,
 configuration, steps, effective-settings record, command help and relevant
 operating skills. For report preparation, math_authoring was read in full,
 weaving at its relationship/authoring and fence sections, and evidence at

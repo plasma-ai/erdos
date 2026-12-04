@@ -6,7 +6,7 @@ desc: |
   receipt per record for the nineteen Conjectures.io solutions replayed in
   the kernel from an empty environment; all nineteen passed.
 created: 2026-10-14T01:27:55Z
-updated: 2026-12-04T00:40:19Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 # Kernel replays of nineteen Conjectures.io solutions
@@ -170,7 +170,9 @@ reaches, are identical in `Challenge` and `Solution`. Last,
   commit to the toolchain (the Mathlib requirement, the toolchain file, a shared
   packages folder, and support files whose Mathlib API changed, as
   Conjectures.io's later port of formal-conjectures changes them, or that
-  import Mathlib modules the pinned Mathlib lacks).
+  import Mathlib modules the pinned Mathlib lacks). `fc_8432eac9.diff` also
+  removes the library `FormalConjecturesAnswerPostpone`, which builds the same
+  problem files with the answer option set to postpone.
 - The proof-side port of a solution file, `solution_<record>/port.diff` under
   `../assets/`, for the eight records `records.tsv` names, quotes the reserved
   solution file, so the library does not hold it; the driver stops and names it.

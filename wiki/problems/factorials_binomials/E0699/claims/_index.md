@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 699, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:37:55Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/factorials_binomials/E0699/claims
@@ -24,6 +24,6 @@ $i\ge4$ allows only finitely many. They leave $i=3$ open.
 $\binom ni$ and $\binom nj$, and at $i=3$ no bad triple has $n\le10^{19}$,
 $v_2(n)\le48$ or at most two primes dividing $(n-2)/2$; computer-assisted,
 building on van Doorn and Rocca's unreviewed manuscripts, author-recorded at
-tier 0, catalog acceptance pending.
+tier 0, acceptance here pending.
 
 ***

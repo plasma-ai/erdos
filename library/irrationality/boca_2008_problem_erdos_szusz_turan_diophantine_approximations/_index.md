@@ -5,7 +5,7 @@ desc: |
   approximation problem for all parameters, according to its abstract.
 license: reserved
 created: 2026-09-23T23:27:34Z
-updated: 2026-10-08T01:50:18Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # irrationality/boca_2008_problem_erdos_szusz_turan_diophantine_approximations
@@ -27,5 +27,8 @@ and $c>1$. By the abstract, this completes the evaluation asked for in
 existence result of Kesten and Sós and Kesten's explicit computation for
 $Ac\le1$. This card records DOI metadata and the abstract; the full paper has
 not been read here.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Bears on.** [[../wiki/problems/irrationality/E1001/_index|Problem 1001: explicit limit]].

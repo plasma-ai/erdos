@@ -3,7 +3,7 @@ name: number_theory
 title: "Other Number Theory"
 desc: "Sources filed under Other Number Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-29T07:51:26Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # Other Number Theory
@@ -251,9 +251,9 @@ Graham and the gap question on sums of powers of q with Joó.
 190-section book in six parts (primes, divisibility, additive number theory,
 Diophantine equations, sequences of integers, none of the above) stating
 results and conjectures, mostly with references and without proofs; cited on
-95 problem pages, from the Erdős--Turán Sidon and basis questions of C9 and
-the nonaveraging sets of C16 to the barriers, totient iterates and weird
-numbers of part B and the 3x+1 problem of E16.
+problem pages from the Erdős--Turán Sidon and basis questions of C9 and the
+nonaveraging sets of C16 to the barriers, totient iterates and weird numbers
+of part B and the 3x+1 problem of E16.
 
 [[number_theory/halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/_index|halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/]]: Halász's 1977 bounds on how many of the 2^n signed sums of n vectors in
 d-space can fall into one unit ball: 2^n n^{-d/2} for d-dimensional

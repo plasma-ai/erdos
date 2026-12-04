@@ -5,17 +5,15 @@ desc: "Source notes for Problem 617: Kara: Machine verification of the fixed r=5
 tags: []
 sources: []
 created: 2026-09-24T22:18:26Z
-updated: 2026-11-27T00:30:32Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Kara: Machine verification of the fixed r=5 case of Erdős Problem 617
 
 
-[Full paper in Markdown](../../../../library/extremal_graph_theory/kara_2026_machine_verified_fixed_r5_erdos_617/_index.md).
+[Library card](../../../../library/extremal_graph_theory/kara_2026_machine_verified_fixed_r5_erdos_617/_index.md).
 
 ***
-
-[Full paper in Markdown](../../../../library/extremal_graph_theory/kara_2026_machine_verified_fixed_r5_erdos_617/_index.md).
 
 Ramazan Kara, "Machine verification of the fixed r=5 case of Erdős Problem
 617," preprint and formal-verification artifact, 2026.

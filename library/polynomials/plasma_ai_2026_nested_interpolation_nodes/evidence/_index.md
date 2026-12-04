@@ -5,7 +5,7 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs and
   this corpus's verification records.
 created: 2026-12-02T23:06:00Z
-updated: 2026-12-02T23:39:55Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence
@@ -49,3 +49,6 @@ With Mathlib's prebuilt cache the whole run took six minutes on the machine of
 the receipt; allow several GB of disk. A successful run checks the formal proof
 terms; it does not by itself check that their statements express the intended
 mathematics.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

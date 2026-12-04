@@ -10,7 +10,7 @@ desc: |
   one is rejected and one is added; the lead is reviewed once the required
   text lands, research state ready; no tier is assigned.
 created: 2026-10-03T07:54:57Z
-updated: 2026-12-03T23:24:07Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 ***
@@ -182,7 +182,7 @@ A report passes when its subject block resolves (date, paths and the
 extraction's relation to them), it states independence facts and
 exposures, restates the route with its quantifiers, gives a verdict on
 every mathematical statement of the extraction with the verdict words in
-full, states its cycle, and names no person, seat, session or harness.
+full, states its cycle, and names no person, agent, session or harness.
 **The report passes.**
 
 - Independence: stated by role and model, with the refutation charge, the
@@ -208,7 +208,7 @@ full, states its cycle, and names no person, seat, session or harness.
   occurrences; refuted-as-stated is written in full twice (L5 and the
   Verdict); neither is abbreviated; proof defective; statement unresolved
   does not occur, rightly, since no proof failed.
-- Names: none of a person, seat, session, channel, tool harness or private
+- Names: none of a person, agent, session, channel, tool harness or private
   path; no commit id or hash (the external manuscript's commit is
   mentioned as a fact about the lead's citation and not reproduced); the
   model is named as the existing records name it; the thirteen lines wider

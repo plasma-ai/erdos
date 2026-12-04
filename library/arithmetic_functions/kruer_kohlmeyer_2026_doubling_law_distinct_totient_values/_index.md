@@ -7,7 +7,7 @@ desc: |
   up to x satisfies V(2x)/V(x) -> 2, the first question of Problem 416.
 license: reserved
 created: 2026-09-28T03:08:55Z
-updated: 2026-11-26T21:13:16Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 # Kruer–Kohlmeyer: Erdős Problem 416(i), the doubling law for distinct totient values
@@ -27,7 +27,7 @@ stated as a summary of Lean declarations, not proved in prose.
 
 [[arithmetic_functions/kruer_kohlmeyer_2026_doubling_law_distinct_totient_values/theorem_1_1|theorem_1_1]]: The number V(x) of distinct totient values up to x satisfies V(2x)/V(x) -> 2
 as real x -> infinity, proved by the Lean file the bounty site Conjectures.io
-accepted, read here as text only.
+accepted, read here as text, and rebuilt and replayed in the kernel.
 
 ***
 
@@ -134,9 +134,13 @@ and
 The proofs of Lemma 2.1 and Lemma 5.1 and the §5 deduction of Theorem 1.1
 from Proposition 4.1 were checked here and are reworked on their result pages.
 What remains unchecked is Proposition 4.1 itself, whose proof exists only in
-the Lean file: its analytic body was not read beyond the lines named above, so
-Theorem 1.1 rests on Conjectures.io's kernel acceptance, and its standing here
-is that acceptance, not a local check.
+the Lean file: its analytic body was not read beyond the lines named above.
+Theorem 1.1 stands here on the local rebuild and kernel replay of the file,
+which the
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/receipt_e0416_51923647|replay receipt]]
+records, and on the
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_4/_index|graded review of the statement]],
+which found the target to be the first question of Problem 416 and no other.
 
 ## Overview
 
@@ -221,8 +225,8 @@ the second question: the normalizing mass $H(y)$ of §4.3 is a device of the pai
 count and, as the PDF says, not asserted to be a full asymptotic formula for
 $V(y)$, so the page-level status of Problem 416 is unchanged by this source. The
 reusable pieces are Lemma 2.1 and Lemma 5.1, both elementary and checked here,
-and the architecture of §§3–4, whose correctness rests on Conjectures.io's
-kernel.
+and the architecture of §§3–4, whose correctness rests on the Lean file's
+kernel replay here.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

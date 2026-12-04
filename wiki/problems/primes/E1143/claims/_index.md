@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 1143, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/primes/E1143/claims
@@ -19,6 +19,6 @@ exactly $2k$. The claim is pending acceptance.
 [[problems/primes/E1143/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Over all sets of $u$ primes with largest member $P$, the fewest
 once-counted multiples in a block of $\lfloor\alpha P\rfloor$ integers is
 exactly $\lceil2\sqrt u\rceil$ for $2<\alpha<3$ and every $u$;
-author-recorded at tier 0, catalog acceptance pending.
+author-recorded at tier 0, acceptance here pending.
 
 ***

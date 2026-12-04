@@ -8,7 +8,7 @@ desc: >
   Schinzel's appendix treats arithmetic-progression analogues.
 license: reserved
 created: 2026-10-14T23:03:05Z
-updated: 2026-10-14T23:06:55Z
+updated: 2026-12-04T01:56:32Z
 ---
 
 # Ulas: A note on Erdős–Straus and Erdős–Graham divisibility problems (with an appendix by Andrzej Schinzel)
@@ -177,8 +177,10 @@ problem's $n\ge22$.
 and $n$ are the paper's $n$ and $k$. Table 4 (p. 593) reports, from a search
 up to $2^{30}$, the least witness for each of the problem's $k$ from $2$ to
 $9$. These eight values are the terms $a(2)$ to $a(9)$ of the OEIS entry
-A375077 that the problem's claim pages record and credit to contributors from
-2024 to 2026; the paper printed them in 2013. Its rows for $k=0$ and $k=1$
+A375077 that the problem's later claim pages record from contributors of 2024
+to 2026; the paper printed them in 2013, and
+[[../wiki/problems/factorials_binomials/E0396/claims/2013_01_25_ulas|Ulas's claim page]]
+records the table for the problem. Its rows for $k=0$ and $k=1$
 are not least under the paper's definition, as
 [[diophantine_problems/ulas_2013_note_erdos_straus_erdos_graham/table_4|the Table 4 page]]
 explains. Theorem 3.2 (p. 592) gives infinitely many $n$ for $k=0$, Theorem

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:27:39Z
-updated: 2026-10-03T01:54:44Z
+updated: 2026-12-04T01:47:33Z
 ---
 
 # Reviews and grade of the Problem 1171 reconstructions
@@ -121,3 +121,7 @@ graded by
 [[research/erdos_1171/evidence/verify/connections_grade|the connections grade]],
 which passes all eleven reports, accepts sixteen corrections, and assigns no
 tier.
+
+The lead page
+`wiki/research/leads/graph_targets_under_martin_axiom/_index.md` that the
+connections grade and the Problem 597 review read is not held.

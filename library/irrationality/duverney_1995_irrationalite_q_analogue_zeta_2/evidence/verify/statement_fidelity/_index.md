@@ -5,7 +5,7 @@ desc: |
   Accepted independent comparison of the frozen Duverney extraction and
   E0250 specialization with the primary note; full proof review is excluded.
 created: 2026-09-17T12:29:42Z
-updated: 2026-12-04T00:40:19Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Focused statement-fidelity review
@@ -45,7 +45,7 @@ four `subjects/*.txt` copies unmodified, at
 inputs by path at the earlier working revision of 2026-09-17 and byte count,
 labels that date and those paths as that revision's, names the frozen copy of
 each reviewed text in its `frozen_copy` field, and names the PDF by path and
-byte count as the comparator identity (Git LFS records its digest). The four
+byte count as the comparator identity; the PDF is not held. The four
 frozen plain-text copies the manifest names, each byte-identical to its copy in
 that filing except that the PDF's SHA-256 value in `subjects/_index.txt` was
 replaced by a removal marker on 2026-10-02, are not held in the repository; the
@@ -72,8 +72,7 @@ on 2026-09-17 (UTC).
 The report gives the printed/file-page correspondence and an ordinary Poppler
 rendering recipe. Its section 1 table, its section 9 recipe and the manifest
 name the PDF at the frozen state's path; a copy of that size fetched from the
-same address, placed at that path, recovers the examined PDF, without private
-branches or working directories.
+same address, placed at that path, recovers the examined PDF.
 
 The [report](report.txt) and the manifest here are migrated copies of the filing
 of 2026-09-17, edited in place under `AGENTS.md` convention 9 (Paths and dates,
@@ -87,7 +86,7 @@ now stands in the sentence below the table; the pointer's git blob id; and the
 section 1 sentences matching blob and content identities against the manifest,
 now identity by path at the frozen revision. Section 9's byte-count-and-SHA-256
 check now names the `subjects/*.txt` copies, which are not held, and the PDF's
-size and, since 2026-10-02, its Git LFS pointer in place of its SHA-256. Section
+size, without its SHA-256. Section
 2 is reduced to its independence facts: the reviewer's attribution and exposure,
 the actual mathematical reading, the guidance read and not read, and the
 exclusions; its pin of the operating set to a commit that is not an object in
@@ -114,6 +113,14 @@ rewrapped, and the sentence on what the reviewer read names the run's operating
 instructions and guides by neutral phrases; in `subject.json`, the `provenance`
 label names that date and those paths as that revision's. No statement, subject,
 path, scope, date or verdict changes with these edits.
+
+In `report.txt`, the sentences that name the PDF's Git LFS pointer or the copy
+of its bytes that the reviewer read say that the library does not hold the PDF
+and name it by path and byte count, and the marker on line 41 of
+`subjects/_index.txt` is named as a removal marker; in `subject.json`, the
+`git_storage` value of the PDF's entry and the end of the `provenance` label
+say that the PDF is not held. No statement, check, scope, date or verdict
+changes.
 
 ## Acceptance and independence
 

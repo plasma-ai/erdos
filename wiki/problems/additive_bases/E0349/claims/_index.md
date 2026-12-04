@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 349, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:51:25Z
-updated: 2026-10-19T10:58:49Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/additive_bases/E0349/claims
@@ -42,6 +42,6 @@ $t>0$ below the golden ratio. Plasma AI's internal review graded it sound; it st
 [[problems/additive_bases/E0349/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI's deduction from the accepted base-two two-ray theorem makes
 $\lfloor t\alpha^n\rfloor$ complete for every $t>0$ at each base
 $\alpha=2^{1/m}$ with $m\ge2$, at tier 1 on an independent examination and
-a separate passing grade; catalog acceptance is pending.
+a separate passing grade; acceptance here is pending.
 
 ***

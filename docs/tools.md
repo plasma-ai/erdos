@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-12-03T23:33:50Z
+updated: 2026-12-04T03:33:52Z
 ---
 
 # tools
@@ -26,10 +26,14 @@ repository root, install with
 below with `uv run --no-sync` to use that environment. Verify the suite with
 `uv run --no-sync python -m pytest` from the same root. The root
 `pyproject.toml` holds the tooling block: the dependency groups (`evidence`,
-`test`, `lint`, `type`, `docs`, `security`) and the four-worker pytest default
-(`-n 4`). Everything computes with exact integer and `fractions.Fraction`
-arithmetic -- no floats anywhere. `tools/README.md` documents the package
-itself; this page records the contracts contributors build against.
+`test`, `lint`, `type`) and the four-worker pytest default (`-n 4`). The
+package's own primitives and checks compute with exact integer and
+`fractions.Fraction` arithmetic and no floats; its one float is the evidence
+runner's polling interval. Evidence programs are not all exact: some use floats,
+in printed diagnostics and also in comparisons that decide a check, under
+[[evidence]] "Local executable evidence" (exact arithmetic or justified error
+bounds where the conclusion requires them). `tools/README.md` documents the
+package itself; this page records the contracts contributors build against.
 
 ## Library surface
 
@@ -266,11 +270,9 @@ exit 1 as "failures reported" and keeps going.
   prepended to `PYTHONPATH` so `import tools` resolves to the checkout being
   run, `PYTHONDONTWRITEBYTECODE=1`, and `PYTHONOPTIMIZE` removed. Two preflights
   fail the command before any program starts: a child must `import tools`, and
-  no file under the mathematics wiki or the library may be a Git LFS pointer,
-  unless the checkout's `.lfsconfig` excludes its path from fetches: such a
-  placeholder is counted in a note on stderr, and a program that reads one
-  fails, so it runs in a checkout that holds the file. The third-party packages
-  the programs import form the `evidence` dependency group, a default group that
+  no file under the mathematics wiki or the library may be a Git LFS pointer.
+  The third-party packages the programs import form the `evidence` dependency
+  group, a default group that
   `uv sync --locked --group test --group lint --group type` installs; a failure
   ending in `ModuleNotFoundError` reads
   `missing module X (sync the evidence group)` and is still a FAIL.
@@ -494,13 +496,9 @@ check. Import them with `from tools import Checker, evidence_parser`.
 repository tooling (`tools.core.gate`, `tools.core.evidence`,
 `tools.core.audits`, `tools.core.ledger`, `tools.core.claim_refs`,
 `tools.core.problem_layout`, `tools.core.problem_claims`, `tools.core.reflint`,
-`tools.core.files`) and the trusted-process supervisor `tools.util.supervision`,
-documented in `tools/README.md`. Evidence arithmetic follows [[evidence]] --
-"Use exact arithmetic or justified error bounds when the conclusion requires
-them." -- and that rule governs here. The shared text's no-floats sentence
-describes mathematical computation: `tools.util.supervision` records wall-clock
-seconds, its watchdog intervals and its `grace_seconds` limit as floats, none of
-which enters a mathematical decision, and that scope governs here.
+`tools.core.files`), documented in `tools/README.md`. Evidence arithmetic
+follows [[evidence]] -- "Use exact arithmetic or justified error bounds when the
+conclusion requires them." -- and that rule governs here.
 
 Claim-specific mathematics and exact inputs stay beside their research or theory
 owner. Shared code belongs here only when several consumers need the same
@@ -644,24 +642,24 @@ slot-named library page with no PDF beside it is a page and stays in.
 The leg fails on retired names and broken links. First, one of the ten
 conventions page names (`anatomy`, `approach_vetting`, `compiler_trust`,
 `evidence`, `lean_authoring`, `math_authoring`, `research`, `tools`,
-`verification`, `weaving`), retired from `wiki/` when the conventions folder,
-then named `wiki/`, became `docs/`, exists at the top of the mathematics wiki
-`wiki/` as a file or a symlink, or is named as `wiki/<stem>` in any form (a
-plain path, a wikilink, an inline link) outside the dated note's mapping table
-in `docs/verification.md`, which sits between the marker comments
-`<!-- swap note 2026-10-05 -->` and `<!-- end swap note -->`. Second, a marker
-is left unclosed. Third, an inline Markdown link or link reference definition
-has an absolute target, a relative target that climbs above the repository root
-at any step, whatever exists outside the clone, or a relative target that does
-not resolve on disk from the page's folder, spelled as the entry is on disk,
-with any `#anchor` and trailing sentence punctuation dropped. The filed
-verification records under `evidence/**/verify/` get the retired-names check
-only: a record's links are the examined revision's and stay as written. Fenced
-code, HTML comments, code spans, math spans and wikilinks are not link contexts;
-the wiki tool's lint owns the wikilinks, and each wiki leg of the gate reads
-`wiki lint --json` and fails on a stale wikilink (a `link_stale` note) as on any
-lint issue, such as a relative or outside link. Folder links are checked only
-for folders the wiki indexes; a link to an excluded folder goes unchecked.
+`verification`, `weaving`), the pages under `docs/` that older text names under
+`wiki/`, exists at the top of the mathematics wiki `wiki/` as a file or a
+symlink, or is named as `wiki/<stem>` in any form (a plain path, a wikilink, an
+inline link) outside the table of older names in `docs/verification.md`, which
+sits between the marker comments `<!-- swap note 2026-10-05 -->` and
+`<!-- end swap note -->`. Second, a marker is left unclosed. Third, an inline
+Markdown link or link reference definition has an absolute target, a relative
+target that climbs above the repository root at any step, whatever exists
+outside the clone, or a relative target that does not resolve on disk from the
+page's folder, spelled as the entry is on disk, with any `#anchor` and trailing
+sentence punctuation dropped. The filed verification records under
+`evidence/**/verify/` get the retired-names check only: a record's links are the
+examined revision's and stay as written. Fenced code, HTML comments, code spans,
+math spans and wikilinks are not link contexts; the wiki tool's lint owns the
+wikilinks, and each wiki leg of the gate reads `wiki lint --json` and fails on a
+stale wikilink (a `link_stale` note) as on any lint issue, such as a relative or
+outside link. Folder links are checked only for folders the wiki indexes; a link
+to an excluded folder goes unchecked.
 
 The leg also checks the standings the research layer cites. A page under
 `wiki/research/` or `wiki/theory/`, outside evidence records, refutation records
@@ -777,10 +775,16 @@ claim pages before checking; repeatable `--problem E<nnnn>` selections scope the
 write and the check alike. The leg's detail shows the first ten findings and the
 number of dependences on library result pages; `erdos problem-claims`, with
 `--settled` when the gate ran in release mode, lists them all, each dependence
-with its read status. The leg reads frontmatter and the two labeled paragraphs
-only; it assesses no mathematics and awards no standing. The module
-`tools.core.problem_claims` is shared, repository-neutral code, so it knows no
-problem numbering, no area list and nothing of erdosproblems.com.
+with its read status. A result page gives its read status in a paragraph that
+opens with the bold label `**Read status` or `**Read depth` (`**Read depth.**`,
+`**Read status: claims checked.**`), or in the first paragraph under a heading
+that opens "Read status" or "Read depth" (`## Read depth`); the check takes the
+first such paragraph on the page and reports its first sentence, without the
+label, or `not stated` when the page has none. The leg reads frontmatter, the
+two labeled paragraphs and those read-status paragraphs only; it assesses no
+mathematics and awards no standing. The module `tools.core.problem_claims` is
+shared, repository-neutral code, so it knows no problem numbering, no area list
+and nothing of erdosproblems.com.
 
 #### Incoming-library scope
 

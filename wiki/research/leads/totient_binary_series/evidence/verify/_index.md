@@ -6,7 +6,7 @@ desc: |
   2026-10-03 and its distinct grade, which records pass and assigns no tier.
 problems: [249]
 created: 2026-10-03T08:06:34Z
-updated: 2026-12-03T23:25:47Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Blind first review and grade
@@ -47,3 +47,10 @@ earlier review of it exists. Both records read the folder's mathematical
 subpages, evidence pages and retained assets from the tree of that date; neither
 reviews the claim card of L16 or the held sources. The lead page's Current
 review section states where its current text differs from the reviewed text.
+
+In the filed grade, words of the run's vocabulary are replaced by neutral ones;
+no statement, scope, date or verdict changes.
+
+The record of another lead that the review read for the shape of its own,
+`wiki/research/leads/periodic_cell_face_certificates/evidence/verify/lead_periodic_cell_face_certificates_rereview.md`,
+is not held.

@@ -3,7 +3,7 @@ name: ramsey_theory
 title: "Ramsey Theory"
 desc: "Sources filed under Ramsey Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-18T10:18:12Z
+updated: 2026-12-04T04:57:48Z
 ---
 
 # Ramsey Theory
@@ -627,11 +627,20 @@ exactly two isomorphism classes by the parity of the signs of the joinings,
 and the identification of the even class with the finite-field coloring and
 the odd class with the computer-found one.
 
+[[ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/_index|lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/]]: Colors complete graphs and hypergraphs over finite fields to prove
+tk^2+1 <= r_k(K_{2,t+1}) <= tk^2+k+2 for t and k powers of one prime and
+r_k(C_4) >= k^2+2 for every prime power k, with hypergraph analogues.
+
 [[ramsey_theory/leader_2024_monochromatic_sumsets_countable_colourings_abelian_groups/_index|leader_2024_monochromatic_sumsets_countable_colourings_abelian_groups/]]: Shows every abelian group with no element of order 4 has a countable
 coloring with no monochromatic sumset X+X even for X of size two.
 
 [[ramsey_theory/lee_2017_ramsey_numbers_degenerate_graphs/_index|lee_2017_ramsey_numbers_degenerate_graphs/]]: Proves the 1973 Burr-Erdos conjecture that every d-degenerate graph on n
 vertices has Ramsey number linear in n.
+
+[[ramsey_theory/leshner_2026_size_ramsey_numbers_star_forests/_index|leshner_2026_size_ramsey_numbers_star_forests/]]: Robert Leshner's Lean 4 development whose theorem Erdos561.erdos_561 states
+the exact size Ramsey number of two star forests, the formula of Problem
+561; held here at its pinned commit, with the records of its rebuild and
+kernel replay of 2026-12-04 and of the graded review of its statement.
 
 [[ramsey_theory/li_2023_two_source_extractors_asymptotically_optimal_entropy/_index|li_2023_two_source_extractors_asymptotically_optimal_entropy/]]: Builds explicit two-source extractors for asymptotically optimal
 logarithmic min-entropy, giving explicit graphs whose clique and

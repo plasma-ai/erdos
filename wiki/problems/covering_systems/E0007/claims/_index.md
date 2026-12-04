@@ -4,7 +4,7 @@ desc: The 13 claim pages of Problem 7, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T11:52:14Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/covering_systems/E0007/claims
@@ -53,6 +53,6 @@ development has not been built here.
 
 [[problems/covering_systems/E0007/claims/2026_09_13_schroeder|2026_09_13_schroeder]]: A pending author claim excludes distinct odd covering systems whose periods have fewer than 9 distinct prime divisors, with arbitrary prime powers allowed.
 
-[[problems/covering_systems/E0007/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: A distinct odd family whose classes with 73-smooth moduli leave at least a quarter of the reduced small-prime box uncovered cannot cover the integers, by an exact-loss large-prime tail; author-recorded at tier 0, catalog acceptance pending.
+[[problems/covering_systems/E0007/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: A distinct odd family whose classes with 73-smooth moduli leave at least a quarter of the reduced small-prime box uncovered cannot cover the integers, by an exact-loss large-prime tail; author-recorded at tier 0, acceptance here pending.
 
 ***

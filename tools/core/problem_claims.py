@@ -93,7 +93,12 @@ _COARSE_DATE = re.compile(r'\d{4}(?:-(?:0[1-9]|1[0-2]))?')
 _URL = re.compile(r'https?://\S+')
 _WIKILINK = re.compile(r'\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]')
 _LABEL = re.compile(r'^ {0,3}\*\*(Covers|Depends on)\.\*\*(?=\s|$)', flags=re.M)
-_READ_STATUS = re.compile(r'^ {0,3}\*\*Read (?:status|depth)[.:]?\*{0,2}:?', flags=re.M)
+#: a read-status paragraph opens with the bold label or stands under such a heading
+_READ_STATUS = re.compile(
+    r'^ {0,3}(?:\*\*Read (?:status|depth)[.:]?\*{0,2}:?'
+    r'|(?P<heading>#{1,6} +Read (?:status|depth)\b[^\n]*\n))',
+    flags=re.M,
+)
 _FENCE = re.compile(r'^ {0,3}(`{3,}|~{3,})')
 _FRONTMATTER_LINE = re.compile(r'^(status|claim):[^\n]*$', flags=re.M)
 #: the keys a problem page must not carry (they belong to its claims)
@@ -965,16 +970,22 @@ def _read_status(page: pathlib.Path) -> str:
     """Return the read status a library result page states, or ``not stated``.
 
     The status is the first sentence of the page's read-status paragraph (the
-    paragraph opening ``**Read status: ...**`` or ``**Read depth.** ...``),
-    without the label and the bold markers. A sentence ends at a period before a
-    capital letter or the paragraph's end, so a page reference such as ``p. 3``
-    or ``pp. 3--4`` does not end it.
+    paragraph opening ``**Read status: ...**`` or ``**Read depth.** ...``, or
+    the first paragraph under a heading that opens ``Read status`` or ``Read
+    depth``), without the label and the bold markers. A sentence ends at a
+    period before a capital letter or the paragraph's end, so a page reference
+    such as ``p. 3`` or ``pp. 3--4`` does not end it.
     """
     visible = _visible(_body(page.read_text(encoding='utf-8')))
     match = _READ_STATUS.search(visible)
     if match is None:
         return 'not stated'
     paragraph = visible[match.end() :]
+    # take the block under a heading, which states nothing when it is a heading
+    if match['heading']:
+        paragraph = paragraph.lstrip()
+        if paragraph.startswith('#'):
+            return 'not stated'
     end = re.search(r'\n[ \t]*\n', paragraph)
     if end is not None:
         paragraph = paragraph[: end.start()]

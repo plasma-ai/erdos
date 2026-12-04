@@ -11,14 +11,14 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T04:08:45Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 462
 
 [[problems/primes/_index|..]]
 
-[[problems/primes/E0462/claims/_index|claims/]]: Claims about the weighted sum of least prime factors in short intervals.
+[[problems/primes/E0462/claims/_index|claims/]]: The 1 claim page of Problem 462, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -115,8 +115,9 @@ at least $(\delta/2)y$ such semiprimes eventually. One rough witness is far too
 little.
 
 This is a complete author quantitative reduction. The source-reported
-almost-every-window estimate does not remove exceptional windows, and its
-manuscript was not inspected. The held
+almost-every-window estimate does not remove exceptional windows. Zhang's
+preprint was read at its theorem statements and at the use of its Hypothesis
+1.6 in Section 5, as the Current assessment records. The held
 [[../library/primes/granville_1995_harald_cramer_distribution_prime_numbers/_index|statement
 of Maier's irregularity theorem]] supports the already-recorded objection to
 the quoted uniform prime-count hypothesis. An argument using composites in

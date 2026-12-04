@@ -6,10 +6,11 @@ desc: |
   that the largest family of subsets of the first N integers with pairwise
   nonempty arithmetic progression intersections has N squared over 2 plus O(N)
   members, Szabó's linear-error asymptotic and not the exact value, with no
-  refereed publication and Conjectures.io's kernel check not repeated here.
+  refereed publication; the file was rebuilt and its target replayed in the
+  kernel here.
 license: reserved
 created: 2026-09-28T02:57:24Z
-updated: 2026-11-27T03:33:30Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 # JenW1N: Lean proof of Szabó's linear-error asymptotic for Problem 272

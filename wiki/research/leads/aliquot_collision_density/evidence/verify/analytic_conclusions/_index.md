@@ -3,7 +3,7 @@ name: research/leads/aliquot_collision_density/evidence/verify/analytic_conclusi
 title: Independent review and grade of the analytic conclusions
 desc: Accepted analytic collision results with exact frozen inputs, a qualified prose correction, source limits and a separate independence ruling.
 created: 2026-10-16T23:12:27Z
-updated: 2026-10-16T23:12:27Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Independent review and grade of the analytic conclusions
@@ -62,4 +62,7 @@ and symbolic derivations supply the evidence; the separate executable census
 supplies no part of this verdict. Filing adds only wiki frontmatter and the
 associated generated heading to the public report and grade. Their mathematical
 bodies, scope, dates and verdicts are unchanged, and all six submitted snapshots
-are byte-exact. Operational records and raw communications stay private.
+are byte-exact. The one exception is that in the public and submitted grade,
+words of the run's vocabulary are replaced by neutral ones; no statement,
+scope, date or verdict changes. Operational records and raw communications
+stay private.

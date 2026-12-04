@@ -6,7 +6,7 @@ desc: |
   arithmetic and reconstruction findings, and qualified assessment of the
   supplied independence evidence.
 created: 2026-10-15T02:28:16Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Independent grade of the L25 whole-claim examination
@@ -108,12 +108,12 @@ The operating standards read include `README.md`; `docs/anatomy.md`,
 `docs/verification.md` and the run's verification guidance in full;
 the run's operating instructions; the run's research guidance, “Reading”; and
 `docs/evidence.md`, `docs/math_authoring.md`, and `docs/weaving.md` in full.
-The commissioned charter, steps, accepted settings, and needed installed
-operating instructions were checked before use. Their examples did not enlarge
-the mathematical read set. The grader's subscription checks were empty before
-mathematical reading and at the subsequent examination boundary. No excluded
-exposure occurred in the grading context. A content-free operating defect notice
-was sent; no response or mathematical steering was read.
+The commissioned operating instructions, steps, accepted settings, and needed
+installed operating instructions were checked before use. Their examples did not
+enlarge the mathematical read set. The grader's subscription checks were empty
+before mathematical reading and at the subsequent examination boundary. No
+excluded exposure occurred in the grading context. A content-free operating
+defect notice was sent; no response or mathematical steering was read.
 
 The original reviewer's declaration of fresh context and no prior authorship or
 collaboration is consistent with the supplied separate launch record. Its

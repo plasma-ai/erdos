@@ -3,7 +3,7 @@ name: theory/analysis/L164_all_sequence_span_deviations/evidence/verify/whole_st
 title: "Independent grade of the one-sided whole-statement report"
 desc: Independent PASS grades for the unchanged one-sided review and its four assigned conclusions, with separate mathematical and independence findings.
 created: 2026-10-15T20:39:29Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Independent grade of the one-sided whole-statement report
@@ -114,7 +114,7 @@ The startup records support a fresh review context rather than a
 continuation of author work. The probe receives only a content-free request
 to reply “ok.” The main examination receives generic operating instructions,
 the supplied AGENTS instructions, and the frozen commission with its three
-core steps. The step prompts match the original charter and steps apart
+core steps. The step prompts match the original commission and steps apart
 from runtime substitutions. The visible native compaction context repeats
 already received material and the reviewer's own continuation. No added
 mathematical encouragement, sibling verdict, author plan or substantive

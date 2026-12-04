@@ -3,7 +3,7 @@ name: research/leads/linear_bipartization_countable_coloring/evidence/verify/who
 title: Grade of the whole-conclusion linear-bipartization review
 desc: Full conditional PASS grades of the frozen E111 whole-conclusion report, with independent mathematics, an immateriality ruling on the reviewer exposure, and unresolved grader eligibility and durable-filing conditions.
 created: 2026-10-17T09:54:30Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Grade of the whole-conclusion linear-bipartization review
@@ -167,8 +167,8 @@ Before mathematical reading, a section-heading locator over a named
 operating guide also displayed titles of sections beyond the
 commissioned extraction guidance. These titles concerned writing a
 commission, composing stages, a source handoff, checking an
-environment, launching a leaf and adding a small fleet. No body from
-those additional sections was displayed by that locator. The grader
+environment, starting a single agent and adding a small group of agents. No body
+from those additional sections was displayed by that locator. The grader
 disclosed the event immediately and continued only within the closed
 inputs. The later read of the supplied exposed-section copy was
 expressly permitted primary evidence for judging the reviewer.

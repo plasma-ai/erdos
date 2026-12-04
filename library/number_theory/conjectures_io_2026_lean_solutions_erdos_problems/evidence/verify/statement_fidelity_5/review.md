@@ -9,7 +9,7 @@ desc: |
   lemma against one sentence of the Problem 108 claim page, with three defects
   of its assignment disclosed.
 created: 2026-11-29T07:20:47Z
-updated: 2026-11-29T07:20:47Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Statement-fidelity review of four Conjectures.io targets and one lemma
@@ -39,7 +39,7 @@ report.
 
 The subject is the text of these eight corpus pages, frozen at
 2026-11-29T06:09:03Z and cut on 2026-11-29 (UTC) to a reviewer's subject, plus
-six lines of one held file at the same freeze:
+six lines of one Conjectures.io solution file:
 
 - `wiki/problems/extremal_graph_theory/E0579/claims/2026_10_03_jordan.md` (F1)
 - `wiki/problems/extremal_graph_theory/E0579/_index.md` (Problem 579)
@@ -50,15 +50,18 @@ six lines of one held file at the same freeze:
 - `wiki/problems/graph_coloring/E0944/_index.md` (Problem 944)
 - `wiki/problems/integer_sequences/E1057/claims/2026_10_10_jenw1n.md` (F5)
 - `wiki/problems/integer_sequences/E1057/_index.md` (Problem 1057)
-- `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`,
-  lines 13, 15 and 1797 to 1800 only (the lemma of F3)
+- the solution file of the Conjectures.io record
+  `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+  <https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
+  which the library does not hold, lines 13, 15 and 1797 to 1800 only (the
+  lemma of F3)
 
 The eight pages were read only through the supplied extraction in
 `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_5/extraction/`
 (`index.txt` and the files `01_e0579_claim.txt` to `08_e1057_problem.txt`).
 What was read is the frozen text of those paths, as the extraction's index
-states. The six lines of the held file were read once, with the one command the
-assignment gives.
+states. The six lines of the solution file were read once, with the one command
+the assignment gives.
 
 ### Claim scope and conventions
 
@@ -469,8 +472,8 @@ type and the classical edge count were checked and change nothing.
   `Bounty.target` with the type its `Challenge.lean` gives it in the replay
   environment, and the Problem 108 file compiles there with the lemma as its
   six lines state it; (A2) the words "which the kernel replayed with it" refer
-  to that replay and add nothing; (A3) the preparer searched the held file and
-  found no notation, macro, syntax, instance, attribute or option, that line
+  to that replay and add nothing; (A3) the preparer searched the solution file
+  and found no notation, macro, syntax, instance, attribute or option, that line
   13 is its only `open`, and that none of its declarations is named `girth`,
   `chromaticNumber`, `Colorable`, `coe`, `Subgraph` or `Nonempty`.
 
@@ -644,12 +647,12 @@ the record page and the corpus's own Lean manifest were not reviewed.
 
 ### Restatement
 
-The held file is compiled between `SolutionHeader.lean.txt` (imports
+The solution file is compiled between `SolutionHeader.lean.txt` (imports
 `FormalConjectures.ErdosProblems.«108»` and `TaskSupport`, then
 `namespace Bounty`) and `SolutionFooter.lean.txt` (`end Bounty`). Its line 13
 opens the namespace `SimpleGraph`, and its line 15 declares the universe `u`.
-Line 1797 is a docstring. The header line, line 1798 (held under reserved
-terms; quoted as the assignment permits), is:
+Line 1797 is a docstring. The header line, line 1798 (under reserved terms;
+quoted as the assignment permits), is:
 
 ```lean
 theorem counterexample_family (M : ℕ) :

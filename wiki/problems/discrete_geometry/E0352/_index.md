@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T02:58:00Z
+updated: 2026-12-04T04:07:56Z
 ---
 
 # Problem 352
@@ -120,8 +120,19 @@ formal-conjectures statement file (a research-open theorem with no proof and no
 variants at the commit linked under Formalization), the cited survey and
 chapters and the arXiv listing; on 2026-10-07 the Bulj–Kovač preprint was the
 only paper in them that states the problem and bears on the general case. The
-Lean proof claim appeared later, on 2026-12-03. No formalization has been
-checked and no independent proof review is recorded here.
+Lean proof claim appeared later, on 2026-12-03. A search on 2026-12-04 found
+no full solution earlier than that claim: the erdosproblems.com page and
+[thread](https://www.erdosproblems.com/forum/thread/352), as read that day,
+showed no proof claim, and none of the thread's 17 comments, from 23 December
+2025 to 3 June 2026, claims one; the community database
+[teorth/erdosproblems](https://github.com/teorth/erdosproblems/blob/c1515ff370fa57e80c2122d72eeb4489f3529917/data/problems.yaml#L6588)
+listed the problem as open at its update of 2026-12-03; and in the public
+LeftToSolve project, steps merged from 28 November to 2 December 2026 left
+parts of its reduction open
+([reduction](https://github.com/lefttosolve2/open-math-agents/blob/5d7db8f2ac7ff53d065aa9299ec91a2018dfa8f0/reductions/Erdos352.erdos_352.R1.lean)).
+That search did not cover journals, preprint servers or announcements
+elsewhere. No formalization has been checked and no independent proof review
+is recorded here.
 
 ## Route analysis
 

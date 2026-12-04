@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T20:50:55Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 158
@@ -198,7 +198,8 @@ No independent reproduction of the computation is recorded.
 
 The [[research/sidon_extension_interfaces/infinite_density|infinite sidon
 density and representation conventions]] account records the following scope.
-The implication B2[2]=>bounded difference multiplicity is false.
+The implication from $B_2[2]$ to a bounded number of representations of each
+difference is false.
 
 <!-- BEGIN problem library links -->
 

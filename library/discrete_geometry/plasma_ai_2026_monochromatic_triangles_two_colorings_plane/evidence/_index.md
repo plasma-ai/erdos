@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-18T02:18:16Z
-updated: 2026-10-19T03:06:09Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # discrete_geometry/plasma_ai_2026_monochromatic_triangles_two_colorings_plane/evidence
@@ -31,3 +31,6 @@ The statement-fidelity audit of its challenge statements is filed under
 toolchain under [util/build.sb](util/build.sb), checks it with Comparator and
 replays its five theorems in the kernel; the receipt of the run is under
 `verify/`.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

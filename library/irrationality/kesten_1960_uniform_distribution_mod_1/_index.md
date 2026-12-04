@@ -5,7 +5,7 @@ desc: |
   about logarithmically normalized sums of fractional parts.
 license: reserved
 created: 2026-09-23T23:27:34Z
-updated: 2026-10-08T01:50:33Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # irrationality/kesten_1960_uniform_distribution_mod_1
@@ -22,5 +22,8 @@ This is the historical paper cited for
 the citation and DOI, but no full text or theorem statement has been checked
 here. It does not by itself establish a limit law for the exact spatial
 distribution asked for in the problem.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Bears on.** [[../wiki/problems/irrationality/E1002/_index|Problem 1002: historical reference]].

@@ -29,7 +29,7 @@ under [reviewed/subject](reviewed/subject/manifest.json). The mathematical
 snapshot was frozen on 2026-10-15 at 13:17:10.123503 UTC; the returned report's
 freeze record is dated 15:29:39 UTC; the grading packet was prepared at
 16:42:24 UTC. The commissioned later grading pin, rather than either older
-identity alone, was checked against the rendered charter and resolved. The
+identity alone, was checked against the rendered commission and resolved. The
 operating instructions were separately identity-checked. Those custody facts
 and the exact source map are retained privately, separate from this
 mathematical account.
@@ -106,7 +106,7 @@ probe and the review's own three-step context. The probe received the root
 instructions and a content-free response request; it performed no tool
 calls. The main context's visible incoming user material consists of the
 root instructions and the three commissioned step prompts. Their assignment
-and step bodies match the frozen original charter and steps. The visible
+and step bodies match the frozen original commission and steps. The visible
 developer material is general operating guidance, not mathematical steering.
 The visible replacement contexts at both compactions preserve those same
 received messages; they introduce no other review or author advocacy.

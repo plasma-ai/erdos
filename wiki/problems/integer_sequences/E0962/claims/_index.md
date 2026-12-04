@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 962, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/integer_sequences/E0962/claims
@@ -24,7 +24,7 @@ proof is printed or referenced.
 [[problems/integer_sequences/E0962/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Averaging the multiplier in Erdős and Sárközy's near-square construction
 gives $k(n)<\max(64,(2^{15}n)^{11/28})$ for every $n$, and with Bourgain's
 exponent pair $k(n)\ll_\varepsilon n^{38/97+\varepsilon}$, improving the
-published exponent $2/5$; author-recorded at tier 0, catalog acceptance
+published exponent $2/5$; author-recorded at tier 0, acceptance here
 pending.
 
 ***

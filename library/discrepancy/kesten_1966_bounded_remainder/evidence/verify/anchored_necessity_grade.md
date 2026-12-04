@@ -4,7 +4,7 @@ desc: |
   Distinct passing contract and independence grades, with all findings and
   disclosed limits.
 created: 2026-09-10T07:54:21Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -123,7 +123,7 @@ accepted Ostrowski route is unchanged.
   `evidence.md:72`.
 - One item was disclosure, not breach: the reviewer attempted a read-only
   preimage-identity check that was unavailable. The grader found no demonstrated
-  rule violation. The native rendition removes that private locator and process
+  rule violation. The native rendition removes that working locator and process
   transcript, preserving only the pinned preimage identities and the exact
   two-path scope.
 

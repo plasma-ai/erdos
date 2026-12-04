@@ -5,7 +5,7 @@ desc: |
   The retained formalization and the independent build, kernel replay and
   statement-fidelity records for the two density questions of Problem 420.
 created: 2026-10-20T18:35:14Z
-updated: 2026-10-22T19:33:06Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # Evidence for the factorial-divisor density theorem
@@ -35,3 +35,7 @@ The statement-fidelity extraction in `assets/statement_fidelity/extraction/`
 contains the problem's Statement and the formal targets without assessment or
 prior-review material. The examination concerns their mathematical
 correspondence; the build and replay are separate obligations.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization", except that the script makes no comparison of the archive with
+the source repository.

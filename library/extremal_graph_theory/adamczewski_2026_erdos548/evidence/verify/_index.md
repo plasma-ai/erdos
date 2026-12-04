@@ -5,7 +5,7 @@ desc: |
   Connects the full independent review and distinct grade to their exact
   two-page subject, reading limits and explicitly recorded corrections.
 created: 2026-09-10T19:09:26Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Verification of the two-tree and star-sharpness unit
@@ -61,3 +61,7 @@ bound at its recorded standing. They do not repeat the source proof-chain
 or PDF review, extend sharpness to general numbers of colors, or supply
 formal, execution, native-tier or catalog-status credit.
 The native rendition passed fidelity review and hand check before it was filed.
+
+In the filed two-tree grade and source reading, the word for the working
+repository and snapshot is neutral; no statement, scope, date or verdict
+changes.

@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T00:27:26Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 770
@@ -175,28 +175,29 @@ the route through the generalized Riemann hypothesis and the first to state
 the range $\epsilon>1/(4\sqrt e)$ without hypothesis, and Plasma AI's text is
 the first on the route through the half-plane $\operatorname{Re}s>7/8$.
 
-The result page
+For Zeng's claim, the result page
 [[../library/integer_sequences/zeng_2026_collective_coprimality_threshold/partial_threshold_theorem|ordinary
 proof]] reconstructs the complete proof and its five elementary lemmas from the
-public Notes (author-recorded).
+Notes of Zeng's public listing (author-recorded).
 
-It does not settle the endpoint $\epsilon=1/2$, the smaller positive exponents,
-the density limits for $h$, or its limit inferior. The public listing itself
-calls the result partial and leaves novelty and priority undetermined. Its
-appearance on erdosproblems.com does not imply an erdosproblems.com correctness
-review.
+Zeng's claim does not settle the endpoint $\epsilon=1/2$, the smaller positive
+exponents, the density limits for $h$, or its limit inferior. Zeng's public
+listing itself calls the result partial and leaves novelty and priority
+undetermined. The listing's appearance on erdosproblems.com does not imply an
+erdosproblems.com correctness review.
 
 Search scope: the original Erdős source, the
 [[../library/integer_sequences/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|BCZ fixed-base gcd theorem]],
 the
 [[../library/integer_sequences/ailon_2004_torsion_points_curves_common_divisors/_index|Ailon–Rudnick polynomial and matrix analogues]],
-the public claim's argument, and, beyond erdosproblems.com, arXiv, bibliographic
-indexes, author and formula searches, and public GitHub code and issue records.
-The search found no separate claim manuscript, formal certificate, publication,
-named community acceptance, or public Lean source or reproduced verification for
-the claim's formalization assertion; access limits and search absence do not
-establish nonexistence. Neither the subexponential fixed-base gcd bound nor the
-polynomial analog proves integer coprimality infinitely often.
+the argument of Zeng's public claim, and, beyond erdosproblems.com, arXiv,
+bibliographic indexes, author and formula searches, and public GitHub code and
+issue records. The search found no separate claim manuscript, formal
+certificate, publication, named community acceptance, or public Lean source or
+reproduced verification for Zeng's formalization assertion; access limits and
+search absence do not establish nonexistence. Neither the subexponential
+fixed-base gcd bound nor the polynomial analog proves integer coprimality
+infinitely often.
 
 An earlier [19 September 2025 discussion
 comment](https://www.erdosproblems.com/forum/thread/770#post-609) connects #770

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T14:24:59Z
-updated: 2026-11-26T21:44:44Z
+updated: 2026-12-04T01:47:33Z
 ---
 
 # Whole-claim review and grade of L297
@@ -287,3 +287,7 @@ record. It confers no review or grade on the card's Significance, Proof
 outline, How to verify or Current standing text, on the Bears-on rows, on the
 Lean theorem's acceptance on the public verification records, or on the
 premises' proofs beyond the reading depths stated above.
+
+The Problem 683 claim page that the grade names as
+`wiki/problems/factorials_binomials/E0683/claims/2026_11_25_plasma_ai.md` is
+now `wiki/problems/factorials_binomials/E0683/claims/2026_12_03_plasma_ai.md`.

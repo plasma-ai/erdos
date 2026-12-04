@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T07:51:22Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 354
@@ -234,9 +234,10 @@ suspicion that Hegyvári 1989 settles the case $\gamma=\sqrt2$, perhaps even
 the whole range $1<\gamma\le\sqrt2$, possibly implicitly, unverified since
 the commenter had no access to the paper, and Hegyvári's conjecture; 19
 October 2025 (the account TerenceTao, two comments, one on a similar
-experience): that Jiang--Ma prove more than non-completeness while Fang--He
-reprove it more simply, neither claiming anything when $\beta/\alpha$ is not
-a power of $2$; 1 December 2025 (the account BorisAlexeev): Aristotle, the
+experience, with van Doorn's one-line thanks between them): that Jiang--Ma
+prove more than non-completeness while Fang--He reprove it more simply,
+neither claiming anything when $\beta/\alpha$ is not a power of $2$; 1
+December 2025 (the account BorisAlexeev): Aristotle, the
 prover of Harmonic, found a disproof of the formal-conjectures statement
 owing to a misformalization (the `interleave` index, fixed by PR #1330 two
 days later); 1 and 4 December 2025: two replies on documenting

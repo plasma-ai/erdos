@@ -7,7 +7,7 @@ desc: |
   premises, the distinct grade that passed it, and the earlier focused
   statement-fidelity record of the note's extraction pages of 2026-09-17.
 created: 2026-09-17T08:37:16Z
-updated: 2026-12-04T00:40:19Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 # Verification of the Duverney (1995) reconstructions
@@ -58,3 +58,6 @@ above.
 
 Extracts reproducing the paper's text are not held, since no license on record
 permits redistribution.
+
+In the filed reconstruction grade, words of the run's vocabulary are replaced
+by neutral ones; no statement, scope, date or verdict changes.

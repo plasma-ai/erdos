@@ -5,7 +5,7 @@ desc: |
   Erdos-Hajnal problem list, recording which remain open.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-11-26T23:40:42Z
+updated: 2026-12-04T02:13:42Z
 ---
 
 # set_theory/komjath_2025_erdos_hajnal_problem_list
@@ -65,8 +65,9 @@ Erdos-Hajnal (1970), and that omega_1^2 -> (omega_1 omega, 3, 3, 3)^2 is
 unknown; for 1173 it records no answer to Problem 35, Shelah's regular-kappa
 theorem giving free sets of every order type below kappa^+ rather than one of
 size kappa^+; for 1175 it shows a formulation mismatch, since Problem 45(A)
-is the same-cardinal conjecture rather than the website's existential-lambda
-weakening; and for 624 it is off-point, as the set-mapping sections never
+is the same-cardinal conjecture rather than the existential-lambda weakening
+of the erdosproblems.com wording; and for 624 it is off-point, as the
+set-mapping sections never
 treat finite H(n) or the 1968 Mat. Lapok problem. For problem 1219 it is the
 acceptance record for Problem 3 (p. 419), which states the relation in the
 erdosproblems.com form, attributes its proof to Shelah [152] as the last

@@ -8,7 +8,7 @@ desc: |
   refuted-as-stated at the word "finite", with one defect of its assignment
   disclosed.
 created: 2026-11-29T07:51:26Z
-updated: 2026-11-29T07:51:26Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Statement-fidelity review of `arc_counterexample_family` (second cycle)
@@ -47,9 +47,12 @@ one.
 - `wiki/problems/graph_coloring/E0108/_index.md` (Problem 108). It was read
   only through the extraction
   `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_7/extraction/02_e0108_problem.txt`.
-- `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`,
-  lines 13, 15, 60 to 63 and 1763 to 1767 only. These were read from the given
-  working tree with the one `sed` command that the assignment prescribes.
+- the solution file of the Conjectures.io record
+  `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+  <https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
+  which the library does not hold, lines 13, 15, 60 to 63 and 1763 to 1767
+  only. These were read from the given working tree with the one `sed` command
+  that the assignment prescribes.
 
 The extraction's index,
 `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/statement_fidelity_7/extraction/index.txt`,
@@ -91,7 +94,7 @@ commands.
 **Material actually read.**
 
 - The assignment, and the three extraction files in full.
-- The eleven named lines of the held file.
+- The eleven named lines of the solution file.
 - `docs/verification.md` in full, the section "Statement fidelity and
   validation" of `docs/lean_authoring.md`, and the section "Tiers" of
   `docs/anatomy.md`. Each was read through the prescribed `git show`
@@ -147,8 +150,8 @@ deletion. "Containing no four-cycle" means that no four distinct vertices
 $v_0,v_1,v_2,v_3$ have $v_0v_1, v_1v_2, v_2v_3, v_3v_0$ all edges of $H$; the
 cycle need not be induced.
 
-**The Lean statement.** The theorem's header line, line 1765 of the held file
-(held under reserved terms), is:
+**The Lean statement.** The theorem's header line, line 1765 of the solution
+file (under reserved terms), is:
 
 ```lean
 theorem arc_counterexample_family (M : ℕ) :
@@ -512,7 +515,7 @@ review found no consumed corpus claim.
    section 2).
 2. The kept text's words "which the kernel replayed with it" refer to that
    replay and add nothing to it (assignment, section 2).
-3. The preparer's statement about the unread lines of the held file: it
+3. The preparer's statement about the unread lines of the solution file: it
    declares no notation, macro, syntax, instance, attribute or option; line 13
    is its only `open`; `FourCycleFree` is defined once, at line 61, outside
    every section and namespace of the file; and none of its declarations is
@@ -609,7 +612,7 @@ lemma.
    (A3), a `TaskSupport` declaration in `Bounty` named `Nonempty` or
    `SimpleGraph`, or an instance or notation affecting `≤` on `SimpleGraph`,
    would change the type's meaning. The preparer's search covered only the
-   held file. This review records the gap as assumption 4. The grader should
+   solution file. This review records the gap as assumption 4. The grader should
    decide whether it needs closing.
 
 ## Exposures

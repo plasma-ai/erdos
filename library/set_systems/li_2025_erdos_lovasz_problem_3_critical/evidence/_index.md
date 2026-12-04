@@ -5,7 +5,7 @@ desc: |
   Records the reviewed proof subjects, the finite hypergraph checks, and the
   distinction between the earlier verdict and the current checker.
 created: 2026-09-09T01:21:03Z
-updated: 2026-10-18T10:19:51Z
+updated: 2026-12-04T01:48:22Z
 ---
 
 # Li's proof review and finite checks
@@ -77,7 +77,7 @@ repair; it is not a fresh whole-proof review of Li's results or a
 reproduction of the missing independent bit-mask calculation. The two
 mathematical conclusions and all thirteen result pages are unchanged.
 
-The implementation identified here is `scripts/verify_e0834_hypergraph.py` as
+The implementation identified here is `evidence/verify_e0834_hypergraph.py` as
 it stood at 2026-09-09T02:05:07Z. The focused review checked that all fifteen
 former assertion sites became named obligations and that
 `sys.exit(checker.finish())` propagates the checked result to the process

@@ -5,7 +5,7 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs and
   this corpus's verification records.
 created: 2026-10-20T15:09:38Z
-updated: 2026-10-28T16:00:09Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # diophantine_problems/plasma_ai_2026_powerful_sum_complements/evidence
@@ -45,3 +45,6 @@ and prints the axioms. It uses the corpus's shared
 Allow several hours for a fresh build, and several GB of disk and memory.
 A successful run checks the formal proof terms; it does not by itself check
 that their statements express the intended mathematics.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

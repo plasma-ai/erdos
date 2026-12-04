@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 436, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/integer_sequences/E0436/claims
@@ -23,6 +23,6 @@ answer yes.
 
 [[problems/integer_sequences/E0436/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Assuming the three-function case of the logarithmically averaged Elliott
 conjecture, $\Lambda(k,3)$ is finite for every odd $k$; author-recorded at
-tier 0, conditional on that open conjecture, catalog acceptance pending.
+tier 0, conditional on that open conjecture, acceptance here pending.
 
 ***

@@ -5,7 +5,7 @@ desc: |
   For every large $n$ some monic polynomial of degree $n$ with all roots on
   the unit circle forces every escape path to have length at least $cn^\eta$,
   so $S(n)\ge cn^\eta$ for some $\eta>0$; tier 0, author-recorded by Plasma
-  AI without independent review, with catalog acceptance pending.
+  AI without independent review, with acceptance here pending.
 authors:
 - Plasma AI
 status: claimed
@@ -18,7 +18,7 @@ links:
   kind: record
   date: 2026-11-16
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-26T20:50:55Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 ***
@@ -98,7 +98,7 @@ records as proof not checked. This page makes no claim of priority.
 
 **Standing.** Tier 0: the proofs of L282 and L283 are author-recorded by
 Plasma AI, without independent review or a Lean proof. They involve no
-computation. Catalog acceptance is pending.
+computation. Acceptance here is pending.
 
 **Depends on.**
 [[theory/analysis/lemniscate_escape/L283_koch_channel_escape_power_bound/_index|L283]]

@@ -3,9 +3,9 @@ name: research/erdos_617/affine_edit_obstruction
 desc: Affine extensions require order r^(5/2) old-edge recolorings and edit-graph vertex-cover number at least 2r minus order sqrt(r).
 tags: [graph-theory, proved, constructions]
 sources:
-  - erdos_gyarfas_1999_split_balanced_colorings_complete_graphs
+  - library/extremal_graph_theory/erdos_gyarfas_1999_split_balanced_colorings_complete_graphs
 created: 2026-09-22T04:18:35Z
-updated: 2026-09-24T22:12:59Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

@@ -3,7 +3,7 @@ name: research/distance_multiplicity_interfaces/integral_realizations
 title: "Finite integral blocks and infinite distance graphs"
 desc: "Generic placement composes finite integral blocks, while rational density and height bounds leave distinct uniformity obligations."
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-14T15:30:27Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 ***
@@ -16,8 +16,6 @@ follows from this account.
 The relevant questions are [[problems/distance_problems/E0130/_index|E0130]],
 [[problems/distance_problems/E0212/_index|E0212]],
 [[problems/distance_problems/E0213/_index|E0213]].
-
-## Rational and integral realizations
 
 ## E0130 and E0213: finite blocks and one infinite graph
 

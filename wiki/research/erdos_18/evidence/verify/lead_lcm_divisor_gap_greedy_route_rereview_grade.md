@@ -9,7 +9,7 @@ desc: |
   nine suggested corrections are accepted with their exact text, three are
   rejected, the lead is reviewed and ready, and no tier is assigned.
 created: 2026-10-02T17:34:40Z
-updated: 2026-10-02T17:34:40Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 ***
@@ -159,7 +159,7 @@ about fifteen seconds of wall time including the environment start.
   retained in the record; scratch scripts not retained, which a focused
   review may do. Pass.
 - **Record hygiene.** Frontmatter, separator and sections as the folder's
-  records carry them; no person, seat, session, harness or private path
+  records carry them; no person, agent, session, harness or private path
   named. Pass.
 
 The report **passes** as a focused review record.

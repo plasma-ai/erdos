@@ -5,7 +5,7 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs and
   this corpus's verification records.
 created: 2026-11-10T18:16:05Z
-updated: 2026-11-11T20:37:43Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # extremal_graph_theory/plasma_ai_2026_clique_partitions_graphs_given_size/evidence
@@ -45,3 +45,6 @@ not counted, with copies of the registry's entry and run report under
 (`lake exe cache get`, then `lake build`; about half an hour and 10 GB of
 memory with four threads) and its `scripts/verify-comparator.sh` runs
 Comparator.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

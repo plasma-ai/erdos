@@ -3,7 +3,7 @@ name: research/leads/linear_bipartization_countable_coloring/evidence/verify/who
 title: Separate ruling on the grading read boundary
 desc: The commissioning authority independently confirms that the grader's disclosed section-heading locator stayed within its permitted operating read scope.
 created: 2026-10-17T09:54:30Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Separate ruling on the grading read boundary
@@ -25,9 +25,9 @@ reading, eight displayed section titles in a named operating guide, and no
 body read outside the permitted sections. The guide itself was a permitted
 operating input at a bounded section. The titles concerned commissioning,
 writing the commission, preparing the review extraction, composing stages,
-a source handoff, checking the environment, launching one leaf, and adding
-a small fleet. They contained no E111 mathematics, proof advocacy, prior
-reviewer verdict or expected conclusion. Locating the permitted section by
+a source handoff, checking the environment, starting a single agent, and adding
+a small group of agents. They contained no E111 mathematics, proof advocacy,
+prior reviewer verdict or expected conclusion. Locating the permitted section by
 its heading is navigation within that authorization.
 
 The ruling was made on the same facts disclosed in the grade. The isolated

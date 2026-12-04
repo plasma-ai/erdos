@@ -20,6 +20,6 @@ from .test_owens_evidence import *
 from .test_precommit_excludes import *
 from .test_problem_library_links import *
 from .test_root_namespace import *
+from .test_temporary_folder import *
 from .test_tools_provider_loading import *
-from .test_util import *
 from .test_wiki_excludes import *

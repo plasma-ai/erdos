@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T23:47:12Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 788
@@ -253,8 +253,9 @@ evidence: none. The erdosproblems.com label was OPEN on 2026-09-18 and on
 2026-10-06, and its commentary, last edited 26 January 2026, predates the claim
 and does not adopt it; the erdosproblems.com tab warns that a listing there
 neither guarantees the proof's correctness nor means that anyone connected with
-erdosproblems.com has examined it; found on 2026-09-18; the one comment on the
-claim (still the only one on 2026-10-06), of 23 July 2026, is the author's own
+erdosproblems.com has examined it; no arXiv version, journal record, independent
+review or citing paper was found on 2026-09-18; the one comment on the claim
+(still the only one on 2026-10-06), of 23 July 2026, is the author's own
 and adds the Lean link. The repository's README says that each proof was checked
 for correctness with the help of AI.
 

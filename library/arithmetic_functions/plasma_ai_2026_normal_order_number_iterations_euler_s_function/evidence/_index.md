@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-14T20:24:15Z
-updated: 2026-10-19T06:24:13Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # arithmetic_functions/plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence
@@ -31,3 +31,6 @@ audit of its challenge statements is filed under
 [util/replay.sh](util/replay.sh) rebuilds it at its pinned toolchain under
 [util/build.sb](util/build.sb), checks it with Comparator and replays its three
 theorems in the kernel; the receipt of the run is under `verify/`.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

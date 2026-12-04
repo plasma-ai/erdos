@@ -6,7 +6,7 @@ desc: >-
   Theorem 1.6 and its definite lacunary L2 little-o counterexample,
   with primary-record independence, source-boundary and coverage rulings.
 created: 2026-10-15T11:43:59Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Ho's p=2 theorem: independent report grade
@@ -90,10 +90,10 @@ establish, independence.
 begins with an operating probe, with no tool calls or mathematical work, and
 then the separate examination. The examination's received user material is
 the repository instructions and its three step commissions. The commission
-text is identical across those steps and agrees with the retained charter.
-There is no received author commentary, sibling verdict or subsequent
-mathematical steering. The retained context replacement carries the same
-received messages. Its internal encrypted compaction is preserved opaque;
+text is identical across those steps and agrees with the retained operating
+instructions. There is no received author commentary, sibling verdict or
+subsequent mathematical steering. The retained context replacement carries the
+same received messages. Its internal encrypted compaction is preserved opaque;
 this grade does not claim to decrypt hidden reasoning or certify events
 outside the supplied primary record.
 

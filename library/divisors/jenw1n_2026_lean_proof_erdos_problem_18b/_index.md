@@ -6,9 +6,9 @@ desc: |
   epsilon h(n!) is below n^epsilon for all large n, the second question of
   Problem 18: Conjectures.io-kernel verified, review approved and certified in
   September 2026, not refereed, and rebuilt and kernel-replayed here.
-license: unstated
+license: reserved
 created: 2026-09-28T03:05:00Z
-updated: 2026-11-26T21:13:16Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 # JenW1N: Lean proof of the factorial question of Problem 18, accepted by Conjectures.io
@@ -38,9 +38,15 @@ below.
 The folder holds no folder-name PDF: the source is a web record holding a
 Lean proof file, with no write-up and no paper, so the folder-name Markdown
 file is the source itself and records the URLs (the library's no-PDF shape).
-The proof file is not held either: it was read as text, and rebuilt and replayed
-in the kernel on the repository's pinned toolchain, with page-only provenance as
-for other Conjectures.io-accepted proofs (size and line count are on the
+No file of this source is held: no license on record permits its
+redistribution. Conjectures.io's terms of service
+(<https://conjectures.io/terms>, effective 13 August 2026, read 2026-10-14)
+leave ownership with the submitter and license the files to Conjectures.io
+alone, so the term recorded is `reserved`, as the
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/_index|shared record of the Conjectures.io replays]]
+states. The proof file was read as text, and rebuilt and replayed in the kernel
+on the repository's pinned toolchain, with page-only provenance as for other
+Conjectures.io-accepted proofs (size and line count are on the
 [source record](jenw1n_2026_lean_proof_erdos_problem_18b.md), and the digest on
 the problem page).
 

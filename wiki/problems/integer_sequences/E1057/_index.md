@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T07:20:43Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 1057
@@ -64,7 +64,11 @@ https://www.erdosproblems.com/1057.
   (1989), 135-161.
 
 **Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1057.lean).
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1057.lean),
+at the formal-conjectures commit of 2026-09-18. The accepted Lean proof proves
+that statement with its open answer fixed to true;
+[[problems/integer_sequences/E1057/claims/2026_10_10_jenw1n|its claim page]]
+records its formal target and this corpus's rebuild and replay of the proof.
 
 ## Current assessment
 

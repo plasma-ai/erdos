@@ -5,7 +5,7 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs, the
   review record and the script that rebuilds and replays the tree.
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-03T10:58:58Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence
@@ -65,3 +65,6 @@ The build compiles 7,314 vendored Lean files beside the project's own; allow
 several GB of disk and tens of GB of memory, and many hours. A successful run
 checks the formal proof terms; it does not by itself check that their
 statements express the intended mathematics.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

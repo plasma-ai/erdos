@@ -6,7 +6,7 @@ desc: |
   pages as of 2026-09-28T05:03:27Z (all pass), adjudicates every finding against
   the two held notes, and accepts seven corrections C1--C7; no tier.
 created: 2026-09-28T07:17:15Z
-updated: 2026-09-28T07:17:15Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 ***
@@ -99,7 +99,7 @@ hypotheses and conventions; an explicit verdict on each of the ten items of the
 Erdos-specific audit checklist; weakest steps re-derived rather than
 paraphrased; a strongest attack actually run; premises with their
 interfaces and reading depth; and a verdict. Every report also writes
-verdict words in full and names no person, seat, session, model or
+verdict words in full and names no person, agent, session, model or
 harness.
 
 - `ch_counterexample_reconstruction_review`: **pass**. All parts present;

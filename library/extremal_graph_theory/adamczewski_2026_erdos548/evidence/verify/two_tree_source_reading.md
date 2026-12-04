@@ -5,7 +5,7 @@ desc: |
   Pins the exact two-page review subject and its source interface, preserves
   the separate reading scopes, and maps historical findings to the rendition.
 created: 2026-09-10T18:38:37Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -138,7 +138,7 @@ standing text). The historical review checkout was a separate snapshot whose
 canonical baseline object was absent; its four files nevertheless were
 byte-identical to those versions. Both historical reports state that
 content-based identity check. The renditions retain this distinction
-without publishing the private snapshot's operational identity.
+without publishing the working snapshot's operational identity.
 
 Original context line citations refer to the specified repository path as
 it stood on 2026-09-10T11:12:29Z, not to the current linked page. The current
@@ -272,7 +272,7 @@ The historical input manifest interleaves locators with author
 `role`, `scope` and `limitation` strings. The reviewer disclosed
 seeing those strings, including the examples at original manifest
 lines 11 and 241, and said they disregarded them as assessments. The
-manifest also exposed private repository locators at lines 85 and 110
+manifest also exposed working repository locators at lines 85 and 110
 and a prior-triage locator at line 237; those locations were not opened.
 The grader explicitly judged that exposure immaterial and accepted the
 independent derivations. This disclosure is retained, not replaced by
@@ -322,7 +322,7 @@ The changes to the reports are documentary:
 - Replace the original H1 with authored title/description metadata and
   an attributed opening. Leave tool-owned names, H1s and navigation to
   the wiki writer.
-- Replace private absolute paths, private snapshot/session identifiers
+- Replace working absolute paths, working snapshot/session identifiers
   and operational-directory names with native relative locators or
   explicit roles. Preserve the existence, identity, reading and
   exclusion facts those locators expressed. The four historical context

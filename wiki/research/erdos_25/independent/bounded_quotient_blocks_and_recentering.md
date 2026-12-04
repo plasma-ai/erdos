@@ -5,7 +5,7 @@ desc: Unverified independent input; checked additions and superseded targets are
 tags: []
 sources: []
 created: 2026-09-22T07:11:39Z
-updated: 2026-10-13T05:28:09Z
+updated: 2026-12-04T01:47:33Z
 ---
 
 # Erdős Problem 25: established results and remaining gap
@@ -137,7 +137,9 @@ $$
  \frac17+\frac1{17}-\frac15=\frac1{595}>0.
 $$
 
-Thus one cannot transfer (3.1) by asserting that recentering maximizes harmonic prefixes. A similar failure for asymptotic harmonic constants is proved in `../notes/translated_phase.md`.
+Thus one cannot transfer (3.1) by asserting that recentering maximizes harmonic
+prefixes. A similar failure for asymptotic harmonic constants is proved in
+Section 6.
 
 **Unresolved requirement:** prove a uniform control of the full activated, unshadowed tail sufficient for logarithmic convergence, or construct distinct singleton classes whose unbounded-quotient/conditioned transients produce two separated logarithmic subsequential limits. Neither has been accomplished here.
 

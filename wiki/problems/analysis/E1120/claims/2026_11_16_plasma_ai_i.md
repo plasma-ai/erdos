@@ -4,7 +4,7 @@ title: Upper bounds of 10 root n and o(root n) on the worst escape length
 desc: |
   The worst-case escape length satisfies $S(n)\le10\sqrt n$ for every $n\ge1$
   and $S(n)=o(\sqrt n)$ with no rate; tier 0, author-recorded by Plasma AI
-  without independent review, with catalog acceptance pending.
+  without independent review, with acceptance here pending.
 authors:
 - Plasma AI
 status: claimed
@@ -17,7 +17,7 @@ links:
   kind: record
   date: 2026-11-16
 created: 2026-11-04T22:56:52Z
-updated: 2026-11-26T20:50:55Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 ***
@@ -94,7 +94,7 @@ circle. This page makes no claim of priority.
 
 **Standing.** Tier 0: the proofs of L278, L279 and L280 are author-recorded
 by Plasma AI, without independent review or a Lean proof. They involve no
-computation. Catalog acceptance is pending.
+computation. Acceptance here is pending.
 
 **Depends on.**
 [[theory/analysis/lemniscate_escape/L278_explicit_square_root_escape/_index|L278]]

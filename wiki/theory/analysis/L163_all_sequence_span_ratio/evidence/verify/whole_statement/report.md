@@ -6,7 +6,7 @@ desc: |
   the multiset transfers, finite-list discrepancy bound, uniform constants,
   and extremal consequence.
 created: 2026-10-15T20:39:29Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Whole-statement review of the all-sequence ratio bound
@@ -63,13 +63,13 @@ excerpts; actual mathematical reading stayed within it. Operating reading
 included the full README, the run's operating instructions, and both
 verification contracts; the Claims, Evidence, Tiers, and Project claims sections
 of anatomy; the research guide's Reading section; and the full evidence,
-math-authoring, and weaving guidance. The charter, steps, configuration and
+math-authoring, and weaving guidance. The commission, steps, configuration and
 accepted-settings records, command help, supplied scripts, and lifecycle,
 messaging, and memory guidance were operating inputs. The template's source and
 pin fields were checked; its duplicated commission was partly displayed and was
-fully read in the charter. Root AGENTS was supplied as operating context. The
-operating manifests were checked before direct reading. The remaining allowed
-operating pages and wiki guidance were not substantively read.
+fully read in the operating instructions. Root AGENTS was supplied as operating
+context. The operating manifests were checked before direct reading. The
+remaining allowed operating pages and wiki guidance were not substantively read.
 
 The initial subscription table was empty, and the accepted settings specified
 blind, sealed, local operation without synchronization or descendants. Those

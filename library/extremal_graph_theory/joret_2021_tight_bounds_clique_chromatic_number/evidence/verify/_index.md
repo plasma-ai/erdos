@@ -4,8 +4,8 @@ title: Review records on the proof of Theorem 1
 desc: |
   One graded review: the account, on Problem 610's page, of a gap in the
   published proof of Theorem 1 survived a charge to refute it.
-created: 2026-11-29T22:45:00Z
-updated: 2026-11-29T22:39:57Z
+created: 2026-11-29T22:39:57Z
+updated: 2026-12-04T01:52:05Z
 ---
 
 # Review records on the proof of Theorem 1

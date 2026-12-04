@@ -14,7 +14,7 @@ tier: 0
 depends_on:
 - L202
 created: 2026-10-15T16:33:51Z
-updated: 2026-10-15T16:33:51Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # A rational seven-point bound for long prime-multiple blocks
@@ -72,4 +72,5 @@ the marginal masses and logarithm enclosures, the type-class encoding,
 and the passage from its sizes to every $u$. The
 [[research/prime_multiple_long_intervals/_index|research sketch]] records
 the remaining gap in the exponent. This result does not compute a
-prescribed-prime-set minimum and does not resolve the catalog problem.
+prescribed-prime-set minimum and does not resolve the erdosproblems.com
+problem.

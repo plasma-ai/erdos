@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T07:05:34Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 1062
@@ -67,9 +67,9 @@ formula for $f(n)$ and that the limit is transcendental
 full, unreviewed).
 
 **Source.** [erdosproblems.com/1062](https://www.erdosproblems.com/1062),
-accessed 2026-09-22 (OPEN; source keys [Gu04] and [Le76]; last
-edited 6 January 2026; a formalized statement; fourteen comments on
-2026-10-07; OEIS A038372), and the Conjectures.io record
+accessed 2026-09-22 and 2026-10-07 (OPEN on 2026-09-22; source keys [Gu04]
+and [Le76]; last edited 6 January 2026; a formalized statement; fourteen
+comments on 2026-10-07; OEIS A038372), and the Conjectures.io record
 [conjectures.io/results/8d59a0af-6762-4606-93c9-72dd356a57bc](https://conjectures.io/results/8d59a0af-6762-4606-93c9-72dd356a57bc),
 read 2026-10-07 (Lean verified 21 September 2026; approved in review
 22 September 2026; certified 23 September 2026; bounty paid). The
@@ -94,7 +94,12 @@ Problem #1062, https://www.erdosproblems.com/1062, accessed 2026-10-07.
   arXiv:2604.17613 (2026), Corollary 4.
 
 **Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1062.lean).
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9d259649abe0b02d7a25f7589b872db679b35e21/FormalConjectures/ErdosProblems/1062.lean),
+which at the linked commit tags the irrationality clause `research open`. The
+accepted Lean proof proves the clause `Erdos1062.erdos_1062.parts.ii` with its
+open answer fixed to true;
+[[problems/integer_sequences/E1062/claims/2026_09_21_jenw1n|its claim page]]
+records its formal target and this corpus's rebuild and replay of the proof.
 
 ## Current assessment
 

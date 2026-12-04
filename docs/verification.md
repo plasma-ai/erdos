@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-12-04T00:46:17Z
+updated: 2026-12-04T02:01:15Z
 ---
 
 # verification
@@ -199,18 +199,17 @@ a file is kept and the repository does not hold that file: the sentence then
 says that the file is not held, and no check, scope, date or verdict changes.
 The record's index page lists each such edit.
 
-On 2026-10-05 the library moved from `erdos/library/` to `library/` at the
-repository root, and the mathematics wiki root `erdos/` was renamed `math/`. On
-that date, the subject paths in the filed verification records under
-`evidence/**/verify/` that resolved before the move were updated in place so
-that they resolve after it. Historical names that did not resolve, the commands
-the records quote, and the records' other mentions of the old names stay as
-written, as history. Retained copies under `evidence/**/assets/` keep the paths
-as received, and no index page lists these edits. No statement, check or verdict
-changed.
+In older text, `erdos/library/` names the library, now `library/` at the
+repository root, and `erdos/` names the mathematics wiki, now `wiki/`. The
+subject paths of the filed verification records under `evidence/**/verify/` that
+resolved under those names are given under the current ones. The names that did
+not resolve, the commands the records quote, and the records' other mentions of
+the old names stay as written, as history. Retained copies under
+`evidence/**/assets/` keep the paths as received. No index page lists these
+edits, and they change no statement, check or verdict.
 
-Later on 2026-10-05 the conventions folder `wiki/` became `docs/` and the
-mathematics wiki root `math/` became `wiki/`:
+Older text may also name the conventions folder `wiki/` and the mathematics wiki
+`math/`, the names this table maps to the current ones:
 
 <!-- swap note 2026-10-05 -->
 
@@ -252,16 +251,16 @@ changed.
 
 <!-- end swap note -->
 
-The library's two cards for Pollack, Pomerance and Treviño's "Sets of
-monotonicity for Euler's totient function" became one card,
-`library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/`.
-In the filed verification records under `evidence/**/verify/` the links to the
-removed card,
+Pollack, Pomerance and Treviño's "Sets of monotonicity for Euler's totient
+function" has one library card,
+`library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/`. A
+filed verification record under `evidence/**/verify/` that names two cards for
+it means that one: its links to the other,
 `library/arithmetic_functions/pollack_2013_sets_monotonicity_euler_s_totient_function/`,
-and to its result pages were updated in place to the kept card and its pages,
-and the records' index page lists each such link. The records' other mentions of
-the two cards stay as written, as history. No statement, check or verdict
-changed.
+and to that card's result pages point to the kept card and its pages, and the
+records' index page lists each such link. The records' other mentions of the two
+cards stay as written, as history. These edits change no statement, check or
+verdict.
 
 A later change to examined text in a named file is disclosed in the same change
 on the owning page's standing, saying whether it touches the examined statement,
@@ -346,12 +345,13 @@ the standing does not yet carry; after the reset the dates and the standing are
 the record, and the reset commit counts as no change only when the squashed tree
 equals the default branch's tree before it.
 
-Records filed before the identity rule named commit, tree and blob identities;
-the identity sweep restates each as its UTC date, removes own-file digests and
-renames commit-named files and folders, with verdicts, scope and line ranges
-unchanged and paths unchanged apart from those renames, and adds no per-record
-note except where a record's own text would otherwise become false. Later
-in-place edits are listed on the record's index page.
+A record filed before the identity rule gives the UTC date in place of each
+commit, tree or blob identity it named, and carries no digest of its own files
+and no file or folder named after a commit; its verdicts, scope and line ranges
+are as filed, and its paths are as filed apart from those renamed files and
+folders. These replacements add no note to the record except where its own text
+would otherwise be false, and the record's index page need not list them; it
+lists every other in-place edit.
 
 A checksum or a commit id appears in tracked content only where it is absolutely
 necessary, in these four cases:
@@ -389,14 +389,14 @@ necessary, in these four cases:
 No other checksum or commit id is kept, except where a verbatim copy prints one:
 a quotation of a source, an external URL, a transcription or retained copy of a
 third-party file, or a preserved snapshot of reviewed text. A held source file
-carries no SHA-256 line on its source card: Git LFS records the size and SHA-256
-of every held PDF and every file over 1 MB in its pointer, and a smaller held
-file is identified by its path. An edition the repository does not hold is named
-by its bibliographic identifier, version, URL, and its retrieval date when
-neither its URL (pinned to an immutable version such as arXiv's vN, or to a
-commit) nor a hash recorded on the card pins the edition. Private run state that
-never reaches the default branch (working notes and receipts kept outside the
-clone) may name commits.
+carries no SHA-256 line on its source card: the Git LFS pointer of every held
+PDF, and of each data asset that `.gitattributes` lists by exact path, records
+its size and SHA-256, and any other held file is identified by its path. An
+edition the repository does not hold is named by its bibliographic identifier,
+version, URL, and its retrieval date when neither its URL (pinned to an
+immutable version such as arXiv's vN, or to a commit) nor a hash recorded on the
+card pins the edition. Private run state that never reaches the default branch
+(working notes and receipts kept outside the clone) may name commits.
 
 A record cites the root `AGENTS.md` by a section heading in quotes or by a
 binding convention's number with its short name (`AGENTS.md` section "Checks";
@@ -747,6 +747,77 @@ native Lean proof, kernel-only or compiler-assumed under [[compiler_trust]], and
 the independently graded whole-statement fidelity audit under
 [[lean_authoring]]. Self-review, repeated use, and agreement between tools
 cannot promote a claim.
+
+### A separate Lean formalization
+
+A result may be formalized in a Lean repository of its own, outside this
+repository's `lean/` tree: the project's own formalization of a problem, or an
+outside author's. Its acceptance is the acceptance of a replayed external formal
+proof under "Review and acceptance" above and [[anatomy]] "Tiers", and it
+confers no tier. There is one route, and the source's library card holds
+everything the route needs.
+
+1. **The held tree.** The card's `evidence/assets/` holds the source
+   repository's tree at one commit as `<name>_formalization.tar.gz`, made by
+   `git archive` of that commit and `gzip -n`, with its vendored libraries and
+   their licenses. The card names the repository and the commit, and says what
+   the archive leaves out, if anything: an external source's commit that the
+   records rely on is written out.
+2. **The reproduction script.** The card's `evidence/util/replay.sh` takes a
+   scratch folder outside the repository and has two phases. `fetch` needs the
+   network: it extracts the archive, compares it with a fresh `git archive` of
+   the pinned commit when the source repository can be reached, reporting a
+   difference and never refusing one, and fetches the toolchain the tree pins,
+   its dependencies at the revisions of its manifest with Mathlib's prebuilt
+   cache, and Comparator and lean4export at the toolchain's tag. `check` runs
+   offline, on macOS under the sandbox profile `evidence/util/build.sb`, which
+   denies the network and confines writes to the scratch folder, the temporary
+   folders and the tools' caches. It builds the tools, runs Comparator with the
+   tree's own `comparator.json` before anything else builds `Solution`, as
+   Comparator requires, runs the corpus's shared `Replay.lean` on each target,
+   and prints the targets' axioms. The tree is built at its own toolchain, not
+   at this repository's.
+3. **What the run must show.** Comparator exits zero and accepts every target
+   with `propext`, `Classical.choice` and `Quot.sound` alone permitted. Each
+   replay collects its target's whole dependency closure, replays it into an
+   empty kernel environment and ends `RESULT: PASS`: exactly those three axioms
+   in the closure, no unsafe or partial constant, the target's type equal to the
+   type `Challenge.lean` writes, and every definition the statement reaches
+   identical in `Challenge` and `Solution`. A target that fails any of these is
+   not accepted, whatever the source's own record says.
+4. **The receipt.** `evidence/verify/replay_receipt.md` records the run and
+   nothing the run did not show: the examination date, the repository and the
+   commit, the toolchain and the dependency revisions, the revisions of
+   Comparator and lean4export, the sandbox and its limit (Comparator's own
+   sandbox, landrun, runs only on Linux; elsewhere its `fake-landrun.sh` stands
+   in, and the receipt claims no landrun isolation), the number of build jobs,
+   Comparator's verdict in its own words, one row per target with the sizes of
+   its proof closure and of its statement closure, and every difference from the
+   script, such as targets replayed at the same time. It closes with its scope:
+   the checks establish that the proof terms prove the statements
+   `Challenge.lean` writes, not that those statements say what the result pages
+   say.
+5. **The statement review.** A graded fresh-context review, filed under
+   `evidence/verify/statement_fidelity/`, reads the statements of
+   `Challenge.lean` clause by clause against the card's result pages, and
+   against the problem's Statement to say whether the claim is full or partial.
+   Until it is filed the claim stays `claimed`. The claim page then lists the
+   acceptance as `formalized` and links the receipt and the grade.
+6. **A vendored proof that carries another problem.** Where the tree vendors a
+   third party's Lean proof and that proof settles a claim on another problem, a
+   target record on the same card shows that the vendored declaration lies
+   inside the replayed closures and has the type of the third party's own
+   challenge statement, and a statement review of that declaration is filed
+   beside it. The other problem's claim page rests on those two records and on
+   the receipt, and says what the Lean theorem gives and what it does not.
+
+A claim page that reports someone else's kernel check names the Lean toolchain
+of the checked artifact. A kernel accepts what its own version accepts, so a
+check made on another toolchain is that checker's fact and is never the replay
+this section asks for.
+
+A fresh build of such a tree can take hours and from 8 to 64 GB of disk, and the
+replay of one large closure several hours more. Run one build at a time.
 
 ### Independence and exact subjects
 

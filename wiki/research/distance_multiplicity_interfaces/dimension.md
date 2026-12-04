@@ -3,7 +3,7 @@ name: research/distance_multiplicity_interfaces/dimension
 title: "Realization rank and dimension-sensitive constructions"
 desc: "Euclidean rank, few-distance examples and extremal unit-distance products explain why abstract or growing-dimensional constructions do not transfer automatically."
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-14T15:30:27Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 ***
@@ -18,8 +18,6 @@ The relevant questions are [[problems/distance_problems/E0503/_index|E0503]],
 [[problems/distance_problems/E0668/_index|E0668]],
 [[problems/distance_problems/E1085/_index|E1085]],
 [[problems/distance_problems/E0660/_index|E0660]].
-
-## Dimension, extremal constructions and realization rank
 
 ## E0503: the elementary family and the rank condition
 

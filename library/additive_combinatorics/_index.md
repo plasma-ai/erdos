@@ -3,7 +3,7 @@ name: additive_combinatorics
 title: "Sumsets and Arithmetic Progressions"
 desc: "Sources filed under Sumsets and Arithmetic Progressions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-18T10:17:54Z
+updated: 2026-12-04T04:08:08Z
 ---
 
 # Sumsets and Arithmetic Progressions
@@ -409,7 +409,12 @@ construction.
 that the largest family of subsets of the first N integers with pairwise
 nonempty arithmetic progression intersections has N squared over 2 plus O(N)
 members, Szabó's linear-error asymptotic and not the exact value, with no
-refereed publication and Conjectures.io's kernel check not repeated here.
+refereed publication; the file was rebuilt and its target replayed in the
+kernel here.
+
+[[additive_combinatorics/kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem/_index|kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem/]]: Proves that the union of the dyadic blocks (2^(k-1), 2^k] with k even has no
+enumeration free of monotone 3-term arithmetic progressions, so the dyadic
+partition of the positive integers does not answer Problem 197 yes.
 
 [[additive_combinatorics/katz_1999_bounds_arithmetic_projections_applications_kakeya_conjecture/_index|katz_1999_bounds_arithmetic_projections_applications_kakeya_conjecture/]]: Improves bounds on difference sets over restricted graphs and deduces that
 Besicovitch sets in R^n have Minkowski dimension at least 4n/7+3/7.

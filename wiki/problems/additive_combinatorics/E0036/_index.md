@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T22:28:41Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 36
@@ -58,7 +58,8 @@ erdosproblems.ai publishes one proof claim on the problem, accessed 2026-10-15.
 Justin Wetch submitted it on 2026-10-09: computer-assisted bounds
 $0.380627425<c<0.38085858$, which improve every lower and upper bound above
 ([[problems/additive_combinatorics/E0036/claims/2026_10_09_wetch|claim page]]).
-The site lists it as unreviewed, and this page records it without adopting it.
+erdosproblems.ai lists it as unreviewed, and this page records it without
+adopting it.
 
 The superseded bounds are history recorded in the references and get no claim
 page. They are the trivial $1/4$, Scherk's $1-1/\sqrt2$, Moser's

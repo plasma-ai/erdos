@@ -2,9 +2,9 @@
 name: research/erdos_1150/idempotent_concentration_audit
 desc: The 2025 concentration argument uses the wrong quantifier; its concluding concentration holds under a fixed norm bound.
 tags: [proved, audit, obstruction]
-sources: [abdalaoui_2025_l_alpha_flatness_erdos_littlewood_s]
+sources: [library/polynomials/abdalaoui_2025_l_alpha_flatness_erdos_littlewood_s]
 created: 2026-09-22T02:08:40Z
-updated: 2026-09-24T22:12:54Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

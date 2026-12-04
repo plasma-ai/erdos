@@ -3,7 +3,7 @@
 Shared evidence and repository tooling for the Erdos problems corpus.
 """
 
-from . import cli, constants, core, util
+from . import cli, constants, core
 from .cli import *
 from .constants import *
 from .core import *

@@ -6,7 +6,7 @@ desc: |
   Duverney 1995: pass on every criterion of the whole-claim contract, one
   bookkeeping change required, with the grader's own check of the core.
 created: 2026-09-17T08:49:54Z
-updated: 2026-10-07T12:07:36Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 ***
@@ -137,7 +137,7 @@ proposes for the pages match the verdict's scope.
 
 **Provenance (revision, paths, date, role, model): PASS after the change
 above.** Reviewer named by role and model, dated, paths and sections named,
-no person, seat, session or tool harness named, no time cutoff, American
+no person, agent, session or tool harness named, no time cutoff, American
 spelling.
 
 ## 2. Overall grade

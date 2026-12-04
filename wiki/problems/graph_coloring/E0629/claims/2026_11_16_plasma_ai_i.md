@@ -4,7 +4,7 @@ title: Every bipartite graph on at most 30 vertices is 4-choosable
 desc: |
   Every bipartite graph with at most 30 vertices is 4-choosable, so
   $n(4)\ge31$; tier 0, author-recorded by Plasma AI without independent
-  review, with catalog acceptance pending.
+  review, with acceptance here pending.
 authors:
 - Plasma AI
 status: claimed
@@ -17,7 +17,7 @@ links:
   kind: record
   date: 2026-11-16
 created: 2026-11-04T22:52:06Z
-updated: 2026-11-26T20:50:55Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 ***
@@ -39,7 +39,7 @@ $m(k)\le n(k)$ with Östergård's $m(4)=23$, the upper bound from Corollary 3.1
 of Hanson, MacGillivray and Toft. This claim raises the established lower
 bound $23$, and the bound $27$ of
 [[problems/graph_coloring/E0629/claims/2026_10_19_plasma_ai|Plasma AI's order-26 claim]]
-(tier 1, catalog acceptance pending), to $31$, so that $31\le n(4)\le40$. It
+(tier 1, acceptance here pending), to $31$, so that $31\le n(4)\le40$. It
 does not determine $n(4)$, and it says nothing about $n(k)$ for $k\ge5$. The
 bounds $n(4)\ge26$ of
 [[theory/combinatorics/L25_bipartite_four_choosability/_index|L25]] and
@@ -66,7 +66,7 @@ rational laws and their exact failure bounds, which the card's evidence
 program checks in exact arithmetic; the reduction, the first-moment
 principle and the tail structures are checked by reading. Some margins are
 thin, the smallest being $1837/562500000$ at 18 colours, so every bound is
-stated as an exact fraction. Catalog acceptance is pending.
+stated as an exact fraction. Acceptance here is pending.
 
 **Depends on.**
 [[theory/combinatorics/L275_bipartite_order_30_four_choosable/_index|L275]]

@@ -4,8 +4,8 @@ title: Two-element basins for almost every prime
 desc: |
   Plasma AI's tier-0 deduction from a 2005 exceptional-prime theorem shows
   that almost every prime $p$ is reached under $n\mapsto\phi(n)+1$ only from
-  $p$ and $2p$, so its basin is finite and has density zero; catalog
-  acceptance is pending.
+  $p$ and $2p$, so its basin is finite and has density zero; acceptance
+  here is pending.
 authors:
 - Plasma AI
 status: claimed
@@ -18,7 +18,7 @@ links:
   kind: record
   date: 2026-10-19
 created: 2026-10-17T23:31:12Z
-updated: 2026-10-18T03:07:19Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 ***
@@ -61,7 +61,7 @@ ending with the same step.
 no independent review or Lean proof. The 2005 theorem is a published
 input: its definition, statement and proof were read in the authors'
 manuscript, and the totient-counting and sieve results on which it rests
-were not independently audited. Catalog acceptance is pending.
+were not independently audited. Acceptance here is pending.
 
 **Depends on.**
 [[theory/number_theory/L104_shifted_prime_totient_fibers/_index|L104]]

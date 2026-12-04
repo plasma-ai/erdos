@@ -8,7 +8,7 @@ desc: |
   refuted-as-stated for the lemma of the Problem 108 record against one
   sentence of the claim page. The assignment's defects are resolved.
 created: 2026-11-29T07:20:47Z
-updated: 2026-11-29T07:20:47Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Grade: statement-fidelity review of Problems 579, 108, 944 and 1057
@@ -43,8 +43,10 @@ its own task.
 
 **The reviewed subject.** The text of these eight corpus pages as they stood at
 the corpus's commit of 2026-11-29T06:09:03Z, read by the reviewer through the
-extraction, and lines 13, 15 and 1797 to 1800 of the held file
-`evidence/assets/solution_8c083793/Main.lean`:
+extraction, and lines 13, 15 and 1797 to 1800 of the solution file of the
+Conjectures.io record `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+<https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
+which the library does not hold:
 
 - `wiki/problems/extremal_graph_theory/E0579/claims/2026_10_03_jordan.md`
 - `wiki/problems/extremal_graph_theory/E0579/_index.md`
@@ -92,7 +94,7 @@ extraction files in full; from the corpus at its commit, `docs/verification.md`
 (the governing sections), `docs/lean_authoring.md` ("Statement fidelity and
 validation", first paragraph) and `docs/anatomy.md` ("Tiers"); the eight full
 pages at the commit, for the extraction check only; the six permitted lines of
-the held file, by the assignment's command; the three port diffs. From the
+the solution file, by the assignment's command; the three port diffs. From the
 public repositories, at the revisions above: the four problem files,
 `lean-toolchain`, `lake-manifest.json`, `lakefile.toml`, the two root files,
 `FormalConjecturesUtil/Answer.lean`,
@@ -284,7 +286,7 @@ gives the date. It has a shared derivation (D1 to D6), a list of definitions
 relied on by repository, file, line and revision, and a statement that no
 computation was used, so no code and no rerun command are owed. The report
 names no corpus commit and no per-file hash, puts no machine path in the
-record, quotes from conjectures-tasks one target line, quotes from the held
+record, quotes from conjectures-tasks one target line, quotes from the solution
 file only line 1798, and names the license beside each formal-conjectures and
 Mathlib quotation. All present and adequate.
 
@@ -487,8 +489,8 @@ statement" section says.
 
 The grader read the six lines by the assignment's command. Line 13 opens
 `SimpleGraph` and line 15 declares the universe `u`. Line 1797 is a docstring.
-The header line, line 1798 (held file, under reserved terms; quoted as the task
-permits), is:
+The header line, line 1798 (solution file, under reserved terms; quoted as the
+task permits), is:
 
 ```lean
 theorem counterexample_family (M : ℕ) :

@@ -8,13 +8,11 @@ desc: |
   certificates, with exact replica measurements and a complete search
   that confirms the zero-sum lifting step up to size ten.
 tags: []
-sources:
-- https://arxiv.org/abs/2603.20961v1
-- https://zenodo.org/records/18997905
+sources: []
 problems:
 - 475
 created: 2026-10-29T16:09:03Z
-updated: 2026-11-29T01:05:10Z
+updated: 2026-12-04T01:54:30Z
 ---
 
 # Gaps in a small-set sequencing search
@@ -37,7 +35,8 @@ row-span certificates of zero-sum relations to finite abelian groups.
 
 This page audits the computer search of S. Costa, S. Della Fiore, M. Fontana
 and L. Vena, *Graham conjecture on small sets in abelian groups*,
-arXiv:2603.20961v1, whose claim is recorded on
+[arXiv:2603.20961v1](https://arxiv.org/abs/2603.20961v1), whose claim is
+recorded on
 [[problems/additive_combinatorics/E0475/claims/2026_03_21_costa_della_fiore_fontana_vena|its
 claim page]] for [[problems/additive_combinatorics/E0475/_index|Problem 475]].
 It is author-recorded work, not an independent review, and it reaches no
@@ -152,9 +151,9 @@ argument.
 
 The theorem statements and Section 3 of the source's v1 were read in the PDF
 and in arXiv's HTML rendering. The search code `treeSearch.py` of its code
-record (doi:10.5281/zenodo.18997905, the only version of the record
-doi:10.5281/zenodo.18997904 that the source cites) was read in full and was
-not run. The replica and the complete search are this page's
-own implementations, from the source's description and the code record's
+record ([doi:10.5281/zenodo.18997905](https://zenodo.org/records/18997905), the
+only version of the record doi:10.5281/zenodo.18997904 that the source cites)
+was read in full and was not run. The replica and the complete search are this
+page's own implementations, from the source's description and the code record's
 rules. [The entry point](evidence/main.py) checks the witness, the
 measurements above and the complete search's results.

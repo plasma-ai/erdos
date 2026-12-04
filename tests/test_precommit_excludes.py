@@ -99,7 +99,7 @@ def test_hooks_skip_the_evidence_records_and_lean_apart_from_its_gate_surfaces(
 
 
 def test_only_the_repository_layout_passes_the_layout_hook() -> None:
-    """Every tracked path passes the layout hook, and a node's records at the root fail it."""
+    """Every tracked path passes the layout hook, and a stray file or folder at the repository root fails it."""
     # pre-commit hands a path to a hook when the configuration's top-level
     # filters cover it and the hook's own exclude leaves it, and the fail hook
     # rejects every path

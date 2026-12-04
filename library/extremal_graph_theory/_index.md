@@ -3,7 +3,7 @@ name: extremal_graph_theory
 title: "Extremal and Structural Graph Theory"
 desc: "Sources filed under Extremal and Structural Graph Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-29T21:56:51Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -981,10 +981,11 @@ all bounded degree trees and large n.
 [[extremal_graph_theory/joos_2022_ramsey_theory_constructions_hypergraph_matchings/_index|joos_2022_ramsey_theory_constructions_hypergraph_matchings/]]: Uses conflict-free hypergraph matchings to build asymptotically optimal
 generalized Ramsey colorings of complete and complete bipartite graphs.
 
-[[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/_index|joret_2021_tight_bounds_clique_chromatic_number/]]: Proves that every graph of maximum degree Δ has clique chromatic number at
+[[extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/_index|joret_2021_tight_bounds_clique_chromatic_number/]]: States that every graph of maximum degree Δ has clique chromatic number at
 most (1 + ε)Δ/log Δ once Δ is large and, as a corollary, that every graph
-on n vertices has clique chromatic number O(√(n/log n)); the corollary is
-the theorem behind erdosproblems.com's resolution of Problem 610.
+on n vertices has clique chromatic number O(√(n/log n)); the published
+proof of the theorem has a gap recorded here. The corollary is the theorem
+behind erdosproblems.com's resolution of Problem 610.
 
 [[extremal_graph_theory/kadrawi_levit_2023_independence_polynomial_trees_is_not_always_log_concave_starting_from_order_26/_index|kadrawi_levit_2023_independence_polynomial_trees_is_not_always_log_concave_starting_from_order_26/]]: Gives two 26-vertex trees and infinite tree families whose independence
 polynomials fail log-concavity; the 26-vertex examples stay unimodal, and the

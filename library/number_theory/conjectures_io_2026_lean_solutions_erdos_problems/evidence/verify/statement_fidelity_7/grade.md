@@ -6,7 +6,7 @@ desc: |
   with the verdict refuted-as-stated accepted at the word "finite" only and no
   correction to any page; the assignment's defect is resolved.
 created: 2026-11-29T07:51:26Z
-updated: 2026-11-29T07:51:26Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Grade: second-cycle statement-fidelity review of a theorem of the Problem 108 record
@@ -40,8 +40,10 @@ not on a different model.
 `wiki/problems/graph_coloring/E0108/claims/2026_09_15_kohlmeyer_kruer.md` (the
 claim page) and `wiki/problems/graph_coloring/E0108/_index.md` (Problem 108),
 as they stood at the corpus commit of 2026-11-29T06:45:23Z, and lines 13, 15,
-60 to 63 and 1763 to 1767 of the held file
-`library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`.
+60 to 63 and 1763 to 1767 of the solution file of the Conjectures.io record
+`8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+<https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
+which the library does not hold.
 The claim graded is F1 of the assignment: the type of
 `arc_counterexample_family`, read with the file's definition `FourCycleFree`,
 says what the second sentence of the claim page's Claim section says.
@@ -71,7 +73,8 @@ report, the assignment and the three extraction files; for the extraction check
 only, the two full pages at that commit; for the assignment check only, the
 section "F3: the lemma `counterexample_family`" of the first cycle's report,
 `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_5/review.md`,
-as filed; the eleven lines of the held file, by the assignment's `sed` command;
+as filed; the eleven lines of the solution file, by the assignment's `sed`
+command;
 the task header and footer; formal-conjectures
 `FormalConjectures/ErdosProblems/108.lean`, `FormalConjecturesForMathlib.lean`,
 `FormalConjecturesUtil.lean`, the 37 files
@@ -107,9 +110,9 @@ The grader's exposures are recorded under "Independence and exposure ruling".
 
 **Exclusions.** The assignment carries no private plan, motivating narrative,
 explanation of why the claim should hold, sibling verdict or unrelated approach
-information. Its one piece of preparer testimony, the search of the held file's
-unread lines, is stated as an assumption for the report to record, not as
-advocacy.
+information. Its one piece of preparer testimony, the search of the solution
+file's unread lines, is stated as an assumption for the report to record, not
+as advocacy.
 
 **Sections 4.1 to 4.5.** The grader compared each copied block with the rule
 pages at the commit line by line: 4.1 with "Report contract — void if any part
@@ -130,9 +133,9 @@ matters:
   Problem 108 and opens the namespace `Bounty`". The header also imports a
   module `TaskSupport`. This is the defect the report discloses; it is
   resolved below.
-- Section 3.2 says that the statement "uses notions of Mathlib and of the held
-  file only". The statement also uses Lean core (`Nonempty`, `Type`, the
-  connectives), which Mathlib re-exports and which section 3.3 lets the
+- Section 3.2 says that the statement "uses notions of Mathlib and of the
+  solution file only". The statement also uses Lean core (`Nonempty`, `Type`,
+  the connectives), which Mathlib re-exports and which section 3.3 lets the
   reviewer read. Harmless.
 
 **Section 7.** Compared with the first cycle's section F3, the three attacks
@@ -357,8 +360,8 @@ defects".
 The eleven lines, read with the assignment's `sed` command: line 13 opens
 `SimpleGraph`; line 15 declares a universe `u`; line 60 is the definition's
 doc comment; lines 61 to 63 define `FourCycleFree`; lines 1763 and 1764 are the
-theorem's doc comment; lines 1765 to 1767 state the theorem. The held file is
-under reserved terms, so only its header line is quoted:
+theorem's doc comment; lines 1765 to 1767 state the theorem. The solution file
+is under reserved terms, so only its header line is quoted:
 
 ```lean
 theorem arc_counterexample_family (M : ℕ) :

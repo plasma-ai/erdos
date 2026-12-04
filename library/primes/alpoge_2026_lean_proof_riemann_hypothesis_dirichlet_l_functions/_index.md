@@ -9,7 +9,7 @@ desc: |
   without a rebuild here; it covers no other L-functions.
 license: unstated
 created: 2026-11-25T05:15:46Z
-updated: 2026-12-04T00:10:42Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # Alpöge: Lean proof of the Riemann hypothesis and of GRH for Dirichlet L-functions
@@ -409,8 +409,8 @@ problem's page; each problem's standing rests on its own claim pages.
   hypothesis of Granville's accepted conditional claim, infinitely many
   Siegel zeros, is false, so that claim decides nothing.
 
-The rows for Problems 685, 770 and 1184 name native claims of this corpus.
-For each, a search of 2026-11-25 for earlier statements covered the
+The rows for Problems 683, 685, 770, 950 and 1184 name native claims of this
+corpus. For each, a search of 2026-11-25 for earlier statements covered the
 corpus's own library and the problem's sources, the cached
 erdosproblems.com pages and threads, arXiv, the formal-conjectures files,
 the community database and public repositories of AI-assisted work, and for
@@ -419,6 +419,7 @@ not cover MathSciNet, zbMATH, books or the survey literature outside the
 library. On Problems 685 and 770 it found the outside claims these rows
 name, which came first; on Problem 1184 it found no earlier statement of
 the asymptotic, and Younis's theorems and the assertions of two surveys,
-which the problem page records, would reach further. The cards of L298 and
-L293 record what each search found. No claim
-of priority is made for either native claim.
+which the problem page records, would reach further; on Problem 683 it found
+no statement of L297's range, and on Problem 950 no explicit constant below
+$\liminf f(n)$. The cards of L293, L296, L297 and L298 record what each
+search found. No claim of priority is made for any of the four native claims.

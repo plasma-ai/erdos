@@ -18,8 +18,6 @@ def test_wiki_preserves_evidence_and_indexes_its_mathematical_report(
     """Evidence attachments stay intact while authored review remains visible."""
     executable = pathlib.Path(sys.executable)
     binary = shutil.which('wiki', path=f'{executable.parent}')
-    if binary is None:
-        binary = shutil.which('wiki')
     assert binary is not None, 'wiki console script is not installed'
 
     wiki = tmp_path / 'corpus'

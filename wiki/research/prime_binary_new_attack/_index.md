@@ -8,12 +8,19 @@ desc: |
   prime positions and subcritical residues, with a dimension-zero boundary
   at logarithmic moduli.
 created: 2026-10-15T18:43:21Z
-updated: 2026-11-25T07:13:49Z
+updated: 2026-12-04T01:09:50Z
 ---
 
 # Parity prediction for the prime binary series
 
 [[research/_index|..]]
+
+[[research/prime_binary_new_attack/bounded_gap_analogue|bounded_gap_analogue]]: For a set of positive integers with bounded mean gap, a rational binary
+sum forces an integrality condition on every limit law of its gap sequence.
+The squarefree numbers fail it, so the sum of q_n/2^n over the squarefree
+numbers q_n is irrational: author-recorded, checked once, not reviewed. For
+the primes the same step is the sketch's open step. Routes through the
+computability or complexity of the primes are recorded as closed.
 
 [[research/prime_binary_new_attack/consecutive_block_counts|consecutive_block_counts]]: For Problem 251, a rational sum would make one weighted gap-tail value
 repeat about N_X/(d log X) times among starts X<p_n<=2X, and put most

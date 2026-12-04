@@ -5,7 +5,7 @@ desc: Unverified independent input; checked certificates, a corrected finite exa
 tags: [unverified, research-input]
 sources: []
 created: 2026-09-23T07:10:27Z
-updated: 2026-10-13T05:28:09Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 
@@ -442,7 +442,7 @@ $$
 Thus a limiting ratio $t$ satisfies
 $t\le\min(u-a,v-1+b,n-1-g)$. If $A=0$, the first term must be
 omitted; if $B=K$, omit the second. These endpoint corrections were
-essential. An earlier draft had them wrong and is explicitly superseded.
+essential.
 
 The proof uses the following concrete seven-row obstructions, with strict
 budget inequalities so that integer rounding is valid.

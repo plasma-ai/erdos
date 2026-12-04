@@ -9,7 +9,7 @@ desc: |
   reduction of Hajnal's triple conjecture to a canonization statement with its
   gaps, and the reasons the mechanism does not reach Problems 1218 and 1167.
 created: 2026-09-28T08:01:38Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 [[research/erdos_1219/_index|..]]
@@ -133,7 +133,7 @@ $|H|\le\sum_{i<i_0}\mu(i)\le|i_0|\cdot\mu(i_0)<\lambda$, since $\lambda$ is a
 limit cardinal; so $|J|=\kappa$, and choosing one point of $H$ in each block of
 $J$ shows that $J$ is $c$-homogeneous in color $\nu$, a contradiction. $\square$
 
-## Problem 1219 beyond the catalog question
+## Problem 1219 beyond the erdosproblems.com question
 
 **Target.** [[problems/set_theory/E1219/_index|Problem 1219]] (status `solved`,
 claim `proved`; its Current assessment rests on Corollary 1.3, with Komjáth's

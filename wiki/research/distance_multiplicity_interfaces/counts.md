@@ -3,7 +3,7 @@ name: research/distance_multiplicity_interfaces/counts
 title: "Distance counts, multiplicities and pinned occupancy"
 desc: "Exact counting identities separate raw energy, rare lengths, circle occupancy and pinned-distance quantifiers from the remaining geometric gaps."
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-14T15:30:27Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 ***
@@ -21,8 +21,6 @@ The relevant questions are [[problems/distance_problems/E0089/_index|E0089]],
 [[problems/distance_problems/E0654/_index|E0654]],
 [[problems/distance_problems/E0657/_index|E0657]],
 [[problems/distance_problems/E0661/_index|E0661]].
-
-## Distinct counts, multiplicities and pinned counts
 
 ## E0089: the energy route has a precise obstruction
 

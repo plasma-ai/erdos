@@ -2,9 +2,9 @@
 name: research/erdos_644/exterior_transversal_model
 desc: Exact exterior and ordinary split-form models preserving transversal data, with dimension reductions and limitations of localization and set-pair certificates.
 tags: [proved, reductions, limitations]
-sources: [tuza_1985_critical_hypergraphs_intersecting_set_pair_systems]
+sources: [library/set_systems/tuza_1985_critical_hypergraphs_intersecting_set_pair_systems]
 created: 2026-09-22T22:08:00Z
-updated: 2026-09-24T22:12:53Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

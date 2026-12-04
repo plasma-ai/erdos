@@ -6,7 +6,7 @@ desc: >-
   separate decisions on the construction, the formulation-remark gap, and the
   unused strict-zero source clause.
 created: 2026-10-15T02:28:16Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Grade of the exceptional-width examination for omega
@@ -95,7 +95,7 @@ Operating reading included the repository README; Claims, Evidence, Tiers and
 Project claims in `docs/anatomy.md`; all of `docs/verification.md`,
 the run's verification guidance, the run's operating instructions,
 `docs/evidence.md`, `docs/math_authoring.md` and `docs/weaving.md`; the Reading
-section of the run's research guidance; and the permitted charter, steps,
+section of the run's research guidance; and the permitted commission, steps,
 settings and native operating instructions. Their links did not enlarge the
 mathematical read set.
 

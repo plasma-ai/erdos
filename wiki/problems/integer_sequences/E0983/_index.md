@@ -11,7 +11,7 @@ status: solved
 claim: disproved
 parts: [divergence]
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T21:44:44Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 983
@@ -37,8 +37,9 @@ as $n\to \infty$?
 
 In general, estimate $f(k,n)$, particularly when $\pi(n)+1<k=o(n)$.
 
-**Formulation.** The first question is the part `divergence`. The second asks for an estimate of $f(k,n)$ with no target rather
-than a definite question, so it is open-ended: it is not a part, and it never blocks the standing.
+**Formulation.** The first question is the part `divergence`. The second asks
+for an estimate of $f(k,n)$ with no target rather than a definite question, so
+it is open-ended: it is not a part, and it never blocks the standing.
 
 **Status.** Solved: an accepted partial claim settles the definite first part
 in the negative, and the open-ended second question does not block the

@@ -6,7 +6,7 @@ desc: |
   the nine result pages, card and PDF: conditional symbolic pass, forty-two
   finite certificates pending, one locator correction required.
 created: 2026-09-21T17:35:12Z
-updated: 2026-10-18T10:19:57Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 ***
@@ -52,7 +52,7 @@ The report below is the reviewer's text, edited in place under
 `docs/verification.md` "Exact subjects and durable evidence" and `AGENTS.md`
 convention 9 (Paths and dates, not hashes): the byte-count and SHA-256
 tables and every per-file hash are replaced by the identification above,
-names of seats and harnesses are removed, private working paths are replaced
+names of agents and harnesses are removed, private working paths are replaced
 by the repository paths, and the commissioning authority is called the lane's
 commissioner. The scope, dates, per-component verdicts and mathematical
 reasoning are unchanged. The first-person readings and judgments belong to

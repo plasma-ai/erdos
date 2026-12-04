@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T01:21:25Z
-updated: 2026-10-19T19:51:33Z
+updated: 2026-12-04T02:00:48Z
 ---
 
 # docs
@@ -73,6 +73,11 @@ optional navigation diagnostics. Complements anatomy.md (the law of labeled
 edges) and math_authoring.md (the CLI mechanics); this page is the weaving
 how-to, with the Erdos-specific rules on authored links, cross-problem
 mechanisms, and reconciliation in their own section.
+
+[[workflow|workflow]]: The working procedure: a change from its task to its
+merge, with the checks in order and the two gate runs; filing a claim page and a
+native claim; running and filing a graded review; taking in an outside source;
+how results are worded; and the traps that cost a gate run.
 
 ***
 

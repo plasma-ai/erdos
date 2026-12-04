@@ -36,11 +36,6 @@ uv run --no-sync ruff format --check tools tests
 uv run --no-sync pyright
 ```
 
-The `docs` (Sphinx) and `security` (`safety`) dependency groups are template
-blocks carried from the org package template. The repository has no Sphinx
-configuration and runs no `safety` audit, so no install step names them;
-`uv sync` installs only the default `evidence` group unless asked.
-
 ## Evidence API
 
 Claim- and research-local `evidence/main.py` programs may import `Checker` and
@@ -61,30 +56,6 @@ evidence.
 `finish()` prints the verdict and returns a process exit code: use
 `sys.exit(checker.finish())` so failures propagate. An empty run reports
 `NO CHECKS RUN` and exits nonzero, including under optimized Python.
-
-## Trusted local process supervision
-
-`tools.util.supervision` provides `Limits`, `fingerprint` and `run` as a
-namespaced, POSIX-only API for one reviewed trusted child. It is for supervising
-a trusted local checker under resource caps, and no command calls it. Owners
-supply an absolute executable, working directory, fresh output directory, STOP
-path, bounded identity set and expected report schema. The API does not discover
-or schedule mathematical jobs and is never invoked by the repository gate.
-
-`run` retains byte-capped stdout/stderr and an atomic JSON record, checks
-source/input fingerprints before and after execution, and requires a unique
-matching child report and zero exit. It owns and tears down the process group,
-handles ordinary supervisor signals, and applies per-file size, descriptor and
-core-dump limits before exec. Limits are finite and validated; failure never
-triggers an automatic retry.
-
-This is not a sandbox or hard memory containment. RSS is sampled, descendants
-must not escape the owned group, and arbitrary file writes are outside the
-trusted-child contract. STOP detection and cleanup can be delayed by OS I/O. The
-owner must state its exact finite scope, selected limits, required report
-semantics and ordinary-clone command; execution success is not mathematical
-acceptance. Disposable raw streams and records belong under the owner's ignored
-`evidence/output/`, never in an implicit host-specific directory.
 
 ## Repository gate
 

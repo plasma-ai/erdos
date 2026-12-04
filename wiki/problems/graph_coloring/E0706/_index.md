@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T07:00:59Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 706
@@ -29,7 +29,8 @@ and only if their distance is a member of $A$, then $\chi(G)\leq L(r)$.
 
 Estimate $L(r)$. In particular, is it true that $L(r)\leq r^{O(1)}$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN, and the
+**Status.** Claimed: two pending full claims, described below, answer the
+polynomial question no. Bloom's catalog labeled the problem OPEN, and the
 erdosproblems.com page, as cached on 5 September 2026, listed no proof
 claim. The Statement asks two questions. "Estimate $L(r)$" names no target,
 so it is open-ended and does not decide the standing; what is known about

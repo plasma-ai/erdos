@@ -2,9 +2,9 @@
 name: research/erdos_644/convex_profile_amplification
 desc: Additive-loss transversal amplification by convex or integer Minkowski profiles, with an exact fractional-transversal obstruction to preserving the local property.
 tags: [proved, amplification, method-obstruction]
-sources: [fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2]
+sources: [library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2]
 created: 2026-09-22T21:37:11Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

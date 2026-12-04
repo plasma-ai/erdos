@@ -3,7 +3,7 @@ name: theory/combinatorics/L78_bipartite_order_26_four_choosable/evidence/verify
 title: Independent examination and grade
 desc: Whole-claim review and separate passing grade of the order-26 four-choosability bound, with exact subjects, failure cases and qualified reproduction evidence.
 created: 2026-10-15T00:04:51Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Independent examination and grade
@@ -39,11 +39,11 @@ statement, proof, source and inputs are kept under
 `../assets/review_subject/`. The reports and runnable checks retain their
 mathematical content; only wiki frontmatter and navigation are normalized
 for filing. The one exception is that in the filed examination and grade, the
-names of the run's operating files are replaced by neutral phrases; no
-statement, scope, date or verdict changes. The canonical proof's closing
-support discussion states the grade's sufficiency qualification, and the
-examined wording remains in the frozen proof. No inspected theorem statement,
-certificate or checker is replaced by that clarification.
+names of the run's operating files and words of its vocabulary are replaced by
+neutral phrases; no statement, scope, date or verdict changes. The canonical
+proof's closing support discussion states the grade's sufficiency qualification,
+and the examined wording remains in the frozen proof. No inspected theorem
+statement, certificate or checker is replaced by that clarification.
 
 The [original failure-exit keeper](check_failure_exits.py) checks actual
 failure behavior in ordinary and optimized Python. The

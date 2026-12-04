@@ -8,7 +8,7 @@ desc: |
   findings F1 to F5, and gives one optional correction to the proof's
   description.
 created: 2026-11-25T14:24:59Z
-updated: 2026-12-04T00:39:55Z
+updated: 2026-12-04T01:57:07Z
 ---
 
 # Grade of the whole-claim review of L298: large prime factors in intervals of length k beyond x^(2/3)
@@ -97,8 +97,8 @@ the folder listings of `evidence/`, `evidence/verify/` and `evidence/assets/`;
 the Axler card, transcription and PDF; the Chahal et al. card;
 `docs/verification.md` in full; and `docs/anatomy.md` (its first lines, its
 headings, and its sections "Claims", "Evidence" and "Tiers"). Of Chahal et
-al.'s preprint, arXiv:2503.02766v1, its PDF and a transcription of it, at the
-passages that check 6 below names.
+al.'s preprint, arXiv:2503.02766v1, its PDF and a transcription of it, which
+the library does not hold, at the passages that check 6 below names.
 Nothing else of the corpus, its history or the working storage was read.
 
 **Grader's disclosures.**
@@ -158,12 +158,13 @@ Nothing else of the corpus, its history or the working storage was read.
 6. *Sources.* Axler's transcription at lines 1–80, 200–254, 683–688 and
    730–736, with its list of headings, and display (3.4) on the held PDF's
    printed page 8, rendered as an image. A transcription of Chahal et al.'s
-   preprint, arXiv:2503.02766v1, at lines 15–19 (the heading of §1), 59–72
-   (the definition of $\operatorname{li}$ in §1), 123–136 (display (1.8) in
-   §1), 476–480 (the heading of the references) and 514–518 (entry [19]), and
-   the text of display (1.8), of the definition of $\operatorname{li}$ and of
-   the arXiv stamp (v1, 4 March 2025) in the preprint's PDF. Büthe's Sections
-   1, 2 and 7, printed from the HTML page with each formula's LaTeX source.
+   preprint, arXiv:2503.02766v1, which the library does not hold, at the
+   heading of §1, the definition of $\operatorname{li}$ in §1, display (1.8)
+   in §1, the heading of the references and entry [19], and the text of
+   display (1.8), of the definition of $\operatorname{li}$ and of the arXiv
+   stamp (v1, 4 March 2025) in the preprint's PDF. Büthe's Sections 1, 2 and
+   7, printed from the HTML page with each formula's LaTeX source.
+
 7. *Own numerical spot checks* (not part of the finding): condition (2.1) at
    $L=\log x_0(\delta)$ for eight values of $\delta$ from $10^{-4}$ to
    $1/6-10^{-9}$ (margin at least 17.6); $13\sqrt2/(24\pi)=0.24384<1/4$;

@@ -11,7 +11,7 @@ set -uo pipefail
 # Filed with three values replaced by bracketed descriptions (the checked
 # source's revision, the runner's worktree and the lock's directory), SOURCE's
 # label, which named the branch and an abbreviated revision, replaced by the
-# time of its commit, and this comment reworded to name no person, seat,
+# time of its commit, and this comment reworded to name no person, agent,
 # branch or revision.
 REV="<the checked source's revision>"
 SOURCE="the change that ported the Lean modules of L20, L21 and L22 to Lean v4.34.1, as committed at 2026-10-13T19:38:30Z"

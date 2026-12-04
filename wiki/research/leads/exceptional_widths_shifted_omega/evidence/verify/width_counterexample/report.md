@@ -6,7 +6,7 @@ desc: >-
   including density, real endpoints, external premises, and the limits of its
   formulation remarks.
 created: 2026-10-15T02:28:16Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Examination of the exceptional-width construction for omega
@@ -45,7 +45,7 @@ exactly these five extractions and their supplied manifest. The full argument,
 statement, and dependency records in that set were read. The cut markers were
 not treated as information about omitted text.
 
-Operating reading comprised the supplied charter, effective settings and
+Operating reading comprised the supplied commission, effective settings and
 steps; the repository README; the Claims, Evidence, Tiers, and Project claims
 sections of `docs/anatomy.md`; all of `docs/verification.md`,
 `docs/evidence.md`, `docs/math_authoring.md`, `docs/weaving.md`,

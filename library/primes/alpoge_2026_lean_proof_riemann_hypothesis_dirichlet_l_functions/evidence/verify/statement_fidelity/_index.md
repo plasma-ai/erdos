@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T08:28:26Z
-updated: 2026-11-26T22:18:14Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # Statement-fidelity review and grade of the five Alpöge Lean theorems
@@ -76,10 +76,16 @@ its source at both commits and compares the four definitions of
 `05_l_function_eq_zero_re_of_is_primitive.txt`), are retained under
 [`../../assets/statement_fidelity/`](../../assets/statement_fidelity/assignment.md),
 outside the wiki's pages. The extraction is a snapshot of the reviewed text:
-each file is its page's text at the freeze with every cut marked, and within the
-kept text the current pages differ from it only in the last two sentences of the
-card's Scope paragraph: the sentence that takes the grade's correction C1 and
-the sentence after it, a rewording that the grade does not cover.
+each file is its page's text at the freeze with every cut marked. Within the
+kept text the current pages differ from it in the last two sentences of the
+card's Scope paragraph, the sentence that takes the grade's correction C1 and
+the sentence after it, a rewording that the grade does not cover; in the
+Statement sections of the four result pages other than `riemann_hypothesis.md`,
+which quote only header lines, with the sentence introducing them reworded; and
+in the Statement section and description of `riemann_zeta_eq_zero_re.md`,
+reworded as the last of the edits after filing below says. The card's standing
+discloses these changes; the grade does not cover the changes to the result
+pages.
 
 Exposures. The review reports no exposure to excluded material and discloses
 two facts: one listing of the assignment's folder, which showed only the
@@ -146,10 +152,10 @@ the card's standing discloses that this sentence differs from the reviewed text;
 made so, the grade says, the correction leaves the grade in force. The card's
 standing also discloses that the sentence after it, the last of the Scope
 paragraph, differs from the reviewed text: it is a rewording that the grade does
-not cover. P1 and P2 need no correction for the grade, and the result pages keep
-the reviewed wording: a rewording of a page's title, description or Statement
-section would be a change to an examined reading, which this grade would not
-cover.
+not cover. P1 and P2 need no correction for the grade. A rewording of a page's
+title, description or Statement section is a change to an examined reading,
+which this grade does not cover; the rewordings of the result pages listed with
+the extraction above are such changes, and the card's standing discloses them.
 
 ## Rerunning the reviewer's quotation check
 
@@ -176,7 +182,10 @@ The grader's rerun, with a 3-second pause before each fetch, gave the same
 output, and on a copy of the extraction with one constant and one theorem type
 changed it printed `MISSING` for both lines at both commits and exited 1. The
 integrator reran the command above from these filed paths on 2026-11-25, with
-the same output and exit 0. The script reads text only and builds nothing.
+the same output and exit 0. The extraction files' Lean blocks, as edited after
+filing (below), hold 11 lines, header lines among them, so a rerun reads 11
+lines; the counts of the review, the grade and the integrator's rerun are those
+of the files as filed. The script reads text only and builds nothing.
 
 ## Filing edits
 
@@ -260,17 +269,6 @@ Edits after filing, file by file:
   that showed $n$ ranging over Lean's natural numbers, which start at 0; the
   paragraph of `review.md` and the bracketed line of
   `02_riemann_zeta_eq_zero_re.txt` added above use the same words.
-- This page: two of its statements above are no longer so. The current pages
-  do not keep the reviewed wording: the Statement sections of the four result
-  pages other than `riemann_hypothesis.md` quote only header lines, with the
-  sentence introducing them reworded, and that of `riemann_zeta_eq_zero_re.md`
-  is reworded as the item above says, so the kept text of the extraction
-  differs from the current pages beyond the card's Scope paragraph; the card's
-  standing discloses these changes, which the grade does not cover. And the
-  extraction files' Lean blocks now hold 11 lines, header lines among them,
-  where the review checked 18, so a rerun of the quotation check reads 11
-  lines; the counts of the review, the grade and the integrator's rerun above
-  are those of the files as filed.
 
 No date, path, scope or verdict changed with these edits.
 

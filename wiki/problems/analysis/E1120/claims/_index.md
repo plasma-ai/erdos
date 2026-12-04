@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 1120, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-11-16T22:41:57Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/analysis/E1120/claims
@@ -21,11 +21,11 @@ It also claims that a degree-six polynomial blocks every radius, so $S(6)>1$.
 
 [[problems/analysis/E1120/claims/2026_11_16_plasma_ai_i|2026_11_16_plasma_ai_i]]: The worst-case escape length satisfies $S(n)\le10\sqrt n$ for every $n\ge1$
 and $S(n)=o(\sqrt n)$ with no rate; tier 0, author-recorded by Plasma AI
-without independent review, with catalog acceptance pending.
+without independent review, with acceptance here pending.
 
 [[problems/analysis/E1120/claims/2026_11_16_plasma_ai_ii|2026_11_16_plasma_ai_ii]]: For every large $n$ some monic polynomial of degree $n$ with all roots on
 the unit circle forces every escape path to have length at least $cn^\eta$,
 so $S(n)\ge cn^\eta$ for some $\eta>0$; tier 0, author-recorded by Plasma
-AI without independent review, with catalog acceptance pending.
+AI without independent review, with acceptance here pending.
 
 ***

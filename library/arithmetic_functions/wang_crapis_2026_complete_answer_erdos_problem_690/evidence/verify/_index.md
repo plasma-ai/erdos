@@ -6,7 +6,7 @@ desc: |
   the scoped exact delta pass of the locator correction it required; no tier
   and no certificate credit.
 created: 2026-09-21T17:35:12Z
-updated: 2026-10-18T10:19:57Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 # Independent reviews of the Wang–Crapis route
@@ -50,3 +50,6 @@ identify their subject as this folder's pages as filed on 2026-09-21T17:35:12Z
 in place of the commit that first added the folder, and to cite `AGENTS.md`
 convention 9 by its short name, Paths and dates, not hashes; no path, scope,
 date or verdict changed.
+
+In both filed reviews, words of the run's vocabulary are replaced by neutral
+ones; no statement, scope, date or verdict changes.

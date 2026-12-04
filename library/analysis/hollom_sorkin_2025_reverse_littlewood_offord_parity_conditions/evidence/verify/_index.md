@@ -4,7 +4,7 @@ desc: |
   Independent review records for this source's compilation-supplied
   reconstruction; one gap-audit record is filed.
 created: 2026-09-21T06:17:37Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 # analysis/hollom_sorkin_2025_reverse_littlewood_offord_parity_conditions/evidence/verify
@@ -23,3 +23,6 @@ One record is filed: the
 of the printed higher-dimensional proof of Theorem 1.5 and of the repaired
 chain. It is a reviewer's record without a grader's acceptance, so it does
 not by itself make the reconstruction accepted proof coverage.
+
+In the filed gap audit, words of the run's vocabulary are replaced by neutral
+ones; no statement, scope, date or verdict changes.

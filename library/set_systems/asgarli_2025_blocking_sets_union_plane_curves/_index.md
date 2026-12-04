@@ -7,7 +7,7 @@ desc: |
   Frobenius class count is recorded at statement-reading depth.
 license: CC-BY-4.0
 created: 2026-10-16T23:57:33Z
-updated: 2026-12-04T00:40:19Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Blocking sets from a union of plane curves
@@ -49,7 +49,7 @@ also use other derangement classes; those deductions belong to the
 research page, not to the source's theorem label.
 
 **Read scope.** The abstract, introduction and Section 3 were read from
-the v2 TeX sidecar. Printed pp. 6–8 were compared with extracted PDF text;
+the v2 TeX source. Printed pp. 6–8 were compared with extracted PDF text;
 Theorem 3.2 and equation (3.1) on printed p. 7 were also checked on the
 page image. Their statements and the use in (3.1)–(3.2) were followed.
 Entin's original theorem and Hefez's reflexivity result were not checked,

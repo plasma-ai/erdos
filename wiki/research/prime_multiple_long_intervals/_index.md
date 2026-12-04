@@ -3,7 +3,7 @@ name: research/prime_multiple_long_intervals
 title: Prime-multiple blocks longer than three times the largest prime
 desc: Exact third-layer counts obstruct separated and full Cartesian prime grids, while nonrectangular cell sets give a uniform u^0.56213 upper bound and an arithmetic Kakeya comparison for every length ratio from three up to four.
 created: 2026-10-15T15:58:15Z
-updated: 2026-10-15T15:58:15Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Prime-multiple blocks longer than three times the largest prime
@@ -18,7 +18,7 @@ once-counted prime-multiple locations over all sets of $u$ distinct
 primes with largest member $P$ and all blocks of
 $\lfloor\alpha P\rfloor$ consecutive positive integers. This account
 studies $3\le\alpha<4$. It does not determine the minimum for a
-prescribed prime set, and the catalog problem remains open.
+prescribed prime set, and the erdosproblems.com problem remains open.
 
 The three-position test has two different outcomes. Separated repeated
 prime grids incur a sharp linear cost. Even without separated rows,

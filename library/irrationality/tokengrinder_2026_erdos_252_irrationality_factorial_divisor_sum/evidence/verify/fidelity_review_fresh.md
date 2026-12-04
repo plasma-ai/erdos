@@ -9,7 +9,7 @@ desc: |
   hypotheses and vacuity. Verdict: refutation-failed under the integer reading
   of k; exposures disclosed for the grader.
 created: 2026-09-18T07:58:10Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:49:46Z
 ---
 
 ***
@@ -143,7 +143,7 @@ grader's own rederivation of every load-bearing step is filed in
 The reviewer had no part in the upstream development, the build report, the
 earlier review or grade, the source card or the problem page, and received
 only the commission. It is not the author, not a collaborator, and not a
-grader of its own report. The model is disclosed above; no person, seat,
+grader of its own report. The model is disclosed above; no person, agent,
 session or harness is named.
 
 ## Restatement

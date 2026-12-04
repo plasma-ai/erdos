@@ -42,7 +42,7 @@ links:
   kind: code
   date: 2026-09-15
 created: 2026-10-07T07:47:49Z
-updated: 2026-11-29T06:48:05Z
+updated: 2026-12-04T01:46:28Z
 ---
 
 ***
@@ -138,9 +138,7 @@ formal-conjectures commit to the toolchain removes the library
 `FormalConjecturesAnswerPostpone`, which builds the same problem files with the
 answer option set to postpone, so they are built only in the default mode, in
 which formal-conjectures' answer elaborator fills the marker with `True`; the
-target's axioms, which contain no `sorryAx`, agree. The replay index's list of
-what the ports change omits this removal; its wording on this point is
-superseded.
+target's axioms, which contain no `sorryAx`, agree.
 
 The bounty site Conjectures.io certified the result; the certification is
 reported, not counted. Its decision finds that the submission refutes the exact

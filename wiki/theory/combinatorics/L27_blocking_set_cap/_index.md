@@ -13,7 +13,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-14T12:38:34Z
-updated: 2026-11-26T22:04:14Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # A lower bound on a universal blocking-set cap
@@ -38,5 +38,5 @@ $$
 \frac{4q+5+\sqrt{24q+9}}2.
 $$
 
-The stated claim has no remaining mathematical gap. The catalog question
-still asks whether some absolute cap suffices in all finite planes.
+The stated claim has no remaining mathematical gap. The erdosproblems.com
+question still asks whether some absolute cap suffices in all finite planes.

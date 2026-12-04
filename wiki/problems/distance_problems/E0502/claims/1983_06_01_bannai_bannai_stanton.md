@@ -12,11 +12,11 @@ authors:
 status: accepted
 claim: proved
 scope: partial
+settles:
+- upper_bound
 evidence:
 - reviewed
 - refereed
-settles:
-- upper_bound
 published: 1983-06-01
 submitted: null
 links:
@@ -26,7 +26,7 @@ links:
 - url: https://www.erdosproblems.com/502
   kind: discussion
 created: 2026-10-07T05:57:39Z
-updated: 2026-10-07T21:54:28Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 ***

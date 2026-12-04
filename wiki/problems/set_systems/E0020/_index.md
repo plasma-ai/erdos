@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T09:01:18Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 20
@@ -77,6 +77,11 @@ https://www.erdosproblems.com/20.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/20.lean).
+The accepted Lean proof is the OpenAI release's theorem
+`OAI.Combinatorics.Sunflower.erdosRadoSunflower`, checked here in the ported
+copy that the Lean development for Problem 535 vendors; what it states and what
+was checked are recorded on
+[[problems/set_systems/E0020/claims/2026_11_25_openai|its claim page]].
 
 ## Current assessment
 

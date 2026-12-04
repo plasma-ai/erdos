@@ -3,7 +3,7 @@ name: research/leads/linear_bipartization_countable_coloring/evidence/verify/who
 title: Whole-conclusion review of linear bipartization and countable coloring
 desc: A separate PASS grade accepts the arbitrary-cardinality countable-coloring theorem and then the full E111 limit, with exact subjects, independent derivations, eligibility findings and source limits retained.
 created: 2026-10-17T09:54:30Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Whole-conclusion review of linear bipartization and countable coloring
@@ -101,10 +101,10 @@ have wiki-generated metadata and navigation. Their mathematical reasoning,
 scope, dates, conditional language and verdicts are unchanged. The submitted
 reports, all nine subject excerpts, the subject manifest and both sets of
 mathematical derivations are unchanged copies. The one exception is that in
-the maintained and submitted grade and in the eligibility page, the names of
-the run's operating files are replaced by neutral phrases; no statement,
-scope, date or verdict changes. The separate eligibility page
-records the commissioning authority's finding in the role-based form required
-by `docs/verification.md`, retaining its facts, reasons, dates and scope while
-omitting private message identifiers and operational transcripts. Private
-operating documents are not mathematical inputs and are not copied here.
+the maintained and submitted grade and review and in the eligibility page, the
+names of the run's operating files and words of its vocabulary are replaced by
+neutral phrases; no statement, scope, date or verdict changes. The separate
+eligibility page records the commissioning authority's finding in the role-based
+form required by `docs/verification.md`, retaining its facts, reasons, dates and
+scope while omitting private message identifiers and operational transcripts.
+Private operating documents are not mathematical inputs and are not copied here.

@@ -2,9 +2,9 @@
 name: research/erdos_644/complete_families
 desc: A finite linear-program characterization of the asymptotic coefficient within complete uniform hypergraphs; not a solution for arbitrary families.
 tags: [proved, lower-bounds]
-sources: [fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2, erdos_1997_some_recent_problems_results_graph_theory]
+sources: [library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2, library/ramsey_theory/erdos_1997_some_recent_problems_results_graph_theory]
 created: 2026-09-22T20:23:03Z
-updated: 2026-10-14T07:06:52Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

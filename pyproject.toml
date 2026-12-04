@@ -24,11 +24,6 @@ erdos = "tools.cli.main:cli"
 packages = [{include = "tools"}]
 
 [dependency-groups]
-docs = [
-    "sphinx>=9,<10",
-    "sphinx-autodoc-typehints",
-    "pydata-sphinx-theme",
-]
 # third-party packages for the evidence programs, the same list as the sibling
 # corpus's group, so an entry may serve only one corpus; a default group, so the
 # documented three-group sync installs it too
@@ -46,11 +41,8 @@ lint = [
     "ruff",
     "pre-commit",
 ]
-security = [
-    "safety",
-]
 test = [
-    "pytest-cov",
+    "pytest",
     "pytest-xdist",
 ]
 type = [
@@ -237,16 +229,6 @@ extraPaths = ["scripts"]
 # Keep the local and repository-gate default bounded to four workers.
 addopts = "--doctest-modules -n 4"
 testpaths = ["tests", "tools"]
-
-[tool.coverage.run]
-# https://coverage.readthedocs.io/en/latest/config.html#run
-source_pkgs = ["tools"]
-parallel = true
-disable_warnings = ["no-data-collected"]
-
-[tool.coverage.report]
-# https://coverage.readthedocs.io/en/latest/config.html#report
-show_missing = true
 
 [build-system]
 requires = ["poetry-core>=2.0.0"]

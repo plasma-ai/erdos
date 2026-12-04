@@ -7,7 +7,7 @@ desc: |
   Nitaj's answer to the third question of Problem 939; the text was not read.
 license: reserved
 created: 2026-09-28T03:04:00Z
-updated: 2026-10-08T01:51:15Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # Cohn (1998): A conjecture of Erdős on 3-powerful numbers
@@ -36,6 +36,9 @@ erdosproblems.com page for Problem 939 (last edited 28 May 2026, read
 [[diophantine_problems/walsh_2024_question_erdos_powerful_numbers_elliptic_curve/_index|Walsh preprint]]
 cites the paper as a second, different solution of the coprime $3$-powerful
 question.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Bears on.** [[../wiki/problems/diophantine_problems/E0939/_index|Problem 939]]: a second
 affirmative answer to its third question, with the extra property that no

@@ -4,7 +4,7 @@ desc: The 8 claim pages of Problem 114, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-11-26T22:33:12Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/polynomials/E0114/claims
@@ -38,7 +38,7 @@ reduction as Tao states it. It is a partial claim, pending.
 the lemniscate of $z^3-1$ is the longest, under a domain reduction cited from
 Eremenko–Hayman and Tao. It is a partial claim, pending review.
 
-[[problems/polynomials/E0114/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI proves that z^3-1 maximizes the lemniscate length among monic complex cubics and is the only maximizer up to rotation and translation, at tier 1 on an independently graded whole-claim examination. Catalog acceptance is pending.
+[[problems/polynomials/E0114/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI proves that z^3-1 maximizes the lemniscate length among monic complex cubics and is the only maximizer up to rotation and translation, at tier 1 on an independently graded whole-claim examination. Acceptance here is pending.
 
 [[problems/polynomials/E0114/claims/2026_11_09_zhang|2026_11_09_zhang]]: Teng Zhang's arXiv preprint claims that $z^n-1$ has the longest lemniscate
 among monic polynomials of degree $n$, in every degree, with equality only up

@@ -6,7 +6,7 @@ desc: |
   file's provenance line, and the verification and review records of the
   submission.
 created: 2026-09-28T03:04:00Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 ***
@@ -65,7 +65,7 @@ permitted axioms `propext`, `Quot.sound`, `Classical.choice`; duration
 101,760 ms; sandbox `landrun+seccomp`.
 
 **Review record.** Outcome `FORMALIZATION_DEFECT_AWARD` under review policy
-v1; award "$750 USD equivalent, paid in Subnet 66 Alpha"; the result page
+v1; award "\$750 USD equivalent, paid in Subnet 66 Alpha"; the result page
 shows Reward Paid. The decision's stated ground: the published Lean statement
 "materially differs from the informal problem: `Erdos939Sums` places no
 positivity or nontriviality requirement on the summands, and `0` and `1` are

@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T01:48:06Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 1132
@@ -195,6 +195,7 @@ note; Tao's arXiv preprint through its card. On 2026-12-02 Plasma AI's Lean
 development was read as its
 [[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|card]]
 records; no search was made that day.
+
 ## Category, measure, and nested nodes
 
 The proof of [[../library/polynomials/tao_2026_local_bernstein_theory_lower_bounds_lebesgue/corollary_1_11|Tao's Corollary 1.11]]

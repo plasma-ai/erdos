@@ -7,8 +7,8 @@
 # evidence records (inputs, certificates, gold files, logs, patches, excerpts
 # and runnable checks; the hand-written report pages under verify/ keep the
 # fixers), and the Lean project apart from its README and the three gate
-# scripts. The gate reads this exclude and the hooks' own filters from this
-# file.
+# scripts. The gate reads the top-level filters (this exclude) from this file;
+# each hook's own filters apply only inside pre-commit.
 exclude: |
   (?x)
   (^|/)\.(tex|html|arxiv|convert)/
@@ -27,8 +27,8 @@ repos:
         language: fail
         files: \.rej$
       # every top-level entry the repository's layout holds; a new one is
-      # added here deliberately, and anything else, such as a node's records
-      # written at the worktree root, fails every commit and every gate
+      # added here deliberately, and anything else, such as a stray file or
+      # folder at the repository root, fails every commit and every gate
       - id: reject-paths-outside-the-layout
         name: reject files outside the repository's top-level layout
         entry: outside the repository's top-level layout

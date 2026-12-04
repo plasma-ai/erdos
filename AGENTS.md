@@ -29,7 +29,8 @@ Read `docs/math_authoring.md` (page mechanics and formatting) and
 `docs/weaving.md` (how labeled links between claims, research, and sources are
 written) before writing corpus pages, and `lean/README.md` and
 `docs/lean_authoring.md` before Lean work. `docs/tools.md` records the tooling
-contracts; use `wiki map --path docs` to find further guidance. Independent
+contracts, and `docs/workflow.md` the route of a change from its task to its
+merge; use `wiki map --path docs` to find further guidance. Independent
 examinations follow their commissioned read set and verification rules; general
 reading links do not expand that set.
 
@@ -128,6 +129,8 @@ to a revision, `git show REV:wiki/lemmas.md | grep '^| L<id> |'`.
 
 ```sh
 uv run --no-sync erdos ledger
+uv run --no-sync python scripts/build_library_subjects.py
+uv run --no-sync python scripts/build_wiki_excludes.py
 uv run --no-sync wiki update --path wiki
 uv run --no-sync wiki lint --path wiki
 uv run --no-sync wiki update --path library
@@ -231,10 +234,12 @@ evidence" states the numbering and citation guarantee.
     never record what it used to say, when it changed or who changed it, since
     git holds that history. A date enters prose only as a fact in its own right:
     when a review examined or accepted something, when a Lean clean check or
-    carry-forward check ran, a snapshot of an outside source, or an outside
-    event such as a publication. A filed review whose subject has since changed
-    may say so on the owning page, without a date. `docs/anatomy.md` states the
-    rule.
+    carry-forward check ran, when a literature search whose findings the page
+    reports was made, a snapshot of an outside source that can change and that
+    the page relies on, the reading of a license page, or an outside event in
+    the history of a problem or a source, such as a publication. A filed review
+    whose subject has since changed may say so on the owning page, without a
+    date. `docs/anatomy.md` states the rule.
 
 ## Erdos-specific
 

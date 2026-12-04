@@ -58,7 +58,7 @@
     {
       "name": "set_systems",
       "title": "Set Systems, Designs and Hypergraphs",
-      "description": "Finite set systems and hypergraphs: sunflowers and delta-systems, intersecting and union-free families, antichains, property B, block designs, Latin squares and finite projective planes, together with the general combinatorics problems the site tags no more finely."
+      "description": "Finite set systems and hypergraphs: sunflowers and delta-systems, intersecting and union-free families, antichains, property B, block designs, Latin squares and finite projective planes, together with the general combinatorics problems erdosproblems.com tags no more finely."
     },
     {
       "name": "divisors",
@@ -157,7 +157,7 @@
         "irrationality"
       ],
       "folder": "irrationality",
-      "note": "Irrationality of series and constants (22 problems), including #257-#267, the irrationality-sequence cluster."
+      "note": "Irrationality of series and constants, including #257-#267, the irrationality-sequence cluster."
     },
     {
       "tags": [
@@ -171,7 +171,7 @@
         "sidon sets"
       ],
       "folder": "additive_bases",
-      "note": "Before [additive combinatorics], [distances], [primes], [squares] and [number theory], so all 31 Sidon and B_h problems stay together, including #757, whose geometric phrasing ('every four-element subset determines at least five differences') hides a Sidon-subset question."
+      "note": "Before [additive combinatorics], [distances], [primes], [squares] and [number theory], so all the Sidon and B_h problems stay together, including #757, whose geometric phrasing ('every four-element subset determines at least five differences') hides a Sidon-subset question."
     },
     {
       "tags": [
@@ -248,7 +248,7 @@
         "arithmetic progressions"
       ],
       "folder": "additive_combinatorics",
-      "note": "21 of the 27 AP problems already carry the additive-combinatorics tag; the rest belong with them. Fires before [primes], so progressions in the primes are filed as additive combinatorics."
+      "note": "AP problems without the additive-combinatorics tag belong with those that carry it. Fires before [primes], so progressions in the primes are filed as additive combinatorics."
     },
     {
       "tags": [
@@ -283,14 +283,14 @@
         "graph theory"
       ],
       "folder": "extremal_graph_theory",
-      "note": "Broad graph rule: the 92 bare graph-theory problems plus a few crossovers. AMS codes (31/31 combinatorics) and the statements (#22, #24, #85, #61 Erdos-Hajnal, #82 regular induced subgraphs) show the residue is extremal or structural, so it merges into the extremal folder instead of forming a second generic graph door. Idempotent: adding a 'turan number' or 'cycles' tag later does not move a problem."
+      "note": "Broad graph rule: the bare graph-theory problems plus a few crossovers. AMS codes (combinatorics) and the statements (#22, #24, #85, #61 Erdos-Hajnal, #82 regular induced subgraphs) show the residue is extremal or structural, so it merges into the extremal folder instead of forming a second generic graph door. Idempotent: adding a 'turan number' or 'cycles' tag later does not move a problem."
     },
     {
       "tags": [
         "polynomials"
       ],
       "folder": "polynomials",
-      "note": "Before [analysis]: all 22 polynomial problems also carry the analysis tag, so this rule is what gives extremal polynomial problems, including the 5 random-polynomial ones, a folder with their name on it."
+      "note": "Before [analysis]: the polynomial problems also carry the analysis tag, so this rule is what gives extremal polynomial problems, including the random-polynomial ones, a folder with their name on it."
     },
     {
       "tags": [
@@ -319,7 +319,7 @@
         "combinatorics"
       ],
       "folder": "set_systems",
-      "note": "Broad rule after the set-theory, Ramsey, coloring, geometry, additive, graph and analysis rules. The 27 bare-combinatorics problems are sunflowers (#20, #857), union-free families (#447, #1023), antichains (#497), projective planes (#723, #1159), block designs and Latin squares (#665, #722, #724, #725, #732, #734, #903), plus a genuine residue the tags cannot move (#120 the similarity problem, #499 permanents of doubly stochastic matrices, #1026, #231) -- which is why the folder is named and described for designs and a residue, not for extremal set theory alone."
+      "note": "Broad rule after the set-theory, Ramsey, coloring, geometry, additive, graph and analysis rules. The bare-combinatorics problems are sunflowers (#20, #857), union-free families (#447, #1023), antichains (#497), projective planes (#723, #1159), block designs and Latin squares (#665, #722, #724, #725, #732, #734, #903), plus a genuine residue the tags cannot move (#120 the similarity problem, #499 permanents of doubly stochastic matrices, #1026, #231) -- which is why the folder is named and described for designs and a residue, not for extremal set theory alone."
     },
     {
       "tags": [
@@ -354,7 +354,7 @@
         "primes"
       ],
       "folder": "primes",
-      "note": "After the covering-system, additive, binomial and discrepancy rules, so this folder holds the 47 core prime-distribution problems. Its description does not promise 'prime divisors': largest-prime-factor and omega(n) problems carry [number theory] alone and are in General Number Theory."
+      "note": "After the covering-system, additive, binomial and discrepancy rules, so this folder holds the 47 core prime-distribution problems. Its description does not promise 'prime divisors': largest-prime-factor and omega(n) problems carry [number theory] alone and are in Other Number Theory."
     },
     {
       "tags": [
@@ -403,14 +403,14 @@
         "powerful"
       ],
       "folder": "number_theory",
-      "note": "2 problems on powerful and r-full numbers in this snapshot; the live tag index shows 16; if that count holds, 'Powers, Squares and Digits' is the first folder to add."
+      "note": "Problems on powerful and r-full numbers that reach this rule are filed in Other Number Theory; if they are split off, 'Powers, Squares and Digits' is the first folder to add."
     },
     {
       "tags": [
         "number theory"
       ],
       "folder": "number_theory",
-      "note": "Broad catch-all: 278 problems, 257 of which carry this tag alone and form one indivisible tag set. That makes 21.1% the minimum largest folder for any partition whose rules read only the site's tags -- not an absolute floor, since 164 of those problems carry AMS codes (160 number theory, 15 combinatorics) that a code-aware rule could split on. It also claims the 2 [number theory + probability] problems (#520 Rademacher multiplicative functions, #1144), so no separate combination rule is needed for probabilistic number theory."
+      "note": "Broad catch-all. The problems that carry this tag alone form one indivisible tag set, which bounds from below the largest folder of any partition whose rules read only the tags -- not an absolute floor, since many of those problems carry AMS codes (number theory or combinatorics) that a code-aware rule could split on. It also claims the [number theory + probability] problems (#520 Rademacher multiplicative functions, #1144), so no separate combination rule is needed for probabilistic number theory."
     },
     {
       "tags": [
@@ -422,7 +422,7 @@
     {
       "tags": [],
       "folder": "number_theory",
-      "note": "Fallback: an empty tag list is a subset of every tag set, so nothing can be left unrouted even if the site adds a new tag. It does not fire on the current corpus -- all 42 tags are claimed by the rules above -- and the build script must treat a match as an error, exiting non-zero and naming the problem number and its unrecognized tags, rather than quietly filing the page under General Number Theory."
+      "note": "Fallback: an empty tag list is a subset of every tag set, so nothing can be left unrouted even if the site adds a new tag. It does not fire on the current corpus -- all 42 tags are claimed by the rules above -- and the build script must treat a match as an error, exiting non-zero and naming the problem number and its unrecognized tags, rather than quietly filing the page under Other Number Theory."
     }
   ],
   "overrides": {

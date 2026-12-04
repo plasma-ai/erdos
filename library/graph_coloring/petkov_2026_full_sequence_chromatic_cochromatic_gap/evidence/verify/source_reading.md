@@ -5,7 +5,7 @@ desc: |
   Pins the exact reviewed versions, separates each reader's source scope,
   and maps the native review and grade to their unchanged originals.
 created: 2026-09-10T10:45:33Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 ***
@@ -172,7 +172,7 @@ The unchanged raw grade body is 102 lines, exactly lines 19–120 of the
 the raw body are distinct retained documents in working storage.
 
 The originals retain private operational locators and remain unchanged in
-private working storage, not as published source assets. Exact raw-to-native
+working storage, not as published source assets. Exact raw-to-native
 line/block mappings and complete before/after differences are retained there
 for rendition review. In the mapping below, review line numbers refer to the
 raw 308-line review, not the wrapper; add 19 for wrapper line numbers.

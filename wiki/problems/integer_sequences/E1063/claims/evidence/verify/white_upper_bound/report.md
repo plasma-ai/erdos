@@ -6,7 +6,7 @@ desc: |
   covering the construction, valuations, simultaneous approximation, uniform
   cost, existence, and both asymptotic consequences.
 created: 2026-10-15T11:43:59Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Independent examination of White's upper bound for Problem 1063
@@ -61,8 +61,8 @@ fragments. Operating reading comprised the supplied root instructions;
 `docs/anatomy.md`; `docs/verification.md`, `docs/evidence.md`,
 `docs/approach_vetting.md`, `docs/math_authoring.md`, and `docs/weaving.md`;
 the run's operating instructions; the run's verification guidance; and Reading
-in the run's research guidance. The named charter, step instructions,
-configuration, template record, and applicable installed operating skills
+in the run's research guidance. The named commission, the instructions for its
+steps, configuration, template record, and applicable installed operating skills
 were also inspected. Other named operating files were checked for identity
 without using them as mathematical inputs. Operating examples and links were
 not followed into the corpus.

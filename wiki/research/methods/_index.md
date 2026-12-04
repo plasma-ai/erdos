@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-06T03:59:57Z
-updated: 2026-10-16T18:15:34Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 # research/methods
@@ -41,3 +41,9 @@ count, the route by which its normal order was made unconditional.
 [[research/methods/subgroup_counting_interfaces|subgroup_counting_interfaces]]: Exact consequences and limitations of the Roney-Dougal–Tracey statements for subgroup counts and order statistics.
 
 ***
+
+Each page records an argument or method with its hypotheses and its limits: a
+reduction, a transfer between related problems, or a test that separates what
+an argument proves from what a problem asks. The pages are author-recorded;
+each says what its argument establishes and what it leaves open, and the source
+results it uses keep their standing on their library pages.

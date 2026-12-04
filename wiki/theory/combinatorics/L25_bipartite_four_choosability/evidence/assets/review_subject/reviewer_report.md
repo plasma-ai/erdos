@@ -66,9 +66,9 @@ the run's research guidance, “Reading”. Root `AGENTS.md` was supplied as
 instructions. Additional operating reading comprised `docs/math_authoring.md`,
 `docs/weaving.md`, and `docs/evidence.md` in full, together with the checked
 commission, its three steps, effective configuration, template values, the
-messaging and memory operating instructions, and the applicable leaf, resource,
-and isolation portions of the installed execution instructions. Their examples
-and links were not followed. Other permitted guidance was not needed.
+messaging and memory operating instructions, and the applicable single-agent,
+resource, and isolation portions of the installed execution instructions. Their
+examples and links were not followed. Other permitted guidance was not needed.
 
 All mathematical evidence is retained in the derivations, arithmetic tables,
 and attacks below. No mathematical program was run or is needed to reproduce

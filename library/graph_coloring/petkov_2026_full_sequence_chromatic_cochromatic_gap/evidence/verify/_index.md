@@ -7,7 +7,7 @@ desc: |
   the conditional amplifier, Proposition 9.7 seed interface and finite
   Lemma 9.2.
 created: 2026-09-10T10:45:33Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # Verification of the conditional seed-amplification unit
@@ -71,7 +71,9 @@ FAITHFUL WITH CORRECTIONS and A-minus assessments. Its
 [source-reading record](lemma93_interface_source_reading.md) maps the exact
 candidate snapshots, original freeze, retained p. 42 rendering and applied
 corrections. This documentary unit is additive to the seed interface and
-remains open/source-premise-relative.
+remains open/source-premise-relative. In the filed Lemma 9.3 review, words of
+the run's vocabulary are replaced by neutral ones; no statement, scope, date
+or verdict changes.
 
 The [Lemma 9.2 review](lemma92_review.md) records the separate
 refutation-failed verdict for the exact finite reconstruction through (9.8).
@@ -82,3 +84,7 @@ subjects. The native rendition passed fidelity review and hand-check before
 it was filed. Accepted proof coverage is limited to this conditional finite
 implication through (9.8).
 Neither the upstream premise proofs nor any later estimate is accepted here.
+
+In the filed review, grade and source reading of the six-file subject and the
+filed Lemma 9.3 review and grade, the word for working storage and the working
+root is neutral; no statement, scope, date or verdict changes.

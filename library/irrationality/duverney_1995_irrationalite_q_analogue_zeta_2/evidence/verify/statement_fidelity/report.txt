@@ -33,8 +33,8 @@ the primary comparator. Let `D/` denote the exact repository directory
 | `D/lemma.md` | 6215 |
 | `wiki/problems/irrationality/E0250.md` | 4078 |
 
-The PDF, bytes the repository does not own, is identified by its path, its
-byte count and its Git LFS pointer. The four
+The PDF, bytes the repository does not own, is identified by its path and its
+byte count; the library does not hold it. The four
 Markdown files are identified by their paths at the frozen revision and by the
 retained copies named below. `subject.json` supplies the full paths,
 source-version identification, PDF-page mapping, and exact snapshot-asset
@@ -42,14 +42,15 @@ mapping. The four
 text subjects are retained unaltered as `subjects/_index.txt`,
 `subjects/main_theorem.txt`, `subjects/lemma.txt`, and `subjects/E0250.txt`,
 except that the PDF's SHA-256 value on line 41 of `subjects/_index.txt` was
-replaced on 2026-10-02 by a marker naming the Git LFS pointer.
+replaced on 2026-10-02 by a removal marker.
 Line locators in this report refer to these exact files, with their original
 line breaks and first frontmatter delimiter counted as line 1.
 
 Only those five paths were extracted using `git archive` at the frozen state.
 The committed PDF blob is an LFS pointer whose OID is the PDF's SHA-256 and
 whose declared size is 2438038. Both were checked against the permitted
-held-byte fallback before replacing the pointer in the private extraction.
+fallback copy of the PDF's bytes, which the library does not hold, before
+replacing the pointer in the working extraction.
 The four archived Markdown files and the PDF matched the subject manifest at
 the frozen state. Subsequent mathematical reading used this extraction, not
 moving
@@ -60,8 +61,8 @@ The selected primary is Daniel Duverney, *Irrationalité d'un q-analogue de
 The printed author, title, journal, volume, year and pagination agree with the
 extraction. PDF file pages 1, 2 and 3 are printed pages 1287, 1288 and 1289.
 The note records receipt on 18 September 1995 and acceptance after revision on
-25 September 1995, on p. 1289 immediately above the bibliography. The held file
-has three pages and begins `%PDF-1.3`.
+25 September 1995, on p. 1289 immediately above the bibliography. The PDF read,
+which the library does not hold, has three pages and begins `%PDF-1.3`.
 
 ## 2. Reviewer, actual reading and exclusions
 
@@ -74,7 +75,8 @@ examination. Independence is stated from these actual exposure facts, rather
 than inferred from a model name or an empty subscription table alone.
 
 The allowed mathematical read set was exactly the five pinned subjects and
-the identical held-byte PDF fallback identified above. Actual mathematical
+the identical fallback copy of the PDF identified above, which the library
+does not hold. Actual mathematical
 reading comprised all four entire frozen Markdown pages and all three primary
 page images, including the bibliography and acceptance notice. The images were
 rendered by this reviewer from the verified PDF with `pdftoppm`, at 180 dpi;
@@ -412,7 +414,7 @@ a different proof into the frozen subject.
 | Extremal conclusions | **Inapplicable**: the extracted assertions concern irrationality, independence and specified identities; they claim no optimized constant, attained infimum/supremum or sharpness result. The limiting statement printed in source (2) is not an extracted extremal conclusion being certified. |
 | Consequences and composition | **refutation-failed**, for every extracted mathematical consequence: scalar equivalence, $q=2$, integer-combination equivalence, sparse coefficient specification, the deductions conditional on (12), and the logarithmic-derivative transfer. |
 | Computation | **Inapplicable as mathematical evidence**: no numerical experiment, enumeration, certificate or executable theorem check supports this verdict. Hashing, archive checks and PDF rendering establish artifact identity/access only. A structurally independent computational reproduction is therefore not required. |
-| Reproduction | **refutation-failed for subject recovery and reading reproducibility**: all four exact text subjects are retained and the canonical PDF is identified by path, size and Git LFS pointer; section 9 gives a concrete rendering command. The mathematical comparison and re-derivations are exposed in this report. No computation-dependent theorem claim or external proof is claimed reproduced. |
+| Reproduction | **refutation-failed for subject recovery and reading reproducibility**: all four exact text subjects are retained and the canonical PDF, which the library does not hold, is identified by path and size; section 9 gives a concrete rendering command. The mathematical comparison and re-derivations are exposed in this report. No computation-dependent theorem claim or external proof is claimed reproduced. |
 | Source and verdict fidelity | **refutation-failed for the stated comparison with the held 1995 note and the restraint of proof-coverage claims**. This verdict does not authenticate author-reading history, unread external references, current web pages, external proof applicability or formalization metadata. It assesses no other review report and awards no tier. |
 
 ## 8. Findings, corrections and unchecked parts
@@ -452,19 +454,19 @@ From an ordinary clone containing this report package, use `subject.json` to
 map each of the four `subjects/*.txt` assets back to its original Markdown
 path. They are byte-for-byte snapshots, not normalized transcriptions, except
 that the PDF's SHA-256 value on line 41 of `subjects/_index.txt` was replaced
-on 2026-10-02 by a marker naming the Git LFS pointer. Inspect
+on 2026-10-02 by a removal marker. Inspect
 these assets rather than the current Markdown pages if those pages have since
 changed. The primary PDF remains at the full canonical `D/` path specified in
 section 1 and `subject.json`; no duplicate PDF is needed in the report package.
 
 Before repeating the comparison, check that each chosen text input is the
 retained `subjects/*.txt` copy named by `subject.json`, and check the PDF's
-byte count against section 1 or `subject.json` and its bytes against the Git
-LFS pointer at its path. An input that differs from those copies, or a PDF of
+byte count against section 1 or `subject.json`. An input that differs from
+those copies, or a PDF of
 another size or content, is not this report's subject and must not be treated
 as a reproduction.
-A checkout containing only the LFS pointer must supply the PDF with the declared
-OID and size; pointer text is not a substitute for the page images.
+A checkout must supply the PDF, which the library does not hold, with the
+declared size; nothing else is a substitute for the page images.
 
 With the verified canonical PDF present, ordinary Poppler tools and a writable
 scratch directory suffice. From the repository root, the exact rendering

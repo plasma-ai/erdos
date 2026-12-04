@@ -50,7 +50,6 @@ __all__ = [
     'strip_lean_comments',
     'code_lines',
     'change_verdict',
-    'comment_only',
     'changed_pairs',
 ]
 
@@ -262,11 +261,6 @@ def change_verdict(before: str | None, after: str | None) -> str | None:
     if code_lines(before) != code_lines(after):
         return 'code changed'
     return None
-
-
-def comment_only(before: str, after: str) -> bool:
-    """True when ``before`` and ``after`` differ only in comments."""
-    return change_verdict(before, after) is None
 
 
 def _git(root: pathlib.Path, *args: str) -> bytes:

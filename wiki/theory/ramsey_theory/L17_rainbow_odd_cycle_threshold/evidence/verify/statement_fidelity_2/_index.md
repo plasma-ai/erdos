@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-02T20:39:51Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Second-cycle statement-fidelity review and grade of L17
@@ -212,10 +212,10 @@ names: the three scripts under `util/` byte for byte, and `review.md` and
 records read as neutral descriptions. This folder card was written by the
 integrator at filing from the two records and the tree; no other byte, date,
 path, scope or verdict of the review or the grade changed. The one exception is
-that in the grade, the names of the run's operating files are replaced by
-neutral phrases; no statement, scope, date or verdict changes. The record
-names no commit, tree or blob id and no per-file hash; the Lean and Mathlib
-versions it relies on are what `lean/lean-toolchain` and
+that in the grade, the names of the run's operating files and words of its
+vocabulary are replaced by neutral phrases; no statement, scope, date or verdict
+changes. The record names no commit, tree or blob id and no per-file hash; the
+Lean and Mathlib versions it relies on are what `lean/lean-toolchain` and
 `lean/lake-manifest.json` hold on the freeze date, the review and the grade
 quoting the Mathlib revision under the external-version case.
 

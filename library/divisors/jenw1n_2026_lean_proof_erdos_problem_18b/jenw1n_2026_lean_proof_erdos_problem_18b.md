@@ -5,7 +5,7 @@ desc: |
   Records the Conjectures.io record's URLs, dates, verdicts, formal
   statement, verification report, review decision and proof-file provenance.
 created: 2026-09-28T03:05:00Z
-updated: 2026-11-27T01:08:16Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 ***
@@ -133,11 +133,21 @@ applies `erdos18b_of_weighted_dyadic_mixing` to `weighted_dyadic_mixing`. The
 `namespace Bounty`) and `SolutionFooter` wrap the submitted file into the
 compiled `Solution.lean`, so the two names denote one proof.
 
-**Limits.** A single kernel (Nanoda not run); no fresh replay by the
-reviewers; nothing built here; `subsetSums` (FormalConjecturesUtil) and
-`fcTypeOfName%` (TaskSupport) not read in their defining files; the pinned
-formal-conjectures commits unreachable, with fidelity resting on `main` and
-Conjectures.io's type-hash check.
+**Limits.** Conjectures.io ran a single kernel (Nanoda not run), and its
+reviewers ran no fresh replay. Here the file was rebuilt unchanged and its
+target replayed in Lean's kernel from an empty environment, with no second
+kernel, as the
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/receipt_e0018_e93a2766|replay receipt]]
+records; the replay reproduced the pinned formal-conjectures commit from a
+public commit and Conjectures.io's audit patch, and found the target's type, and
+the declarations its statement reaches, identical in the task's challenge and in
+the solution. The
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_3/_index|graded review of the statement]]
+read `subsetSums` (FormalConjecturesForMathlib) and `fcTypeOfName%`
+(TaskSupport) in their defining files, and found the target to be the second
+question answered yes, and only it, in the replay's tree; whether
+Conjectures.io's own build fills the answer marker the same way was not
+established. The body of the file was not read.
 
 **erdosproblems.com status.** erdosproblems.com/18 showed OPEN, last edited 11
 April 2026. On 2026-09-27 13:28:50 (erdosproblems.com clock) erdosproblems.com

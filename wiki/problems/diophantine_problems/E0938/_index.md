@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 938
@@ -44,8 +44,8 @@ powerful numbers between the proposed progression terms. The seed therefore
 fails consecutiveness. The construction's one-core-at-a-time avoidance
 result does not establish simultaneous avoidance for all unwanted cores.
 Neither the finite certificate nor that quantifier observation decides the
-whole Pell family or the catalog question. No broader standing survey is
-supplied here.
+whole Pell family or the erdosproblems.com question. No broader standing survey
+is supplied here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

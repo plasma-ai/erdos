@@ -6,7 +6,7 @@ desc: |
   theorem and its existential-base consequence, with the source boundary
   and disclosed exposure preserved.
 created: 2026-10-15T02:28:16Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:40:24Z
 ---
 
 # Dyadic-root completeness examination and grade
@@ -52,3 +52,7 @@ no mathematical executable is required.
 
 In the filed grade and report, the names of the run's operating files are
 replaced by neutral phrases; no statement, scope, date or verdict changes.
+
+In the snapshot `premise_replay.md`, the sentence on the port diff says that
+the library does not hold the diff, as the replay receipt it copies now does;
+no statement, scope, date or verdict changes.

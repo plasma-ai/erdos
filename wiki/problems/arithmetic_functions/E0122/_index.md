@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T00:14:29Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # Problem 122
@@ -57,14 +57,14 @@ $f$ growing more slowly than $(\log n)^{1-c}$ for some $c>0$.
 
 The curator's reading, which this page follows, is not what [Er97] prints.
 Problem 2 of [Er97] runs from the last eight lines of p. 155 to line 5 of
-p. 156, and it differs from the catalog's wording in three ways. First, its
-$F$ is not a width. It is the normal order of $f$: the function $f$ is one
+p. 156, and it differs from the erdosproblems.com wording in three ways. First,
+its $F$ is not a width. It is the normal order of $f$: the function $f$ is one
 "which has a normal order $F(x)$; i.e. for almost all $n<x$,
 $(f(x)/F(x))\to0$" (p. 155, lines 3 and 2 from the foot). A normal order has
 ratio tending to $1$, so the printed limit is a misprint inside that
 definition and is not a condition on a width. Second, the width is another
-function, $h$, and it outgrows the normal order where the catalog's width is
-small against $f$: Erdős writes of "an interval $(u,u+h(u))$ where $h(u)$
+function, $h$, and it outgrows the normal order where erdosproblems.com's width
+is small against $f$: Erdős writes of "an interval $(u,u+h(u))$ where $h(u)$
 tends to infinity faster than does $F(x)$" (p. 156, lines 1 and 2). Third, the
 assertion is that such intervals exist, and no width is quantified
 universally: "we can in fact prove that there is, for infinitely many $x$, an
@@ -73,12 +73,13 @@ to infinity" (p. 155, last line, to p. 156, line 4). The passage asks no
 question. It reports this for the number of distinct prime factors and for the
 number of divisors, and adds that "it probably fails for $\phi(n)$ and
 $\sigma(n)$" (p. 156, lines 4 and 5); "for which number theoretic functions
-$f$" is the catalog's framing. In the comment of 2026-03-27 the curator takes
-the catalog's $F$ to be Erdős's width, and offers the reading with reserve: "I
-think this is the correct interpretation". [Er97e] was not read for this
+$f$" is the framing of Bloom's catalog. In the comment of 2026-03-27 the
+curator takes erdosproblems.com's $F$ to be Erdős's width, and offers the
+reading with reserve: "I think this is the correct interpretation". [Er97e] was
+not read for this
 page. The one copy located, in the digital collections of Japan's National
 Diet Library, opens only to registered readers, so what this page says of
-[Er97e] rests on the catalog and on the curator's comment.
+[Er97e] rests on Bloom's catalog and on the curator's comment.
 
 The two readings answer different questions. Erdős's printed property is the
 existence, for infinitely many $x$, of intervals whose widths tend to infinity

@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 12, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-11-29T05:11:12Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/integer_sequences/E0012/claims
@@ -34,7 +34,7 @@ it answers the first question yes and the second no, and it is not refereed.
 with Libertas Superintelligence, asserts that every good set has a convergent
 reciprocal sum. Its Lean development rests on a declared axiom that is false.
 
-[[problems/integer_sequences/E0012/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Property-P sets whose shared primes have convergent reciprocal sum, pairwise coprime sets included, have convergent reciprocal sum, and every property-P set has partial reciprocal sums O(log log N); author-recorded at tier 0, catalog acceptance pending.
+[[problems/integer_sequences/E0012/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Property-P sets whose shared primes have convergent reciprocal sum, pairwise coprime sets included, have convergent reciprocal sum, and every property-P set has partial reciprocal sums O(log log N); author-recorded at tier 0, acceptance here pending.
 
 [[problems/integer_sequences/E0012/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|2026_11_11_howe_huffman_kohlmeyer_kruer]]: Howe, Huffman, Kohlmeyer and Kruer prove that one absolute constant bounds
 the reciprocal sum of every set with property P, answering the third

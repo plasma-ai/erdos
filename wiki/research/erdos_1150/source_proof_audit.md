@@ -2,9 +2,9 @@
 name: research/erdos_1150/source_proof_audit
 desc: Checked failures in claimed flatness proofs and a Barker reflection formula, including an explicit counterexample to a separate 2025 criterion; no resolution of the main problem.
 tags: [audit]
-sources: [erdelyi_2026_erdos_problem_about_maximum_modulus_littlewood_polynomials_unit_circl, borwein_mossinghoff_2008_barker_sequences_flat_polynomials]
+sources: [library/polynomials/erdelyi_2026_erdos_problem_about_maximum_modulus_littlewood_polynomials_unit_circl, library/polynomials/borwein_mossinghoff_2008_barker_sequences_flat_polynomials]
 created: 2026-09-22T00:08:00Z
-updated: 2026-09-24T22:12:54Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

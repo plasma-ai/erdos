@@ -4,9 +4,9 @@ title: The doubling law for the count of distinct totient values
 desc: |
   The number V(x) of distinct totient values up to x satisfies V(2x)/V(x) -> 2
   as real x -> infinity, proved by the Lean file the bounty site Conjectures.io
-  accepted, read here as text only.
+  accepted, read here as text, and rebuilt and replayed in the kernel.
 created: 2026-09-28T03:08:55Z
-updated: 2026-11-26T22:18:14Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 ***
@@ -78,9 +78,16 @@ of the Problem 416 research folder; author-recorded, changing nothing here.
 
 **Standing.** The theorem's proof is the accepted Lean file, replayed by
 Conjectures.io's single kernel (Nanoda not run) with permitted axioms `propext`,
-`Quot.sound` and `Classical.choice`; there is no refereed publication, and
-the file was not built here. The deduction above was checked here;
-Proposition 4.1 was not, and rests on Conjectures.io's acceptance.
+`Quot.sound` and `Classical.choice`; there is no refereed publication. The file
+was rebuilt here, with lemma renames for the pinned Mathlib, and its target
+replayed in the kernel from an empty environment, with the same three axioms,
+as the
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/receipt_e0416_51923647|replay receipt]]
+records, and a
+[[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_4/_index|graded review of the statement]]
+found that the target says $V(2x)/V(x)\to2$ as real $x\to\infty$, the first
+question of Problem 416 and no other. The deduction above was checked here;
+Proposition 4.1 was not, and rests on the replay.
 
 **Dependencies.** Proposition 4.1 (Lean only), Lemma 2.1, Lemma 5.1, the
 trivial bound $V(z)\le z$, and a Chebyshev-type lower bound

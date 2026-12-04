@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 33, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T11:30:27Z
-updated: 2026-10-19T10:54:07Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/additive_bases/E0033/claims
@@ -37,6 +37,6 @@ problem OPEN, so the claim is pending.
 builds a complement of the squares on the scales $3^k$ with limsup at most
 $13\sqrt2/4\approx4.596$. No review is known, so the claim is pending.
 
-[[problems/additive_bases/E0033/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI constructs an explicit complement of the squares whose counting function has upper limit 9/2 against the square root, so the smallest possible limsup is at most 9/2. Author-recorded at tier 0; catalog acceptance is pending.
+[[problems/additive_bases/E0033/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI constructs an explicit complement of the squares whose counting function has upper limit 9/2 against the square root, so the smallest possible limsup is at most 9/2. Author-recorded at tier 0; acceptance here is pending.
 
 ***

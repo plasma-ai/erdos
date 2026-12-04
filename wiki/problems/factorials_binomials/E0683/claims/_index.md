@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 683, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-03T07:48:35Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 # problems/factorials_binomials/E0683/claims
@@ -30,6 +30,6 @@ $k\le n/2$.
 whenever $1+\frac{22}{25}\sqrt n\log n\le k\le n/2$, by the prime-gap
 theorem of Carneiro, Milinovich and Soundararajan under the Riemann
 hypothesis, a theorem; tier 1 on an independent whole-claim review and a
-separate passing grade, with catalog acceptance pending.
+separate passing grade, with acceptance here pending.
 
 ***

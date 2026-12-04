@@ -6,7 +6,7 @@ desc: |
   $k$-choosable, twice the constant $1/\sqrt2$ inherited from Radhakrishnan
   and Srinivasan's lower bound for $m(k)$, and $n(5)\ge53$, $n(6)\ge113$
   and $n(7)\ge237$; tier 0, author-recorded by Plasma AI without
-  independent review, with catalog acceptance pending.
+  independent review, with acceptance here pending.
 authors:
 - Plasma AI
 status: claimed
@@ -19,7 +19,7 @@ links:
   kind: record
   date: 2026-11-16
 created: 2026-11-04T22:52:06Z
-updated: 2026-11-26T20:50:55Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 ***
@@ -89,7 +89,7 @@ a premise. This page makes no claim of priority.
 **Standing.** Tier 0: the proof is author-recorded by Plasma AI, without
 independent review or a Lean proof. It is a written argument; the card's
 evidence program checks the exact arithmetic of the bounds $n(5)\ge53$,
-$n(6)\ge113$ and $n(7)\ge237$. Catalog acceptance is pending.
+$n(6)\ge113$ and $n(7)\ge237$. Acceptance here is pending.
 
 **Depends on.**
 [[theory/combinatorics/L277_bipartite_choosability_recoloring_bound/_index|L277]]

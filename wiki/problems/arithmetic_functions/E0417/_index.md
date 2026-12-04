@@ -11,14 +11,12 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T00:09:57Z
+updated: 2026-12-04T01:39:15Z
 ---
 
 # Problem 417
 
 [[problems/arithmetic_functions/_index|..]]
-
-[[problems/arithmetic_functions/E0417/claims/_index|claims/]]: The 0 claim pages of Problem 417, one per claimant's result; the problem's standing derives from them.
 
 ***
 

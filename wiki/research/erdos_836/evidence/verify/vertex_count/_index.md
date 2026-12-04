@@ -6,7 +6,7 @@ desc: |
   Erdős–Lovász construction, its superquadratic growth and both negative
   first-question consequences, with exact subjects and limitations.
 created: 2026-10-14T18:47:32Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Independent examination of the vertex-count construction
@@ -66,10 +66,10 @@ Omitted source context is not part of the review.
 
 The [submitted report](../../assets/vertex_count_submission/report.txt)
 retains its original bytes. The one exception is that in the submitted and
-filed report and grade, the names of the run's operating files are replaced
-by neutral phrases; no statement, scope, date or verdict changes. The
-[submitted grade](../../assets/vertex_count_submission/grade.txt) retains
-the original grade with the workflow tool names replaced by neutral role
+filed report and grade, the names of the run's operating files and words of its
+vocabulary are replaced by neutral phrases; no statement, scope, date or verdict
+changes. The [submitted grade](../../assets/vertex_count_submission/grade.txt)
+retains the original grade with the workflow tool names replaced by neutral role
 descriptions under the record-maintenance rules. The same editorial
 replacement appears in the filed grade and preserves every mathematical
 finding, independence fact and verdict. The filed report and grade also

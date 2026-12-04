@@ -5,7 +5,7 @@ desc: |
   Pass with named corrections solely for a disclosed non-blind source
   reading; full findings, exact subjects and no whole-claim tier credit.
 created: 2026-09-10T06:14:59Z
-updated: 2026-09-10T06:18:03Z
+updated: 2026-12-04T01:57:07Z
 ---
 
 ***
@@ -147,7 +147,7 @@ and [[research/leads/polynomial_product_prime_value_condition/evidence/verify/so
     provenance now resolve through native pages and repository history.
 26. **Gap corrected.** Native frontmatter, separators and snake-case paths
     replace the working report format.
-27. **Gap corrected.** Private worktree/branch locations are replaced by
+27. **Gap corrected.** Working worktree/branch locations are replaced by
     repository-relative paths and the exact date.
 28. **Gap (minor).** The original grader requested a more
     specific reviewer identity and noted workspace-only PNGs.

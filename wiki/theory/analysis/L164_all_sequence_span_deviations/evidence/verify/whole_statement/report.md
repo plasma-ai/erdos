@@ -3,7 +3,7 @@ name: theory/analysis/L164_all_sequence_span_deviations/evidence/verify/whole_st
 title: "Whole-statement review of the one-sided discrepancy bounds"
 desc: Whole-statement adversarial examination of the two supplied all-sequence one-sided discrepancy bounds and their separate extremal consequences.
 created: 2026-10-15T20:39:29Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T01:48:50Z
 ---
 
 # Whole-statement review of the one-sided discrepancy bounds
@@ -67,7 +67,7 @@ the run's operating instructions, and the run's verification guidance in full;
 `docs/anatomy.md` at Claims, Evidence, Tiers and Erdos-specific Project
 claims; and only Reading in the run's research guidance.
 `docs/evidence.md`, `docs/math_authoring.md` and `docs/weaving.md` were
-also read in full. The permitted generated charter, three core steps,
+also read in full. The permitted generated commission, three core steps,
 effective settings, command help and runtime/continuation skill documents
 were read; the four supplied scripts were inspected without execution.
 The template's source and pin fields were inspected. The live agent

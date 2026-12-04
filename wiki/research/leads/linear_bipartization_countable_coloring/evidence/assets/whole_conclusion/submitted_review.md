@@ -69,7 +69,7 @@ leg or numerical pass claim.
 Operating reading comprised the root repository instructions and README;
 the relevant Claims, Evidence, Tiers, Naming, and Project claims sections
 of `docs/anatomy.md`; `docs/verification.md` in full; the supplied isolated
-review and extraction guidance; the reviewer's own charter, steps,
+review and extraction guidance; the reviewer's own commission, steps,
 configuration and operating skills; the private-delivery and finish guidance; and
 the relevant source-scope and formatting guidance in `docs/evidence.md`,
 `docs/math_authoring.md`, and `docs/weaving.md`. Their links did not enlarge the mathematical read set.

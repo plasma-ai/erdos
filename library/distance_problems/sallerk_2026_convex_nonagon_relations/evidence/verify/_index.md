@@ -4,7 +4,7 @@ desc: |
   Independent mathematical review of the fixed nonagon, its exact original
   subject, and the current shared-harness reproduction.
 created: 2026-09-10T05:03:02Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T01:58:19Z
 ---
 
 # distance_problems/sallerk_2026_convex_nonagon_relations/evidence/verify
@@ -42,11 +42,14 @@ that report's filed page is
 The retained [source transcription](../assets/reviewed_source.md) is a
 provenance-redacted derivative, not a byte-identical copy of the original
 reviewed context, which is not retained. Only original lines 17–18 changed: a
-private commit/cache locator was replaced by the public post anchor and a
+working commit/cache locator was replaced by the public post anchor and a
 saved-thread hash label, so its provenance does not require that private
 location; the hash value on line 19 was replaced by a removal marker on
 2026-10-02. Every other byte, including the complete mathematical quotation, is
 unchanged.
+
+On this page, the word for the working commit and cache locator is neutral; no
+statement, scope, date or verdict changes.
 
 The review's context list names the exact reviewed transcription, which is not
 retained; the retained transcription is the provenance-redacted derivative at

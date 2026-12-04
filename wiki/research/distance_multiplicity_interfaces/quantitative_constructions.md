@@ -3,7 +3,7 @@ name: research/distance_multiplicity_interfaces/quantitative_constructions
 title: "Quantitative distance constructions"
 desc: "Clearance controls measurable area, generic subset sums control the second distance multiplicity, and residual packing fills preserve a boundary coefficient."
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-14T15:30:27Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 ***
@@ -16,8 +16,6 @@ follows from this account.
 The relevant questions are [[problems/distance_problems/E0953/_index|E0953]],
 [[problems/distance_problems/E0959/_index|E0959]],
 [[problems/distance_problems/E1084/_index|E1084]].
-
-## Quantitative construction interfaces
 
 ## E0953: the finite clearance objective must retain area
 

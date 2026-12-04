@@ -6,7 +6,7 @@ desc: |
   of Problem 354 with its answer instantiated to true, unfolded to the
   erdosproblems.com wording, with the proof's reduction chain.
 created: 2026-09-28T03:20:00Z
-updated: 2026-11-26T21:13:16Z
+updated: 2026-12-04T01:46:49Z
 ---
 
 ***
@@ -118,4 +118,7 @@ supplied by the task's trusted header.
 
 - [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: the first question (base
   $2$) is answered yes, exactly in the erdosproblems.com formulation, on the
-  bounty site's acceptance alone; the second question is untouched.
+  file's rebuild and kernel replay, which the replay receipt records, and on a
+  [[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_6/_index|graded review of the statement]]
+  that found the target to be that question as the problem page states it, and
+  no other; the second question is untouched.

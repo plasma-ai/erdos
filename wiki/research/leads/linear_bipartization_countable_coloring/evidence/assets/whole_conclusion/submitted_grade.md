@@ -163,8 +163,8 @@ Before mathematical reading, a section-heading locator over a named
 operating guide also displayed titles of sections beyond the
 commissioned extraction guidance. These titles concerned writing a
 commission, composing stages, a source handoff, checking an
-environment, launching a leaf and adding a small fleet. No body from
-those additional sections was displayed by that locator. The grader
+environment, starting a single agent and adding a small group of agents. No body
+from those additional sections was displayed by that locator. The grader
 disclosed the event immediately and continued only within the closed
 inputs. The later read of the supplied exposed-section copy was
 expressly permitted primary evidence for judging the reviewer.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T14:24:59Z
-updated: 2026-12-04T00:39:55Z
+updated: 2026-12-04T01:57:07Z
 ---
 
 # Whole-claim review and grade of L298
@@ -321,6 +321,12 @@ Edits after filing, file by file:
 - `review.md`, `grade.md` and this page: the `updated:` line of the page
   metadata.
 
+In `review.md`, item 2 under "External versions read", and in `grade.md`, the
+sentence on the preprint under "Read set" and check 6 under "Checks run" say
+that the library does not hold the transcription of Chahal et al.'s preprint;
+item 2 and check 6 name the passages read in it by section, display and
+reference. Each is rewrapped.
+
 No statement, check, scope, date or verdict changed.
 
 This is the first review record for the claim; there is no earlier filed
@@ -328,3 +334,8 @@ record. It confers no review or grade on the card's Significance, Proof
 outline, How to verify or Current standing text, on the premise pages'
 Bears-on rows, on the problem pages' status and assessment text or on the
 premises' proofs.
+
+The two problems' claim pages that the grade reads,
+`wiki/problems/primes/E1184/claims/2026_11_25_plasma_ai.md` and
+`wiki/problems/factorials_binomials/E0685/claims/2026_11_25_plasma_ai.md`, are
+not held.

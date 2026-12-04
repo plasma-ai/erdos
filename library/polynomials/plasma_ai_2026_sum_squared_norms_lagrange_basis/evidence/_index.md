@@ -5,7 +5,7 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs and
   this corpus's verification records.
 created: 2026-12-02T22:56:00Z
-updated: 2026-12-02T23:36:59Z
+updated: 2026-12-03T23:47:29Z
 ---
 
 # polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence
@@ -46,3 +46,6 @@ With Mathlib's prebuilt cache the whole run took about seven minutes on the
 machine of the receipt; allow several GB of disk. A successful run checks the
 formal proof terms; it does not by itself check that their statements express
 the intended mathematics.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

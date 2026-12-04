@@ -26,7 +26,7 @@ refer to those retained files; report line numbers refer to this unchanged
 1,054-line report. Its subject was frozen on 2026-10-15 at
 13:17:10.128162 UTC. The later grading packet and the separate operating
 instructions have their own identities: both commissioned pins resolved and
-the grading pin agreed with the rendered charter and recorded configuration.
+the grading pin agreed with the rendered commission and recorded configuration.
 The earlier mathematical pin and report offer were not substituted for the
 grading packet pin. Exact private identities are retained in
 the retained private custody record.

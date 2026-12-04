@@ -31,9 +31,8 @@ links:
   kind: discussion
 - url: https://www.erdosproblems.com/forum/thread/355
   kind: discussion
-  date: 2025-08-19
 created: 2026-10-07T06:48:39Z
-updated: 2026-10-08T03:54:38Z
+updated: 2026-12-04T02:03:55Z
 ---
 
 ***

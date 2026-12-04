@@ -2,9 +2,9 @@
 name: research/erdos_644/matroid_base_families
 desc: An online balancing argument proves the complete-family coefficient, with bounded additive error, for matroid base families for every fixed local parameter.
 tags: [proved, restricted-upper-bounds, limitations]
-sources: [fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2]
+sources: [library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2]
 created: 2026-09-22T22:02:23Z
-updated: 2026-09-24T22:12:53Z
+updated: 2026-12-04T01:51:25Z
 ---
 
 

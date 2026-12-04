@@ -7,7 +7,7 @@ desc: |
   determinant; names no Erdős problem, touches pages via Siegel-zero inputs.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-27T01:08:16Z
+updated: 2026-12-04T01:55:10Z
 ---
 
 # primes/openai_2026_uniform_exclusion_landau_siegel_zeros
@@ -65,7 +65,7 @@ the same bound as Theorem 1, for both parities of the character, with no
 explicit constant and no statement about real zeros elsewhere in $(0,1)$;
 the same page lists the $7/8$ half-plane results of the companion
 manuscript. The comparator statement file it names,
-`lean/ComparatorChallenges/SiegelZeros.lean`, read at revision `adc7f124`,
+`lean/ComparatorChallenges/SiegelZeros.lean`, read at revision adc7f1241,
 states two challenge theorems
 with `sorry` placeholders, quantified over `DirichletCharacter ℂ q` with
 `χ.IsPrimitive`, `χ ≠ 1`, every value of zero imaginary part, and, for real

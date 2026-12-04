@@ -4,7 +4,7 @@ title: "The three consecutive-gap growth bounds over all sequences: the composed
 desc: "The composed all-sequence consecutive-gap argument, with independently graded ratio, one-sided and whole-conclusion warrants; the mean-normalized catalog claim remains pending."
 problems: [1221]
 created: 2026-10-15T07:30:49Z
-updated: 2026-10-15T07:30:49Z
+updated: 2026-12-04T01:53:06Z
 ---
 
 [[research/erdos_1221/_index|..]]
@@ -304,7 +304,7 @@ bounds for $r\ge r_0$.
   $r(\mu_r-1)\to\infty$ without a rate.
 - **Standing of the problem.** The
   [[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|proposed full conclusion]]
-  has its independent whole-conclusion warrant at tier 1. The catalog record
-  carries a pending full claim for the modified Statement; no accepted
-  catalog solution is recorded. The printed first two expressions and the normalization
+  has its independent whole-conclusion warrant at tier 1. The problem page
+  carries a pending full claim for the modified Statement and records no
+  accepted solution. The printed first two expressions and the normalization
   issue remain explicitly distinguished on the problem page.

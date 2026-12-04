@@ -6,21 +6,21 @@ desc: |
   $\hat{R}(F_1,F_2)=\sum_{2\le k\le s+t}l_k$, with
   $l_k=\max\{n_i+m_j-1:i+j=k\}$, for the star forests
   $F_1=\bigcup_{i\le s}K_{1,n_i}$ and $F_2=\bigcup_{j\le t}K_{1,m_j}$ with stars
-  in decreasing order of size; proved in special cases only.
+  in decreasing order of size. Robert Leshner claims the formula in full in Lean.
 tags:
 - Graph theory
 - Ramsey theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-29T22:04:44Z
+updated: 2026-12-04T01:38:40Z
 ---
 
 # Problem 561
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0561/claims/_index|claims/]]: The 6 claim pages of Problem 561, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0561/claims/_index|claims/]]: The 7 claim pages of Problem 561, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -70,7 +70,7 @@ $\hat r(G,H)$ as the least number of edges of such an $F$; its conjecture
 (p. 194) is stated for $\hat r(F_1,F_2)$ in this sense. The change replaces the
 definition sentence by the two-graph definition, with $\hat R(G)$ the case
 $G_1=G_2=G$; nothing else changes. The results the page records, in [BEFRS78],
-[GySc02], [DJKR25] and [FLN26] and in the two proof claims, are stated for this
+[GySc02], [DJKR25] and [FLN26] and in the proof claims, are stated for this
 two-graph number. No result about the erdosproblems.com wording is recorded.
 
 **Formulation.** The erdosproblems.com wording as accessed 2026-09-17 (page last
@@ -81,8 +81,13 @@ $\hat R(F_1,F_2)\le\sum_{k=2}^{s+t}l_k$ is immediate, since
 $\bigcup_{k=2}^{s+t}K_{1,l_k}\to(F_1,F_2)$ ([DJKR25] p. 3), so the content is
 the lower bound. Stars with a single edge ($n_s=1$ or $m_t=1$) are allowed.
 
-**Status.** Open. The formula is proved in special cases, and no source read
-proves it for all star forests. [BEFRS78] Theorem 1 (refereed, 1978) proves it
+**Status.** Claimed. Robert Leshner's Lean proof covers the full two-graph
+statement and awaits independent review. The
+[[problems/ramsey_theory/E0561/claims/2026_12_03_leshner|claim page]]
+links the theorem and the author's verification script.
+
+The accepted results recorded here cover special cases. [BEFRS78] Theorem 1
+(refereed, 1978) proves it
 in the uniform case, with all $n_i$ equal and all $m_j$ equal. Győri and Schelp
 [GySc02] Theorem 2 (refereed, 2002) prove it under the condition
 $\binom{l_k}2>\sum_{k\le i\le s+t}l_i$ for all $k$. The inequality is strict as
@@ -96,8 +101,7 @@ forests [FLN26]. It is recorded as a withdrawn claim on
 [[problems/ramsey_theory/E0561/claims/2026_06_03_fu_luo_ni|its claim page]]. Two
 partial proof claims on erdosproblems.com's claim tab (August and
 September 2026) both declare AI assistance. Each is recorded on a claim page
-below, and neither has acceptance evidence. This is a bounded negative finding
-from the search dated 2026-09-17 UTC, not a certificate of openness.
+below, and neither has acceptance evidence.
 
 **Source.** [erdosproblems.com/561](https://www.erdosproblems.com/561),
 accessed 2026-09-17: the problem page (labeled OPEN, with the erdosproblems.com
@@ -142,12 +146,11 @@ https://www.erdosproblems.com/561, accessed 2026-09-17.
   multicolor uniform value $\hat r(a_1K_{1,b_1},\dots,a_tK_{1,b_t})=(\sum a_s-t+1)(\sum b_s-t+1)$
   is quoted from [FLN26] Theorem 1.4.
 
-**Formalization.** None found. No file for this problem existed in
-google-deepmind/formal-conjectures on 2026-09-17 (the full directory
-`FormalConjectures/ErdosProblems/` held none), and the community database
-(teorth/erdosproblems, read 2026-09-17) records the problem as open (last
-updated 31 August 2025), not formalized, with no formal proof.
-erdosproblems.com's "Formalised statement?" indicator reads "No".
+**Formalization.** Formal Conjectures states the two-graph formula, indexing
+the stars from zero and adding one to each index in the diagonal condition.
+Leshner gives a Lean 4 proof under the same theorem name, `Erdos561.erdos_561`,
+in a separate project. [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/561.lean#L58) ·
+[[problems/ramsey_theory/E0561/claims/2026_12_03_leshner|Leshner's formalization and verification instructions]]
 
 ## Current assessment
 
@@ -297,8 +300,8 @@ erdosproblems.com's claim tab carries its standing notice that a listing there
 is no guarantee of correctness and that nobody associated with erdosproblems.com
 has examined the proof. Neither claim is carried as a bound here.
 
-**Search scope (2026-09-17 UTC).** The status rests on these routes;
-none found a proof of the formula for all star forests, a counterexample or
+**Search scope (2026-09-17 UTC).** These searches preceded Leshner's claim.
+None found a proof of the formula for all star forests, a counterexample or
 an accepted claim.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
@@ -332,17 +335,12 @@ linked from the August 2026 proof claim, [Zh92], the texts of [FLN26] v1 and
 v2 (abstracts only), [FLN26] v3 beyond pp. 1--3 and the proof of [GySc02]
 Theorem 1 beyond its structure.
 
-**Remaining gaps.** (1) The formula is open in general; the theorems in hand
-leave out, for example, $s=2$ with $n_1>n_2$, forests of three or more
-distinct even star sizes, and the single-edge-star cases excluded by the
-hypothesis $m_t\ge2$ when some $n_i$ is even. Reopening condition: a proof
-for all star forests, a counterexample, or acceptance evidence for a claim.
-(2) The two AI-assisted partial claims are unreviewed leads. (3) Proof
-coverage: claims checked; the proofs of [DJKR25] were read for structure and
-[BEFRS78] Theorem 1's proof was not read; the proof of [GySc02] Theorem 2
-was followed and the proof of its Theorem 1 read for structure only;
-nothing is independently reviewed. (4) There is no Lean statement of the
-problem.
+**Remaining gaps.** Leshner's full claim awaits independent verification of
+the proof and its correspondence to the two-graph statement. The August and
+September partial claims also await review. For the published special cases,
+the September assessment followed the proof of [GySc02] Theorem 2, read the
+proofs of its Theorem 1 and [DJKR25] for structure, and did not examine the
+proof of [BEFRS78] Theorem 1.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

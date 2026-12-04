@@ -6,7 +6,7 @@ desc: |
   construction, its exact chromatic number and vertex count, and its negative
   answer to the first question under both supplied formulations.
 created: 2026-10-14T18:47:32Z
-updated: 2026-10-14T18:47:32Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 ***
@@ -82,8 +82,8 @@ actual reading record rather than replacing it.
 Operating guidance actually read comprised `README.md`; `docs/anatomy.md`
 (introductory corpus rules, Claims, Evidence, Tiers, Naming, and Project claims,
 including Claim scrutiny); `docs/verification.md` in full;
-`campaign/AGENTS.md` and `campaign/guides/verification.md` in full;
-`campaign/guides/research.md`, Reading only; and `docs/math_authoring.md` and
+the run's operating instructions and the run's verification guidance in full;
+the run's research guidance, Reading only; and `docs/math_authoring.md` and
 `docs/weaving.md` in full. Root `AGENTS.md` was supplied as operating
 instructions. The rendered assignment and steps, effective node settings, and
 installed operating instructions for resources, isolation, and continuation

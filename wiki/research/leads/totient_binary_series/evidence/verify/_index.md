@@ -6,7 +6,7 @@ desc: |
   2026-10-03 and its distinct grade, which records pass and assigns no tier.
 problems: [249]
 created: 2026-10-03T08:06:34Z
-updated: 2026-10-03T08:06:56Z
+updated: 2026-12-03T23:25:47Z
 ---
 
 # Blind first review and grade
@@ -15,22 +15,20 @@ updated: 2026-10-03T08:06:56Z
 
 [[research/leads/totient_binary_series/evidence/verify/lead_totient_binary_series_review|lead_totient_binary_series_review]]: Blind first-cycle refutation review of the binary totient lead and its
 proof sketch: the tail integers, the 2-adic criterion and its dyadic
-rung, the progression-certificate rigidity and classification, the
-progression means, the integer interpolation with its carry, two-depth,
-shadow and phase criteria, the three routes, the retained identities and
-the finite observations survive (refutation-failed) under re-derivation
-and independent recomputation; one required correction (a sentence that
-denies a bound its own subpage retains), four suggested, notes with the
-exact commands and outputs.
+rung, the progression certificates and means, the integer interpolation
+with its criteria, the three routes, the identities and the finite
+observations survive (refutation-failed) under re-derivation and
+recomputation; one required correction (a sentence that denies a bound
+its own subpage retains), four suggested, and notes with the commands
+run.
 
 [[research/leads/totient_binary_series/evidence/verify/lead_totient_binary_series_review_grade|lead_totient_binary_series_review_grade]]: Grades the blind first review of the binary totient lead as it stood on
 2026-10-03: the report passes; every verdict is re-derived and agreed, with
-the valuation census, the window census, the classification search, the
-continued-fraction prefix, the retained witnesses and the identities
-recomputed by the grader's own code; the one required correction is
-accepted as proposed, three suggested corrections are accepted (one with
-modified text), one is rejected and one is added; the lead is reviewed
-once the required text lands, research state ready; no tier is assigned.
+the censuses, the classification search, the witnesses and the identities
+recomputed by the grader's own code; the required correction is accepted
+as proposed, three suggested ones are accepted (one with modified text),
+one is rejected and one is added; the lead is reviewed once the required
+text lands, research state ready; no tier is assigned.
 
 ***
 

@@ -6,7 +6,7 @@ desc: |
   empty environment, on 2026-10-13: passed, with the axioms propext,
   Classical.choice and Quot.sound and the task's statement unchanged.
 created: 2026-10-14T01:27:55Z
-updated: 2026-10-18T10:20:09Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 ***
@@ -44,8 +44,7 @@ renames, 112 rewrites of the deleted `MvPolynomial.coeff` uses (Mathlib PR
 #41427), four argument names, four uses of `mapDomain_apply_of_injective`, one
 simp lemma and one `swap` with `congr 2`. The target's statement is unchanged,
 and no `sorry` was introduced. The diff quotes the reserved solution file, so
-it is held privately beside that file; a reader rebuilds the port from the held
-diff, which the driver applies.
+the library does not hold it; the driver stops and names it.
 
 **Command.** [replay.sh](../util/replay.sh)
 `WORKDIR 8d59a0af-6762-4606-93c9-72dd356a57bc`, which builds `Challenge` and

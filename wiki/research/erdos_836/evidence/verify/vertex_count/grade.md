@@ -6,7 +6,7 @@ desc: |
   vertex-count construction and both first-question formulations, with
   mathematical coverage and the limits of the isolation evidence stated.
 created: 2026-10-14T18:47:32Z
-updated: 2026-10-14T18:47:32Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 ***
@@ -79,7 +79,7 @@ The original assignment was a whole-statement audit charged to find an error,
 counterexample, unsupported essential inference, or checklist failure. Its
 actual scope included every clause and consequence above. It supplied the two
 mathematical extracts and their manifest, the complete neutral verification
-standard and its campaign adapter, and a durable report home. It prohibited
+standard and its operating adapter, and a durable report home. It prohibited
 repairing a defective proof, required disclosure of routine reconstruction,
 and instructed the reviewer to limit its finding if an unsupplied essential
 premise appeared. It did not commission a focused review or a second review
@@ -97,8 +97,8 @@ continuation contains only work from this grading assignment.
 
 The grader read `README.md`; `docs/anatomy.md`, introductory corpus rules,
 Claims, Evidence, Tiers, and Project claims including Claim scrutiny;
-`docs/verification.md` in full; `campaign/AGENTS.md` and
-`campaign/guides/verification.md` in full; `campaign/guides/research.md`,
+`docs/verification.md` in full; the run's operating instructions and
+the run's verification guidance in full; the run's research guidance,
 Reading; and `docs/math_authoring.md` and `docs/weaving.md` in full. Root
 `AGENTS.md` was supplied as operating instructions. The authorized rendered
 assignment, steps, configuration, and the workflow, communication and memory
@@ -349,7 +349,7 @@ source read under the nonrecursive premise policy.
 The governing standard is `docs/verification.md` in full, including
 "Report contract — void if any part is missing", "Whole-claim report", both
 checklists, and "Premises and source boundaries", together with the complete
-`campaign/guides/verification.md` adapter.
+adapter in the run's verification guidance.
 
 | Required part | Grade | Reason |
 | --- | --- | --- |

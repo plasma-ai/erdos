@@ -45,7 +45,7 @@ than supplying a second favorable signature on the author's conclusion.
 
 The governing contracts are `docs/verification.md` in full, including both
 checklists and the Erdős-specific rules, and
-`campaign/guides/verification.md`, particularly “Deliver, grade, and reconcile”
+the run's verification guidance, particularly “Deliver, grade, and reconcile”
 and “Grader packet.” Truth of CC, a full solution of Problem 111, Propositions
 A, C, D and PV, and the parent finite functional are outside scope. No Lean
 proof, tier-2 warrant, current catalog status, or novelty claim is assessed.

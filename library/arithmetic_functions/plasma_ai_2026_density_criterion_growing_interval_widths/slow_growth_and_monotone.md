@@ -7,7 +7,7 @@ desc: |
   nondecreasing positive integer-valued function tending to infinity
   clusters; stated and proved in the separate Lean formalization.
 created: 2026-12-02T23:15:00Z
-updated: 2026-12-03T00:08:46Z
+updated: 2026-12-04T00:14:59Z
 ---
 
 ***
@@ -61,4 +61,4 @@ this external result, with no numerical tier.
 - [[../wiki/problems/arithmetic_functions/E0122/_index|Problem 122]]: under
   the modified Statement, read with real locations and one exceptional set of
   density zero, some functions of arbitrarily slow growth have the property
-  and no nondecreasing integer-valued one does.
+  and no nondecreasing positive integer-valued one tending to infinity does.

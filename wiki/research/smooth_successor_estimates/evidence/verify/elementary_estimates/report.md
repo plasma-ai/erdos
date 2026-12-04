@@ -3,7 +3,7 @@ name: research/smooth_successor_estimates/evidence/verify/elementary_estimates/r
 title: "Examination of the elementary premise E"
 desc: Independent adversarial examination of the complete elementary premise E, with a literal block-sieve cutoff counterexample, full operative proof coverage, consumer interfaces, and explicit classical-source limitations.
 created: 2026-10-16T04:10:53Z
-updated: 2026-10-16T04:16:14Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Examination of the elementary premise E
@@ -37,7 +37,7 @@ statement, full Section 7 and bibliography, and the extraction's README and
 read map. All were read in full. All substantive mathematical reading used
 that extraction. Named operating sources were compared with the delivered
 manifest and frozen operating copies before use; those comparisons matched.
-The complete neutral verification standard and its campaign adapter were
+The complete neutral verification standard and its operating adapter were
 read, as were the required corpus, evidence, approach-vetting and authoring
 rules. The frozen subject stayed unchanged. Observed subscription tables at
 the first boundary and after startup were empty; no inbox or feed was opened.

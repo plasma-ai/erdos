@@ -3,7 +3,7 @@ name: problems/discrepancy/E0176/evidence/verify/kitamura/report
 title: "Arithmetic-progression discrepancy: whole-proof examination"
 desc: Independent adversarial examination of two arithmetic-progression discrepancy bounds, their finite bases and exponential consequences.
 created: 2026-10-15T23:59:17Z
-updated: 2026-10-16T00:10:49Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Arithmetic-progression discrepancy: whole-proof examination
@@ -51,7 +51,7 @@ unchanged finite-checker route used this package.
 
 The operating instructions were separately frozen and checked against their
 manifest before use. The required portions of anatomy, the complete neutral
-and campaign verification contracts, README, campaign guidance, the permitted
+and operating verification contracts, README, the run's guidance, the permitted
 research-reading section, evidence, mathematical authoring and weaving were
 read. These instructions did not expand the mathematical read set. No
 canonical mathematical page, live ledger, full source archive, source README,

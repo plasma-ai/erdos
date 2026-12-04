@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T07:51:26Z
-updated: 2026-11-29T07:51:26Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 # Second-cycle statement-fidelity review and grade of a theorem of the Conjectures.io record for Problem 108
@@ -31,14 +31,16 @@ disclosed.
 
 This record assesses two pages as they stood at 2026-11-29T06:45:23Z, the
 freeze, each named by its repository-relative path, and eleven lines of one
-held file:
+Conjectures.io solution file:
 
 - `wiki/problems/graph_coloring/E0108/claims/2026_09_15_kohlmeyer_kruer.md`;
 - `wiki/problems/graph_coloring/E0108/_index.md`;
-- `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`,
+- the solution file of the Conjectures.io record
+  `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+  <https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
   lines 13, 15, 60 to 63 and 1763 to 1767: the file's one `open` line, its
-  universe line, its definition `FourCycleFree` and the statement of its
-  theorem `arc_counterexample_family`.
+  universe line, its definition `FourCycleFree` and the statement of its theorem
+  `arc_counterexample_family`.
 
 It is a second cycle. The card's
 [[number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/statement_fidelity_5/_index|fifth record]]
@@ -55,9 +57,9 @@ page the title, the description, the Claim section, the section on the formal
 statement and the one sentence of the Acceptance paragraph that names the
 other lemma; from the problem page the title, the description and the
 Statement. Only the second sentence of the Claim section is under review; the
-rest is its context. The held file is under reserved terms; the reviewer and
-the grader read its eleven named lines and no other, and the report and the
-grade quote the theorem's header line alone.
+rest is its context. The solution file is under reserved terms, so the library
+does not hold it; the reviewer and the grader read its eleven named lines and no
+other, and the report and the grade quote the theorem's header line alone.
 
 The Lean side is Mathlib at revision
 `d13f23b723b8a846827a245b89c10fc7d3f11612`, Batteries at revision
@@ -167,10 +169,10 @@ review of the task's target, in the card's fifth record. It assesses no build,
 kernel replay or axiom report, and it warrants no tier. It takes as given that
 the record's file compiles in the replay's environment with the definition and
 the theorem as the eleven lines state them, and the preparer's statement about
-the lines of the held file that were not read: that it declares no notation,
-macro, syntax, instance, attribute or option, that `FourCycleFree` is defined
-once and outside every section, and that none of its declarations is named
-like the notions the statement uses.
+the lines of the file that were not read: that it declares no notation, macro,
+syntax, instance, attribute or option, that `FourCycleFree` is defined once and
+outside every section, and that none of its declarations is named like the
+notions the statement uses.
 
 ## The assignment's defects
 

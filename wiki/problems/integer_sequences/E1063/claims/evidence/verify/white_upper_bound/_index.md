@@ -4,7 +4,7 @@ desc: Whole-proof refutation attempt and separate PASS grade for White's quantit
 tags: []
 sources: []
 created: 2026-10-15T11:43:59Z
-updated: 2026-10-15T11:43:59Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # problems/integer_sequences/E1063/claims/evidence/verify/white_upper_bound
@@ -21,4 +21,4 @@ cost, existence, and both asymptotic consequences.
 
 ***
 
-The report and grade bodies are the exact frozen records; their page frontmatter supplies wiki navigation metadata. The [[problems/integer_sequences/E1063/claims/2026_07_25_white|claim page]] states the classical interfaces, provenance limits and accepted partial scope. No executable mathematical evidence is needed by these written examinations.
+The report and grade bodies are the exact frozen records; their page frontmatter supplies wiki navigation metadata. The one exception is that in the filed report and grade, the names of the run's operating files are replaced by neutral phrases; no statement, scope, date or verdict changes. The [[problems/integer_sequences/E1063/claims/2026_07_25_white|claim page]] states the classical interfaces, provenance limits and accepted partial scope. No executable mathematical evidence is needed by these written examinations.

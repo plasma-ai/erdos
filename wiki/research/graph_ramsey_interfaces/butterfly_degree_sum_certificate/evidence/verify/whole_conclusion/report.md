@@ -6,7 +6,7 @@ desc: |
   including finite realization, all-order padding, exact arithmetic,
   checker limitations and the catalog asymptotic consequence.
 created: 2026-10-15T04:32:53Z
-updated: 2026-10-15T04:32:53Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Whole-conclusion examination of the E1033 certificate
@@ -70,12 +70,12 @@ collaborator.
 Operating reading comprised the supplied root `AGENTS.md` instructions;
 `README.md`; `docs/anatomy.md` through Claims, Research, Evidence and Tiers,
 and its Project claims and Research provisions; the complete
-`docs/verification.md` and `campaign/guides/verification.md` contracts;
-`campaign/AGENTS.md`; the Reading section of `campaign/guides/research.md`;
-and `docs/evidence.md`, `docs/math_authoring.md` and `docs/weaving.md`.
-The rendered commission, step instructions, effective settings, operating
-skills and scripts were inspected within the commissioned scope. Of the
-permitted runtime package, only `tools/__init__.py` and
+`docs/verification.md` contract and the run's verification guidance;
+the run's operating instructions; the Reading section of the run's research
+guidance; and `docs/evidence.md`, `docs/math_authoring.md` and
+`docs/weaving.md`. The rendered commission, step instructions, effective
+settings, operating skills and scripts were inspected within the commissioned
+scope. Of the permitted runtime package, only `tools/__init__.py` and
 `tools/core/harness.py` were source-inspected. The enumerated import closure
 and operating files were checked against the commissioned identities;
 runtime imports were infrastructure, not additional mathematical reading.

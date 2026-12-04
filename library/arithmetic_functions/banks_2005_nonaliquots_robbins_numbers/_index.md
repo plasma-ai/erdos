@@ -5,7 +5,7 @@ desc: |
   x/48, and shows Robbins numbers have lower density at least 1/3.
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-07T20:53:40Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # arithmetic_functions/banks_2005_nonaliquots_robbins_numbers
@@ -22,7 +22,7 @@ version or URL
 (https://www.impan.pl/en/publishing-house/journals-and-series/colloquium-mathematicum/all/103/1,
 read 2026-10-02; the article's own page was not opened), so the term is the
 Creative Commons Attribution license with its version unstated; the site footer
-"Copyright © 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com,
+"Copyright © 2026 by IMPAN. All rights reserved." speaks for that site,
 not the article.
 
 An integer m is nonaliquot if m = sigma(n) - n has no solution; Erdos proved the

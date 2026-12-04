@@ -7,7 +7,7 @@ desc: |
   general.
 license: CC-BY-4.0
 created: 2026-09-19T07:35:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # extremal_graph_theory/guichard_1990_note_packing_complete_graphs_trees
@@ -44,7 +44,7 @@ the rendered page images. The scan prints no notice beyond the stamp "JCMCC 8
 read 2026-10-02) links its "License" label to
 https://creativecommons.org/licenses/by/4.0/deed.en, the Creative Commons
 Attribution 4.0 license, and its footer "1970-2026 CP (Manitoba, Canada) unless
-otherwise stated" speaks for erdosproblems.com, not the paper.
+otherwise stated" speaks for that site, not the paper.
 
 Read status: claims checked for the abstract and introduction (p. 123),
 Fishburn's Conjectures 1 and 2, the definition of the universally recursive

@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 122, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-12-03T03:15:43Z
+updated: 2026-12-04T00:14:29Z
 ---
 
 # problems/arithmetic_functions/E0122/claims
@@ -25,10 +25,10 @@ stays bounded; examined and graded internally for the modified omega question, w
 
 [[problems/arithmetic_functions/E0122/claims/2026_12_01_plasma_ai|2026_12_01_plasma_ai]]: Plasma AI's Lean development shows, in one stated reading of the modified
 question, that $\omega$, $\Omega$, $\phi$, $\sigma$ and $\tau$ do not have
-the property and that no nondecreasing integer-valued function does, and
-gives a density condition equivalent to the property. Accepted as a partial
-answer on its replayed Lean proof and two graded reviews; the
-erdosproblems.com wording is not addressed.
+the property and that no nondecreasing positive integer-valued function
+tending to infinity does, and gives a density condition equivalent to the
+property. Accepted as a partial answer on its replayed Lean proof and two
+graded reviews; the erdosproblems.com wording is not addressed.
 
 [[problems/arithmetic_functions/E0122/claims/evidence/_index|evidence/]]: Frozen review inputs and review records for the claim pages of Problem 122.
 

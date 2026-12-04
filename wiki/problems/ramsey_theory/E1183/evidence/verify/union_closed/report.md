@@ -3,7 +3,7 @@ name: problems/ramsey_theory/E1183/evidence/verify/union_closed/report
 title: "Adversarial examination of the union-closed-family bounds"
 desc: Independent adversarial examination of the complete union-closed-family bounds in Theorems 1.1 and 1.2 and Corollary 1.3 of the specified arXiv version.
 created: 2026-10-15T23:59:17Z
-updated: 2026-10-16T00:10:49Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Adversarial examination of the union-closed-family bounds
@@ -66,8 +66,8 @@ against an unlisted archive or PDF.
 | [fig-box.tex.txt](../../assets/union_closed/subject/figures/fig-box.tex.txt) | Whole, 55 lines; static original figure source. |
 | [provenance_and_scope.md.txt](../../assets/union_closed/subject/provenance_and_scope.md.txt) | Whole, 46 lines; source identity, exact scope and external-premise boundary. |
 
-The operating reading was separate: README, campaign/AGENTS and both
-verification contracts in full; anatomy at Claims, Evidence, Tiers and
+The operating reading was separate: README, the run's operating instructions and
+both verification contracts in full; anatomy at Claims, Evidence, Tiers and
 Project claims; the research guide at Reading only; the permitted charter,
 configuration, steps, effective-settings record, command help and relevant
 operating skills. For report preparation, math_authoring was read in full,

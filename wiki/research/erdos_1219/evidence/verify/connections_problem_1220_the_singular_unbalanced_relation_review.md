@@ -2,15 +2,15 @@
 name: research/erdos_1219/evidence/verify/connections_problem_1220_the_singular_unbalanced_relation_review
 title: "Independent review of the connections section: Problem 1220: the singular unbalanced relation"
 desc: |
-  Refutation review of the Problem 1220 section of the connections page as of
+  Refutation review of the connections page's Problem 1220 section as of
   2026-09-28T13:50:48Z. The transfer lemma, its equivalence with the cofinality
   relation, the strong-limit composition, the type-count obstruction and
-  the color-merging consequence survive (refutation-failed); two
+  color-merging consequence survive (refutation-failed); two
   characterizations are refuted-as-stated, the universal thinning sentence
   of the obstruction and the attribution of the general strong-limit case
   to the survey. Two required corrections, three suggested, three notes.
 created: 2026-09-28T19:11:29Z
-updated: 2026-09-28T20:42:32Z
+updated: 2026-12-03T23:24:07Z
 ---
 
 ***

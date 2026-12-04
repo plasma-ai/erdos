@@ -6,7 +6,7 @@ desc: >-
   including density, real endpoints, external premises, and the limits of its
   formulation remarks.
 created: 2026-10-15T02:28:16Z
-updated: 2026-10-15T02:28:16Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Examination of the exceptional-width construction for omega
@@ -49,9 +49,10 @@ Operating reading comprised the supplied charter, effective settings and
 steps; the repository README; the Claims, Evidence, Tiers, and Project claims
 sections of `docs/anatomy.md`; all of `docs/verification.md`,
 `docs/evidence.md`, `docs/math_authoring.md`, `docs/weaving.md`,
-`campaign/AGENTS.md`, and `campaign/guides/verification.md`; the Reading section
-of `campaign/guides/research.md`; and the permitted native operating
-instructions. Those instructions did not expand the mathematical read set.
+the run's operating instructions, and the run's verification guidance; the
+Reading section of the run's research guidance; and the permitted native
+operating instructions. Those instructions did not expand the mathematical read
+set.
 
 The subscription checks were empty, receiving channels remained sealed, and
 automatic synchronization was disabled. No author working context, prior

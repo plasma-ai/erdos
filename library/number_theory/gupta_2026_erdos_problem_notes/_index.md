@@ -261,8 +261,10 @@ from cited theorems.
   Erdős and Straus [Er70b, pp. 139--140] and calls its result Erdős's remark
   on p. 140 with the Riemann hypothesis as the error term. It also states
   that the first question is already answered no, unconditionally, by
-  Pomerance's 1979 paper (Math. Comp. 33, §5) and by Price in 2026; that
-  statement was not checked here.
+  Pomerance's 1979 paper (Math. Comp. 33, §5) and by Price in 2026. The note
+  points to the paper for that answer, and the paper gives it on p. 407, as
+  [[../wiki/problems/integer_sequences/E0983/claims/1979_01_01_pomerance|the accepted claim page]] records;
+  Price's argument of 2026 is a pending claim.
 - results/1011 (Problem 1011): claims $g(6)=12$ for the vertex-deletion
   function of the erdosproblems.com commentary, computer-assisted in one
   step, and notes that Simonovits's formula, printed without proof, would

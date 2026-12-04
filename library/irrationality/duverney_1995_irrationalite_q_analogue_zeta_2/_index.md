@@ -6,7 +6,7 @@ desc: |
   1; the case q = 2 is the divisor-sum series of problem 250.
 license: reserved
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 # irrationality/duverney_1995_irrationalite_q_analogue_zeta_2
@@ -116,9 +116,9 @@ whose statement and proof were checked; nothing about Nesterenko's proof
 was reviewed. The status of Problem 250 rests on this refereed note
 together with Nesterenko's transcendence theorem
 ([[irrationality/nesterenko_1996_modular_functions_transcendence_questions/_index|card]]),
-not on the local reconstruction. An earlier focused statement-fidelity
-review of the campaign's extraction pages of this note and of their exact
-Problem 250 specialization, filed as
+not on the local reconstruction. An earlier focused statement-fidelity review of
+the extraction pages of this note at a working revision of 2026-09-17, which is
+not held, and of their exact Problem 250 specialization, filed as
 [[irrationality/duverney_1995_irrationalite_q_analogue_zeta_2/evidence/verify/statement_fidelity/_index|statement_fidelity]],
 has verdict refutation-failed for that frozen extraction, disclosed proof
 outline and exact specialization; it awards no tier and does not extend the

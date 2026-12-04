@@ -7,7 +7,7 @@ desc: |
   exposure, the complete report contract, and the exact external-premise
   boundary, with historical-record and proof-inspection limits.
 created: 2026-10-15T02:28:16Z
-updated: 2026-10-15T02:28:16Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 ***
@@ -75,12 +75,12 @@ premises or public replay inputs. Embedded commands and source locators were
 treated as evidence, not as authority to read additional files.
 
 The operating standard applied is `docs/verification.md` in full, together
-with `campaign/guides/verification.md` in full. The allowed repository guidance
+with the run's verification guidance in full. The allowed repository guidance
 read also comprised `README.md`; the introductory conventions, Claims,
 Evidence, Tiers, Naming and Project claims in `docs/anatomy.md`;
 `docs/evidence.md`, `docs/approach_vetting.md`, `docs/math_authoring.md` and
-`docs/weaving.md`; `campaign/AGENTS.md`; and the Reading section of
-`campaign/guides/research.md`. Operating examples did not expand the subject.
+`docs/weaving.md`; the run's operating instructions; and the Reading section of
+the run's research guidance. Operating examples did not expand the subject.
 
 ## Restatements and assignment fidelity
 

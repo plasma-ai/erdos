@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T03:14:53Z
+updated: 2026-12-04T00:14:29Z
 ---
 
 # Problem 122
@@ -234,11 +234,12 @@ every $C\ge2$, some $L,m\ge1$ make the set of integer starts $u$ at which every
 integer width $w$ with $L\le w\le f(u)/m$ receives more than $Cw$ values have
 positive upper density. It states that $\omega$, $\Omega$, $\phi$, $\sigma$ and
 $\tau$ do not have the property, that functions of arbitrarily slow growth do,
-and that no nondecreasing integer-valued function tending to infinity does. Its
-$\omega$ case formalizes L34. Its README states the criterion as new to its
-authors' knowledge, after a search of 25 November 2026 whose scope the claim
-page gives. The claim is accepted as a partial claim. This corpus read the Lean
-statements clause by clause against the claim page and did not read the proofs;
+and that no nondecreasing positive integer-valued function tending to infinity
+does. Its $\omega$ case formalizes L34. Its README states the criterion as new
+to its authors' knowledge, after a search of 25 November 2026 whose scope the
+claim page gives. The claim is accepted as a partial claim. This corpus read
+the Lean statements clause by clause against the claim page and did not read
+the proofs;
 it built the development and replayed the eight theorems from an empty kernel
 environment on 2026-12-02
 ([[../library/arithmetic_functions/plasma_ai_2026_density_criterion_growing_interval_widths/evidence/verify/replay_receipt|receipt]]),

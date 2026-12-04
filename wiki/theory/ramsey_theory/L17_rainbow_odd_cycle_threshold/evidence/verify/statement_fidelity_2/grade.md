@@ -8,7 +8,7 @@ desc: |
   tier 2 is asserted for L17 under the tier law, kernel-only, bound to the
   lean/ tree the non-author clean gate of 2026-09-29 checked.
 created: 2026-10-02T20:33:00Z
-updated: 2026-10-02T20:33:00Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 ***
@@ -93,7 +93,7 @@ What this grade re-checked on 2026-10-02:
   `docs/lean_authoring.md` "Statement fidelity and data discipline" and
   "Statement fidelity and validation", `docs/anatomy.md` "Tiers",
   `docs/compiler_trust.md` in full, `docs/math_authoring.md` for page
-  mechanics, and `campaign/guides/verification.md` "Deliver, grade, and
+  mechanics, and the run's verification guidance "Deliver, grade, and
   reconcile"; another claim's grade for shape only.
 
 Not done: no Lean was built and no `lake`, gate, generator, lint or audit

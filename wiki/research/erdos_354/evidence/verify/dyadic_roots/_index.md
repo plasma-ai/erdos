@@ -6,7 +6,7 @@ desc: |
   theorem and its existential-base consequence, with the source boundary
   and disclosed exposure preserved.
 created: 2026-10-15T02:28:16Z
-updated: 2026-10-15T02:28:16Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Dyadic-root completeness examination and grade
@@ -49,3 +49,6 @@ The report, grade and all snapshots retain their delivered mathematical
 text unchanged. Wiki metadata and generated navigation are the only
 publication additions. The proof and exact attacks are noncomputational;
 no mathematical executable is required.
+
+In the filed grade and report, the names of the run's operating files are
+replaced by neutral phrases; no statement, scope, date or verdict changes.

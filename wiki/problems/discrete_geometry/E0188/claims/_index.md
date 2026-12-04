@@ -4,7 +4,7 @@ desc: The 8 claim pages of Problem 188, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-11-26T00:27:26Z
+updated: 2026-12-03T23:25:47Z
 ---
 
 # problems/discrete_geometry/E0188/claims
@@ -30,13 +30,12 @@ progression, and gives a periodic cell coloring with neither a red unit pair
 nor a blue 60-term unit progression, so $7\le K_*\le60$. It is unreviewed.
 
 [[problems/discrete_geometry/E0188/claims/2026_10_29_plasma_ai|2026_10_29_plasma_ai]]: Plasma AI states, with a Lean proof not built here, that every red-blue
-coloring of the plane has a red unit pair or a blue seven-term unit
-progression, and gives an explicit periodic disk coloring with neither a red
-unit pair nor a blue 42-term unit progression, so $8\le K_*\le42$, in a
-repository made public on 29 October 2026. Gary Hu's repository states the
-bound 42 with a different coloring, in files dated from 21 September 2026,
-and Hoff, Hu and Liu's preprint claims the bound 8, with code files dated
-from 15 September 2026. Author-recorded; catalog acceptance is pending.
+plane coloring has a red unit pair or a blue seven-term unit progression,
+and gives a periodic disk coloring with neither a red unit pair nor a blue
+42-term one, so $8\le K_*\le42$ (public since 29 October 2026).
+Gary Hu's repository has the bound 42, in files dated from 21 September
+2026, and Hoff, Hu and Liu's preprint the bound 8, with code dated from
+15 September 2026. Author-recorded; catalog acceptance is pending.
 
 [[problems/discrete_geometry/E0188/claims/2026_11_10_hoff_hu_liu|2026_11_10_hoff_hu_liu]]: Hoff, Hu and Liu's preprint of 10 November 2026 claims that every red-blue
 coloring of the plane with no two red points at distance 1 has seven blue

@@ -5,7 +5,7 @@ desc: >-
   Independent attempted refutation of Boon Suan Ho's Theorem 1.6 at p=2,
   including its almost-everywhere consequence for the example in Problem 995.
 created: 2026-10-15T11:43:59Z
-updated: 2026-10-15T11:43:59Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Ho's p=2 large-partial-sum theorem: independent examination
@@ -65,11 +65,11 @@ were checked against their separately supplied manifest before use. The
 operating reading comprised the repository instructions, README, the
 relevant Claims, Evidence, Tiers, naming and problem-claim parts of
 docs/anatomy.md, all of docs/verification.md and
-campaign/guides/verification.md, campaign/AGENTS.md, the Reading section of
-campaign/guides/research.md, docs/evidence.md, docs/approach_vetting.md,
-docs/math_authoring.md, docs/weaving.md, and the permitted operational
-instructions. Links and examples in those documents were not followed into
-additional mathematical material.
+the run's verification guidance, the run's operating instructions, the Reading
+section of the run's research guidance, docs/evidence.md,
+docs/approach_vetting.md, docs/math_authoring.md, docs/weaving.md, and the
+permitted operational instructions. Links and examples in those documents were
+not followed into additional mathematical material.
 
 The only additional mathematical reading was the expressly permitted print
 comparison against the matching PDF passages, detailed below. No canonical

@@ -7,12 +7,17 @@ desc: |
   defect is unbounded.
 license: reserved
 created: 2026-09-17T10:48:33Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-26T01:11:13Z
 ---
 
 # primes/pomerance_1979_prime_number_graph
 
 [[primes/_index|..]]
+
+[[primes/pomerance_1979_prime_number_graph/theorem_p407|theorem_p407]]: States Pomerance's application of the Corollary to Theorem 2.2: for n with
+p_n^2 > p_{n-i}p_{n+i} for all 0 < i < n, Erdős's f(π(x)+1, x) equals
+2π(√x)+1 at x = p_n^2 - 1, so equality holds in the Erdős–Straus bound for
+an unbounded set of x.
 
 ***
 
@@ -110,7 +115,12 @@ $p_n^2>p_{n-i}p_{n+i}$ for all $0<i<n$, the disproof, sharpened by Theorem
 3.1; [[../wiki/problems/primes/E0454/_index|#454]], as the source whose Corollary to
 Theorem 2.1 gives infinitely many $n$ with $f(n)>2p_n$, and whose p. 406
 conjectures exactly the problem's unboundedness, with Canfield's search
-data.
+data; [[../wiki/problems/integer_sequences/E0983/_index|#983]], as the paper
+whose [[primes/pomerance_1979_prime_number_graph/theorem_p407|result on
+p. 407]] applies the Corollary to Theorem 2.2 to Erdős's $f(k,x)$: at
+$x=p_n^2-1$ for $n$ satisfying (1.1), $f(\pi(x)+1,x)=2\pi(\sqrt x)+1$,
+equality in the Erdős–Straus bound for an unbounded set of $x$, which
+answers the problem's first question no.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

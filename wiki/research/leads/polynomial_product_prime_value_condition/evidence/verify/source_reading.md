@@ -5,7 +5,7 @@ desc: |
   Exact Bhalla PDF identity, five-page visual coverage, non-blind exposure
   and disposable rendering instructions for the retained reading.
 created: 2026-09-10T06:14:59Z
-updated: 2026-09-10T06:18:03Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 ***
@@ -45,7 +45,7 @@ and the PDF skill; and the working source-triage note titled
 Hypothesis 3.1, Theorem 3.2 and Corollary 4.1. It did not supply an exhaustive
 allowed-material or blind-isolation contract. It excluded problem-page
 edits, source fetch/duplication, mathematical evidence, Lean, numerical or
-other search, Git/native writes, and campaign operations.
+other search, Git/native writes, and the run's operations.
 
 The reviewer did not author the note, lead or proof map. Earlier read-only
 triage had exposed the lead, living docket and historical E976 account

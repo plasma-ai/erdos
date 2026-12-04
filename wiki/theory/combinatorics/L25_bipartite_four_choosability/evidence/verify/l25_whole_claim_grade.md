@@ -6,7 +6,7 @@ desc: |
   arithmetic and reconstruction findings, and qualified assessment of the
   supplied independence evidence.
 created: 2026-10-15T02:28:16Z
-updated: 2026-10-15T02:28:16Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent grade of the L25 whole-claim examination
@@ -105,8 +105,8 @@ grading assignment's own continuation was carried between its stages.
 
 The operating standards read include `README.md`; `docs/anatomy.md`,
 “Claims”, “Evidence”, “Tiers”, “Naming”, and “Project claims”;
-`docs/verification.md` and `campaign/guides/verification.md` in full;
-`campaign/AGENTS.md`; `campaign/guides/research.md`, “Reading”; and
+`docs/verification.md` and the run's verification guidance in full;
+the run's operating instructions; the run's research guidance, “Reading”; and
 `docs/evidence.md`, `docs/math_authoring.md`, and `docs/weaving.md` in full.
 The commissioned charter, steps, accepted settings, and needed installed
 operating instructions were checked before use. Their examples did not enlarge
@@ -444,7 +444,7 @@ and the displayed argument. No unresolved external theorem interface was found.
 
 ## Complete report-contract assessment
 
-The complete neutral standard and its Fractal adapter, rather than a shortened
+The complete neutral standard and its operating adapter, rather than a shortened
 commission summary, govern these rulings.
 
 | Required report part | Grade and finding |

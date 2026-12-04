@@ -4,7 +4,7 @@ desc: Independent refutation attempt and PASS grade for Ho's whole p=2 construct
 tags: []
 sources: []
 created: 2026-10-15T11:43:59Z
-updated: 2026-10-15T11:43:59Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # problems/discrepancy/E0995/claims/evidence/verify/ho_theorem_1_6
@@ -17,4 +17,4 @@ updated: 2026-10-15T11:43:59Z
 
 ***
 
-The report and grade bodies are the exact frozen records; their page frontmatter supplies wiki navigation metadata. The grade's boundary-processing immateriality ruling and nonconsumed equation (3.8) discrepancy remain part of the acceptance. The [[problems/discrepancy/E0995/claims/2026_04_20_ho|claim page]] records only the covered p=2 theorem and definite little-o consequence.
+The report and grade bodies are the exact frozen records; their page frontmatter supplies wiki navigation metadata. The one exception is that in the filed report and grade, the names of the run's operating files are replaced by neutral phrases; no statement, scope, date or verdict changes. The grade's boundary-processing immateriality ruling and nonconsumed equation (3.8) discrepancy remain part of the acceptance. The [[problems/discrepancy/E0995/claims/2026_04_20_ho|claim page]] records only the covered p=2 theorem and definite little-o consequence.

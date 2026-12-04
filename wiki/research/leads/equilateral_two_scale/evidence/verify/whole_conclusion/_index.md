@@ -7,7 +7,7 @@ desc: |
   real ratio. Exact subjects, derivations, source boundaries and the
   runnable rational check are retained.
 created: 2026-10-17T08:30:38Z
-updated: 2026-10-17T08:30:38Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Whole-conclusion review of the two-scale triangle proof
@@ -88,6 +88,9 @@ operating-file path and rejoins a line break within `relative-singularity`.
 These are the only editorial transformations of the
 submitted reports. The submitted snapshots, subject excerpts, derivations,
 checker, literal inputs, mathematical checks and verdicts are unchanged.
+The one exception is that in the submitted grade, the names of the run's
+operating files are replaced by neutral phrases; no statement, scope, date or
+verdict changes.
 
 ## Reproduction and adoption check
 

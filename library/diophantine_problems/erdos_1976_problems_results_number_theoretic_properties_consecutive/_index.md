@@ -5,7 +5,7 @@ desc: |
   on large prime factors and a conjecture on the 2,3-part of n(n+1).
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # diophantine_problems/erdos_1976_problems_results_number_theoretic_properties_consecutive
@@ -60,7 +60,7 @@ displays (2), (15) and (16) zoomed. No notice is printed on the
 typescript scan (its first and last two pages were checked); the hosting
 archive's root index prints "(C) 2005-2007 All rights reserved. All material on
 this site is for scientifics purposes only." (https://users.renyi.hu/~p_erdos/,
-read 2026-10-02), which speaks for erdosproblems.com, not the paper; no Crossref
+read 2026-10-02), which speaks for that site, not the paper; no Crossref
 license is recorded, the card gives no DOI, and the publisher's page was not
 consulted (Utilitas Mathematica has no online page for Congressus Numerantium);
 the term is unstated.

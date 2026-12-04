@@ -14,7 +14,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T06:30:44Z
+updated: 2026-12-03T23:24:07Z
 ---
 
 # Problem 14
@@ -46,9 +46,9 @@ $$
 $2a$, nor whether $0\in\mathbb{N}$. The formal statement
 (`Erdos14.erdos_14.parts.i` and `Erdos14.erdos_14.parts.ii` in
 `FormalConjectures/ErdosProblems/14.lean`), both accepted proofs and
-Conjectures.io's review note (which records the reviewed definition as counting unordered
-pairs, allowing equal summands and counting the exceptions in $1$ through $N$)
-read $B$ as the set of integers
+Conjectures.io's review note (which records the reviewed definition as
+counting unordered pairs, allowing equal summands and counting the exceptions
+in $1$ through $N$) read $B$ as the set of integers
 $n$ with exactly one unordered pair $\{a_1,a_2\}\subseteq A$, $a_1=a_2$ allowed,
 with $a_1+a_2=n$, and count the exceptions in $\{1,\ldots,N\}$; there $A$ ranges
 over all subsets of $\{0,1,2,\ldots\}$, a superset of the subsets of the
@@ -93,10 +93,10 @@ no $A$ has $\lvert\{1,\ldots,N\}\setminus B\rvert=o(N^{1/2})$.
 Both proofs rest on one shared finite obstruction, the lemma
 `set_scale_obstruction` of both files:
 $T^2<1000\,(\lvert\{1,\ldots,2T^4\}\setminus B\rvert+1)$ for every $A$ and
-every $T\ge10^6$. It is proved by pair counting, a triple-moment identity for uniquely
-represented sums, and a generating-function bound at $z=1-4/T^4$. Neither answer
-implies the other. But the uniform bound this obstruction gives implies both, so
-the two records are one theorem read two ways.
+every $T\ge10^6$. It is proved by pair counting, a triple-moment identity for
+uniquely represented sums, and a generating-function bound at $z=1-4/T^4$.
+Neither answer implies the other. But the uniform bound this obstruction gives
+implies both, so the two records are one theorem read two ways.
 
 For each record, Conjectures.io's Lean kernel verified the proof on 14 September
 2026 against the formal statement at the formal-conjectures commit the record

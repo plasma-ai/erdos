@@ -37,6 +37,7 @@ __all__ = [
     'test_write_derived_leaves_a_body_line_alone',
     'test_a_selection_scopes_the_check_and_the_write_to_named_folders',
     'test_only_index_pages_with_a_status_are_problems',
+    'test_a_claims_index_states_the_number_of_its_claim_pages',
 ]
 
 _AUTHORS = ('authors:', '- A. Claimant', '- B. Coauthor')
@@ -1226,3 +1227,34 @@ def test_only_index_pages_with_a_status_are_problems(tmp_path: pathlib.Path) -> 
     findings, notes = lint_problem_claims(tmp_path)
     assert findings == []
     assert notes[0].startswith('1 problem(s); 1 claim page(s)')
+
+
+@pytest.mark.parametrize(
+    ('desc', 'findings'),
+    [
+        ('The 2 claim pages of Problem 1, one per result.', []),
+        (
+            'The 1 claim page of Problem 1, one per result.',
+            [
+                'wiki/problems/alpha/p1/claims/_index.md: desc says 1 claim page(s)'
+                ' but the folder has 2'
+            ],
+        ),
+        ('Claims about a synthetic question.', []),
+    ],
+    ids=['the count of the folder', 'another count', 'no count stated'],
+)
+def test_a_claims_index_states_the_number_of_its_claim_pages(
+    tmp_path: pathlib.Path, desc: str, findings: list[str]
+) -> None:
+    """A claims index whose desc opens with a count of claim pages must give the folder's."""
+    _problem(tmp_path)
+    _claim(tmp_path)
+    _claim(tmp_path, '2026_01_02_other.md')
+    write_page(
+        tmp_path / 'wiki/problems/alpha/p1/claims/_index.md',
+        '---',
+        f'desc: {desc}',
+        '---',
+    )
+    assert lint_problem_claims(tmp_path)[0] == findings

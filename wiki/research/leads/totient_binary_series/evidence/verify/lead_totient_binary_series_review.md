@@ -4,15 +4,14 @@ title: "Blind review of the lead totient_binary_series"
 desc: |
   Blind first-cycle refutation review of the binary totient lead and its
   proof sketch: the tail integers, the 2-adic criterion and its dyadic
-  rung, the progression-certificate rigidity and classification, the
-  progression means, the integer interpolation with its carry, two-depth,
-  shadow and phase criteria, the three routes, the retained identities and
-  the finite observations survive (refutation-failed) under re-derivation
-  and independent recomputation; one required correction (a sentence that
-  denies a bound its own subpage retains), four suggested, notes with the
-  exact commands and outputs.
+  rung, the progression certificates and means, the integer interpolation
+  with its criteria, the three routes, the identities and the finite
+  observations survive (refutation-failed) under re-derivation and
+  recomputation; one required correction (a sentence that denies a bound
+  its own subpage retains), four suggested, and notes with the commands
+  run.
 created: 2026-10-03T07:28:29Z
-updated: 2026-10-03T07:28:29Z
+updated: 2026-12-03T23:24:07Z
 ---
 
 ***

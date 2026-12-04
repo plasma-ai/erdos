@@ -6,7 +6,7 @@ desc: >-
   with an independent exact derivation of its compact table, full evidence
   replay, failure-exit probes, scope qualifications, and dependency findings.
 created: 2026-10-15T00:04:51Z
-updated: 2026-10-15T00:04:51Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent examination of four-choosability through order 26
@@ -72,8 +72,8 @@ infrastructure. Actual guidance reading covered `README.md`; the introduction,
 Claims, Evidence, Tiers, Naming, Project claims, Claim scrutiny, and Authoring
 and checks in `docs/anatomy.md`; all of `docs/verification.md`,
 `docs/evidence.md`, `docs/math_authoring.md`, `docs/weaving.md`,
-`campaign/AGENTS.md`, and `campaign/guides/verification.md`; and Reading in
-`campaign/guides/research.md`. The supplied root `AGENTS.md`, installed
+the run's operating instructions, and the run's verification guidance; and
+Reading in the run's research guidance. The supplied root `AGENTS.md`, installed
 operating skills, and relevant configuration and step instructions were also
 used. Their identities were checked against the operating manifest before
 reading. Infrastructure inspection included the imports in `tools/__init__.py`,

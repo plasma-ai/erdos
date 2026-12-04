@@ -6,7 +6,7 @@ desc: |
   upper bound for Problem 1063, accepting the commissioned quantitative
   bound and two consequences under their explicit classical interfaces.
 created: 2026-10-15T11:43:59Z
-updated: 2026-10-15T11:43:59Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Grade of the White exact-one-failure review
@@ -53,7 +53,7 @@ against raw records and were not substituted for them.
 
 The governing rules were the commissioned versions of `docs/verification.md`
 in full, including its canonical modes, named patterns, and Erdos-specific
-contract, and `campaign/guides/verification.md` in full. The permitted
+contract, and the run's verification guidance in full. The permitted
 repository and operating instructions were checked before use. The
 corresponding original rules were supplied in the frozen packet and agree
 with the grading rules on the relevant requirements. The original
@@ -120,9 +120,9 @@ The actual operating reads consist of the supplied root instructions,
 `README.md`; the stated introduction, Claims, Evidence, Tiers, and Project
 claims sections of `docs/anatomy.md`; all of `docs/verification.md`,
 `docs/evidence.md`, `docs/approach_vetting.md`, `docs/math_authoring.md`,
-and `docs/weaving.md`; `campaign/AGENTS.md` and
-`campaign/guides/verification.md`; Reading in
-`campaign/guides/research.md`; the reviewer's own charter, steps,
+and `docs/weaving.md`; the run's operating instructions and
+the run's verification guidance; Reading in
+the run's research guidance; the reviewer's own charter, steps,
 configuration, template, applicable operating skills, and newly written
 continuation. Other manifest-listed operating files were read as bytes for
 identity checking. Full verification-rule returns agree with the retained

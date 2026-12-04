@@ -3,7 +3,7 @@ name: research/prime_binary_new_attack/evidence/verify/matching_gap_windows
 title: Independent review and grade of the matching-window conditional
 desc: "Accepted independent review of the conditional matching-prime-gap-window argument and a localized wording refutation, with exact subjects and separate grading."
 created: 2026-10-16T16:08:36Z
-updated: 2026-10-16T16:08:36Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent review and grade of the matching-window conditional
@@ -50,5 +50,7 @@ this evidence folder are separate and remain at their own standing.
 The filed review adds wiki frontmatter, and the filed grade adds a title and
 wiki-generated metadata. These are the only publication edits; their bodies,
 scope, dates and verdicts are unchanged. The three submitted snapshots have
-no edits. No private configuration, message transcript or activity log is
-part of these public attachments.
+no edits. The one exception is that in the filed and submitted grade, the
+names of the run's operating files are replaced by neutral phrases; no
+statement, scope, date or verdict changes. No private configuration, message
+transcript or activity log is part of these public attachments.

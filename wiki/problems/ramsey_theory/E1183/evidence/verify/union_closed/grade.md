@@ -3,7 +3,7 @@ name: problems/ramsey_theory/E1183/evidence/verify/union_closed/grade
 title: "Grade of the frozen union-closed-family examination"
 desc: Independent grade of the unchanged whole-proof examination of the eight specified arXiv v1 union-closed-family bounds, including its primary independence record and external-premise limits.
 created: 2026-10-15T23:59:17Z
-updated: 2026-10-16T00:10:49Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Grade of the frozen union-closed-family examination
@@ -56,12 +56,13 @@ with exact primary locators and reading limits. The complete primary records,
 not just derived navigation, remain in private custody.
 
 The current operating files were checked against the separately frozen
-operating manifest before use. README, campaign/AGENTS and both verification
-contracts were read in full; anatomy was read at Claims, Evidence, Tiers and
-Erdős-specific Project claims; the research guide at Reading only. Relevant
-authoring, evidence and weaving guidance was also read within the allowed
-sections. The historical repository contracts are byte-equal to the current
-commissioned copies. No general link or recorded command expanded the read set.
+operating manifest before use. README, the run's operating instructions and both
+verification contracts were read in full; anatomy was read at Claims, Evidence,
+Tiers and Erdős-specific Project claims; the research guide at Reading only.
+Relevant authoring, evidence and weaving guidance was also read within the
+allowed sections. The historical repository contracts are byte-equal to the
+current commissioned copies. No general link or recorded command expanded the
+read set.
 
 | Retained mathematical file | Coverage used in this grade |
 | --- | --- |
@@ -363,7 +364,7 @@ are not offered as universal proof.
 ## Complete contract assessment
 
 The governing contracts are docs/verification.md in full and
-campaign/guides/verification.md in full, including their Erdős-specific
+the run's verification guidance in full, including their Erdős-specific
 parts. The report's shared checklist explicitly applies every row separately
 to all eight surfaces, while each surface has its own restatement, attack,
 composition and verdict. This is an unambiguous shared presentation of the

@@ -6,7 +6,7 @@ desc: |
   accepted findings on an unsupported stronger-width remark and an unused
   strict source clause.
 created: 2026-10-15T02:28:16Z
-updated: 2026-10-15T02:28:16Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Exceptional-width examination and grade
@@ -51,3 +51,6 @@ mapping for the source-depth paragraph that the reviewer's manifest did
 not identify. The historical-record limits remain in the grade; no
 complete interaction history is certified. All mathematical reasoning
 and exact witnesses are retained in prose, with no executable required.
+
+In the filed grade and report, the names of the run's operating files are
+replaced by neutral phrases; no statement, scope, date or verdict changes.

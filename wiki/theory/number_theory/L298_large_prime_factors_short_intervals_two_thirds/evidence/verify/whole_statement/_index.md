@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T14:24:59Z
-updated: 2026-11-26T01:08:13Z
+updated: 2026-12-04T00:39:55Z
 ---
 
 # Whole-claim review and grade of L298
@@ -58,9 +58,9 @@ Vatwani and D. N. T. Vo, *On the second Hardy–Littlewood conjecture*,
 arXiv:2503.02766v1, at its §1, display (1.8), with the definition of
 $\operatorname{li}$ there and its reference [19]; and J. Büthe, *Estimating
 π(x) and related functions under partial RH assumptions*, arXiv:1410.7015v4,
-at its Sections 1 and 7. The grade also reads Axler's held PDF, the PDF of
-Chahal et al.'s preprint, Büthe's Section 2, and the Lean card's filed
-statement-fidelity record.
+at its Sections 1 and 7. The grade also reads Axler's held PDF, Chahal et al.'s
+preprint in the PDF of arXiv:2503.02766v1, Büthe's Section 2, and the Lean
+card's filed statement-fidelity record.
 
 The files filed here:
 [[theory/number_theory/L298_large_prime_factors_short_intervals_two_thirds/evidence/verify/whole_statement/review|review]],
@@ -143,10 +143,10 @@ the full frozen pages with their cut text, the two problems' claim pages, the
 source cards of Schoenfeld's paper and of the Lean development and the Lean
 card's evidence records; one command on the corpus named no path and printed
 only the freeze commit's id and time, which the grading task already gave;
-it read Axler's held PDF and the PDF of Chahal et al.'s preprint from the
-local store without a download; and its context held background knowledge of
-the same kind as the reviewer's and general working instructions that carry
-nothing about the subject.
+it read Axler's held PDF from the local store without a download, and Chahal et
+al.'s preprint in the PDF of arXiv:2503.02766v1; and its context held background
+knowledge of the same kind as the reviewer's and general working instructions
+that carry nothing about the subject.
 
 Roles. Reviewer: a reviewer in a fresh context, given only its assignment,
 charged to refute, with no part in the claim, its proof, the premise pages or
@@ -292,13 +292,13 @@ Edits after filing, file by file:
   the preprint, which gives its §1, display (1.8) and the definition of
   $\operatorname{li}$ there; under "Read set", the preprint's entry, which
   becomes a sentence of its own after the list and names its PDF and a
-  transcription of it at the passages of check 6; under "Grader's
-  disclosures", the item on Git LFS, which names Axler's held PDF and the
-  preprint's PDF; under "Checks run", in check 6, which gives the preprint's
-  section, display and reference beside the transcription's line numbers and
-  names the passages read in the preprint's PDF; and in section 4, under
-  "Exposures, ruled immaterial by the content test", the item on saving the
-  transcriptions, where the preprint's passages, named by section and
+  transcription of it at the passages of check 6; under "Grader's disclosures",
+  the item on Git LFS, which names Axler's held PDF and gives the preprint's PDF
+  by its arXiv version; under "Checks run", in check 6, which gives the
+  preprint's section, display and reference beside the transcription's line
+  numbers and names the passages read in the preprint's PDF; and in section 4,
+  under "Exposures, ruled immaterial by the content test", the item on saving
+  the transcriptions, where the preprint's passages, named by section and
   display, are put beside its line ranges. Each is rewrapped.
 - `../../assets/whole_statement/assignment.md`: in section 3.2, item 2, which
   names the preprint as read in a transcription and gives the preprint's
@@ -308,15 +308,16 @@ Edits after filing, file by file:
   passages of section 3.2, so that section 3.3 lists three commands. The
   sentence of section 3.4 on the commands the reviewer may run, which names
   four, is kept as filed.
-- this page: in the paragraph that names the subject, the external version
-  of the preprint, named by its section, display and reference, and the
-  sentence on what the grade also reads, which names Axler's held PDF and the
-  PDF of Chahal et al.'s preprint; in the paragraph on the extraction, the
-  sentence on how the current pages differ from the kept text, which names
-  the card, the proof, the Lean page and the problem pages and adds the
-  differences of the Schoenfeld premise page; in the paragraph on exposures,
-  the grader's reading from the local store, which names the same two PDFs;
-  and this list. The three paragraphs are rewrapped.
+- this page: in the paragraph that names the subject, the external version of
+  the preprint, named by its section, display and reference, and the sentence on
+  what the grade also reads, which names Axler's held PDF and gives the
+  preprint's PDF by its arXiv version; in the paragraph on the extraction, the
+  sentence on how the current pages differ from the kept text, which names the
+  card, the proof, the Lean page and the problem pages and adds the differences
+  of the Schoenfeld premise page; in the paragraph on exposures, the grader's
+  reading, which names Axler's held PDF, read from the local store, and gives
+  the preprint's PDF by its arXiv version; and this list. The three paragraphs
+  are rewrapped.
 - `review.md`, `grade.md` and this page: the `updated:` line of the page
   metadata.
 

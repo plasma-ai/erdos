@@ -3,7 +3,7 @@ name: research/smooth_successor_estimates/evidence/verify/elementary_estimates
 title: Examination of the elementary estimates
 desc: "Independently graded E1 cutoff counterexample and surviving z >= 1 and E2–E5 proof scopes, with exact frozen subjects and explicit classical premises."
 created: 2026-10-16T04:10:53Z
-updated: 2026-10-16T04:55:23Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Examination of the elementary estimates
@@ -64,3 +64,6 @@ Display titles, page separators and wiki metadata are formatting maintenance.
 The grade's bootstrap-reading qualification concerns operational settings shown before their identity comparison; the original reviewer's static sources were checked before substantive use. The grader found no material mathematical exposure in those settings. The grading parser's disclosed wrong-directory write was corrected before its successful execution; the initial intended-path invocation failed without executing. The filing check confirmed the permitted configuration-only trust append and retained the exact scripts and primary records. Neither incident introduced excluded mathematical input or requires an exposure waiver.
 
 The grade and its reproduction account have maintained links to the existing canonical subject and keeper files, with ordinary page separators and generated metadata. Their scopes, dates, hypotheses, findings and verdicts are unchanged. The exact original delivery remains preserved separately. The malformed delimiter in the original proof-coverage keeper's principal-error display is restored to the line break before $(d,u)>1$. The grade already used that condition from the surrounding text and the supplied consumer; this is a typesetting repair, not a new inference. The exact original is preserved separately.
+
+In the filed report, the names of the run's operating files are replaced by
+neutral phrases; no statement, scope, date or verdict changes.

@@ -13,7 +13,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T06:30:44Z
+updated: 2026-12-04T00:20:05Z
 ---
 
 # Problem 10
@@ -179,7 +179,7 @@ file, so that claim page lists no `formalized` evidence. Beyond the replay, the
 basis here is the text of the two files: the accepted solution file at the
 record's solution page
 (https://conjectures.io/results/244ff2d0-399d-4e37-a307-4ff6f3cb3493/solution),
-which matches the proof digest erdosproblems.com prints, and the second proof's
+which matches the proof digest Conjectures.io prints, and the second proof's
 file in its gist, identified by size on the
 [[../library/additive_bases/daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|gist card]].
 In the accepted file, `theorem target`, whose type is the formal-conjectures

@@ -5,16 +5,16 @@ desc: |
   Author-recorded sieve and Fourier arguments for property P: convergence
   for pairwise coprime sets, equivalence with a uniform finite bound, a
   reduction to odd primitive sets, biased smooth guards, a bound
-  O(log log N), a whole sketch whose one open step is the joint guard
-  budget, and certified congruence-block bounds with explicit counting
-  errors. Mixed constraints and an unproved inverse estimate retain the
+  O(log log N), a sketch whose one open step is the joint guard budget,
+  and certified congruence-block bounds with explicit errors. Mixed
+  constraints and an unproved inverse estimate retain the
   missing global charge. An accepted claim on the problem page answers the
   reciprocal-sum question yes.
 problems: [12]
 research_state: blocked
 review_status: unreviewed
 created: 2026-10-16T13:21:37Z
-updated: 2026-11-29T05:11:12Z
+updated: 2026-12-03T23:24:07Z
 ---
 
 # Composite-modulus large sieve for property P

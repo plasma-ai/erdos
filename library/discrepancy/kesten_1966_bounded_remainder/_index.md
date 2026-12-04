@@ -3,7 +3,7 @@ name: discrepancy/kesten_1966_bounded_remainder
 desc: "Kesten’s bounded-discrepancy length criterion, consolidated primary source and proof obligations."
 license: LicenseRef-CC-BY
 created: 2026-09-06T06:28:01Z
-updated: 2026-10-07T20:53:39Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # discrepancy/kesten_1966_bounded_remainder
@@ -30,7 +30,7 @@ offers the PDF as "Free download under CC-BY license", naming the Creative
 Commons Attribution license without a version or URL
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/12/2/96036/on-a-conjecture-of-erdos-and-szusz-related-to-uniform-distribution-mod-1,
 read 2026-10-02), while its site footer "Copyright © 2026 by IMPAN. All rights
-reserved." speaks for erdosproblems.com, not the article.
+reserved." speaks for that site, not the article.
 
 ## Bounded discrepancy
 

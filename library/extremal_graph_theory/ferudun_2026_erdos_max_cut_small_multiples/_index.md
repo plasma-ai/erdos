@@ -4,7 +4,7 @@ title: Ferudun's finite-range triangle-free max-cut claim
 desc: An unrefereed order-ten certificate claims the sharp bipartization bound on 5n vertices for n at most forty; the source's integrality transfer and its remaining all-order gap are explicit, while the supplied verification package is incomplete.
 license: CC-BY-4.0
 created: 2026-10-15T20:40:07Z
-updated: 2026-10-15T20:40:07Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 # Ferudun's finite-range triangle-free max-cut claim
@@ -21,10 +21,10 @@ Alper Ferudun, *The Erdos n^2/25 max-cut conjecture for small multiples of five,
 via a per-root-MaxCut envelope and blow-up integrality*,
 [arXiv:2606.28041v1](https://arxiv.org/abs/2606.28041v1), 26 June 2026.
 The held [PDF](ferudun_2026_erdos_max_cut_small_multiples.pdf) is the eight-page
-arXiv version, accompanied by its arXiv record, TeX source, HTML and ancillary
-files. The [arXiv record](https://arxiv.org/abs/2606.28041v1), read
-2026-10-15, specifies Creative Commons Attribution 4.0. The preprint is
-unrefereed; no independent acceptance is supplied here.
+arXiv version, accompanied by its arXiv record. The
+[arXiv record](https://arxiv.org/abs/2606.28041v1), read 2026-10-15, specifies
+Creative Commons Attribution 4.0. The preprint is unrefereed; no independent
+acceptance is supplied here.
 
 ## Results and method
 

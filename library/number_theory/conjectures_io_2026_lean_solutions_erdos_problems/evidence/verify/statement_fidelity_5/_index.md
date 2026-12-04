@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T07:20:47Z
-updated: 2026-11-29T07:51:26Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 # Statement-fidelity review and grade of the Conjectures.io targets for Problems 579, 108, 944 and 1057
@@ -35,8 +35,8 @@ of its assignment disclosed.
 ***
 
 This record assesses eight pages as they stood at 2026-11-29T06:09:03Z, the
-freeze, each named by its repository-relative path, and six lines of one held
-file:
+freeze, each named by its repository-relative path, and six lines of one
+Conjectures.io solution file:
 
 - `wiki/problems/extremal_graph_theory/E0579/claims/2026_10_03_jordan.md` and
   `wiki/problems/extremal_graph_theory/E0579/_index.md`;
@@ -46,7 +46,9 @@ file:
   `wiki/problems/graph_coloring/E0944/_index.md`;
 - `wiki/problems/integer_sequences/E1057/claims/2026_10_10_jenw1n.md` and
   `wiki/problems/integer_sequences/E1057/_index.md`;
-- `library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/assets/solution_8c083793/Main.lean`,
+- the solution file of the Conjectures.io record
+  `8c083793-9c3c-4960-8a23-869e54fcb584` (Problem 108),
+  <https://conjectures.io/results/8c083793-9c3c-4960-8a23-869e54fcb584/solution/download>,
   lines 13, 15 and 1797 to 1800, the statement of the lemma
   `counterexample_family`.
 
@@ -61,9 +63,9 @@ title, the description, the Statement and, for Problem 579, the Formulation
 and the opening of the Formalization paragraph, which quotes the declaration:
 these are the questions. The standing, acceptance, certification, replay,
 authorship and status text, the accounts of the arguments, the Submission note
-and the navigation links were cut. The held file is under reserved terms; the
-reviewer and the grader read its six named lines and no other, and the report
-and the grade quote its header line alone.
+and the navigation links were cut. The solution file is under reserved terms, so
+the library does not hold it; the reviewer and the grader read its six named
+lines and no other, and the report and the grade quote its header line alone.
 
 The Lean side is public. It is formal-conjectures
 (<https://github.com/google-deepmind/formal-conjectures>) at commit

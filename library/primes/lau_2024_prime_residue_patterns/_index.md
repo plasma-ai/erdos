@@ -7,7 +7,7 @@ desc: |
   construction; the statements retain their existence quantifiers.
 license: CC-BY-4.0
 created: 2026-10-15T21:52:47Z
-updated: 2026-10-15T21:57:54Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 # Residue class patterns of consecutive primes
@@ -19,8 +19,8 @@ updated: 2026-10-15T21:57:54Z
 Cheuk Fung Lau, *Residue Class Patterns of Consecutive Primes*. The selected text
 is [arXiv:2409.12819v2](https://arxiv.org/abs/2409.12819v2), revised
 13 July 2026. The held [PDF](lau_2024_prime_residue_patterns.pdf) is this
-arXiv version, accompanied by its arXiv record and source sidecars. It was
-obtained from [arXiv](https://arxiv.org/pdf/2409.12819v2). The
+arXiv version, accompanied by its arXiv record. It was obtained from
+[arXiv](https://arxiv.org/pdf/2409.12819v2). The
 [arXiv record](https://arxiv.org/abs/2409.12819v2), read 2026-10-15, specifies
 Creative Commons Attribution 4.0.
 

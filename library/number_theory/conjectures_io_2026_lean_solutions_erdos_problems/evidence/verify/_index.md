@@ -6,7 +6,7 @@ desc: |
   receipt per record for the nineteen Conjectures.io solutions replayed in
   the kernel from an empty environment; all nineteen passed.
 created: 2026-10-14T01:27:55Z
-updated: 2026-11-29T07:51:26Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 # Kernel replays of nineteen Conjectures.io solutions
@@ -172,9 +172,8 @@ reaches, are identical in `Challenge` and `Solution`. Last,
   Conjectures.io's later port of formal-conjectures changes them, or that
   import Mathlib modules the pinned Mathlib lacks).
 - The proof-side port of a solution file, `solution_<record>/port.diff` under
-  `../assets/`, is held privately beside the solution file it quotes, for the
-  eight records `records.tsv` names; the driver applies it where it is held and
-  otherwise stops and names it.
+  `../assets/`, for the eight records `records.tsv` names, quotes the reserved
+  solution file, so the library does not hold it; the driver stops and names it.
 
 **Toolchain.** The repository's `lean/lean-toolchain`,
 `leanprover/lean4:v4.34.1`, with Mathlib at the revision
@@ -218,3 +217,9 @@ the second-cycle review of Problem 354's corrected claim page, and
 [statement_fidelity_7/](statement_fidelity_7/_index.md) that of a theorem of the
 Problem 108 record against one sentence of its claim page. They review
 statements, not replays, and no receipt here is changed by them.
+
+**Filing edits.** In the receipts of Problems 108, 156, 354, 416, 579, 653, 859
+and 1062, the sentence that ends the Port paragraph says that the diff quotes
+the reserved solution file, so the library does not hold it, and that the driver
+stops and names it; each paragraph is rewrapped from that sentence. No
+statement, result, scope, date or verdict of a receipt changes.

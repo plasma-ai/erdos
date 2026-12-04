@@ -8,7 +8,7 @@ desc: |
   findings F1 to F5, and gives one optional correction to the proof's
   description.
 created: 2026-11-25T14:24:59Z
-updated: 2026-11-26T01:08:13Z
+updated: 2026-12-04T00:39:55Z
 ---
 
 # Grade of the whole-claim review of L298: large prime factors in intervals of length k beyond x^(2/3)
@@ -106,10 +106,11 @@ Nothing else of the corpus, its history or the working storage was read.
 - One command on the corpus had no path: `git show -s --format='%H %cI'` on
   the freeze commit, which printed only the commit id and commit time that
   the grading task already gives. It printed no file.
-- Axler's held PDF is a Git LFS pointer at the freeze. Its bytes, and those
-  of the preprint's PDF, were obtained by `git lfs smudge`, with the LFS URL
-  set to a closed local port so that no download could occur. The bytes
-  match the size and digest each pointer records.
+- Axler's held PDF is a Git LFS pointer at the freeze. Its bytes were obtained
+  by `git lfs smudge`, with the LFS URL set to a closed local port so that no
+  download could occur. The bytes match the size and digest the pointer records.
+  The preprint was read in the PDF of arXiv:2503.02766v1.
+
 - Background knowledge, from general training before June 2026: the usual
   statement of Schoenfeld's Corollary 1 (under the Riemann hypothesis,
   $|\pi(x)-\operatorname{li}(x)|<\frac1{8\pi}\sqrt x\log x$ for $x\ge2657$),

@@ -5,7 +5,7 @@ desc: |
   times the square root of n log n infinitely often, nearly optimally.
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # additive_combinatorics/luczak_2000_maximal_density_sum_free_sets
@@ -65,7 +65,7 @@ is printed in the file; the publisher's record offers the PDF under the link
 no version or URL named
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/95/3/111910/on-the-maximal-density-of-sum-free-sets,
 read 2026-10-02); the site footer "Copyright © 2026 by IMPAN. All rights
-reserved." speaks for erdosproblems.com, not the article.
+reserved." speaks for that site, not the article.
 
 Source:
 <https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/95/3/111910/on-the-maximal-density-of-sum-free-sets>.

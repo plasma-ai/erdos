@@ -5,7 +5,7 @@ desc: |
   be found, and gives probabilistic multiplicative analogs.
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # additive_combinatorics/choi_1975_additive_multiplicative_problems_number_theory
@@ -99,7 +99,7 @@ The file's text layer carries no copyright or license line; IMPAN's volume
 listing offers the article "Free download under CC-BY license", no version named
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/27,
 read 2026-10-02), the article's own page not opened; the site footer "Copyright
-© 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com, not the
+© 2026 by IMPAN. All rights reserved." speaks for that site, not the
 article.
 
 Source: <https://users.renyi.hu/~p_erdos/1975-39.pdf>.

@@ -2,7 +2,7 @@
 name: theory/polynomials/L144_cubic_lemniscate_length/evidence/verify/review/report
 desc: Whole-statement adversarial examination of the frozen cubic lemniscate bound and equality classification, with explicit source boundaries and failed diagnostic limitations.
 created: 2026-10-15T23:40:25Z
-updated: 2026-10-15T23:40:25Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # theory/polynomials/L144_cubic_lemniscate_length/evidence/verify/review/report
@@ -61,7 +61,7 @@ was read.
 
 The full statement, proof, checker, evidence description, and supplied source
 excerpt were actually read. The complete verification standard and its
-campaign adapter, the required anatomy sections, evidence instructions,
+operating adapter, the required anatomy sections, evidence instructions,
 authoring and weaving instructions, and commissioned operating context were
 also read. Runtime reading included the complete `Checker` and parser
 implementation, package import surfaces, constants, CLI wrappers, and copied

@@ -3,7 +3,7 @@ name: theory/analysis/L164_all_sequence_span_deviations/evidence/verify/whole_st
 title: "Independent grade of the one-sided whole-statement report"
 desc: Independent PASS grades for the unchanged one-sided review and its four assigned conclusions, with separate mathematical and independence findings.
 created: 2026-10-15T20:39:29Z
-updated: 2026-10-15T20:39:29Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent grade of the one-sided whole-statement report
@@ -55,9 +55,9 @@ comparisons of Lemma 2.1, Lemmas 6.1--6.3, Proposition 6.4, Lemma 7.2,
 the model, all-sequence transfers and closing comparisons. The original
 launch, operating and native records were inspected to determine actual
 eligibility, received material, actions and delivery. The current
-docs/verification.md and campaign/guides/verification.md were read
-in full, as were the required README and campaign instructions; anatomy
-was read at Claims, Evidence, Tiers and Project claims, and the research
+docs/verification.md and the run's verification guidance were read
+in full, as were the required README and the run's operating instructions;
+anatomy was read at Claims, Evidence, Tiers and Project claims, and the research
 guide at Reading only. Evidence, mathematical authoring and weaving were
 read for this assessment's scope and presentation.
 

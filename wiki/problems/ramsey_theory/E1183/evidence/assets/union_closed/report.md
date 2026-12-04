@@ -62,8 +62,8 @@ against an unlisted archive or PDF.
 | [fig-box.tex.txt](subject/figures/fig-box.tex.txt) | Whole, 55 lines; static original figure source. |
 | [provenance_and_scope.md.txt](subject/provenance_and_scope.md.txt) | Whole, 46 lines; source identity, exact scope and external-premise boundary. |
 
-The operating reading was separate: README, campaign/AGENTS and both
-verification contracts in full; anatomy at Claims, Evidence, Tiers and
+The operating reading was separate: README, the run's operating instructions and
+both verification contracts in full; anatomy at Claims, Evidence, Tiers and
 Project claims; the research guide at Reading only; the permitted charter,
 configuration, steps, effective-settings record, command help and relevant
 operating skills. For report preparation, math_authoring was read in full,

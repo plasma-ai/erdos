@@ -7,7 +7,7 @@ desc: |
   Frobenius class count is recorded at statement-reading depth.
 license: CC-BY-4.0
 created: 2026-10-16T23:57:33Z
-updated: 2026-10-16T23:57:33Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 # Blocking sets from a union of plane curves
@@ -25,9 +25,8 @@ Shamil Asgarli, Dragos Ghioca and Chi Hoi Yip, *Blocking sets from a union
 of plane curves*, [arXiv:2510.15332v2](https://arxiv.org/abs/2510.15332v2),
 30 September 2026. The first arXiv version appeared in October 2025.
 The selected edition is v2, held in
-[the PDF](asgarli_2025_blocking_sets_union_plane_curves.pdf), with its
-arXiv record and source sidecars beside it. The arXiv record fetched on
-2026-10-16 states
+[the PDF](asgarli_2025_blocking_sets_union_plane_curves.pdf), with its arXiv
+record. The arXiv record fetched on 2026-10-16 states
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The paper studies blocking sets that are unions of the rational points

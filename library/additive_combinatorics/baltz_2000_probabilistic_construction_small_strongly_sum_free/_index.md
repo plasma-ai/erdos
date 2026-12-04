@@ -5,7 +5,7 @@ desc: |
   strongly sum-free sets, giving g(n) = O(n^(2/5) log^(2/5) n).
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # additive_combinatorics/baltz_2000_probabilistic_construction_small_strongly_sum_free
@@ -64,7 +64,7 @@ The file's text layer carries no copyright or license line; IMPAN's issue
 listing offers the article "Free download under CC-BY license", no version named
 (https://www.impan.pl/en/publishing-house/journals-and-series/colloquium-mathematicum/all/86/2,
 read 2026-10-02), the article's own page not opened; the site footer "Copyright
-© 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com, not the
+© 2026 by IMPAN. All rights reserved." speaks for that site, not the
 article.
 
 Source: <https://doi.org/10.4064/cm-86-2-171-176>.

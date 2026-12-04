@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:53:01Z
-updated: 2026-10-13T04:38:47Z
+updated: 2026-12-03T23:24:07Z
 ---
 
 # Reviews and grade of the Problem 1219 reconstructions
@@ -53,10 +53,10 @@ the inference about the site's "no for κ > ω" bullet is refuted-as-stated,
 as is the sentence that (T3) needs the non-constancy hypothesis; one
 required correction, two suggested, two notes.
 
-[[research/erdos_1219/evidence/verify/connections_problem_1220_the_singular_unbalanced_relation_review|connections_problem_1220_the_singular_unbalanced_relation_review]]: Refutation review of the Problem 1220 section of the connections page as of
+[[research/erdos_1219/evidence/verify/connections_problem_1220_the_singular_unbalanced_relation_review|connections_problem_1220_the_singular_unbalanced_relation_review]]: Refutation review of the connections page's Problem 1220 section as of
 2026-09-28T13:50:48Z. The transfer lemma, its equivalence with the cofinality
 relation, the strong-limit composition, the type-count obstruction and
-the color-merging consequence survive (refutation-failed); two
+color-merging consequence survive (refutation-failed); two
 characterizations are refuted-as-stated, the universal thinning sentence
 of the obstruction and the attribution of the general strong-limit case
 to the survey. Two required corrections, three suggested, three notes.

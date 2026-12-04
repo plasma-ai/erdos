@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T06:48:05Z
+updated: 2026-12-04T00:20:05Z
 ---
 
 # Problem 859
@@ -123,7 +123,7 @@ the problems through an AI system, for how long, or with which one. Which AI
 system, if any, generated the proof is therefore not disclosed. The
 formal-conjectures statement file, at the formal-conjectures commit of 18
 September 2026 linked above, marks the statement research open with proof
-`sorry`. In September 2026 the erdosproblems.com problem page badge said the
+`sorry`. In September 2026 the Conjectures.io problem page badge said the
 bounty was paid while the record page said it was pending; by 2026-10-07 the
 record shows the bounty as paid, with the certification dated 23 September 2026.
 

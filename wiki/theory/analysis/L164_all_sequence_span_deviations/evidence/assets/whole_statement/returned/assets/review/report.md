@@ -59,9 +59,9 @@ isolation; the empty subscription table alone is not claimed to prove it.
 The separately frozen operating files were checked against their supplied
 manifest before reliance. The repository operating reading was: `AGENTS.md`
 as supplied by the harness; `README.md`, `docs/verification.md`,
-`campaign/AGENTS.md`, and `campaign/guides/verification.md` in full;
+the run's operating instructions, and the run's verification guidance in full;
 `docs/anatomy.md` at Claims, Evidence, Tiers and Erdos-specific Project
-claims; and only Reading in `campaign/guides/research.md`.
+claims; and only Reading in the run's research guidance.
 `docs/evidence.md`, `docs/math_authoring.md` and `docs/weaving.md` were
 also read in full. The permitted generated charter, three core steps,
 effective settings, command help and runtime/continuation skill documents

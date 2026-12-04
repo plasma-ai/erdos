@@ -5,7 +5,7 @@ desc: |
   distinct products or sums, including the prime-set function f(k,x).
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-26T01:06:58Z
 ---
 
 # integer_sequences/erdos_1970_applications_graph_theory_number_theory
@@ -75,7 +75,12 @@ unstated.
 
 Source: <https://users.renyi.hu/~p_erdos/1970-20.pdf>.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0983/_index|#983]].
+**Bears on.** [[../wiki/problems/integer_sequences/E0983/_index|#983]]: the
+problem's source, with the definition of f(k,x) (p. 138), the upper bounds
+(13) and (14) (pp. 138--139), the conjecture (18) (p. 140), and the lower
+bound (17) (p. 140) from the set A_t of (16) (p. 139), on which
+[[primes/pomerance_1979_prime_number_graph/theorem_p407|Pomerance's answer
+to the first question]] rests.
 [[../wiki/problems/integer_sequences/E0793/_index|#793]]: displays (1) and (2), printed
 p. 136 (PDF p. 1), the two-sided bound for sequences in which no term
 divides the product of two others and the conjectured asymptotic with a

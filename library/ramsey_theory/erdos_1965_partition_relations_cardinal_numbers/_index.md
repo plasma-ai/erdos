@@ -5,7 +5,7 @@ desc: |
   completely under the generalized continuum hypothesis.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-07T20:53:41Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # ramsey_theory/erdos_1965_partition_relations_cardinal_numbers
@@ -44,7 +44,7 @@ the subscript glyphs of Corollary 7 on p. 132; the rest of the paper is
 digested from its introduction and was not checked against the page images. No
 notice is printed in the scan; the publisher's article page for
 DOI 10.1007/BF01886396 (read 2026-10-02) exposed only the site footer "© 2026
-Springer Nature", which speaks for erdosproblems.com, not the paper, and the
+Springer Nature", which speaks for that site, not the paper, and the
 Crossref record for the DOI (read 2026-10-02) names Springer as publisher and
 lists only its text-and-data-mining terms entry (http://www.springer.com/tdm)
 and no Creative Commons license, every other right reserved.

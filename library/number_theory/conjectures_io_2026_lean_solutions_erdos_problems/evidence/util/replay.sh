@@ -17,9 +17,9 @@
 # ../assets/ports/fc_<pin>.diff; take the task bundle from conjectures-tasks; download the solution file and
 # compare its SHA-256 with records.tsv; assemble Solution.lean from the bundle's header, the file
 # and the footer, applying the proof-side port ../assets/solution_<record>/port.diff where
-# records.tsv names one (held only beside the reserved solution file, since it quotes it); build
-# Challenge and Solution; run Replay.lean; print the target's axioms. A changed solution file or
-# bundle is reported, not refused: the receipt states which bytes were replayed.
+# records.tsv names one (it quotes the reserved solution file, so the library does not hold it);
+# build Challenge and Solution; run Replay.lean; print the target's axioms. A changed solution
+# file or bundle is reported, not refused: the receipt states which bytes were replayed.
 set -euo pipefail
 
 here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
@@ -157,11 +157,11 @@ else
 fi
 cat "$ws/bundle/SolutionHeader.lean.txt" "$ws/Main.lean" "$ws/bundle/SolutionFooter.lean.txt" >"$ws/Solution.lean"
 if [ "$solution_port" != "-" ]; then
-    # a proof-side port quotes the reserved solution file, so it is held only where the file is
+    # a proof-side port quotes the reserved solution file, so the library does not hold it
     port=$assets/$solution_port
     if [ ! -f "$port" ]; then
         echo "the port $solution_port (SHA-256 $port_sha256) is not in this checkout: it quotes" \
-            "the reserved solution file and is held only beside it" >&2
+            "the reserved solution file, so the library does not hold it" >&2
         exit 1
     fi
     found=$(python3 -c 'import hashlib, sys; print(hashlib.sha256(open(sys.argv[1], "rb").read()).hexdigest())' "$port")

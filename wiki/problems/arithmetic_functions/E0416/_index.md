@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T07:05:34Z
+updated: 2026-12-04T00:20:05Z
 ---
 
 # Problem 416
@@ -57,7 +57,7 @@ order-of-magnitude theorem falls short of a formula.
 **Provenance of the proof file.**
 https://conjectures.io/results/51923647-3c0d-418e-b330-aa595f5cad42/solution/download,
 fetched 2026-09-28, 3,270,472 bytes, 64,775 lines, with the hash the write-up
-PDF prints for the accepted file and the "Proof SHA-256" erdosproblems.com's
+PDF prints for the accepted file and the "Proof SHA-256" Conjectures.io's
 solution page prints; header "Erdos 416(i): proof adapted to the restricted
 conjectures.io submission format"; PrimeNumberTheoremAnd ports retained with
 Apache-2.0 notices (lines 2894, 15705 and 20072, further Apache headers, and the

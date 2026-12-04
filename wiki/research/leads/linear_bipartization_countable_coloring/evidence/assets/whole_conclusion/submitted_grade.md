@@ -162,7 +162,7 @@ eligibility condition below.
 Before mathematical reading, a section-heading locator over a named
 operating guide also displayed titles of sections beyond the
 commissioned extraction guidance. These titles concerned writing a
-commission, composing stages, a librarian handoff, checking an
+commission, composing stages, a source handoff, checking an
 environment, launching a leaf and adding a small fleet. No body from
 those additional sections was displayed by that locator. The grader
 disclosed the event immediately and continued only within the closed

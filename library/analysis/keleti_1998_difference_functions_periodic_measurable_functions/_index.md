@@ -6,7 +6,7 @@ desc: |
   essentially-continuous-difference shift subgroups as the finite subgroups.
 license: LicenseRef-CC-BY
 created: 2026-09-06T05:10:08Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # Difference functions of periodic measurable functions
@@ -27,7 +27,7 @@ URL
 (https://www.impan.pl/en/publishing-house/journals-and-series/fundamenta-mathematicae/all/157/1,
 read 2026-10-02; the article's own page was not opened), so the term is the
 Creative Commons Attribution license with its version unstated; the site footer
-"Copyright © 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com,
+"Copyright © 2026 by IMPAN. All rights reserved." speaks for that site,
 not the article.
 
 Notation 2.1, printed p. 18 / PDF p. 4, defines $C^*$ as functions equal

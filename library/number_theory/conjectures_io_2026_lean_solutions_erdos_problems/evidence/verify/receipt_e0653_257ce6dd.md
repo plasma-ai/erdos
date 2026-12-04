@@ -6,7 +6,7 @@ desc: |
   empty environment, on 2026-10-13: passed, with the axioms propext,
   Classical.choice and Quot.sound and the task's statement unchanged.
 created: 2026-10-14T01:27:55Z
-updated: 2026-10-18T10:20:09Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 ***
@@ -42,9 +42,8 @@ comes from conjectures-validator commit
 `e5fca3bccd2724011c1e7da7bd92761f80237d9756a1ca572bfacf7f37aa9ad0`): eight lemma
 renames, a restatement of the removed `isProbabilityMeasure_map` (Mathlib PR
 #42322) and one binder type. The target's statement is unchanged, and no
-`sorry` was introduced. The diff quotes the reserved solution file, so it is
-held privately beside that file; a reader rebuilds the port from the held diff,
-which the driver applies.
+`sorry` was introduced. The diff quotes the reserved solution file, so the
+library does not hold it; the driver stops and names it.
 
 **Command.** [replay.sh](../util/replay.sh)
 `WORKDIR 257ce6dd-e3e5-4169-9d7e-2811092977ca`, which builds `Challenge` and

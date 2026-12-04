@@ -161,7 +161,7 @@ neither creates nor defeats their independence.
 
 ## Report-contract grading
 
-Both `docs/verification.md` and `campaign/guides/verification.md` were
+Both `docs/verification.md` and the run's verification guidance were
 applied in full. Section references below are to the unchanged submitted
 report; its line ranges distinguish the report's location from the original
 subject line ranges above.

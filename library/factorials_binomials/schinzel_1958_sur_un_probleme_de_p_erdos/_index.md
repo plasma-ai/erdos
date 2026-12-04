@@ -5,7 +5,7 @@ desc: |
   divides n choose k for n>=2k, by the counterexample k=15, n=99215.
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-07T20:53:40Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # factorials_binomials/schinzel_1958_sur_un_probleme_de_p_erdos
@@ -22,7 +22,7 @@ under CC-BY license", as it marks every article in the listing, a Creative
 Commons Attribution license with no version or URL named
 (https://www.impan.pl/en/publishing-house/journals-and-series/colloquium-mathematicum/all/5,
 read 2026-10-02; the article's own page was not opened); the site footer
-"Copyright © 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com,
+"Copyright © 2026 by IMPAN. All rights reserved." speaks for that site,
 not the article.
 
 Schinzel studies the proposition H_{k,n}: there is an integer i with 0 <= i < k

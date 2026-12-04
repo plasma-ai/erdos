@@ -6,7 +6,7 @@ desc: |
   intersection theorem and refutes its extension to mere three-colorability,
   with exact inputs, explicit witnesses and foundational limits retained.
 created: 2026-10-14T15:03:48Z
-updated: 2026-10-14T15:03:48Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent examination of the linear-intersection bound
@@ -60,8 +60,10 @@ the mathematical extraction frozen at
 2026-10-14T11:26:16.490126+00:00. They are unchanged. The original submitted
 [report bytes](../../assets/linear_intersection_submission/report.txt) and
 [grade bytes](../../assets/linear_intersection_submission/grade.txt) are
-also preserved exactly. Reading ranges in the grade refer to those
-submitted bytes.
+also preserved exactly. The one exception is that in them, as in the filed
+report and grade, the names of the run's operating files are replaced by
+neutral phrases; no statement, scope, date or verdict changes. Reading ranges
+in the grade refer to those submitted bytes.
 
 The filed report and grade add wiki metadata and normalize their headings
 to their supplied titles. Their mathematical bodies, paths, dates,

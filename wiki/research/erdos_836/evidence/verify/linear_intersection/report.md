@@ -6,7 +6,7 @@ desc: >-
   including finite and infinite hypergraphs, recoloring, distinct edges,
   the uniform constant, and the two problem formulations.
 created: 2026-10-14T15:03:48Z
-updated: 2026-10-14T15:03:48Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent examination of the E0836 edge-intersection argument
@@ -63,9 +63,9 @@ manifest, and all of it was read. Operating reading was limited to the supplied
 root AGENTS instructions; README.md; the introduction, Claims, Evidence, Tiers,
 Naming and Project claims sections of `docs/anatomy.md`; all of
 `docs/verification.md`, `docs/evidence.md`, `docs/math_authoring.md` and
-`docs/weaving.md`; `campaign/AGENTS.md`; all of
-`campaign/guides/verification.md`; the Reading section of
-`campaign/guides/research.md`; and the verified commission, steps, configuration,
+`docs/weaving.md`; the run's operating instructions; all of
+the run's verification guidance; the Reading section of
+the run's research guidance; and the verified commission, steps, configuration,
 and native operating instructions. Operating links were not followed to other
 mathematical material.
 

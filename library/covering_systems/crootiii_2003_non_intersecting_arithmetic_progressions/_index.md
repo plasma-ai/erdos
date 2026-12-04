@@ -6,7 +6,7 @@ desc: |
   with the published source.
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T14:44:09Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # On non-intersecting arithmetic progressions
@@ -57,7 +57,7 @@ copyright or license line; the publisher's article page offers the PDF "Free
 download under CC-BY license", naming no version
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/110/3/82874/on-non-intersecting-arithmetic-progressions,
 read 2026-10-02), and its footer "Copyright © 2026 by IMPAN. All rights
-reserved." speaks for erdosproblems.com, not the paper. For the arXiv v1 PDF,
+reserved." speaks for that site, not the paper. For the arXiv v1 PDF,
 the arXiv record carries no license field, so arXiv's assumed license applies
 (arXiv:math/0208236), every other right reserved. The author manuscript PDF
 prints no copyright or license line, and the author's home page that linked it

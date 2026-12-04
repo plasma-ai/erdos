@@ -5,7 +5,7 @@ desc: |
   Non-blind source reading and independent reconstruction review, grade and
   source provenance, with no accepted whole-proof credit.
 created: 2026-09-10T06:14:59Z
-updated: 2026-09-17T02:39:36Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Conditional-argument reading and reconstruction reviews
@@ -55,3 +55,6 @@ The [[research/leads/polynomial_product_prime_value_condition/_index|lead]] rema
 A fresh-context whole-argument review is required before independently
 accepted proof coverage or stronger standing is asserted. Filing the
 existing record is not a new review cycle.
+
+In the filed mathematical reading and source-reading record, the run's name is
+replaced by a neutral phrase; no statement, scope, date or verdict changes.

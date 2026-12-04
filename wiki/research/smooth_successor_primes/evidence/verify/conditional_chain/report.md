@@ -3,7 +3,7 @@ name: research/smooth_successor_primes/evidence/verify/conditional_chain/report
 title: "Conditional squarefree-pair implication: independent examination"
 desc: Whole-statement adversarial examination of the conditional smooth-successor implication, with a counterexample to its unrestricted auxiliary dyadic formulation.
 created: 2026-10-16T04:10:53Z
-updated: 2026-10-16T04:16:14Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Conditional squarefree-pair implication: independent examination
@@ -65,19 +65,19 @@ charter and steps, configuration and accepted settings, command help and the
 four named local operating skills. Actual operating content reads were:
 
 - The supplied root AGENTS instructions, README, both complete verification
-  contracts in docs/verification.md and campaign/guides/verification.md,
-  campaign/AGENTS.md, docs/evidence.md, docs/approach_vetting.md,
+  contracts in docs/verification.md and the run's verification guidance,
+  the run's operating instructions, docs/evidence.md, docs/approach_vetting.md,
   docs/math_authoring.md and docs/weaving.md, all in full.
 - docs/anatomy.md, lines 1–177, 253–397 and 1061–1165, covering Claims,
-  Evidence, Tiers and Project claims; campaign/guides/research.md, lines
+  Evidence, Tiers and Project claims; the run's research guidance, lines
   1–115, including its full Reading section.
 - The supplied manifest, accepted settings, review configuration, command help,
-  three step texts, four station script texts, and radio and memory skill
-  texts in full. Scripts were inspected, not executed. The rendered charter
-  was read in full; its on-disk context and pin, selected template keys, and
-  the relevant resource and lifecycle portions of the recursive-operation
-  skill were inspected. Partial displays of those optional operating texts
-  are not represented as complete readings.
+  three step texts, four operating script texts, and the messaging and memory
+  operating instructions in full. Scripts were inspected, not executed. The
+  rendered charter was read in full; its on-disk context and pin, selected
+  template keys, and the relevant resource and lifecycle portions of the
+  recursive-operation skill were inspected. Partial displays of those optional
+  operating texts are not represented as complete readings.
 - The reviewer's own continuation and retained reasoning. The remaining
   enumerated operating pages and the wiki skill were byte-checked only,
   without content reading. Links in all these texts were not followed.

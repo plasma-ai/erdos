@@ -5,9 +5,9 @@ desc: |
   Links the independent review of the Lemme and Théorème reconstructions,
   verdict refutation-failed relative to the two identified external
   premises, the distinct grade that passed it, and the earlier focused
-  statement-fidelity record of the campaign's extraction pages.
+  statement-fidelity record of the note's extraction pages of 2026-09-17.
 created: 2026-09-17T08:37:16Z
-updated: 2026-10-18T10:19:51Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 # Verification of the Duverney (1995) reconstructions
@@ -49,10 +49,9 @@ reconstruction is independently accepted compilation proof coverage in the
 review's scope.
 
 The [focused statement-fidelity record](statement_fidelity/_index.md) is an
-earlier, separate review: a fresh-context comparison of the campaign's
-extraction pages of this note (at a revision of the campaign's working
-repository that is not an ancestor of this history) and of their exact
-Problem 250 specialization with the three page images. Its verdict is
+earlier, separate review: a fresh-context comparison of the extraction pages of
+this note at a working revision of 2026-09-17, which is not held, and of their
+exact Problem 250 specialization with the three page images. Its verdict is
 refutation-failed for that frozen extraction, disclosed proof outline and exact
 specialization; it awards no tier and does not extend the reconstruction review
 above.

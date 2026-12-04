@@ -7,7 +7,7 @@ desc: |
   with the inequality pi(x+y) <= pi(x) + pi(y).
 license: LicenseRef-CC-BY
 created: 2026-09-18T11:10:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # primes/hensley_1974_primes_intervals
@@ -50,7 +50,7 @@ first or last page; the publisher's volume listing labels the article's download
 no version or URL named
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/25,
 read 2026-10-02; the article's own page was not opened); the site footer
-"Copyright © 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com,
+"Copyright © 2026 by IMPAN. All rights reserved." speaks for that site,
 not the article.
 
 Read status: claims checked for the definitions of $\varrho$, $\varrho_1$,

@@ -8,7 +8,7 @@ desc: |
   of solutions for r at least 6 with positive summands.
 license: reserved
 created: 2026-09-28T03:04:00Z
-updated: 2026-11-26T21:13:16Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # Conjectures.io: the Erdős 939 Lean submission and its formalization-defect review
@@ -147,8 +147,8 @@ list includes "Do not mark Erdős 939 as settled by this submission" and a
 quarantine of both task modes until formal-conjectures requires positive
 summands. It records that the $r\ge6$ construction "has not been independently
 checked line by line" by Conjectures.io's reviewers, and that no search for prior
-publication or misattribution was conducted under policy v1. The erdosproblems.com problem
-page shows the task withdrawn on 6 August 2026 with the reason
+publication or misattribution was conducted under policy v1. Conjectures.io's
+problem page shows the task withdrawn on 6 August 2026 with the reason
 `SOURCE_MISMATCH + EXPLOITABLE + SOLVED`. The formal-conjectures catalog added
 the positivity clause on 2026-09-09 (commit `23e03512`) and keeps `erdos_939`
 open.

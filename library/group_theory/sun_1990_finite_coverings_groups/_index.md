@@ -6,7 +6,7 @@ desc: |
   into cosets of finite-index subnormal subgroups.
 license: LicenseRef-CC-BY
 created: 2026-09-05T23:37:39Z
-updated: 2026-10-07T20:33:23Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # Finite Coverings of Groups
@@ -38,7 +38,7 @@ the publisher's volume listing offers the article "Free download under CC-BY
 license", a Creative Commons Attribution license with no version or URL named
 (https://www.impan.pl/en/publishing-house/journals-and-series/fundamenta-mathematicae/all/134,
 read 2026-10-02), the article's own page not opened; the site footer "Copyright
-© 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com, not the
+© 2026 by IMPAN. All rights reserved." speaks for that site, not the
 article.
 
 For

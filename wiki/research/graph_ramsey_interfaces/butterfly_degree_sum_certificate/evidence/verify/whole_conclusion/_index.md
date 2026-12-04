@@ -3,7 +3,7 @@ name: research/graph_ramsey_interfaces/butterfly_degree_sum_certificate/evidence
 title: Whole-conclusion verification of the butterfly certificate
 desc: A passing independent grade covers the all-order graph construction and refutation of the proposed constant, preserving checker and isolation limitations.
 created: 2026-10-15T04:32:53Z
-updated: 2026-10-15T04:32:53Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Whole-conclusion verification of the butterfly certificate
@@ -63,7 +63,9 @@ exposure or unsupported premise was identified.
 ## Retained material and editorial treatment
 
 The report and grade retain their mathematical bodies, findings, dates and
-verdicts without edits. Wiki metadata and navigation are added. The five
+verdicts without edits. Wiki metadata and navigation are added. In the filed
+report and grade, the names of the run's operating files are replaced by
+neutral phrases; no statement, scope, date or verdict changes. The five
 reviewed extracts, their manifest, the two independent programs and both
 control-input files are retained unchanged. The native claim and proof state
 the same reviewed assertion; the research and evidence summaries explain the

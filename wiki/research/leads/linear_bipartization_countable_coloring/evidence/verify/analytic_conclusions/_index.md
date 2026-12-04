@@ -3,7 +3,7 @@ name: research/leads/linear_bipartization_countable_coloring/evidence/verify/ana
 title: Independent review and grade of the auxiliary conclusions
 desc: Accepted scoped examination of Proposition B and its consequences, retaining the signed-budget disproof and the unreviewed nonnegative repair.
 created: 2026-10-16T23:00:00Z
-updated: 2026-10-16T23:00:00Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent review and grade of the auxiliary conclusions
@@ -58,5 +58,8 @@ cached computation supports the verdict. The public report and grade add wiki fr
 generated heading. The public grade also joins the line-wrapped words
 "limiting-statement" and "greater-than-or-equal"; no wording, mathematical
 content, scope, date or verdict changes. These are the only publication edits.
-All four submitted snapshots are byte-exact. No operational communication or private configuration is a
+All four submitted snapshots are byte-exact. The one exception is that in the
+public and submitted grade, the names of the run's operating files are
+replaced by neutral phrases; no statement, scope, date or verdict changes.
+No operational communication or private configuration is a
 public attachment.

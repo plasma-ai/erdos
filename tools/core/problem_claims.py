@@ -75,6 +75,8 @@ LINK_KINDS = ('paper', 'preprint', 'formalization', 'code', 'record', 'discussio
 
 _CLAIMS_DIR = 'claims'
 _INDEX = '_index.md'
+#: a claims index that says how many claim pages it lists opens its ``desc`` with the count
+_INDEX_COUNT = re.compile(r'The (\d+) claim pages?\b')
 #: a claim page is named by its date, underscored as every page name is, and its claimant
 _CLAIM_NAME = re.compile(r'(\d{4})_(\d{2})_(\d{2})_([a-z0-9][a-z0-9_]*)\.md')
 #: the lowercase roman suffixes of one claimant's same-day pages, i to x; xi and beyond
@@ -117,9 +119,11 @@ def lint_problem_claims(
     check for a batch; a name matching no folder is a finding, and a selected
     page's ``claim_id`` is still compared with every other claim page's. A
     dependence on a library result page is a note naming the page's read
-    status; it never enters the derivation. The notes list those dependences,
-    then the counts, then a disclaimer. Nothing here assesses the mathematics
-    or awards standing: the derivation reads the claim pages' own words.
+    status; it never enters the derivation. A claims index whose ``desc`` opens
+    by stating its number of claim pages must state the folder's. The notes list
+    those dependences, then the counts, then a disclaimer. Nothing here assesses
+    the mathematics or awards standing: the derivation reads the claim pages' own
+    words.
     """
     root = root.expanduser().resolve()
     problems = everywhere = _problems(root)
@@ -150,7 +154,8 @@ def lint_problem_claims(
         # read the claims beside the problem page
         claims = []
         named_pages = []
-        for page in _claim_pages(problem.parent):
+        pages = _claim_pages(problem.parent)
+        for page in pages:
             page_relative = page.relative_to(root).as_posix()
             name = _CLAIM_NAME.fullmatch(page.name)
             named = None
@@ -205,6 +210,20 @@ def lint_problem_claims(
             claims.append(claim)
         claim_count += len(claims)
         findings.extend(_same_day_issues(named_pages))
+
+        # a claims index that states its number of claim pages states the folder's
+        index = problem.parent / _CLAIMS_DIR / _INDEX
+        index_relative = index.relative_to(root).as_posix()
+        try:
+            stated = _stated_count(index)
+        except ValueError as error:
+            findings.append(f'{index_relative}: {error}')
+        else:
+            if stated is not None and stated != len(pages):
+                findings.append(
+                    f'{index_relative}: desc says {stated} claim page(s) but the'
+                    f' folder has {len(pages)}'
+                )
 
         # compare the recorded standing with the one the claims derive
         if claims:
@@ -514,6 +533,15 @@ def _claim_pages(folder: pathlib.Path) -> list[pathlib.Path]:
     if not claims.is_dir():
         return []
     return sorted(page for page in claims.glob('*.md') if page.name != _INDEX)
+
+
+def _stated_count(index: pathlib.Path) -> Optional[int]:
+    """Return the number of claim pages a claims index's ``desc`` states, if it states one."""
+    if not index.is_file():
+        return None
+    desc = _metadata(index).get('desc')
+    match = _INDEX_COUNT.match(desc) if isinstance(desc, str) else None
+    return int(match.group(1)) if match else None
 
 
 def _metadata(path: pathlib.Path) -> dict[str, Any]:

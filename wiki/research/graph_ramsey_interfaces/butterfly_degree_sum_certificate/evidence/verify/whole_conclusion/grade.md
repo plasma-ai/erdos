@@ -6,7 +6,7 @@ desc: |
   accepting its mathematical verdict and stated execution scope while
   withholding independent weight from the disclosed checker limitations.
 created: 2026-10-15T04:32:53Z
-updated: 2026-10-15T04:32:53Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent grade of the E1033 whole-conclusion examination
@@ -79,12 +79,12 @@ not mathematical reliance. The private coverage inventory distinguishes these
 depths rather than describing every file as a newly read mathematical source.
 
 Both full verification contracts, `docs/verification.md` and
-`campaign/guides/verification.md`, were applied. Their admitted original
+the run's verification guidance, were applied. Their admitted original
 instruction versions agree with the current versions. The relevant original
 and current corpus-law provisions also agree. Required portions of
-`README.md`, `docs/anatomy.md`, `campaign/AGENTS.md`, the research reading
-rules, `docs/evidence.md`, `docs/math_authoring.md`, `docs/weaving.md` and
-`docs/approach_vetting.md` supplied operating rules only. The enumerated
+`README.md`, `docs/anatomy.md`, the run's operating instructions, the research
+reading rules, `docs/evidence.md`, `docs/math_authoring.md`, `docs/weaving.md`
+and `docs/approach_vetting.md` supplied operating rules only. The enumerated
 runtime imports supplied execution infrastructure; source inspection stayed
 within `tools/__init__.py` and `tools/core/harness.py`.
 

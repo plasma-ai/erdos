@@ -3,7 +3,7 @@ name: research/erdos_824_uniformity/evidence/verify/endpoint_cancellation/report
 title: "Endpoint cancellation: whole-statement examination"
 desc: Independent adversarial examination of the full endpoint cancellation theorem, its source-proof reconstruction, and its signed application interface.
 created: 2026-10-16T04:10:53Z
-updated: 2026-10-16T04:16:14Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Endpoint cancellation: whole-statement examination
@@ -46,7 +46,7 @@ communication exposure. Private identity and isolation receipts are separate
 from this mathematical record.
 
 Operating reading included the complete `docs/verification.md` and
-`campaign/guides/verification.md`, `README.md`, `campaign/AGENTS.md`,
+the run's verification guidance, `README.md`, the run's operating instructions,
 `docs/evidence.md`, `docs/approach_vetting.md`, `docs/math_authoring.md`, and
 `docs/weaving.md`; the required claims, evidence, tiers and project-claim
 passages of `docs/anatomy.md`; and the permitted reading, lifecycle and

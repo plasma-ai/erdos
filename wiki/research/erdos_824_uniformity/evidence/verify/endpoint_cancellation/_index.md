@@ -4,7 +4,7 @@ title: Examination and unaccepted grade of endpoint cancellation
 desc: |
   Full P examination and its VOID grade with zero accepted independent weight; the separate exposure ruling resolves eligibility only, without supplying a whole-contract PASS.
 created: 2026-10-16T04:10:53Z
-updated: 2026-10-16T04:10:53Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Examination and unaccepted grade of endpoint cancellation
@@ -71,3 +71,6 @@ deduction, scope or verdict is changed. The historical grade's unresolved
 eligibility wording is retained and read with the separate ruling above.
 
 Display titles, page separators and wiki metadata are formatting maintenance.
+
+In the filed grade and report, the names of the run's operating files are
+replaced by neutral phrases; no statement, scope, date or verdict changes.

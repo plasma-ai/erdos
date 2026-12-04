@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-11-29T22:53:01Z
+updated: 2026-12-04T00:46:17Z
 ---
 
 # verification
@@ -194,7 +194,10 @@ named by path. Filed records, preserved snapshots included, may be edited in
 place to remove the names of people, agents, sessions and tool harnesses, and
 any commit id or hash this page does not allow. A removed commit is replaced by
 its UTC date where a sentence needs one, and the paths, scope, dates and verdict
-are kept. The record's index page lists each such edit.
+are kept. A filed record may also be edited in place where a sentence says where
+a file is kept and the repository does not hold that file: the sentence then
+says that the file is not held, and no check, scope, date or verdict changes.
+The record's index page lists each such edit.
 
 On 2026-10-05 the library moved from `erdos/library/` to `library/` at the
 repository root, and the mathematics wiki root `erdos/` was renamed `math/`. On

@@ -6,7 +6,7 @@ desc: >-
   three-colorable counterexample, with the reconstruction ruling,
   independence evidence, exact coverage, and acceptance limits.
 created: 2026-10-14T15:03:48Z
-updated: 2026-10-14T15:03:48Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent grade of the E0836 linear-intersection examination
@@ -81,7 +81,7 @@ page, or external formal artifact was supplied or read.
 The governing standard is `docs/verification.md` in full, including
 "Premises and source boundaries", "Whole-claim report", and the
 Erdos-specific "Audit checklist", together with
-`campaign/guides/verification.md` in full. Required corpus guidance and
+the run's verification guidance in full. Required corpus guidance and
 the permitted evidence, authoring, and weaving guidance were also read.
 Their examples and links were not followed to mathematical subjects.
 

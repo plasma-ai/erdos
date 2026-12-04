@@ -3,7 +3,7 @@ name: theory/analysis/L163_all_sequence_span_ratio/evidence/verify/whole_stateme
 title: Whole-statement examination and grade
 desc: A passing independent grade warrants the coefficient-$1/200$ ratio theorem, its exact infimum inequality and integer-$r$ divergence; exact subjects, complete derivations and independence qualifications are retained.
 created: 2026-10-15T20:39:29Z
-updated: 2026-10-15T20:39:29Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Whole-statement examination and grade
@@ -81,6 +81,9 @@ The readable report, grade and derivations retain their mathematical text,
 verdicts, dates and qualifications. Wiki metadata, separators and maintained
 relative links are added. The original submitted report, grade and derivations
 are retained unchanged under assets, including their original relative layout.
+The one exception is that in the readable and submitted report and grade, the
+names of the run's operating files are replaced by neutral phrases; no
+statement, scope, date or verdict changes.
 In the subject manifest only the private mathematical-source revision and
 per-file hashes are removed under convention 9; source paths, selection ranges,
 freeze time and scope remain. The ratio record additionally lists its single

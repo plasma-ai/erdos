@@ -3,7 +3,7 @@ name: problems/discrepancy/E0176/evidence/verify/kitamura/grade
 title: "E176 whole-proof examination: independent grade"
 desc: Independent grading of the unchanged whole-proof examination of E176 discrepancy bounds, finite minima, one-term cases, and exponential consequences.
 created: 2026-10-15T23:59:17Z
-updated: 2026-10-16T00:10:49Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # E176 whole-proof examination: independent grade
@@ -53,7 +53,7 @@ The grading standard is the unabridged `docs/verification.md`, including
 “Report contract,” “Independent routes and repeated review,” the canonical
 failure modes and named patterns, and the Erdős-specific whole-claim
 contract and checklist; together with the complete
-`campaign/guides/verification.md` adapter. `docs/evidence.md` was read before
+adapter in the run's verification guidance. `docs/evidence.md` was read before
 the fresh mathematical runs. No repository battery or formal execution was
 used as evidence.
 

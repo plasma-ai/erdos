@@ -5,7 +5,7 @@ desc: Whole-statement adversarial examination of L165 and its implication for th
 tags: []
 sources: []
 created: 2026-10-15T23:40:25Z
-updated: 2026-10-15T23:40:25Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Whole-statement examination of the consecutive-gap conjunction
@@ -53,9 +53,9 @@ material was displayed. The dependency reading is detailed under Premises.
 Operating reading comprised `README.md`; the introduction, Claims, Evidence,
 Tiers and Erdos-specific Project claims of `docs/anatomy.md`;
 `docs/verification.md`, `docs/approach_vetting.md`, `docs/evidence.md`,
-`docs/math_authoring.md` and `docs/weaving.md` in full; `campaign/AGENTS.md`
-and `campaign/guides/verification.md` in full; the Reading section of
-`campaign/guides/research.md`; and `campaign/stations/surveyor/README.md`.
+`docs/math_authoring.md` and `docs/weaving.md` in full; the run's operating
+instructions and the run's verification guidance in full; the Reading section of
+the run's research guidance; and the run's operating instructions for reviewers.
 Root `AGENTS.md` was supplied as instructions. The exact operating charter,
 steps, declared settings, installed operating guidance, selected-reading helper
 and check scripts were inspected only as operating law. Their examples and

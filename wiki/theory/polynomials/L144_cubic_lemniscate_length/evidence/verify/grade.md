@@ -2,7 +2,7 @@
 name: theory/polynomials/L144_cubic_lemniscate_length/evidence/verify/grade
 desc: Independent whole-contract pass grade of the frozen cubic lemniscate examination, with exposure, source, coverage, and failed-diagnostic rulings.
 created: 2026-10-15T23:40:25Z
-updated: 2026-10-15T23:40:25Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # theory/polynomials/L144_cubic_lemniscate_length/evidence/verify/grade
@@ -14,7 +14,7 @@ updated: 2026-10-15T23:40:25Z
 **Grade: pass**, for the complete frozen cubic assertion examined in
 [the settled report](review/report.md). The accepted mathematical verdict is
 **refutation-failed**. The report satisfies the whole-claim contract in
-`docs/verification.md` and its campaign adapter, including the mathematical
+`docs/verification.md` and its operating adapter, including the mathematical
 work beyond the numerical checker.
 
 The accepted weight is **one complete independent whole-claim examination**:
@@ -63,13 +63,13 @@ The preserved mathematical subject is:
 | [review/assets/subject/evidence_description.md](review/assets/subject/evidence_description.md) | Entire execution and coverage description. |
 | [review/assets/subject/evidence/main.py](review/assets/subject/evidence/main.py) | All 342 lines; bounds, branches, ranges, termination, failure propagation, and final obligations. |
 | [review/assets/subject/source_eremenko_hayman_lemmas_1_to_6.md](review/assets/subject/source_eremenko_hayman_lemmas_1_to_6.md) | The entire supplied excerpt and bibliography were read; the public file is its source locator, and source-proof depth is qualified below. |
-| [review/assets/subject/runtime/tools/core/harness.py](review/assets/subject/runtime/tools/core/harness.py) | Complete checker and argument-parser interface. |
+| `review/assets/subject/runtime/tools/core/harness.py`, in the copy of the tools, which is not held | Complete checker and argument-parser interface. |
 | [review/assets/operating/flint_api_reference.txt](review/assets/operating/flint_api_reference.txt) | Complete supplied installed API capture. |
 | [review/assets/operating/run_frozen_evidence.py](review/assets/operating/run_frozen_evidence.py) | Complete executed identity wrapper. |
 
 The reviewer report, all three independent derivations, reproduction account,
 complete diagnostic code, and exact inputs were read and assessed in full.
-The mandatory verification standard and campaign adapter were read in full,
+The mandatory verification standard and operating adapter were read in full,
 along with the required corpus, evidence, authoring, and weaving instructions.
 The frozen operating snapshots matched the permitted checkout pages before
 reading. The original reviewer manifest and delivered copies agree, including
@@ -469,5 +469,5 @@ not a condition of this pass. Changes to the frozen statement or substantive
 proof/code require the standing treatment prescribed by the verification
 standard; this grade covers no later repair. The coordinator owns intake and
 filing, including disposition of the disclosed resumed operating change. The
-campaign owner inherits any unfinished administrative obligation if that work
+run's owner inherits any unfinished administrative obligation if that work
 expires.

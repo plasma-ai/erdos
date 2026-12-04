@@ -6,7 +6,7 @@ desc: |
   times N with a best-possible error.
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-07T20:53:42Z
+updated: 2026-12-04T00:20:29Z
 ---
 
 # unit_fractions/croot_1999_unit_fractions_denominators_short_intervals
@@ -31,7 +31,7 @@ prints no copyright or license line; the publisher's issue listing
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/99/2,
 read 2026-10-02) labels the article "Free download under CC-BY license", a
 Creative Commons Attribution license with no version named, and its footer
-"Copyright © 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com,
+"Copyright © 2026 by IMPAN. All rights reserved." speaks for that site,
 not the article.
 
 The Main Theorem shows that for any rational r > 0 and all N > 1 there are

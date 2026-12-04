@@ -18,12 +18,11 @@ The separate complete-source-proof obligations remain outstanding.
 
 ## 1. Exact subject and recoverable identity
 
-The frozen mathematical subject is the campaign working repository as it stood
-on 2026-09-17. The examination covers all text,
-including frontmatter summaries, navigation summaries, qualifications and
-consequence sentences, in the four Markdown files below. The entire three-page
-PDF was visually read as the primary comparator. Let `D/` denote the exact
-repository directory
+The frozen mathematical subject is an earlier working revision of 2026-09-17,
+which is not held. The examination covers all text, including frontmatter
+summaries, navigation summaries, qualifications and consequence sentences, in
+the four Markdown files below. The entire three-page PDF was visually read as
+the primary comparator. Let `D/` denote the exact repository directory
 `erdos/library/irrationality/duverney_1995_irrationalite_q_analogue_zeta2/`.
 
 | Frozen repository path | Bytes examined |
@@ -87,10 +86,10 @@ text extraction was unusable. That diagnostic supplied no mathematical reading.
 The guidance read alongside the subject was a notice restricting the review
 from Lean work (the prescribed first read), the repository's root `AGENTS.md`
 and `README.md`, `docs/anatomy.md`, `docs/verification.md`,
-`docs/evidence.md`, and the campaign's operating instructions and
+`docs/evidence.md`, and the run's operating instructions and
 verification guide. The other guidance pages listed for the review
 (`docs/approach_vetting.md`, `docs/math_authoring.md`, `docs/weaving.md` and
-the remaining campaign guides) were not read. Their links did not expand the
+the run's remaining guides) were not read. Their links did not expand the
 mathematical read set.
 
 No other session or history was read, no inbox or feed was read, no excluded

@@ -79,12 +79,12 @@ paths there are locators; no canonical mathematical page was opened. The
 delivered excerpts and original mathematical inputs were compared byte for
 byte. No text written after the report freeze was substituted.
 
-Both `docs/verification.md` and `campaign/guides/verification.md` were read in
-full. Required README, campaign instructions, anatomy sections, and research
-Reading were read. Evidence, math-authoring and weaving guidance were also read
-in full. Operating identities were checked before reliance on their contents.
-Original reviewer operating files were treated as evidence of that review's
-instructions, not as live instructions for the grader.
+Both `docs/verification.md` and the run's verification guidance were read in
+full. Required README, the run's operating instructions, anatomy sections, and
+research Reading were read. Evidence, math-authoring and weaving guidance were
+also read in full. Operating identities were checked before reliance on their
+contents. Original reviewer operating files were treated as evidence of that
+review's instructions, not as live instructions for the grader.
 
 The complete original-record inventory was inspected, including the launch and
 final command results, reviewer continuation, seven restored primary files,

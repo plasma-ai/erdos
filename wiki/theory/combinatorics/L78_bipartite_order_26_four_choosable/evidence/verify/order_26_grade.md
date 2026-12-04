@@ -6,7 +6,7 @@ desc: >-
   independence and replay evidence, with the support and metadata limitations
   preserved and independently checked.
 created: 2026-10-15T00:04:51Z
-updated: 2026-10-15T00:04:51Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Independent grade of the order-26 four-choosability examination
@@ -91,14 +91,14 @@ all matched. Private identities, primary operating records and actual local
 commands are retained privately, rather than used as public mathematical
 citations.
 
-The current `docs/verification.md` and `campaign/guides/verification.md` were
+The current `docs/verification.md` and the run's verification guidance were
 applied in full. The three admitted original versions of those contracts and
 `docs/anatomy.md` were also assessed under their recorded identities, so the
 original examination was judged under its actual instruction context. The
 remaining operating reading was the commissioned root guidance; `README.md`;
 the relevant Claims, Evidence, Tiers, Project claims and authoring conventions
-in `docs/anatomy.md`; `campaign/AGENTS.md`; Reading in
-`campaign/guides/research.md`; all of `docs/evidence.md`; the needed scope,
+in `docs/anatomy.md`; the run's operating instructions; Reading in
+the run's research guidance; all of `docs/evidence.md`; the needed scope,
 formatting and link rules in `docs/approach_vetting.md`,
 `docs/math_authoring.md` and `docs/weaving.md`; the admitted configuration,
 rendered instructions and operating skills; and the two permitted evidence

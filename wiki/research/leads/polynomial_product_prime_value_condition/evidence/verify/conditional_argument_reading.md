@@ -5,7 +5,7 @@ desc: |
   Full conditional checks and checklist from a disclosed non-blind source
   reading, with exact subject provenance and no tier-bearing acceptance.
 created: 2026-09-10T06:14:59Z
-updated: 2026-09-10T06:18:03Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 ***
@@ -60,7 +60,7 @@ Hypothesis 3.1, Theorem 3.2 and Corollary 4.1. That working note is assignment
 context, not a mathematical premise or a required retained artifact.
 The assignment excluded problem-page edits, source fetch or duplication,
 mathematical evidence, Lean, numerical or other searches, Git or native
-writes, and campaign operations. These facts describe the actual
+writes, and the run's operations. These facts describe the actual
 commission, not retroactively imposed isolation.
 
 The reviewer did not author the manuscript, native lead or proof map and

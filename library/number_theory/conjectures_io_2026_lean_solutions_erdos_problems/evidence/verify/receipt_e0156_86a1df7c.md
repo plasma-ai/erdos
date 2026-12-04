@@ -6,7 +6,7 @@ desc: |
   empty environment, on 2026-11-17: passed, with the axioms propext,
   Classical.choice and Quot.sound and the task's statement unchanged.
 created: 2026-11-17T15:19:12Z
-updated: 2026-11-17T15:19:12Z
+updated: 2026-12-04T00:40:19Z
 ---
 
 ***
@@ -45,9 +45,8 @@ diff `solution_86a1df7c/port.diff` under `evidence/assets/` (SHA-256
 steps of one lemma, `simp at h` on v4.34.1 already removes the term that
 vanishes in `ZMod p`, so the following `exact h.trans (sub_zero _)` becomes
 `simpa using h`. The target's statement is unchanged, and no `sorry` was
-introduced. The diff quotes the reserved solution file, so it is held privately
-beside that file; a reader rebuilds the port from the held diff, which the
-driver applies.
+introduced. The diff quotes the reserved solution file, so the library does not
+hold it; the driver stops and names it.
 
 **Command.** [replay.sh](../util/replay.sh)
 `WORKDIR 86a1df7c-3b48-45e9-b28c-1690a27a8570`, which builds `Challenge` and

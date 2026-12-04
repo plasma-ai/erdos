@@ -6,7 +6,7 @@ desc: >-
   Theorem 1.6 and its definite lacunary L2 little-o counterexample,
   with primary-record independence, source-boundary and coverage rulings.
 created: 2026-10-15T11:43:59Z
-updated: 2026-10-15T11:43:59Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Ho's p=2 theorem: independent report grade
@@ -70,7 +70,7 @@ operating records and the retained page images. All 87 supplied input files
 were restored and checked for exact length and identity before payload
 inspection, and remain retained without abridgment. This statement of
 integrity does not imply that every unrelated operating-file paragraph was
-substantively read. The full verification standard and its campaign adapter,
+substantively read. The full verification standard and its operating adapter,
 the required anatomy sections, and the applicable evidence and authoring
 rules were read at their commissioned identities.
 
@@ -294,7 +294,7 @@ arbitrary summable budgets or real digit depths is accepted.
 The standard applied is `docs/verification.md`, “Report contract — void if
 any part is missing,” together with its “Whole-claim report,” canonical
 failure modes, named patterns and Erdős checklist, and
-`campaign/guides/verification.md`. The findings below are substantive
+the run's verification guidance. The findings below are substantive
 coverage findings, not counts of headings.
 
 | Contract part | Theorem report | Consequence report | Basis |

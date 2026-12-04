@@ -6,7 +6,7 @@ desc: |
   with exact palette arithmetic, convention checks, dependency findings, and
   the verdict refutation-failed.
 created: 2026-10-15T02:28:16Z
-updated: 2026-10-15T02:28:16Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # L25 whole-statement examination
@@ -64,12 +64,12 @@ No other mathematical supporting read was authorized. Operating instructions
 were separately permitted. The required operating reading was
 `README.md`; `docs/anatomy.md`, “Claims”, “Evidence”, “Tiers”, and “Project
 claims”, including “Claim scrutiny”; `docs/verification.md` in full;
-`campaign/AGENTS.md`; `campaign/guides/verification.md` in full; and
-`campaign/guides/research.md`, “Reading”. Root `AGENTS.md` was supplied as
+the run's operating instructions; the run's verification guidance in full; and
+the run's research guidance, “Reading”. Root `AGENTS.md` was supplied as
 instructions. Additional operating reading comprised `docs/math_authoring.md`,
 `docs/weaving.md`, and `docs/evidence.md` in full, together with the checked
 commission, its three steps, effective configuration, template values, the
-radio and memory operating instructions, and the applicable leaf, resource,
+messaging and memory operating instructions, and the applicable leaf, resource,
 and isolation portions of the installed execution instructions. Their examples
 and links were not followed. Other permitted guidance was not needed.
 

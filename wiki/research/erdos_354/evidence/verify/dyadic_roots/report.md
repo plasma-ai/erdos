@@ -7,7 +7,7 @@ desc: |
   the accepted indexed dyadic theorem. Records the exact source boundary and
   an exposure requiring a distinct grader's materiality ruling.
 created: 2026-10-15T02:28:16Z
-updated: 2026-10-15T02:28:16Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 ***
@@ -56,9 +56,9 @@ were the commissioned repository guidance: `README.md`; the Claims, Evidence,
 Tiers, Naming and Project claims portions of `docs/anatomy.md` and its
 introductory conventions; `docs/verification.md`; `docs/evidence.md`;
 `docs/approach_vetting.md`; `docs/math_authoring.md`; `docs/weaving.md`;
-`campaign/AGENTS.md`; `campaign/guides/verification.md`; and the Reading
-section of `campaign/guides/research.md`, with the supplied operating context.
-Their examples and links did not enlarge the mathematical read set.
+the run's operating instructions; the run's verification guidance; and the
+Reading section of the run's research guidance, with the supplied operating
+context. Their examples and links did not enlarge the mathematical read set.
 
 An empty subscription table was checked before mathematical reading. No incoming
 inter-node messages, web results, author plans, sibling reports, or earlier

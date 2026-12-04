@@ -4,14 +4,13 @@ title: "Distinct grade of the blind review of the lead totient_binary_series"
 desc: |
   Grades the blind first review of the binary totient lead as it stood on
   2026-10-03: the report passes; every verdict is re-derived and agreed, with
-  the valuation census, the window census, the classification search, the
-  continued-fraction prefix, the retained witnesses and the identities
-  recomputed by the grader's own code; the one required correction is
-  accepted as proposed, three suggested corrections are accepted (one with
-  modified text), one is rejected and one is added; the lead is reviewed
-  once the required text lands, research state ready; no tier is assigned.
+  the censuses, the classification search, the witnesses and the identities
+  recomputed by the grader's own code; the required correction is accepted
+  as proposed, three suggested ones are accepted (one with modified text),
+  one is rejected and one is added; the lead is reviewed once the required
+  text lands, research state ready; no tier is assigned.
 created: 2026-10-03T07:54:57Z
-updated: 2026-10-03T07:54:57Z
+updated: 2026-12-03T23:24:07Z
 ---
 
 ***

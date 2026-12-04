@@ -3,7 +3,7 @@ name: problems/ramsey_theory/E1183/evidence/verify/union_closed
 title: Whole-proof record for the union-closed-family bounds
 desc: A distinct PASS grade covers eight precise F and F_k conclusions; lower bounds have no unread theorem premise, while upper bounds retain Sauer–Shelah as an explicit external premise.
 created: 2026-10-15T23:59:17Z
-updated: 2026-10-15T23:59:17Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Whole-proof record for the union-closed-family bounds
@@ -85,6 +85,9 @@ The [submitted assessment](../../assets/union_closed/report.md) and
 findings. Filing maintains their relative paths, replaces private locations by
 public subject locators, omits private custody identities and operating
 directives from metadata, and clarifies that raw primary records stay private.
+In the filed and submitted grade and report, the names of the run's operating
+files are replaced by neutral phrases; no statement, scope, date or verdict
+changes.
 The source mathematical payloads, deductions, verdicts, dates, premise limits
 and examined scope are unchanged. Report line locators refer to the retained
 assessment, whose line positions are preserved. No later repair inherits this

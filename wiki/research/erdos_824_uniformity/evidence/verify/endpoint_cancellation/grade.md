@@ -3,7 +3,7 @@ name: research/erdos_824_uniformity/evidence/verify/endpoint_cancellation/grade
 title: "Cancellation examination: whole-contract grade"
 desc: Whole-contract grading of the frozen cancellation examination, retaining full mathematical findings while withholding acceptance pending a distinct ruling on the grader's disclosed exposure.
 created: 2026-10-16T04:10:53Z
-updated: 2026-10-16T04:16:14Z
+updated: 2026-12-04T00:41:26Z
 ---
 
 # Cancellation examination: whole-contract grade
@@ -57,12 +57,13 @@ The complete retained mathematical package is:
 | [mellin_cancellation.md](mellin_cancellation.md) | Entire keeper, (F1)–(F18), including unrestricted residual coefficients, all long-factor subintervals, and both time signs. |
 | [reconstruction.md](reconstruction.md) | Entire noncomputational reconstruction route; its referenced inputs and mathematical legs are present. |
 
-Both `docs/verification.md` and `campaign/guides/verification.md` were read
+Both `docs/verification.md` and the run's verification guidance were read
 in full. The required Claims, Evidence, Tiers, and Project claims passages of
-`docs/anatomy.md` were read, together with the full README, campaign rules,
-evidence, approach-vetting, mathematical-authoring, and weaving guides.
-Operating pages were compared with their supplied frozen counterparts before
-semantic use. Generic links were not followed beyond the commissioned set.
+`docs/anatomy.md` were read, together with the full README, the run's operating
+instructions, evidence, approach-vetting, mathematical-authoring, and weaving
+guides. Operating pages were compared with their supplied frozen counterparts
+before semantic use. Generic links were not followed beyond the commissioned
+set.
 
 The historical evidence was treated as inert data. The original commission,
 effective-settings record, configuration, mathematical inputs, relevant seed

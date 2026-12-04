@@ -5,7 +5,7 @@ desc: |
   Preserves the thirty findings, two PASS judgments and documentary
   corrections from the distinct grader of the conditional amplifier review.
 created: 2026-09-10T10:45:33Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -23,7 +23,7 @@ subjects, original record identities and attributed documentary changes.
 This is the historical grader's assessment of the fresh review of the E0625
 seed-amplification unit. The grader acted in a fresh isolated review context
 under `docs/verification.md`, separate from the reviewer role. The baseline was
-the repository as it stood on 2026-09-10T09:12:21Z. Private operational
+the repository as it stood on 2026-09-10T09:12:21Z. Working operational
 identities and locators are not reproduced.
 
 All readings, checks, rederivations, findings and grades below belong to that
@@ -36,7 +36,7 @@ baseline-to-candidate difference, and the pinned Petkov PDF. The grader read
 their own full-page images of PDF pages 1, 2, 5 and 46–51.
 
 Documentary note attributed to the grade record's header, not the grader's body:
-the raw review appears verbatim inside a longer private wrapper identified there
+the raw review appears verbatim inside a longer working wrapper identified there
 by an abbreviated hash, not restated here. The wrapper is not a distinct review
 and has its own byte count and identity, separate from the raw text.
 
@@ -176,12 +176,12 @@ review report unless expressly identified as findings of this grade.
 14. No exposure indicator — ok. The grader scanned the whole report for
     author material, routing material, other assessments, other repositories
     or private material, plans,
-    routing assessments, coordination vocabulary and private operational
+    routing assessments, coordination vocabulary and working operational
     identities, and found no exposure indicator. The only corresponding
     vocabulary matches were ordinary English or the report's own list of
     material it declined to read. It knew excluded files' names from a
     disclosed directory listing but reproduced none of their contents. It
-    also did not reproduce the identity manifest's private review-location
+    also did not reproduce the identity manifest's working review-location
     and development-context fields, although it was entitled to read them.
 
 15. Temporary arithmetic stays out of the evidence chain — ok. Sections 6.3,
@@ -441,7 +441,7 @@ These are the historical grader's twelve required corrections.
 
 7. Remove all 50 checkmark characters.
 
-8. Remove the private subject locator at review line 13 and the two private
+8. Remove the working subject locator at review line 13 and the two working
    absolute paths at line 306. Identify the exact reviewed subject by
    repository-relative path and SHA-256 only.
 
@@ -532,7 +532,7 @@ Not read were the author receipt, source-reading receipt, check summary,
 input-hash inventory, consumer-only difference, generated-navigation-only
 difference and proof-pages-only difference. The grader also did not read
 material outside the exact reviewed-subject collection in its enclosing
-private storage; other repositories; plans or routing assessments; conversation
+working storage; other repositories; plans or routing assessments; conversation
 history; or another reviewer's or grader's verdict. No corpus page was read
 beyond the three rules pages, the six reviewed files and the three preimages.
 

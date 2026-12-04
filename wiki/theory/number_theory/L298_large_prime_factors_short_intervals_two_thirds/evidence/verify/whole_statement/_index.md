@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T14:24:59Z
-updated: 2026-12-04T01:57:07Z
+updated: 2026-12-04T04:48:48Z
 ---
 
 # Whole-claim review and grade of L298
@@ -131,7 +131,8 @@ Exposures. The review reports that no excluded material reached it and
 discloses the allowed sentence of `docs/anatomy.md` "Tiers" on the Lean proof
 of the Riemann hypothesis, the heading list and an automatic preview of the
 first 2 KB of that page, the saving of the two whole transcriptions to its
-scratch storage while opening only the listed ranges, and background knowledge
+scratch storage while opening only the listed ranges (the library does not hold
+the transcription of Chahal et al.'s preprint), and background knowledge
 of Schoenfeld's Corollary 1 and of Mathlib's definitions. The grade rules each
 immaterial by the content test and upholds the reviewer's independence. It
 records that the Lean source card's cut Authorship paragraph quotes the
@@ -326,6 +327,13 @@ sentence on the preprint under "Read set" and check 6 under "Checks run" say
 that the library does not hold the transcription of Chahal et al.'s preprint;
 item 2 and check 6 name the passages read in it by section, display and
 reference. Each is rewrapped.
+
+In `review.md`, the paragraph "Allowed material" and the item on the two
+transcriptions under "Material actually read", and in `grade.md`, the item on
+saving the transcriptions under "Exposures, ruled immaterial by the content
+test", also say that the library does not hold the transcription of Chahal et
+al.'s preprint; the grade's item names the passages read in it by section and
+display.
 
 No statement, check, scope, date or verdict changed.
 

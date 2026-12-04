@@ -6,7 +6,7 @@ desc: |
   bound, Theorem 1 and the tree Ramsey corollary, with the E0548, E0547 and
   E0557 verdicts.
 created: 2026-09-16T20:10:00Z
-updated: 2026-10-07T21:11:03Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 ***
@@ -143,7 +143,7 @@ tactic.
 ## Source comparison
 
 The canonical source is the five-page preliminary, unrefereed PDF
-`adamczewski_2026_erdos548.pdf`, held in Git LFS.
+`adamczewski_2026_erdos548.pdf`, which the library does not hold.
 All five pages were visually inspected. The corpus accurately records three
 slips in the site's informal sketch:
 

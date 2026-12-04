@@ -7,7 +7,7 @@ desc: |
   refutation-failed, with zero required corrections, four suggested
   clarifications and three notes.
 created: 2026-09-28T18:54:54Z
-updated: 2026-09-28T18:54:54Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -45,8 +45,9 @@ page's $r=5$ section names a lead folder; it was not read.
   `corvaja_zannier_2011_abcd_function_fields` under
   `library/diophantine_problems/`, whole; the card `_index.md` of that
   source (provenance and reading coverage); and printed p. 438 (PDF p. 3) of
-  the held journal PDF by text extraction, to confirm the two recalled
+  the journal PDF by text extraction, to confirm the two recalled
   bounds at claims level.
+
 - `wiki/research/erdos_940/finite_core_reduction.md`, the section
   "Independent polynomial summands still reduce to fixed forms" only
   (statement and proof of the polynomial-factor proposition), read as the
@@ -205,7 +206,7 @@ assessment or Known results text was opened, and no web search was made.
   and makes no rerun claim; the search scripts it mentions are filed under
   a lead outside this review.
 - **Source and verdict fidelity.** Pass with finding F4. The recalled
-  Mason–Stothers and Brownawell–Masser bounds were read on the held PDF
+  Mason–Stothers and Brownawell–Masser bounds were read on the PDF
   (printed p. 438) and match the library page and the section's use; the
   reconstruction page's identity, data and distinctness argument are cited
   exactly; the Problem 940 proposition is quoted with its hypotheses and
@@ -359,13 +360,14 @@ Theorem 3) was re-derived without difficulty.
   hypotheses.
 - **Recalled abc and abcd bounds**
   ([[../library/diophantine_problems/corvaja_zannier_2011_abcd_function_fields/recalled_abc_abcd_bounds|library result page]]),
-  read whole, with the card's provenance paragraph and the held PDF at
+  read whole, with the card's provenance paragraph and the PDF at
   printed p. 438 by text extraction. Interface: for $S$-units $u,v$ on a
   curve of genus $g$ with support $S$, not both constant, $1+u+v=0$ gives
   $H(1:u:v)\le2g-2+|S|$; for $S$-units with $z=1+u+v$ and no vanishing
   subsum, $H(1:u:v:z)\le3(2g-2+|S|)$. Claims-checked on the page and
   confirmed on the PDF; used by the section only for the normalization
   remark of Lemma 2, which the section proves itself.
+
 - **Polynomial-factor proposition**
   ([[research/erdos_940/finite_core_reduction|the Problem 940 finite-core page]],
   section "Independent polynomial summands still reduce to fixed forms"),
@@ -469,7 +471,7 @@ Limitations: the reviewer checked the imported proposition's proof only as
 far as needed to validate the progression bridge (W3) and did not review
 that proposition itself; the standing of Corollary 3.1 is therefore bounded
 by that page's author-recorded standing. The library bounds were confirmed
-at claims level on the held PDF and not proved. The computational checks
+at claims level on the PDF and not proved. The computational checks
 are the reviewer's scratch arithmetic, retained here only as described, not
 as evidence. The other sections of the connections page, the lead folder
 and every review or grade in the folder were outside this review.

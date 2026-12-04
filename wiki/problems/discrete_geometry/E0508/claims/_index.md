@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 508, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-04T05:55:22Z
 ---
 
 # problems/discrete_geometry/E0508/claims
@@ -23,7 +23,8 @@ formal theorem assumes it.
 
 [[problems/discrete_geometry/E0508/claims/2026_09_23_openai|2026_09_23_openai]]: OpenAI proves that every coloring of the plane with five colors, with no
 regularity assumed, has two points at distance one of the same color, and
-seven colors suffice. This partial claim's kernel-checked Lean proofs were
-built and axiom-audited here.
+seven colors suffice. This partial claim is accepted because this corpus
+rebuilt the Lean proofs, replayed them in the kernel and had their
+statements reviewed.
 
 ***

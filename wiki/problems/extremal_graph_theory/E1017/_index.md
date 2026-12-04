@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-16T22:41:57Z
+updated: 2026-12-04T06:35:53Z
 ---
 
 # Problem 1017
@@ -46,7 +46,7 @@ minimum as a function of $k$?" ([EGP66], p. 109); erdosproblems.com calls the
 1971 question vague.
 
 **Status.** Solved, as an asymptotic estimate: an accepted full claim, on
-[[problems/extremal_graph_theory/E1017/claims/2026_11_16_plasma_ai|Plasma AI's page]],
+[[problems/extremal_graph_theory/E1017/claims/2026_11_11_plasma_ai|Plasma AI's page]],
 proves in Lean that $f(n,k)=n^2B(k/n^2)+o(n^2)$ uniformly in
 $0\le k\le\binom n2$, for an explicit piecewise-algebraic function $B$ on
 $[0,1/2]$ with $B(d)=d$ for $d\le1/4$. For $k>n^2/4$ this replaces $[n^2/4]$ by
@@ -159,7 +159,7 @@ checked it with Comparator and replayed its theorem in the kernel, as
 records. The Palomar registry's verification run of the same commit (entry
 PALOMAR-2026-11-11-000003, version 1, registered 2026-11-11) is reported, not
 counted.
-[[problems/extremal_graph_theory/E1017/claims/2026_11_16_plasma_ai|Its claim page]]
+[[problems/extremal_graph_theory/E1017/claims/2026_11_11_plasma_ai|Its claim page]]
 records the acceptance, and
 [[../library/extremal_graph_theory/plasma_ai_2026_clique_partitions_graphs_given_size/_index|its source card]]
 the pinned version and checks. On 2026-09-18 and on 2026-10-07 the
@@ -317,7 +317,7 @@ exactly for small $m$ and asymptotically for $m=o(n^2)$, but not for $m$ of
 order $n^2$.
 
 **The asymptotic formula (accepted).**
-[[problems/extremal_graph_theory/E1017/claims/2026_11_16_plasma_ai|Plasma AI's claim]]
+[[problems/extremal_graph_theory/E1017/claims/2026_11_11_plasma_ai|Plasma AI's claim]]
 proves $|f(n,k)/n^2-B(k/n^2)|\to0$ uniformly in $0\le k\le\binom n2$, for an
 explicit function $B$ on $[0,1/2]$ that the claim page defines in full: $B(d)=d$
 for $d\le1/4$; for $1/4<d<1/2$, $B(d)$ is the larger of two curves at the
@@ -415,7 +415,7 @@ remain without answers.
 - [[../library/extremal_graph_theory/plasma_ai_2026_clique_partitions_graphs_given_size/uniform_asymptotic|Plasma AI's uniform asymptotic formula]]
   (2026, Lean, accepted): $f(n,k)=n^2B(k/n^2)+o(n^2)$ uniformly in $k$, for
   an explicit piecewise-algebraic $B$; on
-  [[problems/extremal_graph_theory/E1017/claims/2026_11_16_plasma_ai|its claim page]].
+  [[problems/extremal_graph_theory/E1017/claims/2026_11_11_plasma_ai|its claim page]].
 <!-- BEGIN problem library links -->
 
 ## Linked library material

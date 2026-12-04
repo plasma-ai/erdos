@@ -6,7 +6,7 @@ desc: |
   set with property P, with Y/X = K between 16 and D^{c_0}, then their
   normalized densities u and v satisfy sqrt(u) v << K^{-1/8}.
 created: 2026-11-17T17:10:00Z
-updated: 2026-11-29T02:49:37Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 ***
@@ -39,12 +39,14 @@ one has $\sqrt u\,v\ll K^{-1/8}$ (4.1).
 
 Pp. 6–8. On $\mathbb Z/M\mathbb Z$, $M=32Y$, the function $b$ spreading
 $U\mathbf 1_E$ over the multiples $2ka$, $k\in[K/4,4K]$, is compared with an
-interval-smoothed $b_0$ of the same mean: $\|B-B_0\|_{\ell^\infty}\ll\alpha u^{-1/2}K^{-2/9}$
-by a frequency dichotomy (4.3), and $\|B-B_0\|_{\ell^9}\ll\alpha u^{-1/2}K^{-1/8}$
-after interpolation with [[integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/lemma_3_1|Lemma 3.1]] on a prime band (4.4). The
-correlation $\mathbb E\,t(x)t(y)b(x+y)$ vanishes, since $x+y=2ka$ with
-$x,y>a$ contradicts Property P for $x\ne y$ and roughness for $x=y$, while
-its $b_0$ version is at least $c\alpha v^2$.
+interval-smoothed $b_0$ of the same mean:
+$\|B-B_0\|_{\ell^\infty}\ll\alpha u^{-1/2}K^{-2/9}$ by a frequency dichotomy
+(4.3), and $\|B-B_0\|_{\ell^9}\ll\alpha u^{-1/2}K^{-1/8}$ after interpolation
+with
+[[integer_sequences/howe_2026_three_parts_erdos_problem_12_counting_functions_reciprocal_sums/lemma_3_1|Lemma 3.1]]
+on a prime band (4.4). The correlation $\mathbb E\,t(x)t(y)b(x+y)$ vanishes,
+since $x+y=2ka$ with $x,y>a$ contradicts Property P for $x\ne y$ and roughness
+for $x=y$, while its $b_0$ version is at least $c\alpha v^2$.
 
 ## Dependencies
 

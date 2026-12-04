@@ -5,7 +5,7 @@ desc: |
   Records the Conjectures.io record's URLs, dates, verdicts, formal
   statement, verification report, review decision and proof-file provenance.
 created: 2026-09-28T03:05:00Z
-updated: 2026-12-04T01:46:49Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 ***
@@ -69,8 +69,7 @@ with its proof left as `sorry`; the page gives the file in full. It prints the
 original conjecture's Lean type
 `True ↔ ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(Erdos18.practicalH n.factorial) < ↑n ^ ε`,
 sourced to `FormalConjectures/ErdosProblems/18.lean`. On `main` (fetched
-2026-09-27) that file, under the Apache License 2.0, defines
-`practicalH n` as
+2026-09-27) that file, under the Apache License 2.0, defines `practicalH n` as
 `Finset.sup (Finset.Icc 1 n) fun m => sInf {k | ∃ D : Finset ℕ, D ⊆ n.divisors ∧ D.card = k ∧ m ∈ subsetSums D}`,
 proves `factorial_isPractical` without `sorry`, and states `erdos_18a`,
 `erdos_18b` and `erdos_18c` as `research open` with `answer(sorry)` markers;
@@ -118,8 +117,8 @@ occurrences), `Erdos18.factorial_isPractical` (1) and the target name inside
 `fcTypeOfName%` (7). The file opens with `open Finset Filter` and has no
 namespace. Structure: line 4,
 `theorem exact_target_type : (fcTypeOfName% "Erdos18.erdos_18b") = (True ↔ ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in Filter.atTop, (Erdos18.practicalH n.factorial : ℝ) < (n : ℝ) ^ ε)`,
-proved by reflexivity, pinning the target type; line 2472, `def WeightedDyadicMixing : Prop`; line
-2580,
+proved by reflexivity, pinning the target type; line 2472,
+`def WeightedDyadicMixing : Prop`; line 2580,
 `theorem erdos18b_of_weighted_dyadic_mixing (hmix : WeightedDyadicMixing)`; line
 14011, `theorem weighted_dyadic_mixing : WeightedDyadicMixing`; line 14040,
 `theorem target : fcTypeOfName% "Erdos18.erdos_18b"`, whose one-line proof

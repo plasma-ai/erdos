@@ -6,7 +6,7 @@ desc: >-
   including density, real endpoints, external premises, and the limits of its
   formulation remarks.
 created: 2026-10-15T02:28:16Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Examination of the exceptional-width construction for omega
@@ -35,7 +35,7 @@ and the uniform `[cut]` marker.
 | [argument.md](../../assets/width_subject/argument.md) | The preserved argument itself is the named mathematical subject. The underlying author account was not supplied or examined. | Whole extraction, including every consequence sentence. |
 | [target.md](../../assets/width_subject/target.md) | `wiki/problems/arithmetic_functions/E0122/_index.md`, modified Statement and its sequence interpretation. | Whole extraction. |
 | [premise_statement.md](../../assets/width_subject/premise_statement.md) | `library/arithmetic_functions/erdos_1997_locally_repeated_values_arithmetic_functions_iv/lemma_1.md`, Lemma 1 statement. | Whole extraction; all clauses compared with the source excerpt. |
-| [premise_source.md](../../assets/width_subject/premise_source.md) | `library/arithmetic_functions/erdos_1997_locally_repeated_values_arithmetic_functions_iv/erdos_1997_locally_repeated_values_arithmetic_functions_iv.md`, Lemma 1 excerpt from the held transcription. | Whole supplied statement; no source proof or page image. |
+| [premise_source.md](../../assets/width_subject/premise_source.md) | `library/arithmetic_functions/erdos_1997_locally_repeated_values_arithmetic_functions_iv/erdos_1997_locally_repeated_values_arithmetic_functions_iv.md`, Lemma 1 excerpt from the transcription. | Whole supplied statement; no source proof or page image. |
 | [premise_warrant.md](../../assets/width_subject/premise_warrant.md) | Supplied reading-depth record concerning the same source. The supplied manifest gives no separate original repository path for this record. | Whole extraction. |
 
 These paths identify the assessed snapshots, not a later version of a problem

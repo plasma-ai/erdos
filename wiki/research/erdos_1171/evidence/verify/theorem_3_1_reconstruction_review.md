@@ -6,7 +6,7 @@ desc: |
   pages and labels and its argument sound, with zero required corrections;
   one suggested labeling addition and one wording note are filed.
 created: 2026-09-28T05:17:04Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -27,7 +27,7 @@ it stood on 2026-09-28T05:03:27Z (called "the commit" below), read whole at
 that commit:
 [[research/erdos_1171/theorem_3_1_reconstruction|the Theorem 3.1 reconstruction]].
 
-*Artifact.* The four-page PDF held by
+*Artifact.* The four-page PDF, which the library does not hold, of
 [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/_index|Gao (2026)]]
 (physical pages 1--4; the printed numbers agree). The complete text layer of
 all four pages was read, and all four pages were rendered as page images at
@@ -310,7 +310,7 @@ the sentence reads as if both exist. Witness: Step 2's own disjunction,
 ## Verdict
 
 Source fidelity: faithful. The statement, its hypothesis, its quantifier
-over $k$, the color convention and every locator match the held PDF at the
+over $k$, the color convention and every locator match the PDF at the
 stated pages and labels, and the imported relation is stated in exactly the
 form the deposit cites.
 

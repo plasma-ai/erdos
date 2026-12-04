@@ -7,7 +7,7 @@ desc: |
   lower bound for the largest prime factor that its stated justification
   does not give; one required correction, the conclusion survives.
 created: 2026-09-28T06:05:00Z
-updated: 2026-09-28T08:20:41Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -22,7 +22,7 @@ the material listed here. The page's author is a different role.
 Subject: `wiki/research/erdos_49/lemma_4_1_reconstruction.md` as it stood on
 2026-09-28T05:03:27Z, read in full from the committed text.
 
-Artifact: the PDF held under the card
+Artifact: the PDF, which the library does not hold, of the card
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]],
 file `pollack_et_al_2013_sets_monotonicity_euler_totient_function.pdf`, the
 author manuscript of 17 physical pages whose printed page numbers equal the
@@ -254,16 +254,18 @@ checked in this read set; the page says the same.
   is the source's assertion ("the conditions on $n$ imply", p. 9); Ford's
   definition of $\mathcal S_L$ was not checked. Used only at $j=L$ and
   $1\le i\le L-1$.
-- **P4, held.** The definition of convenience, source p. 2, read on the
-  text layer and the page image; it agrees with the Lemma 5.1 page's
+- **P4, not held in the library.** The definition of convenience, source p. 2,
+  read on the text layer and the page image; it agrees with the Lemma 5.1 page's
   Definitions section, to which the subject page defers.
-- **P5, held.** $Z(x)$ (p. 7, page image), agreeing with the Theorem 1.2
+- **P5, not held in the library.** $Z(x)$ (p. 7, page image), agreeing with the
+  Theorem 1.2
   page's Definitions section; $\log_k$ (p. 3, text layer); $\rho$, $C$,
   $C'$ (p. 8, (4.1)--(4.2), page image). Recomputed here by bisection on
   $F(t)=1$ with the series truncated after 4000 terms (a negligible tail,
   since $\rho^{4000}<e^{-2400}$): $a_1=0.386294$, $a_2=0.909543$,
   $\rho=0.5425986$, $C=0.8178146$, $C'=2.1769687$, agreeing with the
   printed $0.542598\ldots$, $0.817814\ldots$ and $2.17696874\ldots$.
+
 - **Explicit assumptions.** $x$ large, with a threshold depending on $D$;
   $M_2$ a sufficiently large absolute constant; the convention $x_0=1$; the
   $p_i$ prime (the source's definition of $\mathcal B$ does not say so; its
@@ -400,7 +402,7 @@ Source fidelity: faithful with corrections. The statement, the
 definitions, the candidate set, the system (4.3), the inequality (4.4),
 the two Ford citations and every page and label locator match the artifact
 at physical pp. 7--9; the corrections are the unlabeled readings and the
-misquoted phrase (F5--F7), the implied version of the held Ford copy (F8)
+misquoted phrase (F5--F7), the implied version of the Ford copy (F8)
 and the Standing paragraph's count of two imports where three are used
 (F2).
 

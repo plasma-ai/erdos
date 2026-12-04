@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1016
@@ -51,14 +51,12 @@ lower bound can be raised from $\log_2n+O(1)$ to $\log_2n+\log_*n-O(1)$; the
 erdosproblems.com commentary quotes Erdős's weaker unproved statement
 $h(n)-\log_2n\to\infty$.
 
-**Status.** Bloom's catalog labeled the problem OPEN. The derived standing,
-claimed, proved, departs from erdosproblems.com's OPEN only by counting one
-pending full proof claim, which no outside review has accepted. The standing
-becomes solved, proved if the claim is accepted. The claim is a proof-claim tab
-entry of 2026-09-24 asserting $h(n)=\log_2n+\log_*n+O(1)$, with a write-up and a
-Lean development. It is recorded on
-[[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|its claim page]] as
-claimed, unreviewed and not built in this corpus.
+**Status.** Claimed: a pending full proof claim, a proof-claim tab entry of
+2026-09-24 with a write-up and a Lean development, asserts
+$h(n)=\log_2n+\log_*n+O(1)$, which would answer the question yes. It is recorded
+on [[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|its claim page]]
+as claimed, unreviewed and not built in this corpus. Bloom's catalog labeled the
+problem OPEN.
 
 What is proved: $\log_2(n-1)-1\le h(n)$. The proof is in Griffin's preprint
 [Gr13], from Shi's bound $2^{k+1}-1$ on the number of cycles of a Hamiltonian

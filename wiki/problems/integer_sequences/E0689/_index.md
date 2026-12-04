@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 689
@@ -46,14 +46,13 @@ does not affect the question for large $n$. Whether the classes are chosen for
 every prime up to $n$ or only some does not matter, since an unused prime can
 take any class; the count is of classes containing the integer.
 
-**Status.** Labeled open on erdosproblems.com, with pending full claims. The
-frontmatter standing `claimed`/`proved` derives from those claims, while
-erdosproblems.com kept the label OPEN. Its maintainer wrote in the thread on 2
-June 2026 that two full-solution claims had been posted, both built on the
-sketch developed in the thread mainly by Sawhney and Tao. The maintainer wrote
-that they would wait for a refereed publication or a careful reading by an
-expert before changing the label. No refereed proof or disproof was found in the
-searches whose scope the Current assessment records.
+**Status.** Claimed: three pending full claims, described below, assert the
+answer yes for all large $n$. erdosproblems.com kept the label OPEN. Its
+maintainer wrote in the thread on 2 June 2026 that two full-solution claims had
+been posted, both built on the sketch developed in the thread mainly by Sawhney
+and Tao. The maintainer wrote that they would wait for a refereed publication or
+a careful reading by an expert before changing the label. No refereed proof or
+disproof was found in the searches whose scope the Current assessment records.
 
 Three claim pages record the pending claims. All answer yes for all large $n$,
 and all declare AI assistance. The first is for Zribi's notes of 25 April to 2

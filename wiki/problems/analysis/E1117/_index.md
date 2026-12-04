@@ -11,7 +11,7 @@ status: claimed
 claim: answered
 parts: [limsup, liminf]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1117
@@ -39,12 +39,10 @@ $$
 \liminf \nu(r)=\infty?
 $$
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 29
-December 2025). The derived standing is claimed, with the value answered. It
-departs from OPEN because a pending claim answers the second question, which the
-erdosproblems.com commentary records as open. Together with the pending
-affirmative answer to the first question, every part is covered by a pending
-claim. The erdosproblems.com commentary records that the first question has the
+**Status.** Claimed: two pending partial claims, by Herzog and Piranian (1968)
+and by Qiyuan Gu, assert the answer yes to the first question and no to the
+second. Bloom's catalog labeled the problem OPEN (page last edited 29 December
+2025). The erdosproblems.com commentary records that the first question has the
 answer yes, by Herzog and Piranian (1968). This is a pending partial claim on
 [[problems/analysis/E1117/claims/1968_01_01_herzog_piranian|their page]]. The
 commentary records the second question as open, with an approximate affirmative

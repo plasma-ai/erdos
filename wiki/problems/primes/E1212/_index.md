@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1212
@@ -50,17 +50,15 @@ increasing the distance from the origin, and for one that changes direction
 after a bounded number of steps; the erdosproblems.com commentary repeats both
 questions, which are not part of the Statement.
 
-**Status.** OPEN. This is the erdosproblems.com label (page last edited 08 April
-2026), with the explanation that the question cannot be settled by a finite
-computation. The derived standing departs from the label because of a pending
-proof. A pending full claim gives the derived standing `claimed` with claim
-`proved`, while the erdosproblems.com label records no accepted proof. The
-erdosproblems.com proof-claims tab carries one entry, a full claim by Alex
-Chengyu Li. It was published on Zenodo on 2026-09-06 and filed on the tab on
-2026-09-07. Its tools line names Proof Engine, ChatGPT 5.6 and ChatGPT 6 Astra,
-and it comes with a Lean development this corpus has not built. The claim
-answers the Statement yes. erdosproblems.com has not accepted it, and it is
-recorded as pending on
+**Status.** Claimed: Alex Chengyu Li's pending full claim, described below,
+asserts that such a path exists. OPEN was the erdosproblems.com label (page last
+edited 08 April 2026), with the explanation that the question cannot be settled
+by a finite computation. The erdosproblems.com proof-claims tab carries one
+entry, a full claim by Alex Chengyu Li. It was published on Zenodo on 2026-09-06
+and filed on the tab on 2026-09-07. Its tools line names Proof Engine, ChatGPT
+5.6 and ChatGPT 6 Astra, and it comes with a Lean development this corpus has
+not built. The claim answers the Statement yes. erdosproblems.com has not
+accepted it, and it is recorded as pending on
 [[problems/primes/E1212/claims/2026_09_06_li|Li's claim page]].
 
 **Source.** [erdosproblems.com/1212](https://www.erdosproblems.com/1212),

@@ -7,7 +7,7 @@ desc: |
   sentence (S4) is stale. Zero required corrections, two suggested, two
   notes.
 created: 2026-09-28T18:13:51Z
-updated: 2026-09-28T20:43:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -48,13 +48,14 @@ not read.
 - The Statement of [[problems/arithmetic_functions/E0051/_index|Problem 51]].
 - The provenance and read-status paragraphs of the source card
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]]
-  and the held author manuscript: p. 2 (the definition of a convenient
+  and the author manuscript: p. 2 (the definition of a convenient
   integer), p. 7 (the definition of $Z(x)$ and the quoted order of
   magnitude), pp. 8--9 (Lemma 4.1 with its proof, Lemma 5.1); the text
   layer of pp. 8--9 was checked against the page images.
 - The card
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]
-  and the statement of its Theorem 1 on p. 2 of the held PDF (text layer).
+  and the statement of its Theorem 1 on p. 2 of the PDF (text layer).
+
 - The commissioned parts of the verification guide ("Whole-claim report",
   "Audit checklist", "Grading and claim standing"), the approach-vetting
   guide, the evidence guide ("Source fidelity") and the math-authoring
@@ -308,19 +309,22 @@ tending to infinity along the set). They agree. The attack failed.
   $c_D>0$ and $x_0(D)$ with at least $c_DZ(x)$ integers $n$ satisfying (i)
   $\varphi(n)\le x/D$, (ii) $n$ convenient for $d_1$ and $d_2$, (iii)
   $n/\varphi(n)\le K$, for $x\ge x_0(D)$; used at $d_1=d_2=D=d$. Source
-  held (author manuscript, statement and proof pp. 8--9, read on the page
+  not held in the library (author manuscript, statement and proof pp. 8--9, read
+  on the page
   images). Reconstruction page read in full; its standing is a partial
   author-recorded reconstruction with the counting steps (F1)--(F2)
   imported from Ford and the inequality (4.4) imported as quoted; W3 uses
   the candidate set's definition ($p_L\ge D+2$, decreasing primes) and the
   page's derivation from (4.4), nothing more.
+
 - **Definition of a convenient integer.** Source p. 2 (text layer),
   restated on the Lemma 5.1 page; the two agree ("and no others").
 - **(F), Ford's Theorem 1.** Interface used: $V(x)\le C_1Z(x)$ for
-  $x\ge x_1$ with $Z(x)$ as on the Theorem 1.2 page. Held; the statement
-  was read on p. 2 of the held PDF (text layer) and agrees with the
+  $x\ge x_1$ with $Z(x)$ as on the Theorem 1.2 page. Not held in the library;
+  the statement was read on p. 2 of the PDF (text layer) and agrees with the
   Theorem 1.2 page's $Z(x)$ (the source's $C'$ is Ford's $D$). Ford's proof
   was not read and is not needed at this interface.
+
 - **Proposition 5** (the page's Problem 694 section). Author-recorded; the
   section consumes the construction in its proof, re-derived in W1--W2 at
   the strength consumed. Its own review is another reviewer's.

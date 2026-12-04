@@ -7,7 +7,7 @@ desc: |
   the Komjáth attribution under (T2) is confirmed on the page image, and no
   required correction is filed (one suggested correction, three notes).
 created: 2026-09-28T19:02:04Z
-updated: 2026-09-28T19:02:04Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -41,8 +41,8 @@ The provenance paragraphs of the library cards
 [[../library/set_theory/shelah_1975_notes_partition_calculus/_index|Shelah (1975)]]
 and
 [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]],
-and the held Komjáth PDF at printed p. 419 (PDF p. 2), read on the text
-layer and on the page image; the held conversion of the survey at the same
+and the Komjáth PDF at printed p. 419 (PDF p. 2), read on the text
+layer and on the page image; the conversion of the survey at the same
 place. The Statement blocks of
 [[problems/set_theory/E1219/_index|Problem 1219]],
 [[problems/set_theory/E1218/_index|Problem 1218]],
@@ -176,7 +176,7 @@ not a claim of this section.
   $\tau^{\aleph_0}\not\to(\tau^+,\aleph_1)^2$ and if
   $\operatorname{cf}(\kappa)\not\to(\operatorname{cf}(\kappa),\aleph_1)^2$,
   then $\kappa\not\to(\kappa,\aleph_1)^2$"; the text layer drops the
-  negation strokes and the Greek letters, the image and the held
+  negation strokes and the Greek letters, the image and the
   conversion carry them. The survey prints no proof; S2 supplies one for
   singular $\kappa$, the only case with content. The section's references
   to Step 1, Step 2(a), Step 5, Step 6, the sum formula and (S) of the
@@ -314,12 +314,13 @@ attack fails; the omission is presentational.
 - **Corollary 1.3**
   ([[research/erdos_1219/corollary_1_3_reconstruction|page]], held, read in
   full). Not consumed by the Tools section.
-- **Komjáth (2025)**, held PDF, printed p. 419 = PDF p. 2, read on the page
-  image and the text layer, and the held conversion at the same place;
+- **Komjáth (2025)**, PDF, printed p. 419 = PDF p. 2, read on the page
+  image and the text layer, and the conversion at the same place;
   claims checked: the Problem 4 remark (S3) and the survey's notation
   $\lambda\to(\kappa_\nu)^r_\gamma$ for a family of targets (F3).
-- **Shelah (1975)**, held scan without text layer; not consulted, the
+- **Shelah (1975)**, scan without text layer; not consulted, the
   reconstruction pages standing in for it.
+
 - **Standard cardinal arithmetic**, as listed on the theorem page: successor
   cardinals are regular; $(2^\mu)^\mu=2^\mu$ for infinite $\mu$; a union of
   fewer than $\operatorname{cf}\theta$ sets of size below $\theta$ has size

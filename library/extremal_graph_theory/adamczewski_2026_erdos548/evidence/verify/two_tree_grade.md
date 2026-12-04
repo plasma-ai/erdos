@@ -5,7 +5,7 @@ desc: |
   Preserves the distinct grade, independent rederivations, withdrawn link
   finding, exact documentary corrections and bounded acceptance conditions.
 created: 2026-09-10T18:36:35Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -443,7 +443,7 @@ is the accepted generic form — the phrase "material from other repositories or
 private contextual material" appears in existing corpus review records
 (`library/ramsey_theory/openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/evidence/verify/upper_bound_route_grade.md:32`,
 `library/discrepancy/kesten_1966_bounded_remainder/evidence/verify/anchored_necessity_source_reading.md:112`
-and `:289`). It names no repository, no path and no private location.
+and `:289`). It names no repository, no path and no working location.
 `historical input manifest:85` and `:110` record the working repository path
 `working repository locator`; the proposed wording does not reproduce it, and
 neither does the subject as it stands.
@@ -560,7 +560,7 @@ not a defect); both files end with a single newline; no trailing whitespace,
 tabs or CR anywhere; no clock time outside frontmatter; the only body dates are
 bare `2026-09-04` (`two_tree_corollary.md:128`, `star_sharpness.md:164`); no
 status word, no tier, no matches in the recorded project-attribution
-check, no private path, no other repository, and no matches in the recorded
+check, no working path, no other repository, and no matches in the recorded
 source-transfer check — I re-ran the scans independently and confirmed
 every one. The `## Source and standing` heading, the absent
 frontmatter `name`, and the missing PDF locator for the premise are all
@@ -580,7 +580,7 @@ as lines 96–100), the four worktree files hashed but not read as text, the
 read-only git commands, and an explicit list of what was deliberately not opened
 — `author handoff`, `author reading receipt`, `author freeze manifest`, the
 author difference, author subject mapping, prior source-triage directory,
-private coordination and operational directories, other reviewers' records, the
+working coordination and operational directories, other reviewers' records, the
 PDF, Lean and the network. This matches the isolation contract.
 
 **Exposure disclosure: candid and specific.** §11 discloses that

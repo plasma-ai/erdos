@@ -5,7 +5,7 @@ desc: |
   Links the Lemma 2.5 and Lemma 2.19 reviews of 2026-09-06; both are bounded
   and grant no whole-paper credit.
 created: 2026-09-16T20:10:00Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Verification of the Janzer qualifications
@@ -23,3 +23,7 @@ and its propagation through Lemma 2.16.
 The [Lemma 2.5 review](lemma_2_5_review.md) passes the $2^{26}$ repair and its
 propagation. The [Lemma 2.19 review](lemma_2_19_review.md) passes the
 diagonal-free restriction and its use in Lemma 2.14.
+
+In the filed Lemma 2.5 review, the sentence on the retained primary says that
+the library does not hold it; no statement, check, scope, date or verdict
+changes.

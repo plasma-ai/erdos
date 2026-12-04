@@ -8,7 +8,7 @@ desc: |
   bibliographic sentence about the problem page's references, plus three
   suggested rewordings and one note. No tier assigned, no status changed.
 created: 2026-09-28T18:49:01Z
-updated: 2026-09-28T20:46:21Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -42,11 +42,12 @@ target, [[problems/diophantine_problems/E0939/_index|Problem 939]].
   identity, and the Boundary section's count of summands at $r=4$.
 - The Statement paragraph of the problem page (lines 18–25).
 - The library cards of the two invoked sources (provenance paragraphs and
-  result lists), the canonical conversions beside their PDFs, and the held
+  result lists), the canonical conversions beside their PDFs, and the
   PDFs themselves through text extraction: the CrowdMath note (2020),
   Theorem 2.1 with its proof on physical p. 2 of 5; Walsh (2024), the abc
   remark of the Introduction on physical p. 1 of 4 and the statement of
   Theorem 1.1 on p. 2.
+
 - The named wiki guidance sections, for the report contract only.
 
 **Exposures.** Two, disclosed here. First, the
@@ -145,7 +146,7 @@ closure has multiplicity at least $r$.
 - **Reproduction.** Inapplicable: the section states no rerun command or
   coverage claim.
 - **Source and verdict fidelity.** Theorem 2.1 of the CrowdMath note and
-  Walsh's abc remark were checked against the held PDFs and match the
+  Walsh's abc remark were checked against the PDFs and match the
   section's characterizations. The sentence "neither is cited on the
   problem page" is false as written: Walsh (2024) is entry [Wa24] of the
   problem page's References list (F1). The three attributions to the
@@ -302,10 +303,11 @@ results say explicitly.
   lines 18–25): read.
 - **CrowdMath (2020)**,
   [[../library/diophantine_problems/crowdmath_2020_applications_abc_conjecture_powerful_numbers/_index|card]]:
-  provenance paragraph read; PDF held (5 pages); Theorem 2.1 and its proof
-  read on physical p. 2 through text extraction and the canonical
+  provenance paragraph read; PDF not held in the library (5 pages); Theorem 2.1
+  and its proof read on physical p. 2 through text extraction and the canonical
   conversion. Interface: under abc, finitely many solutions of $x+y=z$
   with $(x,y)=1$ and $x,y,z$ all $4$-powerful.
+
 - **Walsh (2024)**,
   [[../library/diophantine_problems/walsh_2024_question_erdos_powerful_numbers_elliptic_curve/_index|card]]:
   provenance paragraph read; PDF held (4 pages); the Introduction's abc

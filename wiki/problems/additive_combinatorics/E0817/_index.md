@@ -12,7 +12,7 @@ status: claimed
 claim: disproved
 parts: [three_power]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 817
@@ -47,15 +47,17 @@ distinct, so that (Corollary 4.2) $g_3(n)$ is the least possible maximum of $n$
 positive integers whose ternary coefficient sums are injective; the powers of
 three give $g_3(n)\le3^{n-1}$. The problem has two parts, the estimate of
 $g_k(n)$ for each $k$ and the displayed question for $k=3$; their status is
-recorded separately below. The displayed question is the part `three_power`. The first asks for an estimate with no target, so it is open-ended: it is not a part, and it never blocks the standing. The erdosproblems.com source [Er91] is not held. The
-paper of Erdős and Sárközy in which the bound is proved, [ErSa92], never writes
-$g_k(n)$ but works with $K(N)$, the least $t$ such
-that every $t$-element subset of $\{1,\ldots,N\}$ has a three-term
-arithmetic progression among its (positive) subset sums, and its
+recorded separately below. The displayed question is the part `three_power`. The
+first asks for an estimate with no target, so it is open-ended: it is not a
+part, and it never blocks the standing. The erdosproblems.com source [Er91] is
+not held. The paper of Erdős and Sárközy in which the bound is proved, [ErSa92],
+never writes $g_k(n)$ but works with $K(N)$, the least $t$ such that every
+$t$-element subset of $\{1,\ldots,N\}$ has a three-term arithmetic progression
+among its (positive) subset sums, and its
 [[../library/additive_combinatorics/erdos_sarkozy_1992_arithmetic_progressions_subset_sums/theorem_4|Theorem 4]]
-(p. 251) states $[\log N/\log3]+2\le K(N)<(\log N+\log\log N)/\log3+2$
-for $N>N_0$; erdosproblems.com's $g_3(n)\gg3^n/n^{O(1)}$ is the upper half of
-this bound read through $g_3(n)\le N\Rightarrow K(N)\ge n+1$, and the paper's
+(p. 251) states $[\log N/\log3]+2\le K(N)<(\log N+\log\log N)/\log3+2$ for
+$N>N_0$; erdosproblems.com's $g_3(n)\gg3^n/n^{O(1)}$ is the upper half of this
+bound read through $g_3(n)\le N\Rightarrow K(N)\ge n+1$, and the paper's
 interval argument (p. 261) gives $g_3(n)\gg3^n/n$ (the card records the
 translation). The displayed question appears there (p. 252) as whether
 $K(N)=\log N/\log3+O(1)$, with the authors' tentative "perhaps, we have
@@ -165,22 +167,20 @@ def g (k : ℕ) (n : ℕ) : ℕ := sInf { N | ∃ A ⊆ Finset.Icc 1 N, A.card =
 and declares
 `erdos_817 : answer(sorry) ↔ (fun n => (3 ^ n : ℝ)) =O[atTop] fun n => (g 3 n : ℝ)`
 under `category research open`, with the note "only formalising the 'In
-particular' part" and proof `sorry`; its variant
-`erdos_817.variants.bdd_power` (`research solved`) states the
-Erdős--Sárközy bound $\exists O>0$, $3^n/n^O=O(g_3(n))$, with proof
-`sorry` and no formal-proof attribute.
+particular' part" and proof `sorry`; its variant `erdos_817.variants.bdd_power`
+(`research solved`) states the Erdős--Sárközy bound $\exists O>0$,
+$3^n/n^O=O(g_3(n))$, with proof `sorry` and no formal-proof attribute.
 [The file on 2026-10-07](https://github.com/google-deepmind/formal-conjectures/blob/83397bad317ac2cf180ffd418f791b8613d1a78f/FormalConjectures/ErdosProblems/817.lean)
-carries both proofs as `sorry` and no formal-proof attribute.
-The community database on 2026-09-18 records the problem open, the
-statement formalized (31 August 2025), no formal proof, OEIS "possible";
-the erdosproblems.com indicator reads "Formalised statement? Yes". In a comment
-of 7 September 2026 on the proof-claim thread, the author of [Co26] announced a
-self-contained Lean 4 verification in the second Zenodo version, starting
-from the formal-conjectures statement `Erdos817.erdos_817` and concluding
-`answer(False)`, which adapts the parts of the Lean proof for Problem 1 that
-the construction needs; the corpus holds no copy or build of the archive,
-so it gives no formalized evidence, and the claim page records it as a
-link.
+carries both proofs as `sorry` and no formal-proof attribute. The community
+database on 2026-09-18 records the problem open, the statement formalized (31
+August 2025), no formal proof, OEIS "possible"; the erdosproblems.com indicator
+reads "Formalised statement? Yes". In a comment of 7 September 2026 on the
+proof-claim thread, the author of [Co26] announced a self-contained Lean 4
+verification in the second Zenodo version, starting from the formal-conjectures
+statement `Erdos817.erdos_817` and concluding `answer(False)`, which adapts the
+parts of the Lean proof for Problem 1 that the construction needs; the corpus
+holds no copy or build of the archive, so it gives no formalized evidence, and
+the claim page records it as a link.
 
 ## Current assessment
 
@@ -285,60 +285,57 @@ read for structure or labels only; nothing independently reviewed.
 
 **The 2026 claim.** [Co26] (the Zenodo PDF, 4 pp.):
 Theorem 1.1 (p. 2), "For every
-$\varepsilon>0$ there is an integer $d\ge2$ such that $g_3(d\ell)\le\varepsilon3^{d\ell}$
-for all sufficiently large integers $\ell$"; Corollary 1.2, $\liminf_{n\to\infty}g_3(n)/3^n=0$,
-"In particular, there do not exist constants $c>0$ and $n_0$ such that
-$g_3(n)\ge c3^n$ for every $n\ge n_0$", the negation of the displayed
-question. The proof (p. 3) combines Proposition 2.1 (Korsky's Corollary
-4.2) with Proposition 2.2, labeled in the preprint as a consequence of the
-construction for Problem 1 (the tab summary calls it the OpenAI
-construction; erdosproblems.com credits it to GPT-6 Astra, run by Epoch AI): for
-every $K>0$ there are
-$n$, $R$, $D$, $E$ and integer coefficients
-$a_0(t),\ldots,a_n(t)$ with $KD<R^n$, $a_i(t)/t^n\to D$, all $a_i(t)>0$ for
-large $t$, and the map $(x_0,\ldots,x_n)\mapsto\sum a_i(t)x_i$ injective on
-$\{0,\ldots,Q-1\}^{n+1}$ whenever $Q\le(t-E)R$, quoted from the
-exposition of the disproof of Problem 1 ("[7, Sections
-2--6]", equations (16), (21), (22) and Proposition 5.2 there); with
-$Q_\ell=3^\ell$ the set $A_\ell=\{3^ja_i(t_\ell)\}$ of $(n+1)\ell$ elements
-has injective ternary sums by base-three uniqueness, so
+$\varepsilon>0$ there is an integer $d\ge2$ such that
+$g_3(d\ell)\le\varepsilon3^{d\ell}$ for all sufficiently large integers $\ell$";
+Corollary 1.2, $\liminf_{n\to\infty}g_3(n)/3^n=0$, "In particular, there do not
+exist constants $c>0$ and $n_0$ such that $g_3(n)\ge c3^n$ for every
+$n\ge n_0$", the negation of the displayed question. The proof (p. 3) combines
+Proposition 2.1 (Korsky's Corollary 4.2) with Proposition 2.2, labeled in the
+preprint as a consequence of the construction for Problem 1 (the tab summary
+calls it the OpenAI construction; erdosproblems.com credits it to GPT-6 Astra,
+run by Epoch AI): for every $K>0$ there are $n$, $R$, $D$, $E$ and integer
+coefficients $a_0(t),\ldots,a_n(t)$ with $KD<R^n$, $a_i(t)/t^n\to D$, all
+$a_i(t)>0$ for large $t$, and the map $(x_0,\ldots,x_n)\mapsto\sum a_i(t)x_i$
+injective on $\{0,\ldots,Q-1\}^{n+1}$ whenever $Q\le(t-E)R$, quoted from the
+exposition of the disproof of Problem 1 ("[7, Sections 2--6]", equations (16),
+(21), (22) and Proposition 5.2 there); with $Q_\ell=3^\ell$ the set
+$A_\ell=\{3^ja_i(t_\ell)\}$ of $(n+1)\ell$ elements has injective ternary sums
+by base-three uniqueness, so
 $g_3((n+1)\ell)\le\max A_\ell\le(D/(3R^n)+o(1))3^{(n+1)\ell}$ with
-$D/(3R^n)<1/(3K)<\varepsilon$. The argument is three displays long; its
-steps are followed above and it is not reviewed in this corpus; its
-correctness rests on Proposition 2.2 as extracted from the Problem 1
-exposition, which this page does not check, and on Korsky's
-characterization, which is elementary. Provenance, recorded not judged: the acknowledgments (p. 4)
-state that ChatGPT (OpenAI, GPT-5.6 Sol) was used "to identify and check
-the base-three application of Proposition 2.2 to the Erdős--Sárkőzy
-[sic] question, to check calculations and references, and to assist in revising
-the manuscript",
-separately from the AI-generated construction it cites, and that the
-author "checked the mathematical statements and references and takes full
-responsibility for the paper"; the arXiv record (v1, 5 September 2026)
-carries the same abstract. Acceptance evidence: none. No journal record,
-no erdosproblems.com adoption (label OPEN), no independent review. The
-claim's thread carries four comments: on 5 September 2026 the author of
-[Ko26] thanked the claimant; on 6 September a commenter wrote that the
-argument looks correct and later edited the comment to add that it
-is not a full solution, since Erdős asked for an estimate and, as the
-erdosproblems.com curator had noted under Problem 1, the construction will not
-close the gap, an informal reading and not a review; on 6 September the claimant
-replied that they regard the displayed question as the main one, and a
+$D/(3R^n)<1/(3K)<\varepsilon$. The argument is three displays long; its steps
+are followed above and it is not reviewed in this corpus; its correctness rests
+on Proposition 2.2 as extracted from the Problem 1 exposition, which this page
+does not check, and on Korsky's characterization, which is elementary.
+Provenance, recorded not judged: the acknowledgments (p. 4) state that ChatGPT
+(OpenAI, GPT-5.6 Sol) was used "to identify and check the base-three application
+of Proposition 2.2 to the Erdős--Sárkőzy [sic] question, to check calculations
+and references, and to assist in revising the manuscript", separately from the
+AI-generated construction it cites, and that the author "checked the
+mathematical statements and references and takes full responsibility for the
+paper"; the arXiv record (v1, 5 September 2026) carries the same abstract.
+Acceptance evidence: none. No journal record, no erdosproblems.com adoption
+(label OPEN), no independent review. The claim's thread carries four comments:
+on 5 September 2026 the author of [Ko26] thanked the claimant; on 6 September a
+commenter wrote that the argument looks correct and later edited the comment to
+add that it is not a full solution, since Erdős asked for an estimate and, as
+the erdosproblems.com curator had noted under Problem 1, the construction will
+not close the gap, an informal reading and not a review; on 6 September the
+claimant replied that they regard the displayed question as the main one, and a
 moderator's note inside that comment calls the full-or-partial question
-debatable and records the relabeling of the claim from full to partial; on
-7 September the claimant announced the Lean verification in the second
-Zenodo version. The thread's 9 September comment takes the result as given
-and reports the Lean verification without checking it. The claim page
+debatable and records the relabeling of the claim from full to partial; on 7
+September the claimant announced the Lean verification in the second Zenodo
+version. The thread's 9 September comment takes the result as given and reports
+the Lean verification without checking it. The claim page
 [[problems/additive_combinatorics/E0817/claims/2026_09_05_costa|Costa's negative answer]]
 records it as a partial claim with status claimed; a refereed version or a
 documented independent acceptance, including erdosproblems.com's, would move it
 to accepted. If correct, the claim settles the displayed question negatively.
-Theorem 1.1 alone gives $g_3(d\ell)\le\varepsilon3^{d\ell}$ for large
-$\ell$ with $d$ depending on $\varepsilon$, that is $\liminf g_3(n)/3^n=0$;
-with the monotonicity $g_3(n+1)\le3g_3(n)$ below, checked for this page,
-the ratio $g_3(n)/3^n$ is non-increasing, so the liminf is a limit and
-$g_3(n)=o(3^n)$ for all $n$, as the thread comment of 9 September 2026
-observes. The estimate then stays open between $3^n/\sqrt n$ and $o(3^n)$.
+Theorem 1.1 alone gives $g_3(d\ell)\le\varepsilon3^{d\ell}$ for large $\ell$
+with $d$ depending on $\varepsilon$, that is $\liminf g_3(n)/3^n=0$; with the
+monotonicity $g_3(n+1)\le3g_3(n)$ below, checked for this page, the ratio
+$g_3(n)/3^n$ is non-increasing, so the liminf is a limit and $g_3(n)=o(3^n)$ for
+all $n$, as the thread comment of 9 September 2026 observes. The estimate then
+stays open between $3^n/\sqrt n$ and $o(3^n)$.
 
 **Other thread items.** The 9 September 2026 comment (by a thread
 participant who is not the author of either preprint): (1) monotonicity,
@@ -383,8 +380,8 @@ further proof claim.
 - arXiv API: the records of 2606.24139 (v1 only, no journal reference)
   and 2609.06303 (v1, 5 September 2026); the search
   `abs:"subset sums" AND abs:"arithmetic progression" AND (abs:Erdős OR abs:Erdos OR abs:Sárközy OR abs:Sarkozy)`
-  sorted by date (six records: [Co26], [Ko26], the 2023 Conlon--Fox--Pham
-  paper on subset sums and non-averaging sets, and three unrelated items).
+  sorted by date (six records: [Co26], [Ko26], the 2023 Conlon--Fox--Pham paper
+  on subset sums and non-averaging sets, and three unrelated items).
 - Crossref: a bibliographic query for [Ko26]'s title (no record); the
   record of [ErSa92].
 - Semantic Scholar: the citation list of [Ko26] (one record, [Co26]).

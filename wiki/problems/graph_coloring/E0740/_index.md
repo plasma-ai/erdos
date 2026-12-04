@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 740
@@ -27,23 +27,25 @@ with chromatic number $\mathfrak{m}$. Let $r\geq 1$. Must $G$ contain a subgraph
 of chromatic number $\mathfrak{m}$ which does not contain any odd cycle of
 length $\leq r$?
 
-**Status.** Labeled open on erdosproblems.com, with the label OPEN, and its
-commentary records no result beyond Rödl's. The label does not record the
-refereed consistency result of Komjáth and Shelah (J. Symbolic Logic 1988): it
-is consistent with ZFC+CH that an $\aleph_1$-chromatic graph has only countably
-chromatic triangle-free subgraphs. Under that result the statement, as a
-question about every infinite cardinal, is not a theorem of ZFC; no model in
-which the answer is yes at $\aleph_1$ is known. That result is one side of an
-independence result and leaves the problem open, as the label does. On the
-related Problem 1175 the curator records Shelah's consistency result and kept
-the label OPEN, so erdosproblems.com treats such a result as progress on an open
-problem, and this page does the same. A refutation in ZFC alone, Johan Land's
-2026 claim, is pending. The erdosproblems.com notes call the problem a question
-of Erdős and Hajnal and record Rödl's theorem for $\mathfrak{m}=\aleph_0$ and
-$r=3$. They say that Erdős and Hajnal asked more generally for an
-$f_r(\mathfrak{m})$ such that chromatic number at least $f_r(\mathfrak{m})$
-forces a subgraph of chromatic number $\mathfrak{m}$ with no odd cycle of length
-at most $r$.
+**Status.** Claimed: Johan Land's pending full claim asserts that in ZFC alone
+some graph of chromatic number $\aleph_1$ has only countably chromatic
+triangle-free subgraphs, which would answer the question no. The
+erdosproblems.com label was OPEN, and the commentary records no result beyond
+Rödl's. The label does not record the refereed consistency result of Komjáth
+and Shelah (J. Symbolic Logic 1988): it is consistent with ZFC+CH that an
+$\aleph_1$-chromatic graph has only countably chromatic triangle-free subgraphs.
+Under that result the statement, as a question about every infinite cardinal, is
+not a theorem of ZFC; no model in which the answer is yes at $\aleph_1$ is
+known. That result is one side of an independence result and leaves the problem
+open, as the label does. On the related Problem 1175 the curator records
+Shelah's consistency result and kept the label OPEN, so erdosproblems.com treats
+such a result as progress on an open problem, and this page does the same. A
+refutation in ZFC alone, Johan Land's 2026 claim, is pending. The
+erdosproblems.com notes call the problem a question of Erdős and Hajnal and
+record Rödl's theorem for $\mathfrak{m}=\aleph_0$ and $r=3$. They say that
+Erdős and Hajnal asked more generally for an $f_r(\mathfrak{m})$ such that
+chromatic number at least $f_r(\mathfrak{m})$ forces a subgraph of chromatic
+number $\mathfrak{m}$ with no odd cycle of length at most $r$.
 
 **Source.** [erdosproblems.com/740](https://www.erdosproblems.com/740), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #740,

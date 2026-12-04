@@ -9,7 +9,7 @@ desc: |
   reduction of Hajnal's triple conjecture to a canonization statement with its
   gaps, and the reasons the mechanism does not reach Problems 1218 and 1167.
 created: 2026-09-28T08:01:38Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-04T06:09:59Z
 ---
 
 [[research/erdos_1219/_index|..]]
@@ -518,8 +518,7 @@ should be located on their pages before the route is built on.
 **Outcome.** Transfers conditionally: the endgame lemma reduces the
 conjecture to the canonization statement (C), of which the lemma supplies
 (P1) under $2^{\aleph_0}<\aleph_\omega$ and half of (P2), and nothing of
-(P3). Filed as the lead
-triple canonization for Hajnal's conjecture.
+(P3).
 
 ## Problem 1218: the negative triple relation under GCH
 
@@ -680,7 +679,7 @@ the two are disjoint in what they consume.
 - Hajnal's Conjecture 1A (on Problem 1219's page): transfers
   conditionally. The endgame lemma reduces it to the canonization statement
   (C); the lemma gives (P1) under $2^{\aleph_0}<\aleph_\omega$ and half of
-  (P2); (P3) is the gap. Lead filed.
+  (P2); (P3) is the gap.
 - Problem 1218: fails, regular resource and wrong direction; the implication
   from the difficult case of Problem 1167 is recorded, with the GCH premise
   proved by (T2); the two erdosproblems.com wordings are flagged.

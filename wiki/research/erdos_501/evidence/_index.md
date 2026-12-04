@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T07:17:15Z
-updated: 2026-10-08T01:30:39Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Evidence for the Problem 501 reconstructions
@@ -24,10 +24,10 @@ The folder holds the review records of
 [[research/erdos_501/evidence/verify/_index|verify/]]: independent focused
 reviews of each reconstruction page as it stood at 2026-09-28T05:03:27Z and one
 distinct grade of those reviews. No executable mathematical evidence is required
-for these reconstructions, which are read against the PDFs held by their library
-source cards,
+for these reconstructions, which are read against the PDFs named by their
+library source cards,
 [[../library/set_theory/glazer_2026_erdos_problem_501_after_adding_random_reals/_index|Glazer (2026)]]
 and
-[[../library/set_theory/lee_2026_relative_independence_erdos_problem_501/_index|Lee (2026)]].
+[[../library/set_theory/lee_2026_relative_independence_erdos_problem_501/_index|Lee (2026)]]; the library holds Glazer's PDF and not Lee's.
 These records confer no tier, no status change and no independently
 accepted whole-proof coverage.

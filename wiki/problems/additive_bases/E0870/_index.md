@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 870
@@ -40,13 +40,12 @@ Erdős meant representations by exactly $k$ terms. The pending claim answers onl
 erdosproblems.com's at-most-$k$ wording and does not address the source's
 version.
 
-**Status.** OPEN, the erdosproblems.com label. The derived standing departs from
-it because a pending full claim,
-[[problems/additive_bases/E0870/claims/2026_04_24_turturean|Turturean]], answers
-the erdosproblems.com wording no for every $k\ge3$. This makes the problem
-claimed as disproved. The claim is not accepted. Its Lean development is not
-built or audited here. One outside validation of it is reported on the problem's
-thread, and there is no refereed publication.
+**Status.** Claimed: a pending full claim,
+[[problems/additive_bases/E0870/claims/2026_04_24_turturean|Turturean]], claims
+the answer no to the erdosproblems.com wording for every $k\ge3$. The
+erdosproblems.com label was OPEN. The claim is not accepted. Its Lean
+development is not built or audited here. One outside validation of it is
+reported on the problem's thread, and there is no refereed publication.
 
 **Source.** [erdosproblems.com/870](https://www.erdosproblems.com/870), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #870,

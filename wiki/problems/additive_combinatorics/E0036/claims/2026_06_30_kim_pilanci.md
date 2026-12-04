@@ -20,7 +20,7 @@ links:
 - url: https://www.erdosproblems.com/36
   kind: discussion
 created: 2026-10-07T10:55:43Z
-updated: 2026-10-08T03:53:16Z
+updated: 2026-12-04T06:09:59Z
 ---
 
 ***
@@ -51,8 +51,8 @@ arXiv text.
 
 **Covers.** The lower bound alone: $c\ge0.37912$, strictly above White's
 $0.379005$. The claim does not determine $c$ and says nothing about the
-upper bound; the later and larger claimed lower bounds of
-[[problems/additive_combinatorics/E0036/claims/2026_07_20_price|Price]] and [[problems/additive_combinatorics/E0036/claims/2026_09_19_drynshock|Drynshock]] have their own pages.
+upper bound; the larger claimed lower bounds of
+[[problems/additive_combinatorics/E0036/claims/2026_06_29_price|Price]] and [[problems/additive_combinatorics/E0036/claims/2026_09_19_drynshock|Drynshock]] have their own pages.
 
 **Depends on.** [[problems/additive_combinatorics/E0036/claims/2022_01_14_white|White's claim page]]: the program this result
 strengthens is White's relaxation (White's Section 5 constraints), so the

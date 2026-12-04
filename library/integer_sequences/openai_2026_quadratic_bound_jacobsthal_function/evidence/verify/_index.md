@@ -5,7 +5,7 @@ desc: |
   Links the review of 2026-10-12 that carries the release's Lean bound on
   Jacobsthal's function to Problem 687's covering function.
 created: 2026-10-13T05:29:01Z
-updated: 2026-10-13T05:32:28Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Review of the covering-function deduction
@@ -28,6 +28,5 @@ $\omega(P(x))=\pi(x)$ and Chebyshev's bound, to $Y(x)\ll x^2/(\log x)^2$ for
 review the manuscript's prose proof, its Theorem 1.2 or the declaration
 `erdos_970_iterated_log`, and it confers no numerical tier.
 
-Edits to the filed record: on 2026-10-13 the record was filed with the
-report's private working paths replaced by plain descriptions; no repository
-path, scope, date or verdict changed.
+Edits to the filed record: the report's private working paths are replaced by
+plain descriptions; no repository path, scope, date or verdict changes.

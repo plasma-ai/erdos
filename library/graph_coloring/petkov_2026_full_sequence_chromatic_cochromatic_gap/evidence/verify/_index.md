@@ -7,7 +7,7 @@ desc: |
   the conditional amplifier, Proposition 9.7 seed interface and finite
   Lemma 9.2.
 created: 2026-09-10T10:45:33Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 # Verification of the conditional seed-amplification unit
@@ -87,4 +87,5 @@ Neither the upstream premise proofs nor any later estimate is accepted here.
 
 In the filed review, grade and source reading of the six-file subject and the
 filed Lemma 9.3 review and grade, the word for working storage and the working
-root is neutral; no statement, scope, date or verdict changes.
+root, and for the working locators, identities, paths, wrapper and originals,
+is neutral; no statement, scope, date or verdict changes.

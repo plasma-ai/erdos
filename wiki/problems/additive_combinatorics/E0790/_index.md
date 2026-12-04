@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 790
@@ -62,12 +62,13 @@ bound $l(n)\ll n(\log\log n)^{-1/2}$ had already answered in the negative, and
 the 1975 upper bound answers again. The erdosproblems.com source keys are [Er65,
 p. 188], [Er73, p. 130] and [Va99, 1.22].
 
-**Status.** Open, the erdosproblems.com label. The label was OPEN on 2026-09-18
-and on 2026-10-06. A full proof claim on the erdosproblems.com tab (13 September
-2026), declaring the use of GPT Astra, claims $l(n)\gg n/(\log n)^2$. It is
-recorded as a pending claim on
+**Status.** Claimed: a full proof claim by Samuel Korsky on the
+erdosproblems.com tab (13 September 2026), declaring the use of GPT Astra,
+claims $l(n)\gg n/(\log n)^2$, which would answer the second displayed question
+no. It is recorded as a pending claim on
 [[problems/additive_combinatorics/E0790/claims/2026_09_13_korsky|its claim page]].
-The erdosproblems.com commentary does not mention the claim.
+The erdosproblems.com label was OPEN on 2026-09-18 and on 2026-10-06. The
+erdosproblems.com commentary does not mention the claim.
 
 The bounds in hand come from the Theorem of Choi, Komlós and Szemerédi (Trans.
 Amer. Math. Soc. 212 (1975), refereed), an accepted partial claim on

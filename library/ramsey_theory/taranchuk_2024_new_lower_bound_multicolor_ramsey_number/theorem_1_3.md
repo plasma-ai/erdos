@@ -2,10 +2,10 @@
 name: ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/theorem_1_3
 title: "Theorem 1.3: k^2 + 2 ≤ r_k(C_4) for k a power of two"
 desc: |
-  The extension of the Lazebnik–Woldar lower bound for the multicolor
-  Ramsey number of the four-cycle from odd prime powers to powers of two.
+  The four-cycle bound r_k(C_4) ≥ k^2 + 2 for k a power of two, which
+  Lazebnik and Mubayi had proved in 2002 for every prime power k.
 created: 2026-09-17T16:20:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T04:41:05Z
 ---
 
 ***
@@ -67,8 +67,9 @@ cites as well known.
 ## Bears on
 
 - [[../wiki/problems/ramsey_theory/E0555/_index|Problem 555]]: the case $n=2$, where the
-  lower bound $k^2+2$ now holds for every prime power $k$ (odd ones
-  second-hand from Lazebnik and Woldar), against the Chung--Graham upper
-  bound $k^2+k+1$ recorded on erdosproblems.com.
+  theorem states again, for $k=2^e$, the lower bound $k^2+2$ that
+  [[ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|Lazebnik and Mubayi's Theorem 1]]
+  (2002, p. 2) proves for every prime power $k$, against the Chung--Graham
+  upper bound $k^2+k+1$ recorded on erdosproblems.com.
 - [[../wiki/problems/ramsey_theory/E0558/_index|Problem 558]]: the case $s=t=2$ of the
   general problem.

@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-13T12:25:21Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1139
@@ -36,19 +36,19 @@ statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24c
 ($\Omega(n)\le2$) read the wording, and the claimed construction uses it,
 counting a forced square factor $p^2$ as two prime factors.
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 23
-January 2026), with the explanation that the question cannot be settled by a
-finite computation. The derived standing is `claimed`. It comes from two pending
-full claims. One is the only entry on the erdosproblems.com proof-claims tab: a
-full claim by Liam Price, made with GPT Pro, as the tab gives it. The claim was
-first posted in the erdosproblems.com thread on 2026-06-19 and filed on the tab
-on 2026-07-15. erdosproblems.com did not accept it, and it is recorded as
-pending on [[problems/primes/E1139/claims/2026_06_19_price|Price's claim page]].
-The other is a Lean development by Linmiao Xu, registered in the Palomar
-registry on 6 October 2026, which proves the statement from the Green--Tao
-asymptotic for linear forms in primes, a published theorem it takes as a
-hypothesis; it is recorded as pending on
-[[problems/primes/E1139/claims/2026_10_05_xu|Xu's claim page]].
+**Status.** Claimed: two pending full claims assert the answer yes. One is the
+only entry on the erdosproblems.com proof-claims tab: a full claim by Liam
+Price, made with GPT Pro, as the tab gives it. The claim was first posted in the
+erdosproblems.com thread on 2026-06-19 and filed on the tab on 2026-07-15.
+erdosproblems.com did not accept it, and it is recorded as pending on
+[[problems/primes/E1139/claims/2026_06_19_price|Price's claim page]]. The other
+is a Lean development by Linmiao Xu, registered in the Palomar registry on 6
+October 2026, which claims the statement from the Green--Tao asymptotic for
+linear forms in primes, a published theorem it takes as a hypothesis; it is
+recorded as pending on
+[[problems/primes/E1139/claims/2026_10_05_xu|Xu's claim page]]. Bloom's catalog
+labeled the problem OPEN (page last edited 23 January 2026), with the
+explanation that the question cannot be settled by a finite computation.
 
 **Source.** [erdosproblems.com/1139](https://www.erdosproblems.com/1139),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1139,

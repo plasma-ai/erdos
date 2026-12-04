@@ -14,7 +14,7 @@ parts:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1040
@@ -37,11 +37,14 @@ as $f$ ranges over all polynomials of the shape $\prod (z-z_i)$ with $z_i\in F$.
 Is $\mu(F)$ determined by the transfinite diameter of $F$? In particular, is
 $\mu(F)=0$ whenever the transfinite diameter of $F$ is $\geq 1$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN. Its commentary (last
-edited 1 February 2026) credits Aletheia [Fe26] with the negative answer to the
-first question. The proof-claims tab carries three full proof claims on the
-second question, with AI systems named on the tab. They are by shlummi and by
-Declan Gessel (6 September 2026), and by Ioannis Tzachristas (9 September 2026).
+**Status.** Claimed: Ghosh and Ramachandran's examples answer the first question
+no, and four pending claims, by Tzachristas, shlummi, Gessel and Kitamura,
+assert that $\mu(F)=0$ whenever the transfinite diameter of $F$ is at least $1$.
+Bloom's catalog labeled the problem OPEN. Its commentary (last edited 1 February
+2026) credits Aletheia [Fe26] with the negative answer to the first question.
+The proof-claims tab carries three full proof claims on the second question,
+with AI systems named on the tab. They are by shlummi and by Declan Gessel (6
+September 2026), and by Ioannis Tzachristas (9 September 2026).
 
 The accepted partial claims are
 [[problems/analysis/E1040/claims/1958_12_01_erdos_herzog_piranian|the segment

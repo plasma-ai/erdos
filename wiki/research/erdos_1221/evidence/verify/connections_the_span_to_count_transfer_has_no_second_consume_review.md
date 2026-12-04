@@ -9,7 +9,7 @@ desc: |
   are not mathematical claims; one required correction, two suggested,
   three notes.
 created: 2026-09-28T19:23:26Z
-updated: 2026-09-28T19:23:26Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -47,12 +47,13 @@ Read, and at what depth:
   sections of the result pages theorem_1_1 (2026 preprint), theorem_2
   (balanced-stick preprint), inequality_4_3 and section_2_r_equals_1
   (1949 note).
-- The held PDFs: the 2026 preprint's text layer for the introduction and
+- The PDFs: the 2026 preprint's text layer for the introduction and
   the statements of (2.1), Lemma 2.1, Proposition 3.1, (6.1), Lemma 6.1,
   Proposition 6.4, Theorem 7.1 and Lemma 7.2; the balanced-stick
   preprint's Theorems 2 and 3 on p. 2 and its derivation paragraph on
   p. 9; the 1949 note's printed pages 14--16 on the page images (Sections
   1, 2 and 4, display (4.3)).
+
 - Guidance: `docs/verification.md` ("Whole-claim report", "Audit
   checklist", "Grading and claim standing"), `docs/approach_vetting.md`,
   `docs/evidence.md` ("Source fidelity") and `docs/math_authoring.md`.
@@ -372,15 +373,17 @@ of the ambient-space reading failed.
 - [[research/erdos_1221/clst25_theorem_2_reconstruction|Theorem 2 reconstruction]]:
   Theorem 3 imported (arcs of length $R/n$ hold $R\pm c\log R$ terms for
   $n\ge n_0(R)$), Theorem 2 derived for $r\ge2+c\log2$. Read in full;
-  source [ClSt25] held; Theorems 2 and 3 and the p. 9 paragraph checked
-  in the text layer.
+  source [ClSt25] not held in the library; Theorems 2 and 3 and the p. 9
+  paragraph checked in the text layer.
 - [[research/erdos_1221/dber49_inequality_4_3_reconstruction|Inequality (4.3) reconstruction]]:
-  the Section 4 count. Read in full; source [dBEr49] held, image-only;
+  the Section 4 count. Read in full; source [dBEr49] not held in the library,
+  image-only;
   Sections 1, 2 and 4 and display (4.3) read on the page images (printed
   pp. 14--16). The Section 2 description of the sequence $\log_2(2k-1)$
   mod $1$ (first $n$ terms $\log_2k$ mod $1$ for $n\le k\le2n-1$, gaps
   $\log_2((k+1)/k)$) is used for the witnesses of S2 and S4 and was
   checked by direct computation for $n\le8$.
+
 - The page's preamble and its Problem 255, 480 and 1221 sections:
   Proposition 255.1 (bounded counting error $K$ on arcs gives
   $nM_n^r\le r+K-1$ and $nm_n^r\ge r-K+1$), Proposition 480.1 (the

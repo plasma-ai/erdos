@@ -4,7 +4,7 @@ desc: |
   Exact historical subjects, separate reading scopes, documentary corrections and
   anchored-only standing.
 created: 2026-09-10T07:54:21Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -227,7 +227,7 @@ The following records the ten requested report corrections:
    was absent from the original report body.
 2. Attribute the first-person review and grade to distinct fresh-context
    roles. This filing author does not adopt either assessor's independence.
-3. Replace private paths with native relative locators and complete subject
+3. Replace working paths with native relative locators and complete subject
    hashes. Both reviewed pages are immutable opaque byte assets.
 4. Remove the failed preimage-check process transcript while preserving the
    two baseline digests and exact two-path patch scope.

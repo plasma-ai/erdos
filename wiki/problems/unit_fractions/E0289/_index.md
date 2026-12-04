@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 289
@@ -41,12 +41,9 @@ commentary explains the added condition, and the two readings have different
 status: the unrestricted one is answered in the erdosproblems.com discussion,
 the restricted one is the problem.
 
-**Status.** Labeled open on erdosproblems.com: the label was OPEN, and the page,
-accessed 2026-10-07, was last edited 22 September 2025. Bloom's catalog marked
-the problem as not resolvable by a finite computation. The standing derived from
-the claim pages is claimed, claim proved, because four full proof claims are
-pending. Three are on the erdosproblems.com proof-claim tab, dated 4 September,
-7 September and 26 September 2026
+**Status.** Claimed: four pending full proof claims assert the restricted
+statement. Three are on the erdosproblems.com proof-claim tab, dated 4
+September, 7 September and 26 September 2026
 ([[problems/unit_fractions/E0289/claims/2026_09_04_land|Land]],
 [[problems/unit_fractions/E0289/claims/2026_09_07_tang|Tang]],
 [[problems/unit_fractions/E0289/claims/2026_09_26_budden|Budden]]). Each
@@ -55,12 +52,14 @@ statement. The fourth is a Lean 4 proof of the statement by the LEAP prover
 agent, posted 1 October 2026 and linked by formal-conjectures since 7 October
 2026 ([[problems/unit_fractions/E0289/claims/2026_10_01_leap|LEAP]]). None is
 accepted by erdosproblems.com, a referee or a named mathematician. No build or
-review of any of them is recorded. No proof, disproof or accepted resolution of
-the restricted statement was found in the search dated 2026-09-17 UTC whose
-scope the Current assessment records. The unrestricted variant, in which
-intervals may repeat or overlap, is settled affirmatively by an argument in the
-erdosproblems.com discussion (Kovač, September 2025). The erdosproblems.com
-commentary adopts that argument.
+review of any of them is recorded. The erdosproblems.com label was OPEN, and the
+page, accessed 2026-10-07, was last edited 22 September 2025. Bloom's catalog
+marked the problem as not resolvable by a finite computation. No proof, disproof
+or accepted resolution of the restricted statement was found in the search dated
+2026-09-17 UTC whose scope the Current assessment records. The unrestricted
+variant, in which intervals may repeat or overlap, is settled affirmatively by
+an argument in the erdosproblems.com discussion (Kovač, September 2025). The
+erdosproblems.com commentary adopts that argument.
 
 **Source.** [erdosproblems.com/289](https://www.erdosproblems.com/289),
 accessed 2026-09-17: the problem page (OPEN, marked as not resolvable by a

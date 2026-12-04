@@ -8,7 +8,7 @@ desc: |
   is then unresolved, both repaired by a fixed-seed clause. Two required
   corrections.
 created: 2026-09-28T17:59:34Z
-updated: 2026-09-28T17:59:34Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -38,7 +38,7 @@ their reviewed standing; the Statement paragraphs of
 `wiki/problems/divisors/E0018/_index.md`,
 `wiki/problems/unit_fractions/E0304/_index.md` and
 `wiki/problems/unit_fractions/E0293/_index.md`; the provenance paragraphs of the
-two library cards; the held PDFs, namely Hughes (2026) p. 2 on the page
+two library cards; the PDFs, namely Hughes (2026) p. 2 on the page
 image (Theorem 2 as quoted, Corollary 3, Lemma 4) with the extracted text
 of pp. 1–3, and van Doorn (2026) pp. 2, 3 and 6 on the page images (Lemma
 3.1 with its proof, Lemma 5.1 with its proof) with the extracted text of
@@ -372,10 +372,13 @@ floor by $28$, consistently. The attack failed.
   Same standing (claimed results, reconstructed); read in full; checked
   against van Doorn pp. 4–6.
 - [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|Hughes (2026)]],
-  held: p. 2 read on the page image, pp. 1–3 in extracted text.
+  not held in the library: p. 2 read on the page image, pp. 1–3 in extracted
+  text.
 - [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|van Doorn (2026)]],
-  held: pp. 2, 3, 6 read on the page images, pp. 1, 4, 5 in extracted
+  not held in the library: pp. 2, 3, 6 read on the page images, pp. 1, 4, 5 in
+  extracted
   text. Lemma 5.1 (p. 6) states exactly S3 and is called well known there.
+
 - Wigert's maximal order of $\tau$, used by Lemma D in the form
   $\log\tau(n)\le(\log2+\eta(n))\log n/\log\log n$ with $\eta(n)\to0$: a
   classical theorem, not held in the library, imported by the page without

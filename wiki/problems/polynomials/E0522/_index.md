@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 522
@@ -36,7 +36,8 @@ $$
 
 almost surely?
 
-**Status.** OPEN (LEAN), the erdosproblems.com label on 2026-10-06 (page last
+**Status.** Claimed: five pending full claims, described below, assert the
+answer yes. The erdosproblems.com label was OPEN (LEAN) on 2026-10-06 (page last
 edited 06 December 2025). erdosproblems.com derives this label from the
 community database. On 2026-09-26 the database recorded a Lean formalization of
 a claimed proof (pull request 448 of teorth/erdosproblems, merged that day).

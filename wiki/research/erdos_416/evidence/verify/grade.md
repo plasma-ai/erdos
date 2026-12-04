@@ -7,7 +7,7 @@ desc: |
   corrections accepted as C1-C7, every other finding downgraded with its
   reason; no tier.
 created: 2026-09-28T06:36:54Z
-updated: 2026-09-28T08:20:57Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -44,7 +44,7 @@ names the commit above as its subject):
 "Audit checklist", in full; `docs/evidence.md` "Source fidelity" and
 "Mathematical review". The four reports in full, then the four pages in
 full. The source artifacts, wherever a finding needed adjudication: the
-five-page write-up held by
+five-page write-up, which the library does not hold, of
 [[../library/arithmetic_functions/kruer_kohlmeyer_2026_doubling_law_distinct_totient_values/_index|Kruer and Kohlmeyer (2026)]],
 its text layer for all five pages and page images of physical pages 2 and
 4 (the definition display and the sentence before Lemma 2.1, display (1)
@@ -55,7 +55,7 @@ preprint held by
 its text layer for all fifteen pages, read for Theorem 1.1, §§2–3,
 Proposition 6.1 and the reference list, without page images, since no
 adjudicated finding rests on a display the text layer could garble; the
-Ford paper held by
+Ford paper, which the library does not hold, of
 [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]],
 its text layer for physical pages 1–5 and 40–43, the page image of
 physical page 2 (Theorem 1) and the file's metadata date. Outside the
@@ -254,7 +254,7 @@ reference [14] on physical page 42 (the 1998 Ramanujan Journal paper) and
 its creation date of 31 October 2012; the preprint's reference list on
 page 15 and its display (2) on page 3; Theorem 1 on the Ford page image of
 page 2, which matches the page symbol for symbol. The sentence as written
-implies that the held text is the journal print and that the preprint's
+implies that the text is the journal print and that the preprint's
 source is a different text; the source-fidelity rule requires the version
 to be identified and an author's later revision distinguished. The
 reviewer's suggested finding F1, accepted as a correction with its
@@ -371,7 +371,7 @@ the theorem's truth beyond that implication.
 
 **The preprint's Theorem 1.1 page.** Fidelity: faithful with corrections
 (C5, C6, C7). The statement's three clauses, the consequence, the imported
-Ford statement and every locator match the preprint and the held Ford
+Ford statement and every locator match the preprint and the Ford
 text. Argument: sound; the reviewer's refutation charge failed
 (refutation-failed), and the grader re-derived Steps 1–7 and the dyadic
 identity.

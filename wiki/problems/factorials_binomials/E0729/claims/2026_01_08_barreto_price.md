@@ -1,5 +1,5 @@
 ---
-name: problems/factorials_binomials/E0729/claims/2026_01_10_barreto_price
+name: problems/factorials_binomials/E0729/claims/2026_01_08_barreto_price
 title: Barreto and Price's AI-generated proof for every C
 desc: |
   For every $C$ there is a $K$ such that infinitely many triples with
@@ -14,7 +14,7 @@ claim: proved
 scope: full
 evidence:
 - reviewed
-published: 2026-01-10
+published: 2026-01-08
 submitted: 2026-01-08
 links:
 - url: https://www.erdosproblems.com/forum/thread/729#post-2856
@@ -39,7 +39,7 @@ links:
   kind: discussion
   date: 2026-01-11
 created: 2026-10-07T07:17:07Z
-updated: 2026-10-08T03:54:16Z
+updated: 2026-10-17T21:49:34Z
 ---
 
 ***
@@ -101,7 +101,7 @@ Posted to the erdosproblems.com forum by Kevin Barreto on 10 January 2026:
 
 **The argument.** The proof adapts the argument for Problem 728 on the claim
 page
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|Barreto 2026]]:
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|Barreto 2026]]:
 there the carry count $\nu_p\binom{2m}{m}$ had to dominate
 $\max_{i\le k}\nu_p(m+i)$ for every prime, here it must exceed it by
 $\nu_p(k!)\approx k/(p-1)$ as well, which the same Chernoff-and-union-bound
@@ -116,11 +116,9 @@ and erdosproblems.com credits Barreto and Price (the forum user Leeham). Barreto
 posted the informal proof to the erdosproblems.com discussion thread on
 2026-01-08, saying they could not yet claim its full accuracy, a revised PDF
 later that day, and the Lean proof on 2026-01-10; the three postings are linked
-above, and the page is dated by the posting of the formally verified proof
-erdosproblems.com credits; the first post disclaimed accuracy, and the second
-said Barreto was fairly convinced the revised argument was right. A thread
-comment of 2026-01-10 judged the informal proof correct and located the defect
-in an earlier formalization attempt in a threshold doubled by the formalizer.
+above. A thread comment of 2026-01-10 judged the informal proof correct and
+located the defect in an earlier formalization attempt in a threshold doubled
+by the formalizer.
 
 **Formalization.** The Lean development linked above, in Boris Alexeev's
 repository of formalized Erdős problems at its pinned commits (the current
@@ -137,6 +135,13 @@ independent proof, and is linked as a preprint. This corpus has not built or
 audited the Lean development, so the page lists no `formalized` evidence.
 
 **Depends on.** No page of this wiki.
+
+**Dating.** The page is dated 8 January 2026 by Barreto's second post of that
+day (the second link), which gave the revised informal proof and said Barreto
+was fairly convinced it was right; the first post of the day (the first link)
+had given the first version and disclaimed its full accuracy. The Lean proof
+followed on 10 January 2026 (the third link); that later date is the day of
+the formal proof, not of the result.
 
 **Acceptance.** Thomas Bloom, the erdosproblems.com curator, marked the problem
 proved on the problem page (last edited 11 January 2026). The curator credits

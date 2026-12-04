@@ -6,7 +6,7 @@ desc: |
   source fidelity faithful and the reconstructed argument sound, with zero
   required corrections, one suggested labeling change and four notes.
 created: 2026-09-28T05:19:20Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -23,7 +23,7 @@ Frozen subject.
 `wiki/research/erdos_1221/dber49_inequality_5_7_reconstruction.md` as it stood
 on 2026-09-28T05:03:27Z, read from the committed text.
 
-Artifact and reading depth. The held PDF under
+Artifact and reading depth. The PDF under
 [[../library/analysis/debruijn_erdos_1949_sequences_points_circle/_index|the library card]]
 (five physical pages: a portal cover sheet, then printed pp. 14--17). The
 file is image-only; its text layer holds the cover sheet only, so every
@@ -265,15 +265,18 @@ this is recorded as a check performed, not as evidence.
 - Section 1 of the source (printed p. 14, physical page 2): the
   definitions of the intervals, of $M_n^r(a)$, $m_n^r(a)$, $\mu_r(a)$ and
   $\mu_r$ (greatest lower bound over all sequences), and the display
-  $nM_n^r(a)\ge r\ge nm_n^r(a)$. Held; read on the page image, clause by
+  $nM_n^r(a)\ge r\ge nm_n^r(a)$. Not held in the library; read on the page
+  image, clause by
   clause for these items. Interface used: the mean identity at stages
   $rn$ and $(r+1)n$, in the form $m\le r/k\le M$, re-derived above from
   the count of spans containing each interval.
 - Section 5 of the source (printed pp. 16--17, physical pages 4--5):
-  displays (5.1)--(5.7), footnote 3, and the connecting sentences. Held;
+  displays (5.1)--(5.7), footnote 3, and the connecting sentences. Not held in
+  the library;
   read clause by clause on the page images at two resolutions. Interface
   used: the statements of (5.1) and (5.7) and the printed argument, which
   the page follows.
+
 - The Section 2 result page (statement section, in that state): the value
   $\mu_1(a)=2$ for the sequence $\log_2(2k-1)$ mod $1$, cited by the page
   for sharpness at $r=1$. Held on the card; the Section 2 computation was

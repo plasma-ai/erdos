@@ -137,9 +137,10 @@ uv run --no-sync wiki update --path library
 uv run --no-sync wiki lint --path library
 uv run --no-sync wiki update --path docs
 uv run --no-sync wiki lint --path docs
-uv run --no-sync erdos gate --lean
+uv run --no-sync erdos gate
 ```
 
+Add `--lean` to the gate when you change `lean/`, as convention 06 requires.
 `erdos gate --lean` runs the complete repository battery and reports each leg.
 Without `--lean`, the Lean checks are visibly skipped; `--lean-if-changed` runs
 them only when the `lean/` tree differs from the validated-tree receipt

@@ -6,7 +6,7 @@ desc: |
   eight survive (refutation-failed), with zero required corrections, two
   suggested clarifications and five notes.
 created: 2026-09-28T18:33:16Z
-updated: 2026-10-07T21:41:29Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -52,7 +52,7 @@ at the same commit.
   [[../library/arithmetic_functions/kruer_kohlmeyer_2026_doubling_law_distinct_totient_values/_index|the write-up's card]]
   and its result page
   [[../library/arithmetic_functions/kruer_kohlmeyer_2026_doubling_law_distinct_totient_values/proposition_4_1|proposition_4_1]];
-  the held five-page write-up at pp. 2–4 (the application of Lemma 2.1,
+  the five-page write-up at pp. 2–4 (the application of Lemma 2.1,
   §3 "Concrete core records", Proposition 4.1, §§4.1–4.3, the start of §5)
   by text extraction. The provenance paragraphs of
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|the 2013 manuscript's card]]
@@ -60,10 +60,11 @@ at the same commit.
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/theorem_3_1|theorem_3_1]]
   and
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/theorem_3_3|theorem_3_3]];
-  the held 17-page manuscript at local pp. 5–6 (Section 3: the definition
+  the 17-page manuscript at local pp. 5–6 (Section 3: the definition
   of $P(x;k)$, Theorems A, B and C, Theorem 3.1 with its proof sketch,
   Lemma 3.2, Theorem 3.3) and local p. 10 (the proof of Theorem 1.2) by
   layout text extraction, the displayed bounds checked twice.
+
 - Guidance: the verification guide's sections "Grading and claim
   standing", "Audit checklist — the canonical failure modes", "Whole-claim
   report" and "Audit checklist"; the approach-vetting guide in full; the
@@ -315,7 +316,7 @@ that is exactly what W1 and W2 examine.
 ## Premises
 
 - **Proposition 4.1 of the write-up, interface only.** Statement as on the
-  reconstruction page and the proposition_4_1 result page; source the held
+  reconstruction page and the proposition_4_1 result page; source the
   five-page write-up of Kruer and Kohlmeyer (2026), p. 3, with §3 for the
   family (cores from records with a bounded tail and a decreasing prime
   list, one record selected per core, top prime above the record's primes,
@@ -323,12 +324,13 @@ that is exactly what W1 and W2 examine.
   for the collisions; standing: kernel acceptance of a Lean file that is
   not held, no prose proof. Used here only for what (4) counts; its truth
   is never consumed. Read at statement level, pp. 2–4.
+
 - **The reconstruction page's Step 2.** $V(y)\ge\pi(y+1)\ge c_0y/\log y$
   for $y\ge2$ by the injection $p\mapsto p-1$ and Chebyshev's lower bound
   for $\pi$; the page was independently reviewed as it stood on
   2026-09-28T05:03:27Z with corrections applied since; used in W1. Read in
   full.
-- **The 2013 manuscript** of Pollack, Pomerance and Treviño, held 17-page
+- **The 2013 manuscript** of Pollack, Pomerance and Treviño, 17-page
   copy, whose card records its provenance and states that the journal
   pagination is not assigned to the copy. Consumed: the definition of
   $P(x;k)$ and the split $P=P_0+P_1$ through Theorem A (local p. 5);
@@ -337,6 +339,7 @@ that is exactly what W1 and W2 examine.
   sentence in the proof of Theorem 1.2 (local p. 10). Statement level, with
   the derivation on p. 10 re-done. Refereed source; the result pages
   theorem_3_1 and theorem_3_3 restate Theorems 3.1 and 3.3 faithfully.
+
 - **Problem statements** of E1003, E1004 and E0249, statement blocks only,
   read in full.
 - **Lead pages.** The native-note lead: frontmatter (`candidate`,

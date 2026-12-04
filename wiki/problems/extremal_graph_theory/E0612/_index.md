@@ -12,7 +12,7 @@ status: claimed
 claim: disproved
 parts: [i, ii]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T18:26:41Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 612
@@ -83,14 +83,10 @@ instance makes that part false: part (i) is false from $r=2$ on, and part (ii)
 holds at $r=1$ by Theorem 2 and is open beyond. The divisibility conditions are
 part of the statement, and the $O(1)$ may depend on $r$ and $\delta$.
 
-**Status.** Bloom's catalog labeled the problem OPEN. Read as the two questions
-of the Statement (modified), part (i) is disproved and part (ii) is open. The
-frontmatter standing, claimed, disproved, is derived from the claim pages: part
-(i) is settled by an accepted refutation, and part (ii) only by the pending
-refutations recorded below. This standing departs from erdosproblems.com's OPEN
-only by counting those pending refutations, which no outside review has
-accepted. It agrees with the label that no accepted claim settles part (ii). It
-becomes solved, disproved if either refutation of part (ii) is accepted.
+**Status.** Claimed: read as the two questions of the Statement (modified), part
+(i) is disproved, and two pending claims, recorded below, assert refutations of
+part (ii), which no outside review has accepted. Bloom's catalog labeled the
+problem OPEN.
 
 Part (i) is false for every $r\ge2$ and every $\delta>2(r-1)(3r+2)(2r-3)$ with
 $(r-1)(3r+2)\mid\delta$. This is Theorem 6 of the arXiv preprint of Czabarka,

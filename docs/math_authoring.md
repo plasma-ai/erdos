@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-10-19T20:47:03Z
+updated: 2026-12-04T04:37:52Z
 ---
 
 # math_authoring
@@ -360,6 +360,11 @@ within `wiki/`, the mdformat hook excludes the LaTeX-bearing corpus pages named
 above (the problem folders with their claim pages, research and theory) and the
 generated `wiki/lemmas.md` and `wiki/standing.md`; the problem area indexes and
 this guidance wiki stay formatter-owned.
+
+Prose is written in American spelling: pages, guides, code comments, docstrings
+and printed messages alike. A quotation, the title of a source and its
+bibliographic entry, a code identifier, a link target, a file name and a URL
+keep their own spelling.
 
 ### Maintenance
 

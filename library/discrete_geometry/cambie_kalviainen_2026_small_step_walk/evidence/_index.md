@@ -5,7 +5,7 @@ desc: |
   Records the accepted independent source-proof review, exact native subjects,
   and remaining limits for the Gaussian walk construction.
 created: 2026-09-09T01:21:03Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Evidence for the Cambie–Kalviainen walk
@@ -33,8 +33,8 @@ external theorem or native L-claim premise.
 ## Exact reviewed subjects
 
 These snapshots preserve the native Markdown text before review-standing and
-generated-metadata changes, exact apart from the PDF's SHA-256 value removed
-from the source digest copy on 2026-10-02. Relative links inside the snapshots
+generated-metadata changes, exact apart from the PDF's SHA-256 value, removed
+from the source digest copy. Relative links inside the snapshots
 refer to their original page locations. Their source-path mapping is also
 retained in the review.
 

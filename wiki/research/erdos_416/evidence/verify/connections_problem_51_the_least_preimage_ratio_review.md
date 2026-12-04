@@ -10,7 +10,7 @@ desc: |
   proof defective, statement unresolved. Three required corrections, two
   suggested, three notes.
 created: 2026-09-28T18:31:55Z
-updated: 2026-09-28T20:46:21Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -51,9 +51,10 @@ line 563. The section files no lead page; its outcome is "Fails".
   its references entry for Guy's B36.
 - The Ford (1998) card
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|ford_1998_distribution_totients]]
-  (provenance and results paragraphs), the held conversion at Theorem 8
+  (provenance and results paragraphs), the conversion at Theorem 8
   (lines 148–154) and the closing paragraphs of its §7 (lines 1573–1577),
-  and PDF pages 4 and 39 of the held paper as page images.
+  and PDF pages 4 and 39 of the paper as page images.
+
 - The Guy (2004) card
   [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
   (opening paragraph) and the text layer of PDF page 157 (printed p. 139),
@@ -329,11 +330,12 @@ $x<f_{\min}(v)\le Kv$, so $v>x/K$. Both hold.
 
 ## Premises
 
-- **Ford (1998), Theorem 8 and §7**, held PDF (pages 4 and 39 read as page
+- **Ford (1998), Theorem 8 and §7**, PDF (pages 4 and 39 read as page
   images; conversion lines 148–154 and 1573–1577), refereed source at
   statement level. Interface used: the definition of $V(x;k)$; the list of
   witnesses and the two sentences about $k=6$ and Carmichael's conjecture.
   The theorem's implied constant is not used by the section.
+
 - **(F8) import paragraph** of the page: statement-level import of the
   above; the witness $d=54$ is verified in the Problem 417 section and was
   re-verified here (preimages $81$ and $162$, by the sieve and by the
@@ -349,8 +351,9 @@ $x<f_{\min}(v)\le Kv$, so $v>x/K$. Both hold.
   reviewer's subject): Lemma 417.1(a), re-derived here; the computation
   paragraph, reproduced here; the pair-family bullet, read for S3.
 - **Problem 51 page**, Statement section: the formulation of S1; its
-  references entry for Guy's B36, checked against the held PDF's text layer
+  references entry for Guy's B36, checked against the PDF's text layer
   at PDF page 157.
+
 - **Guy (2004)**, B36, printed p. 139: the $\epsilon$ form of the question.
 - **Elementary facts** used without source: $\varphi(m)\le m$;
   $m/\varphi(m)=\prod_{p\mid m}p/(p-1)$; $\varphi(2m)=\varphi(m)$ for odd

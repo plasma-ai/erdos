@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 593
@@ -26,14 +26,13 @@ updated: 2026-10-08T17:47:46Z
 **Statement.** Characterize those finite 3-uniform hypergraphs which appear in
 every 3-uniform hypergraph of chromatic number $>\aleph_0$.
 
-**Status.** Bloom's catalog labeled the problem OPEN. Its proof-claims tab
-carries two full proof claims, both found with AI systems and both with Lean
-developments. erdosproblems.com shows no verdict on either, and its label was
-unchanged (proof-claims thread accessed 2026-10-06). The derived standing
-departs from the label. The two claims are pending full claims that give the
-same characterization, recorded on their claim pages, so the problem is claimed
-as answered. Neither claim is refereed or reviewed by anyone the record names,
-so neither is accepted.
+**Status.** Claimed: two pending full claims, by Eric Li and by Samuil Petkov,
+recorded on their claim pages, give the same characterization of these
+hypergraphs. Bloom's catalog labeled the problem OPEN. The erdosproblems.com
+proof-claims tab carries two full proof claims, both found with AI systems and
+both with Lean developments. erdosproblems.com shows no verdict on either, and
+its label was unchanged (proof-claims thread accessed 2026-10-06). Neither claim
+is refereed or reviewed by anyone the record names, so neither is accepted.
 
 **Source.** [erdosproblems.com/593](https://www.erdosproblems.com/593), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #593,

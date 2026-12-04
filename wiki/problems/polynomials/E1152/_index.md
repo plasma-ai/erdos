@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1152
@@ -31,17 +31,16 @@ if $p_n$ is a sequence of polynomials, with degrees $\deg p_n<(1+\epsilon(n))n$,
 such that $p_n(x_{kn})=f(x_{kn})$ for all $1\leq k\leq n$, then $p_n(x)\not\to
 f(x)$ for almost all $x\in [-1,1]$?
 
-**Status.** OPEN, the erdosproblems.com label (page last edited 23 January 2026;
-the problem page and its proof-claims tab accessed 2026-10-06). The derived
-standing departs from this label: the problem is claimed as proved, because the
-tab carries one pending full proof claim. The claim is by Qiyuan Gu, submitted
-2026-09-04 with a Zenodo write-up. As the tab discloses, the write-up was
-drafted using GPT 6 Astra, running on top of GPT 5.6 Sol and Claude Fable 5.1.
-It claims to answer the question yes in a stronger form: for any array and any
-excess degree $r_n=o(n)$, some continuous $f$ makes every sequence of
-interpolants $p_n$ of degree at most $n+r_n$ satisfy
-$\limsup_n\lvert p_n(x)\rvert=\infty$ at almost every $x$. The claim is
-recorded, unadopted, on
+**Status.** Claimed: the erdosproblems.com proof-claims tab carries one pending
+full proof claim, by Qiyuan Gu, submitted 2026-09-04 with a Zenodo write-up,
+which claims the answer yes. The erdosproblems.com label was OPEN (page last
+edited 23 January 2026; the problem page and its proof-claims tab accessed
+2026-10-06). As the tab discloses, the write-up was drafted using GPT 6 Astra,
+running on top of GPT 5.6 Sol and Claude Fable 5.1. It claims to answer the
+question yes in a stronger form: for any array and any excess degree $r_n=o(n)$,
+some continuous $f$ makes every sequence of interpolants $p_n$ of degree at most
+$n+r_n$ satisfy $\limsup_n\lvert p_n(x)\rvert=\infty$ at almost every $x$. The
+claim is recorded, unadopted, on
 [[problems/polynomials/E1152/claims/2026_09_04_gu|its claim page]]. It stays
 pending since no outside review or refereed publication of it is known. For a
 fixed $\epsilon>0$ the opposite holds for suitable arrays. As the

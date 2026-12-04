@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 670
@@ -35,14 +35,13 @@ also admits a reading uniform in $d$; he adds that the conjecture is settled
 only on the line, and Ho [Ho26, Remark 9] states that the fixed-dimension
 question remains open for every $d\ge2$.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 17
-April 2026). The case $d=1$ is the pending partial claim on
+**Status.** Claimed: John Tripodo's pending full claim asserts a negative answer
+under this page's reading, with sets in $\mathbb R^{29}$ of diameter below
+$0.998n^2$ for arbitrarily large $n$
+([[problems/distance_problems/E0670/claims/2026_10_12_tripodo|claim page]]).
+Bloom's catalog labeled the problem OPEN (page last edited 17 April 2026). The
+case $d=1$ is the pending partial claim on
 [[problems/distance_problems/E0670/claims/1997_05_22_erdos|Erdős's proof on the line]].
-John Tripodo's pending full claim asserts a negative answer under this page's
-reading, with sets in $\mathbb R^{29}$ of diameter below $0.998n^2$ for
-arbitrarily large $n$
-([[problems/distance_problems/E0670/claims/2026_10_12_tripodo|claim page]]), so
-the standing derived from the claim pages is claimed.
 
 **Source.** [erdosproblems.com/670](https://www.erdosproblems.com/670), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #670,

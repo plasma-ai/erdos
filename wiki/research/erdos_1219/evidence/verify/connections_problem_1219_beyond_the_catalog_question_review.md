@@ -9,7 +9,7 @@ desc: |
   as is the sentence that (T3) needs the non-constancy hypothesis; one
   required correction, two suggested, two notes.
 created: 2026-09-28T19:12:06Z
-updated: 2026-09-28T20:42:32Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -52,9 +52,10 @@ section targets [[problems/set_theory/E1219/_index|Problem 1219]].
   [[../library/set_theory/shelah_1975_notes_partition_calculus/theorem_1_2|theorem_1_2]],
   the card
   [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]],
-  and PDF p. 4 (printed p. 1260) of the held Shelah scan as a page image:
+  and PDF p. 4 (printed p. 1260) of the Shelah scan as a page image:
   the printed statement of Theorem 1.2, Corollary 1.3 and the Remark after
   it were checked clause by clause.
+
 - `docs/verification.md` (Report contract, Grading and claim standing,
   Audit checklist, and the Erdos-specific Whole-claim report and Audit
   checklist), `docs/approach_vetting.md`, `docs/evidence.md` "Source
@@ -367,10 +368,12 @@ author-recorded. No defect.
   $\kappa\to(\kappa)^2_2$, $\langle2^\mu:\mu<\lambda\rangle$ not eventually
   constant and eventually $\ge\lambda$; conclusion $\chi\to(\lambda)^2_2$.
   Used once, in the right-to-left direction of S1, within its hypotheses.
-  Source: Shelah (1975), Theorem 1.2, printed p. 1260, held; the printed
+  Source: Shelah (1975), Theorem 1.2, printed p. 1260, not held in the library;
+  the printed
   statement was read on the page image, and the bound $\ge\lambda$ is the
   one the printed proof uses. Read depth: statement checked, reconstruction
   read in full; its proof is not re-verified here.
+
 - **Lemma 1.1** (reconstruction page). Not consumed by the section except
   through Theorem 1.2; interface read only.
 - **Corollary 1.3** (reconstruction page). Consumed only in the Target

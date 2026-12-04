@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 524
@@ -43,13 +43,12 @@ Sawhney read it: for almost every $t$, the signs are independent Rademacher
 variables, and the question asks for the almost sure lower envelope of
 $M_n(t)$, the upper envelope being Salem and Zygmund's.
 
-**Status.** OPEN (the erdosproblems.com label; page last edited 27 December
-2025). The derived standing, claimed and answered, departs from the label
-because of a pending full claim.
+**Status.** Claimed:
 [[problems/polynomials/E0524/claims/2026_04_21_letwin_sawhney|Letwin–Sawhney 2026]],
-an arXiv preprint announced on the thread on 2026-04-24, determines the almost
-sure lower envelope. Together with Salem and Zygmund's upper envelope, that
-answers the question. A partial claim precedes it.
+an arXiv preprint announced on the thread on 2026-04-24, claims the almost sure
+lower envelope, which together with Salem and Zygmund's upper envelope would
+answer the question. The erdosproblems.com label was OPEN (page last edited 27
+December 2025). A partial claim precedes the preprint.
 [[problems/polynomials/E0524/claims/2026_01_30_chojecki|Chojecki 2026]], a note
 posted on the thread on 2026-01-30, reproves the upper envelope and finds the
 lower-envelope scale along a sparse subsequence. Neither claim is refereed,

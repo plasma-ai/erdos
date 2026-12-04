@@ -7,7 +7,7 @@ desc: |
   monochromatic four-cycle, built from a difference set modulo k^2-k+1 when
   k-1 is a prime power; erdosproblems.com's bound R_k(C_4) > k^2-k+1.
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-07T15:37:17Z
+updated: 2026-12-04T05:11:05Z
 ---
 
 ***
@@ -65,10 +65,11 @@ $q^2+q+1$ for every prime power $q$, cited as well known. Nothing else.
   power, with the hypothesis as printed; it is the "known lower bound" that p.
   166 calls "fairly close" to
   [[ramsey_theory/chung_graham_1975_multicolor_ramsey_numbers_complete_bipartite/corollary_1|Corollary 1]]'s
-  $k^2+k+1$. Lazebnik and Woldar's $k^2+2$ for odd prime powers $k$ and
-  Taranchuk's for $k=2^e$ later improved the lower bound when $k$ itself is
-  a prime power; neither applies when $k-1$ is a prime power and $k$ is not
-  (for example $k=6$).
+  $k^2+k+1$. Lazebnik and Woldar's $k^2+2$ for odd prime powers $k$, which
+  [[ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|Lazebnik and Mubayi's Theorem 1]]
+  (2002) extended to every prime power $k$, later improved the lower bound
+  when $k$ itself is a prime power; it does not apply when $k-1$ is a prime
+  power and $k$ is not (for example $k=6$).
 - [[../wiki/problems/ramsey_theory/E0558/_index|Problem 558]]: the lower half of the
   $K_{2,2}$ case; with Corollary 1 it gives $r(K_{2,2};k)=(1+o(1))k^2$ for
   all $k$ once the monotonicity of $r(G;k)$ in $k$ and the density of prime

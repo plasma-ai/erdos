@@ -8,7 +8,7 @@ desc: |
   downgraded to optional or rejected, and the lead's route is reviewed. No tier
   is assigned and no status changes.
 created: 2026-09-28T19:37:42Z
-updated: 2026-09-28T19:37:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -55,7 +55,7 @@ absolute threshold); the library page
 [[../library/analysis/debruijn_erdos_1949_sequences_points_circle/section_2_r_equals_1|Section 2]]
 whole; the contents list of
 [[../library/number_theory/chung_1984_irregularities_distribution/_index|the chapter's card]];
-[[problems/discrepancy/E0255/_index|Problem 255]] whole. Held sources: the 1949
+[[problems/discrepancy/E0255/_index|Problem 255]] whole. Sources: the 1949
 note, image-only, PDF p. 2 (printed p. 14) rendered and read for Section
 1, the remark naming the 1945 theorem and the opening of Section 2; the
 1984 chapter, image-only, PDF p. 2 (printed p. 182) rendered and read for
@@ -286,13 +286,14 @@ change to what it proves or attributes.
   bullet closes with "none is in the sources read", which supplies the
   scope; "in the sources held" may be added in both places.
 - **255 F5 (note):** downgraded to optional. The content the section
-  gives the 1945 theorem matches the held part VI, p. 63 (the supremum
+  gives the 1945 theorem matches the part VI, p. 63 (the supremum
   over anchors "cannot remain bounded"), read here in the text layer; the
   1949 note names the theorem without stating it (p. 14, read on the
   image); a citation of part VI for the statement may be added. The
   interval-circle identification is harmless: a sequence in $[0,1]$ with
   counting error at most $K$ on intervals has at most $K$ terms equal to
   $1$, so moving them to $0$ changes every count by at most $K$.
+
 - **480 F2 (suggested):** downgraded to optional. The sentence is
   literally about the identity embedding, where the wrap gap is a genuine
   obstruction, and it stands. The review's scaled embedding is verified:

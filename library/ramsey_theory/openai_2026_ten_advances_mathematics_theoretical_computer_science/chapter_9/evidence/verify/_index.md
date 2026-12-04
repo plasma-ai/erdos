@@ -5,7 +5,7 @@ desc: |
   Records reviews and distinct grades for the lower-bound route and the
   premise-relative elementary factorial upper implication.
 created: 2026-09-09T01:21:03Z
-updated: 2026-10-18T10:10:48Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Independent verification of Chapter 9's lower and upper routes
@@ -54,11 +54,15 @@ passed a fresh fidelity review and hand-check before it was filed; that
 review did not extend to the finite computational proof or change the
 lower route's standing.
 
-Edits to the filed records: on 2026-10-13 the snapshots
-`upper_reviewed_chapter_index.md` and `upper_reviewed_openai_digest.md` were
-edited in place to name the reviewer and grader by their model, GPT-6,
-without the tool harness, as `docs/verification.md` allows; no path, scope,
-date or verdict changed. On 2026-10-18 the lower-route review's description
-was edited to say that it names its exact native subjects, since the eight
-snapshots its table maps (`../assets/reviewed_*.md`) are not held in the
-repository; no path, scope, date or verdict changed.
+Edits to the filed records: the snapshots `upper_reviewed_chapter_index.md` and
+`upper_reviewed_openai_digest.md` are edited in place to name the reviewer and
+grader by their model, GPT-6, without the tool harness, as
+`docs/verification.md` allows; no path, scope, date or verdict changes. The
+lower-route review's description is edited to say that it names its exact
+native subjects, since the eight snapshots its table maps
+(`../assets/reviewed_*.md`) are not held in the repository; no path, scope,
+date or verdict changes.
+
+In the filed upper-bound source reading, the sentence on the OpenAI PDF says
+that the library does not hold it; no statement, check, scope, date or verdict
+changes.

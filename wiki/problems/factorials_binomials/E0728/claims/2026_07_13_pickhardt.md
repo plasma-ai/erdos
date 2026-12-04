@@ -28,7 +28,7 @@ links:
   kind: formalization
   date: 2026-07-13
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-08T03:53:57Z
+updated: 2026-12-04T04:36:37Z
 ---
 
 ***
@@ -40,7 +40,7 @@ triples of positive integers $(a,b,n)$ with
 $\varepsilon n\le a,b\le(1-\varepsilon)n$,
 $a!\,b!\mid n!\,(a+b-n)!$ and $C_1\log n<a+b-n<C_2\log n$, the same
 statement as on the accepted claim page
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|Barreto 2026]].
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|Barreto 2026]].
 Two manuscripts posted on 2026-07-13 to the erdosproblems.com discussion thread
 by Jeff Pickhardt (forum user JPickhardt), the claimant here, whose title pages
 name Pickhardt and the Paratelligent Research Agent as authors, say they prove

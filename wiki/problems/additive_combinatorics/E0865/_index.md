@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 865
@@ -29,25 +29,25 @@ distinct $a,b,c\in A$ such that $a+b,a+c,b+c\in A$.
 
 **Formulation.** The erdosproblems.com wording (page last edited 2 July 2026).
 The three members are distinct and their three pairwise sums must lie in $A$; a
-sum may coincide with the third member. Writing $f_3(N)$ for the least size of $A\subseteq\{1,\ldots,N\}$
-that forces such a triple (the resolving paper's notation; erdosproblems.com's
-$f_k(N)$ with $k=3$), the statement asks for $f_3(N)\le\tfrac58N+C$ for
-large $N$. The interval example $[N/8,N/4]\cup[N/2,N]$ has
-$\tfrac58N+2$ members for $8\mid N$ and contains no such triple (two
-members of the upper interval sum to more than $N$; two distinct members
-of the lower interval sum to a number strictly between $N/4$ and $N/2$), so
-$f_3(N)\ge\tfrac58N+2$ along those $N$ and the constant $5/8$ cannot be
-lowered. The question is the case $k=3$ of the Erdős--Sós conjecture on
-$k$ members with all $\binom k2$ pairwise sums in $A$ (below). Erdős posed
-the $5/8$ threshold in 1972 ("we suspect that $\varepsilon_3=\tfrac1{24}$,
-or more precisely: If $k>\tfrac{5n}8+c$ then there are three $a$'s ...";
-[Er72], printed p. 82) and again in 1992 as a conjecture made
-with Sós "about two years ago" ([Er92c], printed p. 40, whose
-display reads "$1\le a_1<a_2<\cdots<a_t\le2n$, $t=\tfrac{5n}8+O(1)$" while
-its examples $\tfrac n8\le t\le\tfrac n4$ and $\tfrac n2\le t\le n$ live in
-$[1,n]$; the printed $2n$ is carried over from the preceding sentence and
-erdosproblems.com's range $\{1,\ldots,N\}$ is the one the examples fit). The
-erdosproblems.com source keys are [Er72], [CES75] and [Er92c].
+sum may coincide with the third member. Writing $f_3(N)$ for the least size of
+$A\subseteq\{1,\ldots,N\}$ that forces such a triple (the resolving paper's
+notation; erdosproblems.com's $f_k(N)$ with $k=3$), the statement asks for
+$f_3(N)\le\tfrac58N+C$ for large $N$. The interval example
+$[N/8,N/4]\cup[N/2,N]$ has $\tfrac58N+2$ members for $8\mid N$ and contains no
+such triple (two members of the upper interval sum to more than $N$; two
+distinct members of the lower interval sum to a number strictly between $N/4$
+and $N/2$), so $f_3(N)\ge\tfrac58N+2$ along those $N$ and the constant $5/8$
+cannot be lowered. The question is the case $k=3$ of the Erdős--Sós conjecture
+on $k$ members with all $\binom k2$ pairwise sums in $A$ (below). Erdős posed
+the $5/8$ threshold in 1972 ("we suspect that $\varepsilon_3=\tfrac1{24}$, or
+more precisely: If $k>\tfrac{5n}8+c$ then there are three $a$'s ..."; [Er72],
+printed p. 82) and again in 1992 as a conjecture made with Sós "about two years
+ago" ([Er92c], printed p. 40, whose display reads
+"$1\le a_1<a_2<\cdots<a_t\le2n$, $t=\tfrac{5n}8+O(1)$" while its examples
+$\tfrac n8\le t\le\tfrac n4$ and $\tfrac n2\le t\le n$ live in $[1,n]$; the
+printed $2n$ is carried over from the preceding sentence and erdosproblems.com's
+range $\{1,\ldots,N\}$ is the one the examples fit). The erdosproblems.com
+source keys are [Er72], [CES75] and [Er92c].
 
 **Status.** PROVED (LEAN). The standing is derived from the
 [[problems/additive_combinatorics/E0865/claims/2026_06_28_cipollini|claim page]],
@@ -83,8 +83,8 @@ accessed 2026-09-18: the problem page (PROVED
 verified in Lean; last edited 2 July 2026; source keys [Er72], [CES75],
 [Er92c]; commentary crediting the solution to Cipollini and GPT Pro;
 the indicator
-"Formalised statement? Yes" and an OEIS entry listed as possible), its eleven-comment
-discussion thread (29 August 2025 to 6 July 2026) and its empty
+"Formalised statement? Yes" and an OEIS entry listed as possible), its
+eleven-comment discussion thread (29 August 2025 to 6 July 2026) and its empty
 proof-claim tab. Cite as: T. F. Bloom, Erdős Problem #865,
 https://www.erdosproblems.com/865, accessed 2026-09-18.
 
@@ -300,20 +300,18 @@ corpus holds no build of either, so neither gives formalized evidence.
   lines; `import Mathlib`, no other import). It defines
   `HasTriple A` (distinct `a b c ∈ A` with the three sums in `A`) and
   `IsTripleFree A`, the negation of `HasTriple A`, the folded sets `lowSums`,
-  `highSums`, `collisions`, the hypothesis `FoldedOK`, the folding sets `Xset`, `Yset`,
-  `Bset`, `Eset`, and proves `folded_additive` (Lemma 2.1),
+  `highSums`, `collisions`, the hypothesis `FoldedOK`, the folding sets `Xset`,
+  `Yset`, `Bset`, `Eset`, and proves `folded_additive` (Lemma 2.1),
   `folding_lemma` (Lemma 3.1), `even_bound` (display (6)),
   `erdos865_upper_bound : 8 * A.card ≤ 5 * N + 53` for triple-free
-  `A ⊆ Icc 1 N`, `erdos865_contains_triple`, `erdos865_threshold`, the
-  sharpness theorems `sharpSet_card`, `sharpSet_tripleFree`, `sharpness`,
-  and
+  `A ⊆ Icc 1 N`, `erdos865_contains_triple`, `erdos865_threshold`, the sharpness
+  theorems `sharpSet_card`, `sharpSet_tripleFree`, `sharpness`, and
   `erdos_865 : (∃ C : ℕ, ∀ N A, A ⊆ Icc 1 N → IsTripleFree A → 8 * A.card ≤ 5 * N + C) ∧ (∀ M ≥ 1, ∃ A ⊆ Icc 1 (8 * M), IsTripleFree A ∧ 8 * A.card = 5 * (8 * M) + 16)`;
-  it contains no `sorry` and no `axiom` declaration, and its closing
-  comment records `#print axioms erdos_865` as `propext`,
-  `Classical.choice` and `Quot.sound`. Its docstring credits the theorem
-  to Cipollini and GPT-5.5 Pro [Ci26]. The constant $53$ is the preprint's
-  $\tfrac54H+6$ for
-  $N\le2H=N+1$ cleared of denominators.
+  it contains no `sorry` and no `axiom` declaration, and its closing comment
+  records `#print axioms erdos_865` as `propext`, `Classical.choice` and
+  `Quot.sound`. Its docstring credits the theorem to Cipollini and GPT-5.5 Pro
+  [Ci26]. The constant $53$ is the preprint's $\tfrac54H+6$ for $N\le2H=N+1$
+  cleared of denominators.
 - `mrricky22/erdos-865-lean` (the repository named in the paper's
   acknowledgments): a Lake project with seven modules under
   `RequestProject/` (`Defs`, `FoldedAux`, `FoldedMain`, `Folding`,

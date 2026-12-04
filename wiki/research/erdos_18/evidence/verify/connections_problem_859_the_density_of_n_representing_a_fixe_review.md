@@ -8,7 +8,7 @@ desc: |
   the status report is outside the read set; two suggested wording findings,
   one note, zero required corrections.
 created: 2026-09-28T18:10:16Z
-updated: 2026-09-28T18:10:16Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -47,8 +47,9 @@ Read, and at what depth:
 - The provenance paragraph of
   [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|the van Doorn (2026) card]],
   the Statement section of its Proposition 4.1 result page, and physical
-  pp. 5–6 of the held PDF in text extraction (Proposition 4.1, its proof and
+  pp. 5–6 of the PDF in text extraction (Proposition 4.1, its proof and
   Lemma 5.1).
+
 - `docs/verification.md` sections "Grading and claim standing", "Audit
   checklist" (shared and Erdos-specific) and "Whole-claim report";
   `docs/approach_vetting.md`; `docs/evidence.md` "Source fidelity";
@@ -235,8 +236,9 @@ the read set and were not verified (F3).
   (author-recorded reconstruction of a claimed result); read in full. The
   section uses only the interval $x\le n<x^2$ and the existence of the chain's
   first term above $x$. Library: the Statement section of the result page and
-  physical p. 5 of the held PDF (text extraction) agree with the
-  reconstruction's statement; held.
+  physical p. 5 of the PDF (text extraction) agree with the
+  reconstruction's statement; not held in the library.
+
 - [[research/erdos_18/doorn_lemma_3_1_reconstruction|Lemma 3.1 (van Doorn), reconstruction]]:
   Definitions (practical numbers, $h$) and Statement read; standing
   *claimed*; only the definitions are consumed by the section.
@@ -251,7 +253,8 @@ the read set and were not verified (F3).
 - Library card
   [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|van Doorn (2026)]]:
   provenance paragraph read (seven-page PDF, printed and PDF pages coincide,
-  not refereed, not on arXiv as of 2026-09-27); held.
+  not refereed, not on arXiv as of 2026-09-27); not held in the library.
+
 - Explicit assumptions of this review: natural density is meant by "density"
   (W1 shows $S_t$ has one); the one-summand reading of "sum of distinct
   divisors" (Strongest attack).

@@ -7,7 +7,7 @@ desc: |
   focused review records, five corrections are accepted, the other findings are
   downgraded or rejected with reasons, and no tier is assigned.
 created: 2026-09-28T06:35:46Z
-updated: 2026-09-28T08:22:56Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -50,7 +50,7 @@ the pages' characterizations of other records.
   and durable evidence", "Report contract", "Grading and claim standing",
   "Whole-claim report" and both "Audit checklist" sections, in full;
   `docs/evidence.md` "Source fidelity".
-- The van Doorn note, the seven-page PDF held by
+- The van Doorn note, the seven-page PDF, which the library does not hold, of
   [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|van Doorn (2026)]]:
   all seven pages in the layout text extraction; physical p. 4 (the
   definitions of $Q$ and $t$, Lemma 3.3 and its proof) on a 150 dpi page
@@ -59,13 +59,14 @@ the pages' characterizations of other records.
   and the logarithm convention; pp. 2–3 for Lemma 3.1 and Lemma 3.2; p. 5
   for Corollary 3.4, the Section 4 opening and Proposition 4.1; p. 6 for
   the end of that proof and the Section 5 choice $p_*=3$.
-- Hughes (2026), the five-page PDF held by
+- Hughes (2026), the five-page PDF, which the library does not hold, of
   [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|Hughes (2026)]]
   (arXiv:2609.10902v1): all five pages in the layout text extraction;
   physical p. 2 (Theorem 2, display (1), the monotonicity sentence,
   Corollary 3 with its proof, Lemma 4 with its proof, the opening of
   Section 3) on a 150 dpi page image; p. 1 for the logarithm convention and
   Theorem 1; pp. 3–5 for the two ranges, the endgames and Remarks 5 to 7.
+
 - The provenance, Read status and Bears on paragraphs and the Overview of
   the van Doorn card; the Price card in full
   ([[../library/divisors/price_2026_sparse_divisor_sums/_index|Price (2026)]]);
@@ -75,7 +76,7 @@ the pages' characterizations of other records.
   [[problems/divisors/E0018/_index|Problem 18]].
 - The 1993 Berend–Harmse paper, the Tenenbaum–Yokota and Yokota papers and
   the Price write-up are not held and were not read; every finding about
-  them is adjudicated against the held preprints' own text.
+  them is adjudicated against the preprints' own text.
 
 **Standard applied.** A finding is accepted as a correction when the page
 states something false about the source or about what its argument
@@ -98,7 +99,7 @@ printed beside the two commissioned sections; a sibling reconstruction page
 printed whole; file names of sibling reviews in a directory listing. By the
 content test, nothing in any report could only have come from these
 exposures, and no attack direction or finding followed them: every
-derivation is made from the held PDF, every fidelity finding cites the
+derivation is made from the PDF, every fidelity finding cites the
 PDF's own text, and the two findings that touch other records (Lemma 3.2
 F1, Theorem 1.1 F2) rest on the note's text and on the card's provenance
 paragraph, which was allowed. All disclosed exposures are ruled immaterial.

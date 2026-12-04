@@ -3,12 +3,12 @@ name: research/erdos_15/evidence/verify/lemma_3_2_reconstruction_review
 title: "Independent review of the Lemma 3.2 reconstruction"
 desc: |
   Focused independent review of the Lemma 3.2 reconstruction against the
-  held arXiv v3 PDF: faithful with corrections, with two required
+  arXiv v3 PDF: faithful with corrections, with two required
   corrections (the regime condition on display (3.8) and the missing
   largeness hypothesis on d in the statement), one suggested correction
   and three notes.
 created: 2026-09-28T05:33:30Z
-updated: 2026-09-28T08:24:35Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -25,8 +25,8 @@ stood on 2026-09-28T05:03:27Z, read in full from the committed text. The page
 under review is
 [[research/erdos_15/lemma_3_2_reconstruction|Lemma 3.2 reconstruction]].
 
-Artifact: the sixteen-page arXiv v3 PDF (23 August 2023, 365,554 bytes)
-held beside the library card
+Artifact: the sixteen-page arXiv v3 PDF (23 August 2023, 365,554 bytes), which
+the library does not hold, of the library card
 [[../library/primes/tao_2023_convergence_alternating_series_erdos_assuming_hardy/_index|Tao (2023)]],
 whose provenance paragraph records the fetch. Physical pages 7--10 were
 read in full, at depth: text extraction with layout, and page images
@@ -303,14 +303,15 @@ Attacks that failed:
   Stated on the page, not held, and not used anywhere on the page (F4).
 - The pair singular-series average, the source's (3.14) on p. 9:
   $2\sum_{0<h_1<h_2\le H}\mathfrak S(\{h_1,h_2\})\le H^2$ for all
-  sufficiently large integers $H$. Held only as the source's statement,
-  read from the p. 9 image at depth; the source in turn cites the
+  sufficiently large integers $H$. Not held in the library; only the source's
+  statement, read from the p. 9 image at depth; the source in turn cites the
   asymptotic $H^2-H\log H+O(H)$ to unpublished work with a full proof in
   its reference [2] (M. J. Croft, Proc. London Math. Soc. (3) 30 (1975))
   and a sharper form in its reference [16] (H. L. Montgomery and
   K. Soundararajan, Comm. Math. Phys. 252 (2004)), neither held nor read.
   The page names the input as imported; this review did the same and
   rederived only the passage from the asymptotic to the inequality.
+
 - Elementary facts used and rederived: $|\log(1-u)+u|\le u^2$ on
   $[0,1/2]$; $\sum_{n>w}n^{-2}\le1/\lfloor w\rfloor\le2/w$ for $w\ge1$;
   $|e^{ct}-1|\le e^{|c|}t$ for $0\le t\le1$; the nonnegativity of every

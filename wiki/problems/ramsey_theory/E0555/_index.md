@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:55:27Z
+updated: 2026-12-04T04:40:52Z
 ---
 
 # Problem 555
@@ -127,6 +127,14 @@ as: T. F. Bloom, Erdős Problem #555, https://www.erdosproblems.com/555, accesse
   [[../library/ramsey_theory/li_lih_2009_multi_color_ramsey_numbers_even_cycles/_index|li_lih_2009_multi_color_ramsey_numbers_even_cycles]];
   result page
   [[../library/ramsey_theory/li_lih_2009_multi_color_ramsey_numbers_even_cycles/theorem_1|Theorem
+  1]].
+- [LaMu02] Lazebnik, F. and Mubayi, D., New lower bounds for Ramsey numbers of
+  graphs and hypergraphs. Adv. in Appl. Math. 28 (2002); the copy read is the
+  authors' manuscript dated June 11, 2005. Theorem 1, p. 2, with its lower
+  bounds proved as Theorem 4, p. 3. Library home:
+  [[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/_index|lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs]];
+  result page
+  [[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|Theorem
   1]].
 - [Tar24] Taranchuk, V., A new lower bound for the multicolor Ramsey number
   $r_k(K_{2,t+1})$. arXiv:2411.14364 (v1 21 November 2024; v2 23 November 2024).
@@ -248,13 +256,17 @@ paper that their reference list (p. 527) marks "to appear", and that condition
 is theirs, not the published theorem's. erdosproblems.com states the upper bound
 for every $k$, omitting the printed $k>1$, which is needed since $R_1(C_4)=4$.
 Lazebnik and Woldar's $R_k(C_4)\ge k^2+2$ for odd prime powers $k$ (known
-second-hand from Taranchuk's p. 2) and
+second-hand from [LaMu02] p. 2 and Taranchuk's p. 2) was extended to every
+prime power $k$ by
+[[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|Lazebnik and Mubayi's Theorem 1]]
+(manuscript p. 2, proved as Theorem 4 on p. 3; Adv. in Appl. Math. 28 (2002),
+refereed; the journal text was not read), so $k^2+2\le R_k(C_4)\le k^2+k+1$ for
+every prime power $k$.
 [[../library/ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/theorem_1_3|Taranchuk's Theorem 1.3]]
-(arXiv v1 p. 3; preprint) for $k=2^e$ give $k^2+2\le R_k(C_4)\le k^2+k+1$ for
-every prime power $k$; Taranchuk's p. 7 records equality $R_k(C_4)=k^2+2$ for
-$k=2,3,4$ and the open case $27\le R_5(C_4)\le29$. The arXiv listing's v2
-comment says Taranchuk's result had already been proved by Lazebnik and Mubayi;
-that paper's reference was not located.
+(arXiv v1 p. 3; preprint) states the case $k=2^e$ again, and the arXiv
+listing's v2 comment says the result had already been proved by Lazebnik and
+Mubayi. Taranchuk's p. 7 records equality $R_k(C_4)=k^2+2$ for $k=2,3,4$ and
+the open case $27\le R_5(C_4)\le29$.
 
 **Search scope.** The status rests on these routes;
 none found a general determination or a proof claim.
@@ -265,8 +277,8 @@ none found a general determination or a proof claim.
 - The primary sources, at the pages stated: [ErGr75] pp. 521--523; [Er81c] pp.
   9--14; [DJR17] pp. 1--3 and 12; [BoEr73] pp. 53--54; [Tar24] pp. 1--3 and 7;
   [JeSk21] p. 2; and, after the search, [ChGr75] pp. 164--169 (pp.
-  166--167 for the $C_4$ results) and [LiLih09] pp. 114--118 (p. 115 for Theorem
-  1).
+  166--167 for the $C_4$ results), [LiLih09] pp. 114--118 (p. 115 for Theorem
+  1) and [LaMu02] pp. 1--6 (pp. 2--3 for Theorems 1 and 4).
 - arXiv: the API listing for 1606.00762 (v1--v3, DOI), 1801.04128 (v1 only,
   abstract) and 2411.14364 (v1, v2 with its comment); the metadata search
   `abs:Ramsey AND abs:"even cycles"` restricted to multicolor terms (9

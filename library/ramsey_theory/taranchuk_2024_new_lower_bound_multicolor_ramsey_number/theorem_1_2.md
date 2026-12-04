@@ -6,7 +6,7 @@ desc: |
   within k + 1, from an edge decomposition of a complete graph into copies
   of a K_{2,t+1}-free graph.
 created: 2026-09-17T16:20:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T04:41:05Z
 ---
 
 ***
@@ -30,7 +30,10 @@ The Chung--Graham bound is second-hand here (their paper is not held). Page
 2 records the earlier lower bound (1),
 $tk^2-c_tk^{3/2}\log k\le r_k(K_{2,t+1})$, which the result of Axenovich,
 Füredi and Mubayi "roughly implies" for large $k$, and which the theorem
-sharpens by removing the lower-order term.
+sharpens by removing the lower-order term. Lazebnik and Mubayi had proved the
+same bound, under the same hypothesis, as the lower bound of their
+[[ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|Theorem 1]]
+(2002, p. 2; proved as Theorem 4, p. 3).
 
 **Source.** V. Taranchuk, *A new lower bound for the multicolor Ramsey number
 $r_k(K_{2,t+1})$*, arXiv:2411.14364v1 (21 November 2024; title page dated 22
@@ -62,6 +65,6 @@ Lazebnik and Woldar (the paper's [11]).
 ## Bears on
 
 - [[../wiki/problems/ramsey_theory/E0558/_index|Problem 558]]: the case $s=2$, pinned to
-  within $k+1$ for $t$ and $k$ powers of the same prime, subject to the
-  preprint qualification and the author's own note that the result was
-  already known.
+  within $k+1$ for $t$ and $k$ powers of the same prime by Lazebnik and
+  Mubayi's Theorem 1; this theorem states its lower bound again, and the
+  author's own note says the result was already known.

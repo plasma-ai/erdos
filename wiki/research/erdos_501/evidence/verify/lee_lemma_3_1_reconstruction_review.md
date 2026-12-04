@@ -6,7 +6,7 @@ desc: |
   2026-09-28T05:03:27Z: source fidelity faithful and the reconstructed argument
   sound, with no required corrections, one suggested correction and two notes.
 created: 2026-09-28T06:20:17Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -259,10 +259,12 @@ inequality.
   series; monotonicity and additivity of the integral of nonnegative
   measurable functions; monotonicity of $\nu$. All standard, all checked
   in the derivations above.
-- **The source.** Lee (2026), second version, held; pp. 3--4 read in full
+- **The source.** Lee (2026), second version, not held in the library; pp. 3--4
+  read in full
   in text and image; no gap or misprint found in Lemma 3.1, its proof or
   the derivation of (11). The first version's Section 3 opening and
   reference list were read in the text layer only.
+
 - **Local claims.** None consumed: the page cites no `L<n>` claim and no
   other reconstruction as an input; the Lemma 2.1 page is its consumer,
   and no batch acceptance order applies.
@@ -285,7 +287,8 @@ and the second version's [3]), which use a different numbering (1D(e),
 2E) and are cited for the equiconsistency statement, not for 543C. The
 sentence's main claim, that the first version imported the inequality
 instead of proving it, is correct. Proposed replacement: "The first
-version, also held, took the inequality from Kunen's theorem as stated in
+version, also not held in the library, took the inequality from Kunen's theorem
+as stated in
 Fremlin's *Measure Theory*, Volume 5, 543C (its Theorem 3.1, reference
 [3]) instead of proving it; the labels here are the second version's."
 

@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 786
@@ -85,23 +85,21 @@ reading and kept the problem OPEN until the distinct-factor reading is settled
 ([forum post 4060](https://www.erdosproblems.com/forum/thread/786#post-4060),
 2 February 2026).
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 11 April
-2026; proof-claim tab accessed 2026-10-06). That label describes the
-distinct-factor reading as unsettled. The standing derives from the claim pages
-and judges the Statement (modified). The full claim
-[[problems/integer_sequences/E0786/claims/2026_09_28_li|Li 2026]] was submitted
-to the erdosproblems.com proof-claim tab on 28 September 2026, and its
-manuscript was posted on arXiv the same day (2609.37471v1). It is declared as
-produced with GPT-6 Astra and GPT-5.6 Sol (OpenAI) and Claude (Anthropic). It
-asserts negative answers to both questions under the distinct-factor reading.
-The partial claim
+**Status.** Claimed: the full claim
+[[problems/integer_sequences/E0786/claims/2026_09_28_li|Li 2026]] asserts
+negative answers to both questions under the distinct-factor reading, the
+Statement (modified). Bloom's catalog labeled the problem OPEN (page last edited
+11 April 2026; proof-claim tab accessed 2026-10-06). That label describes the
+distinct-factor reading as unsettled. The full claim was submitted to the
+erdosproblems.com proof-claim tab on 28 September 2026, and its manuscript was
+posted on arXiv the same day (2609.37471v1). It is declared as produced with
+GPT-6 Astra and GPT-5.6 Sol (OpenAI) and Claude (Anthropic). The partial claim
 [[problems/integer_sequences/E0786/claims/2026_09_06_gessel|Gessel 2026]] of 6
 September 2026 asserts the density bound $7/8$ for the first question under the
 same reading. erdosproblems.com has not acted on either claim, and neither has a
 referee or named reviewer. No Lean development of either has been built or
-audited in this corpus. So the full claim is `claimed`, and the problem's
-standing is claimed, disproved. Ruzsa's negative answers to both questions under
-the distinct-factor reading are reported in [Er80] without a proof or a proof
+audited in this corpus. Ruzsa's negative answers to both questions under the
+distinct-factor reading are reported in [Er80] without a proof or a proof
 citation. The erdosproblems.com commentary suspects that they came from a
 confusion of the two conventions. They are a report of an unpublished result
 rather than a posted claim, so they have no claim page. Progress below records

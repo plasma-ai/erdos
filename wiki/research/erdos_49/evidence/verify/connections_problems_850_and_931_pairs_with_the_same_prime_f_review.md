@@ -8,7 +8,7 @@ desc: |
   over integers j where it is stated for natural numbers j and applies it
   without fixing the sign convention. Two suggested rewordings, four notes.
 created: 2026-09-28T18:21:14Z
-updated: 2026-09-28T18:21:14Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -33,7 +33,7 @@ paragraphs (lines 1--57) and its "Notation and the inputs used" (lines
 58--111) as inputs; the Lemma 3.2 reconstruction page in full as a premise;
 the Statement portions of the two problem pages, through their References
 and Formalization entries; the source card's provenance and read-status
-paragraphs and the held manuscript PDF, pp. 5--7 on the text layer
+paragraphs and the manuscript PDF, pp. 5--7 on the text layer
 (Theorem A, Lemma 3.2 with its proof, Theorem 3.3 and the start of its
 proof); `docs/verification.md` "Grading and claim standing", "Audit
 checklist -- the canonical failure modes", "Whole-claim report" and "Audit
@@ -240,11 +240,12 @@ infinitely many solutions, which is open (F2).
   corrections applied since; taken as established at that standing; read in
   full. The section consumes it outside its stated domain (F1).
 - Pollack, Pomerance and Treviño, *Sets of monotonicity for Euler's
-  totient function*, Lemma 3.2, p. 6 of the held author manuscript on
+  totient function*, Lemma 3.2, p. 6 of the author manuscript on
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|its card]];
   pp. 5--7 read on the text layer. The statement there counts natural
   numbers $j$ and matches the reconstruction; its proof is the injection
   used above.
+
 - Evertse, *On equations in $S$-units and the Thue--Mahler equation*,
   Invent. Math. 75 (1984), Theorem 1: not held; imported at the interface
   the reconstruction records, at most $3\cdot7^{1+2\#S}$ solutions of
@@ -255,7 +256,8 @@ infinitely many solutions, which is open (F2).
   [[problems/diophantine_problems/E0931/_index|Problem 931]], Statement portions read
   in the subject state. The Guy 2004 entries in their reference lists supplied
   the two-condition family and the block example used as witnesses; both were
-  verified by hand arithmetic, and the held Guy PDF was not opened.
+  verified by hand arithmetic, and the Guy PDF was not opened.
+
 - The connections page's opening, standing, outcomes and Notation
   sections, read as inputs; they define neither $\gamma$ nor $\omega$
   (F6).

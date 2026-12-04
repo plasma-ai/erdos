@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:27:39Z
-updated: 2026-10-03T01:54:44Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Evidence for the Problem 1171 reconstructions
@@ -27,8 +27,8 @@ independent focused review of each page as it stood on 2026-09-28T05:03:27Z
 and one distinct grade. No
 executable evidence is required or held: the pages reconstruct a source proof
 whose steps are an induction on the number of colors and a restriction to an
-initial segment, checked by reading. The source PDF is held by its library
-source card
+initial segment, checked by reading. The library does not hold the source PDF;
+its library source card is
 [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/_index|Gao (2026)]].
 Rendered page images are disposable reading aids, not proof inputs. This
 evidence confers no tier and changes no status.

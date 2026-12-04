@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:35:46Z
-updated: 2026-10-08T01:30:39Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Evidence for the Problem 18 reconstructions
@@ -25,7 +25,7 @@ The folder holds the review records of
 [[research/erdos_18/evidence/verify/_index|verify/]]: ten independent focused
 reviews of the reconstruction pages as they stood at 2026-09-28T05:03:27Z and
 one distinct grade of the ten reports. No executable evidence is required: every
-page is an algebraic or analytic reconstruction checked by hand against the held
+page is an algebraic or analytic reconstruction checked by hand against the
 PDFs, which sit under their library source cards,
 [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|van Doorn (2026)]]
 and

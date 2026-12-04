@@ -7,7 +7,7 @@ desc: |
   No required corrections; three suggested precision corrections and three
   notes.
 created: 2026-09-28T18:46:20Z
-updated: 2026-09-28T20:42:19Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -41,7 +41,7 @@ library card
 [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/_index|Gao (2026)]]
 and the Statement section of its
 [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/lemma_2_1|Lemma 2.1 result page]];
-the held four-page PDF of that source, all pages by text extraction and
+the four-page PDF of that source, all pages by text extraction and
 pages 2 and 4 on page images (Lemma 2.1 with its proof; Remark 3.2); and the
 guidance pages named in the commission (`docs/verification.md`, sections
 "Whole-claim report", "Audit checklist" and "Grading and claim standing";
@@ -166,7 +166,7 @@ type $3$.
   provenance. "Fact 1 of the lemma page is stated for ordinal targets" and
   "The lemma page merges the colors $0$ and $1$ and renames the rest" match
   the lemma page; "Steps 2 and 3 of the theorem page" are the restriction
-  and reading-back steps as described; the held source states Lemma 2.1 for
+  and reading-back steps as described; the source states Lemma 2.1 for
   an ordinal $\alpha$ (p. 2) and Remark 3.2 (p. 4) as the reconstruction
   page reports. The sentence placing (T1) and (T2) "on the reconstruction
   pages" overstates: those pages carry fact 1 and the restriction principle
@@ -223,7 +223,7 @@ and an $e$-color-$1$ triangle maps onto a $d_j$-color-$1$ triangle; neither
 exists. The step is sound.
 
 **W3: the equivalence over order types that are not ordinals.** The lemma
-page states Lemma 2.1 for an ordinal $\alpha$, and the held source does the
+page states Lemma 2.1 for an ordinal $\alpha$, and the source does the
 same (p. 2). For a linear order type $\alpha$ that is not well ordered, the
 forward direction of S7 is obtained inside the section twice over: as the
 contrapositive of S6, since a witness for the $k$-color negative relation
@@ -323,13 +323,15 @@ stated; only its attribution is imprecise (F3).
   back in $\omega_1^2$) and the closing paragraph stating restriction for
   any $\alpha$ with a subset of order type $\beta$, ordinal targets. Same
   standing. S2 is re-proved here rather than imported.
-- **Gao (2026)**, the held deposit, cited through the lemma page. Held; read
+- **Gao (2026)**, the deposit, cited through the lemma page. Not held in the
+  library; read
   by text extraction of all four pages and on the page images of pp. 2 and 4.
   Lemma 2.1 (p. 2) is stated for an ordinal $\alpha$ with the two-color
   hypothesis, and Remark 3.2 (p. 4) restates the lemma as stability of
   $\alpha\to(\alpha,3)^2$ under adding finitely many colors with target $3$.
   Standing per its library card: unrefereed deposit, proofs followed, no
   independent review.
+
 - **Folder index**, cited for (T3). Excluded from the read set and not read;
   (T3) is verified as the constant case of (T4) (F5).
 - **Problem statements.** Problem 1171 asks

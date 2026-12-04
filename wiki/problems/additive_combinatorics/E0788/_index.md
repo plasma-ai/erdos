@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 788
@@ -40,16 +40,16 @@ $[2n,4n)$ and $[n,2n)$ and Erdős and erdosproblems.com the open ones; the
 conventions differ by at most one element in each interval and the asymptotic
 statements are unaffected. The erdosproblems.com source key is [Er73].
 
-**Status.** Open, the erdosproblems.com label. The label was OPEN on 2026-09-18
-and on 2026-10-06. A full proof claim on the erdosproblems.com tab (19
-July 2026) claims
+**Status.** Claimed: a full proof claim by Shouqiao Wang on the
+erdosproblems.com tab (19 July 2026) claims
 $c\sqrt{n\log n}\le f(n)\le n^{1/2+O((\log\log n/\log n)^{1/3})}$, hence
-$f(n)=n^{1/2+o(1)}$. The abstract of its manuscript ends "This proposed solution
+$f(n)=n^{1/2+o(1)}$. The erdosproblems.com label was OPEN on 2026-09-18 and on
+2026-10-06. The abstract of the claim's manuscript ends "This proposed solution
 was found by GPT-5." The erdosproblems.com commentary does not adopt the claim.
 It is recorded as a pending full claim on
 [[problems/additive_combinatorics/E0788/claims/2026_07_19_wang|its claim page]],
 with the manuscript's own provenance and its Lean development, which the corpus
-has not built. The frontmatter standing derives from that pending claim.
+has not built.
 
 The bounds in hand are $n^{1/2}\ll f(n)\le n^{3/5+o(1)}$. The lower bound is
 elementary. It comes from the greedy argument of Baltz, Schoen and Srivastav (p.

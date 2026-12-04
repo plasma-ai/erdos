@@ -9,7 +9,7 @@ desc: |
   required corrections; one suggested correction to the sentence on the
   role of the reversed pairs; two notes.
 created: 2026-09-28T18:26:11Z
-updated: 2026-09-28T18:27:17Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -54,10 +54,11 @@ restatement.
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/theorem_1_2|Theorem 1.2 page]]
   (see exposures); the lead of the card
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]].
-- Held PDFs: the Pollack, Pomerance and Treviño author manuscript, pp. 1--2
+- PDFs: the Pollack, Pomerance and Treviño author manuscript, pp. 1--2
   and 7--10 on the text layer and p. 10 on the page image; the published
   Tao paper, printed pp. 793--794 and 811 on the text layer and p. 794 on
   the page image.
+
 - Rules: `docs/verification.md` ("Whole-claim report", both audit
   checklists, "Grading and claim standing"), `docs/approach_vetting.md`,
   `docs/evidence.md` ("Source fidelity"), `docs/math_authoring.md`.
@@ -74,7 +75,8 @@ the web.
    Source, References and Formalization; the Status paragraph is standing
    text. Only the Statement paragraph was used. The Status paragraph's
    account of which clauses are settled was not relied on; the review
-   derives that below from the held statements.
+   derives that below from the statements.
+
 2. The Theorem 1.2 result page of the Pollack, Pomerance and Treviño card
    was read whole, including its Consequence, Read depth, Proof pointer,
    Dependencies and Bears on parts; the Bears on part ends with an
@@ -308,22 +310,25 @@ bounds' business. This is Finding F1.
   p. 7 and confirmed there on the text layer; its input (D), Erdős's
   $W(x)=x/(\log x)^{1+o(1)}$, not needed here since (F) gives $W(N)=o(N)$.
   Source: Pollack, Pomerance and Treviño, author manuscript, Theorem 1.2
-  p. 2, proof p. 10; held; p. 2 on the text layer, p. 10 on the page
-  image.
+  p. 2, proof p. 10; not held in the library; p. 2 on the text layer, p. 10 on
+  the page image.
 - **Lemma 5.1 reconstruction** (author-recorded; read in full). Interface:
   absolute $c>0$, $x_0$; for $x\ge x_0$ and every $S\subseteq[1,x]$ with
   $\varphi$ nondecreasing on $S$,
   $\#(\mathcal W(x)\setminus\varphi(S))\ge cW(x)$.
   Used here for strict $S$, which satisfy the hypothesis. Its Step 1 also
-  gives $W(x)\ge c_DZ(x)$. Source: manuscript p. 9; held; text layer.
+  gives $W(x)\ge c_DZ(x)$. Source: manuscript p. 9; not held in the library;
+  text layer.
+
 - **Lemma 4.1, Theorem 3.1, Theorem 3.3, Lemma 3.2 reconstructions**
   (Statement sections only): consumed only through the two pages above;
   interfaces as the page's (L4), (T1), (T3) record them. Lemma 4.1 and
   Theorem 3.1 are partial reconstructions, which the section inherits by
   citation and does not strengthen.
 - **(F) Ford's Theorem 1**: $V(x)=Z(x)e^{O(1)}$ for large $x$, from the
-  Ford (1998) card lead; PDF held, not reread. Used for $W\le V\ll Z$ and
-  $W(N)=o(N)$.
+  Ford (1998) card lead; PDF not held in the library, not reread. Used for
+  $W\le V\ll Z$ and $W(N)=o(N)$.
+
 - **Tao's Theorem 1.1**: for all $x\ge10$,
   $M(x)\le(1+O((\log_2x)^5/\log x))\,x/\log x$, hence
   $\pi(x)\le M(x)\le(1+O((\log_2x)^5/\log x))\pi(x)$, $M$ the weak
@@ -376,10 +381,11 @@ bounds' business. This is Finding F1.
 - **S1** (clause identification): refutation-failed. The paraphrase of
   clause (i) is faithful to the statement under its only tenable reading,
   modulo the $N\ge2$ range (F2); clauses (ii) and (iii) are settled by the
-  held statements (Tao's Theorem 1.1 with the strict transfer; the
+  statements (Tao's Theorem 1.1 with the strict transfer; the
   injectivity bound with (F)). Whether clause (i) is open is not certified
   by this review, which ran no literature search; no held source in the
   read set settles it and the exact count to $10^7$ found no counterexample.
+
 - **S2** (nothing on the page bears on clause (i); the lead's "nothing
   transfers"): refutation-failed. Checked against every shared input and
   the section's own argument; the other sections were not read, and their
@@ -400,6 +406,6 @@ Limitations: the folder index and the other sections were outside the read
 set, so "the elementary reason on the folder index" was re-derived rather
 than compared; Lemma 4.1 and Theorem 3.1 stand as partial reconstructions,
 and the section inherits that standing through the two results it cites;
-the openness of clause (i) rests on the held sources and the reviewer's
+the openness of clause (i) rests on the sources and the reviewer's
 finite check, not on a dated search. This focused review assigns no tier
 and changes no status.

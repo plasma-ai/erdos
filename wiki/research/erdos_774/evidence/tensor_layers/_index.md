@@ -5,7 +5,7 @@ desc: Exact 3-by-5 tensor-layer certificates give a three-color obstruction, a t
 tags: [E0774, computational, proved, tensor]
 sources: []
 created: 2026-09-18T00:04:10Z
-updated: 2026-10-13T04:56:43Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Exact small tensor tests for the coloring threshold
@@ -36,7 +36,7 @@ intersection sizes below are reproduced, and that both colors of the second
 example reach intersection zero by their tenth layer; a failed clause exits
 nonzero. The layer lists come from
 [Ramsey–Graham, *Planar Sidonicity and quasi-independence for multiplicative subgroups of the roots of unity*, Example 7.3 and Appendix (printed pages 356 and 358)](../../../../../library/analysis/ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/_index.md),
-checked in the held copy at those pages. The checker verifies the data rather
+checked in the copy at those pages. The checker verifies the data rather
 than assuming the reported computational outcome.
 
 ## Checked witnesses

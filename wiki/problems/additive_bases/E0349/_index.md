@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T22:19:33Z
+updated: 2026-12-04T06:09:59Z
 ---
 
 # Problem 349
@@ -200,9 +200,8 @@ The Problem 354 research folder's
 that the Yu--Chen two-ray descent does not transfer to single rays, that
 Proposition 11 of Geneson's preprint as reconstructed there gives arbitrarily
 large $t$ with every $\lfloor t\gamma^n\rfloor$ even at every Pisot or Salem
-base whose minimal polynomial has $P(1)\le-3$, and, in the lead
-small_base_two_ray_distance_divergence,
-a question at rational bases below the golden ratio whose negative outcome would
+base whose minimal polynomial has $P(1)\le-3$, and, as a next investigation, a
+question at rational bases below the golden ratio whose negative outcome would
 give an incomplete ray there.
 
 ## Known Results

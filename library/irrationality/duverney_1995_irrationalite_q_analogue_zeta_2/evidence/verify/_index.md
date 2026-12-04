@@ -7,7 +7,7 @@ desc: |
   premises, the distinct grade that passed it, and the earlier focused
   statement-fidelity record of the note's extraction pages of 2026-09-17.
 created: 2026-09-17T08:37:16Z
-updated: 2026-12-04T01:49:46Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Verification of the Duverney (1995) reconstructions
@@ -61,3 +61,7 @@ permits redistribution.
 
 In the filed reconstruction grade, words of the run's vocabulary are replaced
 by neutral ones; no statement, scope, date or verdict changes.
+
+In the filed reconstruction review, the sentence on how the two PDFs are
+identified says that the library holds the Duverney 1993 PDF and not the
+Duverney 1995 one; no statement, check, scope, date or verdict changes.

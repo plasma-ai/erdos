@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 489
@@ -36,18 +36,16 @@ $$
 
 exists (and is finite)?
 
-**Status.** The erdosproblems.com label was OPEN. The frontmatter standing
-derives from a pending full claim, and it departs from the label for that
-reason. That claim was posted to the erdosproblems.com proof-claims tab on 15
-July 2026 by Colin Snyder, produced with GPT 5.6 (custom harness), as the tab
-names the system. It answers yes with a Lean 4 proof bundle. erdosproblems.com
-has not accepted it, and nothing was built or audited here. The claim page
+**Status.** Claimed: a pending full claim, posted to the erdosproblems.com
+proof-claims tab on 15 July 2026 by Colin Snyder, claims the answer yes with a
+Lean 4 proof bundle. It was produced with GPT 5.6 (custom harness), as the tab
+names the system. erdosproblems.com has not accepted it, and nothing was built
+or audited here. The claim page
 [[problems/integer_sequences/E0489/claims/2026_07_15_snyder|Snyder's Lean proof]]
 records it. The page also records that the formal-conjectures collection marks
 the problem as solved on the strength of a hosted copy of that proof, which is
-not acceptance. Snyder's claim answers the Statement yes and would settle it, so
-the derived standing is `claimed` with claim `proved`. erdosproblems.com, which
-has not accepted the claim, labeled the problem OPEN.
+not acceptance. erdosproblems.com, which has not accepted the claim, labeled the
+problem OPEN.
 
 erdosproblems.com notes that Erdős proved the limit exists for $A$ the set of
 prime squares, when $B$ is the squarefree numbers (Publ. Math. Debrecen 2

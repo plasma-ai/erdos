@@ -1,0 +1,14 @@
+{
+  "challenge_module": "PinsChallenge",
+  "solution_module": "OAI.Geometry.PinnedDistances.Pins",
+  "theorem_names": [
+    "OAI.WeakPinned.pins",
+    "OAI.WeakPinned.exists_pin_eventually"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

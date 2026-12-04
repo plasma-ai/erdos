@@ -9,7 +9,7 @@ desc: |
   support in the text also needs the open implication; the missing summand
   relation is proved here outright), one suggested and four notes.
 created: 2026-09-28T19:25:20Z
-updated: 2026-09-28T19:25:20Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -357,7 +357,7 @@ $r\ge2$.
   $\sum_{n<\omega}2^{\aleph_n}\not\to(\aleph_\omega,5)^3$ without proof.
   Held scan, read clause by clause on the image. A conjecture, not a
   result.
-- **Komjáth 2025, p. 419** (held PDF, text extraction and page image, with a
+- **Komjáth 2025, p. 419** (PDF, text extraction and page image, with a
   300 dpi crop of Problem 2). Problem 1 (GCH):
   $\lambda\not\to(\kappa_n:n<\omega)^3$ with
   $\lambda=\kappa_0=\aleph_{\omega_{\omega+1}+1}$ and $\kappa_m=4$ for $m>0$.
@@ -371,6 +371,7 @@ $r\ge2$.
   $\kappa_0,\kappa_1$ infinite; (e) $r\ge4$, $\kappa_0$ infinite. The page
   also records Problem 3 as proved by Shelah and Hajnal's conjecture as
   unproven, and the necessity remark under Problem 4.
+
 - **E1167, Statement.** As restated in S1; the page states cardinal
   addition explicitly and no side condition on $\gamma$ or $\kappa_\alpha$.
 - **E1218, Statement.** Assume GCH and $\lambda=\aleph_{\omega_{\omega+1}+1}$;

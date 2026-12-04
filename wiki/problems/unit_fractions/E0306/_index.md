@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 306
@@ -45,18 +45,17 @@ however a proof of this result was never published", prove the
 natural-number case, and "conjecture that a similar result holds for
 $\omega=2$".
 
-**Status.** Open, in the erdosproblems.com label. Bloom's catalog labeled the
-problem OPEN (page last edited 21 June 2026), and the community database
-recorded it as open on 2026-10-07. The frontmatter standing is `claimed` with
-claim `proved`. It derives from two pending full claims, each on its own page.
-The first is
+**Status.** Claimed: two pending full claims, each on its own page, assert the
+whole statement. The first is
 [[problems/unit_fractions/E0306/claims/2026_06_19_tang|Tang's Lean proof]] of
 June 2026. This is a Lean development asserting the whole statement with two
 Rosser--Schoenfeld bounds taken as axioms, followed by a manuscript published in
 October 2026. The second is
 [[problems/unit_fractions/E0306/claims/2026_09_26_li|Li's elementary proof]] of
 September 2026, a preprint with a Lean formalization and the one full proof
-claim on the erdosproblems.com tab.
+claim on the erdosproblems.com tab. Bloom's catalog labeled the problem OPEN
+(page last edited 21 June 2026), and the community database recorded it as open
+on 2026-10-07.
 
 A third page,
 [[problems/unit_fractions/E0306/claims/2026_06_13_li|Li's earlier preprint]] of

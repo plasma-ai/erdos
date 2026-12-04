@@ -7,7 +7,7 @@ desc: |
   no-bearing obstruction, the catalog and holding sentence, and the outcome.
   Zero required corrections; two notes.
 created: 2026-09-28T18:57:48Z
-updated: 2026-09-28T20:42:19Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -42,11 +42,12 @@ at line 641. The section names no lead page and files no lead.
   17-37 of the page: the statement, status, prize and tags, source,
   references and formalization lines) and nothing else of that page;
 - the library tree (folder names only) and a file-name search for Larson and
-  [La90], to check the words "not held"; and lines 824-836 of the held
+  [La90], to check the words "not held"; and lines 824-836 of the
   conversion of
   [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]],
   that survey's only mention of an infinite path, to check the words "not in
   the corpus";
+
 - the named guidance: `docs/verification.md` ("Whole-claim report", "Audit
   checklist", "Grading and claim standing"), `docs/approach_vetting.md`,
   `docs/evidence.md` ("Source fidelity") and `docs/math_authoring.md`.
@@ -144,7 +145,7 @@ omitted for two colors.
   line reads "Open". The reference [La90] is Larson, Jean A., Martin's axiom
   and ordinal graphs: large independent sets or infinite paths, Ann. Pure
   Appl. Logic (1990), so "the Martin's-axiom side" matches the title. The
-  library has no folder for it, and the held Komjáth survey lists the
+  library has no folder for it, and the Komjáth survey lists the
   $\omega_1^\rho$ form of the question (its Problem 66) with no
   Martin's-axiom result, so "not held" and "not in the corpus" stand. What
   [La90] proves is not assessed, since the paper is not held.
@@ -238,9 +239,10 @@ with independent knowledge of the property.
   it was not read as such. The attack failed.
 - **S5.** Checked against the statement block: status "Open"; reference
   [La90] as quoted under Source and verdict fidelity; no library folder for
-  the paper; the held Komjáth survey records the $\omega_1^\rho$ form of the
+  the paper; the Komjáth survey records the $\omega_1^\rho$ form of the
   question without a Martin's-axiom result. The attack, that the words
   misdescribe the page or the library, failed within the read set.
+
 - **S6.** Not a mathematical claim; it is consistent with S2 and S4 and with
   the Problem 601 row of the page's Outcomes section.
 
@@ -276,8 +278,9 @@ with independent knowledge of the property.
 - **Larson (1990), [La90]**: not held; not read; only its bibliographic
   entry on the problem page was seen. Its content is not assessed.
 - [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]],
-  held; lines 824-836 of the conversion read, to test the words "not in the
-  corpus".
+  not held in the library; lines 824-836 of the conversion read, to test the
+  words "not in the corpus".
+
 - No local claim card is consumed. No axiom beyond ZFC enters: S2 is a ZFC
   deduction from the property of $\alpha$. No batch acceptance order
   applies.

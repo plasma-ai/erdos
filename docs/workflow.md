@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:00:48Z
-updated: 2026-12-04T02:00:48Z
+updated: 2026-12-04T04:37:52Z
 ---
 
 # workflow
@@ -112,7 +112,9 @@ Push the branch and open a pull request against `main`. Its description says:
 - each gate run, plain and settled, with its count of legs and every failure,
   and any test rerun alone with its result;
 - what was read to make the change: for a correction of a statement, the source
-  and the place in it (page, section, line).
+  and the place in it (page, section, line);
+- each misprint of a source kept on purpose, in a transcription or a quotation
+  that copies the print: its page, what the print has, and what it should be.
 
 Pull requests are merged with a merge commit, not squashed, so every commit of
 the branch stays in the history of `main`: give each a message that says what it
@@ -387,13 +389,13 @@ pages, problem pages, cards and records alike.
   searched for an earlier statement of it: the library and the problem's own
   sources first, then the literature, the formal-statement collections, the
   community database, public repositories and the erdosproblems.com threads; the
-  page records the search with its date and its scope. A result someone stated
-  first is theirs: it has its own claim page, the project's page says which part
-  is whose and what the project's result adds, and no page lists the project
-  ahead of those who were first. The project's results and checks are credited
-  to Plasma AI, never to a person ([[anatomy]] "Problem pages"), and no page
-  asserts, credits or links a result of the project's that is not held as a
-  claim page, a claim card or a held work.
+  page records the search with its date, its scope and what it did not cover. A
+  result someone stated first is theirs: it has its own claim page, the
+  project's page says which part is whose and what the project's result adds,
+  and no page lists the project ahead of those who were first. The project's
+  results and checks are credited to Plasma AI, never to a person ([[anatomy]]
+  "Problem pages"), and no page asserts, credits or links a result of the
+  project's that is not held as a claim page, a claim card or a held work.
 - **Describe results by what they prove.** A problem page describes a result by
   what its authors proved or, for work that is neither refereed nor checked
   here, by what it claims ([[anatomy]] "Page layout").
@@ -434,6 +436,9 @@ Each of these has cost a gate run or a review; each comes with its remedy.
   wikilink in the **Depends on.** paragraph as a dependency, whatever the
   sentence says. A claim with no dependency links no page there; context goes in
   another paragraph.
+- **Running `wiki update` in an open merge.** Before a merge is committed,
+  `wiki update` stamps every page that came from `main` as updated that day.
+  Commit the merge first, then run the writers and `wiki update`.
 - **Removing the worktree you stand in.** A shell whose working folder is the
   worktree being removed is left in a folder that no longer exists, and its next
   commands fail. Remove a worktree from another folder, with

@@ -6,7 +6,7 @@ desc: |
   against the note and Duverney 1993: statement fidelity, every essential
   deduction and both external premises; verdict refutation-failed.
 created: 2026-09-17T08:37:16Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 ***
@@ -77,9 +77,10 @@ text.
 
 **Sources read.** Both PDFs are the cards' folder-name files; their sizes
 and SHA-256 values were recomputed and agreed with the provenance lines the
-two cards then carried, and each is identified by its path and its Git LFS
-pointer. Neither has a text layer; every page was rendered with
-`pdftoppm -r 200 -png` and read as an image.
+two cards then carried, and each is identified by its path and, where the
+library holds it, its Git LFS pointer; the library holds the Duverney 1993 PDF
+and not the Duverney 1995 one. Neither has a text layer; every page was rendered
+with `pdftoppm -r 200 -png` and read as an image.
 
 - Duverney 1995, printed pp. 1287--1289 (PDF pp. 1--3), read in full:
   (1)--(5) and the Théorème, (6)--(13) and the Lemme with its proof,

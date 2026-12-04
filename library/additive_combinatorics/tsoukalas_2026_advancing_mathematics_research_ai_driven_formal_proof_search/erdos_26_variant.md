@@ -6,7 +6,7 @@ desc: |
   the multiples of A + k have upper density below 3/4, refuting Tenenbaum's
   variant; the Lean file states a lower-density bound instead.
 created: 2026-10-13T10:06:04Z
-updated: 2026-11-27T04:06:42Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 ***
@@ -51,10 +51,10 @@ Its `target_theorem_0` proves `answer(False)` for formal-conjectures'
 (A · + k) ε`, where formal-conjectures defines `IsWeaklyBehrend A ε` as `1 - ε
 ≤ (MultiplesOf A).lowerDensity`. It refutes the statement with
 its own sequence `seqA` and $\varepsilon=1/2$, through `seqA_density_bound`:
-for every `k`, zero included, the multiples of `seqA` shifted by `k` have lower density
-below $1/2$ (the file counts at most $\tfrac{37}{90}N$ of them up to every
-$N\ge1$). The prose's bound is on the upper density with $\epsilon=1/4$; both
-refute the variant. Read statically, not built.
+for every `k`, zero included, the multiples of `seqA` shifted by `k` have lower
+density below $1/2$ (the file counts at most $\tfrac{37}{90}N$ of them up to
+every $N\ge1$). The prose's bound is on the upper density with $\epsilon=1/4$;
+both refute the variant. Read statically, not built.
 
 **Read depth.** Claims checked: the statement and the three cases of the proof
 were read clause by clause on the page images of pp. 38--40. The proof was read

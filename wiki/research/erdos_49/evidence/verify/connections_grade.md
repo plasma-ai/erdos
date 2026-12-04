@@ -8,7 +8,7 @@ desc: |
   findings, five promoted from suggested ones on the grader's own verification),
   every statement is graded, the lead is reviewed, and no tier is assigned.
 created: 2026-09-28T19:31:49Z
-updated: 2026-09-28T19:31:49Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -48,7 +48,7 @@ state, read whole: [[research/erdos_49/theorem_3_1_reconstruction|Theorem 3.1]],
 [[research/erdos_49/lemma_3_2_reconstruction|Lemma 3.2]],
 [[research/erdos_49/lemma_4_1_reconstruction|Lemma 4.1]],
 [[research/erdos_49/lemma_5_1_reconstruction|Lemma 5.1]] and
-[[research/erdos_49/theorem_1_2_reconstruction|Theorem 1.2]]. The held author
+[[research/erdos_49/theorem_1_2_reconstruction|Theorem 1.2]]. The author
 manuscript of Pollack, Pomerance and Treviño under
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|the primes card]]
 (17 pages), physical pages 2--3 and 5--10 on the text layer: the definition of a
@@ -56,7 +56,7 @@ convenient integer, Theorems 1.2 and 1.5 and the Notation paragraph (pp. 2--3),
 Theorem A and (3.2) (p. 5), Theorem 3.1 with its sketch, Lemma 3.2 and Theorem
 3.3 with Remark 3.1 (p. 6), the proof of Theorem 3.3 and Ford's order of
 magnitude (p. 7), Lemma 4.1 (p. 8), the end of its proof, Lemma 5.1 and the
-proof of Theorem 1.2 (pp. 9--10). The held copy of Ford's paper under
+proof of Theorem 1.2 (pp. 9--10). The copy of Ford's paper under
 [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]
 (43 pages), pp. 2--4 (Theorems 1, 2, 4, 5 and 8, the constants (1.3)--(1.6),
 Table 1 and the paragraph on multiplicities $A(m)\ge m^{c_4}$) and p. 39 (the
@@ -139,7 +139,7 @@ pointer and its "Bears on" sentence; the Problem 416 folder index with its
 standing text; a lead's frontmatter fields; the file names of sibling
 reviews. Content test: nothing mathematical in any report could only have
 come from that text. Every finding cites the frozen page, a reconstruction
-page or the held sources, every re-derivation proceeds from the PDF or from
+page or the sources, every re-derivation proceeds from the PDF or from
 the page's own displays, and the direction of each attack (the symbol
 $C_2$, the clustered configuration, the reach witness, the seed $16/15$,
 the integer domain of Lemma 3.2, the lacunary placement against (W), the
@@ -524,7 +524,8 @@ line are unchanged.
 $V_k(x+y)-V_k(x)$, stated by Ford to follow from a simple modification of
 the proofs of his Theorems 1 and 2)". Replace it with:
 
-> Ford's Theorem 4, on p. 3 of the paper held by the Ford card and not
+> Ford's Theorem 4, on p. 3 of the paper, which the library does not hold, of
+the Ford card and not
 > among the results the card lists (for admissible $\theta$, $y\ge x^\theta$
 > and a possible multiplicity $k$,
 > $V_k(x+y)-V_k(x)\asymp V(x+y)-V(x)\asymp\frac{y}{x+y}V(x+y)$, stated by
@@ -846,7 +847,7 @@ Ford's p. 39 lists $d=2^{18}\cdot257$ for $k\in\{2,4,8\}$ and $d=54$ for
 $k\in\{3,9\}$, as the Problem 417 review and the parallel lead say. The Problem
 416 folder index states the second-question gap as the Problem 416 section says.
 Every locator on the page that the reviews checked (manuscript pp. 2, 5--10;
-Ford pp. 2--4 and 39; the note's p. 4) matches the held sources.
+Ford pp. 2--4 and 39; the note's p. 4) matches the sources.
 
 ## Graded verdicts
 

@@ -3,12 +3,12 @@ name: research/erdos_354/evidence/verify/fan_remark_4_1_reconstruction_review
 title: "Independent review of the Fan Remark 4.1 reconstruction"
 desc: |
   Source fidelity faithful with corrections and the reconstructed argument
-  sound: the base-two example is verified against the held PDF, with two
+  sound: the base-two example is verified against the PDF, with two
   required corrections, both to the page's account of the source (the
   version claim about v4 is false, and the source's printed slip in the
   per-interval count is not recorded).
 created: 2026-09-28T05:44:18Z
-updated: 2026-09-28T08:25:19Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -24,7 +24,7 @@ stood at 2026-09-28T05:03:27Z
 ([[research/erdos_354/fan_remark_4_1_reconstruction|the page]]), read as of that
 time. The working-tree copy was not read.
 
-Artifact: the held v5 PDF on the
+Artifact: the v5 PDF on the
 [[../library/additive_bases/fan_2026_strongly_complete_sets_conjecture_erdos/_index|source card]]
 (the folder-name PDF, arXiv:2607.14071v5). Physical pages read in the text
 layer, clause by clause: pp. 2--4 (the definitions of complete, strongly
@@ -34,7 +34,7 @@ p. 8 (the $H_q$-spectrum, which turns (1.5) into $H_1(A)=\{0\}$); pp. 19--20
 pp. 4, 19 and 20 and read for every displayed formula; the physical page
 numbers equal the printed ones. The canonical conversion beside the PDF was
 read at Remark 4.1 and compared with the PDF: the wording is identical. The
-held v4 PDF, physical and printed p. 19 (Remark 4.1), was read in the text
+v4 PDF, physical and printed p. 19 (Remark 4.1), was read in the text
 layer and as a rendered image, and pp. 19--20 for the remark's end, to check
 the page's version claim.
 
@@ -221,7 +221,7 @@ which the page omits. This is F1.
 
 - Definitions of complete, strongly complete, $\operatorname{FS}$ (p. 2),
   $\|\cdot\|$ and (1.5) (p. 3), $H_1(A)$ (p. 8), $M_\rho^*$ by (1.8) (p. 4):
-  held v5 source, read clause by clause in the text layer with the page
+  v5 source, read clause by clause in the text layer with the page
   image of p. 4; the page takes them from the Remark 4.2 reconstruction's
   Definitions section, which states them as the source does (its (1.5) over
   $\theta\in\mathbb R\setminus\mathbb Z$ is the source's condition over the
@@ -229,10 +229,12 @@ which the page omits. This is F1.
 - Corollary 1.2 (p. 4): interface exactly as on the page and on the Remark
   4.2 reconstruction, "every $A\subseteq\mathbb N$ satisfying (1.5) with
   $|A\cap(2^k,2^{k+1}]|\ge5$ for every sufficiently large $k$ is strongly
-  complete". Held; the statement was read clause by clause; its proof
+  complete". Not held in the library; the statement was read clause by clause;
+  its proof
   (Theorem 1.1, Section 4) was not read and is outside this review. The page
   consumes it as an imported statement and says so; the standing of the
   local page that restates it is outside the read set.
+
 - Elementary facts used without citation, all standard: the terms of a
   convergent series of nonnegative reals tend to $0$;
   $\|x+y\|\le\|x\|+\|y\|$, $\|-x\|=\|x\|$, and $\|x\|=0$ exactly for
@@ -306,7 +308,7 @@ defined and $2\le M_2^*\le5$."
 
 Source fidelity: faithful with corrections. The statement, the displayed
 inequality, the incompleteness count, the definitions and Corollary 1.2
-match the held v5 PDF at the stated pages and labels; the two required
+match the v5 PDF at the stated pages and labels; the two required
 corrections, F1 and F2, concern the page's account of the artifact (its
 version history and an unrecorded printed slip) and change no mathematics.
 

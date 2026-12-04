@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 996
@@ -38,9 +38,11 @@ $$
 
 for almost every $\alpha$?
 
-**Status.** Open. The erdosproblems.com label was unchanged (OPEN). The pending
-claims, both negative answers, are on
-[[problems/analysis/E0996/claims/2026_04_20_ho|Ho's page]] and
+**Status.** Claimed: Boon Suan Ho and Ethan Yang each claim a function and a
+lacunary sequence with a small Fourier tail whose averages do not converge to
+the integral almost everywhere, so that no absolute constant $C$ exists. The
+erdosproblems.com label was unchanged (OPEN). The pending claims, both negative
+answers, are on [[problems/analysis/E0996/claims/2026_04_20_ho|Ho's page]] and
 [[problems/analysis/E0996/claims/2026_09_26_yang|Yang's page]]. The
 erdosproblems.com proof-claims tab carries one full proof claim, filed 26
 September 2026 by Ethan Yang using GPT-6 Astra and GPT-5.6 Sol, as the tab names

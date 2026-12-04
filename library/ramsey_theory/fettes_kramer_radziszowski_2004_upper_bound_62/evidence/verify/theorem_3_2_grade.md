@@ -5,7 +5,7 @@ desc: |
   Records a distinct PASS for the whole-proof report and independence;
   the scope is the analytic attaching reduction, not the final 62-bound.
 created: 2026-09-15T03:50:12Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -73,7 +73,7 @@ The native review preserves the original quantified restatement, every
 checklist verdict, all three rederivations, the strongest attempted
 refutation and the complete premise analysis verbatim. Its new wrapper
 retains the relevant attribution, independence, source-version and
-actual-reading facts. Operational budgets, queue identifiers and private
+actual-reading facts. Operational budgets, queue identifiers and working
 paths are omitted. This grade is a substantive native rendition of the
 distinct grading record, not the original operational file.
 The exact pre-review subject is retained unchanged as an opaque attachment;

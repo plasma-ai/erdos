@@ -7,7 +7,7 @@ desc: |
   $F(n)<(1+o(1))^n$ for each fixed number of colors, with a Lean 4 development of their
   own. Its exact arXiv v1 union-family arguments have a whole-proof examination
   and distinct passing grade; the upper bounds retain an explicit Sauer–Shelah
-  premise. Catalog acceptance remains pending.
+  premise. Acceptance here is pending.
 authors:
 - Deep Bhattacharjee
 - Priyabrata Mandal
@@ -37,7 +37,7 @@ links:
 - url: https://www.erdosproblems.com/1183
   kind: discussion
 created: 2026-10-07T05:19:29Z
-updated: 2026-10-17T21:49:34Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 ***
@@ -107,7 +107,7 @@ as open.
 
 **Depends on.** Nothing in this wiki.
 
-**Standing.** Pending catalog acceptance, with independently reviewed
+**Standing.** Acceptance here is pending, with independently reviewed
 mathematical evidence for the exact arXiv v1 $F/F_k$ argument. The
 [whole-proof examination](../evidence/verify/union_closed/report.md) and
 [distinct passing grade](../evidence/verify/union_closed/grade.md) cover all

@@ -7,7 +7,7 @@ desc: |
   reconstructed argument sound and the refutation failed; no required
   corrections, three suggested and four notes.
 created: 2026-09-28T06:01:08Z
-updated: 2026-09-28T08:33:28Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -40,7 +40,8 @@ Artifacts read:
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|the Ford card]],
   43 pages: physical pages 1–2 at page-image depth (110 dpi) for Theorem 1 in
   §1.1; page 3 (the Remark after Theorem 3) and page 42 (reference [14]) in
-  text extraction, to identify the version of the held text.
+  text extraction, to identify the version of the text.
+
 - The Zeraoulia card's provenance paragraph, and the Ford card's provenance
   line and its Theorem 1 sentence.
 - The Statement paragraph of the E0416 problem page.
@@ -140,9 +141,11 @@ Named patterns:
 - Carry hypotheses actually used: two thresholds are used without being
   stated at the point of use (F2, F5); both are available and harmless.
 - A composition inherits its unproved premises: pass. The imported premises
-  are Ford's Theorem 1, held and matching, and Chebyshev's bound, standard
+  are Ford's Theorem 1, matching (the library does not hold Ford's paper), and
+  Chebyshev's bound, standard
   and not held; the page names both as external and records the preprint as
   unreviewed.
+
 - Reproducibility notes are claims: inapplicable; the page carries no rerun
   line and no check count.
 - Verifier quotations are claims: the page quotes no ruling on itself. Its
@@ -258,7 +261,7 @@ at a single integer.
   dyadically primitive values up to $20$ being $1,6,10,18$.
 
 The attack found no defect in the mathematics. What it found is recorded in
-the findings: a misdescription of the version of the held Ford text (F1), an
+the findings: a misdescription of the version of the Ford text (F1), an
 omitted largeness qualifier in Step 7 (F2) and unlabeled supplied steps (F3).
 
 ## Premises
@@ -267,12 +270,14 @@ omitted largeness qualifier in Step 7 (F2) and unlabeled supplied steps (F3).
   $V(x)=M(x)e^{E(x)}$, $|E(x)|\le K$, for $x\ge x_1$, where
   $M(x)=(x/\log x)\exp\Psi(x)$ and $\Psi$ is the displayed quadratic in
   $\log_3x$ and $\log_4x$ with constants $C=0.8178\ldots$ and
-  $D=2.1769\ldots$. Source held: the Ford PDF, Theorem 1 in §1.1, physical
+  $D=2.1769\ldots$. Source not held in the library: the Ford PDF, Theorem 1 in
+  §1.1, physical
   page 2, read on the page image; the display agrees with the page symbol for
-  symbol. The held text is a corrected revision of the 1998 journal paper,
+  symbol. The text is a corrected revision of the 1998 journal paper,
   not the journal print (F1). Hypothesis: $x$ large; met wherever applied
   ($x\ge x_1$, $c^N\ge x_1$). Standing: imported, named as external on the
   page. The values of $C$ and $D$ are not used.
+
 - **Chebyshev's lower bound.** Interface: an absolute $c_0>0$ with
   $\pi(y)\ge c_0y/\log y$ for all real $y\ge2$. Not held; a standard theorem.
   Applied through $V(x)\ge\pi(x+1)\ge\pi(x)$ (F7). Standing: imported, named
@@ -291,13 +296,13 @@ omitted largeness qualifier in Step 7 (F2) and unlabeled supplied steps (F3).
 
 **F1.** Severity: suggested. Location: "The preprint cites the same theorem
 from Ford's revised arXiv version; the statement is identical." Defect: the
-sentence reads as if the held Ford text were the 1998 journal print and the
-preprint's source a different, revised text compared with it. The held PDF
+sentence reads as if the Ford text were the 1998 journal print and the
+preprint's source a different, revised text compared with it. The PDF
 is itself a later corrected revision: its Remark after Theorem 3 (physical
 page 3) says the proof of "[14, Theorem 3]" contains an error and gives a
 corrected proof, its reference [14] (physical page 42) is the 1998 Ramanujan
-Journal paper, and its metadata date is 2012. The comparison the held
-material supports is between the held revision's Theorem 1 (page 2) and the
+Journal paper, and its metadata date is 2012. The comparison the
+material supports is between the revision's Theorem 1 (page 2) and the
 preprint's display (2) (page 3), which agree. Proposed replacement: "The
 held Ford PDF is the author's later corrected text (its Remark after
 Theorem 3 corrects the 1998 journal print, cited there as [14]); the
@@ -366,8 +371,8 @@ conclusion, quantifiers and conventions match Theorem 1.1 (p. 2),
 Theorems 3.3 and 3.4 and Corollary 3.5 (pp. 4–5) and Proposition 6.1
 (p. 8); every locator on the page (physical pages, section numbers, result
 labels, the fifteen-page count and the coincidence of physical and printed
-pages) is correct; the imported Ford statement matches the held text symbol
-for symbol. The corrections are F1 (the version of the held Ford text), F2
+pages) is correct; the imported Ford statement matches the text symbol
+for symbol. The corrections are F1 (the version of the Ford text), F2
 and F3; none is required for the mathematics.
 
 The argument as reconstructed: sound. Every deduction of Steps 1–7 and of

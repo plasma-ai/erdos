@@ -4,7 +4,7 @@ desc: |
   Independent mathematical review and distinct grading of the selected source
   proof.
 created: 2026-09-09T01:07:13Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # irrationality/ostrowski_1927_mathematische_miszellen/evidence/verify
@@ -27,3 +27,7 @@ The selected Ostrowski proof survived whole-proof review. The historical
 endpoint formulation and the separate Kesten statement interface have only the
 coverage specified in that report. Retention confers no new verdict, numerical
 tier or formal verification.
+
+In the filed translated-interval review, the sentences on where the three source
+PDFs are kept say that the library holds only the Kesten 1966 one; no statement,
+check, scope, date or verdict changes.

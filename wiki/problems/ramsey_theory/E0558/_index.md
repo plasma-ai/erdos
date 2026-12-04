@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:55:27Z
+updated: 2026-12-04T04:40:52Z
 ---
 
 # Problem 558
@@ -63,8 +63,9 @@ $(1+o(1))k^2$ for $K_{2,2}$. The latter is the erdosproblems.com sentence. It
 follows from the bounds $k^2-k+1<R_k(K_{2,2})\le k^2+k+1$ for $k-1$ a prime
 power, which Chung and Graham print. The bracket
 $tk^2+1\le R_k(K_{2,t+1})\le tk^2+k+2$ holds for $t$ and $k$ powers of one prime
-(Taranchuk 2024, a preprint, with Chung and Graham's Theorem 2). Chung and
-Graham also give general bounds, their Theorems 1 and 4. This is a bounded
+(Lazebnik and Mubayi, Adv. in Appl. Math. 28 (2002), who prove both bounds;
+Chung and Graham's Theorem 2 had printed the upper one). Chung and Graham also
+give general bounds, their Theorems 1 and 4. This is a bounded
 negative finding, not a certificate of openness.
 
 **Source.** [erdosproblems.com/558](https://www.erdosproblems.com/558), accessed
@@ -106,6 +107,13 @@ T. F. Bloom, Erdős Problem #558, https://www.erdosproblems.com/558, accessed
   10.1006/jctb.1999.1906; Theorems 3 and 8, pp. 6--7 of the ten-page author
   manuscript. Library home:
   [[../library/ramsey_theory/alon_1999_norm_graphs_variations_applications/_index|alon_1999_norm_graphs_variations_applications]].
+- [LaMu02] Lazebnik, F. and Mubayi, D., New lower bounds for Ramsey numbers of
+  graphs and hypergraphs. Adv. in Appl. Math. 28 (2002); Theorem 1, p. 2, with
+  its lower bounds proved as Theorem 4, p. 3, and its upper bound in Section 3,
+  pp. 5--6, of the fifteen-page author manuscript. Library home:
+  [[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/_index|lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs]];
+  result page
+  [[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|Theorem 1]].
 - [Tar24] Taranchuk, V., A new lower bound for the multicolor Ramsey number
   $r_k(K_{2,t+1})$. arXiv:2411.14364 (v1 21 November 2024; v2 23 November 2024
   with the comment "Result has already been proven by Lazebnik and Mubayi").
@@ -213,9 +221,12 @@ asymptotic for all $k$ follows from the bracket by monotonicity in $k$ and the
 density of prime powers (a step made here, not in the paper). The later bracket
 is $k^2+2\le R_k(C_4)\le k^2+k+1$ for every prime power $k$, from Lazebnik and
 Woldar (odd $k$, second-hand) and
+[[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|Lazebnik and Mubayi's Theorem 1]]
+(every prime power $k$; manuscript p. 2), and equality $k^2+2$ for $k=2,3,4$
+(Taranchuk p. 7, second-hand);
 [[../library/ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/theorem_1_3|Taranchuk's Theorem 1.3]]
-($k=2^e$; preprint), and equality $k^2+2$ for $k=2,3,4$ (Taranchuk p. 7,
-second-hand); the four-cycle is treated on Problem 555's page. $K_{3,3}$:
+(preprint) states the case $k=2^e$ again, and the four-cycle is treated on
+Problem 555's page. $K_{3,3}$:
 [[../library/ramsey_theory/alon_1999_norm_graphs_variations_applications/theorem_3|Theorem 3]]
 of Alon, Rónyai and Szabó (p. 6; the claim page
 [[problems/ramsey_theory/E0558/claims/1999_07_01_alon_ronyai_szabo|Alon, Rónyai and Szabó 1999]]),
@@ -224,17 +235,21 @@ $ck^3/\log^3k\le R_k(K_{3,3}) \le(2+o(1))k^3$ ([ChGr75] inequality (10), p. 168,
 and Theorem 1 at $s=t=3$; [ARS99] p. 5 cites them to Chung, Graham and Spencer)
 and, in its abstract's words, "This answers a question of Chung and Graham."
 $K_{2,t+1}$:
-[[../library/ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/theorem_1_2|Taranchuk's Theorem 1.2]]
-(arXiv v1 p. 3; preprint), $tk^2+1\le r_k(K_{2,t+1})$ when $t$ and $k$ are
-powers of the same prime, against Chung and Graham's
+[[../library/ramsey_theory/lazebnik_mubayi_2002_new_lower_bounds_ramsey_numbers_graphs_hypergraphs/theorem_1|Lazebnik and Mubayi's Theorem 1]]
+(manuscript p. 2; Adv. in Appl. Math. 28 (2002), refereed; the journal text was
+not read) proves $tk^2+1\le r_k(K_{2,t+1})\le tk^2+k+2$, the lower bound when
+$t$ and $k$ are powers of the same prime (their Theorem 4, p. 3) and the upper
+bound from the Kővári--Sós--Turán bound (Section 3, pp. 5--6), so the value is
+pinned to within $k+1$ there. The upper bound is Chung and Graham's earlier
 [[../library/ramsey_theory/chung_graham_1975_multicolor_ramsey_numbers_complete_bipartite/corollary_1|Theorem 2]]
 (p. 166), printed as $r(K_{2,t};k)\le(t-1)k^2+k+2$ without proof, that is
-$r_k(K_{2,t+1})\le tk^2+k+2$ as Taranchuk's p. 1 restates it for $t>1$, so the
-value is pinned to within $k+1$ there; the arXiv listing's v2 comment says the
-result had already been proved by Lazebnik and Mubayi, whose paper is not
-identified here, and the earlier Axenovich--Füredi--Mubayi coloring roughly
-implies $tk^2-c_tk^{3/2}\log k\le r_k(K_{2,t+1})$ for large $k$ and, with a
-prime density argument, gives the correct leading term (second-hand).
+$r_k(K_{2,t+1})\le tk^2+k+2$ as Taranchuk's p. 1 restates it for $t>1$.
+[[../library/ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/theorem_1_2|Taranchuk's Theorem 1.2]]
+(arXiv v1 p. 3; preprint) states the same lower bound again, and the arXiv
+listing's v2 comment says the result had already been proved by Lazebnik and
+Mubayi. The earlier Axenovich--Füredi--Mubayi coloring roughly implies
+$tk^2-c_tk^{3/2}\log k\le r_k(K_{2,t+1})$ for large $k$ and, with a prime
+density argument, gives the correct leading term (second-hand).
 Taranchuk's p. 1 also restates Chung and Graham's conjecture
 $r_k(K_{s,t})=(t-1)k^s+o(k^s)$ for $t$ much larger than $s$ (with a stray
 capital in the printed condition), verified for $s=2$ by [AFM00] according to
@@ -257,8 +272,9 @@ an order of magnitude without matching constants, so they have no claim page.
 The $K_{2,2}$ asymptotic erdosproblems.com credits to Chung and Graham has no
 page, because the paper prints only $k^2-k+1<R_k(K_{2,2})\le k^2+k+1$ for $k-1$
 a prime power, and the asymptotic for every $k$ needs the density step made on
-this page. Taranchuk's bracket for $K_{2,t+1}$ holds only for $k$ a power of the
-prime of which $t$ is a power, so it determines no instance for every $k$. Burr
+this page. Lazebnik and Mubayi's bracket for $K_{2,t+1}$ holds only for $k$ a
+power of the prime of which $t$ is a power, so it determines no instance for
+every $k$. Burr
 and Roberts's exact star values determine the case $s=1$, but erdosproblems.com
 does not credit them and their statement is known here only through Chung and
 Graham's quotation, so they have no page until the statement is read in the
@@ -272,7 +288,7 @@ none found a general determination or a proof claim.
   full on 2026-09-17 (no file 558).
 - The primary sources, at the pages stated: [ARS99] pp. 1--2, 5--7 and 10
   (references); [Tar24] pp. 1--3 and 7; [ErGr75] p. 525; [Er81c] pp. 9--14; and,
-  after the search, [ChGr75] pp. 164--169.
+  after the search, [ChGr75] pp. 164--169 and [LaMu02] pp. 1--6.
 - arXiv: the API listing for 2411.14364 (v1, v2 and its comment); the
   metadata search `abs:Ramsey AND abs:"complete bipartite"` restricted to
   multicolor terms (5 records, none on $R_k(K_{s,t})$: they concern
@@ -298,8 +314,8 @@ erdosproblems.com's $(1+o(1))k^2$ for $K_{2,2}$ is not printed there and rests
 on an elementary step made here, and the paper's conjecture is printed for all
 $t\ge s\ge2$, wider than Taranchuk's restatement. (3) The erdosproblems.com
 source key [Er81c] could not be located in the survey's pages 9--14. (4) The
-$s=2$ bracket rests on a preprint whose author reports the result was already
-known, and on second-hand upper bounds. (5) The Alon, Rónyai and Szabó theorems
+$s=2$ bracket is read in Lazebnik and Mubayi's author manuscript, not the
+journal text. (5) The Alon, Rónyai and Szabó theorems
 are read in an author manuscript, not the journal text, and Theorem 8 has no
 written proof in the paper. (6) Proof coverage: statements only, claims checked;
 nothing is reviewed.

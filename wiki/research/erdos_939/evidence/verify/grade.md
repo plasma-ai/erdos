@@ -8,7 +8,7 @@ desc: |
   formal-counterpart sentence is accepted, three findings are downgraded to
   notes, and no tier or status follows.
 created: 2026-09-28T07:19:34Z
-updated: 2026-10-13T04:56:43Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -36,7 +36,8 @@ report filed for the folder.
   from "Review and acceptance" to "Durable reports and current standing",
   which include "Whole-claim report" and "Audit checklist";
   `docs/evidence.md`, the section "Source fidelity".
-- The manuscript *Infinite $r$-Powerful Sums*, as the one-page PDF held by
+- The manuscript *Infinite $r$-Powerful Sums*, as the one-page PDF, which the
+  library does not hold, of
   [[../library/diophantine_problems/price_2026_infinite_r_powerful_sums/_index|Price (2026)]]
   (one physical page, printed page number 1): whole, first as the text
   layer through layout-preserving extraction, then as one page image
@@ -44,6 +45,7 @@ report filed for the folder.
   every inline formula were read; the retained TeX in the card's
   `source_snapshot.json` was compared with the text layer and agrees, and
   the PDF's digest equals the card's `retained_pdf` entry.
+
 - The Price card's `_index.md`, `theorem.md` and `source_snapshot.json`,
   whole. Its `formal_source.json`: the metadata fields and, in the decoded
   Lean text, the definition `IsPowerful` (lines 12–15), the statement of
@@ -214,7 +216,7 @@ their sources say.
 **`theorem_1_reconstruction.md`.** Fidelity: faithful, with one correction
 (C1) in the Boundary prose outside the statement and the proof; the
 statement's hypotheses, conclusion, quantifiers, conventions and locators
-match the held manuscript, and the one step the manuscript omits is
+match the manuscript, and the one step the manuscript omits is
 supplied and labeled. Argument: sound; every deduction was re-derived by
 the reviewer and re-checked by the grader, the supplied distinctness step is
 correct, and the instances $6\le r\le12$ recompute. No tier is assigned and

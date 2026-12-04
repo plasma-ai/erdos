@@ -7,7 +7,7 @@ desc: |
   reports pass, one wording correction is accepted, both pages are graded
   faithful and sound, and no tier is assigned.
 created: 2026-09-28T06:27:39Z
-updated: 2026-10-13T04:56:43Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -29,7 +29,7 @@ Read for adjudication, at the same commit unless stated: the sections
 "Independence and the assignment", "Exact subjects and durable evidence",
 "Report contract", "Grading and claim standing", "Whole-claim report" and
 "Audit checklist" of `docs/verification.md`, and the sections "Source
-fidelity" and "Mathematical review" of `docs/evidence.md`; the held PDF of
+fidelity" and "Mathematical review" of `docs/evidence.md`; the PDF of
 [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/_index|Gao (2026)]]
 (four pages, 244,055 bytes, matching the card's provenance line), all four
 pages from the text layer and all four rendered at 130 dots per inch and
@@ -42,7 +42,7 @@ card, source record and main theorem page; the
 card and positive relation page; the part of
 [[problems/set_theory/E1171/_index|Problem 1171]] above its Current assessment
 heading; the folder index; and, to check the two attributions both reviewers
-left outside their read sets, the held PDF of
+left outside their read sets, the PDF of
 [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]]
 at printed pp. 425 and 443 (physical pp. 8 and 26, rendered and read) and
 its references [11] and [40]. The folder's working-tree changes since the
@@ -91,8 +91,8 @@ $\alpha$, and the boundary attacks ($\alpha\le1$, finite $\alpha\ge2$,
 colorings that omit a value, the two consequence sentences of the Checks
 bullets). The premises carry their interfaces and reading depth: the
 hypothesis as an explicit assumption, no imported theorem, fact 2 shown not
-load-bearing, no consumed claim, the PDF held at the stated depth. The verdict
-is stated and assigns no tier.
+load-bearing, no consumed claim, the PDF, not held in the library, at the stated
+depth. The verdict is stated and assigns no tier.
 
 **Theorem 3.1 review: pass.** The subject block resolves. The independence
 facts and exposures are stated in detail. The restatement carries the

@@ -1,0 +1,25 @@
+# The configuration with which ../../util/replay.sh builds the held part of the release's lean/
+# folder, in place of the release's own lakefile.lean, which is a program that fetches and patches
+# 41 further packages that the three developments do not import. It keeps what bears on their
+# build: the release's package name, its one package option, Mathlib at the release's revision,
+# and its libraries OAI and ComparatorChallenges, plus the card's own challenge PinsChallenge.
+name = "OAI"
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+# Lake builds a module by name, as Comparator asks it to, when a library's root is a prefix of the
+# name: these two cover every module under OAI/ and ComparatorChallenges/.
+[[lean_lib]]
+name = "OAI"
+
+[[lean_lib]]
+name = "ComparatorChallenges"
+
+[[lean_lib]]
+name = "PinsChallenge"

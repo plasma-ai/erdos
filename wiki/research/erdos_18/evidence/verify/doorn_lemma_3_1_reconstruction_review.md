@@ -6,7 +6,7 @@ desc: |
   faithful to the source and the reconstructed argument is sound, with zero
   required corrections (one suggested labeling and three notes).
 created: 2026-09-28T05:34:55Z
-updated: 2026-09-28T08:31:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -22,7 +22,7 @@ stood at 2026-09-28T05:03:27Z, read in full as of that time. The review worktree
 was checked out at that state, and every allowed file read from the tree was
 checked to be identical to the committed copy.
 
-Artifact: the seven-page PDF held by
+Artifact: the seven-page PDF, which the library does not hold, of
 [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|the library card]]
 (author line as printed on p. 1: Wouter van Doorn and GPT-6 Astra Pro,
 *Practical numbers and Egyptian fractions*). Physical pages 1 to 3 were read
@@ -199,10 +199,11 @@ the lemma gives that $2$ is practical with $h(2)\le2$, which is true
 - **Imported theorems.** None. The page imports no result beyond the
   source's definitions, and it names no imported standing because there is
   nothing to import.
-- **Source interface.** Lemma 3.1 of the held note, statement on p. 2 and
+- **Source interface.** Lemma 3.1 of the note, statement on p. 2 and
   proof on p. 3, read line by line in text and in image (220 dpi crops). The
   page's Statement is the source's statement with "total sum" shortened to
   "total".
+
 - **Definitions.** Practical number and $h(n)$ as on p. 1 of the source,
   which the page's Definitions reproduce, and the source's p. 2 convention
   that $\mathcal D(n)$ is the set of positive divisors.

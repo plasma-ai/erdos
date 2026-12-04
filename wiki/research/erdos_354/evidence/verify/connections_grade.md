@@ -4,11 +4,11 @@ title: Distinct grade of the Problem 354 connections reviews
 desc: |
   Grades the seven focused reviews of the Problem 354 connections page and
   its two leads as of 2026-09-28T13:50:48Z: all seven pass; twelve corrections,
-  C1--C12, are accepted after adjudication against the pages, the held
+  C1--C12, are accepted after adjudication against the pages, the
   sources and exact recomputation; both leads need an update; no tier is
   assigned.
 created: 2026-09-28T19:30:42Z
-updated: 2026-09-28T19:30:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -64,7 +64,7 @@ Progress, Problem 254 through its Progress section, and Problems 348 and 349
 (Statement and Progress). Library as of that time: the Geneson, Fan and van
 Doorn cards in full, the three Geneson result pages searched for their task
 wording, the card of the Problem 346 counterexample in full, and the van Doorn
-canonical conversion at its Lemma 5. Held sources, in the text layer
+canonical conversion at its Lemma 5. Sources, in the text layer
 (`pdftotext -layout`): Fan v5 at pp. 3--4 (Theorem 1.1, the observation, the
 sentence placing $M_\rho=2$ on $(1,\rho_0]$, Corollary 1.2), p. 7 (Theorem 1.5,
 Lemma 2.1), pp. 16--19 (the proof of Theorem 1.1 with its lemma citations,
@@ -197,7 +197,7 @@ what was checked.
 ## Corrections
 
 Each correction was adjudicated against the page as of that time and, where a
-source or a computation decides it, against the held text layer or the grader's
+source or a computation decides it, against the text layer or the grader's
 exact recomputation. Locations quote the page text as of that time.
 
 **C1.** Page [[research/erdos_354/connections|connections]], section
@@ -555,7 +555,7 @@ modular invariant), which the digit recurrence supplies, not the mesh
 certificate of Lemma 354.4, whose single-ray form the page names in its
 next sentence. F3 ("which the corpus already records"): downgraded; no
 card or result page records van Doorn's Lemma 5 (the card's list of
-results to transcribe omits it), but the held preprint and its canonical
+results to transcribe omits it), but the preprint and its canonical
 conversion beside the card carry it; the author may write "held in the
 preprint, not transcribed on its card". F4 (the hedge "if any besides
 Geneson's exists"): downgraded; the sentence is a true conditional and a

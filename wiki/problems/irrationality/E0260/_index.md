@@ -9,7 +9,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 260
@@ -29,13 +29,11 @@ $$
 
 irrational?
 
-**Status.** Open, the erdosproblems.com label (OPEN; page last edited
-2026-02-01). The frontmatter standing, `claimed`/`proved`, follows from the one
-pending full claim recorded:
+**Status.** Claimed: one pending full claim is recorded,
 [[problems/irrationality/E0260/claims/2026_06_23_wang_grau_ribas|Wang and Grau Ribas's positive-density theorem]].
 It is a 2026 preprint (later versions by Wang alone) with an author-built Lean
-development, and it states that the answer is yes. An accepted partial claim
-page records
+development, and it states that the answer is yes. The erdosproblems.com label
+was OPEN (page last edited 2026-02-01). An accepted partial claim page records
 [[problems/irrationality/E0260/claims/1981_05_11_erdos|Erdős's 1981 theorem]]
 for the sequences whose consecutive gaps tend to infinity.
 

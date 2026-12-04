@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T07:19:49Z
-updated: 2026-12-04T01:47:33Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Review records of the Problem 939 reconstruction
@@ -92,7 +92,7 @@ focused review by a fresh-context reviewer charged with refutation, and one
 distinct grade of those reviews by a grader who is neither the author nor
 the reviewer. The one page reviewed is
 [[research/erdos_939/theorem_1_reconstruction|the Theorem 1 reconstruction]].
-Each review keeps its stated scope, the fidelity of the page to the held
+Each review keeps its stated scope, the fidelity of the page to the
 manuscript and the soundness of the reconstructed argument, and the grade
 records pass or void for the review, the accepted corrections and the graded
 verdict per page. The review discloses that the library card's standing
@@ -109,3 +109,8 @@ The claims L18 and L19 are not held: the names that the grade,
 the connections grade, the Problem 940 connections review and the Theorem 1
 review give them, with their cards, ledger rows and proof pages, are history
 and do not resolve.
+
+In the filed reviews and grades, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

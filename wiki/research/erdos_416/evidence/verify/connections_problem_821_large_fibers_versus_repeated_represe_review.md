@@ -7,7 +7,7 @@ desc: |
   corrections; one suggested precision (a missing "p does not divide m/p"
   in the collapse sentence) and four notes.
 created: 2026-09-28T18:34:56Z
-updated: 2026-09-28T18:34:56Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -45,12 +45,13 @@ investigation, so there is no lead page in this subject.
 - The library cards of Baker–Harman (1998), Lichtman (2022), Ford (1998)
   and Erdős (1935) as card text (provenance paragraph and result list), the
   Kruer–Kohlmeyer card and its Proposition 4.1 result page (statement and
-  proof-pointer paragraphs), and the held sources at the cited results: the
+  proof-pointer paragraphs), and the sources at the cited results: the
   conversions at Ford §1.2 (Theorem 2) and §1.3 (Theorem 8), Baker–Harman
   Theorem 1 and Corollaries 1–2, Lichtman Corollary 1.3, and Erdős Part 3
   (Lemmas 2–4 and the main theorem), each also checked against the PDF's
   extracted text at the same result. No proof in these sources was read
   beyond Erdős's one-paragraph deduction of his Part 3 theorem.
+
 - The commissioned guidance pages: the verification guide's whole-claim
   report, audit checklist and grading sections, the approach-vetting page,
   the source-fidelity section of the evidence page, and the math-authoring
@@ -161,8 +162,9 @@ $A_y=|P_y|$, $E_y=A_y-|f_y(P_y)|$ and $M_y=V(y)-|f_y(P_y)|$.
   composition S3 with S4 is the obstruction and needs only the elementary
   bound and one refereed source. Each imported statement is used at its
   recorded standing: the premise only for its definitions, Baker–Harman
-  and Ford as refereed statements, Lichtman as a held preprint, Erdős as a
+  and Ford as refereed statements, Lichtman as a preprint, Erdős as a
   refereed statement.
+
 - **Computation.** Inapplicable to the section, which cites none. The
   reviewer's own exact enumeration below serves only to supply witnesses;
   every witness quoted is small enough to check by hand.
@@ -238,7 +240,7 @@ the same witness; see F5 for the wording.
 
 ## Strongest attack
 
-- **S1.** Each attribution was checked against the held sources. Erdős's
+- **S1.** Each attribution was checked against the sources. Erdős's
   Part 3 theorem produces an $m\le n$ with more than $m^{C_5}$
   representations, $C_5>0$ fixed, from primes $p\le\mu^{1+\rho}$ with
   $p-1$ composed of primes below $\mu$ (his Lemma 4), so "some positive
@@ -252,6 +254,7 @@ the same witness; see F5 for the wording.
   sources and a fourth (Luca–Pollack) that the section does not mention;
   omitting it is not an error. "The page is not compiled" could not be
   checked (F4). The attack found no misstatement.
+
 - **S2.** $E_y=A_y-|f_y(P_y)|$ and $A_y=\sum_{t\in f_y(P_y)}|f_y^{-1}(t)|$,
   so $E_y=\sum_t(|f_y^{-1}(t)|-1)$ exactly; (4) asserts $E_y=o(V(y))$.
   Nothing to refute.
@@ -318,12 +321,13 @@ the same witness; see F5 for the wording.
   full (premise page) and at statement depth (result page).
 - **Ford (1998), Theorem 2**
   ([[../library/arithmetic_functions/ford_1998_distribution_totients/_index|card]],
-  held PDF and conversion, §1.2): for every $\varepsilon>0$, if $A(d)=k$
+  PDF and conversion, §1.2): for every $\varepsilon>0$, if $A(d)=k$
   then $V_k(x)\gg_\varepsilon d^{-1-\varepsilon}V(x)$ for $x\ge x_0(d)$.
   Refereed. Read at statement depth with its surrounding paragraph, which
   also records the exponent $0.7039$ for Baker–Harman; proof not read.
   Theorem 8 (§1.3) was read in passing to confirm the shared input (F8)
   and is not used by the section.
+
 - **Baker and Harman (1998), Theorem 1 and Corollary 1**
   ([[../library/arithmetic_functions/baker_1998_shifted_primes_without_large_prime_factors/_index|card]],
   held PDF and conversion, pp. 1–2): $\beta=0.2961$; the integers $m$ with
@@ -331,17 +335,19 @@ the same witness; see F5 for the wording.
   sequence with $\log m_{i+1}/\log m_i\to1$. Refereed. Statement depth.
 - **Lichtman (2022), Corollary 1.3**
   ([[../library/arithmetic_functions/lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|card]],
-  held PDF and conversion, p. 2): the integers $m$ with at least
+  PDF and conversion, p. 2): the integers $m$ with at least
   $m^{0.7156}$ solutions of $\varphi(n)=m$ form an infinite sequence with
-  $\log m_{i+1}/\log m_i\to1$. Held as an arXiv preprint; not load-bearing
+  $\log m_{i+1}/\log m_i\to1$. Not held in the library; an arXiv preprint; not
+  load-bearing
   here since the refereed corollary suffices for S4. Statement depth.
 - **Erdős (1935), Part 3**
   ([[../library/arithmetic_functions/erdos_1935_normal_number_prime_factors_related_problems/_index|card]],
-  held PDF and conversion): there are $m$ with more than $m^{C_5}$
+  PDF and conversion): there are $m$ with more than $m^{C_5}$
   representations as $\varphi$ of an integer, $C_5>0$; Lemma 4 supplies
   many primes $p\le\mu^{1+\rho}$ with $p-1$ composed of primes below
   $\mu$. Refereed. Lemmas 2–4 at statement depth and the short deduction
   of the main theorem read.
+
 - **Problem 821, statement block** of
   [[problems/arithmetic_functions/E0821/_index|the problem page]]: $g(n)$ counts
   the $m$ with $\varphi(m)=n$; the question is whether for every
@@ -404,8 +410,9 @@ F3, F4, F5).
 ## Verdict
 
 - S1 (target and literature): refutation-failed; the literature chain is
-  characterized as the held sources state it, with $\delta$ unnamed (F3)
+  characterized as the sources state it, with $\delta$ unnamed (F3)
   and the compilation remark unverified (F4).
+
 - S2 (content of (4)): refutation-failed; an identity of definitions.
 - S3 (fiber bound): refutation-failed; re-derived in W1 for every set of
   pairs under the pair map, which the premise's family is.
@@ -428,7 +435,7 @@ retained family, in particular one record per core and pairs indexed by
 core values, as established; the accepted Lean file was not read, and if
 its family were indexed by records with repeated core values the bound S3
 would need re-examination. The sources were read at statement depth only.
-The standing of Lichtman's corollary is that of a held preprint and is not
+The standing of Lichtman's corollary is that of a preprint and is not
 load-bearing. The review examined one section and no other part of the
 connections page beyond its shared inputs.
 

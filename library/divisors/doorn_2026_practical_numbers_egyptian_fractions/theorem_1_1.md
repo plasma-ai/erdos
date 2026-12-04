@@ -5,7 +5,7 @@ desc: |
   Infinitely many practical n have h(n) at most c0 (log log n)^2 with
   c0 = 14/log 2; claimed, with an author-side Lean statement.
 created: 2026-09-28T03:05:00Z
-updated: 2026-11-27T01:08:16Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 ***
@@ -44,9 +44,9 @@ stronger version of this theorem).
 `c0` equal to $14/\log 2$. The quotation is the
 repository's Lean file at commit `56b455ae6949b76f41292d35829034ebb8663241`, its
 head when read on 2026-11-27; that commit, of 16 September 2026, is its last and
-is older than this card's reading. This is the theorem with "practical" left implicit:
-every $1\le m\le n$ is represented, and $0$ is the empty sum, which is what
-formal-conjectures' `Nat.IsPractical` asks (defined in formal-conjectures'
+is older than this card's reading. This is the theorem with "practical" left
+implicit: every $1\le m\le n$ is represented, and $0$ is the empty sum, which is
+what formal-conjectures' `Nat.IsPractical` asks (defined in formal-conjectures'
 `FormalConjecturesForMathlib`, not in Mathlib). The right side of
 formal-conjectures' `Erdos18.erdos_18a` (some $C>0$ with $h(m)<(\log\log m)^C$
 for infinitely many practical $m$) follows with $C=3$ once $\log\log n>c_0$,

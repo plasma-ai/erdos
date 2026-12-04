@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 269
@@ -32,11 +32,10 @@ $$
 where $[a_1,\ldots,a_n]$ is the lowest common multiple of $a_1,\ldots,a_n$,
 irrational?
 
-**Status.** Open. A pending Lean proof submitted to Conjectures.io under the
+**Status.** Claimed: a pending Lean proof submitted to Conjectures.io under the
 handle JenW1N
 ([[problems/irrationality/E0269/claims/2026_11_20_jenw1n|its claim page]])
-claims the answer yes, so the standing derived from the claim pages is claimed;
-the proof was not public when read on 2026-11-25.
+claims the answer yes; the proof was not public when read on 2026-11-25.
 
 **Source.** [erdosproblems.com/269](https://www.erdosproblems.com/269), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #269,

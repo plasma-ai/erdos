@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:45:52Z
-updated: 2026-10-03T01:50:03Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Evidence for the Problem 49 reconstructions
@@ -29,8 +29,8 @@ reconstruct a source proof whose steps are an $S$-unit count, a sieve bound, a
 candidate-set construction and a counting argument, checked by reading; the one
 explicit computation, the preimage sets of the reversed totient pair on the
 Lemma 5.1 page, is recorded there as an author-recorded check and was recomputed
-by the reviewer and by the grader. The source PDF is held by its library source
-card
+by the reviewer and by the grader. The library does not hold the source PDF; its
+library source card is
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]].
 Rendered page images are disposable reading aids, not proof inputs. This
 evidence confers no tier and changes no status.

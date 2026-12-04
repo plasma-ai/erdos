@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 117
@@ -27,12 +27,12 @@ be covered by at most $h(n)$ many Abelian subgroups.
 
 Estimate $h(n)$ as well as possible.
 
-**Status.** Labeled open on erdosproblems.com (label OPEN; page last edited 23
-January 2026). The erdosproblems.com proof-claims tab carries one full proof
-claim, submitted 18 August 2026 by Guillaume Lecomte. It claims that
+**Status.** Claimed: the erdosproblems.com proof-claims tab carries one full
+proof claim, submitted 18 August 2026 by Guillaume Lecomte. It claims that
 $\log_2 h(n)=n/2+o(n)$, so $h(n)^{1/n}\to\sqrt{2}$. It is recorded as a pending
 claim on
-[[problems/group_theory/E0117/claims/2026_08_18_lecomte|its claim page]].
+[[problems/group_theory/E0117/claims/2026_08_18_lecomte|its claim page]]. The
+erdosproblems.com label was OPEN (page last edited 23 January 2026).
 
 **Source.** [erdosproblems.com/117](https://www.erdosproblems.com/117), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #117,

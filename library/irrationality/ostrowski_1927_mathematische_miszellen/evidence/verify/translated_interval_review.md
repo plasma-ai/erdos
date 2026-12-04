@@ -5,7 +5,7 @@ desc: |
   Retained whole-proof review and distinct grading, with exact native subjects,
   independent derivations, source-reading coverage and limits.
 created: 2026-09-09T01:07:13Z
-updated: 2026-10-07T21:11:03Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 ***
@@ -103,7 +103,8 @@ current standing-paragraph mapping is recorded at the end of this page:
 - K, optional context:
   `library/discrepancy/kesten_1966_bounded_remainder/theorem_4.md`
 
-The PDFs are LFS-managed. Their Git blobs are pointers, not the rendered PDF
+The PDFs are LFS-managed where the library holds them; it holds only the Kesten
+1966 PDF. Their Git blobs are pointers, not the rendered PDF
 bytes; each actual PDF equals the payload its pointer names at the frozen
 state:
 
@@ -483,13 +484,12 @@ context, differs by a frontmatter title line, by an opening paragraph stating
 its reviewed coverage, by a reworded “1966/67” bibliographic-variant sentence
 in “Statement and source”, and by a reconstruction of the anchored necessity
 direction, with its own standing text, that replaced the former “Proof scope”
-paragraph. The canonical PDFs remain in their source homes
-under Git LFS:
+paragraph. The canonical PDFs have these source homes:
 Ostrowski 1927,
 [Erdős 1964,
 and [Kesten 1966](../../../../discrepancy/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf).
-A clone with pointer text needs `git lfs pull` to materialize those source
-bytes.
+The library holds only the Kesten 1966 PDF, under Git LFS; a clone with pointer
+text needs `git lfs pull` to materialize its bytes.
 
 The selected O proof has no remaining independent review obligation within
 this accepted scope. Other Ostrowski results,

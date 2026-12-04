@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:34:52Z
-updated: 2026-10-08T13:55:35Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Reviews and grade of the Problem 15 reconstructions
@@ -29,7 +29,7 @@ argument is sound, with no required corrections, one suggested wording change
 and two notes.
 
 [[research/erdos_15/evidence/verify/lemma_3_2_reconstruction_review|lemma_3_2_reconstruction_review]]: Focused independent review of the Lemma 3.2 reconstruction against the
-held arXiv v3 PDF: faithful with corrections, with two required
+arXiv v3 PDF: faithful with corrections, with two required
 corrections (the regime condition on display (3.8) and the missing
 largeness hypothesis on d in the statement), one suggested correction
 and three notes.
@@ -60,7 +60,7 @@ one for
 and one for
 [[research/erdos_15/theorem_1_4_reconstruction|the Theorem 1.4 page]]
 ([[research/erdos_15/evidence/verify/theorem_1_4_reconstruction_review|review]]),
-each by a reviewer in a fresh context under a refutation charge against the held
+each by a reviewer in a fresh context under a refutation charge against the
 PDF of Tao (2023), and one
 [[research/erdos_15/evidence/verify/grade|distinct grade]] by a grader distinct
 from the author and from all four reviewers. All four reports pass; the grade
@@ -69,3 +69,8 @@ and the scope of Lemma 3.2 on the Lemma 3.2 page, and records every page as
 faithful with corrections and sound, the Theorem 1.4 page conditionally on
 Conjecture 1.3. These are focused reviews: they assign no tier, change no
 status, and leave the pages author-recorded.
+
+In the filed reviews and grade, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

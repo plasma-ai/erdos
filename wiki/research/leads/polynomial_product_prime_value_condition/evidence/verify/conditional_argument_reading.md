@@ -5,7 +5,7 @@ desc: |
   Full conditional checks and checklist from a disclosed non-blind source
   reading, with exact subject provenance and no tier-bearing acceptance.
 created: 2026-09-10T06:14:59Z
-updated: 2026-12-04T00:41:26Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -96,7 +96,7 @@ attributed to the original report or treated as a new accepted review.
 The frozen lead as it stood on that date is not retained as a snapshot; the lead
 at this record's filing differed from it only by the documentary changes this
 report lists. The unchanged PDF, at the lead-folder path named above on the
-reading's date, is now held by its library source card
+reading's date, is not held in the library; its library source card is
 [[../library/arithmetic_functions/bhalla_2026_conditional_note_large_prime_factors_polynomial_products/_index|Bhalla (2026)]];
 no copied source or private rendering is required. This report and the
 associated grade assess the identified earlier subject, not later

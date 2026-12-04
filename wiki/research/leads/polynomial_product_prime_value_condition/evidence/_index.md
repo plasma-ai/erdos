@@ -5,7 +5,7 @@ desc: |
   Source-reading records and independent reconstruction reviews for the
   conditional polynomial-product argument, without accepted whole-proof credit.
 created: 2026-09-10T06:14:59Z
-updated: 2026-09-11T04:29:03Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Evidence for the conditional polynomial-product route
@@ -24,7 +24,7 @@ The record exposes the full conditional argument, its source conventions,
 actual five-page coverage and remaining fresh-review obligation.
 
 No executable mathematical evidence is required for these algebraic checks.
-The source PDF is held by its library source card
+The library does not hold the source PDF; its library source card is
 [[../library/arithmetic_functions/bhalla_2026_conditional_note_large_prime_factors_polynomial_products/_index|Bhalla (2026)]].
 Rendered images are disposable reading aids, not native proof inputs. This
 evidence confers no numerical tier, unconditional result or independently

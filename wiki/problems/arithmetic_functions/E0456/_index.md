@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 456
@@ -28,17 +28,18 @@ Is it true that $m_n<p_n$ for almost all $n$? Does $p_n/m_n\to \infty$ for
 almost all $n$? Are there infinitely many primes $p$ such that $p-1$ is the only
 $n$ for which $m_n=p$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 07
-October 2025). The derived standing is `claimed`. The erdosproblems.com
-proof-claims tab carries one full proof claim, by David Turturean, submitted
-2026-09-23 with an Overleaf write-up and a Lean repository. The claim names
-GPT-6-Astra Pro as the system used, with earlier work by ChatGPT-5.5-Pro and
-Claude. It answers the three questions no, no and yes, unconditionally. The
-argument goes through a positive lower density for the set of $n$ with $m_n=p_n$
-and a lower bound of order $X/(\log X)^{55}$ for the uniqueness primes up to
-$X$. An earlier manuscript by the same author, posted on 4 May 2026, answered
-the third question only under Dickson's conjecture. No referee or outside
-reviewer has accepted the argument, and the claim is recorded as pending on
+**Status.** Claimed: David Turturean claims that the three questions have the
+answers no, no and yes. Bloom's catalog labeled the problem OPEN (page last
+edited 07 October 2025). The erdosproblems.com proof-claims tab carries one full
+proof claim, by David Turturean, submitted 2026-09-23 with an Overleaf write-up
+and a Lean repository. The claim names GPT-6-Astra Pro as the system used, with
+earlier work by ChatGPT-5.5-Pro and Claude. It answers the three questions no,
+no and yes, unconditionally. The argument goes through a positive lower density
+for the set of $n$ with $m_n=p_n$ and a lower bound of order $X/(\log X)^{55}$
+for the uniqueness primes up to $X$. An earlier manuscript by the same author,
+posted on 4 May 2026, answered the third question only under Dickson's
+conjecture. No referee or outside reviewer has accepted the argument, and the
+claim is recorded as pending on
 [[problems/arithmetic_functions/E0456/claims/2026_09_23_turturean|its claim page]].
 
 **Source.** [erdosproblems.com/456](https://www.erdosproblems.com/456), accessed

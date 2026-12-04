@@ -12,7 +12,7 @@ status: claimed
 claim: answered
 parts: [i, ii, iii]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1054
@@ -44,12 +44,13 @@ forum post by jif of 16 April 2026, with a verifier repository, argues that $f$
 is defined at every other $n$, using explicit constants of Helfgott and of
 Rosser and Schoenfeld.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 6
-December 2025). The frontmatter standing derives from the claim pages. Two
-pending full claims answer all three parts, so the standing is claimed. The
-erdosproblems.com commentary credits Tao, in comments first posted under Problem
-468, with disproving the strong claim $f(n)=o(n)$. Tao did so by showing that
-the $n$ with $f(n)\le\delta n$ have upper density $\ll\delta^2$.
+**Status.** Claimed: two pending full claims, the manuscript of Chae, Fraiture,
+Hou, Kovač, Kudeba, Shakov and Vidal and Linmiao Xu's Lean development, claim
+the answers no, no and yes to the three parts. Bloom's catalog labeled the
+problem OPEN (page last edited 6 December 2025). The erdosproblems.com
+commentary credits Tao, in comments first posted under Problem 468, with
+disproving the strong claim $f(n)=o(n)$. Tao did so by showing that the $n$ with
+$f(n)\le\delta n$ have upper density $\ll\delta^2$.
 
 **Source.** [erdosproblems.com/1054](https://www.erdosproblems.com/1054),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1054,

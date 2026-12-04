@@ -10,7 +10,7 @@ desc: |
   with the repair derived here). Two required corrections, one suggested,
   two notes.
 created: 2026-09-28T18:53:49Z
-updated: 2026-09-28T20:41:57Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -47,10 +47,11 @@ progression obstruction is recorded on the page and needs no folder.
 - The source card
   [[../library/diophantine_problems/bajpai_2024_arithmetic_progressions_squarefull_numbers/_index|Bajpai, Bennett and Chan (2024)]]:
   its provenance paragraphs; the Source and Statement paragraphs of the
-  result pages for Proposition 5.2, Theorem 1.2 and Corollary 1.3; the held
+  result pages for Proposition 5.2, Theorem 1.2 and Corollary 1.3; the
   accepted-manuscript PDF at pages 2, 3 and 11 (page images) and 18 to 19
   (extracted text), where the definition of $A^\infty(k)$, Theorems 1.1
   and 1.2, Corollary 1.3, Sections 5.1 and 5.2 and Proposition 5.2 stand.
+
 - `docs/verification.md` ("Grading and claim standing", "Audit checklist",
   and the Erdos-specific "Whole-claim report" and "Audit checklist"),
   `docs/approach_vetting.md`, `docs/evidence.md` ("Source fidelity") and
@@ -166,7 +167,7 @@ $\gcd(a(t),c(t))=1$ for infinitely many $t\in P$.
 - **Source and verdict fidelity.** Passes for the recorded status, for the
   identity of Proposition 5.2 as an elliptic-curve construction, for the
   family $X^2+Y^2=2Z^2$ and for the values in Corollary 1.3, all checked
-  against the held PDF and the result pages; "primitive" for the source's
+  against the PDF and the result pages; "primitive" for the source's
   "relatively prime" is exact because the greatest common divisor of all
   terms of a progression is $\gcd(N,d)$. Fails only in degree on S5, where
   "needed" characterizes the source more strongly than the source does
@@ -347,7 +348,7 @@ $A^\infty(k)=2$ under abc.
   with corrections applied since): read in full; the section uses only the
   shape of its identity as "the monomial device" and none of its results,
   so its hypothesis $r\ge6$ is not consumed.
-- **Bajpai, Bennett and Chan (2024)**, held accepted-manuscript PDF of
+- **Bajpai, Bennett and Chan (2024)**, accepted-manuscript PDF of
   [[../library/diophantine_problems/bajpai_2024_arithmetic_progressions_squarefull_numbers/_index|the source card]]:
   the definition of $A^\infty(k)$ (p. 2), Theorems 1.1 and 1.2 and
   Corollary 1.3 (p. 3), and Sections 5.1 and 5.2 (p. 11) read as page
@@ -359,6 +360,7 @@ $A^\infty(k)=2$ under abc.
   [[../library/diophantine_problems/bajpai_2024_arithmetic_progressions_squarefull_numbers/corollary_1_3|Corollary 1.3]]:
   Source and Statement paragraphs. Corollary 1.3 is conditional on abc;
   Theorem 1.2 and Proposition 5.2 are unconditional.
+
 - [[problems/diophantine_problems/E0937/_index|Problem 937]]: statement block.
 
 ## Findings

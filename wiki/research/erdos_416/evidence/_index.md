@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:36:54Z
-updated: 2026-10-03T01:54:44Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Evidence for the Problem 416 reconstructions
@@ -28,11 +28,11 @@ one distinct grade of those reviews, with its accepted corrections.
 
 No executable mathematical evidence is required for these checks: every page
 is a prose reconstruction whose deductions the reviews re-derive by hand, and
-the source PDFs are held by their library cards,
+the source PDFs are named by their library cards,
 [[../library/arithmetic_functions/kruer_kohlmeyer_2026_doubling_law_distinct_totient_values/_index|Kruer and Kohlmeyer (2026)]],
 [[../library/arithmetic_functions/zeraoulia_2026_fixed_scale_limit_points_distinct_totients/_index|Zeraoulia (2026)]]
 and
-[[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]].
+[[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]; the library holds the Zeraoulia PDF and not the other two.
 Rendered page images are disposable reading aids, not native proof inputs.
 These records confer no tier, no status change and no independently accepted
 whole-proof coverage.

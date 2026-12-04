@@ -10,7 +10,7 @@ desc: |
   lead is reviewed once the corrections land, research state ready; no tier is
   assigned.
 created: 2026-10-02T17:38:03Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -325,7 +325,7 @@ implies the page's bound.
 ## Corrections
 
 Each correction was adjudicated against the extraction and, where a source or a
-computation decides it, against the held text or the grader's exact
+computation decides it, against the text or the grader's exact
 recomputation. Locations quote the extraction, which is the committed text of
 that date.
 

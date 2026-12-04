@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T07:00:18Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Reconstruction reviews and grade
@@ -18,7 +18,7 @@ updated: 2026-12-04T01:48:50Z
 
 [[research/erdos_354/evidence/verify/connections_grade|connections_grade]]: Grades the seven focused reviews of the Problem 354 connections page and
 its two leads as of 2026-09-28T13:50:48Z: all seven pass; twelve corrections,
-C1--C12, are accepted after adjudication against the pages, the held
+C1--C12, are accepted after adjudication against the pages, the
 sources and exact recomputation; both leads need an update; no tier is
 assigned.
 
@@ -75,12 +75,12 @@ theorem and its existential-base consequence, with the source boundary
 and disclosed exposure preserved.
 
 [[research/erdos_354/evidence/verify/fan_remark_4_1_reconstruction_review|fan_remark_4_1_reconstruction_review]]: Source fidelity faithful with corrections and the reconstructed argument
-sound: the base-two example is verified against the held PDF, with two
+sound: the base-two example is verified against the PDF, with two
 required corrections, both to the page's account of the source (the
 version claim about v4 is false, and the source's printed slip in the
 per-interval count is not recorded).
 
-[[research/erdos_354/evidence/verify/fan_remark_4_2_reconstruction_review|fan_remark_4_2_reconstruction_review]]: The reconstruction of Fan's Remark 4.2 is faithful to the held v5 PDF and
+[[research/erdos_354/evidence/verify/fan_remark_4_2_reconstruction_review|fan_remark_4_2_reconstruction_review]]: The reconstruction of Fan's Remark 4.2 is faithful to the v5 PDF and
 its argument is sound; no required corrections, three suggested edits and
 two notes.
 
@@ -96,7 +96,7 @@ notes).
 
 [[research/erdos_354/evidence/verify/grade|grade]]: Grades the fourteen focused reviews of the Problem 354 reconstruction
 pages as of 2026-09-28T05:03:27Z: all fourteen pass; ten corrections, C1--C10,
-are accepted after adjudication against the held sources; every page is
+are accepted after adjudication against the sources; every page is
 graded faithful and sound, several with corrections; no tier is assigned.
 
 [[research/erdos_354/evidence/verify/lead_rational_ratio_dyadic_floor_descent_rereview|lead_rational_ratio_dyadic_floor_descent_rereview]]: Blind refutation re-review of the rational-ratio descent lead and the
@@ -166,7 +166,7 @@ reconstruction pages of the
 [[research/erdos_354/_index|Problem 354 reconstruction folder]] as of
 2026-09-28T05:03:27Z, one report per page under a refutation charge, each by a
 reviewer in a fresh context who checked the page's statement and essential
-deductions against the held source and took the page's input pages at their
+deductions against the source and took the page's input pages at their
 Statement sections. The
 [[research/erdos_354/evidence/verify/grade|distinct grade]], by a grader
 separate from the author and from every reviewer, records pass for each
@@ -194,3 +194,8 @@ scope, date or verdict changes.
 The lead page
 `wiki/research/leads/small_base_two_ray_distance_divergence/_index.md` that the
 connections grade and two of the connections reviews read is not held.
+
+In the filed reviews and grades, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

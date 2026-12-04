@@ -8,7 +8,7 @@ desc: |
   obstructions) survive attack: refutation-failed for each. Zero required
   corrections; two suggested wording and locator fixes; three notes.
 created: 2026-09-28T18:18:56Z
-updated: 2026-09-28T18:21:23Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -39,7 +39,7 @@ The provenance paragraphs of the cards
 [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]
 and
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]],
-and the Statement section of the latter's Theorem 1.2 result page. The held
+and the Statement section of the latter's Theorem 1.2 result page. The
 PDFs: the 17-page author manuscript of Pollack, Pomerance and Treviño,
 pp. 7--10 on the text layer and p. 8 (Lemma 4.1) on the page image; Ford's
 43-page corrected version, theorem statements pp. 2--4 (p. 3 on the page
@@ -287,16 +287,18 @@ $V(x)\le C_1Z(x)\le(C_1/c_K)W(x)$. Sound.
   least $c_DZ(x)$ integers $n$ satisfy $\varphi(n)\le x/D$, convenience for
   both, and $n/\varphi(n)\le K$ with $K$ absolute. Source: Pollack,
   Pomerance and Treviño, author manuscript, p. 8 (statement read on the
-  page image) and pp. 8--9 (proof, text layer); held. Reconstruction:
+  page image) and pp. 8--9 (proof, text layer); not held in the library.
+  Reconstruction:
   [[research/erdos_49/lemma_4_1_reconstruction|Lemma 4.1 page]], read in
   full; partial, with (F1) and (F2) imported from Ford's section 5 and not
   checked against Ford by the corpus. Used at $(1,1,K)$ and $(d,d,d)$,
   both inside the interface.
 - **(F), Ford's Theorem 1.** Interface:
   $V(x)=(x/\log x)\exp\{C(\log_3x-\log_4x)^2+D\log_3x-(D+\tfrac12-2C)\log_4x+O(1)\}$,
-  with Ford's $D$ the page's $C'$. Source: held corrected version, p. 2
+  with Ford's $D$ the page's $C'$. Source: corrected version, p. 2
   (text layer); card provenance read. The two consequences the page uses
   were re-derived in W1.
+
 - **(P), the seed.** Interface: $d=2^{18}\cdot257$ has exactly eight
   preimages, all even, least $135268352$. Source:
   [[research/erdos_49/lemma_5_1_reconstruction|Lemma 5.1 page]] (read in
@@ -306,14 +308,17 @@ $V(x)\le C_1Z(x)\le(C_1/c_K)W(x)$. Sound.
   and the multiplicity $k$ is possible, then
   $V_k(x+y)-V_k(x)\asymp V(x+y)-V(x)\asymp\frac{y}{x+y}V(x+y)$; hence
   $V(cx)-V(x)\asymp_cV(x)$ for fixed $c>1$; introduced by "a simple
-  modification of the proof of Theorems 1 and 2". Source: held, p. 3 (page
-  image). Not on the Ford card (F1). Used only in the (W) discussion.
+  modification of the proof of Theorems 1 and 2". Source: not held in the
+  library, p. 3 (page image). Not on the Ford card (F1). Used only in the (W)
+  discussion.
 - **Ford's Theorem 8 and its proof remark.** Interface: if $d$ is a
   totient all of whose preimages are divisible by $k$ then
   $V(x;k)\gg_\varepsilon d^{-1-\varepsilon}V(x)$; the remark on p. 39
-  derives it from the section 5 lower-bound argument. Source: held, p. 3
+  derives it from the section 5 lower-bound argument. Source: not held in the
+  library, p. 3
   (text layer) and p. 39 (page image). Used only in the characterization
   of the parallel derivation.
+
 - **Ford's section 5 (pp. 24--26, text layer; Lemma 5.2 statement).** Read
   to check the two readings in "Next investigation": the prime number
   theorem count of $p_0$ for a fixed cofactor appears explicitly in the
@@ -345,10 +350,11 @@ $V(x)\le C_1Z(x)\le(C_1/c_K)W(x)$. Sound.
   Theorems 1 and 2)". Defect: the Ford card in the pinned state lists Theorems
   1, 2, 5--7, 8, 9 and 10--11 and has no result pages; Theorem 4 is not on the
   card. Witness: the card's "Results to transcribe" list. The description itself
-  is faithful to p. 3 of the held paper, which also carries the hypotheses
+  is faithful to p. 3 of the paper, which also carries the hypotheses
   "$\theta$ admissible" and "the multiplicity $k$ is possible". Proposed
   replacement: "Ford's Theorem 4 (p. 3 of the held paper; not among the results
   the card lists)", carrying the two hypotheses if the statement is quoted.
+
 - **F2 (suggested; standing wording).** Location: "so the two pages are
   independent checks of one another". Defect: in this corpus
   "independent" names a fresh-context reviewer separated from authorship;
@@ -407,5 +413,5 @@ pages were taken as premises at their reviewed standing. The site's page
 for Problem 417 and the Problem 416 folder's pages were not read, so the
 Target paragraph's account of the site and the "Parallel derivation"
 paragraph's account of that folder were checked only against the lead page
-and the held sources. The two computations were rerun in scratch and are
+and the sources. The two computations were rerun in scratch and are
 not filed. This focused review assigns no tier and changes no status.

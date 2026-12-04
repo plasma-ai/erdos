@@ -34,7 +34,7 @@ links:
   kind: preprint
   date: 2026-11-06
 created: 2026-11-17T16:24:30Z
-updated: 2026-11-29T05:11:12Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 ***
@@ -128,14 +128,14 @@ say that ChatGPT and Codex, developed by OpenAI, assisted with the mathematical
 development of the reciprocal-sum argument, checking calculations, literature
 searches, source integration and manuscript preparation, and that the four
 authors keep responsibility for the argument and its claims. The file's header
-calls itself a single-file version of "the user's chat-log-package/artifacts/lean
-snapshot", and Conjectures.io's review says that the original research logs
-document the creation of the proof and its digest before submission. The
-introduction credits the restriction estimate to Bera and Viswanadham
-(arXiv:2512.21640) as a special case, the Mertens prefix weights to Alexeev et
-al. (arXiv:2605.00301), and the reduction to odd primitive sets, restricted
-reciprocal-sum estimates and the problem of controlling accumulated congruence
-restrictions to Plasma AI's research notes, this wiki's
+calls itself a single-file version of "the user's
+chat-log-package/artifacts/lean snapshot", and Conjectures.io's review says that
+the original research logs document the creation of the proof and its digest
+before submission. The introduction credits the restriction estimate to Bera and
+Viswanadham (arXiv:2512.21640) as a special case, the Mertens prefix weights to
+Alexeev et al. (arXiv:2605.00301), and the reduction to odd primitive sets,
+restricted reciprocal-sum estimates and the problem of controlling accumulated
+congruence restrictions to Plasma AI's research notes, this wiki's
 [[research/leads/property_p_sieve_multiplicity/_index|composite-modulus sieve lead]].
 The result had not been submitted to erdosproblems.ai, whose discussion of the
 problem lists no outside claim, accessed 2026-11-17.

@@ -7,7 +7,7 @@ desc: |
   for Problem 70 is false as written), one suggested rewording and four
   notes.
 created: 2026-09-28T19:14:34Z
-updated: 2026-09-28T20:42:32Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -323,8 +323,9 @@ the block shape of S1 fails there too, which the section does not say
   two citations of S6 and S7; their mathematics is not consumed.
 - **Problem statements**, Statement paragraphs only, of the ten problem
   pages listed above.
-- **Komjáth 2025 card**, provenance paragraph; the conversion is held; not
-  consulted for any theorem.
+- **Komjáth 2025 card**, provenance paragraph; the conversion is not held in the
+  library; not consulted for any theorem.
+
 - Standard facts used without citation: the order type of a set of
   ordinals is at least the initial ordinal of its cardinality; the
   supremum of a strictly increasing $\kappa$-sequence of cardinals is a

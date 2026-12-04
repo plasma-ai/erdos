@@ -7,7 +7,7 @@ desc: |
   sound, with one required correction to a Source-paragraph sentence that
   attributes to the note a framing the note does not contain.
 created: 2026-09-28T05:34:26Z
-updated: 2026-09-28T08:31:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -262,7 +262,7 @@ argument survives.
   for context and is itself consumed by the Lemma 3.3 page, whose Statement
   section was read as of the same time and matches the interface (3.2) with
   $z_\ell\in D(V)$. No standing of another page was read or relied on.
-- **Held source:** the van Doorn note, physical p. 3 read in full on the
+- **Source:** the van Doorn note, physical p. 3 read in full on the
   page image (every display), p. 2 for the notation, and the text extraction
   of all seven pages for the surrounding prose. Explicit assumptions: none
   beyond the lemma's hypotheses; the reviewer checked that oddness of $V$ is

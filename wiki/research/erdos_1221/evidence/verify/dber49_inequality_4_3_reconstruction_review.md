@@ -6,7 +6,7 @@ desc: |
   sound once the justification of its span step is reworded for coincident
   points. One required correction, one suggested, two notes.
 created: 2026-09-28T05:19:47Z
-updated: 2026-09-28T08:34:46Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -249,18 +249,20 @@ is a sanity check, not evidence for the proof.
 
 ## Premises
 
-- The note's Section 1 definitions (p. 14): held; read on the image; used
-  as stated, including the absence of a distinctness hypothesis.
+- The note's Section 1 definitions (p. 14): not held in the library; read on the
+  image; used as stated, including the absence of a distinctness hypothesis.
 - Display (4.3) and the $r=1$ argument with (4.1), (4.2), the multiplicity
-  display and $\tau_n$ (pp. 15--16): held; clause by clause.
-- The printed general-$r$ display (p. 16): held; read as printed, sum
-  ending at $nr+n-1$.
+  display and $\tau_n$ (pp. 15--16): not held in the library; clause by clause.
+- The printed general-$r$ display (p. 16): not held in the library; read as
+  printed, sum ending at $nr+n-1$.
 - $\lambda_1(a)=1/\log4$ for the Section 2 sequence (p. 15, closing
-  sentence of Section 2, and p. 16, "best possible"): held; the sentence
+  sentence of Section 2, and p. 16, "best possible"): not held in the library;
+  the sentence
   was read, the Section 2 computation was not checked; used only for the
   page's sharpness remark and for $\lambda_r\ge r\lambda_1$.
-- Section 6 wording (p. 17): held; read; used only for the Reading
-  addressed comparison.
+- Section 6 wording (p. 17): not held in the library; read; used only for the
+  Reading addressed comparison.
+
 - The Section 3 page's Definitions: read in that state; consistent with
   Section 1 of the note.
 - Korsky Theorem 1.1, through the Statement of its reconstruction page in that

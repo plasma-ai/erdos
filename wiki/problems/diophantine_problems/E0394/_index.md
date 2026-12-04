@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 394
@@ -41,13 +41,12 @@ $$
 \sum_{n\leq x}t_{k+1}(n) =o\left(\sum_{n\leq x}t_k(n)\right)?
 $$
 
-**Status.** OPEN, the erdosproblems.com label (page last edited 28 October
-2025). The derived standing is claimed and proved. It departs from the label
-only because Snyder's full claim is pending. Nothing is accepted. The
-erdosproblems.com proof-claims tab carries two proof claims. Snyder's full claim
-is that both answers are yes, with $c=1/2048$ and a Lean development
+**Status.** Claimed: Colin Snyder's pending full claim is that both answers are
+yes, with $c=1/2048$ and a Lean development
 ([[problems/diophantine_problems/E0394/claims/2026_07_15_snyder|claim page]]).
-Pickhardt's partial claim is the lower bound
+The erdosproblems.com label was OPEN (page last edited 28 October 2025). Nothing
+is accepted. The erdosproblems.com proof-claims tab carries two proof claims,
+Snyder's and Pickhardt's. Pickhardt's partial claim is the lower bound
 $\sum_{n\le x}t_2(n)\gg x^2/((\log x)^{1/2}\log\log x)$, which the Current
 assessment discusses.
 

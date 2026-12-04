@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T00:09:26Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1166
@@ -46,8 +46,9 @@ of Paul's favorite problems* (1999), Problem 6.78, printed p. 12, takes the
 walk from the setup on printed p. 11, which says only "a random walk on
 $\mathbb{Z}^2$".
 
-**Status.** PROVED, the erdosproblems.com label. Almost surely the union has
-size $O((\log n)^2)$. The cited estimates give the more precise upper limit
+**Status.** Claimed: a pending full claim, described below, asserts that almost
+surely the union has size $O((\log n)^2)$. The erdosproblems.com label was
+PROVED. The cited estimates give the more precise upper limit
 
 $$
 \limsup_{n\to\infty}
@@ -56,7 +57,7 @@ $$
 $$
 
 The constant is a consequence of those estimates, not a claim of a sharp
-asymptotic for the union. The derived standing is claimed and proved. The claim is
+asymptotic for the union. The claim is
 [[problems/analysis/E1166/claims/2026_01_23_bloom|the erdosproblems.com curator's deduction from the favorite-count bound of Hao, Li, Okada and Zheng and the Erdős–Taylor estimate]],
 which combines two refereed theorems. The erdosproblems.com page states that
 combination itself, so the curator who labeled the problem proved is the

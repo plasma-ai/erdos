@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:25Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 415
@@ -53,14 +53,14 @@ with weak orderings, and "most likely" is read as the largest asymptotic
 density, following the remark on the same page of [ErGr80] that every
 permutation has a density.
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 28 May
-2026). The frontmatter standing follows from the pending full claim on
-[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|the Chojecki page]].
-That claim consists of Chojecki's manuscripts of April and July 2026, and the
-July manuscript answers all three questions no. The erdosproblems.com commentary
-records that the asymptotic of Pollack, Pomerance and Treviño [PPT13] for
-monotone runs answers the first question in the negative. This result is the
-accepted partial claim on
+**Status.** Claimed: the pending full claim on
+[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|the Chojecki page]]
+consists of Chojecki's manuscripts of April and July 2026, and the July
+manuscript claims the answer no to all three questions. Bloom's catalog labeled
+the problem OPEN (page last edited 28 May 2026). The erdosproblems.com
+commentary records that the asymptotic of Pollack, Pomerance and Treviño
+[PPT13] for monotone runs answers the first question in the negative. This
+result is the accepted partial claim on
 [[problems/arithmetic_functions/E0415/claims/2012_09_19_pollack_pomerance_trevino|the Pollack–Pomerance–Treviño page]].
 The commentary also records that Chojecki and GPT-5.4 sketched the same
 asymptotic for an arbitrary strict pattern.

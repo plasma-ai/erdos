@@ -7,7 +7,7 @@ desc: |
   to F5, none of which changes the verdict, a sanity script kept under util/,
   and its limitations on the two external premises.
 created: 2026-11-25T14:24:59Z
-updated: 2026-12-04T01:57:07Z
+updated: 2026-12-04T04:48:48Z
 ---
 
 # Whole-claim review of L298: large prime factors in intervals of length k beyond x^(2/3)
@@ -74,7 +74,8 @@ problem pages' notation ($f(n,k)$; $\omega(\binom nk)$; $\sum_{k<p<n}1/p$).
 
 **Allowed material.** The assignment; the extraction index and the six
 extraction files, in full; the two transcriptions at the listed lines with
-their surrounding paragraphs, by the commands the assignment gives; the two
+their surrounding paragraphs, by the commands the assignment gives (the library
+does not hold the transcription of Chahal et al.'s preprint); the two
 arXiv URLs, at the listed sections; and `docs/verification.md` in full and
 `docs/anatomy.md` for its sections "Tiers" and "Claims", by the two `git show`
 commands the assignment gives.
@@ -94,8 +95,9 @@ commands the assignment gives.
   published verification record, with no tier conferred. That agrees with the
   premise standing in `04_premise_standing.txt`.
 - The two transcriptions, at the line ranges listed under "External versions
-  read". To read them by line number, I saved each `git show` output to a file
-  in my scratch directory and opened only those ranges. The files hold the
+  read"; the library does not hold the transcription of Chahal et al.'s
+  preprint. To read them by line number, I saved each `git show` output to a
+  file in my scratch directory and opened only those ranges. The files hold the
   whole transcriptions, but I opened nothing else in them.
 - The arXiv abstract page and HTML page, fetched once each on 2026-11-25,
   4 seconds apart, with a generic User-Agent, into a scratch directory. A

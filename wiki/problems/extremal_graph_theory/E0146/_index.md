@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-27T00:30:32Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 146
@@ -155,15 +155,14 @@ of formal-conjectures at the commit linked (the head of `main` on
 `erdos_146 : answer(False) ↔ ∀ (r q : ℕ) (H : SimpleGraph (Fin q)), 0 < r → H.IsBipartite → H.IsDegenerate r → Asymptotics.IsBigO atTop (fun n : ℕ => (extremalNumber n H : ℝ)) (fun n : ℕ => (n : ℝ) ^ ((2 : ℝ) - 1 / (r : ℝ)))`
 under `category research solved` with proof `sorry`, and the variant
 `erdos_146.variants.two_degenerate_counterexample : ∃ (q : ℕ) (H : SimpleGraph (Fin q)), H.Connected ∧ H.IsBipartite ∧ H.IsDegenerate 2 ∧ ∃ c ε : ℝ, 0 < c ∧ 0 < ε ∧ ∀ᶠ n : ℕ in atTop, c * (n : ℝ) ^ ((3 : ℝ) / 2 + ε) ≤ (extremalNumber n H : ℝ)`,
-also `research solved` and `sorry`, with a `formal_proof` attribute naming
-the file
+also `research solved` and `sorry`, with a `formal_proof` attribute naming the
+file
 [`CompactnessAndDegeneracy.lean`](https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/CompactnessAndDegeneracy.lean)
-of `openai/ten-proofs` (Apache License 2.0) at the commit linked (file-level,
-no line anchor);
-its docstring says "The answer is no" and credits [OpenAI26]. That external
-file at that commit (the repository's head on 2026-09-18, committed
-2 August 2026) has 18,588 lines, `import Mathlib` as its only import, and
-no occurrence of `sorry`, `axiom` or `native_decide`. Its namespace
+of `openai/ten-proofs` (Apache License 2.0) at the commit linked (file-level, no
+line anchor); its docstring says "The answer is no" and credits [OpenAI26]. That
+external file at that commit (the repository's head on 2026-09-18, committed 2
+August 2026) has 18,588 lines, `import Mathlib` as its only import, and no
+occurrence of `sorry`, `axiom` or `native_decide`. Its namespace
 `TwoDegenerateGraphs` defines, at lines 11871--11873 and 11878--11883,
 ```lean
 def IsDegenerate {V : Type*} (r : ℕ) (G : SimpleGraph V) : Prop :=
@@ -279,9 +278,9 @@ upper bound $2-1/8$ of Theorem 3.5 at $r=2$ and the lower exponent
 $3/2+\varepsilon$ leave the true growth of $\mathrm{ex}(n,H)$ for the
 counterexample $H$ open between them. [OpenAI26] (p. 237) lists further
 cases where the conjectured bound is known, all cited to sources the
-corpus does not hold: Füredi 1991 for the one-sided case, Grzesik--Janzer--Nagy 2022 for
-$r$-degenerate blow-ups of trees, Bradač--Janzer--Sudakov--Tomon 2023 for
-grids and Dong--Gao--Liu 2025 for certain critical $2$-degenerate graphs.
+corpus does not hold: Füredi 1991 for the one-sided case, Grzesik--Janzer--Nagy
+2022 for $r$-degenerate blow-ups of trees, Bradač--Janzer--Sudakov--Tomon 2023
+for grids and Dong--Gao--Liu 2025 for certain critical $2$-degenerate graphs.
 Acceptance: [AKS03] is refereed (Combin. Probab. Comput.; Crossref record).
 
 **The origin.** The erdosproblems.com source key is [ErSi84]. The
@@ -291,31 +290,30 @@ defines a *degenerate extremal problem* as one whose forbidden family
 contains a bipartite graph (p. 204) and states supersaturation conjectures
 (Conjecture 1, p. 205; Conjectures 2 and 2*, p. 206); no statement about
 $r$-degenerate graphs or the exponent $2-1/r$ appears on those pages, and
-the remaining pages are unchecked beyond their structure. [AKS03] writes (p. 484)
-"an old conjecture of Erdős ([9], see also [7])", its [9] being Erdős's
-1967 Rome paper [Er67] and [7] the Chung--Graham problem book, and
-[OpenAI26] (p. 237) cites [Er67], [Er97c] and erdosproblems.com; both also
-record the related $r=2$ equivalence conjecture ("$\mathrm{ex}(n,H)=O(n^{3/2})$
-if and only if $H$ is $2$-degenerate", erdosproblems.com's Problem 113). The
+the remaining pages are unchecked beyond their structure. [AKS03] writes (p.
+484) "an old conjecture of Erdős ([9], see also [7])", its [9] being Erdős's
+1967 Rome paper [Er67] and [7] the Chung--Graham problem book, and [OpenAI26]
+(p. 237) cites [Er67], [Er97c] and erdosproblems.com; both also record the
+related $r=2$ equivalence conjecture ("$\mathrm{ex}(n,H)=O(n^{3/2})$ if and only
+if $H$ is $2$-degenerate", erdosproblems.com's Problem 113). The
 erdosproblems.com attribution is recorded as erdosproblems.com's. [Er67], p.
 120, in the part of the paper that fixes $\chi(\mathcal G)=2$ (p. 119), reads:
 "Perhaps the following result holds : Let the vertices of $\mathcal G$ be
 $x_1,\ldots,x_n$. Put $v(\mathcal G)=\min_{1\le i\le n}v(x_i)$,
-$v^*(\mathcal G)=\max v(\mathcal G(x_1,\ldots,x_k))$ where $x_1,\ldots,x_k$
-runs through all the $2^n$ subsets of $x_1,\ldots,x_n$. Then (9)
-$f(n;\mathcal G)<cn^{2-1/v^*(\mathcal G)}$. (9) is known if
-$\mathcal G$ is $K_2(r,r)$. I can also prove (9) if $\mathcal G$ is the
-graph determined by the vertices and edges of a cube." Here $v(x)$ is the
-degree of $x$, so $v^*(\mathcal G)$ is the degeneracy, and (9) is the
-problem's statement for bipartite $\mathcal G$; this is the conjecture's
-original wording, offered as a question rather than asserted. [Er97c]
-p. 64 reads: "Simonovits and I conjectured long ago that if $H$ is bipartite
-and every induced subgraph of $H$ has a vertex of degree $<r$, then
-$T_n(H)<cn^{2-1/(r-1)}$. (4.5) This conjecture is open even for $r=3$",
-with a prize offered for a proof or disproof; its $r$ is erdosproblems.com's $r$
-plus one, so (4.5) is the statement and its "$r=3$" is erdosproblems.com's
-$r=2$, and the joint attribution to Simonovits is in Erdős's own words, without
-a paper named.
+$v^*(\mathcal G)=\max v(\mathcal G(x_1,\ldots,x_k))$ where $x_1,\ldots,x_k$ runs
+through all the $2^n$ subsets of $x_1,\ldots,x_n$. Then (9)
+$f(n;\mathcal G)<cn^{2-1/v^*(\mathcal G)}$. (9) is known if $\mathcal G$ is
+$K_2(r,r)$. I can also prove (9) if $\mathcal G$ is the graph determined by the
+vertices and edges of a cube." Here $v(x)$ is the degree of $x$, so
+$v^*(\mathcal G)$ is the degeneracy, and (9) is the problem's statement for
+bipartite $\mathcal G$; this is the conjecture's original wording, offered as a
+question rather than asserted. [Er97c] p. 64 reads: "Simonovits and I
+conjectured long ago that if $H$ is bipartite and every induced subgraph of $H$
+has a vertex of degree $<r$, then $T_n(H)<cn^{2-1/(r-1)}$. (4.5) This conjecture
+is open even for $r=3$", with a prize offered for a proof or disproof; its $r$
+is erdosproblems.com's $r$ plus one, so (4.5) is the statement and its "$r=3$"
+is erdosproblems.com's $r=2$, and the joint attribution to Simonovits is in
+Erdős's own words, without a paper named.
 
 **Neighbors.**
 [[problems/extremal_graph_theory/E0113/_index|Problem 113]] is the equivalence

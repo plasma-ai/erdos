@@ -31,7 +31,7 @@ links:
   kind: formalization
   date: 2026-05-13
 created: 2026-10-07T07:30:31Z
-updated: 2026-10-07T22:02:22Z
+updated: 2026-12-04T04:36:37Z
 ---
 
 ***
@@ -60,7 +60,7 @@ divisibility $(m+1)\cdots(m+k)\mid\binom{2m}{m}$, for almost all $m$ and
 every $k\le\eta\log m$ with $\eta<1/\log4$; the note remarks, without
 proof, that $1/\log4$ is optimal, and Proposition 1 in the appendix of
 Sothanaphan's writeup (on the claim page
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|Barreto 2026]])
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|Barreto 2026]])
 proves that sharpness.
 The paper itself states its theorems as results on the middle binomial
 coefficient and says they may be of interest for the recent AI work on an
@@ -84,7 +84,7 @@ controls the other side, and the exceptional $m$ are counted away. The note
 extends the 2015 method and was written after a participant in the Problem
 729 thread asked Pomerance, on 2026-01-10, about the AI-generated proof on the
 claim page
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|Barreto 2026]];
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|Barreto 2026]];
 the reply relayed on 2026-01-11 was that the ideas of the 2015 paper give the
 result and that no printed source was known. Only the 2015 method came before
 the AI-generated proof, and Sothanaphan's writeup of that proof records the

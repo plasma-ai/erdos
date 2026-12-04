@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-27T00:30:32Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 796
@@ -51,10 +51,10 @@ those bounds, and so the question, with the denominator $(\log n)^2$ in the
 second term; erdosproblems.com prints $\log n$, reading the printed $(\log n)^2$
 as a typo repeated through the display. Both printed forms are recorded below.
 
-**Status.** The erdosproblems.com label was OPEN (page last edited 16 January
-2026; proof-claim tab accessed 2026-10-06). The standing derives from the claim
-pages. Two pending full claims that agree make it `claimed`, with `proved` the
-answer they assert. Nothing is accepted. The asymptotic
+**Status.** Claimed: two pending full claims, described below, assert that the
+second-order constant $c$ exists, which would answer the question yes. The
+erdosproblems.com label was OPEN (page last edited 16 January 2026; proof-claim
+tab accessed 2026-10-06). Nothing is accepted. The asymptotic
 $g_3(n)=(1+o(1))n\log\log n/\log n$ is known (Erdős 1964, Theorem 3). In 1969
 Erdős stated, without proof, second-order bounds with the denominator
 $(\log n)^2$. In 1964 he remarked, without proof, that the second term is

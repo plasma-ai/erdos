@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:51:02Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 3
@@ -25,12 +25,12 @@ updated: 2026-10-08T00:51:02Z
 **Statement.** If $A\subseteq \mathbb{N}$ has $\sum_{n\in A}\frac{1}{n}=\infty$
 then must $A$ contain arbitrarily long arithmetic progressions?
 
-**Status.** OPEN, the erdosproblems.com label (page last edited 4 April 2026, as
-accessed 2026-09-04). The problem stands solved and proved here. The OpenAI
-mathematics release of 23 September 2026 answers the question yes. Its
-manuscript states $r_k(N)\le C_kN\exp(-c_k(\log N)^{\varepsilon_k})$ for every
-fixed $k\ge3$ (Theorem 1.1) and sums that bound over dyadic intervals (Corollary
-1.2). The release's Lean proves the yes answer from a weaker bound,
+**Status.** Solved: the OpenAI mathematics release of 23 September 2026 answers
+the question yes. The erdosproblems.com label was OPEN (page last edited 4 April
+2026, as accessed 2026-09-04). The release's manuscript states
+$r_k(N)\le C_kN\exp(-c_k(\log N)^{\varepsilon_k})$ for every fixed $k\ge3$
+(Theorem 1.1) and sums that bound over dyadic intervals (Corollary 1.2). The
+release's Lean proves the yes answer from a weaker bound,
 $r_k(N)\le CN\exp(-c(\log\log N)^{1+\eta})$. The curator's post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) makes the same observation: the comparator challenge states

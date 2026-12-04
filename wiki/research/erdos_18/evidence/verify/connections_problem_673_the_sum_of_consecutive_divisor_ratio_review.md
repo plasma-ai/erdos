@@ -8,7 +8,7 @@ desc: |
   required correction (restrict that bound to m >= 2), one suggested, one
   note.
 created: 2026-09-28T18:10:29Z
-updated: 2026-09-28T18:11:28Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -37,9 +37,9 @@ page" section. The Lemma 4 reconstruction page in full, and the Proposition
 4.1 reconstruction page's source and standing paragraphs, Statement, and the
 iteration paragraph that defines $n_j=2^EV_j$; both as premises at their
 recorded standing. The Statement block of `wiki/problems/divisors/E0673/_index.md`
-(lines 11–37). The Weingartner card's provenance paragraph and the held PDF's
+(lines 11–37). The Weingartner card's provenance paragraph and the PDF's
 text layer, pp. 1–3 (Theorem 1, the definition of $D(x,t)$, the quoted Saias
-bound, Theorem 3 and Corollaries 1–3). The held Erdős 1982 survey under
+bound, Theorem 3 and Corollaries 1–3). The Erdős 1982 survey under
 `library/discrete_geometry/erdos_1982_my_favourite_problems_which_recently_have`,
 §6 (printed pp. 66–67, physical pages 8–9), in the text layer and on the page
 images. The Erdős–Tenenbaum 1981 card's provenance paragraph and the text
@@ -52,7 +52,7 @@ layer of that paper's introduction and closing remarks. The named sections of
 page (no Current assessment, Known Results or library block) was read. No
 evidence folder, review, grade or index page was read, and no web access was
 used: the site page and the site comment that the section reports could not
-be examined, and the held Erdős 1982 survey was used as the primary source in
+be examined, and the Erdős 1982 survey was used as the primary source in
 their place.
 
 ## Restatement
@@ -124,9 +124,9 @@ their place.
 - **Reproduction.** The section states no rerun commands and no coverage
   claims. Inapplicable.
 - **Source and verdict fidelity.** Weingartner's Theorem 1 was checked in the
-  held PDF: for $x\ge3$, $P(x)=(cx/\log x)(1+O(\log\log x/\log x))$ with a
+  PDF: for $x\ge3$, $P(x)=(cx/\log x)(1+O(\log\log x/\log x))$ with a
   positive constant $c$, which is the section's $\sim cx/\log x$. Erdős's
-  remark was checked on the page images of the held 1982 survey, §6, printed
+  remark was checked on the page images of the 1982 survey, §6, printed
   p. 66: with $Q(n)=\sum_{i=1}^{\tau(n)-1}d_i/d_{i+1}$, which is $G$, "It is
   trivial that $Q(n)\to\infty$ for almost all $n$"; and printed p. 67: "In
   July 1981 at the number theory meeting in Budapest, Tenenbaum and I in fact
@@ -176,14 +176,15 @@ question (a); the section says exactly this.
 - **S1.** Compared clause by clause with the Statement block of the problem
   page: the same $G$, the same index range, the same two questions. No
   discrepancy.
-- **S2a.** The two attributions were attacked against the held primary
+- **S2a.** The two attributions were attacked against the primary
   source rather than the site: the 1982 survey confirms the remark and the
   announcement (Checklist, fidelity item). The survey announces the
-  distribution result without a reference, and the held Erdős–Tenenbaum 1981
+  distribution result without a reference, and the Erdős–Tenenbaum 1981
   paper does not contain it (its remarks on continuous distribution functions
   concern $\tau^+/\tau$ and $g/\tau$, both left conjectural there), so the
   published proof is not held; this is a provenance limitation (F2), not a
   contradiction. The site-record clauses themselves are unverifiable here.
+
 - **S2b.** The boundary $m=1$ falsifies the bound as written: $n=2$, $m=1$
   gives $\tau(2)/1=2>G(2)=1/2$; W1 shows the failure is universal in $n$. The
   restricted bound ($m\ge2$) survives the same attack and the exact
@@ -238,20 +239,24 @@ question (a); the section says exactly this.
   not depend on it.
 - **Weingartner (2015)**
   ([[../library/divisors/weingartner_2015_practical_numbers_distribution_divisors/_index|card]],
-  PDF held; provenance paragraph and text layer pp. 1–3): Theorem 1,
+  PDF not held in the library; provenance paragraph and text layer pp. 1–3):
+  Theorem 1,
   $P(x)=(cx/\log x)(1+O(\log\log x/\log x))$ for $x\ge3$; the definition of
   $D(x,t)$, Saias's two-sided bound (2), Theorem 3 and Corollaries 1–3, used
   only in the attack on S3.
 - **Erdős (1982)**
   ([[../library/discrete_geometry/erdos_1982_my_favourite_problems_which_recently_have/_index|card]],
-  PDF held; §6, printed pp. 66–67, physical pages 8–9, text layer and page
+  PDF not held in the library; §6, printed pp. 66–67, physical pages 8–9, text
+  layer and page
   images): the definition of $Q(n)$, the "trivial" remark, and the announced
   Erdős–Tenenbaum distribution result. Used for S2a.
 - **Erdős–Tenenbaum (1981)**
   ([[../library/divisors/erdos_1981_sur_la_structure_de_la_suite/_index|card]],
-  PDF held; provenance paragraph and the text layer of the introduction and
+  PDF not held in the library; provenance paragraph and the text layer of the
+  introduction and
   closing remarks): does not contain the $G/\tau$ distribution result. Used
   for provenance only.
+
 - **Problem 673 page** ([[problems/divisors/E0673/_index|Problem 673]], Statement
   block, lines 11–37): the definitions and the two questions.
 - **Not held or not read:** the site page and the site comment reported by
@@ -272,12 +277,14 @@ question (a); the section says exactly this.
   the corpus restates a source's bound with its range preserved.
 - **F2** — suggested — lines 698–702, the record of Erdős's 1982 remark and
   of the Erdős–Tenenbaum result through the site page. The primary source of
-  both is held: the 1982 survey, §6, printed pp. 66–67, where the remark
+  both is not held in the library: the 1982 survey, §6, printed pp. 66–67, where
+  the remark
   reads "It is trivial that $Q(n)\to\infty$ for almost all $n$" and the
   distribution result is announced as proved in July 1981 without a
-  reference; the held Erdős–Tenenbaum 1981 paper does not contain it. Cite
-  the held survey for the remark, and describe the distribution result as
+  reference; the Erdős–Tenenbaum 1981 paper does not contain it. Cite
+  the survey for the remark, and describe the distribution result as
   announced there, since its published proof is not among the held sources.
+
 - **F3** — note — line 706, "the constructed $2^EV_j$". The notation is not
   introduced in the page's conventions paragraph; it is the $n_j=2^EV_j$ of
   the Proposition 4.1 reconstruction. A link to that page, or the name
@@ -286,9 +293,10 @@ question (a); the section says exactly this.
 ## Verdict
 
 - **S1 (target restatement):** refutation-failed.
-- **S2a (records of the site page and the held survey):** refutation-failed
-  for the two attributions, checked against the held 1982 survey; the
+- **S2a (records of the site page and the survey):** refutation-failed
+  for the two attributions, checked against the 1982 survey; the
   site-record clauses are unverifiable within the read set.
+
 - **S2b (the bound $\tau(n/m)/m\le G(n)\le\tau(n)$ for $m\mid n$):**
   refuted-as-stated at $m=1$ (F1); the restricted bound for $m\ge2$ is
   re-derived in W1 and survives.
@@ -299,7 +307,7 @@ question (a); the section says exactly this.
 
 **Limitations.** The site page and the site comment were not read, so the
 section's sentence about what the site records is checked only against the
-held primary source; the clause "no compiled assessment" was not checked
+primary source; the clause "no compiled assessment" was not checked
 because the problem page's assessment sections were excluded; the
 Proposition 4.1 page was consumed at its claimed standing, which S3 does not
 need; Lemma A's proof was not re-derived beyond its interface. The

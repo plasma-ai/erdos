@@ -7,7 +7,7 @@ desc: |
   corrections, none required and four suggested, and the argument sound, with
   clause (3) sound under the reading the page states.
 created: 2026-09-28T05:17:14Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -21,7 +21,7 @@ The charge was refutation.
 Frozen subject: path `wiki/research/erdos_1219/lemma_1_1_reconstruction.md` as
 it stood at 2026-09-28T05:03:27Z, read in full as of that time.
 
-Artifact: the scan held under
+Artifact: the scan, which the library does not hold, of
 `library/set_theory/shelah_1975_notes_partition_calculus/`, twenty
 pages, printed pp. 1257--1276 = PDF pp. 1--20, stored with a rotation flag and
 without a text layer (a text extraction of PDF pp. 2--4 returns only the
@@ -314,7 +314,8 @@ uses, each standard and each checked here, are:
 - the axiom of choice, used to pick $a^*_\alpha$, the fibers, and the
   surjections in (C).
 
-The source is held as the scan described above and was read at the depth
+The source is the scan described above, which the library does not hold, and was
+read at the depth
 stated under Subject. Its interface as the page uses it: the statement of
 Lemma 1.1 with its hypothesis (H) and clauses (1A), (1B), (2), (3) (p. 1258);
 the Remark (p. 1258); the proof (pp. 1258--1260), including the definition
@@ -422,7 +423,7 @@ Proposed replacement: "of length $n_i-1$ in (1A) and $n_i-2$ in (1B), so that
 
 Source fidelity: faithful with corrections. The hypotheses, quantifiers,
 clauses and locators of the reconstructed statement match p. 1258 of the
-held scan, the proof follows pp. 1258--1260 step by step, the supplied
+scan, the proof follows pp. 1258--1260 step by step, the supplied
 material (the pattern form of types, the counts (A)--(C), the regularity
 uses, the expansion of clause (3)) is marked as supplied, and the printed
 slips the page records are real. No correction is required; four are

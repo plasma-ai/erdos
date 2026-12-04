@@ -5,7 +5,7 @@ desc: |
   Records the reviewed proof subjects, the finite hypergraph checks, and the
   distinction between the earlier verdict and the current checker.
 created: 2026-09-09T01:21:03Z
-updated: 2026-12-04T01:48:22Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Li's proof review and finite checks
@@ -45,7 +45,7 @@ explicit label-to-bit mapping, source correspondence, prior author exposure and
 limitations. The [receipt](verify/bitmask_reproduction.json) records the exact
 subjects and qualified actual observations; the
 [result](verify/bitmask_result.json) preserves the identical finite stdout,
-less the input digest removed on 2026-10-02 (the input is named by path). The
+less the input digest (the input is named by path). The
 checker and its test were edited after the reviewed state of 2026-09-15: the
 input-identity refusal was removed, and the checker then gained the shared
 harness and argument parser, so it now requires the root `tools` package and
@@ -86,10 +86,11 @@ exit. The unchanged defensive
 stated input domain, because the empty set is independent. It is not a remaining
 removable mathematical assertion. After that date the checker moved from
 `scripts/` to `evidence/verify_e0834_hypergraph.py` beside this page and
-gained the shared argument parser and an expanded docstring; its data,
+gained the shared argument parser, an expanded docstring and a first line,
+`# evidence: entry`, that declares it an evidence entry point; its data,
 predicates, enumeration loops and obligations are unchanged. The reviewed bytes
 are not retained; today's file differs from them by that move, the parser
-call and the expanded docstring only.
+call, the expanded docstring and that first line only.
 
 The current behavior tests are
 [`tests/test_e0834_evidence.py`](../../../../tests/test_e0834_evidence.py) as

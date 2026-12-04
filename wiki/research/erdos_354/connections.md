@@ -10,7 +10,7 @@ desc: |
   the Salem bases where it fails, the dyadic-root transfer to Problem 349,
   and the remaining obstructions for Problems 348, 254 and 124.
 created: 2026-09-28T06:40:00Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-04T06:09:59Z
 ---
 
 [[research/erdos_354/_index|..]]
@@ -464,8 +464,7 @@ divisible by $q$), which is new for
 sufficient condition at that base; premise (P2) for the irrational-ratio
 pairs then needs a direct argument, or a second bad coefficient with
 irrational ratio to the first, which would give an incomplete pair as
-Proposition 354.7 does. This is recorded as the lead
-small_base_two_ray_distance_divergence.
+Proposition 354.7 does.
 
 **Outcome.** Transfers conditionally: Proposition 354.5 is proved,
 deduction 354.6 makes the divergence premise (P2) and the criterion (P1)

@@ -6,7 +6,7 @@ desc: |
   corrections; one suggested label for the supplied deduction and four
   notes.
 created: 2026-09-28T05:38:15Z
-updated: 2026-09-28T08:31:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -23,7 +23,7 @@ Frozen subject: path
 
 Artifact: the note *Practical numbers and Egyptian fractions* (author line as
 printed: Wouter van Doorn and GPT-6 Astra Pro), the seven-page folder-name
-PDF held under
+PDF, which the library does not hold, of
 [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|the library card]];
 no canonical conversion sits beside it as of that time. Its text was extracted
 in layout mode for all seven pages, and page images were rendered at 150 dots
@@ -167,7 +167,7 @@ but it is a correct one. No defect in the mathematics was found.
 
 ## Premises
 
-- **Proposition 4.1** of the note (held source, statement on p. 5, read
+- **Proposition 4.1** of the note (source, statement on p. 5, read
   clause by clause on the page image; proof on pp. 5–6 read once and not
   checked). Interface consumed: there exist an integer $E\ge4$ and a real
   $x_0>e^e$ such that for every real $x\ge x_0$ and every odd prime $p_*$
@@ -178,7 +178,8 @@ but it is a correct one. No defect in the mathematics was found.
   reconstruction of it is author-recorded, not reviewed. This review does
   not examine its proof.
 - **Definitions** of practical and of $h$ (p. 1) and the convention that all
-  logarithms are natural (p. 2), held source, read on the page images.
+  logarithms are natural (p. 2), source, read on the page images.
+
 - **The site's statement of Problem 18** (the corpus's problem page,
   Statement paragraph), used only for the consequence sentences.
 - **Provenance facts** in the page's Standing paragraph (a partial proof
@@ -206,7 +207,7 @@ below is supplied."
 
 **F2.** Severity: note. Location: Standing, "registered as partial because it
 answers only the first of the three questions". Defect: the causal clause
-attributes a reason to the site registration that the held provenance does
+attributes a reason to the site registration that the provenance does
 not record; the card's provenance paragraph says only that the note was
 registered as a partial proof claim. Witness: the card's provenance
 paragraph; the note's Theorem 1.1 (p. 1) addresses only the first of Problem

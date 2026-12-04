@@ -8,7 +8,7 @@ desc: |
   incomplete two-ray sets, refuted-as-stated by a pair of dyadic rationals),
   two suggested corrections and three notes.
 created: 2026-09-28T18:32:15Z
-updated: 2026-09-28T20:40:46Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -51,7 +51,7 @@ the statements of [[problems/integer_sequences/E0254/_index|Problem 254]] and
 and its
 [[../library/additive_bases/fan_2026_strongly_complete_sets_conjecture_erdos/remark_4_2|Remark 4.2 page]];
 [[../library/additive_bases/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/theorem|the Yu--Chen theorem page]].
-Held PDFs, read in their text layers: Fan v5, pp. 3--4 (Theorem 1.1,
+PDFs, read in their text layers: Fan v5, pp. 3--4 (Theorem 1.1,
 Corollary 1.2, (1.8), (1.9), the paragraph on Hegyvári's results), the
 opening of Section 2 (syndetic and thick sets, $\Delta(S)$, Lemma 2.1,
 Theorem 2.2), the opening of Section 3 and Lemma 3.3, the opening of
@@ -339,12 +339,13 @@ set, hence one element per large interval and no candidate for S6(b).
   each such line. Statement and proof read for the interface only.
 - Premise (P1) (second section): Fan's Theorem 1.1 as a preprint claim
   whose proof, Sections 2--4, is not reconstructed. Read at statement.
-- Fan (2026), arXiv:2607.14071v5, held; text layer read at the pages
-  listed above. Used: (1.5), (1.8), (1.9), Theorem 1.1, Corollary 1.2,
+- Fan (2026), arXiv:2607.14071v5, not held in the library; text layer read at
+  the pages listed above. Used: (1.5), (1.8), (1.9), Theorem 1.1, Corollary 1.2,
   the definition of $\Delta(S)$, Lemma 2.1 (recorded without proof, with
   citations to Burr--Erdős [8, Lemma 3.2] and Bergelson--Simmons
   [1, Lemma 2.11]), Theorem 2.2, Lemma 3.3, the lemma citations in the
   proof of Theorem 1.1, Remark 4.1, Remark 4.2, Propositions 4.2 and 4.3.
+
 - Yu and Chen (2026), manuscript, held; text layer read at p. 1 and the
   references. Used: the theorem's statement and the history sentence
   attributing non-completeness results for ratios that are powers of two

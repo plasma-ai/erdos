@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1112
@@ -64,10 +64,12 @@ that `erdos_1112` is a correct formalization and compiles without `sorry`, and
 wrote of not yet having tried to understand the proof; the acceptance here rests
 instead on the port of Land's development that this corpus built and audited.
 
-**Status.** OPEN (LEAN). This is the erdosproblems.com label (page last edited
-28 December 2025). The erdosproblems.com curator has verified only the
-formalization, not the proof, so this page's solved standing departs from the
-erdosproblems.com label.
+**Status.** Solved: Johan Land proves that for $k\ge3$ and $1\le d_1<d_2$ a
+ratio exists exactly when $d_2\ge k+1$
+([[problems/additive_combinatorics/E1112/claims/2026_07_06_land|claim page]]).
+The erdosproblems.com label was OPEN (LEAN), page last edited 28 December 2025;
+the erdosproblems.com curator has verified only the formalization, not the
+proof.
 
 The erdosproblems.com proof-claims tab carries a full proof claim by Johan Land
 that a ratio exists exactly when $d_2\ge k+1$. It was announced on the

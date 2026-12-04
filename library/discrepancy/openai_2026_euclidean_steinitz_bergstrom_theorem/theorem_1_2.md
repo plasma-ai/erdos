@@ -8,7 +8,7 @@ desc: |
   by Chobanyan's transference; with the simplex lower bound, not verified here,
   $S_2(d)=\Theta(\sqrt d)$.
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T05:55:31Z
 ---
 
 ***
@@ -72,11 +72,13 @@ not checked step by step; its one input is Theorem 1.1, whose proof was read for
 structure only. The prose proofs are not independently reviewed; the formal
 verification is recorded below.
 
-**Formal verification.** `OAI.EuclideanSteinitzBergstrom.main`, built at the
-release revision named on the card with the toolchain
+**Formal verification.** `OAI.EuclideanSteinitzBergstrom.main`, rebuilt on
+2026-12-04 at the release revision named on the card with the toolchain
 `leanprover/lean4:v4.34.1`, has axioms exactly `propext`, `Classical.choice` and
-`Quot.sound` and no `sorry`, and its fingerprint was found identical to the
-comparator challenge `lean/ComparatorChallenges/SteinitzBergstrom.lean`.
+`Quot.sound` and no `sorry`; Comparator accepted it against the challenge
+`lean/ComparatorChallenges/SteinitzBergstrom.lean`, and its kernel replay found
+its type and every definition its statement reaches identical to the challenge's
+([[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/evidence/verify/replay_receipt|replay receipt]]).
 Compared clause by clause with the statement above, its second clause states the
 theorem in full, the upper bound $S_2(d)\le C\sqrt d$: for all $d,N\ge1$ every
 zero-sum family of vectors of Euclidean norm at most $1$ has a permutation of

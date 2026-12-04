@@ -12,7 +12,7 @@ status: claimed
 claim: answered
 parts: [maximum, equal_residues]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 278
@@ -29,12 +29,12 @@ congruences $a_i\pmod{n_i}$?
 
 Is the minimum density achieved when all the $a_i$ are equal?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 20
-January 2026). The page lists the two questions as parts, the maximum covered
-density and equal residues. Simpson's accepted claim settles the second.
-Onishi's pending claim asserts a complete answer to the first: an exact
-characterization of the maximum for every finite set of moduli. The problem's
-standing is therefore claimed through that claim, without adopting it.
+**Status.** Claimed: the theorem of Rogers and Simpson that equal residues cover
+least settles the second question, and Onishi's pending claim asserts a complete
+answer to the first: an exact characterization of the maximum covered density
+for every finite set of moduli. Bloom's catalog labeled the problem OPEN (page
+last edited 20 January 2026). The page lists the two questions as parts, the
+maximum covered density and equal residues.
 
 The erdosproblems.com commentary records the second question as settled.
 Simpson's inclusion-exclusion lower bound for the covered density is attained

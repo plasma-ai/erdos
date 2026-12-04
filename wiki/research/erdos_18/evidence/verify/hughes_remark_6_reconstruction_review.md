@@ -6,7 +6,7 @@ desc: |
   faithful to the source and the argument is sound, with no required
   corrections, three suggested ones and two notes.
 created: 2026-09-28T05:35:23Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -23,7 +23,7 @@ stood at 2026-09-28T05:03:27Z
 ([[research/erdos_18/hughes_remark_6_reconstruction|the reconstruction page]]),
 read in full as of that time.
 
-Artifact: the held PDF of Hughes, *Sums of distinct divisors of factorials*,
+Artifact: the PDF of Hughes, *Sums of distinct divisors of factorials*,
 arXiv:2609.10902v1, five pages, under
 [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|the library card]]
 (`hughes_2026_sums_distinct_divisors_factorials.pdf`). Physical pages 4 and 5
@@ -304,7 +304,7 @@ that Chebyshev's estimate gives."
 
 Source fidelity: faithful. The statement, its quantifiers, the convention
 for $h$, the case split, the dyadic count, the $k>T/2$ clause and every
-locator match physical pp. 4–5 of the held arXiv v1 PDF, and the Standing
+locator match physical pp. 4–5 of the arXiv v1 PDF, and the Standing
 sentence claims nothing beyond author-recorded standing.
 
 The argument as reconstructed: sound. Every deduction was re-derived above

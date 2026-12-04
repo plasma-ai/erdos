@@ -7,7 +7,7 @@ desc: |
   reports pass, fourteen corrections are accepted, and the lead needs an
   update at its statement of (P3); no tier is assigned.
 created: 2026-09-28T19:51:52Z
-updated: 2026-09-28T20:42:32Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -54,10 +54,10 @@ the set-theory folder" of
 [[research/erdos_1171/connections|the Problem 1171 connections page]] and
 the heading list and "Other pages checked" section of
 the Problem 501 connections page; the
-held PDF of
+PDF of
 [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]]
 at printed pp. 419--420 (PDF pp. 2--3) on the text layer, and p. 419
-rendered at 300 dots per inch and read at Problems 1 and 2; the held PDF of
+rendered at 300 dots per inch and read at Problems 1 and 2; the PDF of
 [[../library/set_theory/erdos_1956_partition_calculus_set_theory/_index|Erdős and Rado (1956)]]
 at printed p. 432 (PDF p. 6) on the text layer. Not read: the Shelah scan
 (no finding turns on it, and the earlier grade checked the locators the
@@ -165,7 +165,7 @@ proof of $\kappa\to(\kappa,\aleph_1)^2$ for every regular
 $\aleph_0$-inaccessible $\kappa$ by an elementary submodel closed under
 countable sequences whose intersection with $\kappa$ is an ordinal, and a
 recursion of length $\omega_1$, was checked here step by step and is
-correct; Theorem 7(i) of the held 1956 paper reads on the text layer of
+correct; Theorem 7(i) of the 1956 paper reads on the text layer of
 printed p. 432 as the report quotes it. The verdict is stated in full per
 statement and assigns no tier.
 
@@ -328,7 +328,7 @@ false at its boundary.
 section "Problem 1220: the singular unbalanced relation", paragraph
 "Target", "Komjáth's commentary (p. 419, read in the held conversion)
 records:". Replace "(p. 419, read in the held conversion)" with
-"(pp. 419--420, read in the held conversion)". Basis: on the held PDF the
+"(pp. 419--420, read in the held conversion)". Basis: on the PDF the
 sentences on [170] and [171] are printed on p. 420 (PDF p. 3), the rest of
 the list on p. 419. The Problem 1220 review filed this as F4 at severity
 suggested; accepted, a locator is a fidelity item.
@@ -363,7 +363,7 @@ they carry the same characterization.
 same paragraph "What transfers: the strong-limit case", "the Erdős--Rado
 theorem for pairs (not held; the regular case is not what the problem
 asks)". Replace the parenthesis with: "(for successor $\kappa=a^+$ it is
-Theorem 7(i) of the held
+Theorem 7(i) of the
 [[../library/set_theory/erdos_1956_partition_calculus_set_theory/_index|Erdős and Rado (1956)]],
 printed p. 432, PDF p. 6: $a^+\to(b,a^+)^2$ for the least $b$ with
 $a^b>a$, and $a^{\aleph_0}=a$ forces $b\ge\aleph_1$; the regular limit case
@@ -375,7 +375,7 @@ $a^{\aleph_0}=a$, so $b\ge\aleph_1$, and exchanging the colors gives
 $a^+\to(a^+,\aleph_1)^2$, which covers the simplest case
 $\operatorname{cf}\lambda=\mathfrak c^+$. The Problem 1220 review filed
 this as F5 at severity suggested; accepted, because a consumed premise's
-held source is a premise item.
+source is a premise item.
 
 **C8.** Page: `wiki/research/erdos_1219/connections.md`. Location:
 paragraph "What does not transfer, and why", two sentences. Replace "and
@@ -494,7 +494,7 @@ surface and this one is unsupported.
 section "Problem 1218: the negative triple relation under GCH", paragraph
 "Context recorded: the stepping-up instance", "Komjáth's commentary on
 Problem 5 (p. 419)". Replace "(p. 419)" with "(p. 420)". Basis: on the
-held PDF Problem 5 and its commentary are printed on p. 420 (PDF p. 3).
+PDF Problem 5 and its commentary are printed on p. 420 (PDF p. 3).
 The Problem 1218 review filed this as F1 at severity suggested; accepted, a
 locator is a fidelity item.
 
@@ -651,7 +651,7 @@ relations review filed this as F2 at severity required; accepted.
   the theorem page; recorded for that page's status search.
 
 Checks of the grader's own that produced no correction. The seven line
-ranges the reports name match the H2 lines of the frozen page. On the held
+ranges the reports name match the H2 lines of the frozen page. On the
 Komjáth PDF, printed p. $n$ is PDF p. $n-417$; p. 419 carries Problems 1
 to 4 with the necessity remark under Problem 4 and the [45, Theorem 35.4]
 sentence, and p. 420 the [170] and [171] sentences and Problem 5 with its
@@ -693,7 +693,7 @@ refutation-failed. S3 (the transfer lemma): refutation-failed. S4 (the
 equivalence for strong limit $\lambda$): refutation-failed. S5 (the
 composition with the Erdős--Rado theorem for pairs): refutation-failed;
 the regular limit case rests on the reviewer's Claim R, checked here, and
-the successor case on the held 1956 paper by C7. S6a (the obstruction):
+the successor case on the 1956 paper by C7. S6a (the obstruction):
 refutation-failed in the form "the hypotheses of Lemma 1.1 can be met for a
 block decomposition of $\lambda$ with the union of the $B_\alpha$ as the
 homogeneous set exactly when $\lambda$ is strong limit". S6b ("no block

@@ -7,7 +7,7 @@ desc: |
   Qualifications bullet that understates the prime-count lower bound the
   argument consumes, plus one suggestion and two notes.
 created: 2026-09-28T05:34:30Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -22,7 +22,7 @@ other review of it. The subject is path
 `wiki/research/erdos_18/doorn_lemma_3_3_reconstruction.md` as it stood at
 2026-09-28T05:03:27Z, read as of that time.
 
-Artifact. The seven-page PDF held by
+Artifact. The seven-page PDF, which the library does not hold, of
 [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|van Doorn (2026)]]
 (Wouter van Doorn and GPT-6 Astra Pro, the author line as printed, *Practical
 numbers and Egyptian fractions*); the on-disk file matches the LFS pointer
@@ -254,12 +254,13 @@ for large $k$, so $A>Q>1$).
 - **Lemma 3.2** (local claim), consumed through
   [[research/erdos_18/doorn_lemma_3_2_reconstruction|its reconstruction]] as of
   the same time, Statement read; also read as printed on physical p. 3 of the
-  held PDF. Interface: $V_1,V_2$ coprime positive odd integers, $V=V_1V_2$,
+  PDF. Interface: $V_1,V_2$ coprime positive odd integers, $V=V_1V_2$,
   $X_i=D(V_i)$, $X=D(V)$, $A>1$ odd, and
   $S=\sum_{d\mid A,\,d>1}d^{2/3}(M_d(X_1)M_d(X_2)M_d(X))^{1/3}<1$; then every
   residue modulo $A$ has a representation (3.2) with $z_i\in D(V)$. Its
   standing is outside this review's subject and is not assessed here; the
   page names it as a reconstruction of a claimed result.
+
 - **Prime number theorem**, imported, no source held; stated on the page as
   $\pi(2Q)-\pi(Q)\sim Q/\log Q$. Consumed only as the lower bound
   $\pi(2Q)-\pi(Q)\ge cQ/\log Q$ for $Q\ge Q_0$ with absolute $c,Q_0$, which

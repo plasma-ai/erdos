@@ -1,0 +1,15 @@
+;; The sandbox for building and replaying the held part of OpenAI's Lean formalizations on macOS
+;; (sandbox-exec -f build.sb -D WORK=<workdir> <command>): no network at all, and writes only
+;; inside the work folder, where replay.sh also points TMPDIR, so that the tree's build cannot
+;; alter the toolchains, lake's caches or other temporary files. Reads are unrestricted, since
+;; the build reads the toolchain and Mathlib's prebuilt cache.
+(version 1)
+(allow default)
+(deny network*)
+(deny file-write*)
+(allow file-write*
+    (subpath (param "WORK"))
+    (literal "/dev/null")
+    (literal "/dev/zero")
+    (literal "/dev/tty")
+    (regex #"^/dev/fd/"))

@@ -20,7 +20,7 @@ links:
   kind: preprint
   date: 2026-09-19
 created: 2026-10-07T08:10:05Z
-updated: 2026-10-08T02:32:02Z
+updated: 2026-12-04T06:09:59Z
 ---
 
 ***
@@ -44,7 +44,7 @@ behind the earlier lower bounds, and the strengthened relaxation yields a
 certified bound. The value lies above the refereed lower bound $0.379005$
 of White ([[problems/additive_combinatorics/E0036/claims/2022_01_14_white|claim page]]) and the reported $0.37912$ of Kim
 and Pilanci ([[problems/additive_combinatorics/E0036/claims/2026_06_30_kim_pilanci|claim page]]), slightly above the claimed
-$0.38055470$ on [[problems/additive_combinatorics/E0036/claims/2026_07_20_price|Price's claim page]], and below the upper
+$0.38055470$ on [[problems/additive_combinatorics/E0036/claims/2026_06_29_price|Price's claim page]], and below the upper
 bounds $0.380876$ of TTT-Discover, the erdosproblems.com record
 ([[problems/additive_combinatorics/E0036/claims/2026_01_22_yuksekgonul_et_al|claim page]]), and $0.38085906$ certified by Russell
 ([[problems/additive_combinatorics/E0036/claims/2026_07_12_russell|claim page]]). The inequality and its use are taken from

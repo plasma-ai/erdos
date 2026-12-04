@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 971
@@ -31,8 +31,9 @@ $$
 
 for $\gg \phi(d)$ many values of $a$?
 
-**Status.** Labeled OPEN on erdosproblems.com. Two full proof claims are
-pending. This page records the claims without adopting them.
+**Status.** Claimed: two pending full proof claims, KyungMin Han's candidate
+proof and Shisheng Li's Lean 4 development, described below, assert the answer
+yes for all large $d$. The erdosproblems.com label was OPEN.
 
 The erdosproblems.com proof-claims tab carries one entry, KyungMin Han's
 candidate proof of 25 July 2026, made with GPT 5.6 Pro

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T04:32:22Z
-updated: 2026-10-19T09:09:39Z
+updated: 2026-12-04T04:37:52Z
 ---
 
 # evidence
@@ -266,6 +266,9 @@ Literature compilation is this repository's recording of the published
 literature in the library and on the problem pages: a repair supplied by the
 repository is a repair supplied by the compilation, and the literature review
 obligations above are its literature-compilation review obligations.
+
+When a page misstates what a held source proves, the statement is corrected in
+place on every page that makes it, each time by a one-clause correction.
 
 The independent review of a complete source-proof reconstruction under
 Mathematical review above is the review that the proof-coverage contract of

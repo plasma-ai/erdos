@@ -7,7 +7,7 @@ desc: |
   closing novelty remark is unverifiable within the read set; no required
   corrections, two suggested wording corrections and three notes.
 created: 2026-09-28T18:59:22Z
-updated: 2026-09-28T18:59:22Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -54,12 +54,13 @@ Read, at that commit:
   paragraphs of the two library cards found by searching the library for
   Problem 924, the Erdős surveys of 1969 (chromatic graph theory) and 1975
   (combinatorial number theory).
-- Held PDFs, in the text layer: Chang 1972, printed pp. 396--397 (the
+- PDFs, in the text layer: Chang 1972, printed pp. 396--397 (the
   theorem, its notation and footnote 1); Schipperus 2010, printed
   pp. 1195--1197 and 1212--1215 (Definitions 1 and 2, Theorems 1--4, 28, 29
   and 31--33 with their proofs, the closing remark), plus a search of the
   whole text for any axiom beyond ZFC; Komjáth 2025, printed pp. 425--426
   (Problem 13 commentary) and 441--443 (Problems 53 and 54).
+
 - `docs/verification.md` ("Grading and claim standing", the shared and the
   Erdos-specific "Audit checklist", "Whole-claim report"),
   `docs/approach_vetting.md`, `docs/evidence.md` ("Source fidelity") and
@@ -92,11 +93,13 @@ in class $B$; the relabeling is fact 2 of the lemma page. The relation
 $\alpha\to(\alpha,3,\ldots,3)^2_{k+1}$ has $k$ triangle colors.
 
 - **S1** (Problem 590, reporting). $\omega^\omega\to(\omega^\omega,3)^2$ is
-  the theorem on printed p. 396 of Chang 1972, held. The relation
+  the theorem on printed p. 396 of Chang 1972, not held in the library. The
+  relation
   $\omega^\omega\to(\omega^\omega,m)^2$ for every finite $m$ is reported in
   the held corpus and not proved there: Chang's footnote 1 (p. 397) reports
   Milner's proof, communicated by letter, and Larson's shorter proof of both
   results; Larson's paper is not held.
+
 - **S2** (Problem 591, reporting).
   $\omega^{\omega^2}\to(\omega^{\omega^2},3)^2$ is the case
   $\beta=2=\omega^0+\omega^0$ of Schipperus's Theorem 28: for every
@@ -192,9 +195,10 @@ $\alpha\to(\alpha,3,\ldots,3)^2_{k+1}$ has $k$ triangle colors.
   $\omega^{\omega^2}\not\to(\omega^{\omega^2},6)^2$ is Theorem 29 part 1.
 - **Consequences and composition**: pass, with two wording findings. Each
   "hence" was attacked separately (Weakest steps, Strongest attack). The
-  composition S9 names both held theorems and Lemma 2.1 and marks Larson's
+  composition S9 names both theorems and Lemma 2.1 and marks Larson's
   input "not held"; the last sentence of S7 consumes Milner's result at a
   higher standing than the corpus records (F1).
+
 - **Computation**: not applicable; nothing beyond $R(3,3)=6$ is computed.
 - **Reproduction**: not applicable; the section carries no rerun
   instructions or coverage claims.
@@ -349,21 +353,26 @@ the "weaker" of S10.
   extraction. Their proofs are another reviewer's; (T5) was re-derived
   (W1) and the interfaces of all three were confirmed at each use.
 - Chang 1972, theorem on printed p. 396, $\omega^\omega\to(\omega^\omega,3)^2$,
-  held; the text layer of pp. 396--397 read; footnote 1 reports Milner's
+  not held in the library; the text layer of pp. 396--397 read; footnote 1
+  reports Milner's
   $\omega^\omega\to(\omega^\omega,m)^2$ for finite $m$ and Larson's shorter
   proof; those proofs are not held.
 - Schipperus 2010, Theorem 28 (p. 1212) and Theorem 29 (p. 1213) with
-  Theorems 31--33 and the closing remark (pp. 1214--1215), held; statements
+  Theorems 31--33 and the closing remark (pp. 1214--1215), not held in the
+  library; statements
   read clause by clause in the text layer; proofs read but not checked,
   and taken at the standing the result pages record (not independently
   reviewed). The report of Larson's $5$ and $4$ (p. 1197) is a citation to
   a paper not held.
+
 - Baumgartner's result page, "Consequence for Problem 1171": the
   finite-Ramsey bridge, author-recorded; read in full; used by the section
   only as the object of comparison in S7.
-- Komjáth 2025, held; Problem 54 discussion (pp. 442--443) read: Hajnal's
+- Komjáth 2025, not held in the library; Problem 54 discussion (pp. 442--443)
+  read: Hajnal's
   argument, the Nešetřil--Rödl statement, and the open question with $4$
   against three triangle colors; Problem 13 commentary (pp. 425--426) read.
+
 - The Nešetřil--Rödl theorem: not held; taken from Komjáth's report and the
   digests of the two Erdős surveys, which give the same statement.
 - $R(3,3)=6$ and the compactness of $\{1,\ldots,5\}^{E(X)}$: classical,
@@ -374,12 +383,13 @@ the "weaker" of S10.
 - **F1** (suggested). Location: "For Problem 590 the two bridges agree,
   since $\omega^\omega\to(\omega^\omega,m)^2$ holds for every finite $m$."
   Defect: the relation is consumed at a higher standing than the corpus
-  records; the held Chang paper only reports Milner's proof by letter and
+  records; the Chang paper only reports Milner's proof by letter and
   Larson's proof in a thesis, and Larson's paper is not held, as the
   section's own Targets paragraph says ("reported"). Witness: Chang 1972,
   footnote 1, p. 397; the Chang card's provenance. Proposed replacement:
   "since $\omega^\omega\to(\omega^\omega,m)^2$ for every finite $m$ is
   reported from Milner and Larson (proofs not held)."
+
 - **F2** (suggested). Location: "only the derivation through a countable
   ordinal is new here." Defect: a novelty claim about the literature that
   the page's declared reading (the held corpus, the catalog pages and one

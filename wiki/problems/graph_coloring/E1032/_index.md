@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1032
@@ -28,10 +28,11 @@ number $4$, and removing any edge decreases the chromatic number to $3$.
 Is there, for arbitrarily large $n$, a $4$-chromatic critical graph on $n$
 vertices with minimum degree $\gg n$?
 
-**Status.** Open. A pending Lean proof submitted to Conjectures.io under the
+**Status.** Claimed: a pending Lean proof submitted to Conjectures.io under the
 handle EthanYang
 ([[problems/graph_coloring/E1032/claims/2026_10_24_ethanyang|its claim page]])
-claims the answer no, so the standing derived from the claim pages is claimed.
+claims the answer no: every $4$-chromatic critical graph on $n$ vertices has
+minimum degree $o(n)$.
 
 **Source.** [erdosproblems.com/1032](https://www.erdosproblems.com/1032),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1032,

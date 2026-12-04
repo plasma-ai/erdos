@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-04T05:55:22Z
 ---
 
 # Problem 508
@@ -67,11 +67,11 @@ proves that no coloring
 with five colors avoids a same-colored unit pair, for arbitrary color
 classes, by a transfer theorem from arbitrary colorings to measurable ones
 and an obstruction to five measurable labels; the same page records the
-seven-coloring by hexagons. Both theorems are kernel-checked in Lean,
-built and axiom-audited by this corpus, and the acceptance rests on that
-evidence alone: no outside review or refereeing of the manuscript is
-recorded, and the erdosproblems.com page does not mention it. The curator's blog
-post
+seven-coloring by hexagons. Both theorems are kernel-checked in Lean: this
+corpus rebuilt and replayed them and had their statements reviewed, and the
+acceptance rests on that evidence alone: no outside review or refereeing of the
+manuscript is recorded, and the erdosproblems.com page does not mention it. The
+curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the claim, as a claim and not an endorsement, and says
 that its proof has been formalized. The value of $\chi$, six or seven, is open,

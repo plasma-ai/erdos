@@ -8,7 +8,7 @@ desc: |
   of solutions for r at least 6 with positive summands.
 license: reserved
 created: 2026-09-28T03:04:00Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # Conjectures.io: the Erdős 939 Lean submission and its formalization-defect review
@@ -119,11 +119,12 @@ three legs and `target` closes the biconditional.
 
 Conjectures.io's submission policy, as the result page states it, admits no
 imports, no axiom declarations, no `sorry`, no `native_decide` and no unsafe
-options, and the whole file compiled under it. The kernel-checked theorem name is `Bounty.target` only,
-but `infinite_rpowerful_sums` and `infinite_rpowerful_sum_tuples` are
-theorems of the same accepted file, checked by the same kernel run with the
-same axiom closure (`propext`, `Quot.sound`, `Classical.choice`). The run used
-one kernel; Conjectures.io's second kernel (Nanoda) was not run for this task.
+options, and the whole file compiled under it. The kernel-checked theorem name
+is `Bounty.target` only, but `infinite_rpowerful_sums` and
+`infinite_rpowerful_sum_tuples` are theorems of the same accepted file, checked
+by the same kernel run with the same axiom closure (`propext`, `Quot.sound`,
+`Classical.choice`). The run used one kernel; Conjectures.io's second kernel
+(Nanoda) was not run for this task.
 
 ## Verification and review
 
@@ -146,12 +147,12 @@ award of "\$750 USD equivalent" instead of the displayed bounty and states:
 disposition list includes "Do not mark Erdős 939 as settled by this submission"
 and a quarantine of both task modes until formal-conjectures requires positive
 summands. It records that the $r\ge6$ construction "has not been independently
-checked line by line" by Conjectures.io's reviewers, and that no search for prior
-publication or misattribution was conducted under policy v1. Conjectures.io's
-problem page shows the task withdrawn on 6 August 2026 with the reason
-`SOURCE_MISMATCH + EXPLOITABLE + SOLVED`. The formal-conjectures catalog added
-the positivity clause on 2026-09-09 (commit `23e03512`) and keeps `erdos_939`
-open.
+checked line by line" by Conjectures.io's reviewers, and that no search for
+prior publication or misattribution was conducted under policy v1.
+Conjectures.io's problem page shows the task withdrawn on 6 August 2026 with the
+reason `SOURCE_MISMATCH + EXPLOITABLE + SOLVED`. The formal-conjectures catalog
+added the positivity clause on 2026-09-09 (commit `23e03512`) and keeps
+`erdos_939` open.
 
 ## Identity with the forum file
 

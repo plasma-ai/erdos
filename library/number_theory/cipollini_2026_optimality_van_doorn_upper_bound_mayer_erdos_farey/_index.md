@@ -8,7 +8,7 @@ desc: |
   erdosproblems.com and not refereed.
 license: CC-BY-4.0
 created: 2026-09-18T16:10:00Z
-updated: 2026-11-27T01:08:16Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # number_theory/cipollini_2026_optimality_van_doorn_upper_bound_mayer_erdos_farey
@@ -90,13 +90,13 @@ step; nothing here is independently reviewed.
   the target (2.1): $N_n(a,b)=\#(\mathcal F_n\cap I_{a,b})\ge n/4-o(n)$
   uniformly for $1\le a\le b-2$, $(a,b)=1$, $b\le n$.
 - Section 3 (pp. 3--8): Lemma 2 (primitive progressions: the solutions of
-  $hq-sp=e$ with $(p,q)=1$ in a range number $\frac{\varphi(e)}e\frac{B-A}s+O(\tau(e))$);
-  Lemma 3 (uniform Farey count $\#(\mathcal F_n\cap J)=\frac3{\pi^2}|J|n^2+O(n\log n)$);
-  Lemma 4 (consecutive fractions of $\mathcal F_Q$ satisfy $h's-hs'=1$ and
-  $s+s'>Q$); Lemma 5 (totient increments: for
-  $S(x)=\sum_{1\le e<x}(1-e/x)\varphi(e)/e$, $S(x+y)-S(x)\ge y/4$ for
-  $x,y\ge1$, and $S(m)\ge m/4$ for integers $m\ge2$), "the engine behind the
-  constant $1/4$" (p. 5).
+  $hq-sp=e$ with $(p,q)=1$ in a range number
+  $\frac{\varphi(e)}e\frac{B-A}s+O(\tau(e))$); Lemma 3 (uniform Farey count
+  $\#(\mathcal F_n\cap J)=\frac3{\pi^2}|J|n^2+O(n\log n)$); Lemma 4 (consecutive
+  fractions of $\mathcal F_Q$ satisfy $h's-hs'=1$ and $s+s'>Q$); Lemma 5
+  (totient increments: for $S(x)=\sum_{1\le e<x}(1-e/x)\varphi(e)/e$,
+  $S(x+y)-S(x)\ge y/4$ for $x,y\ge1$, and $S(m)\ge m/4$ for integers $m\ge2$),
+  "the engine behind the constant $1/4$" (p. 5).
 - Section 4 (pp. 8--14): the lower bound (2.1), by cases according to
   whether a rational of small denominator lies inside the interval, ending
   with the uniform bound $N_n(a,b)\ge n/4-o(n)$.
@@ -142,10 +142,10 @@ review exists here.
   `theorem erdos_1005 : Tendsto (fun n : ℕ => (fVal n : ℝ) / n) atTop (nhds (1 / 4))`
   from `fVal_upper_bound : ∃ C : ℝ, ∀ n : ℕ, (fVal n : ℝ) ≤ (n : ℝ) / 4 + C`
   (line 825) and `fVal_lower_bound` (for every $\varepsilon>0$, eventually
-  $(1/4-\varepsilon)n\le$ `fVal n`; line 2530). The file contains no
-  `sorry` and no `axiom` declaration; its closing `#print axioms erdos_1005`
-  (line 2555) carries no recorded output. The repository states no license; this
-  card's term, CC BY 4.0, is the paper's.
+  $(1/4-\varepsilon)n\le$ `fVal n`; line 2530). The file contains no `sorry` and
+  no `axiom` declaration; its closing `#print axioms erdos_1005` (line 2555)
+  carries no recorded output. The repository states no license; this card's
+  term, CC BY 4.0, is the paper's.
 - The repository the erdosproblems.com proof-claims tab links,
   `mrricky22/erdos-1005-lean`, head `b0b308115cd6502baae120c085b09861e45e7d1e`
   (4 July 2026): a Lake project whose `RequestProject/` folder holds fourteen

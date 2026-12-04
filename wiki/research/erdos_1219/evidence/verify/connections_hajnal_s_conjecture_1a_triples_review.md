@@ -10,7 +10,7 @@ desc: |
   reason under (P2) is refuted-as-stated with its conclusion intact. One
   required correction, two suggested, five notes.
 created: 2026-09-28T19:10:08Z
-updated: 2026-09-28T20:42:32Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -46,10 +46,10 @@ Statement heading; its Current assessment, Progress and Known Results
 sections were not read). The result page
 `library/set_theory/shelah_1975_notes_partition_calculus/conjecture_1a.md`
 and the provenance and read-status paragraphs of the Shelah library card.
-The held Shelah scan, PDF pp. 2--5 (printed pp. 1258--1261), on page images
+The Shelah scan, PDF pp. 2--5 (printed pp. 1258--1261), on page images
 rendered at 130 dpi: the statement of Lemma 1.1 with its Remark, the proof
 on pp. 1259--1260, Theorem 1.2 with its proof, Corollary 1.3 with its
-Remark, and Conjecture 1A with its Remark. The held Komjáth survey, PDF
+Remark, and Conjecture 1A with its Remark. The Komjáth survey, PDF
 pp. 2--3 (printed pp. 419--420), text layer: Problems 3, 4 and 5 with their
 commentary. The wiki pages named in the assignment.
 
@@ -218,7 +218,7 @@ and its closing sentence disclaims any status change.
 - **Source and verdict fidelity.** Pass with two unverifiable items. The
   Remark on printed p. 1261, the survey's record on p. 419, the note
   $2^\kappa\not\to(3)^2_\kappa$ under Problem 5 on p. 420, and the Remark
-  after Lemma 1.1 on p. 1258 read on the held pages as the section
+  after Lemma 1.1 on p. 1258 read on the pages as the section
   reports them. The attribution of $(2^\mu)^+\to(\mu^+,4)^3$ to Erdős,
   Hajnal and Rado (1965) cannot be checked in the read set, and the pages
   say so ("not held"). The sentences citing a search "recorded on the
@@ -425,9 +425,9 @@ $b\in S_j$ and (P3) only for $a\in S_i$, which is what W1 uses.
   full.
 - **Conjecture 1A result page**
   ([[../library/set_theory/shelah_1975_notes_partition_calculus/conjecture_1a|conjecture_1a]]).
-  Statement and Remark as recorded; matches the held page image, printed
+  Statement and Remark as recorded; matches the page image, printed
   p. 1261.
-- **Shelah (1975)**, held scan
+- **Shelah (1975)**, scan
   ([[../library/set_theory/shelah_1975_notes_partition_calculus/_index|library card]]),
   PDF pp. 2--5 on page images. Lemma 1.1 with its Remark (p. 1258), the
   proof (pp. 1259--1260) including the one-sentence treatment of (3),
@@ -435,7 +435,7 @@ $b\in S_j$ and (P3) only for $a\in S_i$, which is what W1 uses.
   its Remark (p. 1261). Read at statement depth for the statements the
   section cites; the proofs were read to confirm the reconstruction's
   labels, not re-verified.
-- **Komjáth (2025)**, held PDF
+- **Komjáth (2025)**, PDF
   ([[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|library card]]),
   printed pp. 419--420 in the text layer: Problem 3 with the record of
   Hajnal's conjecture as unproven; Problem 5 with
@@ -449,7 +449,8 @@ $b\in S_j$ and (P3) only for $a\in S_i$, which is what W1 uses.
   flagged on both pages as to be located; the Remark on p. 1261, which
   asserts that every previously known case of $\lambda\to(\mu,\mu)^2$ also
   gives $\lambda\to(\mu,4)^3$, is consistent with it but proves nothing).
-  $2^\theta\not\to(3)^2_\theta$ (held in the survey and re-derived above).
+  $2^\theta\not\to(3)^2_\theta$ (in the survey and re-derived above).
+
 - **Explicit assumptions of the route.** H; the blocks of Step 2;
   $2^{\aleph_0}<\aleph_\omega$ for S6 and the Erdős--Rado step of S8; the
   block statement (BS2); the (P3) question. No batch acceptance order

@@ -7,7 +7,7 @@ desc: |
   and provenance sentences are not claims. Zero required corrections, one
   suggested wording correction and four notes.
 created: 2026-09-28T18:16:00Z
-updated: 2026-09-28T18:16:00Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -46,10 +46,11 @@ Reading, with depth:
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]]:
   its provenance paragraph, its read-status paragraph and its Contents entry
   for Theorem 1.5; the card has no result page for Theorem 1.5.
-- The held PDF (author manuscript, 17 pages): page 3 (Theorems 1.3--1.5 and
+- The PDF (author manuscript, 17 pages): page 3 (Theorems 1.3--1.5 and
   the Notation paragraph) on the page image and the text layer; Section 8
   (pages 12--15, the proof of Theorem 1.5 and Remark 8.1) on the text layer,
   page 12 also on the page image.
+
 - `docs/verification.md` ("Grading and claim standing", the shared and the
   repository audit checklists, "Whole-claim report"),
   `docs/approach_vetting.md`, `docs/evidence.md` ("Source fidelity") and
@@ -274,14 +275,16 @@ only as context: the section draws no conclusion about $F$ from it.
   reviewer's charge). The section consumes it at exactly this interface.
 - **(T1), (T3)** (page's Notation section, lines 80--92): consumed by the
   section only through Proposition 1; interfaces read, not used directly.
-- **Theorem 1.5 of Pollack, Pomerance and Treviño (2013)**, held as the
-  author manuscript beside the card (the published pagination is not held,
+- **Theorem 1.5 of Pollack, Pomerance and Treviño (2013)**, in the author
+  manuscript of the card, which the library does not hold (the published
+  pagination is not held,
   as the card's provenance paragraph states): statement on p. 3, read on the
   page image and the text layer; proof in Section 8, pp. 12--15, read on the
   text layer for its structure (three prime classes, Chinese remainder
   construction, Mertens-type products), p. 12 also on the image; Remark 8.1
   (p. 15) read on the text layer. Consumed as published; the proof was not
   verified, and the section does not claim otherwise.
+
 - **The primes card**
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]]:
   provenance paragraph (journal, volume, pages, DOI, manuscript status,

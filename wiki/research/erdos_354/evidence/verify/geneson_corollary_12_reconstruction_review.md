@@ -7,7 +7,7 @@ desc: |
   one suggested), the reconstructed argument sound at every step; no tier
   assigned.
 created: 2026-09-28T05:47:48Z
-updated: 2026-09-28T08:25:19Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -249,8 +249,8 @@ $\approx1.25278$ agrees); and $P(1)=1-7+1=-5$. None produced a defect.
   the Theorem 9 reconstruction page as of the same time). Interface as used: for
   the Salem number $\gamma$ with minimal polynomial $P$ and $P(1)=-5$, there is
   a real $\eta>0$ with $3/20<\{\eta\gamma^n\}<1/4$ for every integer $n\ge1$.
-  Source held; statement and proof read in the text layer and on the page
-  images, and the sign adjustment rederived (the case $\xi<0$ gives
+  Source not held in the library; statement and proof read in the text layer and
+  on the page images, and the sign adjustment rederived (the case $\xi<0$ gives
   $\eta\gamma^n=(-(q-1)a_n-1)+1/q-(q-1)e_n$ with $(q-1)|e_n|<1/(4q)$). Standing
   of the consumed page: author-recorded reconstruction, as its own Standing
   paragraph states. It rests on Lemma 10, Dubickas's Theorem 6, which is not
@@ -259,11 +259,12 @@ $\approx1.25278$ agrees); and $P(1)=1-7+1=-5$. None produced a defect.
   for $n\ge1$) is taken as the source states it.
 - **Theorem 9** (source p. 11, proof p. 12). Interface as used:
   $\gamma$ is the Salem number with minimal polynomial $P$ and
-  $6/5<\gamma<13/10<\varphi$. Held and read as above. Explicit assumption
-  inherited: the identification of $P$ as the minimal polynomial of a
+  $6/5<\gamma<13/10<\varphi$. Not held in the library; read as above. Explicit
+  assumption inherited: the identification of $P$ as the minimal polynomial of a
   Salem number is imported from Dubickas (p. 332 as cited) and not held;
   the reviewer confirmed irreducibility over $\mathbb Q$ and observed the
   root distribution numerically, as recorded under Strongest attack.
+
 - **Standard facts** used without citation, each checked: two reals with
   equal integer parts differ by less than $1$;
   $\lfloor2x\rfloor=2\lfloor x\rfloor$ when $\{x\}<1/2$; a monic

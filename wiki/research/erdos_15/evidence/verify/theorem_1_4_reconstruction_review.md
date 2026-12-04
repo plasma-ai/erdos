@@ -8,7 +8,7 @@ desc: |
   misattributed justification in the Step 8 remark on the indexing of the
   recursion.
 created: 2026-09-28T05:41:23Z
-updated: 2026-09-28T08:24:35Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -26,7 +26,8 @@ stood on 2026-09-28T05:03:27Z, the page
 read from the committed text of that state. The page is an author-recorded
 reconstruction of the source's Section 3 with Conjecture 1.3 as its hypothesis.
 
-Artifact and depth. The source is the folder-name PDF held by the card
+Artifact and depth. The source is the folder-name PDF, which the library does
+not hold, of the card
 [[../library/primes/tao_2023_convergence_alternating_series_erdos_assuming_hardy/_index|Tao (2023)]],
 the sixteen-page arXiv v3, whose physical and printed page numbers
 coincide. The text layer of physical pages 1--12 was read in full. Page
@@ -392,7 +393,8 @@ otherwise, both at most $2H$.
 
 Conjecture 1.3 (the hypothesis). Interface: as restated above, one pair
 $(\varepsilon,C)$ for all $x\ge10$, $k\le(\log\log x)^5$ and tuples of
-distinct integers in $[0,\log^2x]$. Held: yes, p. 2 of the source, read on
+distinct integers in $[0,\log^2x]$. Not held in the library: p. 2 of the source,
+read on
 the page image; the original with $(\log\log x)^3$, admissible tuples and
 no $x\ge10$ is p. 3 of the Kuperberg PDF, read in the text layer.
 Standing: a conjecture; every conclusion of the page is conditional on

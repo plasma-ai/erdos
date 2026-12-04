@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 538
@@ -67,15 +67,13 @@ $a\in A$; the hypothesis bounds, for every $m$, the number of such pairs by
 $r$. For $r=2$ the hypothesis is the one Ruzsa's construction satisfies on
 Problem 537.
 
-**Status.** Bloom's catalog labeled the problem OPEN (the page shows no
-last-edited date). The derived standing is claimed, answered. It departs from
-erdosproblems.com's OPEN only by counting a pending full claim, following the
-claimant's own scope label on the tab. It is not a judgment on the argument,
-which no outside review has accepted, and it becomes solved only if the claim is
-accepted. The full proof claim, of 15 July 2026 on the erdosproblems.com tab, is
-by Colin Snyder with the AI system GPT 5.6. It asserts that the order
+**Status.** Claimed: Colin Snyder's proof claim of 15 July 2026 on the
+erdosproblems.com tab, made with the AI system GPT 5.6, asserts that the order
 $\log N/\log\log N$ is sharp for every fixed $r$, with a matching construction
-and a Lean development. The claim is recorded on
+and a Lean development. It is counted as a full claim by the claimant's own
+scope label on the tab, and no outside review has accepted it. Bloom's catalog
+labeled the problem OPEN (the page shows no last-edited date). The claim is
+recorded on
 [[problems/integer_sequences/E0538/claims/2026_07_15_snyder|its claim page]],
 pending and not accepted by erdosproblems.com. The formal-conjectures file
 records the same matching-order statement as a solved variant pointing at that

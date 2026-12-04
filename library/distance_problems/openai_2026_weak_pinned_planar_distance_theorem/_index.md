@@ -10,7 +10,7 @@ desc: |
   obstruction; no rate. Bears on Problem 604.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-27T01:08:16Z
+updated: 2026-12-04T05:55:31Z
 ---
 
 # distance_problems/openai_2026_weak_pinned_planar_distance_theorem
@@ -22,6 +22,11 @@ planar set that determine fewer than n^{1-eps} distinct distances tends to
 zero; in particular every large set has a pin with at least n^{1-eps}
 distances, the weak pinned conjecture; a half-page consequence of Theorem
 1.1, unverified here.
+
+[[distance_problems/openai_2026_weak_pinned_planar_distance_theorem/evidence/_index|evidence/]]: Where the release's Lean formalization of the weak pinned planar distance
+theorem is held and how it is rebuilt and replayed, with the card's own
+challenge for its pinned form and the records of its replay and of the
+review of that form's statement on 2026-12-04.
 
 [[distance_problems/openai_2026_weak_pinned_planar_distance_theorem/theorem_1_1|theorem_1_1]]: For every fixed s > 0, the largest possible fraction of ordered distinct pairs
 (x, y) of an n-point planar set whose distance from x is shared by at least
@@ -84,15 +89,21 @@ holds 48 Lean files. The same page says the family's separate unit-distance
 theorem "is not included", then describes it and lists a second comparator file
 for it, `PlanarUnitDistances.lean`, which the catalogue file does not name;
 that theorem belongs to the companion manuscript, not to this one. All of this
-was read statically from the release's catalogue. The corpus's verification
-built the release's declarations `OAI.WeakPinned.main`, `OAI.WeakPinned.pins`
-and `OAI.WeakPinned.exists_pin_eventually` (the pinned form: for every
+was read statically from the release's catalogue. On 2026-12-04 the corpus
+rebuilt offline in a sandbox, checked with Comparator and replayed in the kernel
+from an empty environment
+([[distance_problems/openai_2026_weak_pinned_planar_distance_theorem/evidence/verify/replay_receipt|replay receipt]])
+the release's declarations `OAI.WeakPinned.main`, `OAI.WeakPinned.pins` and
+`OAI.WeakPinned.exists_pin_eventually` (the pinned form: for every
 $\varepsilon>0$ and all sufficiently large $n$, every $n$-point set in
 `EuclideanSpace ℝ (Fin 2)` has a point with at least $n^{1-\varepsilon}$
-distinct distances to the others) and checked their axioms (`propext`,
-`Classical.choice` and `Quot.sound` only); this covers the first question
-only, answered yes, a point with $\gg n^{1-o(1)}$ distinct distances
-uniformly over sets, and not the second question, whether
+distinct distances to the others), the last two against a challenge of this
+card's own, and checked their axioms (`propext`, `Classical.choice` and
+`Quot.sound` only); a graded review of the same day compared the statement of
+`exists_pin_eventually` with the problem's first question
+([[distance_problems/openai_2026_weak_pinned_planar_distance_theorem/evidence/verify/statement_fidelity/grade|grade]]);
+this covers the first question only, answered yes, a point with $\gg n^{1-o(1)}$
+distinct distances uniformly over sets, and not the second question, whether
 $\gg n/\sqrt{\log n}$ holds. The record is kept on the claim page of
 [[../wiki/problems/distance_problems/E0604/_index|Problem 604]].
 

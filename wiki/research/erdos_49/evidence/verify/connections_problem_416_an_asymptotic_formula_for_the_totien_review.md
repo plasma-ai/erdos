@@ -8,7 +8,7 @@ desc: |
   attributed to Lemma 4.1 alone) and one is descriptive and unchecked; one
   required correction, two suggested, one note.
 created: 2026-09-28T18:11:36Z
-updated: 2026-09-28T18:20:40Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -49,13 +49,14 @@ with the section's outcome; it is not part of the subject.
   problem page), and nothing else of that page except the exposure below.
 - The library card
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]
-  in full, and the held PDF (43 physical pages, whose printed page numbers
+  in full, and the PDF (43 physical pages, whose printed page numbers
   coincide with the physical ones): Theorems 1 and 2 (p. 2), the remark on
   Erdős's question (p. 3), Theorem 8 with the definition of $V(x;k)$
   (p. 4), the candidate set (5.13)--(5.17) (p. 25), the closing sentence
   of the proof of Theorem 2 (p. 26) and the closing paragraphs of §7
   (p. 39). The conversion beside the PDF served only to locate these
   passages; the PDF text is what was read.
+
 - `docs/verification.md` ("Grading and claim standing", both audit
   checklists and "Whole-claim report"), `docs/approach_vetting.md`,
   `docs/evidence.md` ("Source fidelity") and `docs/math_authoring.md`.
@@ -113,9 +114,10 @@ depending on the fixed parameters.
 - **S7.** For every finite list of totients $d$ (seeds), the union of the
   families $\{d\varphi(n):n\text{ convenient for }d\}$ misses whole
   classes of totients.
-- **S8.** Ford remarks in §7 of the held paper that an asymptotic formula
+- **S8.** Ford remarks in §7 of the paper that an asymptotic formula
   for $V(x)$ would require the asymptotics of $V_k(x)/V(x)$ and
   $V(x;k)/V(x)$ for every $k$.
+
 - **S9.** The folder index of the Problem 416 reconstruction states the
   same gap, an order of magnitude but no formula, from the doubling-law
   side.
@@ -322,11 +324,12 @@ and S10 already follows from S6 alone.
   $V(x)\le C\,V'(x)$ for large $x$; its proof yields $W(x)\ge c_KZ(x)$
   from (L4) and cites (F) for $V(x)\le C_1Z(x)$. Statement and proof read;
   the proof is another reviewer's subject.
-- **(F)**, Ford's Theorem 1, held PDF p. 2, displayed in W1: with Ford's
+- **(F)**, Ford's Theorem 1, PDF p. 2, displayed in W1: with Ford's
   $D$ equal to the page's $C'$, $V(x)=Z(x)e^{O(1)}$. Read at statement
   level against the PDF; the consequences the Notation section draws from
   it are another reviewer's subject, and only the upper bound
   $V(x)\le C_1Z(x)$ is used here.
+
 - **Ford's Theorem 2**, p. 2: for every $\varepsilon>0$, if $A(d)=k$ then
   $V_k(x)\gg_\varepsilon d^{-1-\varepsilon}V(x)$ for $x\ge x_0(d)$.
   Statement level; used only in this review's completion of the
@@ -358,7 +361,7 @@ and S10 already follows from S6 alone.
   (F), $W(x)\asymp V(x)\asymp Z(x)$. Nothing more."
 - **F2** (suggested). Location: "the families $d\varphi(n)$ built from any
   finite list of seeds $d$ miss whole classes of totients, as Ford himself
-  remarks in §7 of the held paper when he writes that an asymptotic
+  remarks in §7 of the paper when he writes that an asymptotic
   formula would require the asymptotics of $V_k(x)/V(x)$ and
   $V(x;k)/V(x)$ for every $k$." Defect: two of Ford's qualifiers are
   dropped and two of his sentences are merged. On p. 39 Ford writes "I
@@ -374,11 +377,12 @@ and S10 already follows from S6 alone.
   finitely many multiplicity classes and so miss whole classes of totients
   (a seed with $k$ preimages produces only totients with exactly $k$
   preimages, and multiplicity is unbounded because $V(x)=o(x)$); Ford
-  says as much in §7 of the held paper (p. 39), where he writes that he
+  says as much in §7 of the paper (p. 39), where he writes that he
   believes an asymptotic formula will require simultaneously determining
   the asymptotics of $V_k(x)/V(x)$ and $V(x;k)/V(x)$ for each $k$, and
   that the Section 5 construction may miss whole classes of totients of a
   given multiplicity."
+
 - **F3** (suggested). Location: "A lower-bound construction gives an order
   of magnitude, never a formula: the count of convenient integers is
   $\gg_DZ(x)$ with an unspecified constant, and the families $d\varphi(n)$

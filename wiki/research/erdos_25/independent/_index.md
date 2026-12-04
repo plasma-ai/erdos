@@ -5,7 +5,7 @@ desc: Archived unverified input, not the current research status.
 tags: []
 sources: []
 created: 2026-09-22T02:34:11Z
-updated: 2026-09-25T01:21:28Z
+updated: 2026-12-04T04:48:48Z
 ---
 
 # Independent
@@ -31,7 +31,9 @@ text has been left unchanged.
 For the second record (bounded_quotient_blocks_and_recentering), the [comparison and corrections](../unresolved_estimates.md#comparison-with-the-second-independent-record)
 record the checked additions and distinguish its obsolete open targets
 from the estimates that remain unresolved. Its mathematical text is also
-preserved unchanged.
+preserved unchanged. The two companion files it names in Sections 8 and 9,
+`notes/multiplicative_stability.md` and `notes/phase_constant_search.py`, are
+not in this repository.
 
 For the third record (profinite_shifts_and_long_windows), the [comparison and corrections](../unresolved_estimates.md#comparison-with-the-third-independent-record)
 record the proved weighted and quantitative window bounds, the retained

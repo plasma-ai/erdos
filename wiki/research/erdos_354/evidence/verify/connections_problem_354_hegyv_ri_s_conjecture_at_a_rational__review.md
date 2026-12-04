@@ -11,7 +11,7 @@ desc: |
   three denominators. Three required corrections, one suggested, four
   notes.
 created: 2026-09-28T18:31:00Z
-updated: 2026-09-28T20:40:46Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -47,7 +47,7 @@ reconstruction pages were not read; the section does not use them.
 the Statement block (lines 21--33). Library: the Yu--Chen card's
 provenance and read-status paragraphs and its `theorem.md` statement
 section; the Fan card's provenance and read-status paragraphs and the
-`remark_4_2.md` statement section; the Hegyvári 1991 card. Held PDFs
+`remark_4_2.md` statement section; the Hegyvári 1991 card. PDFs
 (text layer): Yu--Chen pp. 1--7 (Theorem, scope, Sections 1--7 with the
 Section 3 hypotheses, Theorem 5.1, (5.2), Section 6) and pp. 13--14
 (Section 11); Fan v5 p. 4 (Hegyvári's conjecture, (1.9)) and p. 20
@@ -237,7 +237,7 @@ an index interval on which $u_i=v_i=0$; $\delta_s=qa_s-pb_s$; a layer is
   $\mathcal A,\mathcal S_k,\mathcal C_k$ match the held Yu--Chen text
   layer; Hegyvári's conjecture and the "exactly one dyadic" attribution
   match Fan v5 p. 4 and Yu--Chen p. 1; the 1991 dichotomy matches the
-  held paper's Theorem (p. 7). The lead's characterization of the filed
+  paper's Theorem (p. 7). The lead's characterization of the filed
   reviews does not match the commissioned premise (F4); the attribution
   of the incomplete multiset $(5/2,5)$ could not be checked (F8, note).
 
@@ -349,8 +349,9 @@ and 4, which hold for every normalized pair. Sound.
   $u_{s+1}=\lfloor12x-2\rfloor=1$, $v_{s+1}=\lfloor8x-2\rfloor=0$,
   $\delta_{s+2}=4\delta_s+2\cdot3-3\cdot2=0$. Failed; wording note F5.
 - **S12.** The "every pair with rational coefficients" clause falls with
-  F1; the dichotomy sentence matches the held 1991 paper. Succeeded on
+  F1; the dichotomy sentence matches the 1991 paper. Succeeded on
   the one clause.
+
 - **S13.** Not a claim; the period statement is a period, not always
   the minimal one (note F6).
 - **S14.** Inherits F1 through "bounded-run"; the transfer list itself
@@ -387,10 +388,13 @@ and 4, which hold for every normalized pair. Sound.
   section.
 - Sources: Yu--Chen manuscript, held; text layer read at pp. 1--7 and
   13--14 (definitions, Section 3, Theorem 5.1, (5.2), Section 6, Section
-  11.2). Fan, arXiv:2607.14071 v5, held; p. 4 and p. 20 read. Hegyvári
-  1991, held; pp. 7--9 read (the Theorem, Lemmas 1--2). Hegyvári 1989,
+  11.2). Fan, arXiv:2607.14071 v5, not held in the library; p. 4 and p. 20 read.
+  Hegyvári
+  1991, not held in the library; pp. 7--9 read (the Theorem, Lemmas 1--2).
+  Hegyvári 1989,
   not held; the "exactly one dyadic" case is attested only through Fan
   p. 4 and Yu--Chen p. 1.
+
 - Assumptions of this review: the reconstruction pages are established at
   their reviewed standing (commissioned premise); the lead's evidence is
   excluded, so its criterion and outputs are unknown here.

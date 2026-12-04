@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 662
@@ -96,14 +96,15 @@ fewer than $12$ neighbors below $\sqrt3-\epsilon$, which the write-up proves. If
 the curator adopts a form, or [Er97e] is read and prints one that differs from
 the erdosproblems.com wording, the page takes the steps again on that form.
 
-**Status.** Bloom's catalog labeled the problem OPEN and credits no result. This
-page departs from that label. Its frontmatter standing derives from two pending
-full claims that refute the wording. The Formulation explains the departure:
-following the label would state as open a wording refuted under every counting
-reading. The erdosproblems.com commentary says the wording does not make sense
-as written and fixes no intended form. So the label describes a question
-erdosproblems.com does not state. The erdosproblems.com proof-claims tab carries
-one claim, submitted 2026-07-15, which the
+**Status.** Claimed: two pending full claims, described below, assert that the
+printed question fails under every counting reading. Bloom's catalog labeled the
+problem OPEN and credits no result. This page departs from that label. The
+Formulation explains the departure: following the label would state as open a
+wording refuted under every counting reading. The erdosproblems.com commentary
+says the wording does not make sense as written and fixes no intended form. So
+the label describes a question erdosproblems.com does not state. The
+erdosproblems.com proof-claims tab carries one claim, submitted 2026-07-15,
+which the
 [[problems/distance_problems/E0662/claims/2026_07_15_snyder|Snyder claim page]]
 records. The erdosproblems.com discussion thread carries Przemek Chojecki's note
 of 2026-04-23, which the

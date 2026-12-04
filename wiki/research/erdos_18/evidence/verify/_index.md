@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:35:46Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Review records for the Problem 18 reconstructions
@@ -166,3 +166,8 @@ change.
 
 In the filed grade of the lead's blind re-review, words of the run's vocabulary
 are replaced by neutral ones; no statement, scope, date or verdict changes.
+
+In the filed reviews and grades, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

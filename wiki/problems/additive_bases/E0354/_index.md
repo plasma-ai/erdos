@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 354
@@ -67,22 +67,25 @@ The other is
 (Acta Math. Hungar.; refereed), which answers it yes when one coefficient is a
 dyadic rational and the other is not. A third partial claim, [[problems/additive_bases/E0354/claims/2026_09_13_yu_chen|the Yu–Chen manuscript]], proves the stronger strong completeness; Plasma AI's internal review graded it sound, and it stays claimed until Jacob Parish at Plasma AI signs off. The full answer to the first question rests on this corpus's
 rebuild of the Conjectures.io file on the repository's pinned toolchain (Lean
-v4.34.1) and its kernel replay of the target, with Conjectures.io's certification reported, not counted; there is no
-refereed publication and no erdosproblems.com acceptance. The Current
-assessment records its provenance and limits.
+v4.34.1) and its kernel replay of the target, with Conjectures.io's
+certification reported, not counted; there is no refereed publication and no
+erdosproblems.com acceptance. The Current assessment records its provenance and
+limits.
 
 The second question has results under each of its two readings.
 [[problems/additive_bases/E0354/claims/2026_09_05_kitamura|Kitamura's Lean proof at one base]]
 answers yes under the reading "for some $\gamma\in(1,2)$".
 [[problems/additive_bases/E0354/claims/2026_09_20_geneson|Geneson's Salem-base counterexample]]
-answers no under the reading "for every $\gamma\in(1,2)$", graded sound by Plasma AI's internal review with the sign-off of Jacob Parish at Plasma AI pending; Kitamura's claim is pending too. The separate
+answers no under the reading "for every $\gamma\in(1,2)$", graded sound by
+Plasma AI's internal review with the sign-off of Jacob Parish at Plasma AI
+pending; Kitamura's claim is pending too. The separate
 [[theory/additive_bases/L33_dyadic_root_floor_completeness/_index|Plasma AI deduction at $\sqrt2$]]
 answers the existential reading yes; its whole-conclusion examination and
 separate grade are internal to Plasma AI, and it is recorded as a pending
 partial claim on
 [[problems/additive_bases/E0354/claims/2026_10_19_plasma_ai|its claim page]],
-which awaits an outside sign-off. Neither reading fixes
-the ambiguity of the original question.
+which awaits an outside sign-off. Neither reading fixes the ambiguity of the
+original question.
 
 **Source.** [erdosproblems.com/354](https://www.erdosproblems.com/354),
 accessed 2026-09-28: the problem page (OPEN, with the erdosproblems.com note
@@ -276,36 +279,34 @@ formal-conjectures catalog's `erdos_354.parts.i` with answer true,
 and whose unfolding is erdosproblems.com's "That is" clause word for word:
 `interleave α β 2` is the sequence
 $\lfloor\alpha\rfloor,\lfloor\beta\rfloor,\lfloor2\alpha\rfloor,\lfloor2\beta\rfloor,\ldots$
-in $\mathbb Z$, `subseqSums'` takes sums over finite sets of indices (each
-index at most once, equal values at different indices counted separately)
-and `IsAddCompleteNatSeq'` asks that every sufficiently large integer be
-such a sum; a finite index set is exactly a pair $(S,T)$, and zero terms
-change no sum. The acceptance evidence is Conjectures.io's: its Lean kernel
-accepted the proof on 11 September 2026 with `propext`, `Quot.sound` and
-`Classical.choice` as the only permitted axioms, its static scan found no
-imports, axiom declarations, `sorry`, `native_decide` or unsafe options, its
-report records that the theorem proved has exactly the task's canonical
-type, its manual review approved the record on 15 September 2026 under its
-review policy v3 after a prior-art check that found no qualifying earlier
-public solution and bounds its novelty findings by the sources it inspected,
-and the record was certified on 16 September 2026 with the bounty paid;
-Conjectures.io's second, independent kernel was not run, so the kernel verdict
-rests on one implementation. That certification is reported, not counted: the
-first question is recorded as answered on this corpus's rebuild and kernel
-replay of the file on the repository's pinned toolchain (Lean v4.34.1) and a
-graded fresh-context review of 2026-11-29 that found the target to be the first
-question, as the claim page records,
-without refereeing, erdosproblems.com acceptance or formal-conjectures catalog
-agreement (on 2026-09-28 the erdosproblems.com page labeled the problem OPEN,
-last edited 1 December 2025, its proof-claims tab listed one later full-proof
-claim, the Yu--Chen manuscript of 13 September 2026 with its own Lean
-formalization, no outside review, and PR
-#6433 to record the answer from that manuscript was open). The proof file is the
-record's solution download (the `.../solution` page shows its first 500 lines),
-fetched 2026-09-28: 10,152 lines, header "A proof of the full
-Erdős 354(levelIndex) proposition", 130 `Source: <name>.lean` sections in
-namespace `Erdos354Formal`, final theorem `target` at line 10148; the
-library card
+in $\mathbb Z$, `subseqSums'` takes sums over finite sets of indices (each index
+at most once, equal values at different indices counted separately) and
+`IsAddCompleteNatSeq'` asks that every sufficiently large integer be such a sum;
+a finite index set is exactly a pair $(S,T)$, and zero terms change no sum. The
+acceptance evidence is Conjectures.io's: its Lean kernel accepted the proof on
+11 September 2026 with `propext`, `Quot.sound` and `Classical.choice` as the
+only permitted axioms, its static scan found no imports, axiom declarations,
+`sorry`, `native_decide` or unsafe options, its report records that the theorem
+proved has exactly the task's canonical type, its manual review approved the
+record on 15 September 2026 under its review policy v3 after a prior-art check
+that found no qualifying earlier public solution and bounds its novelty findings
+by the sources it inspected, and the record was certified on 16 September 2026
+with the bounty paid; Conjectures.io's second, independent kernel was not run,
+so the kernel verdict rests on one implementation. That certification is
+reported, not counted: the first question is recorded as answered on this
+corpus's rebuild and kernel replay of the file on the repository's pinned
+toolchain (Lean v4.34.1) and a graded fresh-context review of 2026-11-29 that
+found the target to be the first question, as the claim page records, without
+refereeing, erdosproblems.com acceptance or formal-conjectures catalog agreement
+(on 2026-09-28 the erdosproblems.com page labeled the problem OPEN, last edited
+1 December 2025, its proof-claims tab listed one later full-proof claim, the
+Yu--Chen manuscript of 13 September 2026 with its own Lean formalization, no
+outside review, and PR #6433 to record the answer from that manuscript was
+open). The proof file is the record's solution download (the `.../solution` page
+shows its first 500 lines), fetched 2026-09-28: 10,152 lines, header "A proof of
+the full Erdős 354(levelIndex) proposition", 130 `Source: <name>.lean` sections
+in namespace `Erdos354Formal`, final theorem `target` at line 10148; the library
+card
 [[../library/additive_bases/jenw1n_2026_erdos_354_part_i_lean_proof/_index|jenw1n_2026_erdos_354_part_i_lean_proof]]
 records it. The record's task pins the formal-conjectures statement at commit
 `8432eac9`, through the task bundle at conjectures-tasks commit `275ef482`; a
@@ -313,42 +314,46 @@ bundle of the same statement at conjectures-tasks commit `2a58149e` pins
 `6a786f99`, with the same source type hash. Neither formal-conjectures commit
 was publicly retrievable on 2026-09-28. Conjectures.io builds `8432eac9` from
 the public formal-conjectures commit of 1 September 2026 and an audit patch;
-this corpus's replay reproduced it exactly, rebuilt the proof file and
-replayed its target in the kernel, and found the target's type, and every
-definition its statement reaches, identical to the task's statement (the
-receipt linked from the claim page). The identity of the pinned statement
-rests on that comparison; the pinned `interleave` is the corrected `n / 2`
-definition of 3 December 2025, which the proof's own lemmas `interleave_even`
-and `interleave_odd` unfold by `simp` into the two floor sequences. The file's
-final theorem rests on a reduction chain (a scaling to $\alpha,\beta\ge1$, then
-two criteria on the binary digits of $\alpha$ and $\beta$); the file contains no
-`sorry`, `axiom`, `native_decide`, `unsafe`, `set_option`, `implemented_by`,
-`extern`, `opaque` or `_root_`, no `instance`, `notation`, `macro`, `elab` or
-`syntax`, no `partial` definition, `decide` only on finite Boolean lemmas and
-one classical decidability term, and no redefinition of the formal-conjectures
-catalog's names, the whole file sitting in its own namespace; the mathematical
-core (a joining and disjointness argument on the binary digit sequences of
-$\alpha$ and $\beta$, about 9,000 lines) rests on Conjectures.io's kernel
-acceptance. The file's header names no author beyond Conjectures.io's solver
-handle. The theorem covers base $2$ and the irrational-ratio hypothesis only:
-the rational-ratio cases of Hegyvári's conjecture ($\alpha/\beta$ rational but
-not a power of $2$, one of $\alpha,\beta$ not a dyadic rational) are outside it
-and are touched by no 2026 source. The later Yu--Chen manuscript ([YuCh26],
+this corpus's replay reproduced it exactly, rebuilt the proof file and replayed
+its target in the kernel, and found the target's type, and every definition its
+statement reaches, identical to the task's statement (the receipt linked from
+the claim page). The identity of the pinned statement rests on that comparison;
+the pinned `interleave` is the corrected `n / 2` definition of 3 December 2025,
+which the proof's own lemmas `interleave_even` and `interleave_odd` unfold by
+`simp` into the two floor sequences. The file's final theorem rests on a
+reduction chain (a scaling to $\alpha,\beta\ge1$, then two criteria on the
+binary digits of $\alpha$ and $\beta$); the file contains no `sorry`, `axiom`,
+`native_decide`, `unsafe`, `set_option`, `implemented_by`, `extern`, `opaque` or
+`_root_`, no `instance`, `notation`, `macro`, `elab` or `syntax`, no `partial`
+definition, `decide` only on finite Boolean lemmas and one classical
+decidability term, and no redefinition of the formal-conjectures catalog's
+names, the whole file sitting in its own namespace; the mathematical core (a
+joining and disjointness argument on the binary digit sequences of $\alpha$ and
+$\beta$, about 9,000 lines) rests on Conjectures.io's kernel acceptance. The
+file's header names no author beyond Conjectures.io's solver handle. The theorem
+covers base $2$ and the irrational-ratio hypothesis only: the rational-ratio
+cases of Hegyvári's conjecture ($\alpha/\beta$ rational but not a power of $2$,
+one of $\alpha,\beta$ not a dyadic rational) are outside it and are touched by
+no 2026 source. The later Yu--Chen manuscript ([YuCh26],
 [[../library/additive_bases/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/theorem|Theorem]])
 claims the stronger strong completeness of the nonzero value set, which would
 imply the first answer; it is dated 13 September 2026, its repository was
 created 12 September, it is listed on the erdosproblems.com proof-claims tab and
-in an open formal-conjectures PR, and it has no outside review; it stays claimed, pending the sign-off of Jacob Parish at Plasma AI after the internal review below, and, being stronger than the answer already accepted, changes no standing here. Its argument is reconstructed section by
-section in [[research/erdos_354/_index|the research folder for this problem]],
-with Dirichlet's approximation theorem imported and the finite certificate of
-its Appendix A rechecked; an internal review of 2026-09-28 graded each of that
+in an open formal-conjectures PR, and it has no outside review; it stays
+claimed, pending the sign-off of Jacob Parish at Plasma AI after the internal
+review below, and, being stronger than the answer already accepted, changes no
+standing here. Its argument is reconstructed section by section in
+[[research/erdos_354/_index|the research folder for this problem]], with
+Dirichlet's approximation theorem imported and the finite certificate of its
+Appendix A rechecked; an internal review of 2026-09-28 graded each of that
 folder's fourteen pages, the Fan and Geneson reconstructions included, faithful
 to its source and its argument sound
 ([[research/erdos_354/evidence/verify/grade|the grade]]). That internal review
-assigns no tier; it covers the whole Yu--Chen argument, and the Yu--Chen claim stays claimed until Jacob Parish at Plasma AI signs off. Van Doorn's results of September and
-October 2025 are thread posts, so they have no claim page. [He91], [He94],
-[JiMa24] and [FaHe25] settle no instance of the problem, since [He91] is a
-measure statement and the other three concern pairs with $\beta=2^k\alpha$, a
+assigns no tier; it covers the whole Yu--Chen argument, and the Yu--Chen claim
+stays claimed until Jacob Parish at Plasma AI signs off. Van Doorn's results of
+September and October 2025 are thread posts, so they have no claim page. [He91],
+[He94], [JiMa24] and [FaHe25] settle no instance of the problem, since [He91] is
+a measure statement and the other three concern pairs with $\beta=2^k\alpha$, a
 rational ratio; they have no claim page either.
 
 **Standing of the second question: unresolved, two readings.** Under
@@ -386,11 +391,14 @@ in the thread verified. Fan's Remark 4.2 ([Fa26],
 [[../library/additive_bases/fan_2026_strongly_complete_sets_conjecture_erdos/remark_4_2|Remark 4.2]])
 concerns base $2$ only (the threshold $M_2^*=2$ would imply Hegyvári's
 conjecture; the paper proves $2\le M_2^*\le5$) and is context. Neither
-reading has a refereed or erdosproblems.com-accepted source; the every-base reading's no is claimed, graded sound by Plasma AI's internal review with its sign-off pending. The some-base reading's yes is claimed, with an outside sign-off pending, through the Plasma AI deduction
-[[theory/additive_bases/L33_dyadic_root_floor_completeness/_index|L33]]
-at $\gamma=\sqrt2$, which uses the accepted indexed base-two theorem.
-Kitamura's separate proof remains pending. The two readings have opposite
-answers, so their unresolved interpretation leaves the problem open.
+reading has a refereed or erdosproblems.com-accepted source; the every-base
+reading's no is claimed, graded sound by Plasma AI's internal review with its
+sign-off pending. The some-base reading's yes is claimed, with an outside
+sign-off pending, through the Plasma AI deduction
+[[theory/additive_bases/L33_dyadic_root_floor_completeness/_index|L33]] at
+$\gamma=\sqrt2$, which uses the accepted indexed base-two theorem. Kitamura's
+separate proof remains pending. The two readings have opposite answers, so their
+unresolved interpretation leaves the problem open.
 
 **Search.** erdosproblems.com (problem page, history, all eleven thread
 comments, proof-claims tab); the community database copy
@@ -503,7 +511,8 @@ universal-base conclusion and does not settle the ambiguous question.
   large integers as sums of distinct remaining values, which implies the first
   answer;
   [[../library/additive_bases/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/theorem|Theorem]];
-  no outside review; graded sound by Plasma AI's internal review of its reconstruction in the research folder, its sign-off pending.
+  no outside review; graded sound by Plasma AI's internal review of its
+  reconstruction in the research folder, its sign-off pending.
 - Kitamura 2026 Lean proof [Ki26] (5 September 2026; unreviewed; PR #5286 open;
   issue #6542 disputes the formalization): the formal-conjectures catalog's
   existential form of the second question holds with
@@ -519,7 +528,9 @@ universal-base conclusion and does not settle the ambiguous question.
   the interleaving is not complete;
   [[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/corollary_12|Corollary
   12]]; answers the reading "for every $\gamma\in(1,2)$" negatively,
-  existentially and with no explicit coefficient; the author states it does not resolve the base-$2$ question; graded sound by Plasma AI's internal review, its sign-off pending.
+  existentially and with no explicit coefficient; the author states it does not
+  resolve the base-$2$ question; graded sound by Plasma AI's internal review,
+  its sign-off pending.
 - Fan 2026 [Fa26] (arXiv:2607.14071v5, preprint), Corollary 1.2 and Remark 4.2:
   $2\le M_2^*\le5$, and $M_2^*=2$ would imply that $A_{\alpha,\beta}$ is
   strongly complete, hence Hegyvári's conjecture that it is complete, when

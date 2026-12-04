@@ -5,7 +5,7 @@ desc: |
   Pins the exact two-page review subject and published source, separates
   every reader's scope, and maps accepted corrections to current pages.
 created: 2026-09-10T21:29:05Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -246,7 +246,7 @@ comparison, example, verdict, finding, proposal and exclusion remains, with
 first-person language attributed to its original author (reviewer or grader).
 
 Twelve tables with 87 data rows become labelled lists preserving every
-cell and header association. Prose is rewrapped; private input/checkout
+cell and header association. Prose is rewrapped; working input/checkout
 locators become native paths or roles. The working snapshot identity is
 replaced by its role, preserving the missing-object finding. Original
 section numbering and frozen-subject line citations remain.

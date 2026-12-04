@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 172
@@ -42,12 +42,12 @@ and [ErGr79] report; its two-color form is
 [[problems/ramsey_theory/E1198/_index|Problem 1198]]. The formal-conjectures
 statement uses the reading above.
 
-**Status.** OPEN, the erdosproblems.com label (page last edited 6 April 2026).
-The derived standing is claimed, through the claim page of a preprint that
-appeared after the search described here. That search, whose scope the Current
-assessment records, found no proof or disproof of the statement over
-$\mathbb{N}$. The strongest results are these. The case $n=2$ for two colors was
-proved by computer in
+**Status.** Claimed: a preprint that appeared after the search described here
+claims the full statement for every $n$ and every finite coloring. The
+erdosproblems.com label was OPEN (page last edited 6 April 2026). That search,
+whose scope the Current assessment records, found no proof or disproof of the
+statement over $\mathbb{N}$. The strongest results are these. The case $n=2$ for
+two colors was proved by computer in
 [[problems/ramsey_theory/E0172/claims/1979_01_01_hindman|Hindman 1979]] and
 without a computer in Bowen 2022, both refereed. Moreira 2017 (refereed) proved
 the pattern $\{x,x+y,xy\}$ for all finite colorings. Over $\mathbb{Q}$ the full

@@ -6,7 +6,7 @@ desc: |
   faithful with corrections (one required correction, the silently corrected
   misprint in the printed (3.1)); the reconstructed argument is sound.
 created: 2026-09-28T05:18:29Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -22,7 +22,7 @@ on 2026-09-28T05:03:27Z
 ([[research/erdos_1221/dber49_inequality_3_3_reconstruction|the page]]), read
 whole from the committed text.
 
-**Artifact.** The folder-name PDF held by
+**Artifact.** The folder-name PDF, which the library does not hold, of
 [[../library/analysis/debruijn_erdos_1949_sequences_points_circle/_index|the library card]]
 of N. G. de Bruijn and P. Erdős, *Sequences of points on a circle*, Proc. 52
 (1949), 14--17: five PDF pages, a portal cover sheet and then printed pp.
@@ -266,8 +266,8 @@ is unnumbered, exactly the pattern of Section 3.
 
 ## Premises
 
-- **The 1949 note** (held; the artifact and depth are stated above).
-  Interface consumed: the Section 1 definitions (numbers mod $1$; $n$
+- **The 1949 note** (not held in the library; the artifact and depth are stated
+  above). Interface consumed: the Section 1 definitions (numbers mod $1$; $n$
   intervals of total length $1$; $M_n^r(a)$ the maximum sum of $r$
   consecutive intervals; $\Lambda_r(a)=\limsup_nnM_n^r(a)$;
   $\Lambda_r$ its greatest lower bound over sequences); the $r=1$ proof of
@@ -275,6 +275,7 @@ is unnumbered, exactly the pattern of Section 3.
   final display, both asserted with "Similarly we can prove"; Section 6's
   reference to "(3.3)". Standing: an imported published result, named as
   the source on the page, with the page's own completion marked as such.
+
 - **Elementary analysis**, no held source needed: $\log(1+x)<x$ for $x>0$;
   the integral comparison for the decreasing function $1/x$; the limit
   superior of a sequence along indices $k_n\to\infty$.

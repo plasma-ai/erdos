@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T01:05:10Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 475
@@ -374,11 +374,11 @@ sketch.
   [[problems/additive_combinatorics/E0475/claims/2024_09_11_bedert_kravitz|claim page]],
   accepted).
   [[../library/additive_combinatorics/costa_2026_new_bounds_weak_sequenceability/theorem_1_3|Theorem 1.3]]
-  of [CoDe26]: there is $c>0$ such that every $A\subseteq\mathbb Z_k\setminus\{0\}$
-  with $|A|\le\exp(c(\log p)^{1/3})$, $p$ the least prime divisor of $k$,
-  is sequenceable (valid, with nonzero proper partial sums); for $k=p$
-  this is erdosproblems.com's current small range, with an existential constant
-  where [BeKr24] allows every $c$; a preprint.
+  of [CoDe26]: there is $c>0$ such that every
+  $A\subseteq\mathbb Z_k\setminus\{0\}$ with $|A|\le\exp(c(\log p)^{1/3})$, $p$
+  the least prime divisor of $k$, is sequenceable (valid, with nonzero proper
+  partial sums); for $k=p$ this is erdosproblems.com's current small range, with
+  an existential constant where [BeKr24] allows every $c$; a preprint.
 - *Medium.*
   [[../library/additive_combinatorics/pham_2026_graham_s_rearrangement_conjecture/theorem_1_2|Theorem 1.2]]
   of [PhSa26]: for any $0<\alpha<1$ there is $C_\alpha$ such that for every
@@ -439,12 +439,12 @@ unchecked, not a theorem about every prime.
 
 **Adjacent results (context, not the problem).** Alspach's conjecture for
 all finite abelian groups (a valid ordering verified for sets of size up to 11
-by Alspach and Liversidge, per [BBKMM25], p. 2); the finite-field model, Theorem 1.3
-of [BBKMM25] (every $S\subseteq\mathbb F_2^n\setminus\{0\}$ of size at least
+by Alspach and Liversidge, per [BBKMM25], p. 2); the finite-field model, Theorem
+1.3 of [BBKMM25] (every $S\subseteq\mathbb F_2^n\setminus\{0\}$ of size at least
 an absolute constant has a valid ordering); the approximate version of
-[BFMPY25]; composite cyclic groups $\mathbb Z_{tp}$ and products of large
-primes in [CDFL26] (August 2026, abstract only). None concerns the small
-primes of this problem.
+[BFMPY25]; composite cyclic groups $\mathbb Z_{tp}$ and products of large primes
+in [CDFL26] (August 2026, abstract only). None concerns the small primes of this
+problem.
 
 **Search scope.** None of the routes below found an
 explicit threshold $p_0$, a treatment of the remaining small primes, a

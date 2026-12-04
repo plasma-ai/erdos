@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 254
@@ -38,15 +38,15 @@ for every $\theta\in (0,1)$, where $\{x\}$ is the distance of $x$ from the
 nearest integer. Then every sufficiently large integer is the sum of distinct
 elements of $A$.
 
-**Status.** OPEN, the erdosproblems.com label (page last edited 7 December
-2025). The corpus accepts Fan's full proof claim of July 2026 on formalized
-evidence
-([[problems/integer_sequences/E0254/claims/2026_07_15_fan|claim page]]), so the
-problem stands solved and proved. The evidence is Boris Alexeev's Lean
-formalization of the preprint's six-per-interval version, with OpenAI Codex as
-its formal author. It was built here, and its theorem was audited against the
-Statement above. The preprint's Corollary 1.2, at five elements in every large
-dyadic interval, is not built. Snyder's Lean proof of the statement as posed
+**Status.** Solved: Fan's preprint of July 2026 proves the statement, and the
+corpus accepts it on formalized evidence
+([[problems/integer_sequences/E0254/claims/2026_07_15_fan|claim page]]). The
+erdosproblems.com label was OPEN (page last edited 7 December 2025). The
+evidence is Boris Alexeev's Lean formalization of the preprint's
+six-per-interval version, with OpenAI Codex as its formal author. It was built
+here, and its theorem was audited against the Statement above. The preprint's
+Corollary 1.2, at five elements in every large dyadic interval, is not built.
+Snyder's Lean proof of the statement as posed
 ([[problems/integer_sequences/E0254/claims/2026_07_15_snyder|claim page]]) is
 pending. The formal-conjectures collection registers it as the formal proof of
 its statement, but the corpus has not built or audited it. erdosproblems.com has

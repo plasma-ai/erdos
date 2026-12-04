@@ -5,7 +5,7 @@ desc: |
   Retains the exact finite review and distinguishes its historical runs
   from the observed author runs of the shared-harness adaptation.
 created: 2026-09-10T04:06:38Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Independent checks of the interval comparison
@@ -180,7 +180,7 @@ sentence.
 | Result, 4629 bytes | [Reviewed statement and proof](../assets/reviewed_interval_not_extremal.md) |
 | Owner checker, 6412 bytes as it stood on 2026-09-10 | [main.py](../main.py), docstring edited after review as stated above |
 | Exact input, 121 bytes | [instances.json](../assets/instances.json) |
-| Corrected report with provenance redactions, 36231 bytes | [Retained report](../assets/reviewed_report.md) |
+| Corrected report with provenance redactions, 35943 bytes | [Retained report](../assets/reviewed_report.md) |
 | Completed-record grading with correction addendum, 8194 bytes | [Reviewed grading](../assets/reviewed_grading.md) |
 | Independent program actually run, 7120 bytes | [Reviewed program](../assets/reviewed_verify_relations.py) |
 
@@ -191,21 +191,22 @@ nonmaterial finding 8 changed at the redaction: working repository commit/path
 provenance was replaced by the source's public posts
 [8701](https://www.erdosproblems.com/forum/thread/963#post-8701) and
 [8709](https://www.erdosproblems.com/forum/thread/963#post-8709)
-and the complete saved thread's SHA-256, itself replaced by a removal marker on
-2026-10-02. The reviewer found the original locator unresolved from an ordinary
+and the complete saved thread's SHA-256, itself replaced by a removal marker.
+The reviewer found the original locator unresolved from an ordinary
 clone; that provenance limitation and its lack of mathematical dependence are
 preserved. Every other byte of the report asset was unchanged by the
-redaction; on 2026-10-02 its frozen-subject paragraph and three hash-citing
-sentences were restated as paths and dates, with byte counts, findings and
-verdicts unchanged. The same two redactions appear in the native complete
+redaction; its frozen-subject paragraph and three hash-citing sentences are
+restated as paths and dates, with byte counts, findings and verdicts
+unchanged. The same two redactions appear in the native complete
 report. They change neither the mathematical content nor the verdict, and do
 not constitute a new review.
 The completed-record grading's report identities name the original corrected
 report, not the redacted copy; its earlier "no private paths" finding is
 historical, not a current pointer-scan result.
 
-In the filed review and on this page, the word for the working repository and
-its locator is neutral; no statement, scope, date or verdict changes.
+In the filed review, in the retained report copy and on this page, the word for
+the working repository and its locator is neutral; no statement, scope, date or
+verdict changes.
 
 The current result preserves the reviewed mathematical sections. Its current
 verification account and appended Bears-on paragraph are documentary changes.

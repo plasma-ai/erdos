@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T21:56:47Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 620
@@ -54,13 +54,12 @@ induced reading. It is the wording of Problem 3 of Erdős, Gallai and Tuza
 (1992), quoted below, and of Erdős and Rogers's 1962 Theorem in the case
 $k=4$.
 
-**Status.** OPEN, the erdosproblems.com label, with the erdosproblems.com note
-that no finite computation can settle the question. The derived standing departs
-from the label: it is claimed, with the value answered, because a pending full
-claim answers the question. A preprint of 17 July 2026 by Morris, Sahasrabudhe
-and Verstraëte claims $f(n)=\Theta(\sqrt{n\log n})$, which would determine the
-order asked for up to constants. It is unrefereed and not held in the library,
-and it is recorded as claimed on
+**Status.** Claimed: a preprint of 17 July 2026 by Morris, Sahasrabudhe and
+Verstraëte claims $f(n)=\Theta(\sqrt{n\log n})$, which would determine the order
+asked for up to constants. The erdosproblems.com label was OPEN, with the
+erdosproblems.com note that no finite computation can settle the question. The
+preprint is unrefereed and not held in the library, and it is recorded as
+claimed on
 [[problems/extremal_graph_theory/E0620/claims/2026_07_17_morris_sahasrabudhe_verstraete|its claim page]].
 The bounds that refereed papers print for $f(n)$ leave a factor of order
 $(\log n\log\log n)^{1/2}$:
@@ -421,25 +420,24 @@ source of this page's derived standing; it is not accepted.
   pages), claims by its abstract that $f_{s,s+1}(n)=\Theta(\sqrt{n\log n})$
   for every $s\ge2$: the upper bound from a $K_{s+1}$-free graph on $n$
   vertices in which every set of at least $C(s)\sqrt{n\log n}$ vertices
-  contains a $K_s$, and the lower bound deduced from the Joret--Micek--Reed--Smid
-  theorem on the clique chromatic number. At $s=3$ this determines the order
-  of $f(n)$ up to constants. The lower half would be one line from a refereed
-  paper: Corollary 2 of [JMRS21], pending on
+  contains a $K_s$, and the lower bound deduced from the
+  Joret--Micek--Reed--Smid theorem on the clique chromatic number. At $s=3$ this
+  determines the order of $f(n)$ up to constants. The lower half would be one
+  line from a refereed paper: Corollary 2 of [JMRS21], pending on
   [[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|Problem 610's claim page]],
   gives every graph on $n\ge n_0$ vertices a coloring with at most
-  $A\sqrt{n/\log n}$ colors in which no maximal clique of size at least two
-  is monochromatic; every triangle of a $K_4$-free graph is a maximal clique,
-  so a largest color class spans no triangle and $f(n)\ge\sqrt{n\log n}/A$.
-  No refereed paper prints this deduction, and it inherits the gap, recorded
-  on Problem 610's page, in the published proof of the theorem behind the
-  corollary; the lower bound itself also follows from Theorem 1.1 of [OAI26],
-  as recorded above. The new part of the claim is the upper bound. A
-  discussion comment of 7 September 2026 reports the preprint as a solution;
-  the erdosproblems.com label was OPEN (accessed 2026-09-18) and the page
-  carried no update note. The preprint is unrefereed (no journal reference on
-  the arXiv record on 2026-10-07 and no Crossref record on 2026-09-18) and not
-  held; no review or acceptance evidence is known. Recorded as a pending full
-  claim on
+  $A\sqrt{n/\log n}$ colors in which no maximal clique of size at least two is
+  monochromatic; every triangle of a $K_4$-free graph is a maximal clique, so a
+  largest color class spans no triangle and $f(n)\ge\sqrt{n\log n}/A$. No
+  refereed paper prints this deduction, and it inherits the gap, recorded on
+  Problem 610's page, in the published proof of the theorem behind the
+  corollary; the lower bound itself also follows from Theorem 1.1 of [OAI26], as
+  recorded above. The new part of the claim is the upper bound. A discussion
+  comment of 7 September 2026 reports the preprint as a solution; the
+  erdosproblems.com label was OPEN (accessed 2026-09-18) and the page carried no
+  update note. The preprint is unrefereed (no journal reference on the arXiv
+  record on 2026-10-07 and no Crossref record on 2026-09-18) and not held; no
+  review or acceptance evidence is known. Recorded as a pending full claim on
   [[problems/extremal_graph_theory/E0620/claims/2026_07_17_morris_sahasrabudhe_verstraete|its claim page]];
   its refereed publication or a documented independent acceptance is the
   condition for this page's standing to change.
@@ -449,11 +447,11 @@ source of this page's derived standing; it is not accepted.
 - A discussion comment of 1 September 2025 points to [MuVe24]'s
   $O(\sqrt n\log n)$ and the Shearer-based lower bound; erdosproblems.com was
   updated after it.
-- [GJS25] (pp. 1--3): Theorem 1.2 gives $f_{F,K_r}(n)=O(n^{1/2-\varepsilon})$ for every $r\ge4$
-  and every $K_{r-1}$-free $F$; its remark that "if $F$ contains $K_{r-1}$,
-  then $f_{F,K_r}(n)\ge f_{K_{r-1},K_r}(n)\ge n^{1/2+o(1)}$ for any $r$"
-  covers this problem's case $F=K_3$, $r=4$, so the theorem does not apply
-  to $f(n)$ and is cited for context only.
+- [GJS25] (pp. 1--3): Theorem 1.2 gives $f_{F,K_r}(n)=O(n^{1/2-\varepsilon})$
+  for every $r\ge4$ and every $K_{r-1}$-free $F$; its remark that "if $F$
+  contains $K_{r-1}$, then $f_{F,K_r}(n)\ge f_{K_{r-1},K_r}(n)\ge n^{1/2+o(1)}$
+  for any $r$" covers this problem's case $F=K_3$, $r=4$, so the theorem does
+  not apply to $f(n)$ and is cited for context only.
 - arXiv titles returned by the search below (titles only): "Tight connectivity
   and shadow densities in generalized Erdős--Rogers problems"
   (arXiv:2607.00732, July 2026), "Erdős-Rogers functions for arbitrary pairs
@@ -469,11 +467,12 @@ above.
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   formal-conjectures directory (no file 620); the community database.
 - arXiv: the API record of 2401.02548 (v1 4 January 2024, v2 8 February
-  2024, no journal reference); the abstract pages of 2607.16118 (one version) and 1008.4044
-  (one version); the API searches `all:Rogers AND all:Ramsey` (ten records,
-  listed in part above), `abs:"triangle-free" AND abs:induced AND abs:"K_4-free"`
-  (five records, one of them arXiv:2407.03121) and `all:"Erdos-Rogers"` (no
-  record; the API does not match the accented name).
+  2024, no journal reference); the abstract pages of 2607.16118 (one version)
+  and 1008.4044 (one version); the API searches `all:Rogers AND all:Ramsey` (ten
+  records, listed in part above),
+  `abs:"triangle-free" AND abs:induced AND abs:"K_4-free"` (five records, one of
+  them arXiv:2407.03121) and `all:"Erdos-Rogers"` (no record; the API does not
+  match the accented name).
 - Crossref: the records of [MuVe24], [Kr94], [ErRo62], [GJS25], [Wo13],
   [Sh95], [BoHi91] and [JMRS21]; a bibliographic query for the title of
   [MSV26] (no record).

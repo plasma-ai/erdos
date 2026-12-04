@@ -7,7 +7,7 @@ desc: |
   refutation-failed; zero required corrections, four suggested corrections
   and two notes.
 created: 2026-09-28T18:30:56Z
-updated: 2026-09-28T18:30:56Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -51,7 +51,7 @@ the previous section records was not read.
   and its
   [[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_9|Theorem 9 result page]]
   (see the exposures below).
-- Held PDFs: Geneson's preprint, text layer of the abstract, the
+- PDFs: Geneson's preprint, text layer of the abstract, the
   introduction (pp. 1--2) and Section 5 (pp. 11--12, Theorem 9, Lemma 10,
   Proposition 11 and the proof of Theorem 9); van Doorn's preprint, text
   layer of the definitions and conjecture (p. 1), Lemmas 3--5,
@@ -59,6 +59,7 @@ the previous section records was not read.
   read as page images of its first page (p. 63: the definition of
   $S_t(a)$, the conjecture and the square $0<t<1$, $1<a<2$) and its last
   page (p. 70: the conjecture for $1<a<(1+\sqrt5)/2$).
+
 - Rules: the "Whole-claim report", "Audit checklist" and "Grading and claim
   standing" sections of the verification page, the approach-vetting page,
   the "Source fidelity" section of the evidence page and the math-authoring
@@ -96,7 +97,7 @@ ray whose terms are all even the set and sequence conventions agree. For a
 base-2 ray write $a_i=\lfloor2^i\alpha\rfloor$ and $u_i=a_{i+1}-2a_i$.
 
 - **S1 (target and recorded literature).** Problem 349 asks for which
-  $t,\alpha\in(0,\infty)$ the ray is complete. The held sources record:
+  $t,\alpha\in(0,\infty)$ the ray is complete. The sources record:
   (a) Graham (1964) determines exactly which pairs in the square $0<t<1$,
   $1<\alpha<2$ give a complete ray; (b) van Doorn (2026) settles every base
   $\alpha\ge\varphi$; (c) van Doorn's Proposition 1: for $\alpha\notin[1,2]$
@@ -110,6 +111,7 @@ base-2 ray write $a_i=\lfloor2^i\alpha\rfloor$ and $u_i=a_{i+1}-2a_i$.
   says the problem page records the status open with progress not
   compiled and that the folder index suggests a bearing on integer bases;
   both are outside the read set.
+
 - **S2 (what transports: nothing).** (a) For a base-2 ray with $a_0\ge1$
   and every $j\ge1$, $a_j-\sum_{i<j}a_i=a_0+\sum_{i<j}u_i>0$, with
   $u_i\in\{0,1\}$. (b) Hence the subset sums of the ray below $a_n$ number
@@ -182,7 +184,7 @@ base-2 ray write $a_i=\lfloor2^i\alpha\rfloor$ and $u_i=a_{i+1}-2a_i$.
   no coverage claim.
 - **Source and verdict fidelity.** Graham's square, van Doorn's range
   $\alpha\ge\varphi$, his Proposition 1, Geneson's Theorem 9 and the
-  generality of Proposition 11 match the held PDFs; Proposition 2 is
+  generality of Proposition 11 match the PDFs; Proposition 2 is
   quoted without its range (F1); "which the corpus already records" has no
   page behind it (F3); the card's "Bears on" text for Problem 349 is
   characterized correctly in S6.
@@ -275,7 +277,7 @@ true with $t'$; the bridge is unstated (F5).
 ## Strongest attack
 
 - **S1.** Each recorded result was compared clause by clause with the
-  held PDF. Graham's square and conjecture (pp. 63 and 70), van Doorn's
+  PDF. Graham's square and conjecture (pp. 63 and 70), van Doorn's
   settlement of $\alpha\ge\varphi$ (p. 1), his Proposition 1 (p. 4) and
   Geneson's Theorem 9 and Proposition 11 (p. 11) match. The attack
   succeeded only against the range of $k$ in Proposition 2, where the
@@ -293,10 +295,11 @@ true with $t'$; the bridge is unstated (F5).
   Doorn's Lemma 5 itself, which the section names in its next sentence:
   the mechanism survives (F2). The claim "which the corpus already
   records" was attacked by searching the corpus pages for a record of
-  Lemma 5: only the held PDF and its conversion carry it (F3). The
+  Lemma 5: only the PDF and its conversion carry it (F3). The
   interlacing and the failure of the recurrence at non-integer bases were
   rederived and checked in exact arithmetic at bases $3/2$, $4/3$ and
   $5/3$, where the differences $s_{i+1}-2s_i$ are negative.
+
 - **S3.** The hypotheses of Proposition 11 on the reconstruction page and
   in the source were compared and match. A Pisot or Salem base with
   $P(1)\le-3$ whose ray could be complete for all large $t$ was sought;
@@ -345,11 +348,11 @@ true with $t'$; the bridge is unstated (F5).
 - Lemma 354.4 on the connections page (author-recorded, another section's
   subject): statement and proof read; used here only as the object of the
   analogy in S2(f).
-- Geneson (2026), held preprint: Section 5 read in the text layer;
+- Geneson (2026), preprint: Section 5 read in the text layer;
   Proposition 11 stated for every Pisot or Salem number with $P(1)=-q$,
   $q\ge3$; Theorem 9 at one base; the introduction's account of Graham's
   conjecture and of van Doorn's range.
-- Van Doorn (2026), held preprint, text layer: the definition
+- Van Doorn (2026), preprint, text layer: the definition
   $s_n=\lfloor t\alpha^n\rfloor$ for $n\ge1$; the sentence settling
   $\alpha\ge\varphi$; Proposition 1 ($\alpha\notin[1,2]$: never complete;
   $\alpha=1$: complete if and only if $t\in[1,2)$); Proposition 2
@@ -358,6 +361,7 @@ true with $t'$; the bridge is unstated (F5).
   $1.2<\alpha\le1.3$, $t\le5$ that the Theorem 9 page quotes; its first
   clause is the range the van Doorn card summarizes; both are in the
   source).
+
 - Graham (1964), held scan without a text layer: page images of p. 63 and
   p. 70; the square $0<t<1$, $1<a<2$ and the conjecture for
   $1<a<(1+\sqrt5)/2$ confirmed.
@@ -391,10 +395,11 @@ true with $t'$; the bridge is unstated (F5).
 - **F3 (suggested).** Location: "van Doorn's Lemma 5 (held), which the
   corpus already records." Defect: no corpus page records Lemma 5; the van
   Doorn card's list of results to transcribe omits it, and the only
-  occurrences are the held PDF and its conversion. Witness: a search of
+  occurrences are the PDF and its conversion. Witness: a search of
   the research, problem, theory and library pages as of that time finds the
   lemma only on the connections page itself. Replacement: "van Doorn's
   Lemma 5, in the held preprint and not yet transcribed on its card."
+
 - **F4 (suggested).** Location: "so at every such base in $(1,\varphi)$,
   if any besides Geneson's exists" and "so this adds no mathematics".
   Defect: the antecedent is true and the hedge can be replaced by a

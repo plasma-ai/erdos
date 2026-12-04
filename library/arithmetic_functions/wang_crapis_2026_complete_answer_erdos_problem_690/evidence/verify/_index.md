@@ -6,7 +6,7 @@ desc: |
   the scoped exact delta pass of the locator correction it required; no tier
   and no certificate credit.
 created: 2026-09-21T17:35:12Z
-updated: 2026-12-04T01:49:46Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 # Independent reviews of the Wang–Crapis route
@@ -45,11 +45,11 @@ or run. Neither review alters the status of
 [[../wiki/problems/arithmetic_functions/E0690/_index|Problem 690]]. No distinct grader is
 recorded, so no tier is assigned.
 
-Edits to the filed records: on 2026-10-18 both reviews were edited in place to
-identify their subject as this folder's pages as filed on 2026-09-21T17:35:12Z
-in place of the commit that first added the folder, and to cite `AGENTS.md`
-convention 9 by its short name, Paths and dates, not hashes; no path, scope,
-date or verdict changed.
+Edits to the filed records: both reviews are edited in place to identify their
+subject as this folder's pages as filed on 2026-09-21T17:35:12Z in place of the
+commit that first added the folder, and to cite `AGENTS.md` convention 9 by its
+short name, Paths and dates, not hashes; no path, scope, date or verdict
+changes.
 
 In both filed reviews, words of the run's vocabulary are replaced by neutral
 ones; no statement, scope, date or verdict changes.

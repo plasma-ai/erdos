@@ -36,10 +36,10 @@ the primary comparator. Let `D/` denote the exact repository directory
 The PDF, bytes the repository does not own, is identified by its path and its
 byte count; the library does not hold it. The four
 Markdown files are identified by their paths at the frozen revision and by the
-retained copies named below. `subject.json` supplies the full paths,
-source-version identification, PDF-page mapping, and exact snapshot-asset
-mapping. The four
-text subjects are retained unaltered as `subjects/_index.txt`,
+copies named below, which the library does not hold. `subject.json` supplies
+the full paths, source-version identification, PDF-page mapping, and exact
+snapshot-asset mapping. The four
+text subjects were copied unaltered as `subjects/_index.txt`,
 `subjects/main_theorem.txt`, `subjects/lemma.txt`, and `subjects/E0250.txt`,
 except that the PDF's SHA-256 value on line 41 of `subjects/_index.txt` was
 replaced on 2026-10-02 by a removal marker.
@@ -106,8 +106,8 @@ their citations inside the subject does not count as reading those sources.
 There are no consumed native L-claims in this subject and no live claim ledger
 was read. Historical statements that the extraction author read particular
 pages on particular dates were not independently authenticated: only their
-stated coverage, consistency with the held source, and restraint of the claimed
-standing were examined.
+stated coverage, consistency with the source note (the library does not hold
+it), and restraint of the claimed standing were examined.
 
 ## 3. Independent restatement of the mathematics and its use
 
@@ -200,7 +200,7 @@ unchecked limits. None of these findings is a full-proof verdict.
 | Frozen material compared | Exact primary location and finding |
 | --- | --- |
 | I 3–7, 16–21, 25–28; T 3–6, 15–18; L 3–7, 16–19; E 25, 33–35, 49–54 | The p. 1287 header/title and unnumbered **Théorème**, p. 1288 unnumbered **Lemme** between (8) and (9), and p. 1289 acceptance notice support the bibliographic identity, labels, page locators, theorem/lemma summaries and published-source attribution. The note has two named unnumbered results; (1)–(15) are equation labels. |
-| I 32–45; T 17–18; L 18–19 | The inspected held artifact has the declared hash, size, PDF header and three-page mapping. All images are legible; plain text extraction is blank apart from page whitespace. Author-hosting, the URL's historical contents, and the acquisition history were supplied as provenance and not independently checked online. No alternative edition or correction was examined. |
+| I 32–45; T 17–18; L 18–19 | The inspected artifact, which the library does not hold, has the declared hash, size, PDF header and three-page mapping. All images are legible; plain text extraction is blank apart from page whitespace. Author-hosting, the URL's historical contents, and the acquisition history were supplied as provenance and not independently checked online. No alternative edition or correction was examined. |
 | T 20–34 | P. 1287, introductory domain and (1), followed by the theorem after (5): complex $\lvert q\rvert>1$ in the definition, integer $q\notin\{-1,0,1\}$ in the theorem, and the numerator $q^n(q-1)^2$ all match. Both signs of integer base are retained. The extraction does not extend the definition to $q=1$; its reference to the limit discussed in (2) accurately identifies that discussion, without reproducing or proving a complex limiting assertion. |
 | T 38–54; I 108–110 | P. 1287, (3), (4), (5): $d_m(n)=\sum_{d\mid n}d^m$, use of $d_1=\sigma$, the factor $(q-1)^2$, and exponents $q^{-n}$ match. Positive integer divisors are the convention recovered directly from the positive-index double sum. The nonzero rational scaling conclusion for integer bases is valid; section 5 derives it. |
 | T 56–64, 110–111; I 7, 54–55, 108–112; E 5–7, 16–25, 47–54 | P. 1287, (5) and the theorem: $q=2$ is allowed and $(2-1)^2=1$. The target sum begins at 1 and uses sums of positive divisors. No multiplier, reciprocal-base change or divisor convention is lost. $\zeta(2;2)$ denotes the two-argument function of (1), not the Riemann zeta function. |
@@ -213,7 +213,7 @@ unchecked limits. None of these findings is a full-proof verdict.
 | T 74–93; I 69–73, 86–88; L 157–160; E 56–62 | P. 1289, proof paragraph, (14), (15), closing appeal to the lemma and (3), and bibliography [1]. The negative sign in both logarithmic-derivative formulas and the scale $q^{-1}$ match. The rational-relation consequence is valid. Bundschuh–Väänänen is credited for the method, consistently with the source. The outline does not claim to reproduce that paper's proof. |
 | I 81–88; L 135–137 | P. 1288 opening proof paragraph cites [2], p. 124, and [6], p. 229 for the Euler/Jacobi route. P. 1287, paragraph before (4), cites [8], p. 257 for the Lambert series. P. 1289 bibliography identifies Chandrasekharan (1985), Exton (1983), Hardy–Wright fifth edition (1989), and Bundschuh–Väänänen (1994), 91, 175–201. The extraction's reference attribution matches these printed citations; the cited works themselves were not checked. |
 | I 90–106; T 95–108; L 139–155; E 59–75 | The declared coverage is statement checking and proof-outline reading, with the 1993 theorem and other external proofs unread and independent full-proof compilation outstanding. Those qualifications are consistent with the content actually present. The report does not authenticate the author's past reading acts or resolve earlier-review history. The pages make no claim of a passed local proof audit or native tier. |
-| E 27–29, 36–43, 72–75; generated link block 77–88 | The live catalog, inherited Nesterenko reference and mutable formal-conjectures link have no counterpart whose content could be checked within the held 1995 note. Their disclosed unrefreshed/unread status is explicit, and none supplies a mathematical premise to the displayed Duverney application. The generated links are labeled navigation only; they add no theorem or proof coverage. No conclusion about those external pages or link-maintenance machinery is awarded. |
+| E 27–29, 36–43, 72–75; generated link block 77–88 | The live catalog, inherited Nesterenko reference and mutable formal-conjectures link have no counterpart whose content could be checked within the 1995 note, which the library does not hold. Their disclosed unrefreshed/unread status is explicit, and none supplies a mathematical premise to the displayed Duverney application. The generated links are labeled navigation only; they add no theorem or proof coverage. No conclusion about those external pages or link-maintenance machinery is awarded. |
 
 The created/updated metadata and identity/navigation fields were included in
 the frozen reading. They were not used as evidence of mathematical validity,
@@ -414,8 +414,8 @@ a different proof into the frozen subject.
 | Extremal conclusions | **Inapplicable**: the extracted assertions concern irrationality, independence and specified identities; they claim no optimized constant, attained infimum/supremum or sharpness result. The limiting statement printed in source (2) is not an extracted extremal conclusion being certified. |
 | Consequences and composition | **refutation-failed**, for every extracted mathematical consequence: scalar equivalence, $q=2$, integer-combination equivalence, sparse coefficient specification, the deductions conditional on (12), and the logarithmic-derivative transfer. |
 | Computation | **Inapplicable as mathematical evidence**: no numerical experiment, enumeration, certificate or executable theorem check supports this verdict. Hashing, archive checks and PDF rendering establish artifact identity/access only. A structurally independent computational reproduction is therefore not required. |
-| Reproduction | **refutation-failed for subject recovery and reading reproducibility**: all four exact text subjects are retained and the canonical PDF, which the library does not hold, is identified by path and size; section 9 gives a concrete rendering command. The mathematical comparison and re-derivations are exposed in this report. No computation-dependent theorem claim or external proof is claimed reproduced. |
-| Source and verdict fidelity | **refutation-failed for the stated comparison with the held 1995 note and the restraint of proof-coverage claims**. This verdict does not authenticate author-reading history, unread external references, current web pages, external proof applicability or formalization metadata. It assesses no other review report and awards no tier. |
+| Reproduction | **refutation-failed for subject recovery and reading reproducibility**: all four exact text subjects were frozen in copies and the canonical PDF is identified by path and size, and the library holds neither the copies nor the PDF; section 9 gives a concrete rendering command. The mathematical comparison and re-derivations are exposed in this report. No computation-dependent theorem claim or external proof is claimed reproduced. |
+| Source and verdict fidelity | **refutation-failed for the stated comparison with the 1995 note, which the library does not hold, and the restraint of proof-coverage claims**. This verdict does not authenticate author-reading history, unread external references, current web pages, external proof applicability or formalization metadata. It assesses no other review report and awards no tier. |
 
 ## 8. Findings, corrections and unchecked parts
 
@@ -456,11 +456,13 @@ path. They are byte-for-byte snapshots, not normalized transcriptions, except
 that the PDF's SHA-256 value on line 41 of `subjects/_index.txt` was replaced
 on 2026-10-02 by a removal marker. Inspect
 these assets rather than the current Markdown pages if those pages have since
-changed. The primary PDF remains at the full canonical `D/` path specified in
+changed. The primary PDF, which the library does not hold, is named by the full
+canonical `D/` path specified in
 section 1 and `subject.json`; no duplicate PDF is needed in the report package.
 
 Before repeating the comparison, check that each chosen text input is the
-retained `subjects/*.txt` copy named by `subject.json`, and check the PDF's
+`subjects/*.txt` copy named by `subject.json`, which the library does not hold,
+and check the PDF's
 byte count against section 1 or `subject.json`. An input that differs from
 those copies, or a PDF of
 another size or content, is not this report's subject and must not be treated

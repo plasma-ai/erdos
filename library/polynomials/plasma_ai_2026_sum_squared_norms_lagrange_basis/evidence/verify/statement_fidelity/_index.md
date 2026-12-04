@@ -2,7 +2,7 @@
 name: polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence/verify/statement_fidelity
 desc: Independent statement-fidelity review and grading for the five Problem 1131 targets.
 created: 2026-12-02T23:36:00Z
-updated: 2026-12-02T23:36:59Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence/verify/statement_fidelity
@@ -44,8 +44,9 @@ grader read was the built tree of the receipt's run.
 
 Both records are filed as returned, except for added page metadata, the
 separator after the first heading, and one blank line put before a nested list
-in the report; no statement, argument, scope or verdict changed. The Lean and Python files under `util/` are the reviewer's and the
-grader's own, kept as they wrote them.
+in the report; no statement, argument, scope or verdict changed. The Lean and
+Python files under `util/` are the reviewer's and the grader's own, kept as they
+wrote them.
 
 ## Exposures and rulings
 

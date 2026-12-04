@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1189
@@ -52,9 +52,11 @@ trivial bound $\sum_{2\le n\le x}1/n\le\log x$, Erdős's version would then
 be $\Theta(\log x)$, a consequence that stands or falls with that pending
 claim. The standing concerns the erdosproblems.com formulation.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 8
-April 2026). The standing is claimed through two pending full claims, recorded
-without adoption and described below. No outside review is recorded for either.
+**Status.** Claimed: two pending full claims, by Jeff Pickhardt and by Colin
+Snyder, described below, assert answers to the first three questions, and Sun
+proved that the answer to the last is yes. No outside review is recorded for
+either full claim. Bloom's catalog labeled the problem OPEN (page last edited 8
+April 2026).
 
 The erdosproblems.com commentary records the last question as settled by Sun.
 The theorem that the divisors of $2^{p-1}p$ above one form an irreducible

@@ -12,7 +12,7 @@ parts: [path, length, growth]
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 514
@@ -48,12 +48,12 @@ $\lvert f\rvert\to\infty$ along the path of the first question and any
 slower function of $M(r)$ then works. The standing targets this reading,
 with the power $M(r)^\epsilon$ as its special case.
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 18
+**Status.** Claimed: Lewis, Rossi and Weitsman's theorem of 1984 answers the
+first two questions yes, and Oriike's pending claim asserts that the third has
+the answer no. Bloom's catalog labeled the problem OPEN (page last edited 18
 January 2026) and credits Boas, unpublished, with the first question.
-erdosproblems.com has adopted none of the claims below. Accepted and pending
-claims together settle every part, so the derived standing is claimed. Its value
-is `answered` because the parts are answered in opposite directions. Three
-partial claims answer the three parts. The accepted claim
+erdosproblems.com has adopted none of the claims below. Three partial claims
+answer the three parts. The accepted claim
 [[problems/analysis/E0514/claims/1984_12_01_lewis_rossi_weitsman|Lewis, Rossi
 and Weitsman 1984]] answers the first and second questions yes, on its refereed
 publication, the second by a one-line deduction from its integral condition.

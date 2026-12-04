@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 392
@@ -33,13 +33,14 @@ $$
 A(n)=\frac{n}{2}-\frac{n}{2\log n}+o\left(\frac{n}{\log n}\right)?
 $$
 
-**Status.** Bloom's catalog labeled the problem PROVED (LEAN). The standing
-derived from the claim pages is `claimed`, `proved`, through the pending full
-claim [[problems/factorials_binomials/E0392/claims/2026_01_03_tao|Tao 2026]].
-The claim lists no acceptance evidence, for two reasons. The erdosproblems.com
-commentary credits only Cambie's pairing reduction and does not name the proof's
-author. The Lean formalization in the PNT+ project is third-party work not built
-here.
+**Status.** Claimed: in the pending full claim
+[[problems/factorials_binomials/E0392/claims/2026_01_03_tao|Tao 2026]], Terence
+Tao asserts the asymptotic asked for, by an approximate-factorization argument
+and Cambie's pairing of the factors. Bloom's catalog labeled the problem PROVED
+(LEAN). The claim lists no acceptance evidence, for two reasons. The
+erdosproblems.com commentary credits only Cambie's pairing reduction and does
+not name the proof's author. The Lean formalization in the PNT+ project is
+third-party work not built here.
 
 **Source.** [erdosproblems.com/392](https://www.erdosproblems.com/392), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #392,

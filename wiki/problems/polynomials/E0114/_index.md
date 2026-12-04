@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 114
@@ -25,16 +25,14 @@ updated: 2026-12-04T01:53:06Z
 then is the length of the curve $\{ z\in \mathbb{C} : \lvert p(z)\rvert=1\}$
 maximised when $p(z)=z^n-1$?
 
-**Status.** Falsifiable. The erdosproblems.com label was FALSIFIABLE (page last
-edited 2026-01-23): open, but refutable by a finite counterexample. Eight
-claim pages are recorded. Zhang's arXiv preprint of 9 November 2026 claims the
+**Status.** Claimed: Zhang's arXiv preprint of 9 November 2026 claims the
 whole question, every degree with its equality cases
 ([[problems/polynomials/E0114/claims/2026_11_09_zhang|Zhang 2026]]); its
 degrees $4$ to $255$ rest on computer-assisted estimates and its degree $3$ on
-Dahlke's manuscript. The claim is pending, so the standing derived from the
-claim pages is claimed. The other seven claims are partial, and none settles
-the question. Degree $2$ is
-proved twice, by Wang
+Dahlke's manuscript. The erdosproblems.com label was FALSIFIABLE (page last
+edited 2026-01-23): open, but refutable by a finite counterexample. Eight claim
+pages are recorded. The other seven claims are partial, and none settles the
+question. Degree $2$ is proved twice, by Wang
 ([[problems/polynomials/E0114/claims/1998_01_01_wang|Wang 1998]], accepted,
 refereed) and by Eremenko and Hayman
 ([[problems/polynomials/E0114/claims/1999_09_01_eremenko_hayman|Eremenko–Hayman 1999]],

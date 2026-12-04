@@ -4,9 +4,9 @@ title: "Distinct grade of the Problem 501 reconstruction reviews"
 desc: |
   Grades the thirteen focused reviews of the Problem 501 reconstruction
   pages as of 2026-09-28T05:03:27Z (all pass), adjudicates every finding against
-  the two held notes, and accepts seven corrections C1--C7; no tier.
+  the two notes, and accepts seven corrections C1--C7; no tier.
 created: 2026-09-28T07:17:15Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -54,7 +54,7 @@ Sources read for adjudication. The eight-page draft rev10 held by
 [[../library/set_theory/glazer_2026_erdos_problem_501_after_adding_random_reals/_index|Glazer (2026)]]:
 the whole text layer, and physical p. 5 as a page image (the proofs of
 Lemma 4.1, Lemma 4.3 and Proposition 4.4, read for the findings on those
-pages). The six-page second version held by
+pages). The six-page second version, which the library does not hold, of
 [[../library/set_theory/lee_2026_relative_independence_erdos_problem_501/_index|Lee (2026)]]:
 the whole text layer; and the retained first version's text layer at the
 opening of its Section 3 and its reference list, for C7. Every finding was
@@ -85,7 +85,7 @@ paragraph, and in five reports the Standing or Proof sections of sibling
 reconstruction pages. By the content test of `docs/verification.md`
 "Independence and the assignment", nothing in any report could only have
 come from that text, and no attack or finding follows it: every finding
-rests on the frozen page and the held PDFs, and the one use of exposed
+rests on the frozen page and the PDFs, and the one use of exposed
 text (the Theorem 1.1 report's confirmation of a Boundary sentence about
 the companion formalization from the card) concerns no mathematics. The
 exposures are ruled immaterial. No report read another review.
@@ -171,7 +171,7 @@ harness.
 
 ## Corrections
 
-Each correction was verified against the held notes and the frozen page.
+Each correction was verified against the notes and the frozen page.
 "Current" quotes the page as of that time; "Replacement" is the exact text that
 replaces it.
 
@@ -367,7 +367,7 @@ the second version's." Replacement: "The first version, also held, took
 the inequality from Kunen's theorem as stated in Fremlin's *Measure
 Theory*, Volume 5, Chapter 54, result 543C (its Theorem 3.1, citing its
 reference [3]) instead of proving it; the labels here are the second
-version's." Reason: verified in the held first version's text layer: its
+version's." Reason: verified in the first version's text layer: its
 Section 3 opens "We use the following theorem of Kunen [3, 543C]", and its
 reference [3] is D. H. Fremlin, *Measure Theory*, Vol. 5, Chapter 54,
 "Real-valued-measurable cardinals" (the file `chap54.pdf`), while the
@@ -376,7 +376,7 @@ reference [6] and the second version's [3]) are cited only for the
 equiconsistency and use the numbering 1D(e) and 2E. The folder's Theorem
 1.1 page cites those survey notes, so "Fremlin's notes" pointed a reader
 to the wrong document. Promoted from the report's F1 (suggested) after
-verification against the held first version.
+verification against the first version.
 
 ## Rejected and downgraded findings
 

@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-04T06:09:59Z
 ---
 
 # Problem 36
@@ -46,7 +46,7 @@ and so is Russell's certified upper bound $0.38085906$ of July 2026
 The erdosproblems.com proof-claims tab carries two partial proof claims, each
 raising the lower bound for the constant. The first, submitted by Liam Price on
 2026-07-20 and credited to GPT Pro, claims $c\ge0.38055470$
-([[problems/additive_combinatorics/E0036/claims/2026_07_20_price|claim page]]).
+([[problems/additive_combinatorics/E0036/claims/2026_06_29_price|claim page]]).
 The second, submitted by the forum user Drynshock on 2026-09-19 and credited to
 GPT 6 Pro, claims $c>0.3805634$. It does so through a subadditivity inequality
 for the overlap function added to the convex relaxation

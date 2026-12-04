@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-27T00:30:32Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 742
@@ -39,16 +39,16 @@ The statement is for every $n$. The label DECIDABLE is erdosproblems.com's; the
 erdosproblems.com page defines it as a problem settled apart from a finite
 check.
 
-**Status.** DECIDABLE is the erdosproblems.com label. It describes the shape of
-what remains and is not a theorem. The frontmatter standing is derived from the
-claim pages. Füredi's large-$n$ theorem is the accepted partial claim
+**Status.** Claimed: a pending full claim, described below, asserts the bound
+$\lfloor n^2/4\rfloor$ for every $n$. DECIDABLE was the erdosproblems.com label.
+It describes the shape of what remains and is not a theorem. Füredi's large-$n$
+theorem is the accepted partial claim
 [[problems/extremal_graph_theory/E0742/claims/1988_03_01_furedi|Füredi 1988/1992]],
 which gives the reduction to a finite check. The proof claim for all $n$ on the
 erdosproblems.com proof-claim tab is the pending full claim
 [[problems/extremal_graph_theory/E0742/claims/2026_08_05_jstar|jstar 2026]],
-unreviewed and recorded below. The derived standing, claimed and proved, departs
-from the label because that full claim is pending. The label matches Füredi's
-accepted reduction alone.
+unreviewed and recorded below. The label matches Füredi's accepted reduction
+alone.
 
 The statement is proved for all sufficiently large $n$. Füredi's
 [[../library/extremal_graph_theory/furedi_1992_maximum_number_edges_minimal_graph_diameter/theorem_1_2|Theorem 1.2]]

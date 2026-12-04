@@ -7,16 +7,16 @@ desc: |
   and for the triangles satisfying any of four stated polynomial relations
   among the sides.
 created: 2026-10-08T16:27:37Z
-updated: 2026-11-26T04:51:32Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 ***
 
 **Source.** Theorem 9 and the sentence after it, p. 572, with the
-configurations behind it, pp. 570--572, of P. Erdős, R. L. Graham, P. Montgomery, B. L. Rothschild, J. Spencer and E. G. Straus,
-*Euclidean Ramsey Theorems, III*, Infinite and Finite Sets (Keszthely 1973),
-Colloq. Math. Soc. János Bolyai 10, North-Holland (1975), 559--583, as
-identified on the
+configurations behind it, pp. 570--572, of P. Erdős, R. L. Graham, P.
+Montgomery, B. L. Rothschild, J. Spencer and E. G. Straus, *Euclidean Ramsey
+Theorems, III*, Infinite and Finite Sets (Keszthely 1973), Colloq. Math. Soc.
+János Bolyai 10, North-Holland (1975), 559--583, as identified on the
 [[discrete_geometry/erdos_1975_euclidean_ramsey_theorems_iii/_index|source card]].
 
 ## Statement

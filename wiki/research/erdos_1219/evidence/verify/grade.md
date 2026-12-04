@@ -7,7 +7,7 @@ desc: |
   all three reports pass, four corrections are accepted, the three pages are
   graded faithful and sound, and no tier is assigned.
 created: 2026-09-28T06:53:01Z
-updated: 2026-09-28T08:32:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -29,7 +29,7 @@ Read for adjudication, as of the same time unless stated: the sections
 "Independence and the assignment", "Exact subjects and durable evidence",
 "Report contract", "Grading and claim standing", "Whole-claim report" and
 "Audit checklist" of `docs/verification.md`, and the section "Source
-fidelity" of `docs/evidence.md`; the held scan of
+fidelity" of `docs/evidence.md`; the scan of
 [[../library/set_theory/shelah_1975_notes_partition_calculus/_index|Shelah (1975)]]
 (twenty pages, 3,493,641 bytes, matching the card's provenance line, without
 a text layer), PDF pp. 1--5 (printed pp. 1257--1261) rendered at 200 dots
@@ -39,7 +39,7 @@ the printed application of the hypothesis (p. 1259), and the application of
 the relations from [4], the sentence invoking Lemma 1.1 and the Remark after
 Corollary 1.3 (p. 1260), and PDF p. 19 (printed p. 1275) rendered at 150
 dots per inch and read for the entries [1], [4] and [7] of the reference
-list; the held PDF of
+list; the PDF of
 [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]]
 at printed pp. 419 and 442 (PDF pp. 2 and 25), from the text layer and
 rendered at 110 dots per inch and read; the Shelah card and its result pages
@@ -207,14 +207,14 @@ verification, because the sentence is false as written.
 **C4.** Page: `theorem_1_2_reconstruction.md`. Location: section "Imported
 results", bullet (ER), from "is quoted as the Erdős--Rado theorem in
 Komjáth's survey, printed p. 442, PDF p. 25, in the commentary on Problem
-53," through "; that held page anchors the statement, not its proof."
+53," through "; that page anchors the statement, not its proof."
 Replace those words with: "is printed in Komjáth's survey, printed p. 442,
 PDF p. 25, in the commentary on Problem 53,
 [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|komjath_2025_erdos_hajnal_problem_list]],
 inside a remark the survey attributes to Erdős and Hajnal; the survey's next
 paragraph attaches the label Erdős--Rado to the form
 $\lambda^+\to(\lambda^+,(\kappa^+)_\kappa)^2$ for cardinals $\lambda$ with
-$\lambda^\kappa<\lambda^{\kappa^+}$. That held page anchors the statement,
+$\lambda^\kappa<\lambda^{\kappa^+}$. That page anchors the statement,
 not its proof." Basis, checked on the text layer and the image of printed
 p. 442: the relation $(2^\kappa)^+\to((2^\kappa)^+,(\kappa^+)_\kappa)^2$
 appears in the sentence "Erdős and Hajnal remarked that if $\kappa$ is

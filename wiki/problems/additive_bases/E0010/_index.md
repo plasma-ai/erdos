@@ -13,7 +13,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T00:20:05Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 10
@@ -184,25 +184,24 @@ file in its gist, identified by size on the
 [[../library/additive_bases/daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|gist card]].
 In the accepted file, `theorem target`, whose type is the formal-conjectures
 catalog's own (`fcTypeOfName% "Erdos10.erdos_10.variants.grechuk"`), is proved
-by applying the file's lemma `local_grechuk_target`, and `SumPrimeThreePows` is an `abbrev`
-for the formal-conjectures catalog's `sumPrimeAndTwoPows 3`, so no definition
-is restated. Neither file contains a `sorry`, `native_decide`, `axiom`,
-`unsafe`, `import` or `set_option` token. The accepted file's structure, in
-this page's notation: the family `CA` is $A_j=K\cdot P(12(j+1))$ for $j\ge0$,
-the index map $j\mapsto12(j+1)$ being `CL`; `CP` is
+by applying the file's lemma `local_grechuk_target`, and `SumPrimeThreePows` is
+an `abbrev` for the formal-conjectures catalog's `sumPrimeAndTwoPows 3`, so no
+definition is restated. Neither file contains a `sorry`, `native_decide`,
+`axiom`, `unsafe`, `import` or `set_option` token. The accepted file's
+structure, in this page's notation: the family `CA` is $A_j=K\cdot P(12(j+1))$
+for $j\ge0$, the index map $j\mapsto12(j+1)$ being `CL`; `CP` is
 $P(n)=45592577\prod_{i<n,\,i\ne10}F_i$ over the Fermat numbers $F_i$, that is
 $(2^{2^n}-1)/G_{10}$ with $G_{10}=(2^{1024}+1)/45592577$, Crocker's choice
 $k=10$ with $2^{12}\cdot11131+1=45592577$; and `CK` is a fixed natural-number
 constant $K$, congruent to $1$ modulo $16$, in the role of Crocker's $w$. The
-lemma `CA_mod_sixteen` gives $A_j\equiv15\pmod{16}$;
-`CA_not_prime_plus_power` excludes $A_j=p+2^a$ for every exponent $a\ge0$
-through a covering system of $28$ residue classes whose certificates are
-checked by `decide`; `CA_not_prime_plus_two_positive_powers` excludes
-$A_j=p+2^a+2^b$ with $a,b>0$ through Fermat-number divisibility of $2^a+2^b$;
-and the family `CN`, $N_j=A_j+1$, is even and outside the set by case analysis
-on the multiset of at most three exponents. The gist file's final
-`theorem target` is proved by applying the gist's declaration
-`CrockerCRTAssembly.erdos10_grechuk`, whose
+lemma `CA_mod_sixteen` gives $A_j\equiv15\pmod{16}$; `CA_not_prime_plus_power`
+excludes $A_j=p+2^a$ for every exponent $a\ge0$ through a covering system of
+$28$ residue classes whose certificates are checked by `decide`;
+`CA_not_prime_plus_two_positive_powers` excludes $A_j=p+2^a+2^b$ with $a,b>0$
+through Fermat-number divisibility of $2^a+2^b$; and the family `CN`,
+$N_j=A_j+1$, is even and outside the set by case analysis on the multiset of at
+most three exponents. The gist file's final `theorem target` is proved by
+applying the gist's declaration `CrockerCRTAssembly.erdos10_grechuk`, whose
 family is likewise proved congruent to $15$ modulo $16$, greater than $15$ and
 outside `sumPrimeAndTwoPows 2`. Of [Cr71], the basis here is Theorem I, Lemma II
 and the proof of Theorem I; see the result page.

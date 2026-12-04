@@ -8,7 +8,7 @@ desc: |
   findings F1 to F5, and gives one optional correction to the proof's
   description.
 created: 2026-11-25T14:24:59Z
-updated: 2026-12-04T01:57:07Z
+updated: 2026-12-04T04:48:48Z
 ---
 
 # Grade of the whole-claim review of L298: large prime factors in intervals of length k beyond x^(2/3)
@@ -313,10 +313,12 @@ independence, which rests on fresh, isolated contexts.
   bytes. They hold the repository layout and no text about the subject.
 - Saving the whole transcriptions to scratch while opening only the listed
   ranges is the reading method the line locators require. The ranges read
-  (Axler 60–76 and 205–249, Chahal 61–71 and 125–135, at the definition of
-  $\operatorname{li}$ and display (1.8) in §1 of arXiv:2503.02766v1) are the
+  (Axler 60–76 and 205–249; in the transcription of Chahal et al.'s preprint,
+  which the library does not hold, the definition of $\operatorname{li}$ and
+  display (1.8) in §1 of arXiv:2503.02766v1) are the
   listed lines with their surrounding paragraphs; the extra Axler text is the
   proof of his Theorem 2 and Lemma 2, which say nothing about the claim.
+
 - Background knowledge of Schoenfeld's Corollary 1 and of Mathlib's
   definitions is general mathematical knowledge, disclosed.
 

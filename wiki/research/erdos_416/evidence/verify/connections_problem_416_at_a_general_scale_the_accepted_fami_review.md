@@ -9,7 +9,7 @@ desc: |
   the accepted law settles every integer power of 2; one required
   correction, two suggested, five notes.
 created: 2026-09-28T18:30:24Z
-updated: 2026-09-28T20:40:27Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -57,10 +57,11 @@ Read, and at what depth:
   [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|Guy (2004)]]
   through its provenance paragraph; the head of the card of
   [[../library/arithmetic_functions/zeraoulia_2026_fixed_scale_limit_points_distinct_totients/_index|Zeraoulia (2026)]].
-- Held PDFs: the write-up, text of pp. 1–5 and the page image of p. 4
+- PDFs: the write-up, text of pp. 1–5 and the page image of p. 4
   (§4.3 and §5); Ford (1998), text of pp. 1–4 (§1.2 on p. 3); Guy (2004),
   section B36 on printed p. 139 (PDF p. 157) on the page image and in the
   text layer.
+
 - `docs/verification.md` (Whole-claim report, Audit checklist, Grading and
   claim standing, both the shared and the Erdos-specific forms),
   `docs/approach_vetting.md`, `docs/evidence.md` "Source fidelity",
@@ -379,7 +380,7 @@ has no more content.
   unit-jump bound (7), and the coincidence of the real and integer cluster
   sets; read in full; it imports Ford's Theorem 1 at statement level and
   Chebyshev's bound.
-- The write-up (Kruer and Kohlmeyer, 2026), held PDF: §1 definitions, §2
+- The write-up (Kruer and Kohlmeyer, 2026), PDF: §1 definitions, §2
   Lemma 2.1 and displays (1)–(2), §4 Proposition 4.1 with (3)–(5) and
   §4.3, §5, §6 line table; text of pp. 1–5, image of p. 4. Its card:
   provenance (URL, 94,397 bytes, hash) and the accepted file's URL, size
@@ -387,15 +388,16 @@ has no more content.
   not held; its standing is the site's kernel acceptance as the card
   records, and no declaration of it was read beyond its line number by
   anyone in the read set.
-- Ford (1998), held PDF, §1.2 p. 3: Erdős's question for each fixed $c>1$
+- Ford (1998), PDF, §1.2 p. 3: Erdős's question for each fixed $c>1$
   and the "falls short" sentence; text of pp. 1–4.
-- Guy (2004), held PDF, B36 on printed p. 139 (PDF p. 157), page image:
+- Guy (2004), PDF, B36 on printed p. 139 (PDF p. 157), page image:
   "Erdős conjectures that $\Phi(cy)/\Phi(y)\to c$, and that this, if true,
   may be the best substitute that one can find for an asymptotic formula
   for $\Phi(y)$", with $\Phi(y)$ described as the number of $n$ for which
   $\phi(x)=n$ has a solution, although the book prints it as $y-\#(y)$
   with $\#(y)$ its count of even nontotients, a slip of the source that
   the section does not inherit.
+
 - Problem 416 statement (page lines 19–20): the two catalog questions.
 - Chebyshev's bound and the prime number theorem in the form
   $\pi(u/c)/\pi(u)\to1/c$ for fixed $c>1$: textbook results, the latter

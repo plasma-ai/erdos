@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 671
@@ -59,17 +59,17 @@ $$
 \mathcal{L}^nf(x) \to f(x)?
 $$
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 23
-January 2026). The derived standing is claimed. Two pending full claims on the
-erdosproblems.com proof-claims tab, both with declared AI assistance, answer
-both questions yes with one construction. The first is
+**Status.** Claimed: two pending full claims on the erdosproblems.com
+proof-claims tab, both with declared AI assistance, claim the answer yes to both
+questions with one construction. The first is
 [[problems/analysis/E0671/claims/2026_06_22_price|Price's claim]] of 22 June
 2026 (filed on the tab on 15 July), with a write-up and a Lean file. The second
 is
 [[problems/analysis/E0671/claims/2026_07_24_quietmethod|QuietMethod's re-derivation]]
 of 24 July 2026, which declares itself a verification and refinement of the
 first. erdosproblems.com has accepted neither, and this corpus has built neither
-Lean file.
+Lean file. Bloom's catalog labeled the problem OPEN (page last edited 23 January
+2026).
 
 **Source.** [erdosproblems.com/671](https://www.erdosproblems.com/671), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #671,

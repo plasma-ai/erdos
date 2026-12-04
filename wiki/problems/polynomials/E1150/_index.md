@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:51:25Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1150
@@ -30,13 +30,12 @@ $$
 \max_{\lvert z\rvert=1}\lvert P(z)\rvert > (1+c)\sqrt{n}?
 $$
 
-**Status.** OPEN, the erdosproblems.com label (page last edited 23 January 2026;
-problem page accessed 2026-10-06, its proof-claims tab empty). The derived
-standing is solved and disproved. It departs from the label, which predates the
-release. The reason is Theorem 1.1 of the OpenAI release's manuscript of 23
-September 2026. It gives, for every $\eta>0$ and every large $N$, signs $\pm1$
-whose polynomial of length $N$ has maximum modulus at most $(1+\eta)\sqrt N$ on
-the circle. So no $c>0$ works. This corpus's verification built its Lean
+**Status.** Solved: Theorem 1.1 of the OpenAI release's manuscript of 23
+September 2026 gives, for every $\eta>0$ and every large $N$, signs $\pm1$ whose
+polynomial of length $N$ has maximum modulus at most $(1+\eta)\sqrt N$ on the
+circle, so no $c>0$ works. The erdosproblems.com label was OPEN (page last
+edited 23 January 2026; problem page accessed 2026-10-06, its proof-claims tab
+empty), and it predates the release. This corpus's verification built its Lean
 declaration `OAI.AsymptoticallyMinimalLittlewood.main` with only the three
 standard axioms and audited its statement. The corpus accepts it on
 [[problems/polynomials/E1150/claims/2026_09_23_openai|the claim page]].

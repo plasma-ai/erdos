@@ -9,7 +9,7 @@ desc: |
   interface that is false without a fixed-seed hypothesis (proof defective;
   statement unresolved). One required correction, one suggested, five notes.
 created: 2026-09-28T17:56:46Z
-updated: 2026-09-28T20:40:17Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -53,7 +53,7 @@ provenance paragraphs and "The statement verified" paragraph of the JenW1N
 card and the Source, Statement and Formal statement of its `target` page; the
 provenance paragraph and generated link rows of the van Doorn (2026) card and
 the Source and Statement of its `theorem_1_2` page; the Statement and Source of
-the van Doorn–Tang `theorem_1_1` page. Held PDFs: the van Doorn (2026) note
+the van Doorn–Tang `theorem_1_1` page. PDFs: the van Doorn (2026) note
 (its SHA-256 matches the card), pp. 1 and 6 read on page images and the whole
 text layer; the van Doorn–Tang paper, p. 2 read on the page image and pp. 1–3
 in the text layer. Wiki guidance: `docs/verification.md` sections "Report
@@ -423,16 +423,17 @@ above and hold.
 - **Lemma D** (shared, connections page). Interface as quoted under S8; read
   whole to locate the defect of F1; proof belongs to another reviewer. Its
   import, Wigert's maximal order of $\tau$, is standard and was not checked.
-- **Lemma 5.1 and Theorem 1.2 of the van Doorn note**, held PDF (digest
+- **Lemma 5.1 and Theorem 1.2 of the van Doorn note**, PDF (digest
   matches the card). Lemma 5.1, p. 6: statement and proof read on the page
   image; they coincide with Lemma C. Theorem 1.2, p. 1: statement read on the
   page image; matches the result page. The proof of Theorem 1.3 on p. 6 was
   read for the way the nesting lemma is used.
-- **Lemma 2.1 and Theorem 1.1 of van Doorn–Tang**, held PDF, refereed
+- **Lemma 2.1 and Theorem 1.1 of van Doorn–Tang**, PDF, refereed
   (version of record cited on the result page). Lemma 2.1:
   $D_k\subseteq D_{k+1}$ for all $k\ge2$; Theorem 1.1: $v(k)\ge e^{ck^2}$
   for all $k\ge1$. Statements read on the p. 2 page image; proofs not
   checked. Consumed by S10.
+
 - **Problem statements** E0304, E0293, E0018 (Statement and Formulation
   paragraphs only). Interfaces: $N(a,b)$ with denominators above $1$ and no
   coprimality; $v(k)$ under the $m>1$ reading; the site's $h$ over $1\le m<N$.

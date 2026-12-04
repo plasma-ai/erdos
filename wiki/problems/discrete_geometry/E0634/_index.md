@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T01:44:01Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 634
@@ -183,15 +183,15 @@ D. Paliy's research repository
 ([[problems/discrete_geometry/E0634/claims/2026_09_29_paliy|claim page]];
 github.com/DenisUkranian/erdos-634-tilings, public since 29 September 2026,
 state of 17 October), developed with ChatGPT assistance, reduces every
-non-classical tiling to thirteen target families with explicit count forms, constructs tilings with $240$, $264$, $312$, $990$
-and $4830$ tiles among others, excludes $21$, $60$, $105$, $135$ and $154$
-by computer-assisted proofs with exact certificates, and decides whole square
-classes, among them $15m^2$ (exactly $m\ge4$), $14m^2$ (exactly $m\ge3$) and
-$78m^2$ (exactly $m$ even); its prime-case proof is labeled a candidate. It
-was read in its status ledger, roadmap and reduction note; its certificates
-were not replayed, except that the $4830$-tiling was re-checked exactly. None
-of the three claims the full characterization, and none of their claims is
-reviewed here.
+non-classical tiling to thirteen target families with explicit count forms,
+constructs tilings with $240$, $264$, $312$, $990$ and $4830$ tiles among
+others, excludes $21$, $60$, $105$, $135$ and $154$ by computer-assisted proofs
+with exact certificates, and decides whole square classes, among them $15m^2$
+(exactly $m\ge4$), $14m^2$ (exactly $m\ge3$) and $78m^2$ (exactly $m$ even); its
+prime-case proof is labeled a candidate. It was read in its status ledger,
+roadmap and reduction note; its certificates were not replayed, except that the
+$4830$-tiling was re-checked exactly. None of the three claims the full
+characterization, and none of their claims is reviewed here.
 
 The search scope is the erdosproblems.com page export of 2026-09-04 and its
 proof-claims thread through 6 October 2026, the arXiv records of the Beeson

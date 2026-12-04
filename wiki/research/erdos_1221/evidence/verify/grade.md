@@ -8,7 +8,7 @@ desc: |
   of the ten governing items; twelve corrections are accepted, one required
   finding is rejected, and no tier is assigned.
 created: 2026-09-28T06:38:56Z
-updated: 2026-10-13T04:56:43Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -66,7 +66,8 @@ assignment", "Exact subjects and durable evidence", "Report contract",
 (the shared list of canonical failure modes and the ten Erdos items);
 `docs/evidence.md`, the section "Source fidelity".
 
-**Source artifacts read for adjudication.** The PDF held by
+**Source artifacts read for adjudication.** The PDF, which the library does not
+hold, of
 [[../library/analysis/debruijn_erdos_1949_sequences_points_circle/_index|de Bruijn and Erdős 1949]],
 image-only: its four printed pages (PDF pp. 2--5, printed pp. 14--17)
 rendered at 200 dots per inch and read on the images for Section 1, the
@@ -74,7 +75,7 @@ displays (3.1), (3.2) and the two general-$r$ displays of Section 3, the
 sentence "It follows that its length is less than", (4.1), (4.2), the
 multiplicity display, the general-$r$ display and (4.3) of Section 4,
 (5.1)--(5.7) with footnote 3 and the p. 17 chain of Section 5, and
-Section 6. The PDF held by
+Section 6. The PDF, which the library does not hold, of
 [[../library/analysis/clement_steinerberger_2025_balanced_stick_breaking/_index|Clément and Steinerberger 2025]]:
 text layer, read for the abstract and Section 1 (the piece count), Theorems
 2 and 3 with the remark after Theorem 3, the two-length remark of p. 4, and

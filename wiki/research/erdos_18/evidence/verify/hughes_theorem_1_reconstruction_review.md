@@ -6,7 +6,7 @@ desc: |
   faithful to the source and the reconstructed argument is sound; zero
   required corrections, three suggested changes and two notes.
 created: 2026-09-28T05:41:17Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -24,7 +24,7 @@ assigns no tier and changes no status.
 2026-09-28T05:03:27Z, read in full as of that time and checked clause by clause:
 [[research/erdos_18/hughes_theorem_1_reconstruction|the Theorem 1 reconstruction]].
 
-**Artifact.** The PDF held under
+**Artifact.** The PDF, which the library does not hold, of
 [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|Hughes (2026)]],
 arXiv:2609.10902v1, five pages, printed and physical page numbers equal.
 Physical pp. 1–4 were read clause by clause: p. 1 for the definitions and
@@ -328,7 +328,8 @@ reconstructed stands.
   $2$, $1\le R\le N$; if $R\nmid N$ with bracketing divisors $d<R<b$ then
   $R-d<d$ and $R-d\le2R\log(b/d)$; the chosen divisors strictly decrease, the
   expansion terminates, and $m$ is the sum of the distinct divisors used.
-  Source held (physical p. 2, read on the image). Standing: author-recorded
+  Source not held in the library (physical p. 2, read on the image). Standing:
+  author-recorded
   reconstruction. The ratio property for $n!$ is a compilation-supplied
   proof on that page, read here and found correct: for $d\mid n!$, $d<n!$,
   with $q=n!/d$, either $2d\mid n!$ ($q$ even) or, for an odd prime $p\mid q$
@@ -336,12 +337,13 @@ reconstructed stands.
 - **Corollary 3, as reconstructed on the Corollary 3 page.** Interface:
   integers $j\ge2^{16}$ and $n\ge j$, $a<b$ consecutive divisors of $n!$
   with $\sqrt{(j-1)!}\le\sqrt{ab}\le\sqrt{j!}$; then
-  $\log(b/a)\le3\varepsilon_j$. Source held (p. 2, read on the image).
-  Standing:
+  $\log(b/a)\le3\varepsilon_j$. Source not held in the library (p. 2, read on
+  the image). Standing:
   author-recorded reconstruction resting on the Berend–Harmse theorem
   (Ann. Inst. Fourier 43 (1993), Theorem 2), which is not held and is
   quoted second-hand from the source; this review did not read the 1993
   paper and inherits the import.
+
 - **Facts about $\varepsilon$ from the Corollary 3 page.** Display (1),
   the identity $\log(1/\varepsilon_x)=(\lg x/2-\lg\lg x)\log x$ in the
   form $\frac{(\log x)^2}{2\log2}(1-\frac{2\log(\log x/\log2)}{\log x})$

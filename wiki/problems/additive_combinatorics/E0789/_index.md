@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 789
@@ -46,16 +46,17 @@ $n$ integers (1973, p. 130); the lower-bound constructions work for arbitrary
 reals and the upper-bound witness is $\{1,\ldots,n\}$, so the sources do not
 separate the integer and positive-integer cases.
 
-**Status.** Open, the erdosproblems.com label. The label was OPEN on 2026-09-18
-and on 2026-10-06. A full proof claim of 12 September 2026 on the
-erdosproblems.com tab, declaring the use of GPT Astra, claims
-$h(n)\gg(n\log\log n/\log n)^{1/2}$. It is recorded as a pending claim on
+**Status.** Claimed: a full proof claim of 12 September 2026 by Samuel Korsky on
+the erdosproblems.com tab, declaring the use of GPT Astra, claims
+$h(n)\gg(n\log\log n/\log n)^{1/2}$, which with Straus's upper bound would fix
+$h(n)$ up to a factor $(\log n/\log\log n)^{1/2}$. It is recorded as a pending
+claim on
 [[problems/additive_combinatorics/E0789/claims/2026_09_12_korsky|its claim page]].
-The erdosproblems.com commentary does not adopt the claim. Since 2026-09-29 the
+The erdosproblems.com label was OPEN on 2026-09-18 and on 2026-10-06. The
+erdosproblems.com commentary does not adopt the claim. Since 2026-09-29 the
 formal-conjectures catalog has carried a third-party formal proof of that lower
 bound, which the corpus has not built. The formal-conjectures main statement
-`erdos_789` stays open. The frontmatter standing, claimed with the claim value
-answered, derives from the pending full claim. The accepted claims are partial.
+`erdos_789` stays open. The accepted claims are partial.
 
 The bounds supported by sources in hand are
 $n^{1/3}(\log n)^{1/3}\ll h(n)<\tfrac4{\sqrt3}n^{1/2}+1$ for all $n$, with the

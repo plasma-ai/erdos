@@ -6,7 +6,7 @@ desc: |
   fidelity faithful and the argument sound; zero required corrections, one
   suggested labeling change and two notes.
 created: 2026-09-28T05:32:59Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -20,7 +20,7 @@ other page of its folder. The charge was refutation.
 Subject: path `wiki/research/erdos_18/doorn_corollary_3_4_reconstruction.md` as
 it stood at 2026-09-28T05:03:27Z, read whole as of that time.
 
-Artifact: the seven-page PDF held by
+Artifact: the seven-page PDF, which the library does not hold, of
 [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|van Doorn (2026)]]
 (author line as printed: Wouter van Doorn and GPT-6 Astra Pro, *Practical
 numbers and Egyptian fractions*), whose printed and physical page numbers
@@ -197,7 +197,8 @@ produced a defect.
 
 ## Premises
 
-- **Lemma 3.1** (artifact p. 2 statement, p. 3 proof; held; statement read
+- **Lemma 3.1** (artifact p. 2 statement, p. 3 proof; not held in the library;
+  statement read
   clause by clause on the page image, proof read on the page image to
   confirm the interface). Interface: for an integer $A\ge2$ and a practical
   $n$, if every residue $c$ modulo $A$ is $s\equiv c\pmod A$ for some sum $s$
@@ -206,7 +207,8 @@ produced a defect.
   Consumed with $L=4$. Standing: a claimed result of the note, author-recorded
   on [[research/erdos_18/doorn_lemma_3_1_reconstruction|the Lemma 3.1 page]]
   and imported as such.
-- **Lemma 3.3** (artifact p. 4; held; statement read clause by clause on the
+- **Lemma 3.3** (artifact p. 4; not held in the library; statement read clause
+  by clause on the
   crop). Interface consumed: for $k$ above an absolute threshold, every odd
   prime $p_*$ and every positive odd squarefree $V$ with $\omega(V)=k$ and
   prime factors at most $2Q(k)$, an odd integer $A>1$ with
@@ -215,11 +217,13 @@ produced a defect.
   squarefreeness are carried but unused here. Standing: claimed,
   author-recorded on
   [[research/erdos_18/doorn_lemma_3_3_reconstruction|the Lemma 3.3 page]].
-- **Display (3.2)** (artifact p. 3, inside Lemma 3.2; held; read on the
+- **Display (3.2)** (artifact p. 3, inside Lemma 3.2; not held in the library;
+  read on the
   crop): $c\equiv z_0+2z_1+4z_2+8z_3\pmod A$ with $z_0,z_1,z_2,z_3\mid V$,
   the $z_\ell$ ranging over $D(V)$, the positive divisors of $V$ (p. 2).
   Lemma 3.2's own hypothesis (3.1) is not consumed by the corollary; it is
   discharged inside Lemma 3.3.
+
 - **Conventions** (artifact pp. 1–2): practical, $h(n)$ over $1\le m\le n$,
   $D(n)$, $\omega(n)$, as restated above.
 - Explicit assumptions beyond these: none. No batch acceptance order applies.

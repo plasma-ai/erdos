@@ -3,9 +3,9 @@ name: irrationality/boca_2008_problem_erdos_szusz_turan_diophantine_approximatio
 desc: |
   Boca's paper identifies the limiting measure in the Erdős–Szüsz–Turán
   approximation problem for all parameters, according to its abstract.
-license: reserved
+license: unstated
 created: 2026-09-23T23:27:34Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-04T04:41:05Z
 ---
 
 # irrationality/boca_2008_problem_erdos_szusz_turan_diophantine_approximations
@@ -29,6 +29,8 @@ $Ac\le1$. This card records DOI metadata and the abstract; the full paper has
 not been read here.
 
 No file of this source is held: no license on record permits its redistribution,
-and the card cites the edition it names above.
+and the card cites the edition it names above. The Crossref record for the DOI
+(read 2026-12-04) names no license, and the publisher's page answered an
+automated read on 2026-12-04 with a browser check, so the term is unstated.
 
 **Bears on.** [[../wiki/problems/irrationality/E1001/_index|Problem 1001: explicit limit]].

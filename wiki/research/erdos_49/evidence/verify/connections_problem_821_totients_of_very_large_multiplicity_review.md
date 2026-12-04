@@ -7,7 +7,7 @@ desc: |
   Theorem 2, the obstruction, and the failed outcome. Zero required
   corrections; two suggested additions and three notes.
 created: 2026-09-28T18:19:29Z
-updated: 2026-09-28T18:19:29Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -48,16 +48,17 @@ review; anything among the private working files; the web.
   formalization pointer); the later headings were seen in a heading listing
   and their content was not read.
 - [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]:
-  the whole card (it has no result pages), and the held PDF: pp. 1--5 on
+  the whole card (it has no result pages), and the PDF: pp. 1--5 on
   the text layer, pp. 2--3 on the page images (Theorem 2 and the paragraph
   on multiplicities $A(m)\ge m^{c_4}$), pp. 24--26 on the text layer (the
   lower-bound argument for Theorem 2), and reference entries [1], [8], [10].
 - [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]]:
   the whole card and the whole
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/theorem_1_2|Theorem 1.2 result page]];
-  the held author manuscript: p. 2 and p. 8 on the page images (the
+  the author manuscript: p. 2 and p. 8 on the page images (the
   definition of a convenient integer; Lemma 4.1), pp. 8--9 on the text
   layer (the proof of Lemma 4.1 and Lemma 5.1).
+
 - Guidance: `docs/verification.md` sections "Grading and claim standing",
   "Audit checklist" (shared and Erdos-specific) and "Whole-claim report";
   `docs/approach_vetting.md`; `docs/evidence.md` "Source fidelity";
@@ -244,7 +245,8 @@ section's characterization of the known results.
 ## Premises
 
 - **Lemma 4.1** ([[research/erdos_49/lemma_4_1_reconstruction|page]],
-  read in full; source Lemma 4.1, manuscript p. 8, held, statement read on
+  read in full; source Lemma 4.1, manuscript p. 8, not held in the library,
+  statement read on
   the page image and proof on the text layer). Interface: fixed totients
   $d_1,d_2$ and fixed $D\ge\max\{d_1,d_2\}$; an absolute $K$; constants
   $c_D>0$ and $x_0(D)$ with at least $c_DZ(x)$ integers $n$ satisfying
@@ -252,6 +254,7 @@ section's characterization of the known results.
   $n/\varphi(n)\le K$, for $x\ge x_0(D)$. Standing: author-recorded partial
   reconstruction; its counting steps (F1), (F2) are imported from Ford's
   paper. Used here with $d_1=d_2=D=d$, within the hypotheses.
+
 - **Lemma 5.1 page** ([[research/erdos_49/lemma_5_1_reconstruction|page]],
   read in full). Used for the definition of convenience and for the
   injectivity device (least preimage); its explicit pair is not consumed.
@@ -264,15 +267,16 @@ section's characterization of the known results.
   Ford's p. 2 image, its proof not read.
 - **Ford's Theorem 2** (card
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]],
-  held PDF): statement on p. 2 (page image); the proof's mechanism on
+  PDF): statement on p. 2 (page image); the proof's mechanism on
   pp. 24--25 (text layer); the p. 3 paragraph on $A(m)\ge m^{c_4}$ (page
   image); references [1], [8], [10] (text layer). The card's transcription
   of Theorem 2 matches the source.
 - **The source's definition of convenience** (card
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]],
-  held author manuscript, p. 2 page image), including its attribution of
+  author manuscript, p. 2 page image), including its attribution of
   the "almost all primes are convenient" result to Erdős. The card's
   provenance paragraph records the manuscript's origin and byte count.
+
 - **Problem 821** ([[problems/arithmetic_functions/E0821/_index|page]]): the
   statement body only, read clause by clause.
 - No batch acceptance order applies; no computation was run.

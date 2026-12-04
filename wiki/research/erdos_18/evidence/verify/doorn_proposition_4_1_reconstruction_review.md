@@ -7,7 +7,7 @@ desc: |
   imported claimed lemmas; zero required corrections, two suggested, three
   notes.
 created: 2026-09-28T05:38:45Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -20,7 +20,7 @@ folder, and was charged with refutation. The subject is path
 `wiki/research/erdos_18/doorn_proposition_4_1_reconstruction.md` as it stood at
 2026-09-28T05:03:27Z, read whole, every line of frontmatter and body.
 
-The artifact is the held PDF in the library folder
+The artifact is the PDF in the library folder
 `library/divisors/doorn_2026_practical_numbers_egyptian_fractions/`,
 file `doorn_2026_practical_numbers_egyptian_fractions.pdf` (seven pages;
 the printed and physical page numbers coincide). Physical pp. 5–6,
@@ -247,7 +247,8 @@ divisor) gives $h(n_0)\le E+k_0E$. The attack fails.
   reconstruction of a claimed result). Interface: $A\ge2$, $n$ practical,
   every residue modulo $A$ represented by a sum of at most $L$ distinct
   divisors of $n$ with total at most $n$ and no summand divisible by $A$;
-  then $An$ is practical and $h(An)\le h(n)+L$. Source held: statement on
+  then $An$ is practical and $h(An)\le h(n)+L$. Source not held in the library:
+  statement on
   physical p. 2 read on the page image and matched clause for clause
   against the sibling page's Statement; proof on p. 3 read in the text
   extraction only. Applied on this page with $A=p$, $L=E$, $n=n'$;
@@ -258,16 +259,18 @@ divisor) gives $h(n_0)\le E+k_0E$. The attack fails.
   there is an odd squarefree $A>1$ with $(A,p_*V)=1$, $\omega(A)=t(k)$, all
   prime factors in $(Q(k),2Q(k)]$, and every residue modulo $A$ of the form
   $z_0+2z_1+4z_2+8z_3$ with $z_\ell\mid V$; the threshold for $k$ is
-  independent of $p_*$ and $V$. Source held: definitions and statement on
+  independent of $p_*$ and $V$. Source not held in the library: definitions and
+  statement on
   physical p. 4 read on the page image, the floor in $t(k)$ confirmed;
   proof not checked (outside the remit). Applied with $k=k_j\ge k_0$,
   $V=V_j$; hypotheses verified by the page's induction and re-checked.
 - **Corollary 3.4** (sibling reconstruction page; same standing).
   Interface: under Lemma 3.3's hypotheses, if $E\ge4$ and $n=2^EV$ is
   practical, then the $A$ of Lemma 3.3 gives $An$ practical with
-  $h(An)\le h(n)+4$. Source held: statement and three-line proof on
-  physical p. 5 read on the page image. Applied with $n=n_j$, $V=V_j$,
+  $h(An)\le h(n)+4$. Source not held in the library: statement and three-line
+  proof on physical p. 5 read on the page image. Applied with $n=n_j$, $V=V_j$,
   $A=A_j$.
+
 - **Prime count in $(Q,2Q]$.** Interface as used: for large $k_0$ the
   interval $(Q(k_0),2Q(k_0)]$ contains at least $k_0+1$ primes. Standard
   (Chebyshev's bounds give $\pi(2Q)-\pi(Q)\gg Q/\log Q$); no source held in
@@ -346,7 +349,7 @@ is at most the note's and (4.1) transfers to it."
 ## Verdict
 
 Source fidelity: faithful. The Statement, the conventions, the display tags
-and the locators match the held PDF at physical pp. 5–6, and the imported
+and the locators match the PDF at physical pp. 5–6, and the imported
 statements match their sources at pp. 2, 4 and 5.
 
 The argument as reconstructed: sound, conditional on the three imported

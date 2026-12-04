@@ -7,7 +7,7 @@ desc: |
   folder index is refuted-as-stated at the pinned commit; zero required
   corrections, three suggested, one note.
 created: 2026-09-28T18:37:28Z
-updated: 2026-09-28T20:40:27Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -53,7 +53,7 @@ subjects of the claims (see Exposures).
   sections and the closing "Problem 49: the remaining clause" section; of
   [[research/erdos_49/_index|its index]] only the lines mentioning 416 or
   417 (lines 19 and 148--158), found by search.
-- Library, against the held files: the Ford (1998) conversion at §1.2,
+- Library, against the files: the Ford (1998) conversion at §1.2,
   §1.3 (Theorem 8), §5 (the candidate set (5.13)--(5.16), (5.17), the
   trivial solutions of (5.18) and (5.19)) and §7.3, with Theorem 8, the
   §5 trivial-solution passage and the §7.3 witness list also read on the
@@ -63,6 +63,7 @@ subjects of the claims (see Exposures).
   Maier--Pomerance paper's closing section (pp. 274--275), read on the
   page image, the PDF having no text layer. The provenance paragraphs of
   the four cards were read.
+
 - Guidance: `docs/verification.md` ("Whole-claim report", "Audit
   checklist", "Grading and claim standing"), `docs/approach_vetting.md`,
   `docs/evidence.md` ("Source fidelity"), `docs/math_authoring.md`.
@@ -191,7 +192,7 @@ which is the $M(x)$ of (F) (the preprint's page writes $D$ for $C'$).
   sentence. Ford's witness sentence, Theorem 8, the manuscript's p. 7
   sentence and its p. 9 pair, Lemma 4.1's statement and the proof of its
   (iii), and Maier and Pomerance's definitions were checked against the
-  held files and match the section. The Target sentence's description of
+  files and match the section. The Target sentence's description of
   the Problem 49 index does not match the index at the pinned commit
   (F3).
 
@@ -308,18 +309,19 @@ sentence, not of a load-bearing dependency.
 - **(F)** Ford's Theorem 1 in the form of the preprint's page:
   $V(x)=M(x)e^{E(x)}$ with $|E|\le K$ and $M=(x/\log x)e^{\Psi}$, $\Psi$
   Ford's exponent; used as $V\le C_1Z$ and $V\asymp Z$. Refereed source
-  at statement level; held
+  at statement level; not held in the library
   ([[../library/arithmetic_functions/ford_1998_distribution_totients/_index|card]]).
   Read: §§1.1--1.3 and §5 of the conversion, Theorem 8 and §5's
   trivial-solution passage on the text layer.
 - **(F8)** Ford's Theorem 8 and the §7.3 witness list: used only to
-  identify $d_1$ as the $k=4$ witness. Held; the sentence read on the
-  text layer.
+  identify $d_1$ as the $k=4$ witness. Not held in the library; the sentence
+  read on the text layer.
 - **(W)** $V\asymp V'$, the manuscript's p. 7 attribution to Ford's
-  §§4--5; held
+  §§4--5; not held in the library
   ([[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|card]]);
   p. 7 read on the page image. Standing as the page records: the cited
   authors' reading of Ford, not checked against Ford's §5 here.
+
 - **Lemma 4.1 page** (Problem 49 folder): statement with (i)--(iii),
   candidate set, imported counts (F1), (F2), proof of (iii). Read in
   full; treated as established at its recorded standing (author-recorded

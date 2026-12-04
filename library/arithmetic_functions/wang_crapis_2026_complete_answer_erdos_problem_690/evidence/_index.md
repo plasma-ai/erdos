@@ -6,7 +6,7 @@ desc: |
   the exact snapshots of the reviewed card and problem overlay; no checker
   and no certificate run are filed here.
 created: 2026-09-21T17:35:12Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Evidence for the Wang–Crapis route
@@ -41,7 +41,7 @@ that the end-of-file fixer removed a second trailing newline from
 `theorem_1_1.md`; no other byte differs. The reviewed card and the reviewed
 problem-page overlay were replaced at filing by a rewritten card and a
 narrower problem-page edit, so their text is kept here, exact apart from the
-PDF's SHA-256 value removed from the reviewed card's copy on 2026-10-02:
+PDF's SHA-256 value, removed from the reviewed card's copy:
 
 | Snapshot | Reviewed candidate for |
 | --- | --- |

@@ -10,7 +10,7 @@ desc: |
   defective; statement unresolved. One required correction, three suggested,
   three notes.
 created: 2026-09-28T18:58:49Z
-updated: 2026-09-28T20:42:19Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -45,10 +45,11 @@ whole. Line numbers below refer to these two files at this commit.
 - Library material where a source theorem is invoked: the cards and result
   pages of Baumgartner (1989), Baumgartner and Hajnal (1987), Folkman
   (1970), Chen, Garti and Weinert (2018), Gao (2026) and Komjáth (2025);
-  the held PDFs of Chen, Garti and Weinert (p. 5 page image and text layer,
+  the PDFs of Chen, Garti and Weinert (p. 5 page image and text layer,
   and the first page for its identity), Folkman (printed p. 19 text layer,
   printed p. 20 page image) and Komjáth (printed pp. 425--426 and 442--443
   page images).
+
 - `docs/verification.md` (Whole-claim report, Audit checklist, Grading and
   claim standing), `docs/approach_vetting.md`, `docs/evidence.md` (Source
   fidelity) and `docs/math_authoring.md`.
@@ -204,7 +205,7 @@ while a negative relation transfers only downward.
   checked on the page images. Komjáth's record of the Baumgartner--Hajnal
   relations and of the Nešetřil--Rödl theorem was checked on the page
   images. The word "refereed" for the restatement is not supported by the
-  held artifact, an arXiv preprint, or by its library card (F3).
+  artifact, an arXiv preprint, or by its library card (F3).
 
 ## Weakest steps
 
@@ -286,9 +287,10 @@ a copy, so that bridge stops, as S5 says; the induction bridge does not.
   exposure is the theorem's full strength, which the section discloses as
   a premise. Attack 4: the CH negative relation for $K_4$ against S3's
   "whether or not $G$ is $K_4$-free". No conflict: the two hold in
-  different models, and the held restatement (Chen, Garti and Weinert,
+  different models, and the restatement (Chen, Garti and Weinert,
   p. 5) draws the same conclusion, that the negative relation needs a
   hypothesis. The attacks failed.
+
 - **S4, S5.** Attack: a hidden use of finiteness in (T3). The re-derivation
   W3 shows none. Attack on the Ramsey alternative: the multicolor Ramsey
   number must be taken for the cliques $K_{n_i}$, not for the $G_i$
@@ -381,8 +383,9 @@ a copy, so that bridge stops, as S5 says; the induction bridge does not.
   for every finite $n$, two colors, the large target in color $0$. Read
   through the card and result page (which cite the zbMATH review, not read
   here) and the introduction of Chen, Garti and Weinert, p. 5, page image.
-  The card and the section call the restatement refereed; the held file is
+  The card and the section call the restatement refereed; the file is
   `arXiv:1801.00238v1`, and its own card records an arXiv preprint (F3).
+
 - **Baumgartner and Hajnal (1987), negative relation.** Not held.
   Interface: CH gives $\omega_1^2\not\to(\omega_1\omega,4)^2$. Result page
   read; Komjáth pp. 425 and 442, page images.
@@ -394,10 +397,12 @@ a copy, so that bridge stops, as S5 says; the induction bridge does not.
   $\omega_1\omega\not\to(\omega_1\omega,3)^2$ under CH, as reported on the
   theorem page, the Baumgartner card and its result page from the review.
   Used only for the witness in F1.
-- **Folkman (1970), Theorem 1.** Held; $f(k_1,k_2)=\max(k_1,k_2)$ for
+- **Folkman (1970), Theorem 1.** Not held in the library;
+  $f(k_1,k_2)=\max(k_1,k_2)$ for
   $k_1,k_2\ge2$, with the definitions of p. 19 (finite graphs; $\Gamma$;
   the dimension $\delta$). Printed p. 20 page image and p. 19 text layer
   read; proof not read.
+
 - **Nešetřil and Rödl (1976).** Not held. Interface as recorded on Problem
   924 and by Komjáth p. 442 (page image): for a finite $Y$ with no
   $K_{k+1}$ and $r<\omega$ there is a finite $X$ omitting $K_{k+1}$ such
@@ -448,14 +453,15 @@ a copy, so that bridge stops, as S5 says; the induction bridge does not.
 - **F3 (suggested).** Location: section lines 336--338, "the statement is
   taken from the zbMATH review and one refereed restatement"; lead lines
   106--107, "rests on the review and one refereed restatement." Defect:
-  the held restatement is the file `arXiv:1801.00238v1` of Chen, Garti and
+  the restatement is the file `arXiv:1801.00238v1` of Chen, Garti and
   Weinert, dated 31 December 2017, which its library card records as an
   arXiv preprint; nothing held establishes that it was refereed, and the
   page's own scope rule cites sources at the standing their library pages
   record. The Baumgartner (1989) card is the origin of the word. Witness:
-  the first page of the held PDF and the Chen, Garti and Weinert card.
+  the first page of the PDF and the Chen, Garti and Weinert card.
   Replacement: "one held restatement (an arXiv preprint)", or record the
   publication data on that card first and cite it at that standing.
+
 - **F4 (suggested).** Location: section lines 379--380, "The converse
   implication gives nothing: the relation of Problem 1171 yields (Q2) only
   for subgraphs of a triangle." Defect: read literally, "only for" claims
@@ -510,8 +516,10 @@ a copy, so that bridge stops, as S5 says; the induction bridge does not.
 - S4: refutation-failed, under the same conditions.
 - S5: refutation-failed, under the hypothesis it names.
 - S6: refutation-failed.
-- S7: refutation-failed, resting on Folkman's Theorem 1 (held, statement
+- S7: refutation-failed, resting on Folkman's Theorem 1 (not held in the
+  library, statement
   checked on the page image) and the Nešetřil--Rödl theorem (second-hand).
+
 - S8: refutation-failed.
 - S9: refutation-failed under the route reading; the literal reading is
   not established (F4).

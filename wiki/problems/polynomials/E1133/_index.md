@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1133
@@ -34,11 +34,9 @@ $$
 \max_{x\in [-1,1]}\lvert P(x)\rvert >C.
 $$
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 31
-December 2025; proof-claims tab accessed 2026-10-06). This page records the
-claims below without adopting them, and the standing in the frontmatter follows
-from them. Two manuscripts claim the assertion in full, and neither is reviewed
-or refereed.
+**Status.** Claimed: two manuscripts, described below, claim the assertion in
+full, and neither is reviewed or refereed. Bloom's catalog labeled the problem
+OPEN (page last edited 31 December 2025; proof-claims tab accessed 2026-10-06).
 
 The first is a note posted in the erdosproblems.com thread by Przemek Chojecki
 on 29 April 2026. It was produced with GPT-5.5 Pro, as Chojecki wrote there, and

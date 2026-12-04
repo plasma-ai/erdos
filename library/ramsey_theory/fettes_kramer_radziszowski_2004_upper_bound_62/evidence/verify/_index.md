@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T04:15:18Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 # ramsey_theory/fettes_kramer_radziszowski_2004_upper_bound_62/evidence/verify
@@ -27,5 +27,5 @@ rederivations, adversarial checks and premise analysis. Its
 independence for the analytic attaching reduction only. Neither record
 supplies verification of the paper's final computational Ramsey bound.
 
-In the filed grade, the word for the working checkout is neutral; no statement,
-scope, date or verdict changes.
+In the filed grade, the word for the working checkout and paths is neutral; no
+statement, scope, date or verdict changes.

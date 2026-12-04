@@ -7,7 +7,7 @@ desc: |
   pass, ten corrections accepted as C1-C10, every other finding downgraded or
   rejected with its reason, both leads reviewed; no tier.
 created: 2026-09-28T19:48:03Z
-updated: 2026-09-28T19:48:03Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -79,7 +79,7 @@ page (the imported inputs and the deduction from input (C)) and its Lemma
 problem pages of 416 (statement, status, references and current
 assessment), 417 (headings), 51 and 821 (statement, current assessment,
 progress and known results), 1004 (statement and progress) and 694
-(statement and status); and the held sources in their text conversions,
+(statement and status); and the sources in their text conversions,
 each at the locators the findings cite: Ford (1998), the paragraph after
 Table 1, §1.2 with Theorem 4 and the general-scale remark, Theorem 8 in
 §1.3 and the closing paragraphs of §7 with the witness list; the 17-page
@@ -609,7 +609,7 @@ section; "for real $c>0$" may be added. F7 (note), downgraded to optional:
 per $\varepsilon$-family, as Proposition 416.3 states, and "at that
 standing" carries the identification of (3) and (4) with the declarations
 on the write-up's word; both are wording. F8 (note), resolved: the
-provenance clause "that Erdős posed with it" is supported by the held
+provenance clause "that Erdős posed with it" is supported by the
 Erdős (1979) paper, which closes with "It is not certain that there is a
 genuine asymptotic formula for $\Phi(X)$ but perhaps
 $\Phi(CX)/\Phi(X)\to C$ holds for every $C>0$", posing the general-scale
@@ -776,7 +776,7 @@ refutation-failed.
 
 **Problem 821: large fibers versus repeated representations** (as the
 Problem 821 review numbers them). S1, the target and literature chain:
-refutation-failed, the corollaries checked at the held sources. S2, the
+refutation-failed, the corollaries checked at the sources. S2, the
 content of (4): refutation-failed. S3, the fiber bound
 $|f_y^{-1}(t)|\le\#\{p:p-1\mid t\}\le d(t)$: refutation-failed,
 re-derived. S4, $g(t)>t^{0.7}$ infinitely often: refutation-failed. S5,

@@ -6,7 +6,7 @@ desc: |
   2026-09-28T05:03:27Z: source fidelity faithful and the reconstructed argument
   sound, with zero required corrections, three suggested and four notes.
 created: 2026-09-28T06:18:50Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -211,7 +211,8 @@ $$
 $$
 
 with $H_x$ and $H^y$ as in the source's (6) with $Y=\mathbb R$. Source
-held: physical pp. 3--4 of the second-version PDF, read at statement depth
+not held in the library: physical pp. 3--4 of the second-version PDF, read at
+statement depth
 for Lemma 3.1 and clause by clause for the specialization on p. 4. Local
 reconstruction: the Lemma 3.1 page as of the same time, Definitions, Statement
 and specialization sections, which the reviewed page names as its one input; its

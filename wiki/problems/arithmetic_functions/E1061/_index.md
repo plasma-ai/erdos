@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1061
@@ -53,12 +53,12 @@ for every $R>0$ answers the modified Statement in the higher-order direction,
 and the answer to whether the count is $\sim cx$ is no. Such a bound does not
 determine the order of growth, which remains open.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN. Li's preprint of
-June 2026 (arXiv:2606.25849, written with GPT-5.5 Pro) claims that the number of
-solutions with $a+b\le x$ exceeds $x(\log x)^{R}$ for every fixed $R>0$, so that
-no asymptotic $cx$ holds. The author posted it as a full proof claim on the
-erdosproblems.com proof-claims tab on 2026-07-26. No outside review is known,
-and the claim is pending on
+**Status.** Claimed: Li's preprint of June 2026 (arXiv:2606.25849, written with
+GPT-5.5 Pro) claims that the number of solutions with $a+b\le x$ exceeds
+$x(\log x)^{R}$ for every fixed $R>0$, so that no asymptotic $cx$ holds. Bloom's
+catalog labeled the problem OPEN. The author posted the preprint as a full proof
+claim on the erdosproblems.com proof-claims tab on 2026-07-26. No outside review
+is known, and the claim is pending on
 [[problems/arithmetic_functions/E1061/claims/2026_06_24_li|Li 2026]]
 (proof-claims thread accessed 2026-10-06).
 

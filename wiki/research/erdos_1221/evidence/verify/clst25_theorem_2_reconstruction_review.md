@@ -7,7 +7,7 @@ desc: |
   as false, for every r below 2 + c log 2, which always includes r = 2; one
   required correction, one suggested correction and three notes.
 created: 2026-09-28T05:23:03Z
-updated: 2026-09-28T08:34:46Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -271,8 +271,8 @@ on $c$ alone).
 - **Theorem 3 in circle form (same source).** Interface: for either
   sequence, a constant $c>0$ and thresholds $n_0(R)$ such that for every
   $R\ge2$, $n\ge n_0(R)$ and closed arc $I$ of length $R/n$,
-  $|\#\{k\le n:x_k\in I\}-R|\le c\log R$. Source held: the printed theorem
-  on p. 2 takes $I=[x,x+R/n]$ with $0\le x\le1-R/n$ and "for all
+  $|\#\{k\le n:x_k\in I\}-R|\le c\log R$. Source not held in the library: the
+  printed theorem on p. 2 takes $I=[x,x+R/n]$ with $0\le x\le1-R/n$ and "for all
   $r\in\mathbb N$"; the first sentence of p. 3 says the argument shows the
   bound for all intervals of length $r/n$ on $S^1$. Reading depth:
   statement and remark clause by clause on the page images; proofs not
@@ -281,6 +281,7 @@ on $c$ alone).
   statement; the page names it as an unreconstructed import. Explicit
   assumptions: $c$ is unspecified; the base of the logarithm is immaterial
   (it changes $c$ only); the instance $R=1$ is excluded.
+
 - **Distinctness of the terms.** Used for "exactly $r+1$ points"; elementary
   and checked above; the page states it only implicitly through "cut the
   circle into $n$ arcs".

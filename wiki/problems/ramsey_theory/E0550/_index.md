@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 550
@@ -44,17 +44,17 @@ inequality asks that the excess of $R(T,G)$ over $(k-1)(n-1)+m_1$ be at most
 $(k-1)(R(T,K_{m_1,m_2})-n)$, which is $k-1$ times the two-class excess
 $R(T,K_{m_1,m_2})-(n-1+m_1)$ plus $(k-1)(m_1-1)$.
 
-**Status.** Bloom's catalog labeled the problem OPEN when accessed on
-2026-09-17, and later OPEN (LEAN), a label recorded here with no dated snapshot,
-after the community database set the formal status to Lean on 2026-09-18
-(below). The label settled neither the problem nor a part of it. The page showed
-no last-edited date. The frontmatter standing derives from the pending claim
-page [[problems/ramsey_theory/E0550/claims/2026_06_22_li|Li 2026]]. A 2026 arXiv
-preprint (Li, arXiv:2606.23659; v1 22 June 2026, v2 2 August 2026) states the
-inequality as its Theorem 1.1 and claims a full proof. The author's proof claim
-on the erdosproblems.com proof-claim tab and the v2 listing report a Lean
-formalization. No refereed publication, independent review or acceptance by a
-named mathematician was found on 2026-09-17. The erdosproblems.com discussion
+**Status.** Claimed: a 2026 arXiv preprint (Li, arXiv:2606.23659; v1 22 June
+2026, v2 2 August 2026) states the inequality as its Theorem 1.1 and claims a
+full proof; it is recorded on the pending claim page
+[[problems/ramsey_theory/E0550/claims/2026_06_22_li|Li 2026]]. Bloom's catalog
+labeled the problem OPEN when accessed on 2026-09-17, and later OPEN (LEAN), a
+label recorded here with no dated snapshot, after the community database set the
+formal status to Lean on 2026-09-18 (below). The label settled neither the
+problem nor a part of it. The page showed no last-edited date. The author's
+proof claim on the erdosproblems.com proof-claim tab and the v2 listing report a
+Lean formalization. No refereed publication, independent review or acceptance by
+a named mathematician was found on 2026-09-17. The erdosproblems.com discussion
 records reserved judgment.
 
 Before Li's claim the inequality was known in special cases. The case $k=2$ is

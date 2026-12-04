@@ -3,10 +3,10 @@ name: research/erdos_49/evidence/verify/lemma_5_1_reconstruction_review
 title: "Independent review of the Lemma 5.1 reconstruction"
 desc: |
   Refutation-style review of the Lemma 5.1 reconstruction against p. 9 of the
-  held manuscript: source fidelity faithful and the argument sound as written,
+  manuscript: source fidelity faithful and the argument sound as written,
   with no required corrections, two suggested corrections and three notes.
 created: 2026-09-28T06:07:00Z
-updated: 2026-09-28T08:32:15Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -21,7 +21,8 @@ Subject: `wiki/research/erdos_49/lemma_5_1_reconstruction.md` as it stood on
 2026-09-28T05:03:27Z, read in full clause by clause.
 
 Artifact: the 17-page author manuscript of Pollack, Pomerance and Treviño,
-*Sets of monotonicity for Euler's totient function*, held under the card
+*Sets of monotonicity for Euler's totient function*, which the library does not
+hold, of the card
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]].
 Physical pages read, with depth:
 
@@ -361,7 +362,7 @@ fixed fraction of the totient values $\varphi(n)$, $n\le x$."
 
 Source fidelity: faithful. The page's statement, definitions, quoted
 phrases, the explicit pair and its preimages, the displayed chain and every
-locator agree with p. 9 and its supporting pp. 2, 7 and 8 of the held
+locator agree with p. 9 and its supporting pp. 2, 7 and 8 of the
 manuscript, and nothing the source proves is altered or strengthened.
 
 The argument as reconstructed: sound. The page's Steps 1--3 were
@@ -373,7 +374,7 @@ established by exhaustive enumeration.
 Limitations: Lemma 4.1's counting of the candidate set and Ford's order of
 magnitude were consumed as imported theorems and not verified; the
 reviewer's enumeration is described here and not retained as evidence; the
-held artifact is the author manuscript, and the published pagination was
+artifact is the author manuscript, and the published pagination was
 not compared; the Lemma 4.1 reconstruction page was read for its Statement
 only. Required corrections: none; two suggested corrections (F1, F2) and
 three notes (F3--F5).

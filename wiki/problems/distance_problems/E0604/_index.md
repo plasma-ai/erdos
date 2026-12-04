@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-04T05:55:22Z
 ---
 
 # Problem 604
@@ -57,8 +57,8 @@ pinned planar distance theorem]], an accepted partial claim: for every fixed
 $\varepsilon>0$ and every sufficiently large $n$, every $n$-point planar set
 has a point from which at least $n^{1-\varepsilon}$ distinct distances are
 seen, uniformly over sets, which is the first question's bound $n^{1-o(1)}$
-answered yes; it is accepted on the Lean declarations built and audited here.
-The curator's blog post
+answered yes; it is accepted on the Lean proof, which this corpus rebuilt and
+replayed, and on a graded review of its statement. The curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the claim, as a claim and not an endorsement, and says
 that its proof has been formalized. The second question, whether some point sees
@@ -134,6 +134,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/distance_problems/openai_2026_power_saving_planar_unit_distances/_index|openai_2026_power_saving_planar_unit_distances]]
 - [[../library/distance_problems/openai_2026_weak_pinned_planar_distance_theorem/_index|openai_2026_weak_pinned_planar_distance_theorem]]
 - [[../library/distance_problems/openai_2026_weak_pinned_planar_distance_theorem/corollary_1_2|openai_2026_weak_pinned_planar_distance_theorem / corollary_1_2]]
+- [[../library/distance_problems/openai_2026_weak_pinned_planar_distance_theorem/evidence/_index|openai_2026_weak_pinned_planar_distance_theorem / evidence/_index]]
 - [[../library/distance_problems/openai_2026_weak_pinned_planar_distance_theorem/theorem_1_1|openai_2026_weak_pinned_planar_distance_theorem / theorem_1_1]]
 - [[../library/distance_problems/sheffer_2014_distinct_distances_open_problems_current_bounds/_index|sheffer_2014_distinct_distances_open_problems_current_bounds]]
 - [[../library/distance_problems/sheffer_2014_distinct_distances_open_problems_current_bounds/problem_36|sheffer_2014_distinct_distances_open_problems_current_bounds / problem_36]]

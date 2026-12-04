@@ -9,7 +9,7 @@ desc: |
   smallest gap fails unless n is a power of 2; the limit survives). One
   required correction, one suggested change, two notes.
 created: 2026-09-28T19:18:54Z
-updated: 2026-09-28T20:46:21Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -54,7 +54,7 @@ give" bullets (286--318), the Next investigation (319--326) and the Outcome
   [[../library/analysis/debruijn_erdos_1949_sequences_points_circle/inequality_4_3|(4.3)]]
   and
   [[../library/analysis/debruijn_erdos_1949_sequences_points_circle/section_2_r_equals_1|Section 2]].
-- The held PDFs on rendered page images: the note's printed pp. 14--17 in
+- The PDFs on rendered page images: the note's printed pp. 14--17 in
   full (Sections 1, 2, 4, 5 and 6, each clause read); the chapter's
   printed pp. 181--183 (introduction, display (1), the definition of $C$,
   Theorems 1, 2 and 3 with the definition of $u_m$), p. 211 (the proof of
@@ -63,6 +63,7 @@ give" bullets (286--318), the Next investigation (319--326) and the Outcome
   searched for the heading that opens the proof of Theorem 3, the
   sentence that closes it, and any citation of the 1949 note, not read
   clause by clause.
+
 - `docs/verification.md` ("Grading and claim standing", the canonical
   failure modes, "Whole-claim report", "Audit checklist"),
   `docs/approach_vetting.md`, `docs/evidence.md` "Source fidelity" and
@@ -360,7 +361,8 @@ finite-$n$ bound $\tau'_n$, which the scaling argument does not give.
   distinct points comes from Proposition 6.4 and Lemma 7.2 with an
   imported planar discrepancy theorem. Used only to check S10's
   attribution.
-- **The 1949 note**, held, image-only, printed pp. 14--17 read on the
+- **The 1949 note**, not held in the library, image-only, printed pp. 14--17
+  read on the
   page images. Interface: Section 1 definitions; Section 2, the cyclic
   order of $a_1,\ldots,a_n$ modulo $1$ as the residues of
   $\log_2n,\ldots,\log_2(2n-1)$ and the gap lengths $\log_2((k+1)/k)$;
@@ -371,7 +373,8 @@ finite-$n$ bound $\tau'_n$, which the scaling argument does not give.
   and
   [[../library/analysis/debruijn_erdos_1949_sequences_points_circle/section_2_r_equals_1|Section 2]]
   state these consistently with the images.
-- **The 1984 chapter**, held, image-only. Read on page images: printed
+- **The 1984 chapter**, not held in the library, image-only. Read on page
+  images: printed
   pp. 181--183 (introduction with display (1) and its attribution to
   reference [2], the sentence on nearly equal consecutive terms, the
   definition of $C$, Theorems 1, 2, 3 and $u_m$), p. 211 (Theorem 1 from
@@ -381,6 +384,7 @@ finite-$n$ bound $\tau'_n$, which the scaling argument does not give.
   and
   [[../library/number_theory/chung_1984_irregularities_distribution/theorem_2|Theorem 2]]
   state the theorems consistently with the images.
+
 - **Problem 480**, Statement only: the inequality with $5^{-1/2}$, the
   infimum over positive integers $n$, the lower limit over $m$.
 - No batch acceptance order applies; no local claim card is consumed.

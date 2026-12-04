@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:45:46Z
-updated: 2026-10-13T18:58:26Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Reviews and grade of the Problem 49 reconstructions
@@ -102,7 +102,7 @@ lower bound for the largest prime factor that its stated justification
 does not give; one required correction, the conclusion survives.
 
 [[research/erdos_49/evidence/verify/lemma_5_1_reconstruction_review|lemma_5_1_reconstruction_review]]: Refutation-style review of the Lemma 5.1 reconstruction against p. 9 of the
-held manuscript: source fidelity faithful and the argument sound as written,
+manuscript: source fidelity faithful and the argument sound as written,
 with no required corrections, two suggested corrections and three notes.
 
 [[research/erdos_49/evidence/verify/theorem_1_2_reconstruction_review|theorem_1_2_reconstruction_review]]: Fresh-context refutation review of the Theorem 1.2 reconstruction as it stood
@@ -130,7 +130,7 @@ page of [[research/erdos_49/_index|the folder]] as it stood on
 [[research/erdos_49/theorem_1_2_reconstruction|Theorem 1.2]],
 [[research/erdos_49/theorem_3_1_reconstruction|Theorem 3.1]] and
 [[research/erdos_49/theorem_3_3_reconstruction|Theorem 3.3]], each by a reviewer
-in a fresh context under a refutation charge against the held author manuscript
+in a fresh context under a refutation charge against the author manuscript
 of Pollack, Pomerance and Treviño (2013), and one
 [[research/erdos_49/evidence/verify/grade|distinct grade]] by a grader distinct
 from the author and from every reviewer. All six reports pass; the grade accepts
@@ -158,3 +158,8 @@ The eleven focused reviews of the sections of
 the notation section through the Problem 49 clause) are graded by
 [[research/erdos_49/evidence/verify/connections_grade|the connections grade]],
 which passes all eleven, accepts twelve corrections and assigns no tier.
+
+In the filed reviews and grades, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

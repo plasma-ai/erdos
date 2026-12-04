@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-17T23:49:32Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 97
@@ -39,12 +39,13 @@ erdosproblems.com states the problem with four, and that question sets the
 standing. The general form, in which some fixed $k$ replaces four, is discussed
 with the claims under Current assessment.
 
-**Status.** Labeled falsifiable on erdosproblems.com. Its export of 2026-09-04
-records the label "FALSIFIABLE", and its page was last edited 27 October 2025.
-The standing in the frontmatter is derived from the claim pages. The
-erdosproblems.com proof-claims tab carries one full proof claim: the manuscript
-of Liam Kruer, Jensen Kohlmeyer and Liam Price of 13 September 2026. It is
-recorded on
+**Status.** Claimed: two pending full claims, described below, assert that some
+convex polygon has at least four other vertices at distance one from each of its
+vertices, which would answer the question no. The erdosproblems.com label was
+FALSIFIABLE, as its export of 2026-09-04 records it, and its page was last
+edited 27 October 2025. The erdosproblems.com proof-claims tab carries one full
+proof claim: the manuscript of Liam Kruer, Jensen Kohlmeyer and Liam Price of 13
+September 2026. It is recorded on
 [[problems/distance_problems/E0097/claims/2026_09_13_kruer_kohlmeyer_price|its claim page]]
 without being adopted. The project's deduction of a counterexample from the
 accepted disproof of Problem 96 is recorded on [[problems/distance_problems/E0097/claims/2026_10_14_plasma_ai|its claim page]] as a pending full claim: Plasma AI's internal review finds that it holds, and an outside sign-off is pending.

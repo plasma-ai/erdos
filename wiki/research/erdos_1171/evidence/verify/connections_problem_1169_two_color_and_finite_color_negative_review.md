@@ -7,7 +7,7 @@ desc: |
   two conditional clauses of the context paragraph; zero required corrections,
   three suggested, three notes.
 created: 2026-09-28T18:51:17Z
-updated: 2026-09-28T18:51:17Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -354,16 +354,18 @@ conclusions, not a composition with it.
   Hajnal (1970). The paper is not held. Used only in the reviewer's
   strictness remark under the extremal item.
 - [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth 2025]],
-  held; Problem 13 commentary read on the page image of PDF p. 8 (printed
+  not held in the library; Problem 13 commentary read on the page image of PDF
+  p. 8 (printed
   p. 425): the consistency of $\omega_1^2\to(\omega_1^2,3)^2$ is open as far
   as the author knows; Hajnal's negative relation is stated there under
   $\kappa^{<\kappa}=\kappa$ in [76]; Erdős and Hajnal's
   $\omega_1^2\to(\omega_1\alpha,3)^2$ for $\alpha<\omega_1$ in [40].
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/_index|The 1999 booklet]],
-  held scan without a text layer; item 7.85 read on the page image of PDF
+  scan without a text layer; item 7.85 read on the page image of PDF
   p. 8, right leaf (printed p. 13), and in the retained transcription at
   line 363; item 7.84 on the same leaf carries the quantifier "for every
   $k<\omega$" that the catalog's Problem 1169 sentence repeats.
+
 - Problem pages `E1169.md` and `E1171.md`, statement blocks: the catalog
   sentences with their quantifiers, the references [Ha71] and, for E1171,
   [Va99, 7.84], [Ko25], [Ba89b], [BaHa87], [SoTe71], [Ga26].

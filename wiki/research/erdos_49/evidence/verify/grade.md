@@ -8,7 +8,7 @@ desc: |
   promoted from suggested ones on the grader's own verification), every page is
   graded on fidelity and argument, and no tier is assigned.
 created: 2026-09-28T06:45:36Z
-updated: 2026-10-13T04:56:43Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -40,7 +40,7 @@ Read for adjudication: the sections "Independence and the assignment",
 claim standing", "Whole-claim report" and "Audit checklist" of
 `docs/verification.md`; in `docs/evidence.md`, the section "Source
 fidelity" and the paragraphs before it on complete rewritten proofs and on
-labeling a sketch or proof pointer by its actual scope. The held author
+labeling a sketch or proof pointer by its actual scope. The author
 manuscript of Pollack, Pomerance and Treviño under
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|the primes card]]
 (17 pages, 394,691 bytes; byte-identical to the PDF under
@@ -52,7 +52,7 @@ Theorem 3.1 with its sketch, Lemma 3.2, Theorem 3.3 and Remark 3.1 (p. 6);
 the end of the proof of Lemma 4.1 with (4.4) and Lemma 5.1 with its proof
 (p. 9). Printed page numbers equal physical ones. To check imports and
 characterizations that no reviewer could reach inside its read set: the
-held copy of Ford's paper under
+copy of Ford's paper under
 [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]
 (43 pages, from the author's web page by the card's provenance line) on the
 text layer at Lemma 3.8 and at (5.13)--(5.17); the Tao card's
@@ -324,7 +324,7 @@ because $x_0=1$ is a convention. The displayed sum bound used one term per
 index with the unestablished term $t=L$ for $i=0$; the repaired bound uses
 the term $t=L-1$ twice. The conclusion (iii) with an absolute $K$ survives.
 Filed by the Lemma 4.1 review as F1 (required); accepted. The grader also
-checked, in the held copy of Ford's paper, that Lemma 3.8 there reads "Let
+checked, in the copy of Ford's paper, that Lemma 3.8 there reads "Let
 $x_0=1$ ... If $\mathbf x\in\mathcal S_L(\boldsymbol\xi)$ and $\xi_i\ge1$
 for all $i$, then $x_j\le4.771\xi_i\cdots\xi_{j-1}\rho^{j-i}x_i$ for
 $0\le i<j\le L$", which with $\boldsymbol\xi=\mathbf1$ is (4.4) as the page
@@ -440,12 +440,13 @@ Lemma 4.1 review.
   optional. The third import, Ford's Lemma 3.8 as (4.4), is labeled in the
   "Proof of (iii)" section and again in the Gaps paragraph, and the desc's
   "two counting steps" is accurate because (4.4) is not a counting step. The
-  candidate set is Ford's: in the held copy, Ford's (5.13)--(5.16) define
+  candidate set is Ford's: in the copy, Ford's (5.13)--(5.16) define
   $\mathcal B$ as the integers $n=p_0p_1\cdots p_L>x^{9/10}$ with each $p_i$
   prime, $\varphi(n)\le x/d$, $(x_1,\ldots,x_L)\in\mathcal S_L(\boldsymbol\xi)$,
   $\log_2p_i\ge(1+\omega_i)\log_2p_{i+1}$ and
   $p_L\ge\max(d+2,17)$, which the source repeats with $d$ replaced by $D$.
   The Standing may name the third import.
+
 - F3 (suggested: "the system (4.3) says" versus the source's "the conditions
   on $n$ imply"). Downgraded to optional; wording only, and the page states
   on the next line that Ford's sets were not checked.
@@ -466,11 +467,12 @@ Lemma 4.1 review.
   quotation differs from the source only by the word "by" placed inside the
   quotation marks; the locator is right.
 - F8 (note: which version of Ford's paper the card holds). Rejected; no
-  change. The held copy (43 pages, from the author's web page) carries
+  change. The copy (43 pages, from the author's web page) carries
   Lemma 3.8 with the constant $4.771$ and the convention $x_0=1$, and
   equation (5.17), at the labels the source cites, and its printed pages
   include 25--29; the page's "holds a copy" is accurate. Byte identity with
   arXiv:1104.3264v1 was not established and is not needed for the locators.
+
 - F9 (note: two deferred definitions are not linked). Downgraded to
   optional; a page-mechanics improvement, not a fidelity or argument
   matter. Both deferred definitions agree with the source, as the report
@@ -565,9 +567,10 @@ minor changes", "clearly" and "$\gg_DV(x)$" are verbatim.
   two imported counts is sound; the written deduction of (iii) was defective
   at the index $i=0$ and is repaired by C3, after which (iii) holds with an
   absolute $K<18$; the imports (F1), (F2) and (4.4) are taken as the source
-  cites them, and the grader confirmed in the held copy of Ford's paper that
+  cites them, and the grader confirmed in the copy of Ford's paper that
   (4.4) is Ford's Lemma 3.8 with $\boldsymbol\xi=\mathbf1$ and that the
   candidate set is Ford's (5.13)--(5.16) with $d$ replaced by $D$.
+
 - `lemma_5_1_reconstruction.md`: fidelity faithful, with the scope
   correction C5; argument sound. The reversed pair ($d_1<d_2$, $n_1$ the
   least preimage of $d_1$, $n_2<n_1$ the greatest preimage of $d_2$) was

@@ -7,7 +7,7 @@ desc: |
   reconstructed sound, with zero required corrections (three suggested, three
   notes).
 created: 2026-09-28T05:44:23Z
-updated: 2026-09-28T08:25:19Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -24,7 +24,7 @@ assigns no tier and changes no status.
 as it stood at 2026-09-28T05:03:27Z, read whole as of that time (frontmatter,
 Source, Standing, Definitions, Statement, Proof and Scope).
 
-**Artifact.** The held PDF in the folder of the source card
+**Artifact.** The PDF in the folder of the source card
 [[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/_index|Geneson (2026)]],
 arXiv:2609.25107v1, 14 physical pages whose printed numbers equal the
 physical ones. Physical pp. 11--12 (Section 5: the Salem and Pisot
@@ -346,7 +346,7 @@ cited)".
 **Source fidelity: faithful.** The statements of Theorem 9, Lemma 10 and
 Proposition 11, their hypotheses, quantifiers and conventions, the
 polynomial, the two evaluations and the locators on the page agree with
-physical pp. 11--12 of the held PDF; the three suggested findings
+physical pp. 11--12 of the PDF; the three suggested findings
 concern the precision of the Scope and Source paragraphs, not the
 mathematics, and none is required.
 

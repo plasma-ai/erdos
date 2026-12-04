@@ -5,9 +5,9 @@ desc: |
   Bibliographic record for Cohn's two-page note constructing infinitely many
   coprime 3-powerful triples a + b = c with none a perfect cube, strengthening
   Nitaj's answer to the third question of Problem 939; the text was not read.
-license: reserved
+license: unstated
 created: 2026-09-28T03:04:00Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-04T04:41:05Z
 ---
 
 # Cohn (1998): A conjecture of Erdős on 3-powerful numbers
@@ -38,7 +38,10 @@ cites the paper as a second, different solution of the coprime $3$-powerful
 question.
 
 No file of this source is held: no license on record permits its redistribution,
-and the card cites the edition it names above.
+and the card cites the edition it names above. The article PDF could not be
+read (above), the Crossref record for the DOI (read 2026-12-04) names no
+license, and the publisher's page answered an automated read on 2026-12-04
+with a browser check, so the term is unstated.
 
 **Bears on.** [[../wiki/problems/diophantine_problems/E0939/_index|Problem 939]]: a second
 affirmative answer to its third question, with the extra property that no

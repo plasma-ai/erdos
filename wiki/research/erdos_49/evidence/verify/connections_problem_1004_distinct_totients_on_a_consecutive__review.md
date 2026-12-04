@@ -9,7 +9,7 @@ desc: |
   "almost all blocks contain a collision" deduction. One required
   correction, two suggested, five notes.
 created: 2026-09-28T18:17:15Z
-updated: 2026-10-07T21:41:29Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -36,9 +36,10 @@ all 146 lines, whose route rests on that section.
 - The page's shared sections as inputs only: lines 1--111 (frontmatter,
   preamble, the Standing paragraph, Outcomes at a glance, and "Notation
   and the inputs used"). Their proofs were not reviewed; the interfaces
-  of (T1) and (T3) were confirmed against the held source at each use.
+  of (T1) and (T3) were confirmed against the source at each use.
   Inputs (L4), (F) and (P) are not used by the section and were not
   checked.
+
 - The reconstruction pages `theorem_3_1_reconstruction.md`,
   `theorem_3_3_reconstruction.md`, `lemma_3_2_reconstruction.md` and
   `theorem_1_2_reconstruction.md` in the same state, in full, as
@@ -49,11 +50,12 @@ all 146 lines, whose route rests on that section.
 - The card
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]]:
   its provenance and digest paragraphs (first 60 lines) and its
-  `theorem_3_1.md` and `theorem_3_3.md` pages in full. The held 17-page
+  `theorem_3_1.md` and `theorem_3_3.md` pages in full. The 17-page
   manuscript, pages 5--7, read by text extraction: Theorem A, Theorem B,
   Theorem C, Theorem 3.1 with its sketch, Lemma 3.2, Theorem 3.3 with its
   proof, Remarks 3.1 and 3.2. The copy under the primes card was checked
   to be the same bytes as the copy under the arithmetic-functions card.
+
 - `docs/verification.md` ("Grading and claim standing", the canonical
   audit checklist, "Whole-claim report", "Audit checklist", "Durable
   reports and current standing"), `docs/approach_vetting.md` in full,
@@ -376,21 +378,22 @@ Survives.
 
 - **(T1) Theorem 3.1** of Pollack, Pomerance and Treviño, *Sets of
   monotonicity for Euler's totient function*, Ramanujan J. 30 (2013);
-  held manuscript page 6; read by text extraction. Interface: there is an
+  manuscript page 6; read by text extraction. Interface: there is an
   absolute $x_0$ with $P_1(x;k)<x/\exp((\log x)^{1/3})$ for $x>x_0$,
   uniformly for natural numbers $k\le\exp((\log x)^{1/3})$. The source
   marks the argument a sketch; the reconstruction page records the sketch
   and its one written deduction and notes that solutions with the largest
   prime factor dividing its cofactor are not disposed of by the sketch.
   Used within hypotheses (every $h\le L-1$, at $y>x_0$).
-- **(T3) Theorem 3.3** of the same source, pages 6--7; held; read.
-  Interface: for positive $\varepsilon(x)\to0$ with
+- **(T3) Theorem 3.3** of the same source, pages 6--7; not held in the library;
+  read. Interface: for positive $\varepsilon(x)\to0$ with
   $x^{\varepsilon(x)}\to\infty$ and even $2\le k\le x^{\varepsilon(x)}$,
   $P_0(x;k)\le(16C_2+o(1))c(k)x/(\log x)^2$ uniformly in $k$; and
   $(2k)^{-1}\le c(k)\le3\cdot7^{3+2\omega(k)}\prod_{p\mid k,\,p>2}\frac{p-1}{p-2}\cdot k^{-1}$.
   The reconstruction imports Selberg's sieve with its constant and its
   uniformity as the source states them and Evertse's bound through Lemma
   3.2. Used within hypotheses with $\varepsilon(y)=(\log y)^{-1/2}$.
+
 - **Lemma 3.2** of the source, page 6; enters only through (T3)'s upper
   bound on $c(k)$; reconstruction page read in full.
 - **Theorem A** of the source, page 5 (quoted there from Graham, Holt and

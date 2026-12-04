@@ -7,7 +7,7 @@ desc: |
   theorem with its three consequences, and the explicit totient's eight even
   preimages); one required correction, the symbol C_2 used with two meanings.
 created: 2026-09-28T18:13:44Z
-updated: 2026-09-28T20:43:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -35,10 +35,11 @@ Read, and at what depth:
   Theorem 3.1, Theorem 3.3, Lemma 3.2, Lemma 4.1, Lemma 5.1, Theorem 1.2.
 - Pollack, Pomerance and Treviño (2013): the card's provenance and
   contents, its Theorem 1.2 result page, and the second card's Theorem 3.1
-  and Theorem 3.3 result pages (statements); the held 17-page manuscript,
+  and Theorem 3.3 result pages (statements); the 17-page manuscript,
   pp. 2 and 5--10 on the text layer and pp. 6--8 on the page images.
-- Ford (1998): the card's digest; the held 43-page copy, p. 2 (Theorem 1
+- Ford (1998): the card's digest; the 43-page copy, p. 2 (Theorem 1
   and the constants (1.3)--(1.6)) on the page image and the text layer.
+
 - Problem 417: the Statement.
 - `docs/verification.md` ("Grading and claim standing", "Audit checklist:
   the canonical failure modes", "Whole-claim report", "Audit checklist"),
@@ -267,15 +268,18 @@ the section.
 - [[research/erdos_49/theorem_1_2_reconstruction|Theorem 1.2 reconstruction]]:
   interface, the definition of $Z(x)$ and step 2 (odd $k$); read in full.
 - [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]]:
-  held, the 17-page author manuscript; p. 2 (convenient), p. 6 (Theorems
+  not held in the library, the 17-page author manuscript; p. 2 (convenient), p.
+  6 (Theorems
   3.1 and 3.3, Lemma 3.2, Remark 3.1), p. 7 (proof of Theorem 3.3; Ford's
   order of magnitude and $Z(x)$), p. 8 (constants (4.1)--(4.2), Lemma 4.1),
   pp. 9--10 (Lemma 5.1, proof of Theorem 1.2), on the text layer, with
   pp. 6--8 also on the page images.
 - [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]:
-  held, a 43-page copy whose acknowledgment records a corrected
+  not held in the library, a 43-page copy whose acknowledgment records a
+  corrected
   lower-bound proof; interface used, Theorem 1 with (1.3)--(1.6): p. 2 on
   the page image and the text layer, nothing else read.
+
 - [[problems/arithmetic_functions/E0417/_index|Problem 417]]: Statement only.
 - No local claim card is consumed; the section carries no `depends_on`.
 
@@ -335,7 +339,7 @@ the section.
 Limitations. The proofs of Theorems 3.1 and 3.3 and of Lemma 4.1 were not
 re-examined: the section consumes them as published results at the scope
 the reconstruction pages record, and those pages are premises of this
-review. Ford's Theorem 1 was checked as a statement against the held copy;
+review. Ford's Theorem 1 was checked as a statement against the copy;
 its proof was not read. The enumeration behind S7 is the reviewer's own
 run of the same method, not a filed evidence record. Whether the later
 sections of the page use $C_2$ in one sense or both was not examined,

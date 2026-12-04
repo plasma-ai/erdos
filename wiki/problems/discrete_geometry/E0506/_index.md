@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T03:43:48Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 506
@@ -40,11 +40,12 @@ the condition that no three points are collinear the question is a different
 one, with a different claimed answer: Wrona's repository claims
 $1+\binom{n-1}{2}$ for it, except $20$ at $n=8$.
 
-**Status.** Bloom's catalog labeled the problem DECIDABLE, a label it glosses as
-resolved up to a finite check (page last edited 1 February 2026). The label and
-the proof-claims thread are recorded as they stood on 6 October 2026. The
-standing in the frontmatter derives from the claim pages. The accepted partial
-result is the corrected Elliott bound of
+**Status.** Claimed: Rafal Wrona's pending full claim, described below, asserts
+the exact minimum for every $n\ge4$. Bloom's catalog labeled the problem
+DECIDABLE, a label it glosses as resolved up to a finite check (page last edited
+1 February 2026). The label and the proof-claims thread are recorded as they
+stood on 6 October 2026. The accepted partial result is the corrected Elliott
+bound of
 [[problems/discrete_geometry/E0506/claims/2009_07_03_purdy_smith|Purdy and Smith]].
 For $n\ge394$ the minimum is $1+\binom{n-1}{2}-\lfloor(n-1)/2\rfloor$, so only
 the values for $4\le n\le393$ remain. Elliott's original bound $\binom{n-1}{2}$

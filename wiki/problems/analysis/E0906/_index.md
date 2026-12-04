@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T21:34:29Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 906
@@ -64,11 +64,9 @@ polynomial observation answers the erdosproblems.com wording only and counts for
 nothing; no claim page records it, since no one presented it as settling the
 problem. The page's standing judges the modified Statement.
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 1 October
-2025), a label that describes the modified Statement. The derived standing is
-claimed. Four pending full claims, each with declared AI assistance, construct
-such a transcendental function. Two were posted on the erdosproblems.com
-discussion thread on 25 April 2026:
+**Status.** Claimed: four pending full claims, each with declared AI assistance,
+claim constructions of such a transcendental function. Two were posted on the
+erdosproblems.com discussion thread on 25 April 2026:
 [[problems/analysis/E0906/claims/2026_04_25_almeida|Almeida's planar Gaussian series]]
 and
 [[problems/analysis/E0906/claims/2026_04_25_chojecki|Chojecki's Gaussian series]].
@@ -79,7 +77,9 @@ July 2026 and
 September 2026. He's claim does not claim to be the first solution. A 1973
 theorem of Boas and Reddy, as printed, excludes three of the four constructions,
 and the conflict is unresolved. erdosproblems.com has accepted none of them, and
-this corpus has built neither of the two Lean developments.
+this corpus has built neither of the two Lean developments. Bloom's catalog
+labeled the problem OPEN (page last edited 1 October 2025), a label that
+describes the modified Statement.
 
 **Source.** [erdosproblems.com/906](https://www.erdosproblems.com/906), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #906,

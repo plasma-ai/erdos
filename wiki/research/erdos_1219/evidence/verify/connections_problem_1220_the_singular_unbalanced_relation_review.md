@@ -10,7 +10,7 @@ desc: |
   of the obstruction and the attribution of the general strong-limit case
   to the survey. Two required corrections, three suggested, three notes.
 created: 2026-09-28T19:11:29Z
-updated: 2026-12-03T23:24:07Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -37,11 +37,12 @@ Read, at the depth stated:
   Corollary 1.3) in full, as premises established at their standing;
 - the Statement section of `wiki/problems/set_theory/E1220/_index.md`;
 - the provenance paragraph of the Komjáth 2025 card and, for Problem 4,
-  the held conversion and the page images of printed pp. 419--420 (PDF
-  pp. 2--3) of the held PDF;
+  the conversion and the page images of printed pp. 419--420 (PDF
+  pp. 2--3) of the PDF;
 - the provenance paragraph of the Erdős and Rado 1956 card and the page
-  image of printed p. 432 (PDF p. 6) of the held PDF, where the theorem
+  image of printed p. 432 (PDF p. 6) of the PDF, where the theorem
   the section imports as "not held" is printed;
+
 - the Statement section of the Shelah 1975 result page `theorem_1_2`;
 - `docs/verification.md` ("Whole-claim report", "Audit checklist",
   "Grading and claim standing"), `docs/approach_vetting.md`,
@@ -147,7 +148,7 @@ every cardinal $\mu<\lambda$.
 - Reproduction: inapplicable; no rerun instructions or coverage claims.
 - Source and verdict fidelity: fail for S1b (F2); at suggested level, the
   page citation "p. 419" covers text printed on p. 420 (F4) and "not held"
-  is said of a theorem whose successor case is printed in the held
+  is said of a theorem whose successor case is printed in the
   Erdős--Rado 1956 paper (F5); the reports of Problem 4's statement, of the
   necessity remark and of [170] and [171] match the page images; the
   catalog-page sentence and the Problem 1171 page's note are outside the
@@ -257,7 +258,7 @@ size $\aleph_1$ at all). No gap.
 S5: the imported theorem cannot be checked against a held source in its
 regular-limit case, so it was re-derived (Premises, Claim R) for every
 regular $\kappa$ with $\mu^{\aleph_0}<\kappa$ for all $\mu<\kappa$,
-successor or limit; the successor case is Theorem 7(i) of the held
+successor or limit; the successor case is Theorem 7(i) of the
 Erdős--Rado 1956 paper (F5). The composition then proves the strong-limit
 case of the problem for every such $\lambda$, as the section says.
 
@@ -315,10 +316,12 @@ attribution to the Problem 1171 page is unverified within the read set.
   (premise): not used by the section; read in full for the folder's
   conventions.
 - [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth 2025]],
-  Problem 4 commentary, printed pp. 419--420: held; the conversion and the
+  Problem 4 commentary, printed pp. 419--420: not held in the library; the
+  conversion and the
   page images were read. Interface used: the problem statement, the
   necessity remark, the simplest case, [45, Theorem 35.4] stated for
   $\aleph_{\mathfrak c^+}$, the summaries of [170] and [171].
+
 - [45] (Erdős, Hajnal, Máté and Rado 1984), [170] and [171] (Shelah and
   Stanley 1987 and 1993), [158] (the theorem of Shelah): not held; used
   only as the survey reports them.
@@ -412,7 +415,7 @@ the theorem's own generality. Replacement: "gives the positive relation
 when $\aleph_{\mathfrak c^+}$ is strong limit" and "the case whose instance
 $\lambda=\aleph_{\mathfrak c^+}$ Komjáth attributes to [45, Theorem 35.4]";
 the Outcome's "a known theorem" then rests on S3 with S5 (and, for
-successor cofinalities, on Theorem 7(i) of the held Erdős--Rado 1956
+successor cofinalities, on Theorem 7(i) of the Erdős--Rado 1956
 paper) rather than on the survey.
 
 F3 (suggested). Location: lines 209--210, "Since $2^\mu\ge\mu^+$ for
@@ -432,11 +435,11 @@ conversion)".
 F5 (suggested). Location: lines 240--243, "For a regular
 $\aleph_0$-inaccessible $\kappa$ the hypothesis
 $\kappa\to(\kappa,\aleph_1)^2$ is the Erdős--Rado theorem for pairs (not
-held; ...)". Defect: the successor case is printed in the held
-Erdős--Rado 1956 paper, Theorem 7(i) (printed p. 432), and covers the
+held; ...)". Defect: the successor case is printed in the Erdős--Rado 1956
+paper, Theorem 7(i) (printed p. 432), and covers the
 simplest instance $\operatorname{cf}\lambda=\mathfrak c^+$; only the
 regular-limit case lacks a held source (its GCH form is Theorem 8 there).
-Replacement: cite Theorem 7(i) of the held paper for successor $\kappa$
+Replacement: cite Theorem 7(i) of the paper for successor $\kappa$
 and either a source or a recorded argument (Claim R above is one) for
 regular limit $\kappa$.
 
@@ -469,8 +472,9 @@ mathematics of S7 is verified above, the attributions are not.
 
 - S1: refutation-failed for the problem statement and the listed records
   of the survey other than S1b. S1b: refuted-as-stated, as a
-  characterization of the held survey (F2); the mathematics it points to,
+  characterization of the survey (F2); the mathematics it points to,
   the strong-limit case, is proved in the section by S3 with S5.
+
 - S2: refutation-failed, as the conditional it is; F6 records a redundancy
   in the follow-up item.
 - S3: refutation-failed; F3 asks the stated reason to name strong limit.

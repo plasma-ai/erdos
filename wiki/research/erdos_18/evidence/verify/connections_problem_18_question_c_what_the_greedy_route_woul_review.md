@@ -8,7 +8,7 @@ desc: |
   proved only for the natural profile (one required correction), and three
   assessment sentences need weaker wording (suggested).
 created: 2026-09-28T18:13:26Z
-updated: 2026-09-28T18:13:26Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -55,8 +55,9 @@ What was read, and at what depth:
   "How the file closes the target (structure only)" and Dependencies
   sections of
   [[../library/divisors/jenw1n_2026_lean_proof_erdos_problem_18b/target|its target page]]
-  (lines 1-68); the held Hughes PDF, full text layer (pp. 1-5) and the page
+  (lines 1-68); the Hughes PDF, full text layer (pp. 1-5) and the page
   images of pp. 2 and 5.
+
 - Guidance: `docs/verification.md` "Grading and claim standing", "Audit
   checklist" (the canonical failure modes and the Erdos list) and
   "Whole-claim report"; `docs/approach_vetting.md`; `docs/evidence.md`
@@ -328,8 +329,9 @@ are assessment sentences; the attacks on their wording are F2, F3 and F4.
   representation) is used by S8; read in full.
 - Problem 18 Statement: question (c) as quoted.
 - Hughes (2026) card and result pages `theorem_1`, `theorem_2`, `remark_6`:
-  provenance (arXiv:2609.10902v1, held PDF) and statements; text layer
+  provenance (arXiv:2609.10902v1, PDF) and statements; text layer
   pp. 1-5 and page images pp. 2 and 5 read.
+
 - The accepted-proof card and target page: provenance (a Conjectures.io
   record;
   proof file not held, not built here) and the target statement; the

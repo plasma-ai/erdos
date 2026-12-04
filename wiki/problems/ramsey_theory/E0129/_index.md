@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 129
@@ -50,15 +50,15 @@ intended question; [Er97b] itself states the question in the erdosproblems.com
 form and no other (below), and the bound $C^{\sqrt n}$ is Erdős's own print
 there.
 
-**Status.** Labeled open on erdosproblems.com. erdosproblems.com explains the
-label by the ambiguity of the original source: the OPEN describes the question
-Erdős intended, which erdosproblems.com cannot identify, not the question
-erdosproblems.com prints. The frontmatter standing is claimed, through the full
-claim on the claim page
-[[problems/ramsey_theory/E0129/claims/2025_10_20_girao|Girão's observation]].
-That page records the disproof and its postings as a pending claim. The curator
-wrote its only posting and kept the problem OPEN, so there is no independent
-review.
+**Status.** Claimed: the full claim on the claim page
+[[problems/ramsey_theory/E0129/claims/2025_10_20_girao|Girão's observation]]
+asserts that a random coloring gives $R(n;3,2)\ge C^n$ for some $C>1$, which
+would refute the Statement as printed. The erdosproblems.com label was OPEN, and
+erdosproblems.com explains the label by the ambiguity of the original source:
+the OPEN describes the question Erdős intended, which erdosproblems.com cannot
+identify, not the question erdosproblems.com prints. The claim page records the
+disproof and its postings as a pending claim. The curator wrote its only posting
+and kept the problem OPEN, so there is no independent review.
 
 The Statement asks for a constant $C(r)$ with $R(n;3,r)<C^{\sqrt n}$, and it
 fails for every $r$. erdosproblems.com says so: its commentary credits Girão

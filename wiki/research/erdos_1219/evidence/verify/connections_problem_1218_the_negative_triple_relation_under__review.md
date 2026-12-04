@@ -8,7 +8,7 @@ desc: |
   required corrections, two suggested (a page number and a convention
   gloss), and five notes.
 created: 2026-09-28T19:15:09Z
-updated: 2026-09-28T19:15:09Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -44,9 +44,10 @@ under GCH", lines 446--510 (the H2 heading is line 446; the next H2 is line
   [[problems/set_theory/E1168/_index|Problem 1168]] (lines 13--32): the Statement
   blocks only, including their printed Status line.
 - [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]]:
-  the card's provenance paragraph and the held PDF, printed pp. 419--420
+  the card's provenance paragraph and the PDF, printed pp. 419--420
   (PDF pp. 2--3), read on rendered page images and cross-checked against a
   text extraction; the bibliography entry [45] located in the extraction.
+
 - `docs/verification.md` ("Grading and claim standing", both audit
   checklists, "Whole-claim report"), `docs/approach_vetting.md`,
   `docs/evidence.md` ("Source fidelity") and `docs/math_authoring.md`.
@@ -346,12 +347,14 @@ no such $\mu_0$ exists. Both obstructions stand.
   only; they confirm that the mechanism produces positive relations for
   pairs from positive relations on blocks.
 - **Komjáth, The Erdős--Hajnal problem list, Bull. Symb. Logic 31 (2025)
-  418--461**, held. Problem 1 (p. 419), Problem 2 with its list (a)--(e)
+  418--461**, not held in the library. Problem 1 (p. 419), Problem 2 with its
+  list (a)--(e)
   of proved special cases (p. 419), Problem 4's necessity remark (p. 419),
   Problem 5 and its commentary (p. 420); bibliography entry [45]
   (p. 449 of the extraction's pagination). Read on page images for
   pp. 419--420, text extraction for [45]. The survey's Problem 2 as printed
   reads "$\gamma\le2$" in its hypotheses.
+
 - **[45] Erdős, Hajnal, Máté and Rado, Combinatorial Set Theory: Partition
   Relations for Cardinals, North-Holland, 1984**, not held. Its Section 20
   theorem enters only through the survey's sentence; the section's premise

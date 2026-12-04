@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1201
@@ -112,12 +112,12 @@ shifted down by one, is contained in Erdős's set for $k+1$ and $\epsilon$, sinc
 $n^{1-\epsilon/2}>(n-1)^{1-\epsilon}$; a smaller $\eta$ absorbs the boundary
 value $1-\eta$. Under the natural-density variant both forms are open.
 
-**Status.** OPEN. This is the erdosproblems.com label, with the explanation that
-the question cannot be settled by a finite computation. The erdosproblems.com
-commentary records that Erdős wrote of having a proof of the case
-$\epsilon=1/2$. The derived standing departs from the label: it is claimed, with
-the value proved. The reason is that Chojecki's note of 30 April is a pending
-full claim on the modified Statement, and erdosproblems.com has not accepted it.
+**Status.** Claimed: Przemek Chojecki's note of 30 April 2026 claims the
+modified Statement as a consequence of the Matomäki--Radziwiłł theorem, and
+erdosproblems.com has not accepted it. OPEN was the erdosproblems.com label,
+with the explanation that the question cannot be settled by a finite
+computation. The erdosproblems.com commentary records that Erdős wrote of having
+a proof of the case $\epsilon=1/2$.
 
 The problem has no entry on the proof-claims tab. The erdosproblems.com thread
 carries two notes by Przemek Chojecki, both posted as written by GPT-5.5 Pro.

@@ -8,7 +8,7 @@ desc: |
   suggested wording corrections (the "same r_0" clause of deduction 1221.3 and
   the description of the imported Theorem 4.1 in premise (P)) and four notes.
 created: 2026-09-28T19:22:07Z
-updated: 2026-10-13T05:28:09Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -392,7 +392,8 @@ in (i)--(iv) uses distinct positions.
 - **1949 pages** (Section 3, (4.3), (5.1)/(5.7)): definitions and statements
   over every sequence with intervals of length $0$ allowed and ratio
   $+\infty$ where $m=0$. Read through their Statement sections. Source
-  Section 1 checked on the page image (PDF p. 2); held.
+  Section 1 checked on the page image (PDF p. 2); not held in the library.
+
 - **Problem page E1221**: Statement and Formulation paragraphs only. The
   section's references to "remaining gap (5)", to the folder index and to
   "status open", and the lead's references to the dated Current assessment

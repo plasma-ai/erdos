@@ -5,7 +5,7 @@ desc: |
   Preserves the distinct grader's independent derivation and every finding,
   with later adjudications distinguished from the original verdict.
 created: 2026-09-10T21:29:05Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -436,7 +436,7 @@ I checked each of the report's mathematical assertions independently.
   identification of non-ASCII at `theorem_1.md` lines 15, 16, 18.
   **Every number reproduced exactly**; measured in characters, not bytes.
 - §4 wikilink targets, dates, absence of `evidence/verify/`, absence of
-  private paths, sibling comparison to `cambie_2025_.../theorem_1.md` (one
+  working paths, sibling comparison to `cambie_2025_.../theorem_1.md` (one
   over-80 line, the tool-owned `name:` at 90; no H1). **All verified.**
 - §5 premises table, including "GGPY11 … unread". **Correct.**
 
@@ -712,8 +712,8 @@ D4-at-18, then D2), or that line numbers are re-verified after each edit.
 2. Correct the D4 arithmetic: the `theorem_1` link token is 86 characters,
    the `main_theorem` token is 89, the source slug is 56, and 83 is the
    full link target.
-3. Strip the private paths before any part of this record is filed in the
-   corpus: private input and checkout placeholders,
+3. Strip the working paths before any part of this record is filed in the
+   corpus: working input and checkout placeholders,
    `organization instructions`, and the frozen input set's own name.
    `docs/evidence.md` 129-135 and 155-157 and `AGENTS.md` convention 8
    (Self-contained corpus) and section "Read first" forbid private checkout
@@ -878,7 +878,7 @@ The independent report and this grade must resolve from an ordinary clone
 mathematical records: subject revision and paths, restatement,
 checklist verdicts, weakest steps, attacks and why they failed, premises
 and reading depths, verdict, and reviewer/grader attribution. Everything
-operational is stripped — frozen input-set paths, private input and
+operational is stripped — frozen input-set paths, working input and
 checkout placeholders,
 absolute user paths, session identifiers, and any dated activity narrative
 (`docs/evidence.md` 74-77 and 88-90; `docs/verification.md` 212-215). The
@@ -978,7 +978,7 @@ proof coverage or review credit (`docs/anatomy.md` 113-116).
   numbers; In the report?: **No — missed**
 
 - #: 11; Where: Report record; Requirement: baseline commit unresolvable; D4
-  arithmetic wrong; strip private paths; In the report?: **No — missed**
+  arithmetic wrong; strip working paths; In the report?: **No — missed**
 
 - #: 12; Where: Report classification; Requirement: D3 is not purely
   documentary; In the report?: **No — missed**

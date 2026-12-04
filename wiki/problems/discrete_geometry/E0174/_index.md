@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T18:27:14Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 174
@@ -53,14 +53,13 @@ transitive set is Ramsey; it does not say whether the criterion answers the
 question. The standing here would follow the curator's ruling if the curator
 reads 'characterise' more narrowly.
 
-**Status.** OPEN, in the erdosproblems.com label (page last edited 16 October
-2025). The erdosproblems.com proof-claims thread had no claim on 6 October 2026.
-The standing in the frontmatter derives from the claim pages. It departs from
-the label because the classification of September 2026 postdates
-erdosproblems.com's last edit and is accepted here on its Lean proof. The
-erdosproblems.com remarks, read 13 October 2026, record neither result of
-September 2026, though Pálvölgyi announced the heptagon in the problem's
-discussion on 23 September 2026.
+**Status.** Solved: OpenAI's classification of September 2026, described below,
+characterizes the finite Ramsey sets. The erdosproblems.com label was OPEN (page
+last edited 16 October 2025, before that classification). The erdosproblems.com
+proof-claims thread had no claim on 6 October 2026. The erdosproblems.com
+remarks, read 13 October 2026, record neither result of September 2026, though
+Pálvölgyi announced the heptagon in the problem's discussion on 23 September
+2026.
 
 OpenAI's classification of 23 September 2026, recorded on
 [[problems/discrete_geometry/E0174/claims/2026_09_23_openai|its claim page]],

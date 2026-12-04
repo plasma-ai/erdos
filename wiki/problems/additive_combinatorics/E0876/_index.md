@@ -9,7 +9,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 876
@@ -50,9 +50,9 @@ $\sum_{n\in A}1/n$ over all such sets, which the commentary raises from
 [Er75b] and [Er77c], is a related question outside the statement. The
 counting function is written $A(x)=|A\cap[1,x]|$.
 
-**Status.** The erdosproblems.com label was OPEN. The derived standing is
-claimed, through a pending full claim on the erdosproblems.com proof-claims tab
-that would settle the gap questions if accepted.
+**Status.** Claimed: Samuel Korsky's pending full claim, described below,
+asserts a characterization of the attainable gap sizes that would settle the gap
+questions. The erdosproblems.com label was OPEN.
 
 The refereed sources give the following. Erdős (1962, Theorems I--III and the
 construction) shows that a sum-free set has density zero, $\sum1/a_i<103$ and

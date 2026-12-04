@@ -5,7 +5,7 @@ desc: |
   Pins the exact reviewed versions, separates each reader's source scope,
   and maps the native review and grade to their unchanged originals.
 created: 2026-09-10T10:45:33Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -78,7 +78,7 @@ bytes afresh.
 
 The original identity manifest and the complete original baseline-to-subject
 difference (549 lines) are historical controls in working storage, not
-dependencies on private storage for reading the native mathematical subject.
+dependencies on working storage for reading the native mathematical subject.
 
 ## Source identity and each reader's scope
 
@@ -171,13 +171,13 @@ The unchanged raw grade body is 102 lines, exactly lines 19–120 of the
 136-line enclosing grade record, an offset of 18. The enclosing record and
 the raw body are distinct retained documents in working storage.
 
-The originals retain private operational locators and remain unchanged in
+The originals retain working operational locators and remain unchanged in
 working storage, not as published source assets. Exact raw-to-native
 line/block mappings and complete before/after differences are retained there
 for rendition review. In the mapping below, review line numbers refer to the
 raw 308-line review, not the wrapper; add 19 for wrapper line numbers.
 Section and finding identities survive formatting, so the native mathematical
-warrant can be read without the private originals.
+warrant can be read without the originals in working storage.
 
 The twelve required report corrections are applied as follows:
 
@@ -204,7 +204,7 @@ The twelve required report corrections are applied as follows:
    is notation conversion, not an alternate argument.
 7. Remove checkmark glyphs, retaining the associated matches, verdicts
    and substantive findings in words.
-8. Genericize private operational locations, identifiers and excluded
+8. Genericize working operational locations, identifiers and excluded
    material references. Raw review lines 13, 31, 39, 41, 47, 57, 73,
    80, 242, 244, 247, 260, 273 and 294–308 are affected, with like
    changes in the grade.
@@ -220,7 +220,7 @@ The twelve required report corrections are applied as follows:
     164 and the redundant operational transcript at line 303. Do not
     substitute replacement estimates into the review. Attribute the
     deletion to distinct grader finding 30, preserve the exact original
-    privately, and retain the grade's full corrective finding as a
+    in working storage, and retain the grade's full corrective finding as a
     historical, non-evidential cross-check. No numerical value supplies
     proof coverage.
 11. Correct raw review line 274 at distinct grader finding 29: the valid
@@ -230,7 +230,7 @@ The twelve required report corrections are applied as follows:
 12. Replace raw review section 13, lines 292–308, with actual permitted
     and read scope, exclusions, documentary identity checks, the nine
     PDF images and the disclosure that computation entered no evidence
-    or verdict. Keep the detailed operational transcript privately.
+    or verdict. Keep the detailed operational transcript in working storage.
     Preserve the reviewer's one and grader's four disclosed arithmetic
     cross-check executions as historical non-evidential activity, not
     mathematical evidence or work rerun by this rendition.

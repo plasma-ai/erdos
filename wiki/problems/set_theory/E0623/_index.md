@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: independent
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T21:38:27Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 623
@@ -26,9 +26,13 @@ function from the finite subsets of $X$ to $X$ such that $f(A)\not\in A$ for all
 $A$. Must there exist an infinite $Y\subseteq X$ that is independent - that is,
 for all finite $B\subset Y$ we have $f(B)\not\in Y$?
 
-**Status.** Open. The erdosproblems.com label was OPEN. The results claimed
-against the problem are recorded on the claim pages, and the standing in the
-frontmatter is derived from them.
+**Status.** Claimed:
+[[problems/set_theory/E0623/claims/2026_06_04_lee|Lee's pending full claim]] is
+that the question is independent of ZFC, a positive answer being equiconsistent
+with a measurable cardinal and a negative one with ZFC alone.
+[[problems/set_theory/E0623/claims/2026_08_21_crawford|Crawford's pending partial claim]]
+is that a positive answer is consistent relative to a measurable cardinal. The
+erdosproblems.com label was OPEN.
 
 **Source.** [erdosproblems.com/623](https://www.erdosproblems.com/623), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #623,

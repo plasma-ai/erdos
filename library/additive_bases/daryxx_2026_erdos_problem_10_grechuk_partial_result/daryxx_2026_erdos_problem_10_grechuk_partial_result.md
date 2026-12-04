@@ -6,7 +6,7 @@ desc: |
   with its tool disclosure omitted, and identifies the Lean file by its size
   and final theorem only.
 created: 2026-09-28T03:02:00Z
-updated: 2026-11-26T20:33:49Z
+updated: 2026-12-04T04:41:05Z
 ---
 
 ***
@@ -39,11 +39,11 @@ raw URLs at that revision (HTTP 200):
   on the
   [[additive_bases/daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|digest]].
 
-**Transcription.** The write-up's text follows in full, with two changes: its
-Markdown headings are shown in bold, and its closing paragraph, which names
-the tools used to produce the Lean development, is omitted and marked in
-place, under the repository's rule that its files name no tool harness. The
-write-up uses British spelling and `\(`, `\[` math delimiters; both are kept.
+**Transcription.** The write-up's text follows with its Markdown headings
+shown in bold. Its closing paragraph, which names the tools used to produce the
+Lean development, is not held: it is marked in place, and why it was left out
+is not known. The write-up uses British spelling and `\(`, `\[` math
+delimiters; both are kept.
 
 ## Write-up text
 
@@ -117,6 +117,6 @@ write-up uses British spelling and `\(`, `\[` math delimiters; both are kept.
 > of Mathematics* **36** (1971), 103--107.
 > <https://doi.org/10.2140/pjm.1971.36.103>
 >
-> [Paragraph omitted: the write-up's disclosure of the tools used to
-> produce the Lean development, under the repository's rule that its files
-> name no tool harness. The SHA-256 above identifies the complete file.]
+> [Paragraph not held: the write-up's disclosure of the tools used to
+> produce the Lean development. Why it was left out is not known. The SHA-256
+> above identifies the complete file.]

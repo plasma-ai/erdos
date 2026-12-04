@@ -8,7 +8,7 @@ desc: |
   of Problem 10 and not the question itself.
 license: unstated
 created: 2026-09-28T03:02:00Z
-updated: 2026-11-26T20:33:49Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # Daryxx: the Grechuk variant of Erdős Problem 10 in Lean 4
@@ -80,7 +80,8 @@ not prime, into $t\notin S_2$. Its theorems `family_mod_sixteen`,
 `family_gt_fifteen`, `family_not_S2` and `family_strictMono` feed
 `CrockerCRTAssembly.erdos10_grechuk`, and the one-line proof of
 `theorem target` applies that theorem. The header says the file was generated
-from a hash-locked modular proof; the bundled pieces carry their own digests in comments.
+from a hash-locked modular proof; the bundled pieces carry their own digests in
+comments.
 
 ## Standing
 

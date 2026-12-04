@@ -14,7 +14,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T23:24:07Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 14
@@ -66,12 +66,14 @@ that the term $2^{3/2}n^{1/2}$ cannot be replaced by $o(n^{1/2})$ in
 Proposition 2, but we cannot prove this even if we take a much larger set of
 $Cn^{1/2}$ elements in the interval $[1,n]$" (p. 204; see the References).
 
-**Status.** OPEN, the erdosproblems.com label (page last edited 14 September
-2025). The erdosproblems.com page kept the problem open and notes that no finite
+**Status.** Solved: two Lean proofs by the Conjectures.io user JenW1N, from one
+finite obstruction, answer the first question yes and the second no
+([[problems/additive_bases/E0014/claims/2026_09_14_jenw1n|claim page]]). The
+erdosproblems.com label was OPEN (page last edited 14 September 2025). The
+erdosproblems.com page kept the problem open and notes that no finite
 computation can settle it. Its proof-claims tab lists two entries that its
-curator posted without verifying them. The page's standing, solved and answered,
-departs from that label on the accepted claim below. For the erdosproblems.com
-wording displayed above, the first question is answered yes and the second no.
+curator posted without verifying them. For the erdosproblems.com wording
+displayed above, the first question is answered yes and the second no.
 
 The status-defining source is a pair of Lean proofs accepted by the bounty site
 Conjectures.io, one per question. Record `dce3d778-6f52-4c27-8da0-c82d2f391b64`,

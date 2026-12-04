@@ -7,7 +7,7 @@ desc: |
   form of the construction erdosproblems.com accepted for Problem 457.
 license: unstated
 created: 2026-09-21T06:26:33Z
-updated: 2026-11-27T01:08:16Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # integer_sequences/anon_2026_primes_logarithmic_block_product
@@ -134,8 +134,8 @@ document, not read for this card.
   `theorem thm_main : Set.Infinite { n : ℕ | ∀ p : ℕ, p.Prime → p ≤ 2.1 * Real.log n → p ∣ F n }`
   (line 416) and
   `theorem erdos_457 : ∃ ε > (0 : ℝ), { n : ℕ | ∀ (p : ℕ), p ≤ (2 + ε) * Real.log n → p.Prime → p ∣ ∏ i ∈ Finset.Icc 1 ⌊Real.log n⌋₊, (n + i) }.Infinite`
-  (line 716) with $\varepsilon=0.1$ from `thm_main`; the file has no `sorry` and no
-  `axiom` declaration, and its closing `#print axioms` comments record
+  (line 716) with $\varepsilon=0.1$ from `thm_main`; the file has no `sorry` and
+  no `axiom` declaration, and its closing `#print axioms` comments record
   `propext`, `Classical.choice`, `Quot.sound` for both theorems. The
   `src/v4.29.1` copy (32,507 bytes) is retained in that repository.
 - `Jayyhk/erdos-lean`, `problems/457/Erdos457.lean` (29,306 bytes; file
@@ -143,12 +143,12 @@ document, not read for this card.
   2026-06-13): a header repeating the `Woett/Lean-files` account ("Lean
   version: leanprover/lean4:v4.24.0", Mathlib `f897ebcf`) and the same
   definitions `A_func` and `F`; read for its header and definitions only.
-- `google-deepmind/formal-conjectures`, `FormalConjectures/ErdosProblems/457.lean`
-  (2,493 bytes): the statement `erdos_457 : answer(True) ↔ ...` under
-  `category research solved` with a `sorry` body and a `formal_proof`
-  attribute naming `Woett/Lean-files` on `main`; the variants `qnk` and
-  `one_sub` are `research open`. The problem page's Formalization section
-  records this file at a pinned commit.
+- `google-deepmind/formal-conjectures`,
+  `FormalConjectures/ErdosProblems/457.lean` (2,493 bytes): the statement
+  `erdos_457 : answer(True) ↔ ...` under `category research solved` with a
+  `sorry` body and a `formal_proof` attribute naming `Woett/Lean-files` on
+  `main`; the variants `qnk` and `one_sub` are `research open`. The problem
+  page's Formalization section records this file at a pinned commit.
 
 None was built, kernel-checked or audited here; no statement-fidelity review
 exists beyond the verbatim match of `erdos_457` with the collection's

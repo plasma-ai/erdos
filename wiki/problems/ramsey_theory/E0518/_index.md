@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 518
@@ -42,22 +42,22 @@ paths. Two monochromatic paths of possibly different colors always cover the
 vertex set (Gerencsér and Gyárfás, 1967), which is why the same-color
 requirement is the point of the problem.
 
-**Status.** Bloom's catalog labeled the problem PROVED, and its curator credits
-Pokrovskiy, Versteegen and Williams with the affirmative answer. Here the
-problem stands as claimed, through the pending full claim of Chen and Chen
-described below. The erdosproblems.com label rested on the large-$n$ theorem,
-which is read here as settling the question for large $n$ only. The credited
-result is Theorem 1.3 of the paper of Pokrovskiy, Versteegen and Williams (J.
-Combin. Theory Ser. B 176 (2026), 551--560, refereed; the statement here follows
-arXiv v2 of 7 October 2025). It states the conclusion for all $n>20^{40}$. For
-$n\le20^{40}$ the paper proves only its Proposition 3.4 (p. 7): fewer than
-$\sqrt n+20^4$ monochromatic paths of one color always suffice. Its remark that
-$\sqrt n+10$ paths suffice for every $n$ is announced "with some additional
-technical effort", not proved. The statement for every $n\ge1$ is claimed in an
-unrefereed 2026 preprint of Chen and Chen. This preprint is the one entry of the
-erdosproblems.com proof-claims tab, and erdosproblems.com had not adopted it.
-Two claim pages record the results, their postings and their acceptance
-evidence, and the frontmatter standing derives from them.
+**Status.** Claimed: Pokrovskiy, Versteegen and Williams prove the statement for
+all $n>20^{40}$, and an unrefereed 2026 preprint of Chen and Chen claims it for
+every $n$. Bloom's catalog labeled the problem PROVED, and its curator credits
+Pokrovskiy, Versteegen and Williams with the affirmative answer. The
+erdosproblems.com label rested on the large-$n$ theorem, which is read here as
+settling the question for large $n$ only. The credited result is Theorem 1.3 of
+the paper of Pokrovskiy, Versteegen and Williams (J. Combin. Theory Ser. B 176
+(2026), 551--560, refereed; the statement here follows arXiv v2 of 7 October
+2025). It states the conclusion for all $n>20^{40}$. For $n\le20^{40}$ the paper
+proves only its Proposition 3.4 (p. 7): fewer than $\sqrt n+20^4$ monochromatic
+paths of one color always suffice. Its remark that $\sqrt n+10$ paths suffice
+for every $n$ is announced "with some additional technical effort", not proved.
+The statement for every $n\ge1$ is claimed in an unrefereed 2026 preprint of
+Chen and Chen. This preprint is the one entry of the erdosproblems.com
+proof-claims tab, and erdosproblems.com had not adopted it. Two claim pages
+record the results, their postings and their acceptance evidence.
 [[problems/ramsey_theory/E0518/claims/2024_09_05_pokrovskiy_versteegen_williams|Pokrovskiy, Versteegen and Williams 2024]]
 is accepted on the erdosproblems.com credit and the refereed publication, as a
 partial claim for every $n>20^{40}$.

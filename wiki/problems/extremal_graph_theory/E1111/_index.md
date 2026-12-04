@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T08:54:35Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1111
@@ -48,10 +48,10 @@ implication from $d(c,c)<\infty$ to $d(t,c)<\infty$ for all $t$. The statement
 is a conjecture; the erdosproblems.com label OPEN marks a problem that is open
 and not settled by a finite computation.
 
-**Status.** Open. Liu and Meng's pending full claim
+**Status.** Claimed: Liu and Meng's pending full claim
 ([[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|their claim page]])
-claims the answer no, so the standing derived from the claim pages is claimed.
-The most recent refereed treatment is
+claims the answer no, through triangle-free graphs that refute the statement for
+$t=3$ and $c=7$. The most recent refereed treatment is
 [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/problem_1_1|Problem 1.1]]
 of [NSS24] (J. Combin. Theory Ser. B 165 (2024), 211--222; cited in the arXiv v1
 text of March 2023). It restates the statement in erdosproblems.com's letters

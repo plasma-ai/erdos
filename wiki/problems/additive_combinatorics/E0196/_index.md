@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T06:48:05Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 196
@@ -27,14 +27,12 @@ arithmetic progression? In other words, given a permutation $x$ of $\mathbb{N}$
 must there be indices with either $i<j<k<l$ or $i>j>k>l$ such that
 $x_i,x_j,x_k,x_l$ are an arithmetic progression?
 
-**Status.** OPEN, the erdosproblems.com label, which erdosproblems.com describes
-as a question that no finite computation can settle. The derived standing
-departs from the label: the problem is solved and disproved, by the claim
-accepted on
-[[problems/additive_combinatorics/E0196/claims/2026_09_09_kruer_kohlmeyer|its claim page]].
-There is a permutation of $\mathbb{N}$ with no indices $i<j<k<l$ or $i>j>k>l$
-whose values form an arithmetic progression. So not every permutation contains a
-monotone four-term progression.
+**Status.** Solved: Kruer and Kohlmeyer's Lean proof
+([[problems/additive_combinatorics/E0196/claims/2026_09_09_kruer_kohlmeyer|claim page]])
+gives a permutation of $\mathbb{N}$ with no indices $i<j<k<l$ or $i>j>k>l$ whose
+values form an arithmetic progression, so not every permutation contains a
+monotone four-term progression. The erdosproblems.com label was OPEN, which
+erdosproblems.com describes as a question that no finite computation can settle.
 
 The status-defining source is a Lean proof certified by the bounty site
 Conjectures.io (record `e73b95f7-1d1b-42b5-a442-c07077741d73`). The bounty

@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-04T04:36:37Z
 ---
 
 # Problem 728
@@ -41,7 +41,7 @@ erdosproblems.com credits Barreto and ChatGPT-5.2 for a proof that, for any
 $0<C_1<C_2$, gives infinitely many triples with $b=n/2$, $a=n/2+O(\log n)$,
 $C_1\log n<a+b-n<C_2\log n$ and $a!\,b!\mid n!\,(a+b-n)!$. The result is
 recorded on the claim page
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|Barreto 2026]].
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|Barreto 2026]].
 The Lean qualifier refers to Aristotle's formalization of the ChatGPT-5.2
 argument. Barreto posted it, and Boris Alexeev shortened it in a repository of
 formalized Erdős problems. This corpus has not built it. Nothing about the
@@ -106,7 +106,7 @@ printed statement, which the accepted proofs answer a fortiori, and the
 claim pages state the intended reading they prove.
 
 Proofs. The accepted claim page
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|Barreto 2026]]
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|Barreto 2026]]
 records the AI-generated proof erdosproblems.com credits: an informal argument
 of ChatGPT-5.2 formalized by Harmonic's Aristotle and submitted by Kevin Barreto
 to the thread, with $n=2m$, $b=m$, $a=m+k$ and $k\asymp\log n$, where Kummer's

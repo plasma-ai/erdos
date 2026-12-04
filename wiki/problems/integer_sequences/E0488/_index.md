@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:55:35Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 488
@@ -73,20 +73,18 @@ same doubling question in the two divisibility readings, both answered no,
 and the forum items recorded under the Current assessment are partial
 positive results for restricted classes of $A$, not a restated question.
 
-**Status.** The erdosproblems.com label was FALSIFIABLE, which erdosproblems.com
-explains as an open problem that a finite counterexample could settle. It is
-recorded here as the erdosproblems.com label, not as the standing. The standing
-derives from the claim pages. The full claim of 5 September 2026 on the
+**Status.** Claimed: the full claim of 5 September 2026 on the
 erdosproblems.com proof-claim tab,
 [[problems/integer_sequences/E0488/claims/2026_09_05_gessel|Gessel's
-counterexample]], asserts a disproof. The statement is a universal statement
-over $A$, $n$ and $m$. The claim exhibits a counterexample built on the
-$257$-smooth integers in $(T,256T]$ at a scale $T=256^k$ with $k<4096$, a scale
-that its pigeonhole argument guarantees but does not name. erdosproblems.com has
-not reviewed or acted on that claim: its label and the commentary of 8 April
-2026 were unchanged on 2026-09-18. The claim's Lean file is neither built nor
-audited here, and no referee or named expert has examined it. So the claim is
-`claimed`, and the problem's standing is claimed, disproved.
+counterexample]], asserts a disproof. The erdosproblems.com label was
+FALSIFIABLE, which erdosproblems.com explains as an open problem that a finite
+counterexample could settle. The statement is a universal statement over $A$,
+$n$ and $m$. The claim exhibits a counterexample built on the $257$-smooth
+integers in $(T,256T]$ at a scale $T=256^k$ with $k<4096$, a scale that its
+pigeonhole argument guarantees but does not name. erdosproblems.com has not
+reviewed or acted on that claim: its label and the commentary of 8 April 2026
+were unchanged on 2026-09-18. The claim's Lean file is neither built nor audited
+here, and no referee or named expert has examined it.
 
 There are four partial claims. The first, of 20 March 2026, is
 [[problems/integer_sequences/E0488/claims/2026_03_20_chojecki|Chojecki's note]]

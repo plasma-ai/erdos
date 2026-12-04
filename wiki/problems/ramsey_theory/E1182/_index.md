@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1182
@@ -55,20 +55,19 @@ held). Chvátal's bound has no claim page: the 1980 bound $(17n+1)/15$ supersede
 it for every $n\ge4$, and for $n\le3$ the 1980 table gives the exact values, so
 it settles nothing the 1980 page does not.
 
-**Status.** Open, in the erdosproblems.com label, which attaches to the
-estimation problem. Subject to Brandt's pending bound, $F(n)$ is known to within
-a constant factor, between $17n/15$ and $84n$ for large $n$, but not
-asymptotically. $f(n)$ is not known to within a constant factor. Its bounds are
-$n^{3/2}(\log n)^{1/2}$ and $n^{3/2}\log n$ up to constants, a factor
-$(\log n)^{1/2}$ apart. The frontmatter's standing is derived from the claim
-pages. Two proof claims of September 2026 on the erdosproblems.com tab are
-recorded on their claim pages. One is a full claim by Qiyuan Gu asserting the
-order of $f(n)$ ([[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Gu 2026]]).
-The other is a partial claim by Pravar Kataria tightening the constants for
-$F(n)$
+**Status.** Claimed: Qiyuan Gu's pending full claim, described below, asserts
+that $f(n)$ has order $n^{3/2}(\log n)^{1/2}$. The erdosproblems.com label was
+OPEN, a label that attaches to the estimation problem. Subject to Brandt's
+pending bound, $F(n)$ is known to within a constant factor, between $17n/15$ and
+$84n$ for large $n$, but not asymptotically. $f(n)$ is not known to within a
+constant factor. Its bounds are $n^{3/2}(\log n)^{1/2}$ and $n^{3/2}\log n$ up
+to constants, a factor $(\log n)^{1/2}$ apart. Two proof claims of September
+2026 on the erdosproblems.com tab are recorded on their claim pages. One is a
+full claim by Qiyuan Gu asserting the order of $f(n)$
+([[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Gu 2026]]). The other is a
+partial claim by Pravar Kataria tightening the constants for $F(n)$
 ([[problems/ramsey_theory/E1182/claims/2026_09_28_kataria|Kataria 2026]]). Both
-are unreviewed, and the frontmatter's `claimed` standing is derived from the
-pending full claim. The closing question has the answer no if a 1996 preprint of
+are unreviewed. The closing question has the answer no if a 1996 preprint of
 Brandt is right that $F(n)<84n$ for all large $n$, since then $F(n)/n$ is
 bounded. The source is a preprint (Freie Universität Berlin, Preprint A 96-24),
 read in a converted copy that the library does not hold. The erdosproblems.com

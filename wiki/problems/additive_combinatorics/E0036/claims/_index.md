@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 36, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-04T06:09:59Z
 ---
 
 # problems/additive_combinatorics/E0036/claims
@@ -21,6 +21,10 @@ printed formulas.
 0.380876, the erdosproblems.com record. The certificate is not in the PDF, so
 the bound is claimed.
 
+[[problems/additive_combinatorics/E0036/claims/2026_06_29_price|2026_06_29_price]]: Liam Price submitted to the erdosproblems.com proof-claims tab on 2026-07-20 a
+partial proof claim, credited to GPT Pro, that the minimum overlap constant is
+at least 0.38055470. erdosproblems.com has not examined it, so it is claimed.
+
 [[problems/additive_combinatorics/E0036/claims/2026_06_30_kim_pilanci|2026_06_30_kim_pilanci]]: Kim and Pilanci (arXiv 2026) give a semidefinite strengthening of White's
 convex relaxation, found with AI agents and human review, and report the lower
 bound 0.37912. It is a preprint without outside review, so it is claimed.
@@ -28,10 +32,6 @@ bound 0.37912. It is a preprint without outside review, so it is claimed.
 [[problems/additive_combinatorics/E0036/claims/2026_07_12_russell|2026_07_12_russell]]: Russell's Zenodo paper (2026) certifies, by exact rational evaluation of
 explicit step functions, that the minimum overlap constant is below
 0.38085906. It is self-published without outside review, so it is claimed.
-
-[[problems/additive_combinatorics/E0036/claims/2026_07_20_price|2026_07_20_price]]: Liam Price submitted to the erdosproblems.com proof-claims tab on 2026-07-20 a
-partial proof claim, credited to GPT Pro, that the minimum overlap constant is
-at least 0.38055470. erdosproblems.com has not examined it, so it is claimed.
 
 [[problems/additive_combinatorics/E0036/claims/2026_09_19_drynshock|2026_09_19_drynshock]]: The user Drynshock submitted to the erdosproblems.com proof-claims tab on
 2026-09-19 a partial proof claim, credited to GPT 6 Pro, that the minimum

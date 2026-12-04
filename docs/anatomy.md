@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T01:22:27Z
-updated: 2026-12-04T03:33:51Z
+updated: 2026-12-04T06:36:27Z
 ---
 
 # anatomy
@@ -623,23 +623,25 @@ preferred, and a link that only points at a project uses the project URL.
 `published`, just before `submitted`, is the claim's date as the page name gives
 it: the earliest day the result was public, a preprint, arXiv posting or forum
 post included, and not the date a journal printed it, whose refereeing
-`evidence` records as `refereed`. It is written to the precision known:
-`YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only the month or the year is known,
-so that filling its missing parts with `01` gives the name's date. A claim not
-yet public, such as the project's own unreleased result, has `published: null`,
-and its page name carries the day the page was filed, which the check does not
-compare; its `links` are `[]` or list only postings that will be public by its
-release day, such as the project's formalization repository. On the day the
-claim is made public, `published` becomes that day, the page is renamed to it
-and its public postings are added. `links` is empty only while `published` is
-`null`. `claim_id`, just after `submitted`, is the claim's id on the site the
-claim was submitted to, so that the site can match the claim page to that claim;
-it is absent unless the site gave one, never `null`, and no two claim pages
-carry the same id. `submitted` is the date the claim was submitted to
-erdosproblems.com, as a proof claim or a forum post, to erdosproblems.ai, as a
-proof claim, or to the Palomar registry: the date its **Submission note** gives,
-as `YYYY-MM-DD`, and `null` when no such submission is known. On this
-repository's claim pages, `claim_id` is the claim's id on erdosproblems.ai.
+`evidence` records as `refereed`. A public registration that describes the
+result, such as a registry entry, counts as the day it was public. It is written
+to the precision known: `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only the month
+or the year is known, so that filling its missing parts with `01` gives the
+name's date. A claim not yet public, such as the project's own unreleased
+result, has `published: null`, and its page name carries the day the page was
+filed, which the check does not compare; its `links` are `[]` or list only
+postings that will be public by its release day, such as the project's
+formalization repository. On the day the claim is made public, `published`
+becomes that day, the page is renamed to it and its public postings are added.
+`links` is empty only while `published` is `null`. `claim_id`, just after
+`submitted`, is the claim's id on the site the claim was submitted to, so that
+the site can match the claim page to that claim; it is absent unless the site
+gave one, never `null`, and no two claim pages carry the same id. `submitted` is
+the date the claim was submitted to erdosproblems.com, as a proof claim or a
+forum post, to erdosproblems.ai, as a proof claim, or to the Palomar registry:
+the date its **Submission note** gives, as `YYYY-MM-DD`, and `null` when no such
+submission is known. On this repository's claim pages, `claim_id` is the claim's
+id on erdosproblems.ai.
 
 The body of a claim page is a series of sections, each opening with a bold
 label, in an order the pages share. **Claim.** comes first and states the result
@@ -744,6 +746,10 @@ in theory, while an approach to it belongs in research. Source results retain
 their canonical library homes and labels; project arguments have their own
 native mathematical owners.
 
+Prose names the tree under `wiki/` the mathematics wiki and by no other name.
+"The corpus" means all the mathematics the repository holds, the library
+included.
+
 The separate wiki under `docs/` records repository rules and conventions. It
 extends `AGENTS.md` and is read as needed for the work at hand. Update the
 relevant guidance in the same change as the convention it describes. `AGENTS.md`
@@ -815,10 +821,13 @@ page navigation under [[math_authoring]].
 - **The project's results are credited to Plasma AI.** Plasma AI is the name the
   project uses for itself: a claim of its own lists `Plasma AI` as its author,
   and the corpus credits its own results and checks to Plasma AI, never to a
-  person. Acceptance prose names the project's reviewer, for a review or a
-  sign-off, as "Jacob Parish at Plasma AI", and an agent reviewer by role and
-  model, as [[verification]] "Independence and the assignment" states for review
-  records.
+  person. The project has a claim page on each problem where it has a result on
+  that problem's own question, whether or not the result settles the problem;
+  the shared Problems and claims section states only the settling case, and each
+  such page is filed under that section's scoping rules. Acceptance prose names
+  the project's reviewer, for a review or a sign-off, as "Jacob Parish at Plasma
+  AI", and an agent reviewer by role and model, as [[verification]]
+  "Independence and the assignment" states for review records.
 
 #### Page layout
 
@@ -1049,10 +1058,13 @@ Statement (...)", the parentheses naming the variant and the page's reading.
   canonical `<stem>.md` beside each PDF is a faithful conversion of the paper:
   the one place the paper's own words are kept in full, distinct from the card
   and result pages written in the corpus's own words. A hand-made transcription
-  already at that name is kept as it stands. Since the converter is not
-  distributed, a contributor supplies that transcription by hand, in Markdown
-  faithful to the PDF, and only for a work the library holds under an open
-  license.
+  already at that name is kept as it stands. A colophon, the publisher's notice
+  printed on a paper's pages, is never removed from a transcription by hand;
+  where the sources of a held file's license terms disagree, the order that
+  `library/_index.md` gives decides which term governs. Since the converter is
+  not distributed, a contributor supplies that transcription by hand, in
+  Markdown faithful to the PDF, and only for a work the library holds under an
+  open license.
 - **Result pages take the paper's own label.** `theorem_1`, `lemma_2_3`,
   `corollary_4`; `conjecture_p30` for an unnumbered statement on page 30; a
   descriptive name such as `main_theorem` when the paper gives none. Each page
@@ -1062,9 +1074,10 @@ Statement (...)", the parentheses naming the variant and the page's reading.
 - **Result pages are written here, not copied.** State the result in the
   corpus's own words with the paper's hypotheses and ranges intact, point to the
   proof or sketch it in the corpus's words, and quote at most a short attributed
-  phrase where the exact wording matters. Digests and a card's Bears-on rows
-  follow the same rule; only the PDF and a transcription beside it carry the
-  paper's text.
+  phrase where the exact wording matters. A quotation, here or on any page,
+  gives the print's words exactly within its quotation marks and marks each
+  misprint it keeps with [sic]. Digests and a card's Bears-on rows follow the
+  same rule; only the PDF and a transcription beside it carry the paper's text.
 - **The PDF is canonical.** Result pages cite it by page and theorem number, and
   when a transcription disagrees with the PDF, the PDF wins.
 - **Identify source versions.** When the published paper or a later manuscript

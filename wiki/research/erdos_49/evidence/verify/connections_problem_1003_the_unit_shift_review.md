@@ -9,7 +9,7 @@ desc: |
   direction clause of the obstruction (S5a) is refuted-as-stated. One
   required correction, two notes.
 created: 2026-09-28T18:14:47Z
-updated: 2026-09-28T20:43:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -37,7 +37,7 @@ updated: 2026-09-28T20:43:42Z
   3.1 and 3.3 pages), Graham, Holt and Pomerance (card, Theorem 2 and
   Theorem 4 pages), Erdős, Pomerance and Sárközy II (card, Theorem 2
   page), Ford 2020 (card, Theorem 1 page) and Li 2026 (card, Corollary 1.5
-  and Theorem 1.4 pages); the held PDFs on their text layers: the
+  and Theorem 1.4 pages); the PDFs on their text layers: the
   Pollack--Pomerance--Treviño manuscript pp. 5--6, Ford 2020 pp. 1--4
   (p. 2 also as a page image), Erdős--Pomerance--Sárközy II printed
   p. 253, Li 2026 pp. 2--3; `docs/verification.md` sections "Grading and
@@ -45,6 +45,7 @@ updated: 2026-09-28T20:43:42Z
   "Whole-claim report" and "Audit checklist", `docs/approach_vetting.md`,
   `docs/evidence.md` section "Source fidelity" and
   `docs/math_authoring.md`.
+
 - Exposures: the E1003 page has no "## Statement" heading; its statement
   sits in the preamble, which also carries the one-line site status
   ("Open"), the source line, the reference list and the formalization
@@ -144,7 +145,7 @@ $n=j(((j+k)/g)r+1)$ satisfies $\varphi(n)=\varphi(n+k)$.
   by Ford, since his paper is not held. The sentence relaying the problem
   page's current assessment could not be checked against that text, which
   is outside this review's read set; the mathematical content it relays
-  (Li's Corollary 1.5, Ford's Theorem 1) matches the held sources.
+  (Li's Corollary 1.5, Ford's Theorem 1) matches the sources.
 
 ## Weakest steps
 
@@ -214,9 +215,10 @@ $\varphi(n)=\varphi(n+1)$", which is exactly what S5b asserts.
   statement, "Are there infinitely many solutions to $\phi(n)=\phi(n+1)$";
   they agree. The relayed descriptions of Li's Corollary 1.5 (an upper
   bound at the unit shift) and of Ford's Theorem 1(a) (infinitude whenever
-  $442720643463713815200\mid k$, an even modulus) match the held sources.
+  $442720643463713815200\mid k$, an even modulus) match the sources.
   The claim about what the assessment "records", and its date, cannot be
   attacked inside the read set. Attack failed.
+
 - **S2.** Three attacks: exhibit a solution of $\varphi(n)=\varphi(n+1)$
   of the Theorem A form, which W1 rules out; place $k=1$ outside the range
   of (T1), impossible since the range contains every natural number up to
@@ -245,7 +247,7 @@ $\varphi(n)=\varphi(n+1)$", which is exactly what S5b asserts.
 - **S6.** First, equal radicals force $k$ even: if $k$ is odd then $j$ and
   $j+k$ have different parity, so $2$ divides exactly one of them and their
   prime supports differ; this uses only $j\ge1$. Second, the attribution
-  to Ford was checked against the held PDF. Ford's Lemma 1 (p. 2) is
+  to Ford was checked against the PDF. Ford's Lemma 1 (p. 2) is
   Theorem A, and the text after it says that for odd $k$ there are no such
   $j$. Theorem 1 is proved (p. 4) through Lemma 3: with $a'=a/\gcd(a,b)$,
   $b'=b/\gcd(a,b)$ and $s$ the product of the primes dividing $a'b'$, the
@@ -257,22 +259,25 @@ $\varphi(n)=\varphi(n+1)$", which is exactly what S5b asserts.
   equal-radical reason the section names; his Theorems 2 and 3 also
   produce only multiples of even numbers or simultaneous equations at
   shifts $\ell h_i$, none at $k=1$. Attack failed.
+
 - **S7.** Follows from S4 and S6. Attack failed.
 
 ## Premises
 
 - **(T1), Theorem 3.1 of Pollack, Pomerance and Treviño.** Interface: an
   absolute $x_0$; $P_1(x;k)<x/\exp((\log x)^{1/3})$ for $x>x_0$, uniformly
-  for natural numbers $k\le\exp((\log x)^{1/3})$. Held: the 17-page author
+  for natural numbers $k\le\exp((\log x)^{1/3})$. Not held in the library: the
+  17-page author
   manuscript, statement and sketch on p. 6, read on the text layer. The
   reconstruction page was read in full; it records the sketch, one written
   deduction, and an unreconstructed case; treated as established at that
   standing. Used here at $k=1$ only.
 - **Theorem A (Graham, Holt and Pomerance, Theorem 1) and the split
-  $P=P_0+P_1$.** Interface as restated above. Held: quoted on the
-  manuscript's p. 5, read on the text layer; the corpus's verification on
+  $P=P_0+P_1$.** Interface as restated above. Not held in the library: quoted on
+  the manuscript's p. 5, read on the text layer; the corpus's verification on
   the Theorem 3.3 page was read. The Graham--Holt--Pomerance PDF was not
   opened; its card and its Theorem 2 and 4 pages were read.
+
 - **Theorem 1.2 page, step 2.** $P_0(x;k)=0$ for odd $k$; re-derived in
   W1. Read in full.
 - **(L4), Lemma 4.1, and Lemma 5.1.** Not consumed by the section; their
@@ -287,16 +292,18 @@ $\varphi(n)=\varphi(n+1)$", which is exactly what S5b asserts.
   were read on the page.
 - **Erdős, Pomerance and Sárközy (1987), Theorem 2.** Interface: for large
   $x$, at most $x/\exp\{(\log x)^{1/3}\}$ solutions $n\le x$ of
-  $\varphi(n)=\varphi(n+1)$. Held: printed p. 253 read on the text layer;
-  card and Theorem 2 page read.
+  $\varphi(n)=\varphi(n+1)$. Not held in the library: printed p. 253 read on the
+  text layer; card and Theorem 2 page read.
 - **Li (2026), Corollary 1.5.** Interface:
   $\#\{n\le x:\varphi(n)=\varphi(n+1)\}\ll x\exp\{-(\tfrac12-o(1))(\log x\log_2x)^{1/2}\}$
-  as $x\to\infty$. Held: arXiv v2, p. 3 read on the text layer; p. 2 read
+  as $x\to\infty$. Not held in the library: arXiv v2, p. 3 read on the text
+  layer; p. 2 read
   for its quotation (1.1) of Yamada's bound; card, Corollary 1.5 and
   Theorem 1.4 pages read. A preprint; used only as the stated bound.
 - **Ford (2020), Theorem 1, Lemma 1 and Lemma 3.** Interfaces as used in
-  the attack on S6. Held: arXiv v5, pp. 1--4 read on the text layer and
-  p. 2 as a page image; card and Theorem 1 page read.
+  the attack on S6. Not held in the library: arXiv v5, pp. 1--4 read on the text
+  layer and p. 2 as a page image; card and Theorem 1 page read.
+
 - **Yamada.** Not held. His bound is taken from Li's (1.1) and Ford's p. 2,
   which agree.
 - **Problem 1003.** Statement read from the page preamble.
@@ -345,7 +352,8 @@ $\varphi(n)=\varphi(n+1)$", which is exactly what S5b asserts.
 
 - S1: refutation-failed. The statement matches the problem page; the
   relayed assessment content is outside the read set except for its
-  mathematical descriptions, which match the held sources.
+  mathematical descriptions, which match the sources.
+
 - S2: refutation-failed. $P(x;1)=P_1(x;1)<x/\exp((\log x)^{1/3})$ for
   $x>x_0$ follows from (T1) at $k=1$ and W1; the ordering against Yamada's
   and Li's bounds holds (W2).
@@ -362,7 +370,7 @@ $\varphi(n)=\varphi(n+1)$", which is exactly what S5b asserts.
 
 Limitations. The sentence relaying the problem page's current assessment
 was not checked against that text, which this review was not allowed to
-read. Yamada's paper is not held; his bound was taken from two held
+read. Yamada's paper is not held; his bound was taken from two
 quotations that agree. The proof sketch behind (T1) was not re-derived;
 at $k=1$ the bound rests independently on the 1987 theorem. The
 Graham--Holt--Pomerance PDF was not opened, since Theorem A enters only

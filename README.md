@@ -104,7 +104,7 @@ The tooling requires [uv](https://docs.astral.sh/uv/) and Python 3.11 to 3.14.
 Lean work also needs [elan](https://github.com/leanprover/elan); see
 [lean/README.md](lean/README.md). From the repository root, set up the
 environment, the pre-commit hooks and the wiki merge drivers, then run the
-repository gate:
+repository gate, adding `--lean` when you change `lean/`:
 
 ```sh
 uv sync --locked --group test --group lint --group type

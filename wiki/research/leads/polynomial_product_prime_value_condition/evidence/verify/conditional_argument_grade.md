@@ -5,7 +5,7 @@ desc: |
   Pass with named corrections solely for a disclosed non-blind source
   reading; full findings, exact subjects and no whole-claim tier credit.
 created: 2026-09-10T06:14:59Z
-updated: 2026-12-04T01:57:07Z
+updated: 2026-12-04T04:48:48Z
 ---
 
 ***
@@ -25,7 +25,7 @@ by role and date only.
 
 The original graded reading report, its receipt and the original grade
 remain unchanged in working storage; their full mathematical content and
-findings are retained here without depending on those private files.
+findings are retained here without depending on those working files.
 
 The grader verified both original reports' identities and independently
 checked the declared native subjects:
@@ -44,7 +44,7 @@ native filing author. No mathematical programs were executed.
 
 ## Full grading findings
 
-The numbering retains the original grader's 28 findings. Original private
+The numbering retains the original grader's 28 findings. Original working
 file/line references are replaced by the corresponding sections of the
 [[research/leads/polynomial_product_prime_value_condition/evidence/verify/conditional_argument_reading|retained reading]]
 and [[research/leads/polynomial_product_prime_value_condition/evidence/verify/source_reading|source-reading record]].

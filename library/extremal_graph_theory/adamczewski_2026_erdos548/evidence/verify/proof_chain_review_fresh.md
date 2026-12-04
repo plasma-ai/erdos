@@ -6,7 +6,7 @@ desc: |
   (marked count, Lemmas 1 and 2, rooted word bound, Theorem 1, tree Ramsey
   corollary) as they stood on 2026-09-18T07:24:04Z: refutation-failed.
 created: 2026-09-18T08:01:08Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 ***
@@ -325,11 +325,12 @@ Nothing in the pages presents a conditional conclusion as unconditional.
   their proofs use no repository claim; no dependency reading at verdict
   filing is required.
 - **External source: the PDF.** *A Counting Proof for Erdős Problem 548*,
-  preliminary exposition, the retained canonical PDF (five pages; the
-  repository's held copy). Interface: the pages reconstruct its Theorem 1,
+  preliminary exposition, the retained canonical PDF (five pages; the library
+  does not hold it). Interface: the pages reconstruct its Theorem 1,
   Lemma 1, Lemma 2, equations (1)–(2) and the induction of §4. Reading
   depth: proof verified for the whole paper, against the extracted text
   layer and the rendered pages 2–3.
+
 - **External source: the pinned Lean module.** Statements read statically
   and compared: `full_word_base_count` is the count
   $(n-1)!\cdot2e(G)$ of all marked states; `rooted_word_leaf_move_count`

@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 776
@@ -39,13 +39,13 @@ that way. He and Tang's bounds, which give $n_0(r)=2r+o(r)$ together with the
 exact values at $r=2$ and $r=3$, answer it in that sense; the exact threshold
 for every $r$, which Thiim claims, is a sharper answer.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 10
-April 2026). The derived standing is claimed, with the claim answered, from two
-pending full claims. The first is
+**Status.** Claimed: two pending full claims assert bounds and exact values for
+the threshold $n_0(r)$. The first is
 [[problems/set_systems/E0776/claims/2026_02_10_he_tang|He and Tang 2026]], whose
 bounds give $n_0(r)=2r+o(r)$, with the exact values at $r=2$ and $r=3$. The
 second is [[problems/set_systems/E0776/claims/2026_07_17_thiim|Thiim 2026]],
 which claims the exact threshold for every $r\ge4$. Neither claim is accepted.
+Bloom's catalog labeled the problem OPEN (page last edited 10 April 2026).
 
 **Source.** [erdosproblems.com/776](https://www.erdosproblems.com/776), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #776,

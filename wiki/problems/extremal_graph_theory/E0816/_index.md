@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 816
@@ -78,14 +78,14 @@ that reading contradicts the erdosproblems.com remark that $K_{n,n+1}$ shows
 $n^2+n$ edges do not suffice, since two same-side vertices of $K_{n,n+1}$ are
 joined by a two-edge path; so it is not erdosproblems.com's.
 
-**Status.** PROVED. This is the erdosproblems.com label, and it rests on the
-commentary's credit to [ChMa25], whose theorem needs $n\ge600$. The derived
-standing is claimed, proved, because the range $3\le n\le599$ rests on [LiZe25]
-alone. The modified Statement is proved for $n\ge600$ by Theorem 2 of [ChMa25]
-(J. Combin. Theory Ser. B 179 (2026), 1--18; refereed; cited from arXiv v1). The
-theorem proves it in a stronger form: $K_{n,n+1}$ is the only graph with $2n+1$
-vertices and at least $n^2+n$ edges without such a pair. It is recorded as an
-accepted partial claim on
+**Status.** Claimed: Liu and Zeng's preprint [LiZe25] claims the whole modified
+Statement, for every $n\ge2$, and the range $3\le n\le599$ rests on it alone.
+The erdosproblems.com label was PROVED, resting on the commentary's credit to
+[ChMa25], whose theorem needs $n\ge600$. The modified Statement is proved for
+$n\ge600$ by Theorem 2 of [ChMa25] (J. Combin. Theory Ser. B 179 (2026), 1--18;
+refereed; cited from arXiv v1). The theorem proves it in a stronger form:
+$K_{n,n+1}$ is the only graph with $2n+1$ vertices and at least $n^2+n$ edges
+without such a pair. It is recorded as an accepted partial claim on
 [[problems/extremal_graph_theory/E0816/claims/2025_03_25_chen_ma|Chen and Ma's claim page]].
 The preprint [LiZe25] (arXiv:2505.00523v2, August 2025) states the same theorem
 for every $n\ge2$ (its Theorem 1.3). That is the whole modified Statement, and

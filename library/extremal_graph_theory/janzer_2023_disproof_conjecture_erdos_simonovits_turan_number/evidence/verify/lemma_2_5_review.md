@@ -5,7 +5,7 @@ desc: |
   Retains the bounded review of the corrected sufficient constant in Lemma 2.5
   and its propagation through Lemma 2.16.
 created: 2026-09-16T20:10:00Z
-updated: 2026-10-07T12:50:33Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 ***
@@ -55,8 +55,8 @@ those files. The repair proves the conclusion of Lemma 2.5 under the stronger
 sufficient hypothesis with constant $2^{26}$. It does not establish the
 retained source's weaker printed $2^{20}$ hypothesis.
 
-The retained primary is arXiv:2109.06110v2 (207272 bytes, held in Git LFS). I
-visually inspected the following renders of that PDF:
+The retained primary is arXiv:2109.06110v2 (207272 bytes; the library does not
+hold it). I visually inspected the following renders of that PDF:
 
 - p. 2, Definition 1.5 and Theorem 1.6;
 - p. 4, Lemmas 2.2--2.5 and the full printed proof of Lemma 2.5;

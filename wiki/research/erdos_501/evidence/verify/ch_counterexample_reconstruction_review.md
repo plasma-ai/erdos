@@ -7,7 +7,7 @@ desc: |
   reconstructed argument is sound, with one required correction (a boundary
   quantifier in the iteration sentence), one suggestion and two notes.
 created: 2026-09-28T06:04:35Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -23,8 +23,8 @@ commission.
 Subject: path `wiki/research/erdos_501/ch_counterexample_reconstruction.md` as
 it stood at 2026-09-28T05:03:27Z, read whole as of that time.
 
-Artifacts, read from the folder-name PDFs held beside the two cards as of the
-same time:
+Artifacts, read from the folder-name PDFs beside the two cards as of the same
+time (the library holds Glazer's and not Lee's):
 
 - Glazer, draft rev10, held by
   [[../library/set_theory/glazer_2026_erdos_problem_501_after_adding_random_reals/_index|Glazer (2026)]],
@@ -36,7 +36,8 @@ same time:
   only to confirm that no other definition of $\prec$, $P$ or independence
   intervenes (the draft uses $\prec$ once, on p. 8, and never defines it).
   Page images rendered: pp. 1, 2 and 8; pp. 1 and 8 were viewed.
-- Lee, second version, date line "June 1, 2026", held by
+- Lee, second version, date line "June 1, 2026", which the library does not
+  hold, of
   [[../library/set_theory/lee_2026_relative_independence_erdos_problem_501/_index|Lee (2026)]],
   6 physical pages numbered 1--6. Physical pp. 5--6 (Appendix A) read
   clause by clause in the text layer and on rendered page images; physical
@@ -201,16 +202,18 @@ uses only $n>|x_0|$, so the reconstruction survives with F1 corrected.
   infinite subset of a well-ordered set has an initial segment of order
   type $\omega$; for every real $t$ there is an integer $n>t$.
 - The definition of independence and of $P$: Glazer p. 1 (abstract and the
-  display defining $\mathrm{Free}_\omega$) and Lee p. 1 (Section 1), both
-  held and read clause by clause; the problem page's Statement paragraph
+  display defining $\mathrm{Free}_\omega$) and Lee p. 1 (Section 1), both read
+  clause by clause (the library holds Glazer's draft and not Lee's); the problem
+  page's Statement paragraph
   states the same first question. Interface used: $P$ is the universal
   statement over all families of bounded sets of outer measure below one;
   one family with no infinite independent set refutes it.
-- No theorem is imported. The two held write-ups are the sources of the
+- No theorem is imported. The two write-ups are the sources of the
   construction and both are read at the cited pages; Hechler's 1972 note,
   to which both attribute the result, is not held, and the page says so
   and proves the claim directly rather than citing it. No local claim page
   is consumed.
+
 - Explicit assumptions on the page beyond CH: none. The page assumes
   nothing about the second question of the problem or about the theorem
   pages that consume it.
@@ -269,7 +272,7 @@ The argument as reconstructed: sound. Each deduction was re-derived above;
 the false instance of the iteration sentence at $n=0$ is not used by the
 step that reaches the contradiction.
 
-Limitations: the review covers only this page against the two held
+Limitations: the review covers only this page against the two
 write-ups. Hechler's 1972 note is not held, so whether the written-out
 family is his is not decided here. The two pointers into the problem page,
 that it records the open attribution question and that it records the same

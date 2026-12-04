@@ -519,7 +519,7 @@ without affecting the verdict.
    handoff to discover a proof gap, and a corpus page should not point at
    non-durable working storage. The grader recommends deleting the clause.
 8. The reviewer found the original saved-thread locator provenance-only
-   because its repository was not identified. The private locator is redacted
+   because its repository was not identified. The working locator is redacted
    here; see the public post anchors in the premises
    section.
 9. $W_4=\{1,2,4,8\}$ comes from post 8701 and the heredity fact is stated in

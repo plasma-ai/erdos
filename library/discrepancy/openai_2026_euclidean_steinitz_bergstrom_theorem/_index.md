@@ -9,12 +9,18 @@ desc: |
   corollaries are not; background for Problem 178.
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-11-27T01:08:16Z
+updated: 2026-12-04T05:55:31Z
 ---
 
 # discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem
 
 [[discrepancy/_index|..]]
+
+[[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/evidence/_index|evidence/]]: The held part of the release's Lean formalizations that three developments
+need, this card's, the plane-coloring bounds and the weak pinned distance
+theorem, with the card's own build configuration, the script that rebuilds
+and replays them, and the record of the replay of this card's development
+on 2026-12-04.
 
 [[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/theorem_1_1|theorem_1_1]]: The prescribed-order signing theorem, formally verified here: every finite
 sequence in the Euclidean unit ball of $\mathbb R^d$ has signs for which all
@@ -88,12 +94,15 @@ outside that statement. This account was read from the release's catalog; the
 next paragraph records what is formally verified here. A Lean file is a formal
 statement about the release's own definitions, not a proof of the Erdős problem.
 
-Formal verification. This corpus's verification built
+Formal verification. On 2026-12-04 this corpus rebuilt
 `OAI.EuclideanSteinitzBergstrom.main` at the release revision named above with
-the toolchain `leanprover/lean4:v4.34.1` and checked its axioms, which are
-exactly `propext`, `Classical.choice` and `Quot.sound`, with no `sorry`; its
-fingerprint was found identical to the comparator challenge. Compared clause by
-clause with the statements of
+the toolchain `leanprover/lean4:v4.34.1`, offline in a sandbox. Comparator
+accepted it against the release's challenge, its whole dependency closure was
+replayed in the kernel from an empty environment with the type the challenge
+writes, and its axioms are exactly `propext`, `Classical.choice` and
+`Quot.sound`, with no `sorry`
+([[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/evidence/verify/replay_receipt|replay receipt]]).
+Compared clause by clause with the statements of
 [[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/theorem_1_1|Theorem 1.1]]
 and
 [[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/theorem_1_2|Theorem 1.2]],

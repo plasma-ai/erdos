@@ -5,7 +5,7 @@ desc: |
   Records the independent deductions, attempted refutation and source
   interfaces for the finite concentration and conditional amplifier proofs.
 created: 2026-09-10T10:45:33Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -872,8 +872,8 @@ consumer.
   taken verbatim from each page's frontmatter `desc`. The only other change is
   the generator-owned `updated` field.
 
-- No newly introduced private operational locator or attribution marker was
-  found. The reviewer scanned the six frozen payloads for private paths,
+- No newly introduced working operational locator or attribution marker was
+  found. The reviewer scanned the six frozen payloads for working paths,
   operational identifiers and excluded-material references. Reported hits were
   either incidental substrings inside mathematical notation or ordinary words,
   or unchanged baseline prose: the source index's private-source note at line

@@ -7,7 +7,7 @@ desc: |
   argument is sound, with no required corrections, one suggested wording change
   and two notes.
 created: 2026-09-28T05:29:34Z
-updated: 2026-09-28T08:36:15Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -26,7 +26,8 @@ stood on 2026-09-28T05:03:27Z, read from the committed text as
 working-tree copy at the time of the review is byte-identical to the frozen
 text.
 
-Source artifact: the sixteen-page arXiv v3 PDF held under the library card
+Source artifact: the sixteen-page arXiv v3 PDF, which the library does not hold,
+of the library card
 [[../library/primes/tao_2023_convergence_alternating_series_erdos_assuming_hardy/_index|Tao (2023)]],
 whose provenance paragraph records the version. Physical pages 6 and 8
 (printed 6 and 8) were read in full at two depths: text extraction with the
@@ -225,13 +226,14 @@ so the attack lands on the source, not on the page.
 - **Ratio of consecutive binomial coefficients**,
   $\binom N{k+1}=\binom Nk\frac{N-k}{k+1}$ for $0\le k\le N$. Standard; used
   by the page at $k=r+1$ for $r+1\le N$, with the boundary $k=N$ checked.
-- **Held source.** Tao (2023), arXiv v3: Lemma 3.1 with its proof, physical
+- **Source.** Tao (2023), arXiv v3: Lemma 3.1 with its proof, physical
   and printed p. 6; the display after "From Lemma 3.1 we have", physical and
   printed p. 8. Read in full at both depths named above. The source's proof
   is a sketch; the page supplies every step and labels the two places where
   it departs from the source's text (the turning point and the odd case).
   Interface used: the lemma's statement only; the p. 8 display is a consumer,
   quoted for comparison.
+
 - **Local claims consumed.** None. The page cites no `L`-claim and no sibling
   reconstruction as an input; its standing is author-recorded, and this
   review leaves it so.

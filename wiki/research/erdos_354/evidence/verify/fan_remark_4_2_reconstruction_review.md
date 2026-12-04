@@ -2,11 +2,11 @@
 name: research/erdos_354/evidence/verify/fan_remark_4_2_reconstruction_review
 title: "Independent review of the Fan Remark 4.2 reconstruction"
 desc: |
-  The reconstruction of Fan's Remark 4.2 is faithful to the held v5 PDF and
+  The reconstruction of Fan's Remark 4.2 is faithful to the v5 PDF and
   its argument is sound; no required corrections, three suggested edits and
   two notes.
 created: 2026-09-28T05:42:29Z
-updated: 2026-09-28T08:25:19Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -232,30 +232,35 @@ bases. No attack succeeded against the mathematics.
 
 ## Premises
 
-- **Definition (1.8) of $M_2^*$ (v5, p. 4).** Held; read clause by clause in
+- **Definition (1.8) of $M_2^*$ (v5, p. 4).** Not held in the library; read
+  clause by clause in
   the PDF. Interface used: the antecedent $M_2^*=2$ means that every
   $A\subseteq\mathbb N$ satisfying (1.5) with at least two elements in
   $(2^k,2^{k+1}]$ for every sufficiently large $k$ is strongly complete; the
   minimality in "least" is not used. This is the only imported statement the
   deduction consumes.
 - **Definitions (1.1), (1.5), (1.9), dyadic equivalence, dyadic rational,
-  complete, strongly complete (v5, pp. 2--4).** Held; clause by clause; the
+  complete, strongly complete (v5, pp. 2--4).** Not held in the library; clause
+  by clause; the
   page's renderings match, with $\theta\in\mathbb R\setminus\mathbb Z$ for
   $\theta\in\mathbb T\setminus\{0\}$.
-- **Hegyvári's conjecture as the source records it (v5, p. 4).** Held at
-  statement level; the page cites it only through the source, and Hegyvári's
-  paper is not held and not needed.
-- **Theorem 1.1 (v5, pp. 3--4) and Corollary 1.2 (p. 4).** Held; read at
+- **Hegyvári's conjecture as the source records it (v5, p. 4).** Not held in the
+  library; at statement level; the page cites it only through the source, and
+  Hegyvári's paper is not held and not needed.
+- **Theorem 1.1 (v5, pp. 3--4) and Corollary 1.2 (p. 4).** Not held in the
+  library; read at
   statement level; standing: statements of a preprint, imported and named as
   such by the page. They are used only in the Scope paragraph for
   $M_2^*\le5$, not in the deduction. The page's restatement omits the
   source's "let $M\ge M_\rho$ be an integer"; harmless for a statement used
   as context, since the real-$M$ form follows from the integer form applied to
   $\lceil M\rceil$.
-- **Remark 4.1 of v5 (pp. 19--20), base-two case.** Held; read at statement
+- **Remark 4.1 of v5 (pp. 19--20), base-two case.** Not held in the library;
+  read at statement
   level; supplies $M_2^*\ge u_2=2$ for the Scope paragraph only; the page's
   cross-link to its reconstruction resolves and that page's Statement section
   states the same fact.
+
 - **Elementary facts, supplied without citation.**
   $\lfloor2x\rfloor-2\lfloor x\rfloor\in\{0,1\}$; $\|x+y\|\le\|x\|+\|y\|$ and
   $\|2x\|\le2\|x\|$ on $\mathbb R/\mathbb Z$; $\|n\theta\|$ depends only on
@@ -315,7 +320,7 @@ read as the rescaled $\alpha$, and its conclusion $H_1(A)=\{0\}$ as condition
 (1.5), the form the definition of $M_2^*$ uses."
 
 **F5.** Severity: suggested. Location: Source paragraph, "Read in the
-canonical conversion beside the held v5 PDF, which was not itself opened for
+canonical conversion beside the v5 PDF, which was not itself opened for
 this page". Defect: the source-fidelity rule reads statements, formulas and
 proof details against the canonical PDF when one is held; the page records
 that it did not. The disclosure is honest, and this review compared the
@@ -331,7 +336,7 @@ conversion beside it as the text layer."
 definitions, the observation, Theorem 1.1 and Corollary 1.2, and every
 locator (v5 physical and printed p. 20 for the remark; pp. 2--4 for the
 definitions and the introduction's results; v4 p. 19 for the earlier label)
-match the held PDF; nothing the source proves is altered or strengthened, and
+match the PDF; nothing the source proves is altered or strengthened, and
 the Standing paragraph claims author-recorded standing only.
 
 **The argument as reconstructed: sound.** Steps 1--4 and the observation

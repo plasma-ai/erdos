@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:53:01Z
-updated: 2026-12-04T01:47:33Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Reviews and grade of the Problem 1219 reconstructions
@@ -98,7 +98,7 @@ and one for
 [[research/erdos_1219/corollary_1_3_reconstruction|the Corollary 1.3 page]]
 ([[research/erdos_1219/evidence/verify/corollary_1_3_reconstruction_review|review]]),
 each by a reviewer in a fresh context under a refutation charge against the
-held scan of Shelah (1975), and one
+scan of Shelah (1975), and one
 [[research/erdos_1219/evidence/verify/grade|distinct grade]] by a grader
 distinct from the author and from the three reviewers. All three reports
 pass; the grade accepts four corrections (C1 to the lemma page, C2 to C4 to
@@ -118,3 +118,8 @@ assigns no tier.
 The lead page
 `wiki/research/leads/triple_canonization_for_hajnal_conjecture/_index.md` that
 the connections grade and the Conjecture 1A review read is not held.
+
+In the filed reviews and grades, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

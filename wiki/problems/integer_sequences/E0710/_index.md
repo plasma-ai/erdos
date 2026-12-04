@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 710
@@ -37,14 +37,13 @@ their $f(n,n)+1$. Their example $f(10)=24$ is erdosproblems.com's $f(10)=15$,
 the OEIS value (recomputed here). The shifts do not affect the asymptotic bounds
 below. The erdosproblems.com source keys are [ErPo80] and [Er92c].
 
-**Status.** Labeled OPEN on erdosproblems.com at the access of 2026-10-06. The
-standing is `claimed`. It derives from the pending full claim of 23 September
-2026 on
-[[problems/integer_sequences/E0710/claims/2026_09_23_turturean|its claim page]],
-which asserts $f(n)\sim(\sqrt2/e)\,n\sqrt{\log n}$. That claim was elicited from
-the AI system GPT-6-Astra Pro. Its manuscript was not read, and it has no
-curator action and no outside check. No asymptotic formula was found in the
-search whose scope the Current assessment records. What is known is the
+**Status.** Claimed: David Turturean's pending full claim of 23 September 2026
+asserts $f(n)\sim(\sqrt2/e)\,n\sqrt{\log n}$; it is recorded on
+[[problems/integer_sequences/E0710/claims/2026_09_23_turturean|its claim page]].
+The erdosproblems.com label was OPEN at the access of 2026-10-06. That claim was
+elicited from the AI system GPT-6-Astra Pro. Its manuscript was not read, and it
+has no curator action and no outside check. No asymptotic formula was found in
+the search whose scope the Current assessment records. What is known is the
 Erdős–Pomerance pair of bounds
 $(2/\sqrt e+o(1))\,n\sqrt{\log n/\log\log n}\le f(n)\le(2+o(1))\,n\sqrt{\log n}$
 (Theorems 2 and 3, 1980). There is also a sketched improvement of the upper

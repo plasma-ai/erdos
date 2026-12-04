@@ -7,7 +7,7 @@ desc: |
   2026-09-28T13:50:48Z: all twelve restated statements are refutation-failed;
   zero required corrections, one suggested wording repair and four notes.
 created: 2026-09-28T19:13:42Z
-updated: 2026-09-28T19:13:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -126,9 +126,11 @@ $\Lambda_r-r$, $r-\lambda_r$ and $r(\mu_r-1)$ tend to infinity with $r$.
 - **S9 (reverse edge).** Lemma 4.2 turns the bound (3.1) of Proposition
   3.1 into a list of $\lfloor S\rfloor$ points all of whose prefixes have
   counting error at most $B$, and Theorem 4.1 supplies the contradiction;
-  Lemma 7.2 does the same with Halász's theorem; Schmidt's part VI (held)
+  Lemma 7.2 does the same with Halász's theorem; Schmidt's part VI (not held in
+  the library)
   is a different theorem from the planar theorem of part VII; neither part
   VII, Larcher 2015 nor Halász 1981 is held.
+
 - **S10 (next investigation, conditional).** Filing Larcher 2015 and
   Halász 1981 and checking the two imported statements as used would, if
   positive, close the two import gaps; if negative, leave the growth
@@ -193,11 +195,11 @@ $\Lambda_r-r$, $r-\lambda_r$ and $r(\mu_r-1)$ tend to infinity with $r$.
   ($Z(n,\alpha)$ counts $\xi_i<\alpha$, $D(n,\alpha)=|Z(n,\alpha)-n\alpha|$),
   the corollary (at most countable) and the attribution of the
   measure-zero result to part I (Quart. J. Math. 19 (1968), 181--191)
-  were read on the held part VI; Theorem 4.1, its derivation, Lemma 4.2,
+  were read on the part VI; Theorem 4.1, its derivation, Lemma 4.2,
   Theorem 7.1 and the references to Schmidt VII, Halász 1981 and Larcher
   2015 were read in the held 2026 preprint and agree with the section's
   citations. The 1945 paper is not held; the section's statement of its
-  content matches the held part VI's introduction, which it does not cite
+  content matches the part VI's introduction, which it does not cite
   (F5). Every standing sentence says author-recorded and nothing more.
 
 ## Weakest steps
@@ -253,7 +255,7 @@ of such an arc, with counting error of opposite sign; the other endpoint
 type $(\alpha,\beta]$ is the limit of
 $[\alpha+\varepsilon,\beta+\varepsilon)$, which has the same terms and
 the same length for small $\varepsilon$. Conversely $[0,\alpha)$ is a
-half-open arc. The 1945 theorem as the held part VI states it (p. 63):
+half-open arc. The 1945 theorem as the part VI states it (p. 63):
 $Z(n,\alpha)$ counts $i\le n$ with $\xi_i<\alpha$, and
 $D(n)=\sup_\alpha|Z(n,\alpha)-n\alpha|$ cannot remain bounded, for a
 sequence in the unit interval. The section's proposition lives on the
@@ -342,15 +344,17 @@ the 1945 theorem. Recorded as F5 (a missing clause, not a gap).
 - **S11.** Read the p. 14 remark and the p. 17 conjecture on the page
   images ("we conjecture that $r(\mu_r-1)$ is unbounded. From this the
   theorem of Mrs van Aardenne-Ehrenfest would follow"); read Schmidt's
-  definitions and corollary on the held part VI. "Countable" for "at most
+  definitions and corollary on the part VI. "Countable" for "at most
   countable" is not a discrepancy. Failed.
+
 - **S12.** A summary of S3, S5 and S9; nothing separate to attack.
   Failed.
 
 ## Premises
 
 - **de Bruijn--Erdős 1949, Section 1 definitions, p. 14 remark and
-  Section 6 conjecture.** Held (image-only PDF; read on the page images
+  Section 6 conjecture.** Not held in the library (image-only PDF; read on the
+  page images
   of printed pp. 14 and 17). Interface: constants over all sequences of
   numbers mod $1$, coincidences allowed; "we conjecture that
   $r(\mu_r-1)$ is unbounded. From this the theorem of Mrs van
@@ -358,6 +362,7 @@ the 1945 theorem. Recorded as F5 (a missing clause, not a gap).
   $r(\Lambda_r-1)$, $r(1-\lambda_r)$, $r(\mu_r-1)$ "tend to infinity"
   (p. 17). The conjecture page's mean-normalized reading is taken as that
   page states it.
+
 - **(5.1) and (5.7), reconstruction.** Premise page, read in full.
   Interface used: $\mu_r\ge1+1/r$ for every $r\ge1$ over all sequences,
   coincident points allowed. Used in S7 only as a bound that is bounded
@@ -385,14 +390,15 @@ the 1945 theorem. Recorded as F5 (a missing clause, not a gap).
   full. Interface: the $L^1$ bound (7.1) with $S\ge S_0$ and $B\ge1$ gives
   $B\ge c_4\sqrt{\log S}$; Theorem 7.1 as used (unnormalized $L^1$ bound
   $c_H\sqrt{\log M}$), source not held. Used in S7 and S9.
-- **Schmidt 1972, part VI.** Held; card provenance, introduction
-  (pp. 63--64) and reference list read on the PDF. Interface:
+- **Schmidt 1972, part VI.** Not held in the library; card provenance,
+  introduction (pp. 63--64) and reference list read on the PDF. Interface:
   $U=(0,1]$, $Z(n,\alpha)=\#\{i\le n:\ 0\le\xi_i<\alpha\}$,
   $D(n,\alpha)=|Z(n,\alpha)-n\alpha|$, $S(\infty)$ the set of $\alpha$
   with $D(n,\alpha)$ bounded; Corollary: $S(\infty)$ is at most countable;
   part I (Quart. J. Math. 19 (1968), 181--191) showed measure zero; van
   Aardenne-Ehrenfest showed $D(n)=\sup_\alpha D(n,\alpha)$ cannot remain
   bounded. Used in S3, S5 and S11.
+
 - **Korsky 2026, resolution.** Held (arXiv v2); card provenance
   paragraph, Theorem 1.1 result page statement, PDF Section 4, Theorem
   7.1 and references [9]--[11] read. Interface: as on the reconstruction
@@ -403,8 +409,9 @@ the 1945 theorem. Recorded as F5 (a missing clause, not a gap).
   matches it.
 - **Not held.** Van Aardenne-Ehrenfest 1945; Schmidt part I (1968) and
   part VII (1972); Larcher 2015; Halász 1981. The section's sentences
-  about them rest on the held part VI's introduction and on the held 2026
+  about them rest on the part VI's introduction and on the held 2026
   preprint's references, and claim no more than those accounts.
+
 - No batch acceptance order applies; no local claim card is consumed.
 
 ## Findings
@@ -454,7 +461,7 @@ the 1945 theorem. Recorded as F5 (a missing clause, not a gap).
   $\sup_\alpha|D_n([0,\alpha))|$ bounded in $n$", and the proof's closing
   "so this is the 1945 theorem in its original form". Defect: the 1949
   note names the theorem without stating it and the 1945 paper is not
-  held; the content given matches the held part VI's introduction
+  held; the content given matches the part VI's introduction
   (p. 63), which the section does not cite for it; and the proposition
   lives on the circle while the theorem and Problem 255 live on the unit
   interval, an identification the section does not mention. Witness:
@@ -482,7 +489,7 @@ the 1945 theorem. Recorded as F5 (a missing clause, not a gap).
 - S12: refutation-failed.
 
 Limitations. The review is confined to the section, the premise pages
-and the held sources named above; the standing of the reconstruction
+and the sources named above; the standing of the reconstruction
 pages is taken as the assignment gives it, and their proofs were not
 re-audited. The 1945 paper, Schmidt's parts I and VII, Larcher 2015 and
 Halász 1981 are not held, so the section's sentences about their content

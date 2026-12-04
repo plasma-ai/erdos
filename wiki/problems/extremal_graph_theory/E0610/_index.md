@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T23:13:01Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 610
@@ -486,7 +486,8 @@ in the journal's.
   [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/problem_1|Problem 1]]
   with the expectation that is this problem's first question.
 - [Note26] (unrefereed): the same two results assembled, credited on the
-  thread to GPT-5.4 Pro; the ulam.ai Lean file: the derivation with both inputs as `sorry`; together the pending
+  thread to GPT-5.4 Pro; the ulam.ai Lean file: the derivation with both inputs
+  as `sorry`; together the pending
   [[problems/extremal_graph_theory/E0610/claims/2026_04_21_przemek_chojecki|claim page]].
 - Open: the exact conjecture $\tau(G)\le n-r(n)$
   ([[problems/extremal_graph_theory/E0151/_index|Problem 151]]); the constants $c$

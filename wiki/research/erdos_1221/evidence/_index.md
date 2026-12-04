@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:39:15Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Evidence for the consecutive-gap reconstructions
@@ -28,8 +28,9 @@ reconstruction pages in
 [[research/erdos_1221/_index|the consecutive-gap folder]]: seventeen independent
 focused reviews, one per page as it stood on 2026-09-28T05:03:27Z and a second
 review of one page, with two distinct grades. It holds no executable evidence;
-the reconstructions are noncomputational, and the source PDFs are held by their
-library cards. The records confer no tier, no independently accepted whole-proof
+the reconstructions are noncomputational, and the source PDFs are named by their
+library cards; the library holds the PDFs of the two Korsky preprints and not
+the others. The records confer no tier, no independently accepted whole-proof
 coverage, and no status change.
 
 The separate complete ratio and one-sided examinations and grades are filed

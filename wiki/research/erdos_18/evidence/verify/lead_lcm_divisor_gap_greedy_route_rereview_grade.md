@@ -9,7 +9,7 @@ desc: |
   nine suggested corrections are accepted with their exact text, three are
   rejected, the lead is reviewed and ready, and no tier is assigned.
 created: 2026-10-02T17:34:40Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -61,7 +61,7 @@ From the tree of the frozen date, mathematics only: the Lemma 4 reconstruction
 from its Definitions to the end (lines 32 on), the Theorem 1 reconstruction from
 its Definitions through Gaps and qualifications (lines 36–325), the Corollary 3
 reconstruction from its Definitions through its Statement (lines 31–104); the
-held Hughes conversion in
+Hughes conversion in
 `library/divisors/hughes_2026_sums_distinct_divisors_factorials/`: the
 introduction sentence that cites references [3] and [4], Lemma 4 and the
 reference list; the lead's `evidence/_index.md` and
@@ -74,11 +74,11 @@ carries the earlier grade's verdicts and corrections for this lead on
 2026-09-28. By the content test, nothing in this record could only have come
 from it: the frozen text already incorporates those corrections, and every
 re-derivation, number and decision below is made from the extraction, the report
-and the held sources named above. The exposure is ruled immaterial. Not read:
+and the sources named above. The exposure is ruled immaterial. Not read:
 the live lead page, every other record under any `evidence/verify/` folder, and
 all review-status, standing or "Current review" text. Tenenbaum (1987) and
 Berend–Harmse (1993) are not held and were not read; statements about them are
-checked only against the held Hughes conversion.
+checked only against the Hughes conversion.
 
 **Independent computation.** The divisor-gap profile was recomputed by a
 script written for this grade from the lead's description, outside the
@@ -143,10 +143,11 @@ about fifteen seconds of wall time including the environment start.
   directions, with the reason each failed; the domain attack on Lemma B
   recorded. Pass.
 - **Premises.** No local claim consumed; Hughes's Lemma 4 at proof depth
-  against the held conversion (checked here: the conversion's Lemma 4 is the
+  against the conversion (checked here: the conversion's Lemma 4 is the
   reconstruction's statement); the prime number theorem assumed; Tenenbaum,
   Berend–Harmse and the site comment unread with their interfaces stated;
   $(\mathrm H_c)$ as the explicit unproved hypothesis. Pass.
+
 - **Coverage.** Twenty-seven lead items and the connections sentences in
   scope each carry a verdict; every mathematical statement of the
   extraction's scope is covered. The re-derivation printed for Lemma A spells
@@ -284,7 +285,7 @@ lead page and to the connections text it names.
    large $T$, with $\sigma(\ell)=(\log(2\ell)+O(1))^\beta-\log2$ at
    $\ell\approx\tfrac12\psi(k)$, and Lemma B's integral is of order $x/(\log
    x)^\beta$; a profile $\sigma\asymp(\log\ell)^2$ gives $x/(\log x)^2$
-   likewise. The source statements are external and unread. The held Hughes
+   likewise. The source statements are external and unread. The Hughes
    conversion cites, for "the deduction on pp. 6–7 and Theorem 4 of [3]", "the
    corrections in [4]", where [3] is the 1987 paper and [4] is G. Tenenbaum,
    *Corrigendum: Sur un problème extrémal en arithmétique*, Ann. Inst. Fourier
@@ -324,7 +325,7 @@ lead page and to the connections text it names.
 
 Connections sentences in scope: $h(L_x)\le\log_2L_x+1=(1/\log2+o(1))x$
 (refutation-failed; $\log_2L_x=\psi(x)/\log2$); the Berend–Harmse Remark 2
-characterization (consistent with Hughes's Remark 5 in the held conversion,
+characterization (consistent with Hughes's Remark 5 in the conversion,
 not checkable against the source); the "What it does not give" sentence
 (refutation-failed; $(\mathrm H_c)$ gives $g^{-c/\log x}$, not $g^{-\eta}$);
 the "Leads created" sentence (accurate description). Agree with each.
@@ -354,7 +355,7 @@ with
 > which was not read), give through Lemma B only
 > $h(L_x)\ll_\beta x/(\log x)^{\beta}$;
 
-Verified against the held Hughes conversion (item 15). The source-fidelity
+Verified against the Hughes conversion (item 15). The source-fidelity
 rule of `docs/evidence.md` asks that a published correction be distinguished
 and that a consumed result be identified with its version; a page that
 consumes the 1987 statement from a garbled text layer while a held source

@@ -6,7 +6,7 @@ desc: |
   as of 2026-09-28T05:03:27Z: source fidelity faithful and the argument sound,
   with zero required corrections, two suggested corrections and one note.
 created: 2026-09-28T05:14:03Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -22,7 +22,7 @@ stood at 2026-09-28T05:03:27Z,
 [[research/erdos_1219/corollary_1_3_reconstruction|the page]], read whole as of
 that time.
 
-Artifact: the Shelah (1975) scan held by
+Artifact: the Shelah (1975) scan, which the library does not hold, of
 [[../library/set_theory/shelah_1975_notes_partition_calculus/_index|the library card]],
 twenty A4 page images without a text layer (text extraction returns only the
 archive stamp). PDF pp. 1, 4 and 5 (printed pp. 1257, 1260 and 1261) were
@@ -228,7 +228,8 @@ Reading notes.
   $\kappa\to(\kappa)^2_2$, $\langle2^\mu:\mu<\lambda\rangle$ not eventually
   constant and eventually $\ge\lambda$; conclusion
   $\sum_{\mu<\lambda}2^\mu\to(\lambda)^2_2$ and $\to(\lambda,\lambda,\omega)^2$.
-  Source held: the print on p. 1260 read clause by clause (it prints
+  Source not held in the library: the print on p. 1260 read clause by clause (it
+  prints
   "$\ge\kappa$"); the reconstruction's Statement and Definitions read; its proof
   read for structure only, not re-derived here. Standing consumed as that page's
   own Standing paragraph states it, seen with the file and disclosed above:
@@ -236,16 +237,18 @@ Reading notes.
   Sierpiński (1933, not held, for its preliminary remark) and Dushnik and Miller
   (1941, not held, for the three-color form, whose derivation that page
   supplies).
+
 - **Ramsey's theorem**, $\omega\to(\omega)^2_2$ (Ramsey 1930, not held).
   Standard; used once, for the hypothesis $\kappa\to(\kappa)^2_2$.
 - **Sierpiński's theorem**, $2^\mu\not\to(\mu^+)^2_2$ for infinite $\mu$
   (Sierpiński 1933, not held). Standard; used on the page only in the remark
   excluding finite sequences, and in this report's strongest attack.
 - **The sum formula**, proved on the Theorem 1.2 page and re-derived above.
-- **Komjáth's Problem 3** (2025, held, printed p. 419 read): the catalog's
-  form with "$(n_i<\omega)$",
+- **Komjáth's Problem 3** (2025, not held in the library, printed p. 419 read):
+  the catalog's form with "$(n_i<\omega)$",
   $\lambda=2^{\aleph_{n_0}}+2^{\aleph_{n_1}}+\cdots$ and $(\aleph_\omega)^2_2$,
   followed by the sentence that Shelah proved it in the survey's [152].
+
 - **The catalog statement** of Problem 1219 (Statement paragraph of the
   problem page): an increasing sequence $(n_k)$ of integers,
   $2^{\aleph_{n_k}}$ strictly increasing, $2^{\aleph_{n_0}}>\aleph_\omega$,

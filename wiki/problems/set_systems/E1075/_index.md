@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:51:02Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1075
@@ -29,17 +29,17 @@ Any $r$-uniform hypergraph on $n$ vertices with at least $(1+\epsilon)(n/r)^r$
 many edges contains a subgraph on $m$ vertices with at least $c_rm^r$ edges,
 where $m=m(n)\to \infty$ as $n\to \infty$.
 
-**Status.** Labeled open on erdosproblems.com (label OPEN; page last edited 5
-October 2025). One full claim is pending:
+**Status.** Claimed: one full claim is pending,
 [[problems/set_systems/E1075/claims/2026_09_05_gu|Gu's disproof]] (5 September
 2026). It gives explicit $5$-uniform hypergraphs meant to show that no
-$c_5>5^{-5}$ works, and lifts them to every $r\ge5$. The forum entry described
-an earlier $16$-uniform version, whose Zenodo record was removed on 23
-September 2026. The claim is not refereed and no outside reviewer has endorsed
-it, so the standing is claimed, not solved. The erdosproblems.com commentary
-records Erdős's theorem [Er64f] that the statement holds with $c_r=r^{-r}$ for
-every hypergraph with at least $\epsilon n^r$ edges. So the question is whether
-the constant can be raised above $r^{-r}$ under the stronger density hypothesis.
+$c_5>5^{-5}$ works, and lifts them to every $r\ge5$. The erdosproblems.com label
+was OPEN (page last edited 5 October 2025). The forum entry described an earlier
+$16$-uniform version, whose Zenodo record was removed on 23 September 2026. The
+claim is not refereed and no outside reviewer has endorsed it. The
+erdosproblems.com commentary records Erdős's theorem [Er64f] that the statement
+holds with $c_r=r^{-r}$ for every hypergraph with at least $\epsilon n^r$ edges.
+So the question is whether the constant can be raised above $r^{-r}$ under the
+stronger density hypothesis.
 
 **Source.** [erdosproblems.com/1075](https://www.erdosproblems.com/1075),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1075,

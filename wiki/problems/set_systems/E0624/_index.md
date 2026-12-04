@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 624
@@ -35,10 +35,10 @@ $$
 H(n)-\log_2 n \to \infty.
 $$
 
-**Status.** Open. A pending Lean disproof by Howe, Huffman, Kohlmeyer and Kruer
+**Status.** Claimed: a pending Lean disproof by Howe, Huffman, Kohlmeyer and
+Kruer
 ([[problems/set_systems/E0624/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|its claim page]])
-claims that $H(n)-\log_2n$ does not tend to infinity, so the standing derived
-from the claim pages is claimed.
+claims that $H(n)-\log_2n$ does not tend to infinity.
 
 **Source.** [erdosproblems.com/624](https://www.erdosproblems.com/624), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #624,

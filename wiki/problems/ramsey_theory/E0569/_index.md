@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 569
@@ -29,17 +29,16 @@ $$
 
 for any graph $H$ on $m$ edges without isolated vertices?
 
-**Status.** Bloom's catalog labeled the problem OPEN. The pending claim gives
-the exact answer $c_k=2k+1$ for every $k\geq1$, by
+**Status.** Claimed: Cambie and Freschi's pending claim asserts the exact
+answer $c_k=2k+1$ for every $k\geq1$, by
 [[../library/ramsey_theory/cambie_2026_general_bound_r_c_k_h/theorem_3|Cambie--Freschi Theorem 3]]
 and the one-edge endpoint described below. The preprint claims the needed upper
 bound, but specific unverified proof concerns remain unresolved, and acceptance
 has not been established. The claim is recorded on
 [[problems/ramsey_theory/E0569/claims/2026_06_09_cambie_freschi|its claim page]].
-The frontmatter's standing is derived from that page as claimed, through the
-pending full claim. That standing is not a refutation of the claim. The triangle
-case $c_1=3$ follows classically from Goddard and Kleitman's theorem and the
-same endpoint. It is recorded as an accepted partial claim on
+Bloom's catalog labeled the problem OPEN. The triangle case $c_1=3$ follows
+classically from Goddard and Kleitman's theorem and the same endpoint. It is
+recorded as an accepted partial claim on
 [[problems/ramsey_theory/E0569/claims/1994_02_01_goddard_kleitman|Goddard and Kleitman 1994]]
 and on
 [[problems/ramsey_theory/E0569/claims/1993_07_01_sidorenko|Sidorenko 1993]], who

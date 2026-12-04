@@ -10,7 +10,7 @@ desc: |
   one is rejected and one is added; the lead is reviewed once the required
   text lands, research state ready; no tier is assigned.
 created: 2026-10-03T07:54:57Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -81,7 +81,7 @@ the grade of another lead's re-review,
 shape only. Not read: the live lead page, the extraction's cut logs beyond
 their key names and counts, every other record under any
 `evidence/verify/` folder, the card and proof of L16 under `wiki/theory/`,
-the held PDFs, and all review-status, standing and "Current review" text.
+the PDFs, and all review-status, standing and "Current review" text.
 
 **Computation.** With the grader's own scripts, kept outside the
 repository, written from the definitions and organized differently from

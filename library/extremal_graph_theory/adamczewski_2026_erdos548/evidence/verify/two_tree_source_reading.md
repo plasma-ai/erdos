@@ -5,7 +5,7 @@ desc: |
   Pins the exact two-page review subject and its source interface, preserves
   the separate reading scopes, and maps historical findings to the rendition.
 created: 2026-09-10T18:38:37Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 ***
@@ -154,8 +154,8 @@ Bloom and generated from the GPT-6 Astra formal proof. Its source slug
 identifies the original proof repository's maintainer, Tom Adamczewski;
 it does not attribute the mathematical proof to him.
 
-The digest's selected [canonical PDF][pdf] is held in Git LFS, which records
-its digest, and has public source URL
+The digest's selected [canonical PDF][pdf], which the library does not hold,
+has public source URL
 [the site's exposition](https://www.erdosproblems.com/static/548copy.pdf).
 Theorem 1 is located on page 1, with its final proof step in §5 on page 5.
 These are identities and locators read through native Markdown. This unit's
@@ -280,7 +280,7 @@ a claim that the allowed manifest contained no author assessments.
 
 Excluded material included the author handoff, reading receipt, freeze
 manifest, full difference and subject mapping; prior source triage;
-private coordination material; other reviewers' or graders' records;
+working coordination material; other reviewers' or graders' records;
 the PDF, Lean and the network. These are the reviewer's exclusions,
 confirmed by the grade, not a claim that the later documentary author
 was blind to the documents required for filing.
@@ -303,8 +303,8 @@ actual documentary authoring, not the original review's clock time.
 ## Original reports and rendition mapping
 
 The unchanged full raw review is 1,057 lines and the unchanged full raw
-grade is 651 lines. The originals remain unchanged in private working
-storage and are not retained in this repository; the native renditions
+grade is 651 lines. The originals remain unchanged in working storage
+and are not retained in this repository; the native renditions
 are not additional independent reports.
 
 The historical input manifest (281 lines), the exact two-page mapping
@@ -351,9 +351,10 @@ The changes to the reports are documentary:
   or context. Neither report claims it reviewed the later correction
   clauses or documentary standing paragraphs afresh.
 
-A private raw-to-native section/line map supports rendition checking.
-The native reports themselves retain all mathematical substance; the
-private originals and controls are not necessary to read their warrant.
+A raw-to-native section/line map in working storage supports rendition
+checking. The native reports themselves retain all mathematical substance;
+the originals and controls in working storage are not necessary to read
+their warrant.
 
 ## Current-page documentary corrections
 

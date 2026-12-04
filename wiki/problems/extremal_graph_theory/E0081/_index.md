@@ -9,7 +9,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T23:33:05Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 81
@@ -24,11 +24,10 @@ updated: 2026-10-07T23:33:05Z
 induced cycles of length greater than $3$. Can the edges of $G$ be partitioned
 into $n^2/6+O(n)$ many cliques?
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 28
-December 2025; proof-claims tab and thread, accessed 2026-10-07). The
-frontmatter standing is derived from the five claim pages under `claims/`. Three
-pending full claims assert the answer yes, so the standing is claimed. None is
-refereed, independently reviewed or adopted by erdosproblems.com.
+**Status.** Claimed: three pending full claims, described below, assert the
+answer yes. None is refereed, independently reviewed or adopted by
+erdosproblems.com. Bloom's catalog labeled the problem OPEN (page last edited 28
+December 2025; proof-claims tab and thread, accessed 2026-10-07).
 
 In order of posting, the claims are as follows. Agbanwa's Zenodo note gives
 $n^2/6+O(n)$ for the chordal graphs with a maximum clique whose edge deletion

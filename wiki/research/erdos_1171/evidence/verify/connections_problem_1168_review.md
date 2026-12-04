@@ -6,7 +6,7 @@ desc: |
   ten statements, all refutation-failed; no required correction, one
   suggested source-fidelity correction and four notes.
 created: 2026-09-28T19:03:59Z
-updated: 2026-09-28T19:03:59Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -49,10 +49,11 @@ no lead", so there is no lead page to review.
   $\lambda=\aleph_\omega$ (pp. 15--18) and Theorem 3.3 (p. 20). No page
   images were read.
 - [[../library/set_theory/erdos_1956_partition_calculus_set_theory/_index|Erdős and Rado 1956]]:
-  the card's provenance paragraph and the held PDF by text extraction at
+  the card's provenance paragraph and the PDF by text extraction at
   the definition of the partition relation (printed pp. 429--430) and
   Theorem 44 (printed p. 475), the statement the section invokes as the
   Erdős--Dushnik--Miller theorem without a citation.
+
 - `docs/verification.md` sections "Whole-claim report", "Audit checklist"
   and "Grading and claim standing" (the shared and the Erdos-specific
   versions of the first two), `docs/approach_vetting.md`,
@@ -78,7 +79,7 @@ Conventions. Colorings, homogeneous sets, triangles and the relation
 $\alpha\to(\beta_0,\ldots,\beta_{n-1})^2_n$ are those of the lemma page:
 the subscript counts the colors, color $0$ carries the large target, and a
 homogeneous set of order type $\beta_i$ is meant. A cardinal is its initial
-ordinal. The catalog and the held sources use the cardinality form, in
+ordinal. The catalog and the sources use the cardinality form, in
 which the large homogeneous set has cardinality $\kappa$; when the large
 target is the ambient cardinal the two forms coincide, because a subset of
 the ordinal $\kappa$ of cardinality $\kappa$ has order type exactly
@@ -135,7 +136,7 @@ statements:
   reviewed Lemma 2.1, the finite Ramsey theorem and the bit coloring; none
   is equivalent to a statement of the section, and no statement of the
   section is the problem's relation or its negation.
-- **Model and convention changes.** Pass with a note. The held sources
+- **Model and convention changes.** Pass with a note. The sources
   state S3 and the problem in the cardinality convention and the section
   states them in the order-type convention; the bridge is the sentence
   under Conventions above together with the fact that an infinite set of
@@ -143,6 +144,7 @@ statements:
   implicit (F2). The countable-color relation is read with the subscript
   counting colors, as on the lemma page and in the source's definition of
   $\lambda\to(\kappa,(3)_\theta)^2$.
+
 - **Finite and statistical overreach.** Pass. The finite-color positives
   are not used to say anything about the $\aleph_0$-color relation; the
   section says the opposite (S7).
@@ -162,7 +164,7 @@ statements:
   card but, checked against the held PDF, reads more than the source proves
   on the guessing route and omits the large-cardinal hypotheses of the
   consistency results (F1). S3 is invoked by name with no citation; the
-  held Erdős--Rado paper states it as Theorem 44 (F2). The clause "which is
+  Erdős--Rado paper states it as Theorem 44 (F2). The clause "which is
   where the cited work operates" is confirmed by the source's standing
   assumption $2^{\mathrm{cf}(\lambda)}<\lambda$ (p. 2). The section quotes
   no verdict of another reviewer.
@@ -245,9 +247,10 @@ $2^{\aleph_\omega}>\aleph_{\omega+1}$ (F4).
   imprecise about the mathematics; filed as F1, suggested, since no
   deduction of the section consumes it.
 - **S3.** Attacked at singular $\kappa$, where the original argument of
-  Dushnik and Miller needed Erdős's addition: the held Theorem 44 covers
+  Dushnik and Miller needed Erdős's addition: Theorem 44 covers
   every $a\ge\aleph_0$ and its proof treats $a'<a$ separately. Attacked at
   the convention: the bridge of W1 closes it. Failed.
+
 - **S4, S5.** Attacked by looking for a hypothesis of Lemma 2.1 that a
   cardinal might miss: the lemma needs only an ordinal with
   $\alpha\to(\alpha,3)^2$, used on subsets of order type exactly $\alpha$,
@@ -314,10 +317,11 @@ $2^{\aleph_\omega}>\aleph_{\omega+1}$ (F4).
   $2\le|\alpha|\le2^{\aleph_0}$,
   $\alpha\not\to(\alpha,3,3,\ldots)^2_{\aleph_0}$, author-recorded;
   re-derived in W2 at $\alpha=\aleph_{\omega+1}$.
-- Erdős and Rado 1956, Theorem 44 (held PDF, printed p. 475; text
+- Erdős and Rado 1956, Theorem 44 (PDF, printed p. 475; text
   extraction): for every cardinal $a\ge\aleph_0$, $a\to(\aleph_0,a)^2$ in
   the cardinality convention of the paper's Section 1 (printed
-  pp. 429--430). Held. Not cited by the section (F2).
+  pp. 429--430). Not held in the library. Not cited by the section (F2).
+
 - Garti, Hayut and Shelah, arXiv:2502.16625v2 (held PDF; text extraction):
   Theorem 0.1 (p. 2; $\lambda$ singular and $2^\lambda=\lambda^+$ imply
   $\lambda^+\not\to(\lambda^+,(3)_{\mathrm{cf}(\lambda)})^2$); the remark
@@ -368,11 +372,12 @@ $2^{\aleph_\omega}>\aleph_{\omega+1}$ (F4).
   $\kappa$". Defect: no source is cited, although the page's scope
   paragraph says that sources are cited at the standing their library
   pages record, and the theorem is stated in the order-type convention
-  while the held source states it in the cardinality convention. Witness:
-  Theorem 44 of the held Erdős--Rado paper. Replacement: cite
+  while the source states it in the cardinality convention. Witness:
+  Theorem 44 of the Erdős--Rado paper. Replacement: cite
   [[../library/set_theory/erdos_1956_partition_calculus_set_theory/_index|Erdős and Rado 1956]],
   Theorem 44, and add "a subset of $\kappa$ of cardinality $\kappa$ has
   order type $\kappa$, so the cardinality form gives the order-type form".
+
 - **F3 (note).** Location: lines 610--611, "the Ramsey bridge gives the
   same from $\kappa\to(\kappa,n)^2$". Defect: $n$ is unquantified; the
   bridge for $k$ triangle colors needs $n$ equal to the $k$-color Ramsey
@@ -414,7 +419,7 @@ $2^{\aleph_\omega}>\aleph_{\omega+1}$ (F4).
 
 Required corrections: none. Suggested: F1. Notes: F2--F5.
 
-Limitations. The held PDFs were read by text extraction and not on page
+Limitations. The PDFs were read by text extraction and not on page
 images; the statements relied on (Theorem 0.1, the remarks on p. 2, the
 hypothesis list of Theorem 1.1, Corollary 1.2, Theorem 1.3, Theorem 3.3 and
 Theorem 44 of Erdős and Rado) extracted legibly. The proofs of (T1)--(T5)

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T04:36:12Z
-updated: 2026-10-14T18:42:37Z
+updated: 2026-12-04T06:09:59Z
 ---
 
 # Two dyadic floor sequences
@@ -233,9 +233,8 @@ problem and to
 [[problems/integer_sequences/E0254/_index|Problem 254]] and
 [[problems/diophantine_problems/E0124/_index|Problem 124]], is assessed on
 [[research/erdos_354/connections|the connections page]], with the two
-routes it opens recorded as the leads
-[[research/leads/rational_ratio_dyadic_floor_descent/_index|rational_ratio_dyadic_floor_descent]]
-(the descent at a rational ratio, with certified pairs) and
-small_base_two_ray_distance_divergence
-(the second question through Fan's criterion at bases up to the plastic
-number).
+routes it opens: the descent at a rational ratio, with certified pairs,
+recorded as the lead
+[[research/leads/rational_ratio_dyadic_floor_descent/_index|rational_ratio_dyadic_floor_descent]],
+and the conditional route to the second question through Fan's criterion at
+bases up to the plastic number.

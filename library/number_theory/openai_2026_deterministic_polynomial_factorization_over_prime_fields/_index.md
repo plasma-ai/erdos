@@ -10,7 +10,7 @@ desc: |
   touches Problems 980 and 981, as background.
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-11-26T03:14:16Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # number_theory/openai_2026_deterministic_polynomial_factorization_over_prime_fields
@@ -28,8 +28,8 @@ number of bit operations in the input length, with no randomness, oracle or
 GRH; it rests on the companion manuscript's uniform Hecke zero-free strip.
 
 [[number_theory/openai_2026_deterministic_polynomial_factorization_over_prime_fields/theorem_1_2|theorem_1_2]]: The manuscript's algebraic reduction, which it proves without the
-companion's analytic theorem: given one auxiliary prime for each prime q at most n, a
-deterministic algorithm factors f completely in O((B+E)^C) bit operations,
+companion's analytic theorem: given one auxiliary prime for each prime q at most
+n, a deterministic algorithm factors f completely in O((B+E)^C) bit operations,
 where E is the largest auxiliary prime's value.
 
 ***

@@ -6,7 +6,7 @@ desc: |
   character, conductor and height, for finite-order Hecke L-functions over
   Q(sqrt(-3)) and for all Dirichlet L-functions. Claims checked only.
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-26T00:27:42Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 ***
@@ -109,13 +109,13 @@ Proposition 19.2. Small and large row norms and rows at the floor are bounded
 directly (Section 20.3). Proposition 20.3 fixes all real parameters and the
 margins $\omega=\Delta/2$, $\sigma=m/2$ before the target and the analysis
 height after it, giving both bounds of Proposition 2.1 at $\sigma_0=7/8$;
-hence, the manuscript concludes, $\beta_*\le7/8$. Proposition 11.3 then passes from primitive Hecke
-characters to all finite-order Hecke characters (finitely many nonvanishing
-Euler factors) and to Dirichlet characters: $\chi\circ N$ is a ray character
-whose $L$-function, after deleting the primes above $3q$, factors as
-$L(s,\chi)L(s,\chi\chi_{-3})$, so a Dirichlet zero in the half-plane would be
-a Hecke zero; the only possible pole-zero cancellation at $s=1$ is ruled out
-by $L(1,\chi_{-3})=\pi/(3\sqrt3)>0$.
+hence, the manuscript concludes, $\beta_*\le7/8$. Proposition 11.3 then passes
+from primitive Hecke characters to all finite-order Hecke characters (finitely
+many nonvanishing Euler factors) and to Dirichlet characters: $\chi\circ N$ is a
+ray character whose $L$-function, after deleting the primes above $3q$, factors
+as $L(s,\chi)L(s,\chi\chi_{-3})$, so a Dirichlet zero in the half-plane would be
+a Hecke zero; the only possible pole-zero cancellation at $s=1$ is ruled out by
+$L(1,\chi_{-3})=\pi/(3\sqrt3)>0$.
 
 ## Dependencies
 

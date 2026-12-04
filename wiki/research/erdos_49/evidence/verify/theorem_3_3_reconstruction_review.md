@@ -7,7 +7,7 @@ desc: |
   reconstructed, with no required corrections, two suggested wording
   corrections and two notes.
 created: 2026-09-28T06:08:42Z
-updated: 2026-10-07T21:41:29Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -22,7 +22,7 @@ communicated with nobody about the page while reviewing.
 Subject: `wiki/research/erdos_49/theorem_3_3_reconstruction.md` as it stood on
 2026-09-28T05:03:27Z, read whole.
 
-Artifact: the 17-page author manuscript held by
+Artifact: the 17-page author manuscript, which the library does not hold, of
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|the primes card]]
 (file `pollack_et_al_2013_sets_monotonicity_euler_totient_function.pdf`).
 Its SHA-256 was recomputed and equaled the value the card's provenance line then
@@ -364,7 +364,7 @@ its uniform $o(1)$, and the two classical bounds); every other deduction was
 re-derived above with $k$-independent thresholds.
 
 Limitations: the sieve's constant and uniformity were not checked against a
-held copy of Halberstam and Richert; the reviewer's recollection that the
+copy of Halberstam and Richert; the reviewer's recollection that the
 cited theorem yields $8C_2$ is unverified and, being a smaller constant,
 would not affect the page; the Lemma 3.2 proof, the original of Theorem A
 and the Hardy and Wright theorem number were not read. Exposures are listed

@@ -13,7 +13,7 @@ parts:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1038
@@ -33,12 +33,13 @@ $$
 as $f\in \mathbb{R}[x]$ ranges over all non-constant monic polynomials, all of
 whose roots are real and in the interval $[-1,1]$.
 
-**Status.** Open. The erdosproblems.com label was unchanged (OPEN; page last
-edited 11 January 2026). The erdosproblems.com proof-claims tab carries three
-full proof claims, each with AI systems named on the tab. They are by Shouqiao
-Wang (14 July 2026), by Tamás Darvas, Binghui Peng and Runzhou Tao (15 July
-2026), and by Cristian Budala (24 August 2026). All three give the same infimum.
-The pending claims are
+**Status.** Claimed: three pending full claims, described below, claim the same
+value of the infimum, and Elbert proved that the supremum is $2\sqrt2$. The
+erdosproblems.com label was unchanged (OPEN; page last edited 11 January 2026).
+The erdosproblems.com proof-claims tab carries three full proof claims, each
+with AI systems named on the tab. They are by Shouqiao Wang (14 July 2026), by
+Tamás Darvas, Binghui Peng and Runzhou Tao (15 July 2026), and by Cristian
+Budala (24 August 2026). All three give the same infimum. The pending claims are
 [[problems/analysis/E1038/claims/2026_07_14_wang|Wang's page]],
 [[problems/analysis/E1038/claims/2026_07_15_darvas_peng_tao|the page of Darvas,
 Peng and Tao]] and [[problems/analysis/E1038/claims/2026_08_24_budala|Budala's

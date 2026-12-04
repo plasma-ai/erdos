@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1083
@@ -40,12 +40,10 @@ whose `minimalDistinctDistances` is the least distance count over $n$-point
 sets, and both claim pages use this reading, and the standing is recorded for
 it.
 
-**Status.** Open, in the erdosproblems.com label (OPEN; page last edited 16
-October 2025, proof-claims tab empty on 2026-10-06). The standing in the
-frontmatter, derived from the claim pages, is claimed. The reason is OpenAI's
-release preprint of 23 September 2026, which claims $f_d(n)\gg_d n^{2/d}$ for
-every fixed $d\ge3$. That would answer the question in the affirmative for every
-$d$. The
+**Status.** Claimed: OpenAI's release preprint of 23 September 2026 claims
+$f_d(n)\gg_d n^{2/d}$ for every fixed $d\ge3$, which would answer the question
+in the affirmative for every $d$. The erdosproblems.com label was OPEN (page
+last edited 16 October 2025, proof-claims tab empty on 2026-10-06). The
 [[problems/distance_problems/E1083/claims/2026_09_23_openai|OpenAI claim page]]
 records it as a pending full claim without acceptance evidence. The curator's
 blog post

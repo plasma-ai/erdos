@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:53:01Z
-updated: 2026-10-08T01:30:39Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Evidence for the Problem 1219 reconstructions
@@ -27,7 +27,7 @@ independent focused review of each page as it stood at 2026-09-28T05:03:27Z and
 one distinct grade. No executable evidence is required or held: the pages
 reconstruct a source proof whose steps are cardinal arithmetic, a recursion of
 canonizing thinnings and a partition-relation argument, checked by reading. The
-source scan is held by its library source card
+library does not hold the source scan; its library source card is
 [[../library/set_theory/shelah_1975_notes_partition_calculus/_index|Shelah (1975)]].
 Rendered page images are disposable reading aids, not proof inputs. This
 evidence confers no tier and changes no status.

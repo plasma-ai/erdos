@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1177
@@ -36,9 +36,9 @@ $F_G(\aleph_1)\cap F_H(\aleph_1)$ is non-empty.
 If $\kappa,\lambda$ are uncountable cardinals and $F_G(\kappa)$ is non-empty
 then $F_G(\lambda)$ is non-empty.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 23
-January 2026). The one result claimed against the problem is recorded on its
-claim page, and the standing in the frontmatter is derived from it.
+**Status.** Claimed: Li claims the answers yes, no and yes to the three
+assertions ([[problems/set_theory/E1177/claims/2026_06_23_li|claim page]]).
+Bloom's catalog labeled the problem OPEN (page last edited 23 January 2026).
 
 **Source.** [erdosproblems.com/1177](https://www.erdosproblems.com/1177),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1177,

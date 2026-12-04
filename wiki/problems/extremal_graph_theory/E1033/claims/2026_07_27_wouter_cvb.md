@@ -29,7 +29,7 @@ links:
 - url: https://www.erdosproblems.com/1033
   kind: discussion
 created: 2026-10-07T08:01:27Z
-updated: 2026-11-29T00:43:37Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 ***
@@ -51,20 +51,20 @@ The first upload carries the author line "W.", calls itself nothing more
 than a rough sketch, and does not yet mention graphs on at most $8$
 vertices; the repository's upload messages record a typo fix with a
 clarification on the random subgraph, then a figure with a remark on the
-unique minimizer. The final version describes itself as a proof sketch. Lemma 1: for every large $N$ there is a
-graph on $N$ vertices with more than $N^2/4$ edges in which every triangle
-has degree sum at most $1.463878\,N$. The graph is a blow-up of the
-butterfly graph, two triangles $abc$ and $ade$ sharing the vertex $a$: the
-five vertices become independent sets of sizes about
-$(0.42727843,\,0.24709063,\,0.07094347,\,0.12734373,\,0.12734373)N$, the
-pairs $ab$, $bc$, $ad$, $ae$ are complete bipartite, and the pairs $ac$ and
-$de$ are bipartite with edge densities about $0.43512057$ and $0.30104858$,
-spread so that degrees within a part agree up to $o(N)$; every triangle is
-then of the form $abc$ or $ade$, and both types have normalized degree sum
-about $1.463877$, so a slight increase of one density puts the edge count
-above $N^2/4$ while every triangle stays at or below $1.463878\,N$. Lemma 2
-gives the exact optimum of this family: with $y_0=1.463877226961\ldots$ the
-smallest positive real root of
+unique minimizer. The final version describes itself as a proof sketch. Lemma 1:
+for every large $N$ there is a graph on $N$ vertices with more than $N^2/4$
+edges in which every triangle has degree sum at most $1.463878\,N$. The graph is
+a blow-up of the butterfly graph, two triangles $abc$ and $ade$ sharing the
+vertex $a$: the five vertices become independent sets of sizes about
+$(0.42727843,\,0.24709063,\,0.07094347,\,0.12734373,\,0.12734373)N$, the pairs
+$ab$, $bc$, $ad$, $ae$ are complete bipartite, and the pairs $ac$ and $de$ are
+bipartite with edge densities about $0.43512057$ and $0.30104858$, spread so
+that degrees within a part agree up to $o(N)$; every triangle is then of the
+form $abc$ or $ade$, and both types have normalized degree sum about $1.463877$,
+so a slight increase of one density puts the edge count above $N^2/4$ while
+every triangle stays at or below $1.463878\,N$. Lemma 2 gives the exact optimum
+of this family: with $y_0=1.463877226961\ldots$ the smallest positive real root
+of
 $$
 384y^7+1744y^6-832y^5-86712y^4+379016y^3-697963y^2+617212y-215708,
 $$

@@ -7,7 +7,7 @@ desc: |
   argument erdosproblems.com accepted for Problem 694.
 license: Apache-2.0
 created: 2026-09-21T06:26:33Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # arithmetic_functions/gpt_5_5_pro_2026_totient_fibre_extremes
@@ -65,8 +65,8 @@ in full and their steps followed; nothing here is independently reviewed.
   smallest $m$ with $\phi(m)=n$, "if the maximum is taken over totient
   values $n\le x$, then
   $\max_{n\le x,\,n\in\phi(\mathbb N)}f_{\max}(n)/f_{\min}(n)=(e^\gamma+o(1))\log\log x$";
-  the upper bound from the extremal order of $m/\phi(m)$, the lower bound
-  from a construction using Linnik's theorem, and a permanence observation.
+  the upper bound from the extremal order of $m/\phi(m)$, the lower bound from a
+  construction using Linnik's theorem, and a permanence observation.
 - Section 1, Preliminaries (pp. 1--2): the interpretation
   $\mathcal R(x):=\max_{n\le x,\,n\in\phi(\mathbb N)}f_{\max}(n)/f_{\min}(n)$,
   nonempty for $x\ge1$ since $1=\phi(1)=\phi(2)$; the fiber-finiteness
@@ -112,19 +112,19 @@ values, as the erdosproblems.com parenthetical does.
   totient values `n ∈ Set.Icc 1 x` of
   $\sup\{m:\varphi(m)=n\}/\inf\{m:\varphi(m)=n\}$;
   `theorem totient_fibre_extremes : Tendsto (fun x : ℕ => R x / (Real.exp Real.eulerMascheroniConstant * Real.log (Real.log x))) atTop (𝓝 1)`
-  (line 2648); `permanence_step` and `infinitely_many_collisions` (Section
-  3, whose header comment, line 2702, reads "This section is fully proved
-  — no sorries, no axioms beyond Mathlib"); the alias
-  `erdos_694_asymptotic`; eleven closing `#print axioms` lines with no
-  recorded output. The repository README and `safeverify/report.json`
-  (both in the survey download set) are the repository's own trust-boundary
-  table and checker record: the two named axioms beyond the core three for
-  the asymptotic theorems, core only for the permanence theorems; the
-  README lists deviations from the note (the Landau lemma and the height
-  bound avoid the prime number theorem through `primorial_le_4_pow`; Linnik
-  invoked modulo $A_YP_Y$; Proposition 3.1 strengthened to an equality of
-  cross products) and names the note `compact_cayley_proof.pdf` in its file
-  table while the repository tree holds `proof.pdf`.
+  (line 2648); `permanence_step` and `infinitely_many_collisions` (Section 3,
+  whose header comment, line 2702, reads "This section is fully proved — no
+  sorries, no axioms beyond Mathlib"); the alias `erdos_694_asymptotic`; eleven
+  closing `#print axioms` lines with no recorded output. The repository README
+  and `safeverify/report.json` (both in the survey download set) are the
+  repository's own trust-boundary table and checker record: the two named axioms
+  beyond the core three for the asymptotic theorems, core only for the
+  permanence theorems; the README lists deviations from the note (the Landau
+  lemma and the height bound avoid the prime number theorem through
+  `primorial_le_4_pow`; Linnik invoked modulo $A_YP_Y$; Proposition 3.1
+  strengthened to an equality of cross products) and names the note
+  `compact_cayley_proof.pdf` in its file table while the repository tree holds
+  `proof.pdf`.
 - `plby/lean-proofs`, `src/latest/ErdosProblems/Erdos694.lean` (15,922
   bytes, 353 lines; history ending at commit
   `8a203599bb60145f390e9a7cca3c436f1514edf8`, 2026-08-25, "Make Erdos694
@@ -151,10 +151,11 @@ values, as the erdosproblems.com parenthetical does.
   unconditional route (distinct primes in a dyadic interval congruent to one
   modulo each prime divisor of $A$, coefficient $e^\gamma D/(D+1)$ for each
   $D$).
-- `google-deepmind/formal-conjectures`, `FormalConjectures/ErdosProblems/694.lean`
-  (2,489 bytes, the file at commit `c252a410`; under the Apache License 2.0):
-  `erdos_694`, a `sorry` statement quantifying `fmax`, `fmin` with `IsGreatest`
-  and `IsLeast` hypotheses and asserting, with its set left out,
+- `google-deepmind/formal-conjectures`,
+  `FormalConjectures/ErdosProblems/694.lean` (2,489 bytes, the file at commit
+  `c252a410`; under the Apache License 2.0): `erdos_694`, a `sorry` statement
+  quantifying `fmax`, `fmin` with `IsGreatest` and `IsLeast` hypotheses and
+  asserting, with its set left out,
   `sSup { … } = (exp eulerMascheroniConstant + o x) * log (log (x : ℝ))`; not
   textually the `Tendsto` theorem (the problem page records the reading).
 

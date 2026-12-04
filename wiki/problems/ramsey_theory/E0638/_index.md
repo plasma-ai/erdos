@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 638
@@ -87,24 +87,22 @@ subgraphs, with $S$ closed under induced subgraphs, is a variant; the note
 [Sa26] claims the same negative answer for it (Main Theorem 1, p. 2; Proposition
 18, p. 10).
 
-**Status.** erdosproblems.com showed OPEN, a label that fits the modified
-Statement and not the erdosproblems.com wording. A negative answer to the
-modified Statement is claimed in an unreviewed note. It is recorded at claimed
-on
+**Status.** Claimed: an unreviewed note, recorded on
 [[problems/ramsey_theory/E0638/claims/2026_04_26_saturnino|Saturnino's claim page]],
-and the frontmatter standing derives from the claim pages. The note [Sa26] runs
-to eleven pages and is dated 26 April 2026. It is hosted on a file-sharing site
-and was posted to the erdosproblems.com discussion thread. Its Main Theorem 1
-constructs a class of finite graphs, closed under isomorphism and finite
-subgraphs, that contains for every $n$ a graph forcing a monochromatic triangle
-under $n$ colors. The theorem also states that no graph whose finite subgraphs
-all lie in the class forces one under any infinite number of colors. The note is
-a forum-posted claim prepared with the help of Aristotle AI, an automated proof
-system. No refereed publication, arXiv record or independent review was found on
-2026-09-18. Its accompanying Lean project leaves the two combinatorial inputs
-unproved. No other source on the hereditary question was found in the search
-whose scope the Current assessment records. This is a bounded negative finding,
-not a certificate of openness.
+claims a negative answer to the modified Statement. erdosproblems.com showed
+OPEN, a label that fits the modified Statement and not the erdosproblems.com
+wording. The note [Sa26] runs to eleven pages and is dated 26 April 2026. It is
+hosted on a file-sharing site and was posted to the erdosproblems.com discussion
+thread. Its Main Theorem 1 constructs a class of finite graphs, closed under
+isomorphism and finite subgraphs, that contains for every $n$ a graph forcing a
+monochromatic triangle under $n$ colors. The theorem also states that no graph
+whose finite subgraphs all lie in the class forces one under any infinite number
+of colors. The note is a forum-posted claim prepared with the help of Aristotle
+AI, an automated proof system. No refereed publication, arXiv record or
+independent review was found on 2026-09-18. Its accompanying Lean project leaves
+the two combinatorial inputs unproved. No other source on the hereditary
+question was found in the search whose scope the Current assessment records.
+This is a bounded negative finding, not a certificate of openness.
 
 **Source.** [erdosproblems.com/638](https://www.erdosproblems.com/638), accessed
 2026-09-18: the problem page (OPEN, with the erdosproblems.com note that no

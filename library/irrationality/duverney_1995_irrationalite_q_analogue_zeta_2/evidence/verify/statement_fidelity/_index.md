@@ -5,7 +5,7 @@ desc: |
   Accepted independent comparison of the frozen Duverney extraction and
   E0250 specialization with the primary note; full proof review is excluded.
 created: 2026-09-17T12:29:42Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T04:49:09Z
 ---
 
 # Focused statement-fidelity review
@@ -47,8 +47,8 @@ labels that date and those paths as that revision's, names the frozen copy of
 each reviewed text in its `frozen_copy` field, and names the PDF by path and
 byte count as the comparator identity; the PDF is not held. The four
 frozen plain-text copies the manifest names, each byte-identical to its copy in
-that filing except that the PDF's SHA-256 value in `subjects/_index.txt` was
-replaced by a removal marker on 2026-10-02, are not held in the repository; the
+that filing except that the PDF's SHA-256 value in `subjects/_index.txt` is
+replaced by a removal marker, are not held in the repository; the
 examined pages are named by their paths as of 2026-09-17:
 
 - Source digest: the reviewed `D/_index.md`, frozen
@@ -93,19 +93,15 @@ exclusions; its pin of the operating set to a commit that is not an object in
 this repository and its description of the reviewer's working environment are
 removed. Seven spellings (catalog, analogs) are American. Nothing else in the
 report or the manifest changed then; both kept the subject revision, paths,
-scope, dates and verdict as filed, and on 2026-10-02 the revision was restated
-as the date 2026-09-17 and the PDF's SHA-256 values removed. This index and
+scope, dates and verdict as filed. In both, the revision is restated as the date
+2026-09-17 and the PDF's SHA-256 values are removed. This index and
 `subjects/_index.md`, which is not held in the repository, were rewritten for
 the new location under the same rule, dropping their own hash lines and the
-names of the agents. On 2026-10-18 this index was edited in place to say that
-the `subjects/*.txt` copies and `subjects/_index.md` are not held, to cite
-convention 9 by its short name without a paraphrase, and to name the reviewer
-and the integrator without the tool harness; the reviewer attribution in
-`report.txt` was edited to drop the harness name, and the manifest's
-`provenance` label to say that the frozen copies are not held. No subject, path,
-scope, date or verdict changed. The examined pages carry the older statement
-that review was outstanding; the present acceptance does not rewrite that
-historical subject.
+names of the agents. The reviewer attribution in `report.txt` is edited in place
+to drop the harness name, and the manifest's `provenance` label to say that the
+frozen copies are not held. No subject, path, scope, date or verdict changes.
+The examined pages carry the older statement that review was outstanding; the
+present acceptance does not rewrite that historical subject.
 
 In `report.txt`, the first sentence of section 1 names the subject as an earlier
 working revision of 2026-09-17, which is not held, and its paragraph is
@@ -121,6 +117,12 @@ and name it by path and byte count, and the marker on line 41 of
 `git_storage` value of the PDF's entry and the end of the `provenance` label
 say that the PDF is not held. No statement, check, scope, date or verdict
 changes.
+
+In `report.txt`, the sentences that call the PDF the held source, artifact or
+1995 note, or that place it at its `D/` path, say that the library does not
+hold it, and the sentences that call the four `subjects/*.txt` copies retained
+say that the library does not hold them. No statement, check, scope, date or
+verdict changes.
 
 ## Acceptance and independence
 

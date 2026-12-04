@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 867
@@ -85,9 +85,10 @@ accessed 2026-09-18: the problem page (DISPROVED
 (LEAN), the erdosproblems.com label for a negative solution whose proof is
 verified in Lean; no last-edited date shown; source keys [Er92c, p. 43], [Fr93],
 [CoPh96]; a thanks line naming Adenwalla, Alexeev and Weisenberg;
-indicators "Formalised statement? Yes" and "OEIS: Possible"), its three-comment discussion thread (12 August 2025 to 7 April
-2026) and its empty proof-claim tab. Cite as: T. F. Bloom, Erdős Problem
-#867, https://www.erdosproblems.com/867, accessed 2026-09-18.
+indicators "Formalised statement? Yes" and "OEIS: Possible"), its three-comment
+discussion thread (12 August 2025 to 7 April 2026) and its empty proof-claim
+tab. Cite as: T. F. Bloom, Erdős Problem #867,
+https://www.erdosproblems.com/867, accessed 2026-09-18.
 
 **References.**
 

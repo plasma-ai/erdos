@@ -8,7 +8,7 @@ desc: |
   ratio exactly a/b is refuted-as-stated (witness a = 16, b = 15: no
   totient has extreme ratio 16/15). One required correction, two notes.
 created: 2026-09-28T18:14:46Z
-updated: 2026-09-28T20:43:42Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -49,15 +49,16 @@ belong to other sections and were not read.
   [[../library/arithmetic_functions/gpt_5_5_pro_2026_totient_fibre_extremes/theorem_2_1|Theorem 2.1]];
   the note's held PDF, pp. 1--5 on the text layer and p. 4 on the page
   image (Proposition 3.1 with its proof, and the end of the proof of
-  Theorem 2.1); the author manuscript of Pollack, Pomerance and Treviño
-  held by
+  Theorem 2.1); the author manuscript of Pollack, Pomerance and Treviño, which
+  the library does not hold, of
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|its card]],
   pp. 2 and 7--9 on the text layer and p. 8 on the page image (the
   definition of convenience, Ford's order of magnitude as quoted, Lemma
   4.1 with its proof, Lemma 5.1); Ford (1998),
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|card]]
-  provenance and pp. 1--3 of the held PDF on the text layer (Theorem 1 and
+  provenance and pp. 1--3 of the PDF on the text layer (Theorem 1 and
   Theorem 2 as statements).
+
 - `docs/verification.md`: "Grading and claim standing", "Audit checklist:
   the canonical failure modes", "Whole-claim report" and the
   Erdos-specific "Audit checklist"; `docs/evidence.md` "Source fidelity";
@@ -205,7 +206,7 @@ keep the preimages below $x$, is not needed here because only $v\le x$ is
 required. This step composes with nothing else.
 
 **W2: from $Z(x)$ to $V(x)$.** Re-derived from Ford's Theorem 1 as printed
-on p. 2 of the held PDF:
+on p. 2 of the PDF:
 
 $$
 V(x)=\frac{x}{\log x}\exp\bigl\{C(\log_3x-\log_4x)^2+D\log_3x
@@ -303,27 +304,28 @@ the note's p. 4 and the problem page's Statement. Nothing to refute.
   (author-recorded partial reconstruction: the two counting steps (F1) and
   (F2) are imported from Ford's argument as the source cites them and not
   checked; (iii) is written out), read in full, and confirmed against the
-  printed statement on p. 8 of the held manuscript (page image): fixed
+  printed statement on p. 8 of the manuscript (page image): fixed
   natural numbers $d_1,d_2\in\mathcal V$, fixed $D\ge\max\{d_1,d_2\}$, for
   large $x$ at least $\gg_DZ(x)$ integers $n$ with (i)--(iii), $K$
   absolute. Interface used: $d_1=d_2=d$, $D=d$; only (i) and (ii) are
-  consumed. Held.
+  consumed. Not held in the library.
 - **Convenience**, from the
   [[research/erdos_49/lemma_5_1_reconstruction|Lemma 5.1 page]]
   (author-recorded reconstruction, read in full) and the source's p. 2
   (text layer): $d\varphi(n)$ is a totient with preimages
-  $n_1n,\ldots,n_kn$ and no others. Held.
+  $n_1n,\ldots,n_kn$ and no others. Not held in the library.
 - **$Z(x)$**, from the
   [[research/erdos_49/theorem_1_2_reconstruction|Theorem 1.2 page]] (read
   in full); its constants $C$, $C'$ agree with the source's (4.2) on p. 8
-  and with Ford's $C$, $D$ on p. 2 of the held Ford PDF to the digits
-  printed. Held.
+  and with Ford's $C$, $D$ on p. 2 of the Ford PDF to the digits
+  printed. Not held in the library.
 - **(F)**, Ford (1998) Theorem 1,
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|card]]
-  provenance and pp. 1--3 of the held PDF on the text layer:
+  provenance and pp. 1--3 of the PDF on the text layer:
   $V(x)=Z(x)e^{O(1)}$; consumed as $V(x)\le C_1Z(x)$ for large $x$.
   Theorem 2 was read as a statement for the $k=1$ consistency check only.
-  Held; statement level.
+  Not held in the library; statement level.
+
 - **The note's Proposition 3.1**, held PDF p. 4 (page image): $a>b$ and
   $\varphi(a)=\varphi(b)=n$ imply infinitely many distinct totient values
   $N$ with $f_{\max}(N)/f_{\min}(N)\ge a/b$; proof by $N_r=(r-1)n$ for
@@ -374,8 +376,9 @@ clause of convenience", or leave the sentence to the cited page.
 
 ## Verdict
 
-- S1: refutation-failed (the source characterizations match the held
+- S1: refutation-failed (the source characterizations match the
   pages).
+
 - S2: refutation-failed.
 - S3 (Proposition 5): refutation-failed.
 - S4: refutation-failed.

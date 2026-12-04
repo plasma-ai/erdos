@@ -7,12 +7,16 @@ desc: |
   measure-geometric obstruction to five labels; bears on Problem 508.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-26T06:19:26Z
+updated: 2026-12-04T05:55:31Z
 ---
 
 # discrete_geometry/openai_2026_euclidean_plane_not_five_colorable
 
 [[discrete_geometry/_index|..]]
+
+[[discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/evidence/_index|evidence/]]: Where the release's Lean formalization of the two plane-coloring bounds is
+held, how it is rebuilt and replayed, and the records of its replay and of
+the review of its two statements on 2026-12-04.
 
 [[discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/theorem_1_1|theorem_1_1]]: The claimed main result: every coloring of the plane with five colors,
 with arbitrary color classes, has two points at distance one of the same
@@ -79,20 +83,25 @@ declaration `OAI.Problem160.properColoring_seven` in
 seven labels separating every unit pair exists). The release's own Lean page
 for this manuscript says the formalized results are that five colors do not
 suffice, for arbitrary colorings with no measurability or continuity
-assumption, and that seven colors do suffice, boundary points included. The
-corpus's verification built the declarations
+assumption, and that seven colors do suffice, boundary points included. On
+2026-12-04 the corpus rebuilt the declarations
 `OAI.EuclideanFiveColor.no_proper_five_coloring` and
-`OAI.Problem160.properColoring_seven` and checked their axioms (`propext`,
-`Classical.choice` and `Quot.sound` only); they cover the bounds only, not the
-value: no coloring of the plane with at most five colors avoids two
-same-colored points at distance $1$, with no regularity of the color classes
-assumed, so $\chi(\mathbb R^2)\ge6$, and seven colors do suffice, so
-$\chi(\mathbb R^2)\le7$; the two bounds are separate theorems on two models
-of the plane that differ only by a routine isometry, and whether $\chi$ is
-$6$ or $7$ stays open. The record is kept on the claim page of
-[[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]. A Lean statement
-that five colors fail is not a proof of the Erdős problem, which asks for the
-exact value.
+`OAI.Problem160.properColoring_seven` offline in a sandbox, checked each with
+Comparator against the release's challenge, replayed each in the kernel from an
+empty environment and checked their axioms (`propext`, `Classical.choice` and
+`Quot.sound` only;
+[[discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/evidence/verify/replay_receipt|replay receipt]]),
+and a graded review of the same day compared the two statements with the claim
+([[discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/evidence/verify/statement_fidelity/grade|grade]]);
+they cover the bounds only, not the value: no coloring of the plane with at most
+five colors avoids two same-colored points at distance $1$, with no regularity
+of the color classes assumed, so $\chi(\mathbb R^2)\ge6$, and seven colors do
+suffice, so $\chi(\mathbb R^2)\le7$; the two bounds are separate theorems on two
+models of the plane that differ only by a routine isometry, and whether $\chi$
+is $6$ or $7$ stays open. The record is kept on the claim page of
+[[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]. A Lean
+statement that five colors fail is not a proof of the Erdős problem, which asks
+for the exact value.
 
 The release groups this manuscript alone in its family ("The Euclidean plane
 cannot be colored with five colors") and lists no companion manuscript,

@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-04T04:36:37Z
 ---
 
 # Problem 729
@@ -36,7 +36,7 @@ contains only primes $\ll_C 1$?
 the claim page. erdosproblems.com credits Barreto and Leeham, using ChatGPT and
 Aristotle, for an affirmative proof that modifies the argument used for
 Problem 728. The result is recorded on the claim page
-[[problems/factorials_binomials/E0729/claims/2026_01_10_barreto_price|Barreto and Price 2026]].
+[[problems/factorials_binomials/E0729/claims/2026_01_08_barreto_price|Barreto and Price 2026]].
 The Lean qualifier refers to Aristotle's formalization of the GPT-5.2 Pro
 argument, in Boris Alexeev's repository of formalized Erdős problems. This
 corpus has not built it, and nothing is refereed.
@@ -82,10 +82,10 @@ each fixed set of ignored primes, with a constant depending on the set
 only once the bound on the ignored primes may depend on $C$.
 
 Proof. The accepted claim page
-[[problems/factorials_binomials/E0729/claims/2026_01_10_barreto_price|Barreto and Price 2026]]
+[[problems/factorials_binomials/E0729/claims/2026_01_08_barreto_price|Barreto and Price 2026]]
 records the result erdosproblems.com credits: an informal argument of GPT-5.2
 Pro, adapting the proof of Problem 728 on the claim page
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|Barreto 2026]],
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|Barreto 2026]],
 formalized by Harmonic's Aristotle from the TeX alone and posted by Kevin
 Barreto to the thread, the informal proof on 2026-01-08 and the Lean proof on
 2026-01-10. With $n=2m$, $b=m$, $a=m+k$ and $k=\lfloor c\log m\rfloor$, the

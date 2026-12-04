@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 181
@@ -40,18 +40,18 @@ paper poses the cubes as "an interesting test case" with a prize and states no
 expected answer, and Erdős's 1981 survey says "Burr and I expected (16) to be
 true and (16') to be false" ([Er81], p. 13).
 
-**Status.** Open: Bloom's catalog labeled the problem OPEN (accessed
-2026-09-18). The derived standing is claimed, through the claim page of a
-preprint that appeared after the search described here. The best bounds located
-in that search dated 2026-09-18 UTC, whose scope the Current assessment records,
-are the following. The first is the trivial $R(Q_n)\ge2^n$, since a copy of
-$Q_n$ needs $2^n$ vertices. The second is Tikhomirov's $R(Q_n)\le2^{2n-cn+1}+2$
-for all large $n$ with $c=0.03656$, that is $R(Q_n)\le2^{1.96344n+1}+2$
-(European J. Combin. 120 (2024), 103954, refereed; cited from the arXiv v3). The
-search found no proof of the linear bound, no counterexample, no preprint and no
-proof claim. This is a bounded negative finding, not a certificate of openness.
-After that search, the OpenAI release's preprint of 23 September 2026 claimed
-the linear bound $R(Q_n)\le C2^n$ in full. The claim page
+**Status.** Claimed: a preprint that appeared after the search described here
+claims the linear bound $R(Q_n)\le C2^n$ in full. Bloom's catalog labeled the
+problem OPEN (accessed 2026-09-18). The best bounds located in that search dated
+2026-09-18 UTC, whose scope the Current assessment records, are the following.
+The first is the trivial $R(Q_n)\ge2^n$, since a copy of $Q_n$ needs $2^n$
+vertices. The second is Tikhomirov's $R(Q_n)\le2^{2n-cn+1}+2$ for all large $n$
+with $c=0.03656$, that is $R(Q_n)\le2^{1.96344n+1}+2$ (European J. Combin. 120
+(2024), 103954, refereed; cited from the arXiv v3). The search found no proof of
+the linear bound, no counterexample, no preprint and no proof claim. This is a
+bounded negative finding, not a certificate of openness. After that search, the
+OpenAI release's preprint of 23 September 2026 claimed the linear bound
+$R(Q_n)\le C2^n$ in full. The claim page
 [[problems/ramsey_theory/E0181/claims/2026_09_23_openai|OpenAI 2026]] records it
 as claimed, since it is unrefereed and unreviewed, and the third-party Lean
 proof of the theorem that formal-conjectures links has not been built or

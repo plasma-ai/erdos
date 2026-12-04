@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:39:15Z
-updated: 2026-10-03T01:50:03Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Reviews of the Problem 1221 reconstructions
@@ -165,3 +165,8 @@ are graded in
 [[research/erdos_1221/evidence/verify/connections_grade|the connections grade]],
 which passes all four, accepts the corrections C1--C8 on the page and its lead,
 and assigns no tier.
+
+In the filed reviews and grades, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

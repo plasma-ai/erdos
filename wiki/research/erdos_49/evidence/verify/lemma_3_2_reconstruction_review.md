@@ -6,7 +6,7 @@ desc: |
   locators and citations match the source and the argument is sound, with one
   required correction (the desc widens "natural numbers j" to "integers j").
 created: 2026-09-28T05:58:05Z
-updated: 2026-09-28T08:32:15Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -129,10 +129,10 @@ imported results are taken as the source cites them.
 - Source and verdict fidelity: pass with corrections. Statement, proof
   outline, page locator, result label and both citations (entry 7: Evertse,
   Invent. Math. 75 (1984), 561--584; entry 13: Hardy and Wright, sixth
-  edition, cited at p. 471) match the held artifact. Two characterizations
-  go beyond the held source: the desc's "integers $j$" (F1) and the
+  edition, cited at p. 471) match the artifact. Two characterizations
+  go beyond the source: the desc's "integers $j$" (F1) and the
   parenthetical giving the general degree-$d$ form of Evertse's theorem,
-  which the held source does not state and the cited paper is not held to
+  which the source does not state and the cited paper is not held to
   confirm (F2). The Standing paragraph claims nothing beyond
   author-recorded.
 
@@ -210,7 +210,7 @@ unordered pairs is still injective. Under a projective reading (solutions of
 $x+y=z$ in $S$-units up to a common $S$-unit factor), $(x,y)\mapsto(x:y:1)$
 is a bijection with the affine solutions of $x+y=1$, so the count is the
 same. The bound is therefore insensitive to the reading of the theorem that
-is not held, and the page's stated form is the one the held source uses.
+is not held, and the page's stated form is the one the source uses.
 
 (c) Boundary cases. $k=1$: $j$ and $j+1$ are coprime, so equal prime sets
 are empty, impossible for $j+1\ge2$; the count is 0. $k=2$: an odd $j$ is
@@ -237,12 +237,13 @@ corpus does not hold (F2).
   Interface used: for $K=\mathbb Q$ and a finite set $S$ of places
   containing the infinite place, the number of ordered pairs $(x,y)$ of
   $S$-units with $x+y=1$ is at most $3\cdot7^{1+2\#S}$. Not held; reading
-  depth unread; relied on exactly as the held source cites it on p. 6, and
+  depth unread; relied on exactly as the source cites it on p. 6, and
   named as imported on the page. The page's parenthetical general form
   $3\cdot7^{d+2\#S}$ for a number field of degree $d$ is not in the held
   source and could not be checked (F2). The repository's other Evertse card
   (Evertse, Schlickewei and Schmidt, 2002) is a different paper and was not
   opened.
+
 - Hardy and Wright, *An introduction to the theory of numbers*, sixth
   edition, Oxford (2008), the source's entry 13, cited at p. 471 for
   $\omega(k)\ll\log k/\log\log3k$ with an absolute implied constant. Not
@@ -270,7 +271,7 @@ factors as j+k".
 
 F2. Severity: suggested. Location: Imported inputs, "(Evertse's theorem is
 stated for a number field of degree $d$ with the bound $3\cdot7^{d+2\#S}$;
-the source specializes to $d=1$.)". Defect: the held source states only
+the source specializes to $d=1$.)". Defect: the source states only
 "the number of solutions here is at most $3\cdot7^{1+2\#S}$" (p. 6) and
 never mentions a degree or a specialization; the cited paper is marked not
 held on the same line, so the general form rests on no text the corpus
@@ -311,7 +312,7 @@ is $k^{o(1)}$ as $k\to\infty$".
 
 Source fidelity: faithful with corrections. The Statement, the locator
 (physical p. 6 of the 17-page manuscript, Lemma 3.2), the result label and
-both citations match the held artifact; the one required correction (F1) is
+both citations match the artifact; the one required correction (F1) is
 confined to the frontmatter desc, and F2 concerns a gloss on a source that
 is not held.
 
@@ -321,7 +322,7 @@ under each reading of the count, and the second clause was proved with an
 explicit threshold.
 
 Limitations: Evertse's theorem and the Hardy--Wright bound are not held; the
-former is relied on as the held source cites it and was not inspected, the
+former is relied on as the source cites it and was not inspected, the
 latter was re-derived here. The consumer, the Theorem 3.3 reconstruction,
 was not examined. No computation was involved. Verdict word in full:
 refutation-failed for the frozen statement and its supplied argument.

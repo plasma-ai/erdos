@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 486
@@ -38,11 +38,10 @@ $$
 
 exists?
 
-**Status.** The erdosproblems.com label was OPEN (2026-10-06). The derived
-standing departs from it: the problem is claimed as disproved. The reason is a
-2026 manuscript of Wang, produced with GPT-5.6 Sol. It claims a disproof by a
-fixed delayed congruence system whose survivor set has no logarithmic density.
-The manuscript is a pending full claim on its
+**Status.** Claimed: a 2026 manuscript of Wang, produced with GPT-5.6 Sol,
+claims a disproof by a fixed delayed congruence system whose survivor set has no
+logarithmic density. The erdosproblems.com label was OPEN (2026-10-06). The
+manuscript is a pending full claim on its
 [[problems/divisors/E0486/claims/2026_07_16_wang|claim page]]. It has no
 refereed publication, erdosproblems.com acceptance or review by a named
 reviewer. The case $X_n=\{0\}$, which the erdosproblems.com remark credits to

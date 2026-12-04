@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1059
@@ -24,11 +24,10 @@ updated: 2026-10-08T02:16:54Z
 **Statement.** Are there infinitely many primes $p$ such that $p-k!$ is
 composite for each $k$ such that $1\leq k!<p$?
 
-**Status.** Bloom's catalog labeled the problem OPEN, with the explanation that
-the question cannot be settled by a finite computation. The derived standing is
-claimed, proved. It departs from erdosproblems.com's OPEN only by counting Johan
-Land's pending full claim, which neither erdosproblems.com nor an outside review
-has accepted. It becomes solved, proved if the claim is accepted.
+**Status.** Claimed: Johan Land's pending full claim, which neither
+erdosproblems.com nor an outside review has accepted, claims the answer yes.
+Bloom's catalog labeled the problem OPEN, with the explanation that the question
+cannot be settled by a finite computation.
 
 The erdosproblems.com proof-claims tab carries two entries, and
 erdosproblems.com has accepted neither. Land's full claim was filed on

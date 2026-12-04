@@ -24,7 +24,7 @@ links:
   kind: formalization
   date: 2026-08-20
 created: 2026-10-07T05:39:25Z
-updated: 2026-10-08T02:31:50Z
+updated: 2026-12-04T04:36:37Z
 ---
 
 ***
@@ -79,6 +79,11 @@ the AI used:
 **Claimant.** Erik Kalviainen submitted the claim on 2026-08-28, with the
 write-up on the project site linked above; the work was AI-assisted, with
 OpenAI GPT-5.6 Sol named on the claim.
+
+**Dating.** The page is dated 28 August 2026 by Kalviainen's proof claim
+(the first link), the first public posting on record, which linked the
+repository. The `formalization` link pins a commit dated 20 August 2026; a
+commit date shows when a file was written, not when it was public.
 
 **Standing.** The claim is not withdrawn. The authors' later joint claim,
 recorded on

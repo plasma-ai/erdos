@@ -7,7 +7,7 @@ desc: |
   the witness 54 propagates as Proposition 3.1's collisions do is refuted
   as stated (216 = phi(259)); one required correction, two suggested.
 created: 2026-09-28T18:29:42Z
-updated: 2026-10-07T21:41:29Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -55,14 +55,15 @@ lead page; its recorded outcome is "Fails".
   proof, read clause by clause and re-derived.
 - The card of
   [[../library/arithmetic_functions/ford_1998_distribution_totients/_index|Ford (1998)]]
-  and the held conversion: §1.3 (Theorem 8 and the sentence calling it a
+  and the conversion: §1.3 (Theorem 8 and the sentence calling it a
   trivial corollary of the proof of Theorem 2) and §7 (the proof of
   Theorem 8 and the list of witnesses).
 - The provenance paragraph of the card of
   [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]]
-  and, in the held conversion of the 17-page manuscript, the definition of
+  and, in the conversion of the 17-page manuscript, the definition of
   a number convenient for a totient (its p. 1) and Lemma 4.1 with the
   first paragraph of its proof (§4).
+
 - `docs/verification.md` ("Grading and claim standing", the shared audit
   checklist, "Whole-claim report", "Audit checklist"),
   `docs/approach_vetting.md`, `docs/evidence.md` ("Source fidelity") and
@@ -350,13 +351,13 @@ reconstruction page does not carry.
   proof was not read, and nothing here depends on it beyond the size
   bound $M\le2n^2$ and Lemma 1.1, used in Weakest step 2 and taken at
   statement level from the result page.
-- **Ford (1998), Theorem 8**, held conversion §1.3 (statement; "a trivial
+- **Ford (1998), Theorem 8**, conversion §1.3 (statement; "a trivial
   corollary to the proof of Theorem 2") and §7 (the proof: for at least
   half of $b\in\mathcal B$ the totient $\varphi(b)d$ has only the
   preimages $bm_i$; the witnesses $2^{18}\cdot257$, $54$, $12500$, $294$
   and $110$). Refereed; statement level; the proof in §5 was not read.
 - **Pollack, Pomerance and Treviño (2013), Lemma 4.1** and the
-  definition of "convenient for $d$" (p. 1 of the held 17-page
+  definition of "convenient for $d$" (p. 1 of the 17-page
   manuscript): a number $n$ is convenient for a totient $d$ with
   preimages $n_1,\dots,n_k$ when $d\varphi(n)$ is a totient with
   preimages $n_1n,\dots,n_kn$ and no others; the manuscript attributes to
@@ -366,6 +367,7 @@ reconstruction page does not carry.
   $n/\varphi(n)\le K$. Statement level; the almost-all-primes attribution
   is used here only as the source's characterization, not as an input to
   any verdict.
+
 - **Mertens' product bound** $\prod_{p\le z}(1-1/p)^{-1}\ll\log z$ and
   the prime-reciprocal sum $\sum_{p\le X}1/p\le\log\log X+1$, standard,
   used in Weakest step 2 only.

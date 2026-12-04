@@ -8,7 +8,7 @@ desc: |
   the other findings are downgraded or rejected with reasons, one lead is
   reviewed and one needs an update, and no tier is assigned.
 created: 2026-09-28T19:36:12Z
-updated: 2026-09-28T19:36:12Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -79,8 +79,9 @@ are disclosed below.
   paragraph); Problem 1099 in full.
 - Library: the Theorem 1.2 result page of
   [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|van Doorn (2026)]]
-  in full; physical p. 171 of the held Erdős (1981) paper in the layout
+  in full; physical p. 171 of the Erdős (1981) paper in the layout
   text extraction, for the candidates sentence.
+
 - The earlier grade in this folder (`grade.md`) and the folder's review
   index, read for the record format and to update the index.
 - Not read: the van Doorn note, the Hughes preprint, the van Doorn–Tang
@@ -877,11 +878,12 @@ Problem 1099 report.
 
 - F2 (note; a sharper form of the corollary): downgraded to note; the
   stated interval is correct.
-- F3 (note; "would be good candidates" against the held wording):
+- F3 (note; "would be good candidates" against the wording):
   downgraded to note; the section attributes the quotation to the site
-  page, which was not read here, and the held paper (p. 171, checked here
+  page, which was not read here, and the paper (p. 171, checked here
   in the layout text) reads "seem to be good candidates for integers with
-  (1.1) bounded above"; quoting the held wording is preferable.
+  (1.1) bounded above"; quoting the wording is preferable.
+
 - F4 (note; "has no compiled assessment" while the page carries a Current
   assessment heading): rejected. As of 2026-09-28T13:50:48Z the Problem 1099
   page's Current assessment section reads "No current assessment is recorded",
@@ -893,10 +895,11 @@ Problem 1099 report.
 
 Problem 673 report.
 
-- F2 (suggested; cite the held 1982 survey instead of the site):
+- F2 (suggested; cite the 1982 survey instead of the site):
   downgraded to note; the section reports what the site page records, and
-  the reviewer verified both attributions against the held survey, so
+  the reviewer verified both attributions against the survey, so
   nothing is false; citing the survey is preferable.
+
 - F3 (note; the notation $2^EV_j$): downgraded to note.
 
 Problem 859 report.

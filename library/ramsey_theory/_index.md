@@ -877,8 +877,9 @@ abstract; with s = 3 it gives f(n) = O(n^{3/2} log n) for Problem 1182.
 [[ramsey_theory/sudakov_2011_conjecture_erdos_graph_ramsey_numbers/_index|sudakov_2011_conjecture_erdos_graph_ramsey_numbers/]]: Proves Erdos's conjecture that every graph with m edges and no isolated
 vertices has Ramsey number at most 2 to the power c times root m.
 
-[[ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/_index|taranchuk_2024_new_lower_bound_multicolor_ramsey_number/]]: Builds new K2,t+1-free graphs that decompose complete graphs, giving the
-lower bound tk squared plus one for the multicolor Ramsey number.
+[[ramsey_theory/taranchuk_2024_new_lower_bound_multicolor_ramsey_number/_index|taranchuk_2024_new_lower_bound_multicolor_ramsey_number/]]: Builds K2,t+1-free graphs that decompose complete graphs, and from them the
+lower bound tk squared plus one for the multicolor Ramsey number, which
+Lazebnik and Mubayi proved in 2002.
 
 [[ramsey_theory/taylor_1981_bounds_disjoint_unions_theorem/_index|taylor_1981_bounds_disjoint_unions_theorem/]]: Taylor's 1981 six-page proof of Graham and Rothschild's disjoint unions
 theorem and of Rado, Folkman and Sanders's non-repeating sums theorem,

@@ -9,7 +9,7 @@ desc: |
   case of Lemma C', and a missing bounded-seed qualification on the Lemma D
   cap) and three notes.
 created: 2026-09-28T18:02:47Z
-updated: 2026-09-28T18:02:47Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -50,7 +50,7 @@ pages of
 [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|van Doorn (2026)]]
 (Theorem 1.2, Theorem 1.3, Proposition 4.1), and the target page and
 provenance paragraphs of the library card for the accepted Lean proof of
-part (b), linked from the Problem 18 page; the held PDFs of the two van Doorn
+part (b), linked from the Problem 18 page; the PDFs of the two van Doorn
 sources in the extracted text (note pp. 1–2 and 5–7; paper pp. 1–7) and on
 the page images of note p. 6 and paper pp. 2 and 7; and the commissioned
 sections of `docs/verification.md`, `docs/approach_vetting.md`,
@@ -349,15 +349,16 @@ F3).
   Standing: documented acceptance of the formal statement by the bounty
   site, not refereed, a single kernel, not built in this repository;
   thresholds not extracted.
-- **van Doorn–Tang (2025), held PDF (arXiv:2512.22083v2), refereed.**
+- **van Doorn–Tang (2025), PDF (arXiv:2512.22083v2), refereed.**
   Lemma 2.1 ($D_k\subseteq D_{k+1}$ for all $k\ge2$, p. 2), Theorem 1.1
   ($v(k)\ge e^{ck^2}$ for all positive integers $k$, p. 2) and the Section
   3 converse ($b<v(k)$ gives $N(b-1,b)\le k-1$, p. 7): read clause by
   clause on the page images; proofs not re-verified (the Lemma 2.1 proof
   was read for structure).
-- **van Doorn (2026), held PDF, claimed.** Lemma 5.1 with proof, the proof
+- **van Doorn (2026), PDF, claimed.** Lemma 5.1 with proof, the proof
   of Theorem 1.3 (p. 6) and the statement of Proposition 4.1 (p. 5): read
   on the page image (p. 6) and in the text layer (p. 5).
+
 - **(304.1)** (connections page, Problem 304 section; author-recorded,
   reviewed separately). Interface used by S9: $N(b)\le2(\log b)^{\varepsilon}$
   for $b\ge b_0(\varepsilon)$ under the same premise.

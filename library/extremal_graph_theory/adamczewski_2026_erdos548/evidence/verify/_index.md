@@ -5,7 +5,7 @@ desc: |
   Connects the full independent review and distinct grade to their exact
   two-page subject, reading limits and explicitly recorded corrections.
 created: 2026-09-10T19:09:26Z
-updated: 2026-12-04T01:58:19Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 # Verification of the two-tree and star-sharpness unit
@@ -62,6 +62,16 @@ or PDF review, extend sharpness to general numbers of colors, or supply
 formal, execution, native-tier or catalog-status credit.
 The native rendition passed fidelity review and hand check before it was filed.
 
+The grade, the review and the source reading each link the two pages as
+reviewed, `../assets/reviewed_v1_two_tree_corollary.md.txt` and
+`../assets/reviewed_v1_star_sharpness.md.txt`, as their exact subjects. Those
+copies are not held in the repository, so the links do not resolve.
+
 In the filed two-tree grade and source reading, the word for the working
-repository and snapshot is neutral; no statement, scope, date or verdict
-changes.
+repository, snapshot and storage and for working paths and material is
+neutral, and the source reading's sentence on the source's PDF says that the
+library does not hold it; no statement, scope, date or verdict changes.
+
+In the filed proof-chain review and fresh proof-chain review, the sentences on
+the source's PDF say that the library does not hold it; no statement, check,
+scope, date or verdict changes.

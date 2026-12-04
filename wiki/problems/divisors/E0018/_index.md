@@ -13,7 +13,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T06:48:05Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 18
@@ -167,14 +167,16 @@ The result is recorded as an accepted partial claim on
 page-level standing stays open because the third question is not settled.
 
 **Part (a): the van Doorn claim.** Two proof claims, both answering
-only the first question (erdosproblems.com headed both as proof claims); the van Doorn claim is graded sound by Plasma AI's internal review and stays claimed until Jacob Parish at Plasma AI signs off. (i) Price, 24 July 2026
-(made with GPT-5.6 Sol Pro, as the claim states): $h(n)\ll(\log\log n)^2$ for
-infinitely many practical $n$; the write-up sits behind an Overleaf read link
-whose text this corpus does not have; per the comment of 6 August 2026 the
-argument rests on Bourgain's arbitrary-modulus multilinear exponential-sum
-theorem (J. Anal. Math. 106 (2008), Theorem (**), whose size hypothesis the CRAS
-announcement omits) and a modular-lifting lemma, and that comment reports a
-third-party Lean certification of the elementary layer (repository
+only the first question (erdosproblems.com headed both as proof claims); the van
+Doorn claim is graded sound by Plasma AI's internal review and stays claimed
+until Jacob Parish at Plasma AI signs off. (i) Price, 24 July 2026 (made with
+GPT-5.6 Sol Pro, as the claim states): $h(n)\ll(\log\log n)^2$ for infinitely
+many practical $n$; the write-up sits behind an Overleaf read link whose text
+this corpus does not have; per the comment of 6 August 2026 the argument rests
+on Bourgain's arbitrary-modulus multilinear exponential-sum theorem (J. Anal.
+Math. 106 (2008), Theorem (**), whose size hypothesis the CRAS announcement
+omits) and a modular-lifting lemma, and that comment reports a third-party Lean
+certification of the elementary layer (repository
 `scottdhughes/erdos18-lean-certification`, Lean v4.32.2, 15 theorems) whose
 README states that it does not certify a solution. Card:
 [[../library/divisors/price_2026_sparse_divisor_sums/_index|price_2026_sparse_divisor_sums]].
@@ -192,7 +194,12 @@ simplification of (i); this corpus has not built the Lean file
 no `sorry`). The erdosproblems.com discussion (25 July 2026) notes that such a
 bound would improve Problems 293 and 304, and the note claims those improvements
 (below). erdosproblems.com showed OPEN and no outside acceptance is documented;
-Plasma AI's internal review graded the van Doorn proof sound (Proof coverage below); [[problems/divisors/E0018/claims/2026_09_16_van_doorn|van Doorn's claim page]] stays claimed until Jacob Parish at Plasma AI signs off, as does [[problems/divisors/E0018/claims/2026_07_24_price|Price's claim page]]; both are partial claims covering the first question only.
+Plasma AI's internal review graded the van Doorn proof sound (Proof coverage
+below);
+[[problems/divisors/E0018/claims/2026_09_16_van_doorn|van Doorn's claim page]]
+stays claimed until Jacob Parish at Plasma AI signs off, as does
+[[problems/divisors/E0018/claims/2026_07_24_price|Price's claim page]]; both are
+partial claims covering the first question only.
 
 **Part (c): open.** No proof or claim of $h(n!)<(\log n)^{O(1)}$ was found.
 Upper bounds: $h(n!)<n$ (the erdosproblems.com remark, attributed by Hughes to
@@ -250,7 +257,9 @@ unverified repost of the Conjectures.io result), none with a claim comment after
 certified and paid; formal-conjectures held `erdos_18a`, `erdos_18b` and
 `erdos_18c` as `research open`; the community database recorded the problem
 open; no Palomar entry and no conjectures.io task existed for parts (a) or (c).
-Parts (a) and (c) therefore stand as recorded: (a) claimed by the van Doorn claim, graded sound by Plasma AI's internal review with its sign-off pending, and (c) open.
+Parts (a) and (c) therefore stand as recorded: (a) claimed by the van Doorn
+claim, graded sound by Plasma AI's internal review with its sign-off pending,
+and (c) open.
 
 **Proof coverage.** Author-recorded reconstructions of Hughes's Theorem 1 and
 Remark 6 and of the van Doorn note's chain from Lemma 3.1 to Theorem 1.1 (the
@@ -291,13 +300,14 @@ whose hypothesis no result proves and no claim settles.
   and replayed in the kernel by this corpus). Scope: the second question
   only; claim page
   [[problems/divisors/E0018/claims/2026_09_16_jenw1n|JenW1N 2026]].
-- Part (a), claimed, graded sound by Plasma AI's internal review with its sign-off pending: infinitely many
-  practical $n$ with $h(n)\le c_0(\log\log n)^2$, $c_0=14/\log2$
+- Part (a), claimed, graded sound by Plasma AI's internal review with its
+  sign-off pending: infinitely many practical $n$ with
+  $h(n)\le c_0(\log\log n)^2$, $c_0=14/\log2$
   ([[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/theorem_1_1|van Doorn and GPT-6 Astra Pro, Theorem 1.1]],
   16 September 2026, from
   [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/proposition_4_1|Proposition 4.1]];
-  author-side Lean formalization, not built by this corpus), simplifying and making
-  explicit the claim $h(n)\ll(\log\log n)^2$ of
+  author-side Lean formalization, not built by this corpus), simplifying and
+  making explicit the claim $h(n)\ll(\log\log n)^2$ of
   [[../library/divisors/price_2026_sparse_divisor_sums/_index|Price, 24 July 2026]]
   (AI-generated, Overleaf read link, resting on Bourgain's exponential-sum
   theorem; elementary layer kernel-checked by a third party on 6 August 2026).

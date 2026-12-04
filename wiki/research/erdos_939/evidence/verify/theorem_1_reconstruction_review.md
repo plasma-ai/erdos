@@ -6,7 +6,7 @@ desc: |
   required corrections; two suggested corrections and two notes, all in prose
   outside the statement and the proof.
 created: 2026-09-28T06:27:48Z
-updated: 2026-10-13T04:56:43Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -189,13 +189,15 @@ failed; the argument stands as written on the page.
 
 ## Premises
 
-- **The manuscript** (*Infinite $r$-Powerful Sums*, one page, held as a
-  local typesetting of the downloaded TeX source by the card named above):
+- **The manuscript** (*Infinite $r$-Powerful Sums*, one page, a local
+  typesetting of the downloaded TeX source, which the library does not hold; its
+  card is named above):
   read whole, text layer and page image. Interface used by the page: Theorem
   1 as restated above; the proof's definitions of $J$, $t$, $C$, $v_i$, $P$,
   $B$, $q$, $X$ and $Y$; display (1). The card records that the snapshot's
   relationship to the text posted on 24 May 2026 is not known; this review
-  examined the held artifact only.
+  examined the artifact only.
+
 - **Binomial theorem.** Standard, no held source; used in the displayed
   form, with the odd-part identity derived on the page by subtraction.
 - **Unique factorization in $\mathbb Z$.** Standard; used as the existence
@@ -287,7 +289,7 @@ $r\ge6$), conclusion (infinitely many tuples of positive integers summing to
 $N$, all $r-1$ numbers distinct and $r$-powerful, the $r-2$ summands jointly
 coprime), quantifiers (per fixed $r$), conventions ($r$-powerful, joint
 coprimality) and locators (Theorem 1, its proof, display (1), physical and
-printed p. 1 of the held PDF) match the artifact. No required corrections;
+printed p. 1 of the PDF) match the artifact. No required corrections;
 two suggested corrections (F1, F2) and two notes (F3, F4), all in prose
 outside the statement and the proof.
 
@@ -300,6 +302,6 @@ or strengthened.
 problem's questions, the content and tier of L18 and L19, and the remark on
 the Conjectures.io submission's $r=4$ leg) lies outside the commissioned read
 set and was not checked. The Lean file was not read, so F2 rests on the
-card's description. The held PDF is a local typesetting of a snapshot whose
+card's description. The PDF is a local typesetting of a snapshot whose
 relationship to the text as posted is not known. This focused review assigns
 no tier and changes no status.

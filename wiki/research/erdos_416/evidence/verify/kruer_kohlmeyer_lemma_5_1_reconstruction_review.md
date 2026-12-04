@@ -6,7 +6,7 @@ desc: |
   correction, to the page's sentence calling the cap 1/2 not sharp, which is
   false for the constant 4 as the lemma states it.
 created: 2026-09-28T05:55:38Z
-updated: 2026-09-28T08:20:57Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -21,7 +21,7 @@ path `wiki/research/erdos_416/kruer_kohlmeyer_lemma_5_1_reconstruction.md`
 it stood on 2026-09-28T05:03:27Z (called "the commit" below), read in full
 from that commit.
 
-Artifact: the five-page PDF held by
+Artifact: the five-page PDF, which the library does not hold, of
 [[../library/arithmetic_functions/kruer_kohlmeyer_2026_doubling_law_distinct_totient_values/_index|the library card]],
 cited as Liam Kruer and Jensen Kohlmeyer, *Erdős Problem 416(i): the doubling
 law for distinct totient values*, Lemma 5.1 (p. 4) and the first paragraph of
@@ -194,12 +194,14 @@ the page's chain agree.
 
 ## Premises
 
-- **Display (6) of the write-up** (PDF p. 4, held, read in full from the page
+- **Display (6) of the write-up** (PDF p. 4, not held in the library, read in
+  full from the page
   image): for every $\delta>0$, $|V(2x)-2V(x)|\le\delta V(2x)$ eventually in
   real $x$. Consumed by the application paragraph only, at exactly this
   strength, as an imported eventual bound whose proof the page does not
   reconstruct; the page names it as display (6) and defers the surrounding
   deduction to the Theorem 1.1 page.
+
 - **$V(x)\ge1$ for real $x\ge1$**, from $\varphi(1)=1$: supplied on the
   Theorem 1.1 page (its Definitions section and the proof lines that apply
   Lemma 5.1, seen through a targeted search) and not restated on the page
@@ -277,7 +279,7 @@ and beyond the threshold of (6)," before "the eventual bound".
 Source fidelity: faithful. The statement, its hypotheses, quantifiers and
 constant, the two-line proof, display (6), the application with
 $\delta=\min(1/2,\eta/8)$, the lemma's title, the physical and printed page
-numbers and the §6 line number all match the held PDF; F3 and F4 are
+numbers and the §6 line number all match the PDF; F3 and F4 are
 readings the page could label, not departures.
 
 The argument as reconstructed: sound. Every step was rederived; the two

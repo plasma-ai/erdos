@@ -4,10 +4,10 @@ title: Distinct grade of the Problem 354 reconstruction reviews
 desc: |
   Grades the fourteen focused reviews of the Problem 354 reconstruction
   pages as of 2026-09-28T05:03:27Z: all fourteen pass; ten corrections, C1--C10,
-  are accepted after adjudication against the held sources; every page is
+  are accepted after adjudication against the sources; every page is
   graded faithful and sound, several with corrections; no tier is assigned.
 created: 2026-09-28T07:00:09Z
-updated: 2026-09-28T07:00:09Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -49,7 +49,7 @@ fourteen reports in full. Each of the fourteen pages in full as of that time;
 the working-tree copies were byte-identical to that state at grading. The folder
 index and the evidence index as of that time, and the Statement and Status
 paragraphs of the problem page as of that time, read to check the theorem page's
-Standing sentence. The held sources, in the text layer (`pdftotext -layout`):
+Standing sentence. The sources, in the text layer (`pdftotext -layout`):
 the Fan v5 PDF at physical pp. 3--4 and 19--20 and the Fan v4 PDF at p. 19, with
 page images of v5 p. 19 and v4 p. 19 rendered at 100 dots per inch and read for
 the printed count and the version comparison; the Geneson PDF at physical pp. 2
@@ -212,7 +212,7 @@ what was checked.
 
 ## Corrections
 
-Each correction was adjudicated against the held source and the page as of that
+Each correction was adjudicated against the source and the page as of that
 time. Locations quote the page text as of that time.
 
 **C1.** Page

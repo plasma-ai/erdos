@@ -23,7 +23,7 @@ links:
   kind: preprint
   date: 2026-01-26
 created: 2026-10-07T07:29:04Z
-updated: 2026-10-08T03:54:06Z
+updated: 2026-12-04T04:36:37Z
 ---
 
 ***
@@ -70,10 +70,10 @@ and that the connection to its argument was noticed afterwards. The write-up
 was prepared with ChatGPT, as the paper states.
 
 **Depends on.**
-[[problems/factorials_binomials/E0729/claims/2026_01_10_barreto_price|Barreto
+[[problems/factorials_binomials/E0729/claims/2026_01_08_barreto_price|Barreto
 and Price's proof of Problem 729]], whose construction the thread deduction
 starts from, and
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|Barreto's
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|Barreto's
 proof of Problem 728]], whose lemmas the appendix reruns to prove its Theorem
 2; the Lean development behind both, in Boris Alexeev's repository, is cited
 by the paper and not built here.

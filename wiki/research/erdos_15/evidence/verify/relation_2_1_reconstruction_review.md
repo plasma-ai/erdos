@@ -7,7 +7,7 @@ desc: |
   sound, with zero required corrections, one suggested labeling change and
   three notes.
 created: 2026-09-28T05:28:45Z
-updated: 2026-09-28T08:36:15Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -24,7 +24,8 @@ stood on 2026-09-28T05:03:27Z, read from the committed text. The working tree
 sat at that state during the review, and the PDF named below is identical in
 that state and in the tree.
 
-Artifact: the sixteen-page arXiv v3 PDF (23 August 2023) held by
+Artifact: the sixteen-page arXiv v3 PDF (23 August 2023), which the library does
+not hold, of
 [[../library/primes/tao_2023_convergence_alternating_series_erdos_assuming_hardy/_index|Tao (2023)]].
 Physical pages 1--4 were read in full from a layout text extraction: page 1
 for Questions 1.1 and 1.2, footnote 3 and the "convenience of the reader"
@@ -274,12 +275,13 @@ $[p_1,p_2)=[2,3)$ starts $B$ at $m=2$ as required.
 - Prime number theorem, in the form $p_n=n\log n\,(1+O(\log\log n/\log n))$
   for all $n\ge10$ with an absolute implied constant; consequences used:
   $p_n\ll n\log n$, $p_{\lfloor x\rfloor+1}=x\log x\,(1+o(1))$, $n/p_n\to0$.
-  Held source for this form: the source itself states it on p. 4 ("From
+  Source for this form: the source itself states it on p. 4 ("From
   the prime number theorem we have ...") without proof; read in full at
   that display. The page derives it from
   $\pi(t)=\frac t{\log t}(1+O(1/\log t))$, a classical statement with no
   held source; the derivation was checked (see F3) and is correct. Standing
   on the page: named as imported, which is right; it is not reproved.
+
 - Elementary analysis used within its hypotheses: the alternating series
   test ($1/p_{n+1}$ decreasing to $0$); the intermediate value theorem for
   the continuous decreasing $g(t)=1/(t\log t)$ on $[p_n,p_{n+1}-1]$; the

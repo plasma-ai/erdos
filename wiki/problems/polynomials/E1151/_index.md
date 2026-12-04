@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1151
@@ -46,13 +46,12 @@ continuous $f$. This page reads the Statement so: at a fixed $x_0=\cos(\pi p/q)$
 with $p,q$ odd, for every closed $A\subseteq[-1,1]$ as erdosproblems.com states,
 the empty set meaning $\lvert\mathcal{L}^nf(x_0)\rvert\to\infty$.
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 23
-January 2026). Its discussion thread carries a note that Przemek Chojecki posted
-on 30 April 2026, produced with GPT-5.5 Pro as the poster wrote there and hosted
-at ulam.ai. The note claims the problem in full in the reading of the
-Formulation. The claim is recorded, unadopted, on
-[[problems/polynomials/E1151/claims/2026_04_30_chojecki|its claim page]], and
-the standing in the frontmatter follows from it.
+**Status.** Claimed: a note that Przemek Chojecki posted on the
+erdosproblems.com discussion thread on 30 April 2026, produced with GPT-5.5 Pro
+as the poster wrote there and hosted at ulam.ai, claims the problem in full in
+the reading of the Formulation. The claim is recorded, unadopted, on
+[[problems/polynomials/E1151/claims/2026_04_30_chojecki|its claim page]].
+Bloom's catalog labeled the problem OPEN (page last edited 23 January 2026).
 
 **Source.** [erdosproblems.com/1151](https://www.erdosproblems.com/1151),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1151,

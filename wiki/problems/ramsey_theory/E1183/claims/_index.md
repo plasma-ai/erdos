@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 1183, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-10-15T23:59:17Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # problems/ramsey_theory/E1183/claims
@@ -21,6 +21,6 @@ October) claim $F(n)\ge n^{\omega(n)}$ with $\omega(n)\to\infty$ and
 $F(n)<(1+o(1))^n$ for each fixed number of colors, with a Lean 4 development of their
 own. Its exact arXiv v1 union-family arguments have a whole-proof examination
 and distinct passing grade; the upper bounds retain an explicit Sauer–Shelah
-premise. Catalog acceptance remains pending.
+premise. Acceptance here is pending.
 
 ***

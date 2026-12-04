@@ -8,7 +8,7 @@ desc: |
   report and the manuscript's own disclaimers.
 license: unstated
 created: 2026-09-17T07:45:00Z
-updated: 2026-11-26T21:13:16Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # Conditional irrationality of the prime series (Land, 2026)
@@ -88,21 +88,20 @@ theorem Erdos251.erdos251_conditional
 
 with `p n` the $n$-th prime counted from zero through Mathlib's `Nat.nth`, so
 that $p_0=2$, and `realSeries` the real sum $\sum_{n\ge0}p_n/2^{n+1}$, both
-defined in `Erdos251/Basic.lean`, so the formal target is erdosproblems.com's series
-$2/2+3/4+5/8+\cdots$ exactly. `Erdos251/Conjectures.lean` defines the
+defined in `Erdos251/Basic.lean`, so the formal target is erdosproblems.com's
+series $2/2+3/4+5/8+\cdots$ exactly. `Erdos251/Conjectures.lean` defines the
 hypothesis as a `Prop` quantifying $\varepsilon$, $C$ and a threshold $x_0$
 before $x$ and the admissible finite set $A$; `Erdos251/EndpointCheck.lean`
-restates the theorem with the quantifiers and the `Nat.nth Nat.Prime`
-series expanded; `Erdos251/Audit.lean` fails the build on any axiom outside
-`propext`, `Classical.choice`, `Quot.sound`. The README states: "Substantial
-Lean implementation was produced through `agy` using
-`gemini-3.8-flash-high`, with up to ten concurrent workers. Codex
-coordinated the work, reviewed statement correspondence, integrated the
-results, and ran local verification." `EXPERT_REVIEW.md` records two
-supplied partial formalization archives reviewed on 5 September 2026, one a
-checked partial development whose final theorem still took a
-`PaperObligations` structure as a premise and one an uncompiled draft with
-thirteen `sorry` obligations; selected proofs were adapted from them.
+restates the theorem with the quantifiers and the `Nat.nth Nat.Prime` series
+expanded; `Erdos251/Audit.lean` fails the build on any axiom outside `propext`,
+`Classical.choice`, `Quot.sound`. The README states: "Substantial Lean
+implementation was produced through `agy` using `gemini-3.8-flash-high`, with up
+to ten concurrent workers. Codex coordinated the work, reviewed statement
+correspondence, integrated the results, and ran local verification."
+`EXPERT_REVIEW.md` records two supplied partial formalization archives reviewed
+on 5 September 2026, one a checked partial development whose final theorem still
+took a `PaperObligations` structure as a premise and one an uncompiled draft
+with thirteen `sorry` obligations; selected proofs were adapted from them.
 
 ## Reported verification
 

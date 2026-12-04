@@ -8,7 +8,7 @@ desc: |
   theorems of ZFC; one required correction (the Conclusion's consequence
   sentences drop that qualifier), two suggested changes and three notes.
 created: 2026-09-28T19:01:50Z
-updated: 2026-09-28T20:46:21Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -51,9 +51,9 @@ listing.
 [[../library/set_theory/baumgartner_1989_remarks_partition_ordinals/_index|Baumgartner (1989)]]
 (card, main theorem) and
 [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]]
-(card). Held PDF of Komjáth 2025: printed pages 425--426 (Problem 13
+(card). PDF of Komjáth 2025: printed pages 425--426 (Problem 13
 commentary) and 442--443 (Problem 54 discussion), read as page images and as
-extracted text. Held transcription of the 1999 booklet
+extracted text. Transcription of the 1999 booklet
 [[../library/number_theory/various_1999_some_pauls_favorite_problems/_index|Some of Paul's favorite problems]]:
 items 7.83--7.89, a search window around 7.84 and 7.85.
 
@@ -218,12 +218,12 @@ proves it; "fails under CH" means ZFC+CH proves its negation.
 - **Reproduction.** Inapplicable; the section states no rerun command and
   has no evidence code.
 - **Source and verdict fidelity.** Pass with one note. Checked against the
-  held PDF of Komjáth 2025: the attribution of
+  PDF of Komjáth 2025: the attribution of
   $\omega_1^2\to(\omega_1\alpha,3)^2$ for $\alpha<\omega_1$ to Erdős and
   Hajnal (p. 425); the printed hypothesis $\kappa^{<\kappa}=\kappa$ and the
   sentence on the open consistency of $\omega_1^2\to(\omega_1^2,3)^2$
   (p. 425); the sentence that $\omega_1^2\to(\omega_1\omega,3,3,3)^2$ is
-  unknown (p. 443). Checked against the held booklet transcription: item
+  unknown (p. 443). Checked against the booklet transcription: item
   7.85 asks whether $\omega_1^2\not\to(\omega_1^2,3)^2$ and adds that Hajnal
   shows it follows from CH. The phrase "next sentence" at line 170 is
   inexact (F4). The library pages' statements are used at the strength they
@@ -360,9 +360,10 @@ in (b).
   full.
 - **Theorem 3.1 reconstruction**: Steps 1--3; Theorem A
   ($\mathrm{MA}_{\aleph_1}$ implies $\omega_1\omega\to(\omega_1\omega,3)^2$;
-  the chapter is not held, statement from its zbMATH review and a held
+  the chapter is not held, statement from its zbMATH review and a
   restatement); Theorem B (the ZFC case $k=2$); Theorem C (relative
   consistency of $\mathrm{MA}_{\aleph_1}$). Read in full.
+
 - **Baumgartner (1989), main theorem page**: the statement under
   $\mathrm{MA}_{\aleph_1}$ and the sentence that the Erdős--Hajnal theorem
   cited by the chapter's review gives, under CH,
@@ -375,12 +376,13 @@ in (b).
   Komjáth); negative relation page, CH implies
   $\omega_1^2\not\to(\omega_1\omega,4)^2$, used only in the reviewer's
   attack (ii) on S7, not by the section. Read in full.
-- **Komjáth (2025)**, held PDF, pp. 425--426 and 442--443, read as page
+- **Komjáth (2025)**, PDF, pp. 425--426 and 442--443, read as page
   images: the Erdős--Hajnal attribution, the Problem 13 hypothesis and
   consistency sentence, the Problem 54 statements. Card read in full.
 - **Hajnal (1971)**: not held and without a library page; S4's statement is
-  taken from the booklet item 7.85 (held transcription, read) and the
+  taken from the booklet item 7.85 (transcription, read) and the
   reference list of the Problem 1169 page. The catalog page was not read.
+
 - **Booklet (1999)**, items 7.84 and 7.85: transcription lines read.
 - **Standard facts not cited by the section**: the relative consistency of
   CH (Gödel 1940), needed for "not a theorem of ZFC" and "independent of
@@ -424,12 +426,13 @@ in (b).
   yields exactly the case $k=1$ in ZFC", or add the one-line argument for
   the other shape with its citation.
 - **F4 (note).** Location: line 170, "the same commentary's next sentence".
-  In the held PDF (p. 425) the sentence on the open consistency of
+  In the PDF (p. 425) the sentence on the open consistency of
   $\omega_1^2\to(\omega_1^2,3)^2$ opens the following paragraph, with three
   sentences between it and the hypothesis sentence. Proposed replacement:
   "a later sentence of the same commentary". The discrepancy does not
   weaken (a): under either reading of the hypothesis the instance
   $\kappa=\omega$ holds under CH.
+
 - **F5 (note).** Location: lines 214--218 and 230--236. The steps from
   "fails under CH" to "not a theorem of ZFC" and to "independent of ZFC"
   use the relative consistency of CH, and the $\mathrm{MA}_{\aleph_1}$ half
@@ -444,8 +447,9 @@ in (b).
 
 ## Verdict
 
-- S1: not a claim; the citations were checked against the held sources and
+- S1: not a claim; the citations were checked against the sources and
   the premise pages.
+
 - S2: refutation-failed.
 - S3: refutation-failed, conditional on the imported theorem of Erdős and
   Hajnal at Komjáth's standing.

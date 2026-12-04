@@ -10,7 +10,7 @@ desc: |
   two square-root pairs and its gap definition drops "at least". Two
   required corrections, four suggested, notes.
 created: 2026-10-02T17:13:00Z
-updated: 2026-10-02T17:13:00Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -433,8 +433,8 @@ table and (5.2); Step 2 of the theorem page; the definitions of good
 rationals, (DB), $D(b)$ and $\mathcal C_k$ from the digit-budget, windows
 and bounded-spacing pages for the two obstructions; Borel's normal number
 theorem (standard, imported) for the almost-every clause; and Fan's
-preprint (held, p. 4) with the problem page's assessment for the
-statement of the conjecture and Hegyvári's proved case. All repository
+preprint (not held in the library, p. 4) with the problem page's assessment for
+the statement of the conjecture and Hegyvári's proved case. All repository
 inputs are author-recorded reconstructions of an unrefereed manuscript;
 their current standing was outside this review's read set and is for the
 grader to read at filing. Within this review the consumed deductions of
@@ -482,7 +482,7 @@ assessment sentences, which this reviewer could not open.
   replacement.
 - **S4.** Lead, "Target and status evidence". After "as Hegyvári's
   (site-attested, paper not held)" add "and recorded in Fan's preprint
-  (held, p. 4)", which the held source states.
+  (held, p. 4)", which the source states.
 
 ## Notes
 
@@ -495,13 +495,14 @@ assessment sentences, which this reviewer could not open.
   Corollary 354.3 as stated. The exact rational threshold for the gap set
   is $v<p2^{L_0}$, that is odd $v\le191$ at ratio $3/2$ and $v\le639$ at
   ratio $5/4$.
-- **N2.** Lemma 1 of the held Hegyvári 1991 paper, as its card records
+- **N2.** Lemma 1 of the Hegyvári 1991 paper, as its card records
   it, is a finite completeness criterion for the same two-ray sets (an
   interval $[k,a_p]$ of subset sums with $k$ below two weight
   differences). It is a relative of Lemma 354.4 that the connections page
   does not mention when it names van Doorn's Lemma 5 as the single-ray
   analog; citing it beside Lemma 354.4 would place the certificate idea
   in the held literature.
+
 - **N3.** "Period the order of $2$ modulo $v$" (connections, "Next
   investigation") is a period, not necessarily the least one: for
   $\gamma=1/9$ and $p=3$ the digits of $3\gamma=1/3$ have period $2$ while

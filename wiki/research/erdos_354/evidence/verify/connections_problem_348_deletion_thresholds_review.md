@@ -8,7 +8,7 @@ desc: |
   (refutation-failed); one record sentence is refuted-as-stated. One
   required correction, one suggested, two notes.
 created: 2026-09-28T18:23:04Z
-updated: 2026-09-28T18:23:04Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -57,12 +57,13 @@ list of H2 headings was used to locate the section.
   [[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/corollary_12|Corollary 12]];
   the provenance and Statement sections of the
   [[../library/additive_bases/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/theorem|Yu--Chen Theorem]]
-  result page. The held Geneson PDF (arXiv:2609.25107v1, 14 pages) was
+  result page. The Geneson PDF (arXiv:2609.25107v1, 14 pages) was
   read in its text layer, pp. 1--5 in full (Theorem 1; Section 2 with
   Theorem 2, Lemma 3, Lemma 4, Proposition 5 and the exclusion of
   $m\ge2$), together with the closing line of Section 4 (p. 11) and the
   roadmap paragraph of the introduction (p. 3). No page image was needed:
   the section quotes no formula from the source.
+
 - Guidance: `docs/verification.md` sections "Grading and claim standing",
   "Audit checklist — the canonical failure modes", "Whole-claim report"
   and "Audit checklist"; `docs/approach_vetting.md`; `docs/evidence.md`
@@ -174,7 +175,7 @@ the first clause of S6 are judgments.
 - **Reproduction.** Inapplicable. No rerun command or coverage claim.
 - **Source and verdict fidelity.** One failure and two imprecisions. The
   labels "central-interval Theorem 2", "Lemma 4", "the exclusion of
-  $m\ge2$" and "Sections 2--4" match the held PDF (Theorem 2 is labeled
+  $m\ge2$" and "Sections 2--4" match the PDF (Theorem 2 is labeled
   "(central-interval)" on p. 3; Lemma 4 is the two-occurrence gap lemma on
   p. 4; "Exclusion of $m\ge2$ in Theorem 1" is on p. 5; the roadmap on
   p. 3 assigns Sections 2--4 to Theorem 1). S5b's clause "the card records
@@ -217,7 +218,7 @@ Reading 1. The bridge holds under either convention, and no zero, index
 or multiplicity subtlety breaks it.
 
 **W2: the characterization in S3c of the exclusion of $m\ge2$.** From the
-held PDF, Section 2: Lemma 3 (single-deletion tolerance forces the prefix
+PDF, Section 2: Lemma 3 (single-deletion tolerance forces the prefix
 slack $S_j-b_{j+1}$ to infinity, also after any fixed finite deletion);
 Theorem 2 (a complete nondecreasing positive sequence with threshold $T$
 and diverging slack represents all of $[T,S_N-T]$ from its first $N$
@@ -329,7 +330,7 @@ F2 asks only that the hypothesis be named.
   read in full. Used only to confirm S3a: their subjects are Theorem 9,
   Proposition 11 and Corollary 12 of the source; neither touches
   Theorem 1, Theorem 2, Lemma 3, Lemma 4 or Proposition 5.
-- **Geneson (2026)**, arXiv:2609.25107v1, held PDF
+- **Geneson (2026)**, arXiv:2609.25107v1, PDF
   ([[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/_index|card]]),
   text layer, pp. 1--5 read in full and p. 11 (closing line) and p. 3
   (roadmap) located. Interfaces: Theorem 1 (p. 1); Theorem 2 (p. 3),
@@ -339,6 +340,7 @@ F2 asks only that the hypothesis be named.
   result pages' Statement sections for Theorem 1, Theorem 9 and
   Corollary 12 were read. A preprint; nothing in it is used as
   established, only as the object the section characterizes.
+
 - **Yu and Chen (2026)**, manuscript of 13 September 2026, result page
   ([[../library/additive_bases/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/theorem|Theorem]]),
   provenance and Statement read; the PDF was not opened, since the section

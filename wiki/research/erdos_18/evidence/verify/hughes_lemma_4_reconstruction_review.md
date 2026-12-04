@@ -7,7 +7,7 @@ desc: |
   correction (an unlabeled extension of the source's consequence clause),
   and the argument as reconstructed is sound.
 created: 2026-09-28T05:36:10Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -204,9 +204,11 @@ without a supplied-step mark.
 ## Premises
 
 - Lemma 4 (greedy step) of the source, arXiv:2609.10902v1, p. 2, with its
-  proof. Held. Read clause by clause on the page image. Interface: exactly
+  proof. Not held in the library. Read clause by clause on the page image.
+  Interface: exactly
   the lemma restated above, with $\log$ natural per p. 1. Standing: the
   page's subject, author-recorded.
+
 - The ratio-at-most-$2$ fact for consecutive divisors of $n!$. The source
   cites it from Tenenbaum–Yokota, J. Number Theory 35 (1990), 150–156
   (recalled in the proof of its Lemma 4; source p. 2) and from Yokota, Res.

@@ -7,7 +7,7 @@ desc: |
   sentences that call the correction term uniformly tiny; one required
   correction and four notes.
 created: 2026-09-28T18:11:21Z
-updated: 2026-09-28T18:11:21Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -41,13 +41,14 @@ Reading, with depth:
 - The Statement block of the Problem 1099 page (lines 1–45, with the
   frontmatter status line filtered out of the read).
 - [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/theorem_2|The Theorem 2 page]]
-  of the Hughes card in full, and physical p. 2 of the held Hughes PDF
+  of the Hughes card in full, and physical p. 2 of the Hughes PDF
   (Theorem 2 as quoted, display (1), Corollary 3 with its proof, Lemma 4)
   in its extracted text.
 - The provenance paragraph and result list of
   [[../library/additive_bases/erdos_1981_problems_results_additive_multiplicative_number_theory/_index|Erdős (1981)]]
-  and physical p. 171 of the held PDF, read on the page image, for the
+  and physical p. 171 of the PDF, read on the page image, for the
   definitions (1.1) and (1.2) and the candidates sentence.
+
 - `docs/verification.md` ("Report contract", "Grading and claim standing",
   "Audit checklist", and the Erdos-specific "Whole-claim report" and "Audit
   checklist"), `docs/approach_vetting.md`, the "Source fidelity" section of
@@ -159,8 +160,8 @@ $j_0=2^{16}$ and $T=\sqrt{(j_0-1)!}$, a constant of about $10^{143600}$. The
   Inapplicable; the reviewer's own checks are described under Weakest steps
   and Strongest attack.
 - **Source and verdict fidelity.** The Corollary 3 interface matches
-  physical p. 2 of the held Hughes PDF. Erdős's (1.1) and (1.2) match the
-  held 1981 paper (p. 171). The quoted phrase "would be good candidates"
+  physical p. 2 of the Hughes PDF. Erdős's (1.1) and (1.2) match the
+  1981 paper (p. 171). The quoted phrase "would be good candidates"
   does not match that paper's wording (F3). The sentence "has no compiled
   assessment" is stale as of 2026-09-28T13:50:48Z (F4). The characterizations of
   Tenenbaum (1987) and of Berend and Harmse (1993) come from text layers of
@@ -232,7 +233,7 @@ $\sum_ir_i-\tau(N)-\log N=\sum_i(r_i-1-\log r_i)-1$; for $r\ge1$,
 $0\le r-1-\log r\le\tfrac12(r-1)^2$ (the derivative of
 $\tfrac12(r-1)^2-(r-1)+\log r$ is $(r-1)^2/r\ge0$), so the sum lies in
 $[0,\tfrac12h_2(N)]\subseteq[0,\zeta(2)+\tfrac12C(2)]$ for $n\ge T$. The
-display of S5 follows. Erdős's (1.2), read on p. 171 of the held paper, is
+display of S5 follows. Erdős's (1.2), read on p. 171 of the paper, is
 $\liminf_{n\to\infty}(\sum d_{i+1}/d_i-\tau(n)-\log n)<\infty$; boundedness
 along the factorials implies it.
 
@@ -276,7 +277,7 @@ along the factorials implies it.
   gap bound does not transfer to $L_x$ and the scope sentence stands.
   Failed.
 - **S7.** The checkable parts (status, references, (1.1), (1.2)) agree with
-  the held sources; two wording defects (F3, F4); the rest is not checkable
+  the sources; two wording defects (F3, F4); the rest is not checkable
   here (F5).
 
 ## Premises
@@ -297,16 +298,19 @@ along the factorials implies it.
 - **The Lemma 4 reconstruction.** Read in full; only its
   compilation-supplied ratio-two proof for $n!$ overlaps with what the
   section uses, through Lemma A.
-- **Hughes (2026), held.** Physical p. 2 read in extracted text: Theorem 2
+- **Hughes (2026), not held in the library.** Physical p. 2 read in extracted
+  text: Theorem 2
   as quoted, display (1), Corollary 3 and its proof, Lemma 4. They agree
   with the reconstruction and with the card's Theorem 2 page.
-- **Erdős (1981), held.** Physical p. 171 read on the page image: (1.1)
+- **Erdős (1981), not held in the library.** Physical p. 171 read on the page
+  image: (1.1)
   defines $h_\alpha(n)=\sum_{i=1}^{\tau(n)-1}(d_{i+1}/d_i-1)^\alpha$ and
   asks, for every $\alpha>1$, for a constant $C_\alpha$ and infinitely many
   $n$ with $h_\alpha(n)<C_\alpha$; the candidates sentence reads "$n!$ or
   the least common multiple of the integers not exceeding $n$ seem to be
   good candidates for integers with (1.1) bounded above"; (1.2) is
   $\liminf_{n\to\infty}(\sum d_{i+1}/d_i-\tau(n)-\log n)<\infty$.
+
 - **Problem 1099 page, Statement block.** The definition of $h_\alpha$
   agrees with the section; the block records status proved and the
   references [Er81h] and [Vo84].
@@ -352,10 +356,10 @@ in particular it is positive and essentially constant along the
 factorials. Optional sharpening.
 
 **F3 (note).** Location: line 593, the quotation "would be good
-candidates". The held 1981 paper (p. 171) reads "seem to be good candidates
+candidates". The 1981 paper (p. 171) reads "seem to be good candidates
 for integers with (1.1) bounded above". Whether the site page misquotes or
 the section does could not be decided here, as the site was not read.
-Proposed replacement: quote the held wording, or drop the quotation marks
+Proposed replacement: quote the wording, or drop the quotation marks
 and attribute the paraphrase to the site.
 
 **F4 (note).** Location: lines 590–591, "has no compiled assessment"

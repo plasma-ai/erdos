@@ -8,7 +8,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 968
@@ -56,11 +56,12 @@ addresses, and it is open. On the same page Erdős and Prachar give the
 short argument for the companion case, the $k$ with
 $p_k/k>p_{k+1}/(k+1)$, which [Er65b] calls easy.
 
-**Status.** OPEN, the erdosproblems.com label (page last edited 31 March 2026;
-proof-claims tab empty). The erdosproblems.com commentary reads the question as
-asking for positive lower density. Here the problem stands solved and proved,
-with "density" read as the lower density Erdős and Prachar asked for, because of
-the accepted result below.
+**Status.** Solved, with "density" read as the lower density Erdős and Prachar
+asked for: the OpenAI release's preprint of 25 September 2026 proves that the
+set of $n$ with $u_n<u_{n+1}$ has positive lower density. The erdosproblems.com
+label was OPEN (page last edited 31 March 2026; proof-claims tab empty). The
+erdosproblems.com commentary reads the question as asking for positive lower
+density.
 
 The OpenAI release's preprint of 25 September 2026 proves that for every fixed
 $C>0$ a positive proportion of the consecutive prime gaps $p_{n+1}-p_n$ exceed

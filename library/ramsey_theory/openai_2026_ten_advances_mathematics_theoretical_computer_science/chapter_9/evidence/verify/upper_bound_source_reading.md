@@ -5,7 +5,7 @@ desc: |
   Pins the exact upper-route review subjects, source-reading scopes and
   documentary transformations without extending the finite proof boundary.
 created: 2026-09-10T09:14:33Z
-updated: 2026-10-07T20:23:45Z
+updated: 2026-12-04T06:41:54Z
 ---
 
 ***
@@ -96,8 +96,8 @@ neighborhood argument, not another consumed premise.
 
 The unchanged
 OpenAI PDF
-is the August 6, 2026 version, 253 pages, 2,487,031 bytes, held in Git LFS.
-Chapter 9 equation (2), printed p. 230 / PDF p. 234, is the target
+is the August 6, 2026 version, 253 pages, 2,487,031 bytes; the library does not
+hold it. Chapter 9 equation (2), printed p. 230 / PDF p. 234, is the target
 statement, not a proof premise or a locally checked current-record claim.
 
 Actual visual scopes are distinct:

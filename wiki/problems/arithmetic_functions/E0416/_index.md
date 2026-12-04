@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T00:20:05Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 416
@@ -34,17 +34,16 @@ for $V(x)$ in elementary functions (Er74b p. 201; doubted in Er79e p. 80 and in
 p. 82, where Erdős and Graham say such a formula may not exist). The pending
 full claim on the second question stands against this reading.
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 30
-September 2025, fetched 2026-09-27). It marks the problem as not decidable by a
-finite computation. The standing in the frontmatter is derived from the claims
-recorded here:
+**Status.** Claimed:
 [[problems/arithmetic_functions/E0416/claims/2026_09_14_kruer_kohlmeyer|Kruer and Kohlmeyer]]
-on the first question,
+and
 [[problems/arithmetic_functions/E0416/claims/2026_09_25_openai|the OpenAI release's fixed-scale limit]]
-also on the first question, and
+answer the first question yes, and
 [[problems/arithmetic_functions/E0416/claims/2026_09_25_openai_formula|the release's asymptotic equivalent]]
-on the second. No refereed publication exists for any of them. The curator's
-blog post
+for $V(x)$, a pending full claim, is presented as the answer to the second. No
+refereed publication exists for any of them. Bloom's catalog labeled the problem
+OPEN (page last edited 30 September 2025, fetched 2026-09-27). It marks the
+problem as not decidable by a finite computation. The curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the release's limit $V(cx)/V(x)\to c$ for every fixed
 $c>0$, of which Erdős asked the case $c=2$, as a claim and not an endorsement,

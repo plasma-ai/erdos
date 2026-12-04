@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T20:39:38Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 848
@@ -25,11 +25,11 @@ updated: 2026-10-07T20:39:38Z
 that $ab+1$ is never squarefree (for all $a,b\in A$) achieved by taking those
 $n\equiv 7\pmod{25}$?
 
-**Status.** The erdosproblems.com label was DECIDABLE (page last edited 6
-December 2025; proof-claim tab accessed 2026-10-06). The label means that
-erdosproblems.com counts the problem as resolved except for a finite check. It
-is recorded here, not adopted as the standing. The standing derives from the
-claim pages.
+**Status.** Claimed: two pending full claims, described below, assert that the
+class $7\bmod25$ attains the maximum for every $N$, the maximum being
+$\lfloor(N+18)/25\rfloor$. The erdosproblems.com label was DECIDABLE (page last
+edited 6 December 2025; proof-claim tab accessed 2026-10-06). The label means
+that erdosproblems.com counts the problem as resolved except for a finite check.
 
 The accepted partial claim
 [[problems/integer_sequences/E0848/claims/2025_10_19_sawhney|Sawhney]] is a note
@@ -55,8 +55,7 @@ threshold. The second is
 August 2026. Its tools line names OpenAI ChatGPT 5.5, OpenAI ChatGPT 5.6 and a
 proof-engineering system of the author's own, and it comes with a Lean 4
 project. erdosproblems.com has acted on none of the three, no referee or named
-expert has examined them, and nothing was built or audited here. So they are
-`claimed`, and the problem's standing is claimed, proved.
+expert has examined them, and nothing was built or audited here.
 
 The erdosproblems.com commentary also records the bound
 $\lvert A\rvert\le(0.108\ldots+o(1))N$ sent by van Doorn. It comes from the fact

@@ -8,7 +8,7 @@ desc: |
   check). Zero required corrections, four suggested corrections and three
   notes.
 created: 2026-09-28T18:14:09Z
-updated: 2026-09-28T18:14:09Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -47,7 +47,7 @@ card
 [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|Hughes (2026)]]
 and its result page
 [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/theorem_2|Theorem 2 (quoted)]]
-in full; the text layer of the held Hughes PDF, searched for every mention of
+in full; the text layer of the Hughes PDF, searched for every mention of
 Berend–Harmse and of a Theorem 3 or Theorem 4; the commissioned sections of
 `docs/verification.md`, `docs/approach_vetting.md`, `docs/evidence.md`
 "Source fidelity" and `docs/math_authoring.md`. The Berend–Harmse 1993 paper
@@ -261,8 +261,9 @@ pseudoperfect numbers are primitive.
   $\sqrt{ab}\le\sqrt{n!}$ of the statement, but the map $d\mapsto n!/d$
   mirrors the divisor set, so this changes nothing.
 - **S4.** Attack: check the characterization against a held source. Not
-  possible: the 1993 paper is not held, and the held Hughes PDF cites only
+  possible: the 1993 paper is not held, and the Hughes PDF cites only
   its Theorem 2 and Remark 2. Recorded as F2.
+
 - **S5.** Attack: find a pair $(d,d+1)$, $1\le d\le n-1$, that is not a
   coprime pair of consecutive divisors of $n!$, or two such pairs sharing
   an index. Fails: $d,d+1\le n$ both divide $n!$, no integer lies
@@ -323,11 +324,12 @@ pseudoperfect numbers are primitive.
   consequence and the factorial ratio proof read): not used by the section
   directly; it is the source of Lemma A's consequence clause.
 - **Hughes (2026)** library card provenance paragraph and Theorem 2 page:
-  the Berend–Harmse estimate is quoted second-hand from the held preprint
+  the Berend–Harmse estimate is quoted second-hand from the preprint
   (arXiv:2609.10902v1, p. 2); the 1993 paper is not held. Held PDF: text
   layer searched for the cited theorems (only Theorem 2 and Remark 2 of
   Berend–Harmse appear). Reading depth: the Theorem 2 page in full, the card
   to its Overview.
+
 - **Problem pages**: the Statement paragraphs of the fourteen pages listed
   above, read in full and compared clause by clause with the section's
   descriptions; nothing else on those pages was read except the exposures
@@ -353,12 +355,13 @@ pseudoperfect numbers are primitive.
   reconstructed here"). Defect: a characterization of a source that is not
   held, taken (per the page's "Sources read" paragraph) from a text layer
   with garbled displays, and not marked as such although that paragraph says
-  such statements are marked; the held Hughes PDF cannot confirm it.
+  such statements are marked; the Hughes PDF cannot confirm it.
   Witness: no held source mentions those theorems. Replacement: either drop
   the parenthetical or mark it, e.g. "(Berend and Harmse's Theorems 3 and 4,
   read in the Numdam text layer and not verified on the page images, concern
   the most balanced factorization of $n!$ and are not reconstructed
   here.)"
+
 - **F3** (suggested; S6, lines 765–767: "Each concerns whether $n$ itself,
   or a given $n$, has one representation of a prescribed shape, not whether
   every $m\le N$ has a short one; the practical-number mechanism does not

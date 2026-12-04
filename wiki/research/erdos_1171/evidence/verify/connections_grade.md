@@ -7,7 +7,7 @@ desc: |
   reports pass, sixteen corrections are accepted, both lead routes survive
   after the corrections, and no tier is assigned.
 created: 2026-09-28T19:36:33Z
-updated: 2026-09-28T19:36:33Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -53,7 +53,7 @@ card and main-theorem page of
 and the card of
 [[../library/set_theory/chen_2018_cardinal_characteristics_continuum_partitions/_index|Chen, Garti and Weinert]];
 the statement blocks of Problems 70, 592, 1172, 1218 and 1220; and, by text
-extraction of the held PDFs,
+extraction of the PDFs,
 [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]]
 at printed pp. 425 and 442--443,
 [[../library/set_theory/schipperus_2010_countable_partition_ordinals/_index|Schipperus (2010)]]
@@ -259,7 +259,7 @@ does not reach a model of the positive relation." Basis (Problem 1169 F2
 and F3): the contrast "unlike" asserts on its natural reading that the same
 fragment excludes $\omega_1\omega\not\to(\omega_1\omega,3)^2$, which nothing
 held states, since the corpus records Theorem A under full
-$\mathrm{MA}_{\aleph_1}$ for every c.c.c. partial order and the held
+$\mathrm{MA}_{\aleph_1}$ for every c.c.c. partial order and the
 restatement of Chen, Garti and Weinert (p. 5) does the same; and "such
 iterations" quantifies over all finite-support iterations of
 $\sigma$-centered forcings where the section's own paraphrase of the
@@ -271,7 +271,7 @@ and the lead `graph_targets_under_martin_axiom/_index.md`, section
 "Provisional premises", second bullet, "rests on the review and one refereed
 restatement, not on the chapter". Replace "one refereed restatement" with
 "one held restatement (an arXiv preprint)" in both. Basis (Problem 597 F3):
-the held file is `arXiv:1801.00238v1`, dated 31 December 2017, and the
+the file is `arXiv:1801.00238v1`, dated 31 December 2017, and the
 library card of Chen, Garti and Weinert records "arXiv preprint (2018)"; the
 page's Scope paragraph cites sources at the standing their library pages
 record, and nothing held records a refereed version. The Baumgartner (1989)
@@ -369,7 +369,7 @@ consistency proof ([[../library/set_theory/shelah_1989_consistency_positive_part
 Lemma 5.1) and that existence in ZFC is open." Replace "Lemma 5.1)" with
 "Lemma 5.1, relative to a measurable cardinal or the weaker partition
 hypothesis the lemma allows in its place)". Basis (countable-colors F4),
-checked on the held PDF: Lemma 5.1 assumes $\mu<\lambda<\kappa$ with
+checked on the PDF: Lemma 5.1 assumes $\mu<\lambda<\kappa$ with
 $\kappa$ measurable, or one of two partition hypotheses on $\kappa$ named in
 its place, and $\lambda=\lambda^{<\lambda}$; the survey's sentence and the
 section omit the hypothesis, which strengthens a consistency result.
@@ -613,12 +613,12 @@ the witness $W$ alone; the Komjáth attributions at p. 425 (Erdős and Hajnal's
 $\omega_1^2\to(\omega_1\alpha,3)^2$ for $\alpha<\omega_1$; the printed
 hypothesis $\kappa^{<\kappa}=\kappa$) and at p. 443 (the two unknowns) read
 as the page states them; Theorem 29 of Schipperus reads at p. 1213 as the
-page cites it; and the held restatement of Baumgartner's theorem at Chen,
+page cites it; and the restatement of Baumgartner's theorem at Chen,
 Garti and Weinert p. 5 is for full $\mathrm{MA}_{\aleph_1}$ and every finite
 $n$. Two matters outside the subject are flagged for their maintainers: the
 statement block of Problem 592 prints the ordinal as
 "$\alpha=\omega^{^\beta}$", with the exponent's base missing, and the
-Baumgartner (1989) card calls the held Chen, Garti and Weinert file a
+Baumgartner (1989) card calls the Chen, Garti and Weinert file a
 refereed paper while that file's own card records an arXiv preprint.
 
 ## Graded verdicts
@@ -660,8 +660,8 @@ by C5, after which the sentence claims only what is supported.
 **Problem 597.** S1 (conventions): not a claim. S2, S3 and S4:
 refutation-failed, conditional on $\mathrm{MA}_{\aleph_1}$ and on the
 imported theorem at full strength, which the section and the lead disclose
-as a premise. S5, S6, S7 (with Folkman's Theorem 1 held and the
-Nešetřil--Rödl theorem second-hand), S8, S10 and S11: refutation-failed. S9:
+as a premise. S5, S6, S7 (with Folkman's Theorem 1 not held in the library and
+the Nešetřil--Rödl theorem second-hand), S8, S10 and S11: refutation-failed. S9:
 refutation-failed on the route reading, which is the reading of the
 sentence. S12(a): refutation-failed. S12(b): proof defective; statement
 unresolved, the missing bridge being the passage of a negative relation

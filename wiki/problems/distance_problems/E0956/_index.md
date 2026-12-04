@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 956
@@ -42,10 +42,10 @@ $$
 Determine $h(n)$ - in particular, prove that there exists a constant $c>0$ such
 that $h(n)>n^{1+c}$ for all large $n$.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN. Two pending claims
-of the order $n^{4/3}$, Valtr's announcement of 2005 and Chojecki's note of
-2026, are recorded on their claim pages. The Current assessment lists those
-pages.
+**Status.** Claimed: two pending claims, Valtr's announcement of 2005 and
+Chojecki's note of 2026, assert that $h(n)$ has order $n^{4/3}$, which would
+give $h(n)>n^{1+c}$ for every $c<1/3$. Bloom's catalog labeled the problem OPEN.
+The Current assessment lists their claim pages.
 
 **Source.** [erdosproblems.com/956](https://www.erdosproblems.com/956), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #956,

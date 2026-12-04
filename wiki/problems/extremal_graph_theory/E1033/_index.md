@@ -15,7 +15,7 @@ status: open
 claim: none
 parts: [asymptotic_constant, conjectured_bound]
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T00:48:56Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 1033
@@ -317,16 +317,16 @@ fact proved our conjecture nearly in its full generality", citing C. S.
 Edwards, Complete subgraphs with largest sum of vertex degrees, Coll. Math.
 Soc. J. Bolyai 18 (Combinatorics), North-Holland 1978, p. 293. Display (1)
 is $h(n)\ge3n/2$ for every $n$; erdosproblems.com reports [Er82e] as asking
-whether $h(n)\ge\frac32n$, while the page reports (1) as proved by Edwards. The upper bound above gives, for every large $n$, a graph with
-more than $n^2/4$ edges all of whose triangles have degree sum at most
-$2(\sqrt3-1)n+O(1)<3n/2$; so (1) as printed fails for large $n$, and the
-1982 report that Edwards proved it cannot stand as printed. Which statement
-Erdős meant by (1) is not decided here: the Edwards theorem on triangle
-degree sums that the sources cited state is the one for $e\ge n^2/3$ with
-bound $2n$ ([ErLa85] p. 82; [Fa88] Corollary 3.1, p. 262), and Edwards's
-Bolyai paper, which the 1982 reference names, is not held. The three
-items, the 1982 wording, the contradiction and the current bounds, are
-recorded as printed and cited; the derived standing is not affected.
+whether $h(n)\ge\frac32n$, while the page reports (1) as proved by Edwards. The
+upper bound above gives, for every large $n$, a graph with more than $n^2/4$
+edges all of whose triangles have degree sum at most $2(\sqrt3-1)n+O(1)<3n/2$;
+so (1) as printed fails for large $n$, and the 1982 report that Edwards proved
+it cannot stand as printed. Which statement Erdős meant by (1) is not decided
+here: the Edwards theorem on triangle degree sums that the sources cited state
+is the one for $e\ge n^2/3$ with bound $2n$ ([ErLa85] p. 82; [Fa88] Corollary
+3.1, p. 262), and Edwards's Bolyai paper, which the 1982 reference names, is not
+held. The three items, the 1982 wording, the contradiction and the current
+bounds, are recorded as printed and cited; the derived standing is not affected.
 
 **The general function.** For $\Delta_r(n,m)$, the least maximal degree sum
 of an $r$-clique over graphs with $n$ vertices and $m$ edges, Problem 904

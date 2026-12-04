@@ -15,7 +15,7 @@ parts:
 - vertex_count
 - linear_intersection
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T00:09:26Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 836
@@ -55,9 +55,15 @@ $2$-colouring" and the convention that every vertex lies in an edge; if isolated
 vertices were allowed, adjoining isolates would trivially falsify the first
 question even under the exact chromatic-number hypothesis.
 
-**Status.** Both questions of the modified Statement have claimed answers from arguments Plasma AI's internal review graded sound, no for the quadratic vertex bound and yes for the linear intersection bound; each claim awaits the sign-off of Jacob Parish at Plasma AI. Bloom's catalog labeled the problem
-OPEN. erdosproblems.com credits a counterexample to the first question to Alon. The same construction
-gives the lower bound of Erdős and Lovász's Theorem 8, recorded on
+**Status.** Claimed: Linmiao Xu's pending full claim, a Lean development,
+asserts the answers no for the quadratic vertex bound and yes for the linear
+intersection bound. The same two answers have claimed arguments that Plasma AI's
+internal review graded sound, Erdős and Lovász's construction for the first
+and Liam Price's note for the second; each of these claims awaits the sign-off
+of Jacob Parish at Plasma AI. Bloom's catalog labeled the problem OPEN.
+erdosproblems.com credits a counterexample to the first question to Alon. The
+same construction gives the lower bound of Erdős and Lovász's Theorem 8,
+recorded on
 [[problems/graph_coloring/E0836/claims/1975_01_01_erdos_lovasz|their claim page]].
 
 **Source.** [erdosproblems.com/836](https://www.erdosproblems.com/836), accessed

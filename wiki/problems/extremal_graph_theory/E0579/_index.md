@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T07:20:43Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 579
@@ -46,17 +46,17 @@ $\mathrm{RT}(n;K_{2,2,2};cn)<\delta n^2$ for large $n$, and
 $\theta(K_{2,2,2})=0$, with
 $\theta(H)=\lim_{\epsilon\to0}\limsup_{n\to\infty}\mathrm{RT}(n,H,\epsilon n)/n^2$,
 says the same with $\epsilon$ for $c$). The related
-[[problems/extremal_graph_theory/E0533/_index|Problem 533]] forbids $K_5$ and asks
-for a large triangle-free set instead of an independent set.
+[[problems/extremal_graph_theory/E0533/_index|Problem 533]] forbids $K_5$ and
+asks for a large triangle-free set instead of an independent set.
 
-**Status.** OPEN is the erdosproblems.com label, its label for a question that
-is open and that no finite computation can settle. The erdosproblems.com page
-shows no proof claim, and its commentary records only the $\delta>1/8$ case. On
-the claim recorded here the Statement is **disproved**. The result and its
-acceptance are recorded on the claim page
-[[problems/extremal_graph_theory/E0579/claims/2026_10_03_jordan|Lean disproof certified by Conjectures.io]],
-from which the frontmatter is derived. The statement is false at
-$\delta=3/2048$. For every $c>0$ and every size threshold there is a
+**Status.** Solved: the Statement is **disproved** by a Lean construction
+credited to the solver Jordan; the result and its acceptance are recorded on the
+claim page
+[[problems/extremal_graph_theory/E0579/claims/2026_10_03_jordan|Lean disproof certified by Conjectures.io]].
+OPEN was the erdosproblems.com label, its label for a question that is open and
+that no finite computation can settle. The erdosproblems.com page shows no proof
+claim, and its commentary records only the $\delta>1/8$ case. The statement is
+false at $\delta=3/2048$. For every $c>0$ and every size threshold there is a
 $K_{2,2,2}$-free graph on at least that many vertices, $n$ say, with at least
 $(3/2048)n^2$ edges and independence number below $cn$. So no $c(\delta)$ exists
 for $\delta\le3/2048$. In the sources' language, $\mathrm{RT}(n;K_{2,2,2};o(n))$
@@ -139,8 +139,8 @@ computation can settle; no last-edited date shown; source keys [EHSS83], [Er90],
 [Er91], [Er93, p. 340]; a commentary attributing the problem to Erdős, Hajnal,
 Sós and Szemerédi, recording their proof of the case $\delta>1/8$, and pointing
 to Problem 533 and to the problem's entry in the graphs problem collection), its
-empty discussion thread and its empty proof-claim tab. Cite as: T. F. Bloom, Erdős Problem #579,
-https://www.erdosproblems.com/579, accessed 2026-09-18.
+empty discussion thread and its empty proof-claim tab. Cite as: T. F. Bloom,
+Erdős Problem #579, https://www.erdosproblems.com/579, accessed 2026-09-18.
 
 **References.**
 
@@ -275,9 +275,9 @@ Liu, Reiher, Sharifzadeh and Staden (p. 6) close their introduction with
 (citing their [12, 14, 35, 36]: "Is $\mathrm{RT}_2(n,K_{2,2,2},o(n))=o(n^2)$?"),
 calling it "a particular tantalising open problem" (p. 5); their paper
 constructs dense graphs with sublinear $p$-independence number for cliques
-and does not treat $K_{2,2,2}$. So the question stood open in 1983, 2011 and 2025 in these
-sources. Sudakov's dependent random choice bound quoted by Balogh and
-Lenz (p. 2), $\mathrm{RT}(n,K_4,n2^{-\omega\sqrt{\log n}})=o(n^2)$, concerns
+and does not treat $K_{2,2,2}$. So the question stood open in 1983, 2011 and
+2025 in these sources. Sudakov's dependent random choice bound quoted by Balogh
+and Lenz (p. 2), $\mathrm{RT}(n,K_4,n2^{-\omega\sqrt{\log n}})=o(n^2)$, concerns
 $K_4$ and a smaller independence number and does not bear on the statement.
 
 **What is not known.** The value of the Ramsey--Turán density

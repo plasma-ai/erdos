@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 701
@@ -75,14 +75,14 @@ that no intersecting subfamily is larger than the largest star. The reading
 of the erdosproblems.com wording with infinite ground sets is a variant, and it
 is false, as the Notes record.
 
-**Status.** Bloom's catalog labeled the problem OPEN. This label describes the
-modified Statement. The erdosproblems.com discussion thread was read 2026-10-07.
-The frontmatter's standing follows from three pending full claims of September
-2026, all proving the modified Statement:
+**Status.** Claimed: three pending full claims of September 2026 each assert a
+proof of the modified Statement:
 [[problems/set_systems/E0701/claims/2026_09_16_chang_liu_liu|Chang, Liu and Liu]],
 [[problems/set_systems/E0701/claims/2026_09_20_keevash|Keevash]] and
 [[problems/set_systems/E0701/claims/2026_09_23_ellis_filmus_friedgut|Ellis, Filmus and Friedgut]].
-None is refereed or reviewed by a named outside party. erdosproblems.com has a
+None is refereed or reviewed by a named outside party. Bloom's catalog labeled
+the problem OPEN. This label describes the modified Statement. The
+erdosproblems.com discussion thread was read 2026-10-07. erdosproblems.com has a
 single proof-claims entry, posted on 30 September 2026 by a forum user. It is
 for the first preprint and names the other two. It has no comments. The
 curator's remarks credit partial results of Chvátal [Ch74], Sterboul [St74],

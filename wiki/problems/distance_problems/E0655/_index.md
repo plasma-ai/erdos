@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 655
@@ -31,15 +31,14 @@ $$
 distinct distances determined between the $x_i$, for some constant $c>0$ and all
 $n$ sufficiently large?
 
-**Status.** OPEN, the erdosproblems.com label. The derived standing departs from
-the label. It is claimed and disproved, because the page shows only the
-erdosproblems.com Statement and Zach Hunter's regular polygon disproves it. That
-claim stays pending because it is unrefereed and the corpus has not built the
-Lean proof that the formal-conjectures catalog records. The erdosproblems.com
-commentary records Hunter's observation that equally spaced points on a circle
-disprove the statement as printed. The commentary presumes that a
-general-position hypothesis was intended. The page's database box flags the
-original source as ambiguous.
+**Status.** Claimed: Zach Hunter's pending claim is that the vertices of a
+regular polygon disprove the erdosproblems.com Statement, the only statement the
+page shows. The erdosproblems.com label was OPEN. That claim stays pending
+because it is unrefereed and the corpus has not built the Lean proof that the
+formal-conjectures catalog records. The erdosproblems.com commentary records
+Hunter's observation that equally spaced points on a circle disprove the
+statement as printed. The commentary presumes that a general-position hypothesis
+was intended. The page's database box flags the original source as ambiguous.
 
 **Source.** [erdosproblems.com/655](https://www.erdosproblems.com/655), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #655,

@@ -2,7 +2,7 @@
 name: polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity
 desc: Independent statement-fidelity review and grading for the Problem 1132 target.
 created: 2026-12-02T23:39:00Z
-updated: 2026-12-02T23:39:55Z
+updated: 2026-12-04T06:39:17Z
 ---
 
 # polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity
@@ -53,13 +53,14 @@ kept as they wrote them.
 The reviewer disclosed four exposures: the links and the named checkers in the
 module documentation of `Challenge.lean`, none of which it followed or opened;
 a listing of the names of the files in the card's `evidence/` and
-`evidence/verify/` folders, none of which it opened; `Erdos1132/FinalAssembly.lean`,
-which it was allowed to read and which also states the consequence for the
-first question; and the compiled modules that importing `Solution` loads. The
-grader ruled each immaterial by the content test of `docs/verification.md`
-"Independence and the assignment". The grade also records the grader's own
-exposures: the two full pages, read for its check of the subject, the heading
-lists of two rule pages, and the external tree's one-line toolchain file.
+`evidence/verify/` folders, none of which it opened;
+`Erdos1132/FinalAssembly.lean`, which it was allowed to read and which also
+states the consequence for the first question; and the compiled modules that
+importing `Solution` loads. The grader ruled each immaterial by the content test
+of `docs/verification.md` "Independence and the assignment". The grade also
+records the grader's own exposures: the two full pages, read for its check of
+the subject, the heading lists of two rule pages, and the external tree's
+one-line toolchain file.
 
 The grader found no defect of the assignment that leaves the verdict
 unsupported. It found one of the report's probes narrower than the report

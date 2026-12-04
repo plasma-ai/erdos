@@ -6,7 +6,7 @@ desc: |
   argument are faithful to the source and sound; one required correction, a
   missing supplied-step label on the monotonicity derivation.
 created: 2026-09-28T05:40:12Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -25,7 +25,8 @@ as it stood at 2026-09-28T05:03:27Z, read whole as of that time:
 **Artifact.** The folder-name PDF
 `hughes_2026_sums_distinct_divisors_factorials.pdf` under
 `library/divisors/hughes_2026_sums_distinct_divisors_factorials/`
-(arXiv:2609.10902v1, five pages, 271,095 bytes, held by
+(arXiv:2609.10902v1, five pages, 271,095 bytes; the library does not hold it;
+its card is
 [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|the Hughes card]]).
 Physical pages 1–3 were extracted as layout text. Page images rendered:
 pages 1–3 at 150 dpi, page 1 at 110 dpi, and a 300 dpi crop of page 2
@@ -227,12 +228,13 @@ neighboring numerical comparison, which the page marks as "checked here".
 - **Berend–Harmse (1993), Theorem 2, as quoted by the preprint (p. 2).**
   Interface: for every integer $n\ge2^{16}$ and every real $D$ with
   $\sqrt{(n-1)!}\le D\le\sqrt{n!}$ there is a divisor $x$ of $n!$ with
-  $|x/D-1|\le(1/n)^{\lg n/2-\lg(\lg n)}$. Held source: the preprint, read on
+  $|x/D-1|\le(1/n)^{\lg n/2-\lg(\lg n)}$. Source: the preprint, read on
   the page image clause by clause, both bounds and their exponents checked
   symbol by symbol on the 300 dpi crop. The 1993 paper: not held, not read.
   Standing on the page: imported, second-hand, and named as such. Explicit
   assumption: the preprint's quotation is faithful to the 1993 paper; this
   review cannot check it and the page does not claim it.
+
 - **Elementary facts**, supplied by the page without a source and verified
   here: $j\le n$ implies $j!\mid n!$; the definition of consecutive
   divisors; $\log(1+t)\le t$ for $t>-1$; one-variable calculus for the

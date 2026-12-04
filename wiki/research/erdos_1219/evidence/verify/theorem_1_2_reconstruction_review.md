@@ -7,7 +7,7 @@ desc: |
   reconstructed argument sound; one required correction, an unrecorded reading
   in Step 4.
 created: 2026-09-28T05:22:57Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -25,7 +25,7 @@ stood at 2026-09-28T05:03:27Z,
 [[research/erdos_1219/theorem_1_2_reconstruction|the page]], read in full as of
 that time.
 
-Artifact: the scan held by
+Artifact: the scan, which the library does not hold, of
 [[../library/set_theory/shelah_1975_notes_partition_calculus/_index|Shelah (1975)]],
 `shelah_1975_notes_partition_calculus.pdf`, twenty pages without a text
 layer (text extraction of PDF p. 4 returns only the archive stamp). Page
@@ -37,7 +37,7 @@ p. 1260 read word by word, every displayed formula included; printed p. 1258
 (the statement of Lemma 1.1, its Remark and the first sentence of its proof)
 read clause by clause; the reference list read for entries [1] and [4];
 PDF pp. 3 and 5 (printed pp. 1259 and 1261) were rendered but not read.
-Second artifact: the PDF held by
+Second artifact: the PDF, which the library does not hold, of
 [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth (2025)]],
 PDF p. 25 (printed p. 442), extracted with a text layer and rendered at
 110 dpi, read in full for the commentary on Problem 53.
@@ -254,7 +254,7 @@ rather than a refutation. Every attack on the mathematics failed.
 - **(ER)** Erdős, Hajnal and Rado (1965), not held; it is the source's [4],
   confirmed on printed p. 1275. Interface: $(2^\mu)^+\to((2^\mu)^+,\mu^+)^2$ for
   every infinite $\mu$; the two relations the source cites follow by shrinking
-  and by exchanging colors, as the page says. Held anchor: printed p. 442 of
+  and by exchanging colors, as the page says. Anchor: printed p. 442 of
   Komjáth (2025) prints $(2^\kappa)^+\to((2^\kappa)^+,(\kappa^+)_\kappa)^2$ for
   infinite $\kappa$ inside a remark attributed to Erdős and Hajnal, and labels
   $\lambda^+\to(\lambda^+,(\kappa^+)_\kappa)^2$ as Erdős--Rado in the next
@@ -277,6 +277,7 @@ rather than a refutation. Every attack on the mathematics failed.
   Then $f(\{x_\eta,x_\xi\})=f(\{x_\eta,\delta\})=1$ for $\eta<\xi$, so
   $\{x_\xi:\xi<\mu^+\}$ is homogeneous in color $1$ of size $\mu^+$. This
   confirms the interface as stated on the page.
+
 - **(K)** the hypothesis $\kappa\to(\kappa)^2_2$, used once in Step 7; a
   hypothesis, not an import.
 - **(S)** Sierpiński (1933), not held. Interface: $2^\mu\not\to(\mu^+)^2_2$
@@ -396,7 +397,7 @@ as supplied; the reading of the printed bound is forced by the proof and by
 a counterexample to the printed form.
 
 Limitations: the sources of (ER), (S) and (EDM) are not held, so (ER) rests
-on the reviewer's derivation and the held survey page, and (S) and (EDM) on
+on the reviewer's derivation and the survey page, and (S) and (EDM) on
 the reviewer's knowledge of standard results; the Lemma 1.1 reconstruction
 was consumed through its statement only, its proof and standing being
 outside the read set; printed pp. 1259 and 1261 and the rest of the paper

@@ -14,7 +14,7 @@ parts:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-28T19:01:06Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 643
@@ -45,7 +45,12 @@ $$
 f(n;t)=(1+o(1))\binom{n}{t-1}?
 $$
 
-**Status.** Open.
+**Status.** Claimed: two pending partial claims, taken together, claim the
+answer yes for every $t\ge3$.
+[[problems/set_systems/E0643/claims/2026_09_29_huang_ma_yang|Huang, Ma and Yang's preprint]]
+claims it for every $t\ge4$, with the exact value of $f(n;t)$ for large $n$, and
+[[problems/set_systems/E0643/claims/2026_10_25_zhang|Zhang's preprint]] claims
+it for $t=3$.
 
 **Source.** [erdosproblems.com/643](https://www.erdosproblems.com/643), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #643,

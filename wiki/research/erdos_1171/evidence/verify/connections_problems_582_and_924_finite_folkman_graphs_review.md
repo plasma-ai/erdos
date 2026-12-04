@@ -8,7 +8,7 @@ desc: |
   case of the finite theorems by the section's own argument; one required
   correction, two suggested, three notes.
 created: 2026-09-28T19:06:53Z
-updated: 2026-09-28T19:06:53Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -49,14 +49,14 @@ Read, and at what depth:
   before "Current assessment".
 - Library: the card of
   [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|Komjáth 2025]]
-  and its held PDF at printed pp. 425--426 (Problem 13 commentary) and
+  and its PDF at printed pp. 425--426 (Problem 13 commentary) and
   442--443 (Problems 53 and 54), read on the page images; the card and the
   result pages
   [[../library/set_theory/folkman_1970_graphs_monochromatic_complete_subgraphs_every_edge/theorem_1|Theorem 1]],
   [[../library/set_theory/folkman_1970_graphs_monochromatic_complete_subgraphs_every_edge/theorem_2|Theorem 2]]
   and
   [[../library/set_theory/folkman_1970_graphs_monochromatic_complete_subgraphs_every_edge/conjecture_p23|the Remarks]]
-  of Folkman 1970, with its held PDF at printed pp. 20 and 23--24 on the
+  of Folkman 1970, with its PDF at printed pp. 20 and 23--24 on the
   page images; the card and
   [[../library/set_theory/baumgartner_1989_remarks_partition_ordinals/main_theorem|main theorem]]
   of Baumgartner 1989; the card, source record,
@@ -67,9 +67,10 @@ Read, and at what depth:
   [[../library/set_theory/schipperus_2010_countable_partition_ordinals/theorem_28|Theorem 28]]
   and
   [[../library/set_theory/schipperus_2010_countable_partition_ordinals/theorem_29|Theorem 29]];
-  and printed p. 5 of the held paper of
+  and printed p. 5 of the paper of
   [[../library/set_theory/chen_2018_cardinal_characteristics_continuum_partitions/_index|Chen, Garti and Weinert]]
   (text layer) for its restatement of Baumgartner's theorem.
+
 - The commissioned sections of `docs/verification.md` and
   `docs/evidence.md`, and the pages `docs/approach_vetting.md` and
   `docs/math_authoring.md`.
@@ -183,7 +184,7 @@ $F_k$ is the case $l=3$ of Problem 924.
   $(k_1,k_2)$ (F3). The theorem of Nešetřil and Rödl is cited without the
   qualification that the problem page carries, that its text is not held
   and its statement is quoted second-hand (F6). Baumgartner's theorem at
-  $n=4$ was checked against the result page and the held restatement of
+  $n=4$ was checked against the result page and the restatement of
   Chen, Garti and Weinert (printed p. 5: Martin's axiom for $\aleph_1$ dense
   sets implies $\omega_1\omega\to(\omega_1\omega,n)^2$ for all natural
   numbers $n$). No verdict of another report is characterized. Minor
@@ -230,7 +231,7 @@ implies $F_k$", which is exactly what the first clause of S5 denies (F1).
 
 **W2. The $\mathrm{MA}_{\aleph_1}$ obstruction (S4).** Assume
 $\mathrm{MA}_{\aleph_1}$. Baumgartner's theorem, as the result page and the
-held restatement give it, is $\omega_1\omega\to(\omega_1\omega,n)^2$ for
+restatement give it, is $\omega_1\omega\to(\omega_1\omega,n)^2$ for
 every finite $n$; take $n=4$. Let $X$ be a $K_4$-free graph on $\omega_1^2$,
 the graph of a two-coloring $c$. The ordinal $\omega_1\omega$ is an initial
 segment of $\omega_1^2$ carrying the inherited order, so the restriction
@@ -271,7 +272,7 @@ printed, gives for five classes with every $k_i=3$ the bound
 $f(3,3,3,3,3)\le3+\min(\tfrac12\cdot4,\,3)=5$, a $K_6$-free graph, the same
 as the instance; and for four classes it gives $3+\min(\tfrac32,\,2)$, so
 $f(3,3,3,3)\le4$, a $K_5$-free graph, the same as the instance the cited
-passage records from Larson's sharpening, which is not held. So the held
+passage records from Larson's sharpening, which is not held. So the
 finite text matches the instances without exceeding them, and "exceed" is
 true through the theorem that is not held (F6).
 
@@ -309,7 +310,7 @@ true through the theorem that is not held (F6).
 - **S4.** Attacks: produce a $K_4$-free graph on $\omega_1^2$ with no
   independent set of type $\omega_1\omega$ under $\mathrm{MA}_{\aleph_1}$
   (impossible by W2); check that Baumgartner's theorem is used inside its
-  filed interface (every finite $n$, on the result page and in the held
+  filed interface (every finite $n$, on the result page and in the
   restatement); check that "the relation is known" is asserted at the
   corpus's standing (the Theorem 3.1 reconstruction, author-recorded and
   conditional on the chapter that is not held, and the result page's
@@ -319,6 +320,7 @@ true through the theorem that is not held (F6).
   $\gamma\to(\omega_1\omega,4)^2$ transfers by (T2), and for
   $\gamma<\omega_1\omega$ the positive relation $R_k$ has no analog, since
   $\gamma$ has no subset of type $\omega_1\omega$). The attack fails.
+
 - **S5.** Attack: W1 at $k\ge3$ derives $F_k$ from $R_k$ in ZFC, so the
   triangle case of the finite theorems does follow from a positive answer
   to the open case; the case $l\ge4$ of Problem 924 does not, since Problem
@@ -334,8 +336,9 @@ true through the theorem that is not held (F6).
   four-color graph, and the same derivation runs at $\omega^{\omega^\beta}$
   for every $\beta$ that is a sum of two indecomposables, giving the same
   finite statement, F5); test "exceed" (true through the theorem of
-  Nešetřil and Rödl, not held; Folkman's held bound only matches, F6). The
+  Nešetřil and Rödl, not held; Folkman's bound only matches, F6). The
   attack succeeds only against the word "only", at the level of a note.
+
 - **S7.** Not a claim. The outcome survives the corrected reasoning: a
   positive answer to the open case would re-derive $F_k$, which is already
   proved, and the finite theorems give nothing to $R_k$.
@@ -359,31 +362,37 @@ true through the theorem that is not held (F6).
   in full.
 - Baumgartner 1989, §3 main theorem: $\mathrm{MA}_{\aleph_1}$ implies
   $\omega_1\omega\to(\omega_1\omega,n)^2$ for every finite $n$. Not held;
-  the statement is the zbMATH review's, restated in the held paper of Chen,
+  the statement is the zbMATH review's, restated in the paper of Chen,
   Garti and Weinert, printed p. 5, read in the text layer. Used at $n=4$ in
   W2.
+
 - Baumgartner and Hajnal 1987, relation 3 at $\kappa=\omega$
   ($\omega_1^2\to(\omega_1\omega,3,3)^2$ in ZFC) and relation 1 at
   $\kappa=\omega$ (CH implies $\omega_1^2\not\to(\omega_1\omega,4)^2$). Not
   held; the zbMATH review's statements, corroborated on Komjáth's printed
   pp. 425 and 442 on the page images and in Chen, Garti and Weinert on
   printed p. 5. Used in W1.
-- Komjáth 2025, held: Problem 13 commentary (pp. 425--426) and Problem 54
+- Komjáth 2025, not held in the library: Problem 13 commentary (pp. 425--426)
+  and Problem 54
   discussion (pp. 442--443), read on the page images: the argument, its
   ingredients including the forcing of CH, its attribution to Hajnal, and
   the two open questions ($R_3$ in ZFC, and the consistency of
   $\alpha\not\to(\beta,4)^2$ with $\alpha\to(\beta,3,3,3)^2$ for some
   $\alpha,\beta$). Also the statement of the general case of Problem 54 as
   proved by Nešetřil and Rödl (p. 442).
-- Folkman 1970, held: the definitions and Theorem 1 (printed p. 20) and the
+- Folkman 1970, not held in the library: the definitions and Theorem 1 (printed
+  p. 20) and the
   Remarks with the $n$-class definitions, the conjecture and the inequality
   (pp. 23--24), read on the page images; the inequality is printed without
   proof. Used in S1 and W3.
+
 - Nešetřil and Rödl 1976: not held; the statement is taken second-hand from
   the problem page and from Komjáth, p. 442. Used in S1 and for "exceed".
-- Schipperus 2010, held: Theorem 28 at $\beta=2$ and Theorem 29, part 1,
+- Schipperus 2010, not held in the library: Theorem 28 at $\beta=2$ and Theorem
+  29, part 1,
   from the result pages' statement sections, which record a page-image
   reading. Used in W3.
+
 - Larson's sharpening ($\omega^{\omega^2}\not\to(\omega^{\omega^2},5)^2$
   with $\omega^{\omega^2}\to(\omega^{\omega^2},4)^2$): not held; mentioned
   only in F5 and W3.
@@ -453,7 +462,7 @@ true through the theorem that is not held (F6).
   the finite theorems exceed". The theorem of Nešetřil and Rödl is not held
   and is quoted second-hand, a qualification the problem page carries and
   the section, which promises to cite sources at their library standing,
-  does not. The exceeding rests on that theorem alone: Folkman's held
+  does not. The exceeding rests on that theorem alone: Folkman's
   inequality gives $f(3,3,3,3,3)\le5$ and $f(3,3,3,3)\le4$, which match the
   two instances of W3 exactly and do not exceed them.
 
@@ -482,5 +491,5 @@ from the zbMATH reviews corroborated by held texts; the theorem of Nešetřil
 and Rödl and Larson's sharpening are not held; Theorems 28 and 29 of
 Schipperus, Lemma 2.1 and Theorem 3.1 are premises and were not re-proved;
 the set-theoretic steps of W1 (forcing CH, absoluteness of finite objects,
-compactness) are re-derived from standard facts rather than from held
+compactness) are re-derived from standard facts rather than from
 sources. This focused review assigns no tier and changes no status.

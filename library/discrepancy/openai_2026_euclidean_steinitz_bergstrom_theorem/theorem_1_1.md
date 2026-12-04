@@ -7,7 +7,7 @@ desc: |
   prefix sums have norm at most an absolute constant times $\sqrt d$, uniformly
   in the length; proved through a Dirichlet-energy body in coefficient space.
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T05:55:31Z
 ---
 
 ***
@@ -48,11 +48,13 @@ source. The proof in Section 2.2 and the proofs of the inputs in Sections 2.3--5
 were read for their structure only (below) and no step was checked. The prose
 proof is not independently reviewed; the formal verification is recorded below.
 
-**Formal verification.** `OAI.EuclideanSteinitzBergstrom.main`, built at the
-release revision named on the card with the toolchain
+**Formal verification.** `OAI.EuclideanSteinitzBergstrom.main`, rebuilt on
+2026-12-04 at the release revision named on the card with the toolchain
 `leanprover/lean4:v4.34.1`, has axioms exactly `propext`, `Classical.choice` and
-`Quot.sound` and no `sorry`, and its fingerprint was found identical to the
-comparator challenge `lean/ComparatorChallenges/SteinitzBergstrom.lean`.
+`Quot.sound` and no `sorry`; Comparator accepted it against the challenge
+`lean/ComparatorChallenges/SteinitzBergstrom.lean`, and its kernel replay found
+its type and every definition its statement reaches identical to the challenge's
+([[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/evidence/verify/replay_receipt|replay receipt]]).
 Compared clause by clause with the statement above, its first clause states the
 theorem in full: one constant $C$, fixed before $d$ and $N$, such that for all
 $d,N\ge1$ every family of vectors of Euclidean norm at most $1$, repeated and

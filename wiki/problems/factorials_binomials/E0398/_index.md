@@ -9,7 +9,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 398
@@ -28,16 +28,15 @@ $$
 
 when $n=4,5,7$?
 
-**Status.** The erdosproblems.com label was FALSIFIABLE, an open problem. A
-further solution would be a finite witness: one more $n$ with $n!+1$ a perfect
-square. A proof that none exists has no such check. The derived standing departs
-from the label. It is claimed, proved, because Maiti's pending full claim
-asserts a proof. No full claim is accepted. The erdosproblems.com problem page
-(last edited 1 April
-2026) records no proof and lists no proof claim, but its discussion thread
-carries one. This is Ahmad Sabihi's manuscript claiming a short elementary
-proof, brought there on 19 October 2025. Stijn Cambie exhibited an error in it,
-and it is recorded as rejected on
+**Status.** Claimed: Somnath Maiti's pending full claim, an arXiv manuscript,
+asserts that $n=4,5,7$ are the only solutions. The erdosproblems.com label was
+FALSIFIABLE, an open problem. A further solution would be a finite witness: one
+more $n$ with $n!+1$ a perfect square. A proof that none exists has no such
+check. No full claim is accepted. The erdosproblems.com problem page (last
+edited 1 April 2026) records no proof and lists no proof claim, but its
+discussion thread carries one. This is Ahmad Sabihi's manuscript claiming a
+short elementary proof, brought there on 19 October 2025. Stijn Cambie exhibited
+an error in it, and it is recorded as rejected on
 [[problems/factorials_binomials/E0398/claims/2017_02_14_sabihi|its claim page]].
 An arXiv manuscript of Salvador Cerdá (2015) claiming a solution was withdrawn
 by its author. It is recorded on

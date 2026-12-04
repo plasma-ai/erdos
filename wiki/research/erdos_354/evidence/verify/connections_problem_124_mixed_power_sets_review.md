@@ -8,7 +8,7 @@ desc: |
   Theorem 1.5 is refuted-as-stated. One required correction, two suggested,
   two notes.
 created: 2026-09-28T18:33:29Z
-updated: 2026-09-28T20:40:46Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -282,15 +282,17 @@ of the sentence is not refuted.
 ## Premises
 
 - Fan, *Strongly complete sets and a conjecture of Erdős*,
-  arXiv:2607.14071v5, held as the card's folder-name PDF (36 pages; the
+  arXiv:2607.14071v5, the card's folder-name PDF, which the library does not
+  hold (36 pages; the
   checked-out file's SHA-256 matches the card's provenance line).
   Interfaces used: (1.12) and the footnote on its necessity (p. 6, text
   layer); Theorem 1.5 and the Bergelson--Simmons sentence (p. 7, page
   image); Lemma 2.1 and $\Delta(S)$ (p. 7, page image); Theorem 2.2,
   Lemma 2.3 and Corollary 2.4 (pp. 8--10, text layer); Section 7 (p. 34,
   page image); the appendix (pp. 34--35, text layer). None of its proofs
-  was reviewed. The v4 PDF (held) was consulted in its text layer only for
-  label stability.
+  was reviewed. The v4 PDF (not held in the library) was consulted in its text
+  layer only for label stability.
+
 - Bergelson and Simmons, *New examples of complete sets, with connections
   to a Diophantine theorem of Furstenberg*, Acta Arith. 177 (2017),
   Theorem 1.23: not held; its content is known here only as Fan states it

@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 374
@@ -27,13 +27,12 @@ square. Let $D_k=\{ m : F(m)=k\}$. What is the order of growth of $\lvert
 D_k\cap\{1,\ldots,n\}\rvert$ for $3\leq k\leq 6$? For example, is it true that
 $\lvert D_6\cap \{1,\ldots,n\}\rvert \gg n$?
 
-**Status.** OPEN was the erdosproblems.com label; its discussion thread was read
-2026-10-07. The derived standing, solved and answered,
-departs from the label. It rests on two accepted claims that reach the same
-conclusions, Hartley and Olson's
-([[problems/diophantine_problems/E0374/claims/2026_09_29_hartley_olson|claim page]])
-and Yudin's
-([[problems/diophantine_problems/E0374/claims/2026_10_01_yudin|claim page]]).
+**Status.** Solved: Hartley and Olson and, separately, Yudin determine the order
+of growth asked for every $k$ from $3$ to $6$, and both answer the example
+question yes
+([[problems/diophantine_problems/E0374/claims/2026_09_29_hartley_olson|claim page]],
+[[problems/diophantine_problems/E0374/claims/2026_10_01_yudin|claim page]]).
+OPEN was the erdosproblems.com label; its discussion thread was read 2026-10-07.
 Jacob Parish at Plasma AI checked and accepted both, and this corpus built
 Hartley and Olson's Lean development and audited the statements it proves, which
 are also the statements with which Yudin's claim answers the question. The

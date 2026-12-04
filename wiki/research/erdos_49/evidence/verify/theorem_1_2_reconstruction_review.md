@@ -7,7 +7,7 @@ desc: |
   reconstructed argument is sound given its imported inputs; zero required
   corrections, two suggested corrections and three notes.
 created: 2026-09-28T06:06:13Z
-updated: 2026-10-07T21:41:29Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -24,7 +24,8 @@ it stood on 2026-09-28T05:03:27Z, read from the committed text (the worktree's
 checked-out state was the same one). The page is the
 [[research/erdos_49/theorem_1_2_reconstruction|Theorem 1.2 reconstruction]].
 
-**Artifact.** The 17-page author manuscript PDF held by the library card
+**Artifact.** The 17-page author manuscript PDF, which the library does not
+hold, of the library card
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]],
 "Ramanujan Journal manuscript No. (will be inserted by the editor)",
 whose printed page numbers coincide with the physical pages. The PDF under
@@ -274,13 +275,15 @@ defect in a remark, not a defect in the reconstruction of the theorem.
 
 - **(A) Lemma 5.1.** Interface as used: absolute $c>0$ and $x_0$ with
   $\#(\mathcal W(x)\setminus\varphi(S))\ge cW(x)$ for all $x\ge x_0$ and
-  all nondecreasing $S\subseteq[1,x]$. Source held, p. 9, read on the page
+  all nondecreasing $S\subseteq[1,x]$. Source not held in the library, p. 9,
+  read on the page
   image; the source states it as "missing $\gg W(x)$ elements ...
   uniformly in the choice of $S$", which with the source's absolute
   implied constants (p. 3) is the interface. The input page's Statement is
   identical and its proof was read; that page is author-recorded and
   rests on Lemma 4.1, whose counting steps are Ford's and are not
   reconstructed.
+
 - **(B) collision bound.** Deduced on the page from Theorem 3.1 (source
   p. 6, statement only; the source's proof is a sketch), Theorem 3.3
   (source pp. 6--7, statement and proof read on the page images; the

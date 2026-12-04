@@ -10,7 +10,7 @@ desc: |
   required source disclosure (the 2000 corrigendum to Tenenbaum 1987), several
   suggested precision corrections.
 created: 2026-10-02T17:14:37Z
-updated: 2026-10-02T17:14:37Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -56,9 +56,10 @@ Also read from the tree of that date, mathematics only:
   read.
 - The Hughes source folder under `library/divisors/`, named
   `hughes_2026_sums_distinct_divisors_factorials`: its result page
-  `lemma_4.md` and the canonical conversion beside the held PDF, read for
+  `lemma_4.md` and the canonical conversion beside the PDF, read for
   Section 1, Lemma 4 with its proof, the opening of Section 3, Remarks 5
   and 7, and the reference list.
+
 - `wiki/research/leads/lcm_divisor_gap_greedy_route/evidence/_index.md` and
   `evidence/util/gap_profile.py`, as they stood on the frozen date,
   opened only after the independent computation described below had been
@@ -76,7 +77,7 @@ summary for the Problem 859 section, which has no transfer to this route.
 Nothing in this record could have come from it and no attack direction
 followed it. Tenenbaum (1987) and Berend–Harmse (1993) are not held and were
 not read; the lead's statements about them are checked only for internal
-consistency and against what the held Hughes conversion says second-hand.
+consistency and against what the Hughes conversion says second-hand.
 
 Independence of the computation: the recomputation was designed and run before
 the author's script was opened. It differs from the author's route in its window
@@ -182,7 +183,7 @@ a proof or a disproof of (H$_c$); the next computational and analytic step.
   repository root, the tree as it stood on the frozen date: 7 seconds wall time, output equal to
   the lead's table and to its quoted top-tenth gaps. "Prints in a few
   seconds" holds. Pass.
-- **Source and verdict fidelity.** Lemma 4 as reconstructed matches the held
+- **Source and verdict fidelity.** Lemma 4 as reconstructed matches the
   Hughes conversion word for word; facts (i) and (ii) match the Theorem 1
   reconstruction; the characterization of Berend–Harmse's Remark 2 matches
   Hughes's own Remark 5 second-hand; the bibliographic data of Tenenbaum
@@ -278,10 +279,12 @@ domain of $\delta$); each is excluded by $R\ge2T$, $U\ge2T$ and facts (i) and
   Hughes reconstruction pages. Each was re-derived here from first
   principles, so the verdicts do not rest on their standing text, which was
   not read.
-- **Hughes (2026), Lemma 4.** Held; statement read on the canonical
+- **Hughes (2026), Lemma 4.** Not held in the library; statement read on the
+  canonical
   conversion and on the result page; the inequality $R-d\le2R\log(b/d)$ was
   re-proved ($b-d=d(b/d-1)\le R(b/d-1)$ and $t-1\le2\log t$ on $[1,2]$).
   Reading depth: proof verified.
+
 - **Prime number theorem.** $\psi(x)\sim x$ and $\pi(x)\sim x/\log x$, used
   for $\log L_x\sim x$, $\log\log L_x=\log x+o(1)$ and $\log\tau(L_x)$.
   Standard, assumed.

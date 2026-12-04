@@ -4,14 +4,14 @@ desc: The 3 claim pages of Problem 728, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:37:55Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-04T04:36:37Z
 ---
 
 # problems/factorials_binomials/E0728/claims
 
 [[problems/factorials_binomials/E0728/_index|..]]
 
-[[problems/factorials_binomials/E0728/claims/2026_01_06_barreto|2026_01_06_barreto]]: For every $C$ and small $\varepsilon$, infinitely many triples with
+[[problems/factorials_binomials/E0728/claims/2026_01_05_barreto|2026_01_05_barreto]]: For every $C$ and small $\varepsilon$, infinitely many triples with
 $\varepsilon n\le a,b\le(1-\varepsilon)n$ have $a+b-n$ of order $C\log n$ and
 $a!\,b!\mid n!\,(a+b-n)!$. The argument is GPT-5.2's and was formalized by
 Aristotle.

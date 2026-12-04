@@ -8,7 +8,7 @@ desc: |
   contradicts, and for the finite-range sentence placing every element of
   V_0(x) in (x/2, x]. Two required corrections, one suggested, five notes.
 created: 2026-09-28T18:31:28Z
-updated: 2026-10-07T21:41:29Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -42,7 +42,7 @@ family obstruction). The Statement paragraph of
 [[../library/arithmetic_functions/maier_1988_number_distinct_values_euler_s_function/_index|Maier and Pomerance (1988)]]
 and
 [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Pollack, Pomerance and Treviño (2013)]]
-were read. In the held PDFs: Ford's Theorems 1, 2, 4, 8, 10 and 11 (§§1.1-1.4,
+were read. In the PDFs: Ford's Theorems 1, 2, 4, 8, 10 and 11 (§§1.1-1.4,
 pp. 2-3) and his §7 (pp. 38-39) in text extraction; the 2013 manuscript's
 Theorem 1.2 with the definition of $W(x)$ (p. 2) and its §4 opening with
 footnote 1 (p. 7) in text extraction; the Maier-Pomerance §5 (journal
@@ -105,7 +105,8 @@ $V(x)\asymp V'(x)$ for large $x$.
   $N(y)\ge\eta'V(y)$ for all $y\ge y_1$, then $R(y)\ge1/(1-\eta')$ for all
   $y\ge y_1$ and $\liminf R\ge1/(1-\eta')>1$. The premise is described as
   the short-interval form of (F8), motivated by Ford's Theorem 4 and not
-  stated in the held paper.
+  stated in the paper.
+
 - S5 (stated obstructions). (a) A retained pair $(b,p)$ with core
   $b=\varphi(m_0)$ and prime $p\nmid m_0$ gives $v=b(p-1)$ the preimage
   $m_0p$, so $f_{\min}(v)\le(m_0/b)\,(p/(p-1))\,v$; a hypothetical bound
@@ -358,30 +359,34 @@ would be a third alternative.
 ## Premises
 
 - Ford's Theorem 1 as (F): a two-sided $O(1)$ statement for large $x$,
-  stated on the reconstruction page and on the Ford card; the held PDF is
+  stated on the reconstruction page and on the Ford card; the PDF is
   the author's corrected text (p. 2 read in text extraction). The
   derivative bound $|\psi_c'(t)|\le K'/t$ for $\log(c^t)\ge e^e$ is the
-  reconstruction's author-recorded Step 1, re-derived in W1. Held.
+  reconstruction's author-recorded Step 1, re-derived in W1. Not held in the
+  library.
 - Ford's Theorem 8 as (F8): §1.3, p. 3, "If $d$ is a totient, all of whose
   pre-images are divisible by $k$, then
   $V(x;k)\gg_\varepsilon d^{-1-\varepsilon}V(x)$", introduced as a trivial
   corollary to the proof of Theorem 2 (which is
   stated for $x\ge x_0(d)$), with the proof remark and the witness list in
-  §7, p. 39. Read in text extraction. Held. The witnesses $54$ (preimages
+  §7, p. 39. Read in text extraction. Not held in the library. The witnesses
+  $54$ (preimages
   $81$, $162$) and $2^{18}\cdot257$ (eight preimages, all divisible by
   $8$) were verified exactly here.
 - Ford's Theorem 4: p. 3, "If $\theta$ is admissible, $y\ge x^\theta$ and
   the multiplicity $k$ is possible, then
   $V_k(x+y)-V_k(x)\asymp V(x+y)-V(x)\asymp(y/(x+y))V(x+y)$", cited by the
-  section as motivation only. Read in text extraction. Held.
-- (W): p. 7 of the held 17-page manuscript of Pollack, Pomerance and
+  section as motivation only. Read in text extraction. Not held in the library.
+- (W): p. 7 of the 17-page manuscript of Pollack, Pomerance and
   Treviño, "$V(x)\asymp W(x)\asymp Z(x)$" for large $x$ with
   $W(x)=\#\{\varphi(n):n\le x\}$ (Theorem 1.2, p. 2) and footnote 1 naming the
   corrected arXiv version of
   Ford's paper. Read in text extraction. Imported by the section as the
-  cited authors' reading of Ford; used only for $\beta<\infty$. Held. The
+  cited authors' reading of Ford; used only for $\beta<\infty$. Not held in the
+  library. The
   alternative route through Lemma 4.1(iii) on the Problem 49 folder's page
   lies outside the commissioned read set and was not checked.
+
 - Maier and Pomerance, §5, journal p. 275: $V'(x)$ for
   $\#\{\varphi(n)\le x:n>x\}$ with
   $V'(x)=(x/\log x)\exp\{(C+o(1))(\log\log\log x)^2\}$, and $V_0(x)$ for the

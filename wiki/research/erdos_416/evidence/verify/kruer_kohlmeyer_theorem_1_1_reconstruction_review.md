@@ -8,7 +8,7 @@ desc: |
   suggested and two notes; the conditional argument from Proposition 4.1 is
   sound as reconstructed.
 created: 2026-09-28T06:02:48Z
-updated: 2026-09-28T08:33:28Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -249,7 +249,8 @@ the premise, not the deduction.
 ## Premises
 
 - **Proposition 4.1 (imported).** Interface exactly as restated above. Its
-  statement is held (PDF p. 3) with the ingredient paragraphs §§4.1–4.3
+  statement is on PDF p. 3 (the library does not hold the PDF), with the
+  ingredient paragraphs §§4.1–4.3
   (p. 4) and the §6 line table (p. 5); its proof is not held: the PDF says
   it summarizes proved declarations of the accepted Lean file, which is
   neither held nor built in this repository. Reading depth: the statement
@@ -261,9 +262,9 @@ the premise, not the deduction.
 - **Lemma 2.1 (finite counting error).** Interface: finite $T_0\subseteq T$,
   finite $P$, any $f\colon P\to T$, $P_0=f^{-1}(T_0)$, $M=|T|-|f(P)|$,
   $M_0=|T_0|-|f(P_0)|$, $E=|P|-|f(P)|$, $E_0=|P_0|-|f(P_0)|$; then
-  $\bigl||T|-2|T_0|\bigr|\le\bigl||P|-2|P_0|\bigr|+M+E$. Held with proof
-  (PDF p. 2); the reconstruction page at the commit was read whole. Checked
-  here: $|T|=|P|-E+M$ and $|T_0|=|P_0|-E_0+M_0$ give the identity
+  $\bigl||T|-2|T_0|\bigr|\le\bigl||P|-2|P_0|\bigr|+M+E$. Not held in the
+  library; with proof (PDF p. 2); the reconstruction page at the commit was read
+  whole. Checked here: $|T|=|P|-E+M$ and $|T_0|=|P_0|-E_0+M_0$ give the identity
   $|T|-2|T_0|=(|P|-2|P_0|)+(M-2M_0)-(E-2E_0)$; $0\le M_0\le M$ because
   $T_0\setminus f(P_0)=T_0\setminus f(P)\subseteq T\setminus f(P)$, and
   $0\le E_0\le E$ because both are sums of $|f^{-1}(t)|-1\ge0$ over
@@ -271,8 +272,9 @@ the premise, not the deduction.
   specialization (2) needs $T(y/2)=T(y)\cap[1,y/2]$, true for $y\ge0$.
 - **Lemma 5.1 (relative error controls the quotient).** Interface: $v>0$,
   $w\ge0$, $0\le\delta\le1/2$, $|w-2v|\le\delta w$ imply $|w/v-2|\le4\delta$.
-  Held with proof (PDF p. 4); the reconstruction page read whole;
-  re-derived under Weakest step 3.
+  Not held in the library; with proof (PDF p. 4); the reconstruction page read
+  whole; re-derived under Weakest step 3.
+
 - **Chebyshev's lower bound.** Interface: an absolute $c_0>0$ with
   $\pi(y)\ge c_0\,y/\log y$ for all real $y\ge2$. Not held in the library;
   classical. Verified under Weakest step 2 from the integer textbook form

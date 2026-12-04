@@ -10,7 +10,7 @@ desc: |
   the degree-15 coverage sentence and the lead's restatement of the
   three-term obstruction. Two required corrections, six suggested.
 created: 2026-09-28T18:44:49Z
-updated: 2026-09-28T20:41:57Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -45,7 +45,7 @@ on 2026-09-28T05:03:27Z with corrections applied since). Of the problem page
 `wiki/problems/diophantine_problems/E0939/_index.md` the Statement paragraph (lines
 18–24) is the only part used. For the four-summand bound, the library card
 `corvaja_zannier_2011_abcd_function_fields/_index.md`, its result page
-`recalled_abc_abcd_bounds.md`, and printed page 438 of the held PDF (text
+`recalled_abc_abcd_bounds.md`, and printed page 438 of the PDF (text
 extraction of PDF page 3) were read. Guidance read: `docs/verification.md`
 "Whole-claim report", "Audit checklist" and "Grading and claim standing",
 `docs/approach_vetting.md`, `docs/evidence.md` "Source fidelity", and
@@ -474,7 +474,7 @@ hypothesis is simply missing from the clause as written.
   $r$-powerful sum; nothing at $r=4,5$. Used by the lead's L1 within scope.
   Read in full.
 - **Recalled abc and abcd bounds** (library card and result page,
-  claims-checked; printed page 438 of the held PDF read by text extraction).
+  claims-checked; printed page 438 of the PDF read by text extraction).
   Interface: $\kappa$ algebraically closed of characteristic zero, a smooth
   complete curve of genus $g$, finite $S$ with $|S|\ge2$, $\chi=2g-2+|S|$;
   for $S$-units $u,v$ not both constant with $1+u+v=0$, $H(1:u:v)\le\chi$;
@@ -486,7 +486,9 @@ hypothesis is simply missing from the clause as written.
   form vanishes, of size $n_0$ (the number of distinct linear factors of the
   product), the height is $D$, and the bound reads $D\le3(n_0-2)$; the page's
   $3(n_0-1)$, with $n_0$ counting affine roots after dehomogenization, and
-  the lead's $3(n_0-1)$ with linear factors, are both valid and weaker. Held.
+  the lead's $3(n_0-1)$ with linear factors, are both valid and weaker. Not held
+  in the library.
+
 - **Problem 939 statement** (problem page, lines 18–24). Exact text used for
   S1. Held.
 - **The polynomial-factor proposition of the Problem 940 folder** is consumed

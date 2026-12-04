@@ -6,7 +6,7 @@ desc: |
   accepted findings on an unsupported stronger-width remark and an unused
   strict source clause.
 created: 2026-10-15T02:28:16Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Exceptional-width examination and grade
@@ -54,4 +54,8 @@ and exact witnesses are retained in prose, with no executable required.
 
 In the filed grade and report, the names of the run's operating files and words
 of its vocabulary are replaced by neutral phrases; no statement, scope, date or
+verdict changes.
+
+In the filed report, the table row on the premise source names the transcription
+of Erdős's paper without calling it held; no statement, check, scope, date or
 verdict changes.

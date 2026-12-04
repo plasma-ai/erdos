@@ -8,7 +8,7 @@ desc: |
   and the reach claim for the finite side of Problem 596 is supported only
   for two colors. Two required corrections, one suggested, three notes.
 created: 2026-09-28T19:08:24Z
-updated: 2026-09-28T19:08:24Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -37,8 +37,8 @@ assessment" headings only); the library cards of
 and
 [[../library/set_theory/shelah_1989_consistency_positive_partition_theorems_graphs_models/_index|Shelah 1989]]
 in full, since neither separates a provenance paragraph from its digest;
-the held PDF of Komjáth 2025 at pp. 441–443 (page images) and its
-bibliography entry [161]; the held PDF of Shelah 1989 at p. 188 (page
+the PDF of Komjáth 2025 at pp. 441–443 (page images) and its
+bibliography entry [161]; the PDF of Shelah 1989 at p. 188 (page
 image), the statement of Lemma 5.1 only; and the named sections of
 `docs/verification.md`, `docs/approach_vetting.md`, `docs/evidence.md` and
 `docs/math_authoring.md`.
@@ -134,8 +134,9 @@ targets in the colors $1,2,\ldots$.
   passage from ordinals to arbitrary order types in S6 is legitimate: the
   witness uses only the underlying set.
 - **Finite and statistical overreach.** S11b extends a two-color instance
-  to every finite $n$ without a bridge; the held source records the
+  to every finite $n$ without a bridge; the source records the
   three-color bridge as unknown (F2). No other finite-to-infinite step.
+
 - **Uniformity.** Not applicable beyond S6, where the witness depends on
   $\alpha$ only through an injection that exists for every $\alpha$ with
   $|\alpha|\le2^{\aleph_0}$; no constants or limits are exchanged.
@@ -344,7 +345,8 @@ the section supplies no such pair.
   the subgraph convention for graphs; restriction to a subset of the given
   type and weakening of targets. Interfaces confirmed at each use; proofs
   not re-checked (another reviewer's subject).
-- Komjáth 2025 (held; card and pp. 441–443 at page-image depth; entry [161]
+- Komjáth 2025 (not held in the library; card and pp. 441–443 at page-image
+  depth; entry [161]
   in the bibliography): Problems 51–54, the sentence "no graph of
   cardinality $\le\mathfrak c$ may have those properties as
   $K_{\mathfrak c}$ is the union of $\aleph_0$ bipartite graphs", the
@@ -352,8 +354,9 @@ the section supplies no such pair.
   $(2^\kappa)^+\to((2^\kappa)^+,(\kappa^+)_\kappa)^2$, the two-color
   argument on pp. 442–443 and the "unknown" sentence on p. 443. A survey;
   cited at the standing its card records.
-- Shelah 1989 (held; card and p. 188 at page-image depth): the statement of
-  Lemma 5.1 only; its proof was not read.
+- Shelah 1989 (not held in the library; card and p. 188 at page-image depth):
+  the statement of Lemma 5.1 only; its proof was not read.
+
 - Problem pages E1174, E0595, E0596: Statement sections and frontmatter
   statuses, read in full above their assessment headings.
 - Not held and not read: Baumgartner–Hajnal 1987 (Komjáth's [11]),
@@ -385,7 +388,7 @@ the section supplies no such pair.
   relations, as Hajnal's argument shows for two colors, and the countable
   side is not." Defect: the finite side of Problem 596 is "for every
   $n\ge1$"; the sentence's only support covers $n=2$, and for $n\ge3$ the
-  held source records the needed pair of relations as unknown even up to
+  source records the needed pair of relations as unknown even up to
   consistency (Komjáth 2025, p. 443), while the mechanism cannot supply the
   pair (Strongest attack, S11b). Replacement: "For Problem 596 the
   mechanism adds nothing to what ordinal relations already give: the
@@ -398,6 +401,7 @@ the section supplies no such pair.
   $\mathrm{MA}_{\aleph_1}$, where Theorem 3.1 supplies the positive
   relation, the negative one fails; the countable side is out of reach by
   the cardinality obstruction."
+
 - **F3 (note).** Location: "on every countable ordinal the countable-color
   relation with triangle targets fails outright". Defect: the ordinals $0$
   and $1$ satisfy the relation vacuously (Strongest attack, S7); the

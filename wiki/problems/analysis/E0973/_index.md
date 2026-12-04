@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 973
@@ -29,12 +29,14 @@ $$
 \max_{2\leq k\leq n+1}\left\lvert \sum_{1\leq i\leq n}z_i^k\right\rvert < C^{-n}?
 $$
 
-**Status.** Open. The erdosproblems.com proof-claims tab carries one full proof
-claim, filed 15 July 2026 by Luo, Yang and Zhu, who name GPT 5.6 Sol Pro on the
-tab. The erdosproblems.com label was unchanged (OPEN; page last edited 23
-January 2026, before the claim). The formal-conjectures statement file marks the
-problem research solved, citing their preprint. The pending claims, both
-negative answers, are
+**Status.** Claimed: two pending full claims, by Luo, Yang and Zhu and by Tan,
+Wang, Huang and Chen, each claim that no such constant $C$ exists. The
+erdosproblems.com proof-claims tab carries one full proof claim, filed 15 July
+2026 by Luo, Yang and Zhu, who name GPT 5.6 Sol Pro on the tab. The
+erdosproblems.com label was unchanged (OPEN; page last edited 23 January 2026,
+before the claim). The formal-conjectures statement file marks the problem
+research solved, citing their preprint. The pending claims, both negative
+answers, are
 [[problems/analysis/E0973/claims/2026_07_15_luo_yang_zhu|the page of Luo, Yang and Zhu]]
 and
 [[problems/analysis/E0973/claims/2026_08_03_tan_wang_huang_chen|the page of Tan, Wang, Huang and Chen]].

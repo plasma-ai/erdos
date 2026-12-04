@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1039
@@ -43,9 +43,10 @@ question, and the second question is whether $\rho_n\gg1/n$. The source is
 carded at
 [[../library/polynomials/erdos_1958_metric_properties_polynomials/_index|Metric properties of polynomials]].
 
-**Status.** Open (the erdosproblems.com label OPEN; page last edited 27 December
-2025). The erdosproblems.com commentary credits Pommerenke [Po61] with
-$\rho(f)\ge1/(2en^2)$, the accepted partial claim on
+**Status.** Claimed: Geng and Qiu's pending full claim asserts that
+$n\inf_{\deg f=n}\rho(f)\to\pi/2$. The erdosproblems.com label was OPEN (page
+last edited 27 December 2025). The erdosproblems.com commentary credits
+Pommerenke [Po61] with $\rho(f)\ge1/(2en^2)$, the accepted partial claim on
 [[problems/polynomials/E1039/claims/1961_01_01_pommerenke|Pommerenke 1961]]. It
 credits Krishnapur, Lundberg and Ramachandran [KLR25] with
 $\rho(f)\gg1/(n\sqrt{\log n})$, the partial claim on

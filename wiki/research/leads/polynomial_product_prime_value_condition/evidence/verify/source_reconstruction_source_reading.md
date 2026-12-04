@@ -6,7 +6,7 @@ desc: |
   exact native successor, and maps only the seven accepted documentary
   corrections.
 created: 2026-09-11T02:37:11Z
-updated: 2026-12-04T01:57:07Z
+updated: 2026-12-04T04:48:48Z
 ---
 
 ***
@@ -25,11 +25,11 @@ pages and preserves every premise and standing boundary.
 
 Reviewed with this repository as it stood on 2026-09-11T03:13:39Z.
 
-The retained source is Aron Bhalla, *A conditional note on an Erdős problem
-on large prime factors of polynomial products*, the five-page PDF now held
-by its library source card
-[[../library/arithmetic_functions/bhalla_2026_conditional_note_large_prime_factors_polynomial_products/_index|Bhalla (2026)]];
-on the review's date it sat at
+The source read is Aron Bhalla, *A conditional note on an Erdős problem
+on large prime factors of polynomial products*, a five-page PDF, which the
+library does not hold; its library source card is
+[[../library/arithmetic_functions/bhalla_2026_conditional_note_large_prime_factors_polynomial_products/_index|Bhalla (2026)]].
+On the review's date it sat at
 `erdos/research/leads/polynomial_product_prime_value_condition/bhalla_conditional_note.pdf`.
 It has five physical pages (physical and printed page numbers agree). No new
 source was acquired and the PDF was not modified.

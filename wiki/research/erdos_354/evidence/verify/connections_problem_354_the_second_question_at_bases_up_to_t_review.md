@@ -10,7 +10,7 @@ desc: |
   that base") is proof defective, statement unresolved, on both pages.
   One required correction, four suggested, three notes.
 created: 2026-09-28T18:21:58Z
-updated: 2026-09-28T18:21:58Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -43,7 +43,7 @@ Read, and at what depth:
   (statement and proof) and
   [[research/erdos_354/yu_chen_theorem_reconstruction|the theorem page]]
   (Step 4, the index bridge).
-- Held PDFs, text layer: Fan, arXiv:2607.14071v5, pp. 1--5 (Theorem
+- PDFs, text layer: Fan, arXiv:2607.14071v5, pp. 1--5 (Theorem
   1.1, the observation, Corollary 1.2, (1.8), (1.9), the sentence placing
   $M_\rho=2$ on $(1,\rho_0]$) and pp. 19--21 (Remarks 4.1 and 4.2);
   Geneson, arXiv:2609.25107v1, pp. 11--13 (Theorem 9, Lemma 10,
@@ -52,6 +52,7 @@ Read, and at what depth:
   and
   [[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/_index|Geneson (2026)]]
   with their result pages `remark_4_2`, `theorem_9`, `corollary_12`.
+
 - The Statement paragraphs of [[problems/additive_bases/E0354/_index|Problem 354]]
   and [[problems/additive_bases/E0349/_index|Problem 349]].
 - `docs/verification.md` (Grading and claim standing, both audit
@@ -392,13 +393,15 @@ $q$ (F3).
 ## Premises
 
 - (P1) Fan, *Strongly complete sets and a conjecture of Erdős*,
-  arXiv:2607.14071v5, Theorem 1.1, p. 3; held; text layer read. Interface
+  arXiv:2607.14071v5, Theorem 1.1, p. 3; not held in the library; text layer
+  read. Interface
   confirmed: $\rho>1$; integer $M\ge M_\rho$; $A\subseteq\mathbb N$ with
   (1.5) and $|A\cap(\rho^k,\rho^{k+1}]|\ge M$ for all large $k$;
   conclusion $q_{A\setminus F}(n)/n^{(M-M_\rho)\log_\rho2}\to\infty$ for
   every finite $F\subseteq A$, in particular strong completeness. Proof
   (Sections 2--4) not read, as commissioned; a preprint. The
   transcription on the Remark 4.2 page matches clause by clause.
+
 - Fan, p. 4: $M_\rho=2$ for $1<\rho\le\rho_0$ with $\rho_0$ the real root
   of $\rho^3=\rho+1$, $1.324717957\ldots$; re-derived. The observation on
   p. 3 (strong completeness implies (1.5)); re-derived. Definitions
@@ -406,8 +409,9 @@ $q$ (F3).
 - Geneson, *Deletion thresholds and exponential examples for complete
   sequences*, arXiv:2609.25107v1, Lemma 10 and Proposition 11, p. 11,
   proof of Proposition 11, pp. 11--12, Corollary 12 with proof,
-  pp. 12--13; held; text layer read. Lemma 10 is Dubickas's Theorem 6,
-  not held, imported as quoted.
+  pp. 12--13; not held in the library; text layer read. Lemma 10 is Dubickas's
+  Theorem 6, not held, imported as quoted.
+
 - Reconstruction pages at their reviewed standing (as of 2026-09-28T05:03:27Z
   with corrections since): the Remark 4.2 page (the observation's
   proof, the in-source statements); the Theorem 9 page (Proposition 11

@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 768
@@ -30,8 +30,10 @@ $$
 \frac{\lvert A\cap [1,N]\rvert}{N}=\exp(-(c+o(1))\sqrt{\log N}\log\log N).
 $$
 
-**Status.** The erdosproblems.com label was OPEN (page last edited 14 September
-2025; proof-claim tab accessed 2026-10-06).
+**Status.** Claimed: Eric Li's pending full claim, a preprint of June 2026,
+asserts the asymptotic asked for with $c=1/(2\sqrt{\log2})$, which would answer
+the question yes. The erdosproblems.com label was OPEN (page last edited 14
+September 2025; proof-claim tab accessed 2026-10-06).
 
 **Source.** [erdosproblems.com/768](https://www.erdosproblems.com/768), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #768,

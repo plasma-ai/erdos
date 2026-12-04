@@ -2,11 +2,11 @@
 name: research/erdos_1171/evidence/verify/lemma_2_1_reconstruction_review
 title: "Independent review of the Lemma 2.1 reconstruction"
 desc: |
-  Refutation-charged review of the Lemma 2.1 reconstruction against the held
+  Refutation-charged review of the Lemma 2.1 reconstruction against the
   Gao (2026) PDF: source fidelity faithful, argument sound, zero required
   corrections (one suggested wording change and one note).
 created: 2026-09-28T05:14:08Z
-updated: 2026-09-28T08:29:18Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -21,7 +21,7 @@ Frozen subject: path `wiki/research/erdos_1171/lemma_2_1_reconstruction.md`
 as it stood on 2026-09-28T05:03:27Z (called "the commit" below), read at
 that commit. The path read is the one named.
 
-Artifact: the held PDF under the library card
+Artifact: the PDF under the library card
 [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/_index|Gao (2026)]]
 (`gao_2026_finite_color_partition_relation_omega_1_squared.pdf`, four pages,
 244,055 bytes, matching the card's provenance line). Physical pp. 1--4 were
@@ -209,7 +209,8 @@ characterization of Remark 3.2.
   proof is one line: given a permutation $\sigma$ of the colors, apply the
   relation to $\sigma\circ c$ and read the index back through $\sigma^{-1}$.
 - Consumed local claims: none. The page consumes no L-claim.
-- Source held: yes, the PDF named above, at the reading depth stated under
+- Source: the PDF named above, which the library does not hold, at the reading
+  depth stated under
   Subject and independence. The source is an unrefereed deposit; its
   standing is neither used nor changed by this review.
 
@@ -252,7 +253,7 @@ characterization of Remark 3.2.
 
 Source fidelity: faithful. The statement, its hypotheses, quantifiers and
 convention, the locators and the characterization of the proof all match
-physical pp. 1--4 of the held PDF; the one correction proposed (F1) is a
+physical pp. 1--4 of the PDF; the one correction proposed (F1) is a
 wording change in a commentary bullet, not a change to the statement or the
 argument.
 

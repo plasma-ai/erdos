@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T06:36:54Z
-updated: 2026-10-03T01:54:44Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Reviews and grade of the Problem 416 reconstructions
@@ -108,3 +108,8 @@ section, are graded by
 written in a further fresh context by a grader distinct from the page's
 author and from the reviewers, which passes all seven, numbers the accepted
 corrections C1–C10 and assigns no tier.
+
+In the filed reviews and grades, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

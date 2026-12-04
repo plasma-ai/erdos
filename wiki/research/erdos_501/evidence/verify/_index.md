@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-28T07:17:15Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 # Reviews and grade of the Problem 501 reconstructions
@@ -59,7 +59,7 @@ corrections, two suggested label and import additions, and three notes.
 
 [[research/erdos_501/evidence/verify/grade|grade]]: Grades the thirteen focused reviews of the Problem 501 reconstruction
 pages as of 2026-09-28T05:03:27Z (all pass), adjudicates every finding against
-the two held notes, and accepts seven corrections C1--C7; no tier.
+the two notes, and accepts seven corrections C1--C7; no tier.
 
 [[research/erdos_501/evidence/verify/lee_lemma_2_1_reconstruction_review|lee_lemma_2_1_reconstruction_review]]: Focused refutation review of the Lemma 2.1 reconstruction as of
 2026-09-28T05:03:27Z: source fidelity faithful and the reconstructed argument
@@ -79,7 +79,7 @@ the supplied corollary derivation and four notes.
 These records are the independent focused reviews of the reconstruction pages in
 [[research/erdos_501/_index|the Problem 501 research folder]] as of
 2026-09-28T05:03:27Z, one per page, each a fresh-context refutation review of
-that page against the held notes on the library cards
+that page against the notes on the library cards
 [[../library/set_theory/glazer_2026_erdos_problem_501_after_adding_random_reals/_index|Glazer
 (2026)]] and
 [[../library/set_theory/lee_2026_relative_independence_erdos_problem_501/_index|Lee
@@ -91,3 +91,8 @@ each retains its stated scope, carries no tier, and changes no status.
 
 In the filed grade, words of the run's vocabulary are replaced by neutral ones;
 no statement, scope, date or verdict changes.
+
+In the filed reviews and grade, the sentences that name a source's PDF, scan,
+transcription or conversion that the library does not hold say that it is not
+held or name it without calling it held; no statement, check, scope, date or
+verdict changes.

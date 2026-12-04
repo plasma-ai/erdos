@@ -10,7 +10,7 @@ desc: |
   of the other two pages), the pages are graded faithful with corrections and
   sound, and no tier is assigned.
 created: 2026-09-28T06:34:25Z
-updated: 2026-09-28T08:36:15Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -36,7 +36,7 @@ Read for adjudication, in the same state unless stated: the sections
 "Report contract", "Grading and claim standing", "Whole-claim report" and
 "Audit checklist" of `docs/verification.md`, with the rest of its
 Erdos-specific part, and the section "Source fidelity" of `docs/evidence.md`;
-the held PDF of
+the PDF of
 [[../library/primes/tao_2023_convergence_alternating_series_erdos_assuming_hardy/_index|Tao (2023)]]
 (sixteen pages, 365,554 bytes, matching the card's provenance line), physical
 pages 1--12 from the text layer in full and physical pages 3--12 rendered at
@@ -110,7 +110,7 @@ and agrees. The strongest attack is real: the boundary of the monotone phases,
 where the source's own sketch is wrong, then $N=0$, $N=1$, the excluded $r=0$ of
 the corollary and an exhaustive check. The premises carry their interfaces and
 reading depth: the binomial theorem and the ratio identity as standard facts,
-the held source at pp. 6 and 8 at two depths, no local claim. The verdict is
+the source at pp. 6 and 8 at two depths, no local claim. The verdict is
 stated and assigns no tier.
 
 **Lemma 3.2 review: pass.** The subject block resolves. The independence facts
@@ -132,8 +132,9 @@ The grader recomputed the lower bounds (about $34$, $393$ and $1.9\cdot10^5$
 at $k=1000$, $2000$ and $5000$ against $73.4$, $132.6$ and $294.5$) and the
 prime counts (62, 132, 273, 1465, 2982, 7624), and they match the report.
 The premises carry their interfaces and reading depth: Mertens' theorems not
-held and taken as the page takes them, the pair average held only as the
-source's statement (3.14) with its references unread, the elementary facts
+held and taken as the page takes them, the pair average only as the source's
+statement (3.14), in a source the library does not hold, with its references
+unread, the elementary facts
 re-derived, the three largeness assumptions the proof needs made explicit.
 The verdict is stated and assigns no tier.
 

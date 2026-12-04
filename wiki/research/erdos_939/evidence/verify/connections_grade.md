@@ -9,7 +9,7 @@ desc: |
   lead counts as reviewed once the corrections are applied; no tier and no
   status change.
 created: 2026-09-28T19:30:11Z
-updated: 2026-09-28T19:30:11Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -82,8 +82,9 @@ connections page at this commit.
   Theorem 1.2 and Proposition 5.2, their Source and Statement paragraphs;
   the CrowdMath (2020) and Walsh (2024) cards, digest and result lists. No
   PDF was opened: every source fact ruled on below was checked by a
-  reviewer on the held PDF, and the grader checked the reviewer's reading
+  reviewer on the PDF, and the grader checked the reviewer's reading
   against the card or result page.
+
 - The existence at the commit of the Problem 699 page that Lemma 2's
   cross-reference names.
 
@@ -156,16 +157,17 @@ The reasons specific to each:
 - **Shared results: pass.** All nine mathematical statements re-derived
   (Lemma 1's joint-coprimality step, Corollary 1.1's count with the Möbius
   estimate, the progression adaptation of the imported proof); the
-  Mason–Stothers and Brownawell–Masser bounds confirmed on the held PDF;
+  Mason–Stothers and Brownawell–Masser bounds confirmed on the PDF;
   Proposition 4 and Corollary 4.1 recomputed by a different route, including
   an independent non-reality argument through the conic's $\mathbb Q$-model.
   Its four suggested findings and three notes are all sound; two become
   corrections (C1, C2).
 - **Problem 939 at $r=4$: pass.** The abc sketch pushed to its edge, the
   line-restriction clause proved by composition, both source
-  characterizations checked on the held PDFs; the required finding F1 is a
+  characterizations checked on the PDFs; the required finding F1 is a
   true bibliographic defect (C4), and the grader adds what the excluded
   Current assessment shows.
+
 - **Problem 939 at $r=5$: pass.** The strongest of the eight: it supplies
   the missing bridge to Theorem 3 (W1), exhibits the inhomogeneous
   admissible shape that defeats the closing implications (W2), finds the
@@ -186,7 +188,8 @@ The reasons specific to each:
 - **Problem 937: pass.** The misapplication of Corollary 3.1 exhibited with
   two witnesses, the repair derived through the corollary's own two steps
   and Theorem 3, the dropped primitivity qualifier witnessed by scaled
-  progressions, and Corollary 1.3 checked on the held PDF.
+  progressions, and Corollary 1.3 checked on the PDF.
+
 - **Other problems examined: pass.** The constant-term case of Theorem 3
   re-derived from Lemma 2, the bridge for values checked with $b=1$, the
   Pell witness for the strongest reading exhibited, all thirteen problem

@@ -13,7 +13,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T23:08:58Z
+updated: 2026-12-04T06:39:09Z
 ---
 
 # Problem 575
@@ -153,21 +153,20 @@ namespace `CompactnessConjecture` defines
 (line 27) and
 `CompactnessConjectureStatement : Prop := ∀ family : Finset FiniteGraph, family.Nonempty → IsCyclicFamily family → IsCompactFamily family`
 (line 33; `IsCyclicFamily` requires every member to be non-acyclic), proves
-`theorem proposedFamily_not_compact : ¬ IsCompactFamily proposedFamily`
-(line 8962) and `theorem not_erdos_180 : ¬ CompactnessConjectureStatement`
-(line 8967) for
+`theorem proposedFamily_not_compact : ¬ IsCompactFamily proposedFamily` (line
+8962) and `theorem not_erdos_180 : ¬ CompactnessConjectureStatement` (line 8967)
+for
 `noncomputable def proposedFamily : Finset FiniteGraph := by classical exact {finiteCycle 4, finiteCycle 6} ∪ jQuotients ∪ kQuotients`
-(lines 654--656), and ends its section `MainTheorem` (lines 9277--9373) with three
-summary theorems, `checkedManuscriptCounterexample`,
-`quantitativeCompactnessCounterexample` and
-`compactnessCounterexample_bigO`, each recording that the family is
-nonempty, every member connected, bipartite and cyclic, every member's
-extremal number eventually at least $c\,n^{4/3}$, the family's extremal
-number $O(n^{4/3-1/48})$ (with $21/16=4/3-1/48$ stated), and
+(lines 654--656), and ends its section `MainTheorem` (lines 9277--9373) with
+three summary theorems, `checkedManuscriptCounterexample`,
+`quantitativeCompactnessCounterexample` and `compactnessCounterexample_bigO`,
+each recording that the family is nonempty, every member connected, bipartite
+and cyclic, every member's extremal number eventually at least $c\,n^{4/3}$, the
+family's extremal number $O(n^{4/3-1/48})$ (with $21/16=4/3-1/48$ stated), and
 `¬ CompactnessConjectureStatement`. The file has 18,588 lines, imports only
-Mathlib and contains no `sorry`, `axiom` or `native_decide`. The
-formal statement is the cyclic-family form, with the comparison holding for
-all sufficiently large $n$, not erdosproblems.com's comparison, which the
+Mathlib and contains no `sorry`, `axiom` or `native_decide`. The formal
+statement is the cyclic-family form, with the comparison holding for all
+sufficiently large $n$, not erdosproblems.com's comparison, which the
 Formulation reads as holding for all $n$, and no statement in the file names
 this problem. The corpus has not built or audited the file and claims no credit
 for it.
@@ -180,17 +179,16 @@ edited 31 August 2026. The commentary attributes the problem to Erdős and
 Simonovits and credits the disproof to an internal model at OpenAI: a
 finite family of connected bipartite graphs, none of them a forest, whose
 joint extremal number is $O(n^{4/3-1/48})$ while each member's is
-$\Omega(n^{4/3})$; it points to Problem 180. The thread, oldest first: a comment of 14 January 2026 pointing
-out that Wigderson's note gives a trivial counterexample to the statement
-as written and, following Simonovits, proposes a modification that excludes
-forests (the commenter reports that ChatGPT located the note); and a
-comment of 1 August 2026 reporting that Chapter 10 of OpenAI's report
-disproves the corrected compactness conjecture, which the report cites as
-this problem, linking the announcement, the report and lines 9361--9378 of
-the Lean file at a revision the repository no longer serves. The proof-claim
-tab is empty.
-The commentary does not mention the two-forest counterexample; Problem 180,
-the same question without the bipartite clause, records it.
+$\Omega(n^{4/3})$; it points to Problem 180. The thread, oldest first: a comment
+of 14 January 2026 pointing out that Wigderson's note gives a trivial
+counterexample to the statement as written and, following Simonovits, proposes a
+modification that excludes forests (the commenter reports that ChatGPT located
+the note); and a comment of 1 August 2026 reporting that Chapter 10 of OpenAI's
+report disproves the corrected compactness conjecture, which the report cites as
+this problem, linking the announcement, the report and lines 9361--9378 of the
+Lean file at a revision the repository no longer serves. The proof-claim tab is
+empty. The commentary does not mention the two-forest counterexample; Problem
+180, the same question without the bipartite clause, records it.
 
 **Route (1): the two forests.** Let $\mathcal F=\{K_{1,2},2K_2\}$, the two-edge
 star and the two-edge matching, both bipartite, so the statement's hypothesis

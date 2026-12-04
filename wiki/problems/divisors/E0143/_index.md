@@ -11,7 +11,7 @@ status: claimed
 claim: answered
 parts: [convergence, log_density]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 143
@@ -53,8 +53,11 @@ outright by Besicovitch's sets (see The logarithmic-density theorem below), so
 that reading adds no open question. The page's parts are `convergence`, the
 first displayed assertion, and `log_density`, the second.
 
-**Status.** Labeled OPEN on erdosproblems.com (page last edited 24 April 2026;
-its proof-claims tab carries one claim, listed there as full).
+**Status.** Claimed: Koukoulopoulos, Lamzouri and Lichtman's preprint claims the
+$o(\log n)$ bound, and Apicella's manuscript claims a set for which
+$\sum_{x\in A}1/(x\log x)$ diverges; both are pending partial claims. The
+erdosproblems.com label was OPEN (page last edited 24 April 2026; its
+proof-claims tab carries one claim, listed there as full).
 
 **Source.** [erdosproblems.com/143](https://www.erdosproblems.com/143), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #143,

@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1199
@@ -48,16 +48,15 @@ question is $r=2$, and the answer is no for every $r\ge3$ ([Hi79], p. 19: "It is
 shown in section 2 that the answer is 'no' if $r\ge3$"). The erdosproblems.com
 source key is [Er80, p. 104].
 
-**Status.** Open. For two colors in general, a preprint of Huang, Lian, Shao,
+**Status.** Claimed: for two colors in general, a preprint of Huang, Lian, Shao,
 Xiao, Xu and Zhang ([HLSXXZ26], arXiv:2607.17333, v3 of 29 July 2026) claims an
 affirmative answer (its Theorem 1.1). No refereed version, independent review or
 citing paper of that claim was found. erdosproblems.com had not adopted it: its
 label was OPEN on 2026-09-18, seven weeks after a thread comment of 1 August
 2026 reported it. The claim is recorded as a pending full claim on its
-[[problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|claim page]],
-and the frontmatter standing `claimed`, `proved` is derived from it. For the
-two-color statement, the absence of acceptance evidence is a bounded negative
-finding of the search, not a certificate of openness.
+[[problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|claim page]].
+For the two-color statement, the absence of acceptance evidence is a bounded
+negative finding of the search, not a certificate of openness.
 
 For three or more colors the answer is no. Hindman [Hi79] (J. Combin. Theory
 Ser. A 27 (1979), 19--32, refereed) constructed a three-cell partition with no

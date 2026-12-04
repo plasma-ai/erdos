@@ -11,7 +11,7 @@ desc: |
   its own subpage retains), four suggested, and notes with the commands
   run.
 created: 2026-10-03T07:28:29Z
-updated: 2026-12-03T23:24:07Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -92,7 +92,7 @@ repository-relative and were read as they stood on 2026-10-03.
 assessment; the claim card and proof of L16 under `wiki/theory/` (the
 progression-means page restates its mean formula, refinement formula and
 separation theorem with their proof mechanism, which were re-derived
-there); any `evidence/verify/` record of any page; the held PDFs; the
+there); any `evidence/verify/` record of any page; the PDFs; the
 extraction's cut logs.
 
 **Exposures, each disclosed.**

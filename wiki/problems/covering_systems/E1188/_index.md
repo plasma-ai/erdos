@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-04T04:44:24Z
 ---
 
 # Problem 1188
@@ -41,13 +41,14 @@ pointed this out, the curator agreed, and erdosproblems.com kept its reworded
 question about $F(x)$, whose commentary says that Erdős asked it without the
 minimality assumption. The standing below concerns erdosproblems.com's $F(x)$.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 17
-April 2026, accessed 2026-10-06). The standing is claimed through a pending full
-claim, described below. The erdosproblems.com commentary records that
-$F(x)\to\infty$. It gives the elementary bound $F(x)\gg\log x$ from van Doorn's
-comment, the lower bound $F(x)\ge\exp((\log x)^{3-o(1)})$ from the construction
-of Balister, Bollobás, Morris, Sahasrabudhe and Tiba, and the trivial upper
-bound $F(x)\le\exp(O(x\log x))$. The lower bound is an accepted partial claim on
+**Status.** Claimed: a pending full claim, described below, asserts that
+$F(x)=\exp(x^{1+o(1)})$. Bloom's catalog labeled the problem OPEN (page last
+edited 17 April 2026, accessed 2026-10-06). The erdosproblems.com commentary
+records that $F(x)\to\infty$. It gives the elementary bound $F(x)\gg\log x$ from
+van Doorn's comment, the lower bound $F(x)\ge\exp((\log x)^{3-o(1)})$ from the
+construction of Balister, Bollobás, Morris, Sahasrabudhe and Tiba, and the
+trivial upper bound $F(x)\le\exp(O(x\log x))$. The lower bound is an accepted
+partial claim on
 [[problems/covering_systems/E1188/claims/2019_04_09_balister_bollobas_morris_sahasrabudhe_tiba|its claim page]].
 
 The proof-claims tab carries one full claim, recorded without adoption on

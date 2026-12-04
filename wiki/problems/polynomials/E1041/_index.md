@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-04T06:18:38Z
 ---
 
 # Problem 1041
@@ -33,18 +33,17 @@ $$
 
 which connects two of the roots of $f$?
 
-**Status.** Falsifiable (the erdosproblems.com label; page last edited 06
-December 2025): open, but a single polynomial with no short path would disprove
-it. The derived standing is `claimed`/`disproved`. It rests on the pending full
-claim on
+**Status.** Claimed: the pending full claim on
 [[problems/polynomials/E1041/claims/2026_09_07_ani|ani 2026 (counterexample)]],
-posted on the thread on 2026-09-07. That claim offers a degree-seven polynomial
-in which, it argues, no path of length less than $2$ inside the lemniscate joins
-two roots. Two readers reported checks, and Cook formalized one member of the
-family in Lean. The formal-conjectures catalog marked the problem solved with
-answer false on 2026-09-23. Meanwhile Bloom's catalog labeled the problem
-FALSIFIABLE, and the community database records it as falsifiable (status dated
-2025-09-15, read 2026-10-06). No human review is documented.
+posted on the thread on 2026-09-07, offers a degree-seven polynomial in which,
+it argues, no path of length less than $2$ inside the lemniscate joins two
+roots. The erdosproblems.com label was FALSIFIABLE (page last edited 06 December
+2025): open, but a single polynomial with no short path would disprove it. Two
+readers reported checks, and Cook formalized one member of the family in Lean.
+The formal-conjectures catalog marked the problem solved with answer false on
+2026-09-23. Meanwhile Bloom's catalog labeled the problem FALSIFIABLE, and the
+community database records it as falsifiable (status dated 2025-09-15, read
+2026-10-06). No human review is documented.
 
 The erdosproblems.com proof-claims tab carries one partial proof claim, the
 cubic case, and records no acceptance. Partial claims argue the affirmative for

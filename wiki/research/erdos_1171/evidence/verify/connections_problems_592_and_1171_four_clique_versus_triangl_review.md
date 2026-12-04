@@ -9,7 +9,7 @@ desc: |
   stated, and one interface sentence of the lead is refuted as worded. Two
   required corrections, one suggested, three notes.
 created: 2026-09-28T19:05:51Z
-updated: 2026-09-28T20:42:19Z
+updated: 2026-12-04T06:41:42Z
 ---
 
 ***
@@ -39,7 +39,7 @@ Schipperus 2010 card and the Statement sections of its `theorem_28` and
 `theorem_29` pages; the provenance paragraph of the Komjáth 2025 card; the
 Baumgartner and Hajnal 1987 card and the Statement and Specialization
 sections of its `negative_relation` and `positive_relation` pages. Sources
-read on the page images of the held PDFs: Schipperus, printed pp. 1195,
+read on the page images of the PDFs: Schipperus, printed pp. 1195,
 1197, 1209, 1211, 1212, 1213, 1214 and 1215 (the text layer for the
 location of Theorems 19 and 21 only); Komjáth, printed pp. 425, 442
 and 443. Guidance read: `docs/verification.md` ("Whole-claim report", "Audit
@@ -296,19 +296,21 @@ partition ordinals are not addressed at all.
 - (T2) on the connections page: restriction and weakening, interface
   confirmed at each use ($\gamma'$ has a subset of type $\gamma$; unused
   colors). Its proof is another reviewer's subject.
-- Schipperus 2010, held; Theorem 29, parts 1--3 (p. 1213), Theorem 28
-  (p. 1212), Definition 1 (p. 1195), the Larson report and Theorem 4
+- Schipperus 2010, not held in the library; Theorem 29, parts 1--3 (p. 1213),
+  Theorem 28 (p. 1212), Definition 1 (p. 1195), the Larson report and Theorem 4
   (p. 1197), the Section 10 remark (p. 1209), the two-summand discussion
   (p. 1211), Theorems 31--33 with the closing remark (pp. 1214--1215): read
   on the page images at statement depth; no proof checked. The library's
   `theorem_29` page notes that the printed proof of Theorem 33 treats
   exactly four summands; the section uses part 3 only in the outcome
   sentence and part 2 as its second half.
+
 - Larson 2000, not held; enters only as Schipperus's report (p. 1197) of
   $\omega^{\omega^2}\to(\omega^{\omega^2},4)^2$ and of the improvement of
   the $6$ to a $5$.
-- Komjáth 2025, held; the Problem 54 discussion (pp. 442--443) and the
-  Problem 13 commentary (p. 425) read on the page images.
+- Komjáth 2025, not held in the library; the Problem 54 discussion (pp.
+  442--443) and the Problem 13 commentary (p. 425) read on the page images.
+
 - Baumgartner and Hajnal 1987, not held; the negative relation under CH,
   $\omega_1^2\not\to(\omega_1\omega,4)^2$, taken from the library's
   review-based `negative_relation` page and confirmed in Komjáth's

@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T23:10:46Z
+updated: 2026-12-04T00:09:57Z
 ---
 
 # Problem 1176
@@ -53,7 +53,8 @@ Bloom, Erdős Problem #1176, https://www.erdosproblems.com/1176.
   [[../library/set_theory/erdos_1975_set_systems_having_large_chromatic_number/_index|erdos_1975_set_systems_having_large_chromatic_number]].
 - [HaKo03] Hajnal, András and Komjáth, Péter, Some remarks on the simultaneous
   chromatic number. Combinatorica 23 (2003), 89-104. DOI
-  10.1007/s00493-003-0015-2.
+  10.1007/s00493-003-0015-2. Library home:
+  [[../library/set_theory/hajnal_komjath_2003_simultaneous_chromatic_number/_index|hajnal_komjath_2003_simultaneous_chromatic_number]].
 - [So15] Soukup, Dániel T., Open problems around uncountable graphs.
   Workshop handout, Independence Results in Mathematics and Challenges in
   Iterated Forcing, University of East Anglia, November 2015; §6,
@@ -92,10 +93,13 @@ variants and consistency results concerning it. The scope and the model of the
 consistency theorem are recorded from the secondary source [So15], a workshop
 handout whose Conjecture 6.1 is the erdosproblems.com conjecture for every graph
 of chromatic number $\aleph_1$ and which records that it holds consistently,
-that adding a single Cohen real suffices, and that the result is [HaKo03]. The
-claim page is accepted on the refereed publication and the curator's label and
-credit, with scope partial: it shows that ZFC does not refute the statement, one
-side of an independence result. Whether the statement is a theorem of ZFC is
+that adding a single Cohen real suffices, and that the result is [HaKo03].
+Theorem 1 of [HaKo03] (p. 91;
+[[../library/set_theory/hajnal_komjath_2003_simultaneous_chromatic_number/theorem_1|its result page]]),
+at $\kappa=\omega$, states that scope and model. The claim page is accepted on
+the refereed publication and the curator's label and credit, with scope
+partial: it shows that ZFC does not refute the statement, one side of an
+independence result. Whether the statement is a theorem of ZFC is
 open, so the problem is open, and the page departs from the erdosproblems.com
 label because one side alone leaves the question open. Search scope: the
 erdosproblems.com problem page, discussion thread and proof-claims tab; the

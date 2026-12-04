@@ -13,7 +13,7 @@ parts:
 - q1
 - q2
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-04T00:09:57Z
 ---
 
 # Problem 918
@@ -84,7 +84,11 @@ $\kappa$ that is not weakly compact with chromatic number $\kappa$ and all
 smaller subgraphs countably chromatic, which at $\kappa=\aleph_2$ answers
 the first question. Lambie-Hanson and Rinot list these results in Section 2.1
 of their paper on reflection of the coloring and chromatic numbers
-(Combinatorica 39 (2019), 165--214). A positive answer to the first question
+(Combinatorica 39 (2019), 165--214). Corollary 3.4 of
+[[../library/graph_coloring/rinot_2015_chromatic_numbers_graphs_large_gaps/_index|Rinot's 2015 paper]]
+gives a further consistent positive answer, also without a claim page of its
+own: adding one Cohen subset of $\omega_1$ to a model of $\square_{\omega_1}$
+and CH adds such a graph. A positive answer to the first question
 of [[problems/graph_coloring/E0919/_index|Problem 919]] would be a positive
 answer to this one, so Foreman and Laver's model also makes that question not
 provable; Problem 919's page records the step.
@@ -117,7 +121,9 @@ answered in ZFC alone, and Bloom's catalog labeled the problem OPEN.
   which the second asks for.
 - First question, consistent yes:
   [[problems/graph_coloring/E0918/claims/1984_03_01_baumgartner|Baumgartner 1984]]
-  with GCH; Komjáth 1988 with $2^{\aleph_0}=\aleph_3$; Shelah 1990 in $L$.
+  with GCH; Komjáth 1988 with $2^{\aleph_0}=\aleph_3$; Shelah 1990 in $L$;
+  Rinot 2015, Corollary 3.4, by adding a Cohen subset of $\omega_1$ to a model
+  of $\square_{\omega_1}$ and CH.
 - First question, consistent no:
   [[problems/graph_coloring/E0918/claims/1988_02_01_foreman_laver|Foreman and Laver 1988]],
   from a huge cardinal, with GCH.

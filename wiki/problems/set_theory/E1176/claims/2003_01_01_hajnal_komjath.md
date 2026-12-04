@@ -23,7 +23,7 @@ links:
 - url: https://www.erdosproblems.com/1176
   kind: discussion
 created: 2026-10-07T06:56:40Z
-updated: 2026-10-07T23:37:26Z
+updated: 2026-12-04T00:09:57Z
 ---
 
 ***
@@ -43,7 +43,8 @@ is the problem's source, and the erdosproblems.com remark credit Hajnal and
 Komjáth with the consistency of the statement: it holds in some model of ZFC, so
 ZFC does not refute it, which Bloom's catalog labeled NOT DISPROVABLE. The scope
 and the model of the consistency theorem are stated below from a secondary
-source. The statement is not known to be a theorem of ZFC.
+source and the paper's Theorem 1. The statement is not known to be a theorem of
+ZFC.
 
 **Covers.** One side of an independence result: the statement holds in a model
 of ZFC, so ZFC does not refute it. The other side, that ZFC does not prove the
@@ -62,9 +63,13 @@ edge coloring $c:E\to\omega_1$ such that for every partition
 $V=\bigcup_{i<\omega}V_i$ some $V_i$ carries every color), and the handout
 records that it holds consistently, that adding a single Cohen real suffices,
 and that the result is the paper above. So the theorem covers every graph of
-chromatic number $\aleph_1$ and holds in the extension by one Cohen real. The
-booklet of 1999 credits the consistency before the paper's receipt, so the
-result predates its publication.
+chromatic number $\aleph_1$ and holds in the extension by one Cohen real.
+Theorem 1 of the paper (p. 91;
+[[../library/set_theory/hajnal_komjath_2003_simultaneous_chromatic_number/theorem_1|its result page]])
+states this scope: at $\kappa=\omega$ it gives the statement for every graph
+of chromatic number $\aleph_1$ in the extension of any model of ZFC by one
+Cohen real. The booklet of 1999 credits the consistency before the paper's
+receipt, so the result predates its publication.
 
 **Source.** András Hajnal and Péter Komjáth, *Some remarks on the simultaneous
 chromatic number*, Combinatorica 23 (2003), no. 1, 89--104; DOI

@@ -7,7 +7,7 @@ desc: |
   of Schur and Rado type; Euclidean Ramsey problems and colorings of the
   plane are filed with discrete geometry.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:38:40Z
+updated: 2026-12-04T02:28:59Z
 ---
 
 # Ramsey Theory
@@ -212,7 +212,8 @@ order is known to lie between $n^22^n$ and $n^32^n$.
 formula $\hat{R}(F_1,F_2)=\sum_{2\le k\le s+t}l_k$, with
 $l_k=\max\{n_i+m_j-1:i+j=k\}$, for the star forests $F_1=\bigcup_{i\le
 s}K_{1,n_i}$ and $F_2=\bigcup_{j\le t}K_{1,m_j}$ with stars in decreasing order
-of size. Robert Leshner claims the formula in full in Lean.
+of size; proved in special cases. Robert Leshner claims a Lean proof of the
+formula in full, which has not been checked here.
 
 [[problems/ramsey_theory/E0562/_index|E0562/]]: Asks for a proof that
 $\log_{r-1}R_r(n)\asymp_r n$ for $r\ge3$, where $R_r(n)$ is the two-color Ramsey

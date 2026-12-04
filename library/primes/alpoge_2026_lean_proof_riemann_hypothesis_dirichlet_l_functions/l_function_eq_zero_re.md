@@ -5,7 +5,7 @@ desc: |
   For every modulus N >= 1 and every Dirichlet character chi mod N, primitive
   or not, every zero of L(s, chi) with 0 < Re s < 1 has real part 1/2.
 created: 2026-11-25T05:15:46Z
-updated: 2026-11-29T04:09:10Z
+updated: 2026-12-04T00:10:42Z
 ---
 
 ***
@@ -76,7 +76,7 @@ does not discuss it.
   checked here.
 - [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: the bound
   in the notes of Korsky's proof-claim post, claimed under the same
-  hypothesis, would answer the third question for every fixed $\epsilon>0$, a
+  hypothesis, answers the third question for every fixed $\epsilon>0$, a
   pending partial claim on the unrefereed argument of his manuscript as
   applied in the notes; the note results/0770 of Manan Gupta's erdos-notes
   collection claims it with every constant $A>4$, under this hypothesis and

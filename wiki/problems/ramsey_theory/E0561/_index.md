@@ -6,14 +6,15 @@ desc: |
   $\hat{R}(F_1,F_2)=\sum_{2\le k\le s+t}l_k$, with
   $l_k=\max\{n_i+m_j-1:i+j=k\}$, for the star forests
   $F_1=\bigcup_{i\le s}K_{1,n_i}$ and $F_2=\bigcup_{j\le t}K_{1,m_j}$ with stars
-  in decreasing order of size. Robert Leshner claims the formula in full in Lean.
+  in decreasing order of size; proved in special cases. Robert Leshner claims a
+  Lean proof of the formula in full, which has not been checked here.
 tags:
 - Graph theory
 - Ramsey theory
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:38:40Z
+updated: 2026-12-04T02:28:59Z
 ---
 
 # Problem 561
@@ -81,15 +82,14 @@ $\hat R(F_1,F_2)\le\sum_{k=2}^{s+t}l_k$ is immediate, since
 $\bigcup_{k=2}^{s+t}K_{1,l_k}\to(F_1,F_2)$ ([DJKR25] p. 3), so the content is
 the lower bound. Stars with a single edge ($n_s=1$ or $m_t=1$) are allowed.
 
-**Status.** Claimed. Robert Leshner's Lean proof covers the full two-graph
-statement and awaits independent review. The
+**Status.** Claimed. Robert Leshner claims a Lean 4 proof of the formula for all
+star forests; nothing of it has been built or reviewed here, and the
 [[problems/ramsey_theory/E0561/claims/2026_12_03_leshner|claim page]]
-links the theorem and the author's verification script.
+records it.
 
-The accepted results recorded here cover special cases. [BEFRS78] Theorem 1
-(refereed, 1978) proves it
-in the uniform case, with all $n_i$ equal and all $m_j$ equal. Győri and Schelp
-[GySc02] Theorem 2 (refereed, 2002) prove it under the condition
+The formula is proved in special cases. [BEFRS78] Theorem 1 (refereed, 1978)
+proves it in the uniform case, with all $n_i$ equal and all $m_j$ equal. Győri
+and Schelp [GySc02] Theorem 2 (refereed, 2002) prove it under the condition
 $\binom{l_k}2>\sum_{k\le i\le s+t}l_i$ for all $k$. The inequality is strict as
 printed. The paper [DJKR25] (Ars Math. Contemp. 25 (2025), refereed) proves it
 for $s=1$ and for $s=2$ with $n_1=n_2$, both when every star of $F_2$ has at
@@ -147,10 +147,16 @@ https://www.erdosproblems.com/561, accessed 2026-09-17.
   is quoted from [FLN26] Theorem 1.4.
 
 **Formalization.** Formal Conjectures states the two-graph formula, indexing
-the stars from zero and adding one to each index in the diagonal condition.
-Leshner gives a Lean 4 proof under the same theorem name, `Erdos561.erdos_561`,
-in a separate project. [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/561.lean#L58) ·
-[[problems/ramsey_theory/E0561/claims/2026_12_03_leshner|Leshner's formalization and verification instructions]]
+the stars from zero and adding one to each index in the diagonal condition
+(read 2026-12-04 at the commit linked). Leshner's separate project states a
+theorem of the same name, `Erdos561.erdos_561`, with a Lean 4 proof that has
+not been built or replayed here; the
+[[problems/ramsey_theory/E0561/claims/2026_12_03_leshner|claim page]]
+links it. On 2026-09-17 no file for this problem existed in
+google-deepmind/formal-conjectures, the community database
+(teorth/erdosproblems) recorded the problem as open and not formalized, and
+erdosproblems.com's "Formalised statement?" indicator read "No".
+[Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/561.lean#L58)
 
 ## Current assessment
 
@@ -335,12 +341,17 @@ linked from the August 2026 proof claim, [Zh92], the texts of [FLN26] v1 and
 v2 (abstracts only), [FLN26] v3 beyond pp. 1--3 and the proof of [GySc02]
 Theorem 1 beyond its structure.
 
-**Remaining gaps.** Leshner's full claim awaits independent verification of
-the proof and its correspondence to the two-graph statement. The August and
-September partial claims also await review. For the published special cases,
-the September assessment followed the proof of [GySc02] Theorem 2, read the
-proofs of its Theorem 1 and [DJKR25] for structure, and did not examine the
-proof of [BEFRS78] Theorem 1.
+**Remaining gaps.** (1) Leshner's full claim is unverified: its proof has not
+been built, replayed or reviewed here, and its statement was compared with the
+modified Statement by reading only. (2) Apart from that claim the formula is
+open in general; the theorems in hand leave out, for example, $s=2$ with
+$n_1>n_2$, forests of three or more distinct even star sizes, and the
+single-edge-star cases excluded by the hypothesis $m_t\ge2$ when some $n_i$
+is even. (3) The two AI-assisted partial claims are unreviewed leads. (4) Proof
+coverage: claims checked; the proofs of [DJKR25] were read for structure and
+[BEFRS78] Theorem 1's proof was not read; the proof of [GySc02] Theorem 2
+was followed and the proof of its Theorem 1 read for structure only;
+nothing is independently reviewed.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

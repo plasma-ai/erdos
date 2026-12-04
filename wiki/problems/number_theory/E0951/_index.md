@@ -14,7 +14,7 @@ parts:
 - every_x
 - large_x
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-04T00:09:57Z
 ---
 
 # Problem 951
@@ -223,12 +223,13 @@ real-sequence question here. The real case is the problem.
 
 **Forum-reported constructions.** The thread's items, oldest first; the
 AI systems and tools are named as the thread names them, and of the posters
-only the claimants and the erdosproblems.com curator are named.
+only the claimants, the erdosproblems.com curator and Terence Tao, whom the
+note dated 2 February 2026 credits with the probabilistic approach, are named.
 
-- 7 September 2025 (a contributor): from the separation, the generalized
+- 7 September 2025 (Terence Tao): from the separation, the generalized
   integers are at least $1$ apart, so for $s>1$ their Dirichlet series is
   at most $\zeta(s)$, giving $\prod_i(1-a_i^{-s})^{-1}\le\zeta(s)$ and
-  $\sum_i\sum_{j\ge1}(ja_i^{js})^{-1}\le\log\zeta(s)$; the contributor
+  $\sum_i\sum_{j\ge1}(ja_i^{js})^{-1}\le\log\zeta(s)$; Tao
   expects this to give at most a Mertens-type bound, not one of
   prime-number-theorem strength.
 - 27 January 2026: Kevin Barreto posted a note reporting that the account
@@ -243,8 +244,8 @@ only the claimants and the erdosproblems.com curator are named.
   reading, the note disproves the inequality at $x=10$ only, that the
   construction could still satisfy it for all large $x$, and that the question
   is in spirit about the asymptotic behavior; Nat Sothanaphan reported a ChatGPT
-  check that found no error in the note as written. The
-  7 September contributor's reply the same day: the numerical computations
+  check that found no error in the note as written. Tao's reply the same
+  day: the numerical computations
   need verification but nothing in the theory stands against the
   construction; the argument reduces a finite-$x$ counterexample to Diophantine
   approximation, since the generators beyond $x$ can be added greedily and,
@@ -267,11 +268,12 @@ only the claimants and the erdosproblems.com curator are named.
   case. Nat Sothanaphan reports, from a note written with ChatGPT, three
   rational generators $101/42\approx2.40$,
   $367/103\approx3.56$, $113/24\approx4.71$ whose products are pairwise at
-  least $1$ apart, found by computational Diophantine approximation
-  (Matveev's lower bound for linear forms in logarithms and LLL reduction),
-  extendable to an infinite sequence by the first note's extension step;
-  since $113/24<5=p_3$ this gives three generators below $x$ for
-  $x\in[113/24,5)$ against $\pi(x)=2$. The 7 September contributor proposes
+  least $1$ apart, found by a random search and proved by computational
+  Diophantine approximation (Matveev's lower bound for linear forms in
+  logarithms, LLL reduction and an exact finite check), extendable to an
+  infinite sequence by the first note's extension step; since
+  $113/24<5=p_3$ this gives three generators below $x$ for
+  $x\in[113/24,5)$ against $\pi(x)=2$. Tao proposes
   a probabilistic construction verified by interval arithmetic, reports four
   candidate generators in $(2.67,6)$ found by AlphaEvolve with unit
   separation checked for all products up to $e^{64.25}$ (a candidate
@@ -326,8 +328,7 @@ disproof, refereed partial result or proof claim on either reading.
   problem" AND (abs:951 OR abs:952 OR abs:972 OR abs:981)` (no records).
 - The 1976 Erdős--Hall paper (no mention).
 
-Not searched: MathSciNet, zbMATH, Google Scholar, X. Not opened: the three
-forum notes' external documents. Not held: [Di77].
+Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Di77].
 
 **Remaining gaps.** (1) The quantifier over $x$ is left implicit by the
 erdosproblems.com wording, and the two readings are this page's parts. The

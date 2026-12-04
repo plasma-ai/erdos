@@ -9,7 +9,7 @@ desc: |
   without a rebuild here; it covers no other L-functions.
 license: unstated
 created: 2026-11-25T05:15:46Z
-updated: 2026-11-29T04:09:10Z
+updated: 2026-12-04T00:10:42Z
 ---
 
 # Alpöge: Lean proof of the Riemann hypothesis and of GRH for Dirichlet L-functions
@@ -323,7 +323,7 @@ problem's page; each problem's standing rests on its own claim pages.
   checked here.
 - [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: the notes
   of Korsky's proof-claim post state, under the generalized Riemann
-  hypothesis for Dirichlet $L$-functions, a bound that would answer the third
+  hypothesis for Dirichlet $L$-functions, a bound that answers the third
   question for every fixed $\epsilon>0$, and the note results/0770 of Manan
   Gupta's erdos-notes collection claims it with every constant $A>4$, under
   that hypothesis and the Riemann hypothesis, crediting the deduction to

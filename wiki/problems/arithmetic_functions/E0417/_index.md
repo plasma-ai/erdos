@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T06:04:51Z
+updated: 2026-12-04T00:09:57Z
 ---
 
 # Problem 417
@@ -134,7 +134,7 @@ comparison, and precise sufficient estimates for reopening the test.
 
 **The October ratio bound.** The unrefereed, non-arXiv two-page note
 [*An explicit bound for Erdős problem 417*](https://github.com/LeanMeanBean/417/blob/3620821345595c5e2b60de4f86561e1872c81840/417.pdf),
-posted by the account LeanMeanBean on 10 October 2026, claims
+posted by the account LeanMeanBean in a PDF created on 10 October 2026, claims
 
 $$
 \limsup_{x\to\infty}\frac{V(x)}{V'(x)}\le e^{M_*}<2.195202,

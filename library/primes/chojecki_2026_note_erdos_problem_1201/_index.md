@@ -6,7 +6,7 @@ desc: |
   density at least 1-η.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-04T00:10:42Z
 ---
 
 # primes/chojecki_2026_note_erdos_problem_1201
@@ -21,8 +21,8 @@ with P^+(n(n+1)...(n+k)) > n^(1-epsilon) lower density at least 1 - eta.
 ***
 
 P. Chojecki, A note on Erdős Problem #1201. Preprint note (ulam.ai) (2026). No
-copyright or license line is printed in the file; erdosproblems.com that hosts
-it (https://www.ulam.ai/, read 2026-10-02) carries the footer "© 2017-2026 ULAM"
+copyright or license line is printed in the file; ulam.ai, which hosts it
+(https://www.ulam.ai/, read 2026-10-02), carries the footer "© 2017-2026 ULAM"
 and no license or terms-of-use statement, every other right reserved.
 
 Theorem 1 proves that for every ε>0 the upper density of integers n with

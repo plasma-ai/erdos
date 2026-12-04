@@ -12,7 +12,7 @@ problems:
 research_state: blocked
 review_status: needs_update
 created: 2026-09-28T06:18:00Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-04T00:09:57Z
 ---
 
 # The Ratio of the Two Distinct-Totient Counts
@@ -320,8 +320,8 @@ locate where the phase enters (3) without deciding (1).
 
 ### The finite-prime construction
 
-The unrefereed, non-arXiv note *An explicit bound for Erdős problem 417*, posted on
-10 October 2026
+The unrefereed, non-arXiv note *An explicit bound for Erdős problem 417*, posted
+in a PDF created on 10 October 2026
 ([PDF](https://github.com/LeanMeanBean/417/blob/3620821345595c5e2b60de4f86561e1872c81840/417.pdf)),
 claims $\limsup V/V'<2.195202$ from Theorem 2.1 and Proposition 5.3 of the
 unrefereed manuscript. It compares the mean of $v/\ell(v)$ with $V'/V$

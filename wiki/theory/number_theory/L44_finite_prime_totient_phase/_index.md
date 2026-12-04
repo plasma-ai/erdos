@@ -34,7 +34,7 @@ depends_on:
 - L65
 - L43
 created: 2026-10-14T10:49:15Z
-updated: 2026-10-14T10:49:15Z
+updated: 2026-12-04T00:09:57Z
 ---
 
 # Finite-prime reduction of the totient phase quotient
@@ -65,12 +65,12 @@ Both inputs stand at tier 0 and remain conditional on the
 The prime-deletion estimate and the comparison of the mean of $v/\ell(v)$
 with $V'/V$ occur in the unrefereed, non-arXiv two-page note
 [*An explicit bound for Erdős problem 417*](https://github.com/LeanMeanBean/417/blob/3620821345595c5e2b60de4f86561e1872c81840/417.pdf),
-posted by the account LeanMeanBean on 10 October 2026. The proof here spells
-out the needed estimates and combines them with the manuscript's coefficient
-construction. The new conclusion is the phase-uniform truncation and the
-finite-prime criterion, not a new source for the note's numerical bound.
-Neither the note's numerical sum nor the manuscript's underlying proofs are
-certified by this deduction.
+posted by the account LeanMeanBean in a PDF created on 10 October 2026. The
+proof here spells out the needed estimates and combines them with the
+manuscript's coefficient construction. The new conclusion is the
+phase-uniform truncation and the finite-prime criterion, not a new source for
+the note's numerical bound. Neither the note's numerical sum nor the
+manuscript's underlying proofs are certified by this deduction.
 
 **Standing.** Tier 0, author-recorded, with no independent review or
 formalization. This is a conditional reduction, not a solution of

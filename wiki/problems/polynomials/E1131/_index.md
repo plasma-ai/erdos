@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-03T01:48:06Z
+updated: 2026-12-04T00:09:57Z
 ---
 
 # Problem 1131
@@ -183,10 +183,12 @@ should list the same evidence is a follow-up.
 and its discussion thread of six comments, accessed 2026-10-07; the Zenodo and
 preprints.org records of Rafik's manuscript and the Crossref record of
 [BrTo97], read 2026-10-07; the proof-claims tab, which lists no claim for
-the problem. Price's write-up is not readable from its link. On 2026-12-02 the
-two October manuscripts and the July Lean file were opened at the places the
-source card names; no search was made that day, and the works of 2026 named
-above are those Plasma AI's README lists. No proof is compiled in this wiki.
+the problem. Price's write-up was read from its link on 2026-10-14
+([[../library/polynomials/price_2026_perturbed_lobatto_nodes/_index|its card]]).
+On 2026-12-02 the two October manuscripts and the July Lean file were opened
+at the places the source card names; no search was made that day, and the
+works of 2026 named above are those Plasma AI's README lists. No proof is
+compiled in this wiki.
 
 **A deduction and its scope.**
 [[research/erdos_1131/symmetric_four_node_test|An exact four-node integral comparison]] gives the author-recorded

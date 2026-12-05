@@ -3,7 +3,7 @@ name: integer_sequences
 title: "Sequences and Densities of Integers"
 desc: "Sources filed under Sequences and Densities of Integers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-03T10:58:58Z
+updated: 2026-12-05T00:03:29Z
 ---
 
 # Sequences and Densities of Integers
@@ -475,6 +475,11 @@ upper bound, the limit of the normalized logarithm of f_r(N) as the
 logarithm of the sunflower constant, and three statements on Erdős's
 stronger variant; accepted here on its replayed build and a graded
 statement review.
+
+[[integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/_index|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/]]: States that, for r at least 3, a set in the upper half (M/2, M] of its
+maximum M in which no member divides a sum of exactly r larger members has
+at most the ceiling of M/(r+1) members once M is at least 128 r^2 (r+1),
+and names the sets that attain the bound.
 
 [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/_index|polymath_2014_variants_selberg_sieve_bounded_intervals_containing/]]: Generalizes Maynard's multidimensional Selberg sieve to prove H_1 <= 246
 unconditionally and H_1 <= 6 under the generalized Elliott-Halberstam

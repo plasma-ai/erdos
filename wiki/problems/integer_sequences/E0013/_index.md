@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-05T00:03:15Z
 ---
 
 # Problem 13
@@ -50,10 +50,12 @@ theorem as stated, and no result on that variant is recorded. The
 erdosproblems.com commentary also records the $r$-fold generalization from the
 1992 paper, in which no $a\in A$ divides a sum $b_1+\cdots+b_r$ of $r$ elements
 of $A$ larger than $a$, asking whether $|A|\le N/(r+1)+O(1)$, which the
-formal-conjectures file carries as the open variant `erdos_13.variants.general`;
+formal-conjectures file carries as the variant `erdos_13.variants.general`;
 the 1992 page prints $k\le x/r+O(1)$ with the example $x(1-1/r)\le a_i\le x$, a
 form that is inconsistent for $r=2$ (see the 1992 card), so erdosproblems.com's
-$N/(r+1)$ is taken as the intended reading.
+$N/(r+1)$ is taken as the intended reading. That version is a variant as well:
+a result on it settles no instance of the Statement, and "The version with $r$
+summands" below records what is known of it.
 
 **Status.** PROVED (LEAN). Bedert's Theorem 1 (2023) gives an absolute constant
 $C$ with $|A|\le N/3+C$ for every $N$ and every $A\subseteq\{1,\ldots,N\}$ with
@@ -96,6 +98,17 @@ https://www.erdosproblems.com/13, accessed 2026-09-18.
   conjecture $k<[x/3]+1$, printed without a prize, and the $r$-fold
   version. Library home:
   [[../library/integer_sequences/erdos_1992_my_forgotten_problems_number_theory/_index|erdos_1992_my_forgotten_problems_number_theory]].
+- [Jo26] Jordan, Erdős problem 13 - general. Conjectures.io result record,
+  <https://conjectures.io/results/508d0713-66a9-4569-9161-a347994d2807>, read
+  2026-12-04: a Lean proof that for every $r$ there is $C$ with
+  $|A|\le N/(r+1)+C$; Lean verification passed 19 November 2026, review
+  approved 30 November 2026, certified 4 December 2026. Not built here.
+- [Po26] Poletti, P., Sharp bounds and extremal configurations for
+  divisible-sum-free sets in the upper half. Zenodo, DOI
+  10.5281/zenodo.24760882, version 1.0 (2 December 2026), 7 pp.; Theorem 2,
+  p. 5, and Theorem 4, p. 6. An AI-assisted preprint, not peer reviewed.
+  Library home:
+  [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/_index|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half]].
 - [Er73] Erdős, P., Problems and results on combinatorial number theory
   (1973), 117--138; printed p. 133: "Probably
   $\max k=x/3+\mathrm o(1)$" [sic], read as $O(1)$ since $\max k$ is an
@@ -139,8 +152,10 @@ September 2026, defines
 and declares
 `erdos_13 : ∃ C : ℝ, ∀ N : ℕ, ∀ A ⊆ Icc 1 N, IsForbiddenTripleFree A → (A.card : ℝ) ≤ (N : ℝ) / 3 + C`
 under `category research solved` with proof `sorry` and no `formal_proof`
-attribute, and the open variant `erdos_13.variants.general` (the $r$-fold
-question with $N/(r+1)+C$). On 18 September 2026 formal-conjectures registered
+attribute, and the variant `erdos_13.variants.general` (the $r$-fold question
+with $N/(r+1)+C$), which that revision marks `research open`; a Lean proof of
+it was recorded at Conjectures.io in November 2026 ("The version with $r$
+summands" below). On 18 September 2026 formal-conjectures registered
 Alexeev's `Erdos13.lean` (below) as the statement's `formal_proof`, so the file
 on `main` carries that attribute from that date. The community database
 (accessed 2026-09-18) lists the problem as "proved (Lean)", the statement as
@@ -216,9 +231,44 @@ here, and no local kernel credit is claimed. The community database lists
 `formal_status` as Lean, as of a last update dated 23 August 2026, and has
 no field for a formal proof's location.
 
+**The version with $r$ summands.** Erdős's 1992 question, in the form
+erdosproblems.com gives it, asks whether $|A|\le N/(r+1)+O(1)$ when no
+$a\in A$ divides a sum of $r$ members of $A$ larger than $a$; the summands may
+repeat and there are exactly $r$ of them. It is a variant, so the results on it
+are recorded here as known results and carry no claim page. Neither has a check
+filed in this repository.
+
+- *The bound up to a constant.* Conjectures.io holds a Lean proof, credited
+  there to Jordan, of the proposition of formal-conjectures'
+  `erdos_13.variants.general`: for every $r$ there is a constant $C$ with
+  $|A|\le N/(r+1)+C$ for every $N$ and every such $A\subseteq\{1,\ldots,N\}$
+  [Jo26]. The record, read 2026-12-04, says that the proof passed Lean
+  verification there on 19 November 2026, was approved in Conjectures.io's
+  review on 30 November 2026 and was certified on 4 December 2026. That is
+  Conjectures.io's certification; the file was not rebuilt here.
+- *The exact bound in the upper half.* For $r\ge3$, a preprint of Poletti
+  [Po26], AI-assisted and not peer reviewed, states that a set
+  $A\subseteq(M/2,M]$ with maximum $M\ge128r^2(r+1)$ and this property has at
+  most $\lceil M/(r+1)\rceil$ members, with equality exactly for the interval
+  $[\lfloor rM/(r+1)\rfloor+1,M]$ and, when $M\equiv r\pmod{r+1}$, for
+  $[\lfloor rM/(r+1)\rfloor,M]\setminus\{M-1\}$
+  ([[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/theorem_2|Theorem 2]]),
+  and that a set with this property and such a maximum $M$ that has at least
+  $(1/(r+1)-1/(2r^2(r+1)))M$ members in $(M/2,M]$ has none in $[1,M/2]$
+  ([[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/theorem_4|Theorem 4]]).
+  It sharpens the estimate $N/(r+1)+6+r$ that the Lean proof gives for the
+  upper half. The proofs were read here and no error was found, but that
+  reading is not a filed check; the card says how far it went.
+
+Open in this record: whether $\lceil N/(r+1)\rceil$ is the exact bound for all
+subsets of $\{1,\ldots,N\}$ and large $N$ when $r\ge3$, the analogue of
+Bedert's Theorem 2. The preprint leaves that question outside its scope, and
+no source recorded here settles it.
+
 **Search scope.** None of the routes below found a
-journal version of [Be23], a review or dispute of its proof, or a result on
-the $r$-fold variant.
+journal version of [Be23] or a review or dispute of its proof. The two results
+on the version with $r$ summands are later than the search of 2026-09-18 and
+were read on 2026-12-04.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab;
   formal-conjectures at the pinned commit; the community database; the
@@ -234,6 +284,12 @@ the $r$-fold variant.
 - The primary sources at the pages stated: [Be23] pp. 1--2, [ErSa70] pp.
   97--98, [Er73] pp. 132--133, [Er75b] pp. 302--303, [Er77c] pp. 52--53,
   [Er80] p. 113 and [Er92c] p. 42.
+- On 2026-12-04, for the version with $r$ summands: the Conjectures.io
+  record [Jo26]; the preprint [Po26] in its Zenodo edition; erdosproblems.com's
+  problem page, discussion thread and proof-claim tab again (last edited 8
+  April 2026, no comment and no proof claim, the general version still worded
+  as a question); and two web searches for an earlier exact bound for $r\ge3$,
+  which found none.
 
 Not searched: MathSciNet, Google Scholar, X. Not held: [Er95c], [Er97],
 [Er97e] and [Er98]; [Er97b] is cited from the publisher's open-archive
@@ -244,8 +300,12 @@ documented erdosproblems.com acceptance and an external, unbuilt Lean proof; a
 refereed version or an independent review is the reopening condition for the
 qualification. (2) The proof is compiled at statement level only. (3) Erdős's
 own distinct-terms conjecture, with maximum $[x/3]+1$, is a separate variant
-that Bedert's theorem as stated does not decide. (4) The $r$-fold generalization
-is open, with the source's printed $x/r$ against erdosproblems.com's $N/(r+1)$
+that Bedert's theorem as stated does not decide. (4) For the version with $r$
+summands, the bound up to a constant rests on a Lean proof certified at
+Conjectures.io and not rebuilt here; the exact bound is stated only for sets in
+the upper half and $r\ge3$, in a preprint that is not peer reviewed; and the
+exact bound for all subsets of $\{1,\ldots,N\}$ is open in this record for
+$r\ge3$. The source's printed $x/r$ against erdosproblems.com's $N/(r+1)$ is
 recorded on the 1992 card.
 <!-- BEGIN problem library links -->
 
@@ -265,6 +325,10 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1992_my_forgotten_problems_number_theory/_index|erdos_1992_my_forgotten_problems_number_theory]]
 - [[../library/integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics/_index|erdos_1997_some_old_new_problems_various_branches_combinatorics]]
 - [[../library/integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics/section_9|erdos_1997_some_old_new_problems_various_branches_combinatorics / section_9]]
+- [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/_index|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half]]
+- [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/theorem_1|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half / theorem_1]]
+- [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/theorem_2|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half / theorem_2]]
+- [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/theorem_4|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half / theorem_4]]
 - [[../library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
 
 <!-- END problem library links -->

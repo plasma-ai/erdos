@@ -8,7 +8,7 @@ desc: |
   its replayed build and a graded statement review.
 license: Apache-2.0
 created: 2026-12-02T23:06:00Z
-updated: 2026-12-05T03:56:21Z
+updated: 2026-12-05T07:00:01Z
 ---
 
 # Nested interpolation nodes
@@ -38,16 +38,16 @@ public since 1 December 2026. The source version inspected is commit
 tree is held in the
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/_index|evidence folder]].
 
-The formalization is Plasma AI's. The source's `formalization.yaml` names a
-member of Plasma AI's staff as its author. It records that AI agents found the
-nested-node argument for Plasma AI, without Lean, using GPT-6.2 Sol and GPT-6.2
-Astra in Codex and Claude Opus 5.5 and Claude Fable 5.2 in Claude Code; that
-GPT-6.2 Sol and GPT-6.2 Astra produced the Lean formalization in Codex under
-human direction; and that Claude Opus 5.5 and Claude Fable 5.2 prepared and
-reviewed the documentation and metadata. The README says that Plasma AI found
-the proof of the first theorem and wrote the Lean formalization with AI agents,
-which also ported the vendored library, and has reviewed the proof internally;
-the source records no independent review.
+The formalization is Plasma AI's. The repository's published
+`formalization.yaml`, read on 2026-12-05, names Plasma AI as its author. It
+records that AI agents found the nested-node argument for Plasma AI, without
+Lean, using GPT-6.2 Sol and GPT-6.2 Astra in Codex and Claude Opus 5.5 and
+Claude Fable 5.2 in Claude Code; that GPT-6.2 Sol and GPT-6.2 Astra produced the
+Lean formalization in Codex under human direction; and that Claude Opus 5.5 and
+Claude Fable 5.2 prepared and reviewed the documentation and metadata. The
+README says that Plasma AI found the proof of the first theorem and wrote the
+Lean formalization with AI agents, which also ported the vendored library, and
+has reviewed the proof internally; the source records no independent review.
 
 The source declares Apache-2.0 in `formalization.yaml` and includes the license
 in `LICENSE`; its README says that everything outside the vendored directory,

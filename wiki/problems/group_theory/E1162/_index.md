@@ -6,13 +6,13 @@ desc: |
   group $S_n$, and for statistical results on their orders.
 tags:
 - Group theory
-status: claimed
+status: solved
 claim: answered
 parts:
 - asymptotic_formula
 - order_statistics
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T06:45:42Z
+updated: 2026-12-05T07:53:26Z
 ---
 
 # Problem 1162
@@ -37,17 +37,23 @@ statement about the orders would answer it yes, among them Roney-Dougal and
 Tracey's Theorem 6 (below), an unrefereed preprint result that would make the
 question claimed.
 
-**Status.** Claimed. The erdosproblems.com label is OPEN (page last edited
-2026-01-23). Plasma AI's separate Lean formalization, public since 2026-12-05,
-is a pending full claim
+**Status.** Solved, with the asymptotic formula read as a relative limit.
+Plasma AI's separate Lean formalization, public since 2026-12-05, is an
+accepted full claim
 ([[problems/group_theory/E1162/claims/2026_12_05_plasma_ai|its claim page]]):
-it states the count of the subgroups of $S_n$ as a relative limit against
+it proves the count of the subgroups of $S_n$ as a relative limit against
 Sarid's leading term, without his rate, and a Gaussian limit law for the order
-of a uniformly random subgroup. The count is Amir Sarid's theorem. He submitted
-it on 2026-10-01 on the erdosproblems.com proof-claims tab as a full proof, as
-a formula whose relative error decays exponentially in $n$, and it is pending
-on [[problems/group_theory/E1162/claims/2026_10_01_sarid|its claim page]]; it
-answers the first question but not the question on orders.
+of a uniformly random subgroup, the kind of law the Formulation reads the
+second question as asking for. It is accepted on this corpus's rebuild,
+Comparator check and kernel replay of the formalization and a graded
+fresh-context statement review, as the claim page states. The count is Amir
+Sarid's theorem. He submitted it on 2026-10-01 on the erdosproblems.com
+proof-claims tab as a full proof, as a formula whose relative error decays
+exponentially in $n$, with saddle-point and elementary expansions, and it is
+pending on
+[[problems/group_theory/E1162/claims/2026_10_01_sarid|its claim page]]; it
+answers the first question but not the question on orders. Bloom's catalog
+labeled the problem OPEN (page last edited 2026-01-23).
 
 **Source.** [erdosproblems.com/1162](https://www.erdosproblems.com/1162),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1162,
@@ -62,12 +68,12 @@ https://www.erdosproblems.com/1162.
 
 **Formalization.** Plasma AI's separate Lean development
 ([[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/_index|card]])
-states seven theorems from Mathlib alone and supplies proofs of them: that
-$f(n)$ divided by Sarid's leading term tends to $1$, a Gaussian limit law for
-$\log_2$ of the order of a uniformly random subgroup, the concentration of
-$\log_2|H|/n$ at $3/8$ given the count, and lower bounds that need no upper
-count. A graded statement review of the seven statements is filed on the
-card; the tree has not been replayed here. Sarid's own Lean development,
+states seven theorems from Mathlib alone and proves them: that $f(n)$ divided
+by Sarid's leading term tends to $1$, a Gaussian limit law for $\log_2$ of the
+order of a uniformly random subgroup, the concentration of $\log_2|H|/n$ at
+$3/8$ given the count, and lower bounds that need no upper count. The card
+holds this corpus's replay receipt for the seven theorems and a graded
+statement review of their statements. Sarid's own Lean development,
 linked from his claim page, takes outside results as hypotheses.
 
 ## Current assessment
@@ -92,7 +98,7 @@ probability that a random subgroup is nilpotent stays bounded away from $1$
 (Theorem 4). They bound the $2$-part of a typical order from below and give no
 law for the order, so under the Formulation they leave the second question open.
 
-Two claims are pending. The first,
+Two claims are recorded, one pending and one accepted. The first,
 [[problems/group_theory/E1162/claims/2026_10_01_sarid|Sarid 2026]], asserts
 $f(n)=L_n(1+O(2^{-cn}))$ for an explicit $L_n$, the product of $n!$, the
 number of subspaces of $\mathbb{F}_2^{\lfloor n/2\rfloor}$ and a coefficient
@@ -111,13 +117,16 @@ $(\log_2|H|-\mu_n)/\sigma_n$ converges in distribution to the standard normal
 law, with an explicit centering $\mu_n\sim3n/8$ and a scale $\sigma_n$ of
 order $n^{1/4}$; under the Formulation that is a limit law of the kind the
 second question asks for. The count is Sarid's theorem; the order law is
-credited to Plasma AI by the formalization. A graded statement review of its
-theorems is filed on the formalization's card
-([[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/_index|its record]]):
-it finds both questions stated, the first by the count limit and the second by
-the Gaussian law. The claim is full and pending, so the problem's standing is
-claimed. No replay of its tree has been run here, and the claim is accepted
-only with a replay receipt.
+credited to Plasma AI by the formalization. This corpus built the
+formalization on its pinned toolchain and replayed the seven theorems from an
+empty kernel environment on 2026-12-05
+([[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/replay_receipt|receipt]]).
+A graded statement review of the same day
+([[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/_index|its record]])
+finds both questions stated, the first by the count limit, read as a relative
+limit against an explicit leading term with no rate, and the second by the
+Gaussian law. The claim is accepted on that basis and is full, so the problem
+is solved.
 
 Search scope: the erdosproblems.com problem page, its proof-claims tab and the
 claimant's repository, and the preprint of Roney-Dougal and Tracey.

@@ -10,7 +10,7 @@ desc: |
   half-plane and weighted-dilation-graph manuscripts.
 license: Apache-2.0
 created: 2026-10-14T20:20:13Z
-updated: 2026-12-05T03:56:21Z
+updated: 2026-12-05T07:00:01Z
 ---
 
 # arithmetic_functions/plasma_ai_2026_normal_order_number_iterations_euler_s_function
@@ -62,9 +62,9 @@ its `Challenge.lean` and `comparator.json` are byte for byte those of 5b02bf9.
 ```
 
 The result is credited to Plasma AI, the paper's author line. The
-repository's `formalization.yaml` names members of Plasma AI's staff as the
-formalization's author and maintainers, and records that it was written with
-Claude Code (model `claude-opus-5-5`) and parallel subagents.
+repository's published `formalization.yaml`, read on 2026-12-05, names Plasma AI
+as the formalization's author and responsible maintainer, and records that it
+was written with Claude Code (model `claude-opus-5-5`) and parallel subagents.
 
 **The paper.** Section 1 states
 [[arithmetic_functions/plasma_ai_2026_normal_order_number_iterations_euler_s_function/theorem_1_1|Theorem 1.1]]:

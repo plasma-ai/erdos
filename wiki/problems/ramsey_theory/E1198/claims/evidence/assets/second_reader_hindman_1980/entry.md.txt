@@ -1,0 +1,125 @@
+# Entry for a second reader: Hindman's two-cell partition and Problem 1198
+
+## What is to be checked
+
+One derivation, about to be filed as a claim page on Problem 1198 dated 1980:
+that a theorem of Hindman (1980), with one substitution, already gives the
+negative answer to Problem 1198 as the problem is stated below. Give one
+verdict on the derivation, and answer three questions in your report:
+
+1. Does the stated theorem, with this substitution, give the negative answer
+   to the problem as stated?
+2. Does any hypothesis of the theorem fail for the set the substitution
+   builds, or is any step of the derivation not justified?
+3. A comment on a public forum thread judged that the theorem does not settle
+   the problem (its reason is given below). Is that comment right? If it is
+   not, say exactly what it overlooked.
+
+## The problem
+
+Problem 1198, as `wiki/problems/ramsey_theory/E1198/_index.md` states it:
+
+> If $\mathbb{N}$ is $2$-coloured then must there exist an infinite set
+> $A=\{a_1<\cdots\}$ such that all expressions of the shape
+> $$\prod_{i\in S_1}a_i+\cdots+\prod_{i\in S_k}a_i,$$
+> for disjoint $S_1,\ldots,S_k$ (excluding the trivial expressions $a_i$) are
+> the same colour?
+
+The page's reading of it: the expressions are sums of $k\ge1$ products over
+pairwise disjoint nonempty finite sets $S_1,\ldots,S_k$ of indices, excluding
+the single-term products $a_i$ themselves (the case $k=1$, $|S_1|=1$). The
+elements $a_i$ need not lie in the class.
+
+A negative answer is a $2$-colouring of $\mathbb{N}$ under which no infinite
+$A$ has all those expressions in one class.
+
+## The theorem
+
+N. Hindman, *Partitions and sums and products---two counterexamples*,
+J. Combinatorial Theory Ser. A 29 (1980), 113--120. The library page
+`library/ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/theorem_2_14.md`
+states it from the print as follows.
+
+Notation: $N$ is the set of positive integers; $[A]^\omega$ is the set of
+infinite subsets of $A\subseteq N$; $[A]^2$ the set of two-element subsets;
+$\mathrm{fin}(A)$ the set of finite non-empty subsets of $A$. Definition
+2.1(a): "If $A\subseteq N$, then $FS(A)=\{\sum F:F\in\mathrm{fin}(A)\}$,
+$FP(A)=\{\prod F:F\in\mathrm{fin}(A)\}$, $PS(A)=\{x+y:\{x,y\}\in[A]^2\}$, and
+$PP(A)=\{x\cdot y:\{x,y\}\in[A]^2\}$."
+
+$\{J_0,J_1\}$ is an explicit partition of $N$ into two cells (Definition 2.3;
+its definition is on the library page and is not needed for the derivation).
+
+**Theorem 2.14** (p. 117). "It is not the case that there exist $t$ in
+$\{0,1\}$ and $A$ in $[J_t]^\omega$ such that $FP(A)\cup PS(A)\subseteq J_t$."
+
+The paper's text as read for that page was available to you; you may check
+the quotation against it.
+
+## The derivation
+
+Colour $N$ by the partition $\{J_0,J_1\}$. Suppose, for a contradiction, that
+there are $t\in\{0,1\}$ and an infinite set $A=\{a_1<a_2<\cdots\}$ of positive
+integers such that every expression
+$\prod_{i\in S_1}a_i+\cdots+\prod_{i\in S_k}a_i$, with $k\ge1$ and
+$S_1,\ldots,S_k$ pairwise disjoint nonempty finite sets of indices, other
+than the single terms $a_i$, lies in $J_t$.
+
+Put $b_i=a_{2i}a_{2i+1}$ for $i\ge1$ and $B=\{b_i:i\ge1\}$.
+
+1. **$B$ is infinite, and distinct indices give distinct elements.** The
+   $a_i$ are positive and strictly increasing, so
+   $b_i=a_{2i}a_{2i+1}<a_{2i+2}a_{2i+3}=b_{i+1}$.
+2. **$B\subseteq J_t$.** Each $b_i$ is the expression with $k=1$ and
+   $S_1=\{2i,2i+1\}$. It is not a single term, so it lies in $J_t$. With step
+   1, $B\in[J_t]^\omega$.
+3. **$FP(B)\subseteq J_t$.** A member of $FP(B)$ is $\prod F$ for a finite
+   non-empty $F\subseteq B$, say $F=\{b_{i_1},\ldots,b_{i_m}\}$ with
+   $i_1<\cdots<i_m$ and $m\ge1$. It equals $\prod_{s\in S}a_s$ with
+   $S=\{2i_1,2i_1+1,\ldots,2i_m,2i_m+1\}$, a set of $2m\ge2$ distinct indices.
+   That is the expression with $k=1$ and $S_1=S$, not a single term, so it
+   lies in $J_t$.
+4. **$PS(B)\subseteq J_t$.** A member of $PS(B)$ is $b_i+b_j$ with $i\ne j$.
+   It equals $a_{2i}a_{2i+1}+a_{2j}a_{2j+1}$, the expression with $k=2$,
+   $S_1=\{2i,2i+1\}$ and $S_2=\{2j,2j+1\}$, which are disjoint. So it lies in
+   $J_t$.
+
+Steps 2 to 4 give $B\in[J_t]^\omega$ with $FP(B)\cup PS(B)\subseteq J_t$,
+against Theorem 2.14. Hence under the colouring $\{J_0,J_1\}$ no infinite $A$
+has all its expressions in one class, and the answer to Problem 1198 is no.
+
+## The comment that judged otherwise
+
+A comment on a public thread about this problem said that Hindman's 1980
+result is a $2$-colouring of $\mathbb{N}$ such that for every infinite $A$ the
+set
+$A\cup\{\prod_{a\in S}a:S\subseteq A\text{ finite}\}\cup\{a+b:a\ne b\in A\}$
+is not monochromatic, and that this does not settle the problem, because the
+result requires $A$ itself in the class while the problem does not. The
+comment's author later marked it as superseded by a revised problem statement.
+
+The derivation above answers that objection by passing from $A$ to the set
+$B$ of two-term products, whose elements are themselves expressions of the
+problem.
+
+## Where to attack
+
+- The problem's wording: whether products ($k=1$, $|S_1|\ge2$) count among
+  "all expressions of the shape"; whether "disjoint" is read correctly;
+  whether $\mathbb{N}$ in the problem could contain $0$ and whether that would
+  matter (the indices used start at $2$).
+- The theorem's wording: whether $FP$ and $PS$ are as stated, whether the
+  theorem needs anything of $A$ beyond $A\in[J_t]^\omega$, and whether
+  $\{J_0,J_1\}$ is a partition of all of $N$.
+- Each of the four steps, in particular step 3 for $m=1$ and the claim that
+  distinct elements of $B$ come from disjoint index pairs.
+- Whether the derivation proves more or less than "no": it should give one
+  fixed $2$-colouring that defeats every infinite $A$ and both classes.
+
+## What it is for
+
+Problem 1198 is recorded as disproved, with a claim page that credits a paper
+of 1995, whose introduction says that this question of Erdős "was answered in
+the negative in 1980", citing Hindman's paper. If the derivation stands, a
+claim page dated 1980 is filed beside the one of 1995. If it fails, no page is
+filed. No standing changes either way.

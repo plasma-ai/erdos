@@ -1,0 +1,183 @@
+started 2026-12-05T07:48:30Z
+def Erdos1162.subgroupCountBenchmark : Nat → Real :=
+fun n =>
+  have R :=
+    @HDiv.hDiv Nat Nat Nat (@instHDiv Nat Nat.instDiv) n (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)));
+  have ε :=
+    @HMod.hMod Nat Nat Nat (@instHMod Nat Nat.instMod) n (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)));
+  @HMul.hMul Real Real Real (@instHMul Real Real.instMul)
+    (@HMul.hMul Real Real Real (@instHMul Real Real.instMul) (@Nat.cast Real Real.instNatCast n.factorial)
+      (@Nat.cast Real Real.instNatCast
+        (Nat.card
+          (@Submodule (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin R → ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@CommSemiring.toSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@CommRing.toCommSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (ZMod.commRing (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+            (@Pi.addCommMonoid (Fin R) (fun a => ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              fun i =>
+              @Semiring.toAddCommMonoid (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@CommSemiring.toSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@CommRing.toCommSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (ZMod.commRing (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))
+            (@Pi.Function.module (Fin R) (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@CommSemiring.toSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@CommRing.toCommSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (ZMod.commRing (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+              (@Semiring.toAddCommMonoid (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@CommSemiring.toSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@CommRing.toCommSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (ZMod.commRing (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))
+              (@Semiring.toModule (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@CommSemiring.toSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@CommRing.toCommSemiring (ZMod (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (ZMod.commRing (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))))))
+    (@DFunLike.coe
+      (@LinearMap Real Real Real.semiring Real.semiring
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)) (PowerSeries Real) Real
+        (@MvPowerSeries.instAddCommMonoid Unit Real (@Semiring.toAddCommMonoid Real Real.semiring))
+        (@Semiring.toAddCommMonoid Real Real.semiring)
+        (@MvPowerSeries.instModule Unit Real Real Real.semiring (@Semiring.toAddCommMonoid Real Real.semiring)
+          (@Semiring.toModule Real Real.semiring))
+        (@Semiring.toModule Real Real.semiring))
+      (PowerSeries Real) (fun x => Real)
+      (@LinearMap.instFunLike Real Real (PowerSeries Real) Real Real.semiring Real.semiring
+        (@MvPowerSeries.instAddCommMonoid Unit Real (@Semiring.toAddCommMonoid Real Real.semiring))
+        (@Semiring.toAddCommMonoid Real Real.semiring)
+        (@MvPowerSeries.instModule Unit Real Real Real.semiring (@Semiring.toAddCommMonoid Real Real.semiring)
+          (@Semiring.toModule Real Real.semiring))
+        (@Semiring.toModule Real Real.semiring) (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)))
+      (@PowerSeries.coeff Real Real.semiring R)
+      (@HMul.hMul (PowerSeries Real) (MvPowerSeries Unit Real) (PowerSeries Real)
+        (@instHMul (PowerSeries Real) (@MvPowerSeries.instMul Unit Real Real.semiring))
+        (@HPow.hPow (PowerSeries Real) Nat (PowerSeries Real)
+          (@instHPow (PowerSeries Real) Nat
+            (@NPow.toPow (PowerSeries Real)
+              (@Monoid.toNPow (PowerSeries Real)
+                (@Semiring.toMonoid (PowerSeries Real) (@MvPowerSeries.instSemiring Unit Real Real.semiring)))))
+          (@HAdd.hAdd (PowerSeries Real) (PowerSeries Real) (PowerSeries Real)
+            (@instHAdd (PowerSeries Real)
+              (@Distrib.toAdd (PowerSeries Real)
+                (@instDistribOfSemiring (PowerSeries Real) (@MvPowerSeries.instSemiring Unit Real Real.semiring))))
+            (@OfNat.ofNat (PowerSeries Real) (nat_lit 1)
+              (@One.toOfNat1 (PowerSeries Real) (@MvPowerSeries.instOne Unit Real Real.semiring)))
+            (@HMul.hMul (PowerSeries Real) (PowerSeries Real) (PowerSeries Real)
+              (@instHMul (PowerSeries Real) (@MvPowerSeries.instMul Unit Real Real.semiring))
+              (@DFunLike.coe
+                (@RingHom Real (PowerSeries Real) (@Semiring.toNonAssocSemiring Real Real.semiring)
+                  (@Semiring.toNonAssocSemiring (PowerSeries Real)
+                    (@MvPowerSeries.instSemiring Unit Real Real.semiring)))
+                Real (fun x => PowerSeries Real)
+                (@RingHom.instFunLike Real (PowerSeries Real) (@Semiring.toNonAssocSemiring Real Real.semiring)
+                  (@Semiring.toNonAssocSemiring (PowerSeries Real)
+                    (@MvPowerSeries.instSemiring Unit Real Real.semiring)))
+                (@PowerSeries.C Real Real.semiring)
+                (@HDiv.hDiv Real Real Real (@instHDiv Real (@DivInvMonoid.toDiv Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))
+                  (@OfNat.ofNat Real (nat_lit 6)
+                    (@instOfNatAtLeastTwo Real (nat_lit 6) Real.instNatCast
+                      Erdos1162.subgroupCountBenchmark._proof_1))))
+              (@PowerSeries.X Real Real.semiring)))
+          ε)
+        (@PowerSeries.subst Real Real.commRing Unit Real Real.commRing
+          (@Algebra.id Real (@CommRing.toCommSemiring Real Real.commRing))
+          (@HAdd.hAdd (PowerSeries Real) (PowerSeries Real) (MvPowerSeries Unit Real)
+            (@instHAdd (PowerSeries Real)
+              (@Distrib.toAdd (PowerSeries Real)
+                (@instDistribOfSemiring (PowerSeries Real) (@MvPowerSeries.instSemiring Unit Real Real.semiring))))
+            (@HAdd.hAdd (PowerSeries Real) (PowerSeries Real) (PowerSeries Real)
+              (@instHAdd (PowerSeries Real)
+                (@Distrib.toAdd (PowerSeries Real)
+                  (@instDistribOfSemiring (PowerSeries Real) (@MvPowerSeries.instSemiring Unit Real Real.semiring))))
+              (@HMul.hMul (PowerSeries Real) (PowerSeries Real) (PowerSeries Real)
+                (@instHMul (PowerSeries Real) (@MvPowerSeries.instMul Unit Real Real.semiring))
+                (@DFunLike.coe
+                  (@RingHom Real (PowerSeries Real) (@Semiring.toNonAssocSemiring Real Real.semiring)
+                    (@Semiring.toNonAssocSemiring (PowerSeries Real)
+                      (@MvPowerSeries.instSemiring Unit Real Real.semiring)))
+                  Real (fun x => PowerSeries Real)
+                  (@RingHom.instFunLike Real (PowerSeries Real) (@Semiring.toNonAssocSemiring Real Real.semiring)
+                    (@Semiring.toNonAssocSemiring (PowerSeries Real)
+                      (@MvPowerSeries.instSemiring Unit Real Real.semiring)))
+                  (@PowerSeries.C Real Real.semiring)
+                  (@HDiv.hDiv Real Real Real (@instHDiv Real (@DivInvMonoid.toDiv Real Real.instDivInvMonoid))
+                    (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))
+                    (@OfNat.ofNat Real (nat_lit 2)
+                      (@instOfNatAtLeastTwo Real (nat_lit 2) Real.instNatCast
+                        Erdos1162.subgroupCountBenchmark._proof_2))))
+                (@PowerSeries.X Real Real.semiring))
+              (@HMul.hMul (PowerSeries Real) (PowerSeries Real) (PowerSeries Real)
+                (@instHMul (PowerSeries Real) (@MvPowerSeries.instMul Unit Real Real.semiring))
+                (@DFunLike.coe
+                  (@RingHom Real (PowerSeries Real) (@Semiring.toNonAssocSemiring Real Real.semiring)
+                    (@Semiring.toNonAssocSemiring (PowerSeries Real)
+                      (@MvPowerSeries.instSemiring Unit Real Real.semiring)))
+                  Real (fun x => PowerSeries Real)
+                  (@RingHom.instFunLike Real (PowerSeries Real) (@Semiring.toNonAssocSemiring Real Real.semiring)
+                    (@Semiring.toNonAssocSemiring (PowerSeries Real)
+                      (@MvPowerSeries.instSemiring Unit Real Real.semiring)))
+                  (@PowerSeries.C Real Real.semiring)
+                  (@HDiv.hDiv Real Real Real (@instHDiv Real (@DivInvMonoid.toDiv Real Real.instDivInvMonoid))
+                    (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))
+                    (@OfNat.ofNat Real (nat_lit 6)
+                      (@instOfNatAtLeastTwo Real (nat_lit 6) Real.instNatCast
+                        Erdos1162.subgroupCountBenchmark._proof_1))))
+                (@HPow.hPow (PowerSeries Real) Nat (PowerSeries Real)
+                  (@instHPow (PowerSeries Real) Nat
+                    (@NPow.toPow (PowerSeries Real)
+                      (@Monoid.toNPow (PowerSeries Real)
+                        (@Semiring.toMonoid (PowerSeries Real) (@MvPowerSeries.instSemiring Unit Real Real.semiring)))))
+                  (@PowerSeries.X Real Real.semiring) (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+            (@HMul.hMul (PowerSeries Real) (PowerSeries Real) (PowerSeries Real)
+              (@instHMul (PowerSeries Real) (@MvPowerSeries.instMul Unit Real Real.semiring))
+              (@DFunLike.coe
+                (@RingHom Real (PowerSeries Real) (@Semiring.toNonAssocSemiring Real Real.semiring)
+                  (@Semiring.toNonAssocSemiring (PowerSeries Real)
+                    (@MvPowerSeries.instSemiring Unit Real Real.semiring)))
+                Real (fun x => PowerSeries Real)
+                (@RingHom.instFunLike Real (PowerSeries Real) (@Semiring.toNonAssocSemiring Real Real.semiring)
+                  (@Semiring.toNonAssocSemiring (PowerSeries Real)
+                    (@MvPowerSeries.instSemiring Unit Real Real.semiring)))
+                (@PowerSeries.C Real Real.semiring)
+                (@HDiv.hDiv Real Real Real (@instHDiv Real (@DivInvMonoid.toDiv Real Real.instDivInvMonoid))
+                  (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))
+                  (@OfNat.ofNat Real (nat_lit 384)
+                    (@instOfNatAtLeastTwo Real (nat_lit 384) Real.instNatCast
+                      Erdos1162.subgroupCountBenchmark._proof_3))))
+              (@HPow.hPow (PowerSeries Real) Nat (PowerSeries Real)
+                (@instHPow (PowerSeries Real) Nat
+                  (@NPow.toPow (PowerSeries Real)
+                    (@Monoid.toNPow (PowerSeries Real)
+                      (@Semiring.toMonoid (PowerSeries Real) (@MvPowerSeries.instSemiring Unit Real Real.semiring)))))
+                (@PowerSeries.X Real Real.semiring) (@OfNat.ofNat Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))
+          (@PowerSeries.exp Real Real.instRing
+            (@DivisionRing.toRatAlgebra Real Real.instDivisionRing Erdos1162.subgroupCountBenchmark._proof_4)))))
+Erdos1162.subgroup_order_concentration_count_lower : ∀ (ε δ : Real),
+  @LT.lt Real Real.instLT (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) ε →
+    @LT.lt Real Real.instLT (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) δ →
+      @Filter.Eventually Nat
+        (fun n =>
+          @LE.le Real Real.instLE
+            (@HMul.hMul Real Real Real (@instHMul Real Real.instMul)
+              (@HSub.hSub Real Real Real (@instHSub Real Real.instSub)
+                (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne)) δ)
+              (Erdos1162.subgroupCountBenchmark n))
+            (@Nat.cast Real Real.instNatCast
+              (Nat.card
+                (@Subtype (@Subgroup (Equiv.Perm (Fin n)) (@Equiv.Perm.permGroup (Fin n))) fun H =>
+                  @LT.lt Real Real.instLT
+                    (@abs Real Real.lattice Real.instAddGroup
+                      (@HSub.hSub Real Real Real (@instHSub Real Real.instSub)
+                        (@HDiv.hDiv Real Real Real (@instHDiv Real (@DivInvMonoid.toDiv Real Real.instDivInvMonoid))
+                          (Real.logb
+                            (@OfNat.ofNat Real (nat_lit 2) (@instOfNatAtLeastTwo Real (nat_lit 2) Real.instNatCast ⋯))
+                            (@Nat.cast Real Real.instNatCast (Nat.card ↥H)))
+                          (@Nat.cast Real Real.instNatCast n))
+                        (@HDiv.hDiv Real Real Real (@instHDiv Real (@DivInvMonoid.toDiv Real Real.instDivInvMonoid))
+                          (@OfNat.ofNat Real (nat_lit 3) (@instOfNatAtLeastTwo Real (nat_lit 3) Real.instNatCast ⋯))
+                          (@OfNat.ofNat Real (nat_lit 8) (@instOfNatAtLeastTwo Real (nat_lit 8) Real.instNatCast ⋯)))))
+                    ε))))
+        (@Filter.atTop Nat Nat.instPreorder)
+exit 0
+ended 2026-12-05T07:48:49Z

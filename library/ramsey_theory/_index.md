@@ -3,7 +3,7 @@ name: ramsey_theory
 title: "Ramsey Theory"
 desc: "Sources filed under Ramsey Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-04T04:57:48Z
+updated: 2026-12-05T06:53:35Z
 ---
 
 # Ramsey Theory
@@ -843,6 +843,12 @@ containing few triangles and the question of K_4-free graphs.
 
 [[ramsey_theory/simonovits_1984_restricted_colourings_k_n/_index|simonovits_1984_restricted_colourings_k_n/]]: Determines the anti-Ramsey numbers for paths in edge-colorings of the
 complete graph and frames a general spectrum problem for colorings.
+
+[[ramsey_theory/smith_1995_partitions_m_n_sums_products/_index|smith_1995_partitions_m_n_sums_products/]]: Smith's 1995 paper on the systems SP_m of sums of m products over increasing
+blocks of a sequence: for each m they are partition regular (Theorem 2.4,
+Corollary 2.5), and for distinct m_1, ..., m_r the positive integers split
+into r cells with SP_{m_i}-systems only in the i-th cell (Theorem 3.17),
+which answers Problem 1198 no.
 
 [[ramsey_theory/soukup_2015_sums_anti_ramsey_colourings_reals/_index|soukup_2015_sums_anti_ramsey_colourings_reals/]]: An unpublished five-page manuscript proving in ZFC that the reals have a
 two-coloring under which, for every uncountable set and every N at least

@@ -4,10 +4,10 @@ title: A Gaussian law for the order of a random subgroup of the symmetric group
 desc: |
   For a uniformly random subgroup H of S_n, (log_2 |H| - mu_n)/sigma_n
   converges in distribution to the standard normal law, with explicit mu_n
-  and sigma_n; stated in the separate Lean formalization with a lower-count
-  form and a conditional form, statement-reviewed and not yet replayed here.
+  and sigma_n; stated and proved in the separate Lean formalization with a
+  lower-count form and a conditional form.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T07:53:40Z
 ---
 
 ***
@@ -87,12 +87,15 @@ subgroups once the count is asymptotic to $M_n$, which gives item 3.
 **Read status.** Claims checked: the three target statements and the
 definitions they reach were read clause by clause in `Challenge.lean` on
 2026-12-05 against the Statement above, and the definitions of
-`Erdos1162/Statement.lean` were compared with them. The proofs were not read,
-and nothing was built. The graded
+`Erdos1162/Statement.lean` were compared with them. The proofs were not read
+line by line. The
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/replay_receipt|mechanical receipt]]
+records the build, Comparator, the empty-environment kernel replay and the
+standard-axiom closure of all three targets. The graded
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/_index|statement review]]
-of 2026-12-05 finds the three targets faithful to the Statement above. No
-replay of the tree has been run here, so no check of this corpus accepts the
-result.
+of 2026-12-05 finds the three targets faithful to the Statement above. Together
+they support acceptance of this external result, with no numerical tier. The
+paper proofs in the project's `blueprint/` are accepted by no check here.
 
 **Bears on.**
 

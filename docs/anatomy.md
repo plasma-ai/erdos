@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T01:22:27Z
-updated: 2026-12-05T05:15:02Z
+updated: 2026-12-05T07:00:36Z
 ---
 
 # anatomy
@@ -848,12 +848,16 @@ page navigation under [[math_authoring]].
   name out, but it never says that a file says what it does not say: where a
   formalization file or a registry record names people as author or maintainers,
   the page says that it names members of Plasma AI's staff and that the
-  formalization is Plasma AI's. A retained copy of such a file may carry "Plasma
-  AI" in those fields; its index page then says in which fields the copy differs
-  from the published file and that the published file names people there. A name
-  printed as the author of a cited outside work stays. An agent reviewer is
-  named by role and model, as [[verification]] "Independence and the assignment"
-  states for review records.
+  formalization is Plasma AI's. A formalization repository of the project names
+  people in its `authors` and `responsible_maintainers` fields until it has been
+  submitted to the Palomar registry, which needs them, and names Plasma AI
+  afterwards; so a page says what the published file named on the day it was
+  read, gives that day, and is corrected when the file changes. A retained copy
+  of such a file may carry "Plasma AI" in those fields; its index page then says
+  in which fields the copy differs from the published file and that the
+  published file names people there. A name printed as the author of a cited
+  outside work stays. An agent reviewer is named by role and model, as
+  [[verification]] "Independence and the assignment" states for review records.
 
 #### Page layout
 

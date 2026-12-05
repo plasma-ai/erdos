@@ -3,7 +3,7 @@ name: set_systems
 title: "Set Systems, Designs and Hypergraphs"
 desc: "Sources filed under Set Systems, Designs and Hypergraphs, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-05T06:53:35Z
 ---
 
 # Set Systems, Designs and Hypergraphs
@@ -250,6 +250,12 @@ sparse k-critical uniform hypergraphs of arbitrary girth.
 
 [[set_systems/kostochka_1999_systems_small_sets_no_large_subsystems/_index|kostochka_1999_systems_small_sets_no_large_subsystems/]]: Shows that for each fixed r the least number of r-sets forcing a Δ-system of
 k sets is k^r + o(k^r) as k grows, and bounds the error term from above.
+
+[[set_systems/kostochka_2002_transversals_uniform_hypergraphs_property_p_2/_index|kostochka_2002_transversals_uniform_hypergraphs_property_p_2/]]: Proves that an r-uniform family in which every p members have a two-point
+transversal has transversal number at most (3√3/4)r/(√p − o(√p)) when
+p < 0.01r^{2/3} (Theorem 1), through a small-witness form (Theorem 2), and
+quotes the 1992 general bounds of Erdős, Fon-Der-Flaass, Kostochka and Tuza
+as Theorem A.
 
 [[set_systems/kullmann_2011_constraint_satisfaction_clausal_form/_index|kullmann_2011_constraint_satisfaction_clausal_form/]]: Kullmann's report on clausal constraint satisfaction with non-boolean variables: matching lean kernels, autarkies and satisfiability in polynomial time at bounded maximal deficiency, minimally unsatisfiable clause-sets of deficiency 1, and the hermitian-defect bound.
 

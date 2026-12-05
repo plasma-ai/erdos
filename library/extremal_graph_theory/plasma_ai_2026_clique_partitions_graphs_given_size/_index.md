@@ -8,7 +8,7 @@ desc: |
   Comparator check and kernel replay of it and a graded statement review.
 license: Apache-2.0
 created: 2026-11-10T18:16:05Z
-updated: 2026-12-05T03:56:21Z
+updated: 2026-12-05T07:00:01Z
 ---
 
 # Uniform asymptotics of clique partitions of graphs of given size
@@ -36,15 +36,16 @@ source version inspected is commit
 tree is held in the
 [[extremal_graph_theory/plasma_ai_2026_clique_partitions_graphs_given_size/evidence/_index|evidence folder]].
 
-The formalization is Plasma AI's. The source's `formalization.yaml` names
-members of Plasma AI's staff as its author and maintainers. It records that
-GPT-6.1 Sol and GPT-6 Astra, in Codex, and Claude Opus 5.5, in Claude Code,
-found the proof and produced the Lean formalization under human direction. The
-source declares Apache-2.0 in `formalization.yaml` and includes the license in
-`LICENSE`. Its vendored import closure of `Graphon.Compactness`, from Cameron
-Freer's graphon library, keeps its own Apache-2.0 license and a provenance
-README listing every change of the port. These notices were read on 2026-11-10;
-this card records their terms without changing their attribution.
+The formalization is Plasma AI's. The repository's published
+`formalization.yaml`, read on 2026-12-05, names Plasma AI as its author and
+responsible maintainer. It records that GPT-6.1 Sol and GPT-6 Astra, in Codex,
+and Claude Opus 5.5, in Claude Code, found the proof and produced the Lean
+formalization under human direction. The source declares Apache-2.0 in
+`formalization.yaml` and includes the license in `LICENSE`. Its vendored import
+closure of `Graphon.Compactness`, from Cameron Freer's graphon library, keeps
+its own Apache-2.0 license and a provenance README listing every change of the
+port. These notices were read on 2026-11-10; this card records their terms
+without changing their attribution.
 
 ## Results and scope
 

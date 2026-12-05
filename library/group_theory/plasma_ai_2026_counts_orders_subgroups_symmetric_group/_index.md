@@ -2,13 +2,13 @@
 name: group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group
 title: Counts and orders of subgroups of the symmetric group
 desc: |
-  Plasma AI's separate Lean development stating that the number of subgroups
+  Plasma AI's separate Lean development proving that the number of subgroups
   of S_n is asymptotic to Sarid's leading term and that the order of a
-  uniformly random subgroup obeys a Gaussian law; held here, with a graded
-  statement review filed and no replay yet.
+  uniformly random subgroup obeys a Gaussian law; accepted here on its
+  replayed build and a graded statement review.
 license: Apache-2.0
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T07:53:40Z
 ---
 
 # Counts and orders of subgroups of the symmetric group
@@ -17,23 +17,20 @@ updated: 2026-12-05T06:41:47Z
 
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/count_asymptotic|count_asymptotic]]: The number of subgroups of S_n divided by Sarid's leading term L_n tends to
 1, and is eventually at least (1 - delta) L_n with no upper count; stated
-in the separate Lean formalization, statement-reviewed and not yet replayed
-here.
+and proved in the separate Lean formalization.
 
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/_index|evidence/]]: The held Lean formalization of the Problem 1162 count asymptotic and order
-laws, as its repository's tree at the pinned commit, with the inputs and
-records of a graded statement review and the reproduction script for its
-replay, which has not been run.
+laws, as its repository's tree at the pinned commit, with statement-review
+inputs and this corpus's verification records.
 
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/order_concentration|order_concentration]]: For a uniformly random subgroup H of S_n, log_2 |H| / n tends to 3/8 in
-probability; stated in the separate Lean formalization as a lower count and
-as a consequence of the count asymptotic, statement-reviewed and not yet
-replayed here.
+probability; stated and proved in the separate Lean formalization as a lower
+count and as a consequence of the count asymptotic.
 
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/order_gaussian_law|order_gaussian_law]]: For a uniformly random subgroup H of S_n, (log_2 |H| - mu_n)/sigma_n
 converges in distribution to the standard normal law, with explicit mu_n
-and sigma_n; stated in the separate Lean formalization with a lower-count
-form and a conditional form, statement-reviewed and not yet replayed here.
+and sigma_n; stated and proved in the separate Lean formalization with a
+lower-count form and a conditional form.
 
 ***
 
@@ -242,13 +239,17 @@ and the axioms of the seven theorems and of selected supporting results. A
 text search of the sources made here on 2026-12-05 found no `sorry` outside
 `Challenge.lean`, no `axiom` declaration and no `native_decide`.
 
-A graded statement review is filed in the
+The corpus's
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/replay_receipt|build and replay receipt]]
+of 2026-12-05 records its own successful pinned build, Comparator and
+empty-environment kernel replay of the seven targets, each closure with the
+three standard axioms and no other. A graded statement review is filed in the
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/_index|statement fidelity record]]:
 the reviewer's verdict is refutation-failed, and the review and both of its
 grades find that each of the seven targets says what its result page says and
-that the claim is full against the problem's Statement. No replay of the tree
-has been run here, and the card holds no build and replay receipt, so the
-seven results are not accepted by any check of this corpus.
+that the claim is full against the problem's Statement. These records support
+acceptance of the seven results, without a numerical tier. They do not review
+the paper proofs and orbit notes in the source's `blueprint/`.
 
 **Read status.** Claims checked. The README, `formalization.yaml`,
 `comparator.json`, `Challenge.lean`, `Solution.lean`,
@@ -256,9 +257,11 @@ seven results are not accepted by any check of this corpus.
 configuration were read on 2026-12-05, and the seven statements and four
 definitions of `Challenge.lean` were read clause by clause against the result
 pages; the definitions in `Erdos1162/Statement.lean` were found textually
-identical to those of `Challenge.lean`. The proofs were not checked, and nothing
-was built. The paper proofs and orbit notes in `blueprint/` are accepted by no
-check here.
+identical to those of `Challenge.lean`. The proofs were not read line by line:
+the tree holds 1,140 Lean files with 174,105 lines, and the kernel is the
+check of those. The paper proofs and orbit notes in `blueprint/` are
+accepted by no check here. That source inspection is separate from the
+independent statement review and the mechanical verification linked above.
 
 ## Bears on
 

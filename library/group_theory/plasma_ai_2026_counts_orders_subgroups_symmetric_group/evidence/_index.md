@@ -2,18 +2,17 @@
 name: group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence
 desc: |
   The held Lean formalization of the Problem 1162 count asymptotic and order
-  laws, as its repository's tree at the pinned commit, with the inputs and
-  records of a graded statement review and the reproduction script for its
-  replay, which has not been run.
+  laws, as its repository's tree at the pinned commit, with statement-review
+  inputs and this corpus's verification records.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T07:53:40Z
 ---
 
 # group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence
 
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/_index|..]]
 
-[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/_index|verify/]]: Statement-fidelity record for the seven Problem 1162 targets; no replay receipt yet.
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/_index|verify/]]: Kernel replay and statement-fidelity records for the seven Problem 1162 targets.
 
 ***
 
@@ -37,12 +36,12 @@ second grade are filed under
 verdict refutation-failed, and the claim found full against the problem's
 Statement.
 
-No replay of the tree has been run here, and this folder holds no build and
-replay receipt; it is to be filed under `verify/` by the route of
-`docs/verification.md` "A separate Lean formalization".
+The
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/replay_receipt|build and replay receipt]]
+of 2026-12-05 is filed under `verify/` as well.
 
-The reproduction script is [util/replay.sh](util/replay.sh); it has not been
-run. From the corpus root, give it a fresh scratch directory:
+The reproduction script is [util/replay.sh](util/replay.sh). From the corpus
+root, give it a fresh scratch directory:
 
 ```sh
 bash library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/util/replay.sh WORKDIR
@@ -57,8 +56,11 @@ environment, prints the axioms, builds the library and runs the tree's own
 `scripts/StatementCheck.lean`, which imports modules outside the targets'
 closures. It uses the corpus's shared
 [Replay.lean](../../../number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/Replay.lean).
-The tree holds about 174,000 lines of Lean in 1,140 files, about six times the
-Problem 1131 formalization, so the run will take much longer than that one;
-run one build at a time and allow tens of GB of disk. A successful run checks
-the formal proof terms; it does not by itself check that their statements
-express the intended mathematics.
+The tree holds about 174,000 lines of Lean in 1,140 files. With Mathlib's
+prebuilt cache the whole run, the fetching included, took about an hour on the
+machine of the receipt; run one build at a time and allow tens of GB of disk. A
+successful run checks the formal proof terms; it does not by itself check that
+their statements express the intended mathematics.
+
+These records follow the route of `docs/verification.md` "A separate Lean
+formalization".

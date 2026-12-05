@@ -7,7 +7,7 @@ desc: |
   in that cell; the two-color refutation of the infinite sums-and-products
   question, and by an authored substitution a disproof of Problem 1198.
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-07T20:53:42Z
+updated: 2026-12-05T07:35:15Z
 ---
 
 ***
@@ -81,7 +81,9 @@ expression, so $B\in[J_t]^\omega$; a finite product of distinct $b_i$ is a
 product of $2r\ge2$ distinct $a_s$, and $b_i+b_j$ for $i\ne j$ is a sum of
 two products over disjoint index sets, so $FP(B)\cup PS(B)\subseteq J_t$,
 against the theorem. Hence the theorem disproves Problem 1198 as
-erdosproblems.com states it; the problem page records the derivation.
+erdosproblems.com states it; the problem's claim page for this theorem,
+[[../wiki/problems/ramsey_theory/E1198/claims/1980_07_01_hindman|Hindman 1980]],
+records the derivation.
 
 **Source.** N. Hindman, Partitions and sums and products---two
 counterexamples, J. Combinatorial Theory Ser. A 29 (1980), no. 1, 113--120,
@@ -146,8 +148,9 @@ page names it as the paper's finite-unions form).
 - [[../wiki/problems/ramsey_theory/E1198/_index|Problem 1198]]: the two-coloring result
   the erdosproblems.com thread restates in its own notation, the printed
   statement being equivalent to that restatement; with the substitution
-  $b_i=a_{2i}a_{2i+1}$, made on the problem page, it disproves the problem
-  from a source read at statement depth.
+  $b_i=a_{2i}a_{2i+1}$, written out on the problem's
+  [[../wiki/problems/ramsey_theory/E1198/claims/1980_07_01_hindman|claim page for this theorem]],
+  it disproves the problem from a source read at statement depth.
 - [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: the two-color refutation of
   the problem's infinite version, all finite sums and products of an
   infinite set in one class; erdosproblems.com and the 1979 survey report the

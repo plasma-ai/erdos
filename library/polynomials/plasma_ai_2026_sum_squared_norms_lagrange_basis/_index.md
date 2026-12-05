@@ -8,7 +8,7 @@ desc: |
   build and a graded statement review.
 license: Apache-2.0
 created: 2026-12-02T22:56:00Z
-updated: 2026-12-05T03:56:21Z
+updated: 2026-12-05T07:00:01Z
 ---
 
 # The sum of squared L² norms of the Lagrange basis on [-1, 1]
@@ -38,15 +38,16 @@ public since 1 December 2026. The source version inspected is commit
 tree is held in the
 [[polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence/_index|evidence folder]].
 
-The formalization is Plasma AI's. The source's `formalization.yaml` names a
-member of Plasma AI's staff as its author. It records that GPT-6.2 Sol and
-GPT-6.2 Astra, in Codex, and Claude Opus 5.5 and Claude Fable 5.2, in Claude
-Code, developed the two paper proofs in `blueprint/` and produced the Lean
-formalization, under human direction. The README says that Plasma AI developed
-the paper proofs and wrote the Lean formalization with AI agents and has
-reviewed the proof internally; the source records no independent review. The
-source declares Apache-2.0 in `formalization.yaml` and includes the license in
-`LICENSE`. It vendors no library. These notices were read on 2026-12-02.
+The formalization is Plasma AI's. The repository's published
+`formalization.yaml`, read on 2026-12-05, names Plasma AI as its author. It
+records that GPT-6.2 Sol and GPT-6.2 Astra, in Codex, and Claude Opus 5.5 and
+Claude Fable 5.2, in Claude Code, developed the two paper proofs in `blueprint/`
+and produced the Lean formalization, under human direction. The README says that
+Plasma AI developed the paper proofs and wrote the Lean formalization with AI
+agents and has reviewed the proof internally; the source records no independent
+review. The source declares Apache-2.0 in `formalization.yaml` and includes the
+license in `LICENSE`. It vendors no library. These notices were read on
+2026-12-02.
 
 ## Results and scope
 

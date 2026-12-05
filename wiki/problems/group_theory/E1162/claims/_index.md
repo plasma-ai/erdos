@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 1162, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-12-05T06:41:02Z
+updated: 2026-12-05T07:53:26Z
 ---
 
 # problems/group_theory/E1162/claims
@@ -15,9 +15,9 @@ updated: 2026-12-05T06:41:02Z
 letters equals an explicit coefficient expression, up to an exponentially
 small relative error.
 
-[[problems/group_theory/E1162/claims/2026_12_05_plasma_ai|2026_12_05_plasma_ai]]: Plasma AI's separate Lean development stating that the number of subgroups
-of $S_n$ divided by Sarid's leading term tends to 1 and that the order of a
-uniformly random subgroup obeys a Gaussian law; pending, with a graded
-statement review filed and no replay made here.
+[[problems/group_theory/E1162/claims/2026_12_05_plasma_ai|2026_12_05_plasma_ai]]: Plasma AI's Lean proof that the number of subgroups of $S_n$ divided by
+Sarid's leading term tends to 1, without his rate, and that the order of a
+uniformly random subgroup obeys a Gaussian law; accepted on its replayed Lean
+proof and a graded statement review.
 
 ***

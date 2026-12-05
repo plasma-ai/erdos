@@ -4,10 +4,9 @@ title: Subgroups of the symmetric group counted against Sarid's leading term
 desc: |
   The number of subgroups of S_n divided by Sarid's leading term L_n tends to
   1, and is eventually at least (1 - delta) L_n with no upper count; stated
-  in the separate Lean formalization, statement-reviewed and not yet replayed
-  here.
+  and proved in the separate Lean formalization.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T07:53:40Z
 ---
 
 ***
@@ -77,11 +76,14 @@ lower-bound construction, orbit-deletion method and boundedness induction.
 **Read status.** Claims checked: the two target statements and the definitions
 they reach were read clause by clause in `Challenge.lean` on 2026-12-05 against
 the Statement above, and the definitions of `Erdos1162/Statement.lean` were
-compared with them. The proofs were not read, and nothing was built. The
-graded
+compared with them. The proofs were not read line by line. The
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/replay_receipt|mechanical receipt]]
+records the build, Comparator, the empty-environment kernel replay and the
+standard-axiom closure of both targets. The graded
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/_index|statement review]]
-of 2026-12-05 finds both targets faithful to the Statement above. No replay of
-the tree has been run here, so no check of this corpus accepts the result.
+of 2026-12-05 finds both targets faithful to the Statement above. Together they
+support acceptance of this external result, with no numerical tier. The paper
+proofs in the project's `blueprint/` are accepted by no check here.
 
 **Bears on.**
 

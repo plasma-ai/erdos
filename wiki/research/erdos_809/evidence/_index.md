@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-25T01:21:28Z
-updated: 2026-12-05T03:56:09Z
+updated: 2026-12-05T06:59:51Z
 ---
 
 # research/erdos_809/evidence
@@ -26,23 +26,23 @@ over Mathlib alone with a deliberate `sorry` in place of the proof;
 and lake files with their own Lean and Mathlib pins; and, under `paper/`, the
 write-up of the seven-cycle proof with further bounds at higher edge
 densities, `c7_threshold.tex` and its compiled `c7_threshold.pdf`, under the
-project's Apache License 2.0 (`LICENSE`). The retained `formalization.yaml`
-differs from the published file in two fields, `authors` and
-`responsible_maintainers`: the published file names people there, members of
-Plasma AI's staff, and the retained copy says Plasma AI. Nothing else in it
-differs. They are retained bytes, not pages, and are not built here: a `sorry`
-cannot live in the accepted Lean closure, and the proof development itself is
-ported under `lean/Erdos/Library/Problem809/` as the
-[formalization account](../formalization.md) describes.
+project's Apache License 2.0 (`LICENSE`). They are retained bytes, not pages,
+and are not built here: a `sorry` cannot live in the accepted Lean closure, and
+the proof development itself is ported under `lean/Erdos/Library/Problem809/`
+as the [formalization account](../formalization.md) describes.
 
-The files are those of the project's repository,
+The files other than `formalization.yaml` are those of the project's repository,
 <https://github.com/plasma-ai/erdos-809>, at commit `dfc1cd9` of 19 October
 2026 (UTC), compared on 2026-10-19. Since commit `ed2155f`, the one the port is
 of, the project has moved to Lean and Mathlib `v4.35.0-rc3` and to Lean's module
 system: `Challenge.lean` and `Solution.lean` differ from `ed2155f` only in their
 module headers, public imports and exposed sections, so the compared statement
-is unchanged, and `comparator.json` is the same. The lake files and
-`formalization.yaml` are those of `dfc1cd9`; the registry entry
+is unchanged, and `comparator.json` is the same. The lake files are those of
+`dfc1cd9`. `formalization.yaml` is the repository's file as published on
+2026-12-05, at commit `bc0cc9f` of its `main`. It differs from the file of
+`dfc1cd9` in two fields only: `authors`, where `dfc1cd9`'s file names one
+person, and `responsible_maintainers`, where it names two; the published file
+names Plasma AI in each. The registry entry
 PALOMAR-2026-09-30-000004 registered the `formalization.yaml` of `0f27743`,
 which names one responsible maintainer where `dfc1cd9`'s names two. The README
 has since gained the registry entry, a link to the write-up and a paragraph on

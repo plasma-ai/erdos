@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:25Z
+updated: 2026-12-05T07:25:23Z
 ---
 
 # Problem 644
 
 [[problems/set_systems/_index|..]]
 
-[[problems/set_systems/E0644/claims/_index|claims/]]: The 1 claim page of Problem 644, one per claimant's result; the problem's standing derives from them.
+[[problems/set_systems/E0644/claims/_index|claims/]]: The 2 claim pages of Problem 644, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -53,7 +53,7 @@ https://www.erdosproblems.com/644.
 
 ## Current assessment
 
-The status above is the erdosproblems.com label. One claim page,
+The status above is the erdosproblems.com label. One of the two claim pages,
 [[problems/set_systems/E0644/claims/1992_01_01_erdos_fon_der_flaass_kostochka_tuza|the exact values of Erdős, Fon-Der-Flaass, Kostochka and Tuza]],
 records the refereed values $f(k,3)=2k$, $f(k,4)=\lceil3k/2\rceil$,
 $f(k,5)=\lceil5k/4\rceil$ and $f(k,6)=k$, an accepted partial claim that
@@ -83,14 +83,44 @@ $f(k,r)\le2k$
 and, through a derivation on the result page of their
 [[../library/set_systems/bucic_et_al_2019_covering_graphs_by_monochromatic_trees_helly_type_results_hypergraphs/theorem_5_7|Theorem 5.7]],
 $\liminf_{k\to\infty}f(k,r)/k\ge1/(\sqrt r-1)$, about $0.608$ for $r=7$;
-neither shows that $f(k,r)/k$ converges. These bounds settle neither
+neither shows that $f(k,r)/k$ converges. Kostochka (*Transversals in uniform
+hypergraphs with property $(p,2)$*, Combinatorica 22 (2002), 275--285) quotes
+the general bounds of [EFKT92], which was not read here, as his
+[[../library/set_systems/kostochka_2002_transversals_uniform_hypergraphs_property_p_2/theorem_a|Theorem A]]
+(p. 276): $f(k,r)>k/\sqrt r$ for all $k$ and $r$, and
+$f(k,r)\le2\lceil k/(\lfloor\sqrt r\rfloor-1)\rceil$ for $k>r>4$. The upper
+bound is $2\lceil k/2\rceil$ for $9\le r\le15$ and at most
+$2\lceil k/3\rceil$ for $r\ge16$. As printed it can hold only for families
+of at least $r$ sets: fewer sets satisfy the hypothesis vacuously, so
+$r-1$ disjoint sets give $f(k,r)\ge r-1$, and the bound is read with that
+floor. The same holds for the bound $2k$ above, which Bucić, Korándi and
+Sudakov prove for collections of at most $r$ sets. His own
+[[../library/set_systems/kostochka_2002_transversals_uniform_hypergraphs_property_p_2/theorem_1|Theorem 1]]
+(p. 276) gives $f(k,r)\le\frac{3\sqrt3}{4}\,k/(\sqrt r-o(\sqrt r))$ whenever
+$r<0.01k^{2/3}$, with an error term the paper does not make explicit, so it
+gives no value at any fixed $r$. These bounds settle neither
 question, so they have no claim pages. The project's notes on these sources
 are in
 [[research/erdos_644/_index|the Problem 644 research folder]].
 
+Plasma AI's partial claim, on the
+[[problems/set_systems/E0644/claims/2026_10_19_plasma_ai|Plasma AI claim page]],
+proves that every family of sets of size at most $k$ with
+$\tau>\lceil3k/4\rceil+1$ has at most nine members with no two-point
+transversal, and hence that $f(k,r)\le\max\{\lceil3k/4\rceil+1,r-1\}$ for
+every $r\ge9$, so $\limsup_{k\to\infty}f(k,r)/k\le3/4$. It improves the
+explicit published record for $9\le r\le15$ only: there it lowers the upper
+coefficient $7/8$, which Theorem 2 of Fon-Der-Flaass, Kostochka and Woodall
+gives for every $r\ge7$, while for $r\ge16$ Theorem A(ii) as Kostochka quotes
+it is smaller. It is author-recorded and pending, and it settles neither
+question.
+
 The assessment covers the library sources linked here, whose proofs were read
-for structure only; no wider literature search is recorded, and nothing here
-is independently reviewed.
+for structure only; beyond them, the one literature search recorded is that
+of 2026-12-05 for work after 2002, described on Plasma AI's claim page.
+Plasma AI's proof is the only one examined here, by a second reader whose
+report is filed with its claim page; no proof has had a graded independent
+review.
 
 ## Research
 
@@ -121,6 +151,11 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2/lemma_1|fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2 / lemma_1]]
 - [[../library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2/theorem_1|fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2 / theorem_1]]
 - [[../library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2/theorem_2|fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2 / theorem_2]]
+- [[../library/set_systems/kostochka_2002_transversals_uniform_hypergraphs_property_p_2/_index|kostochka_2002_transversals_uniform_hypergraphs_property_p_2]]
+- [[../library/set_systems/kostochka_2002_transversals_uniform_hypergraphs_property_p_2/question_p276|kostochka_2002_transversals_uniform_hypergraphs_property_p_2 / question_p276]]
+- [[../library/set_systems/kostochka_2002_transversals_uniform_hypergraphs_property_p_2/theorem_1|kostochka_2002_transversals_uniform_hypergraphs_property_p_2 / theorem_1]]
+- [[../library/set_systems/kostochka_2002_transversals_uniform_hypergraphs_property_p_2/theorem_2|kostochka_2002_transversals_uniform_hypergraphs_property_p_2 / theorem_2]]
+- [[../library/set_systems/kostochka_2002_transversals_uniform_hypergraphs_property_p_2/theorem_a|kostochka_2002_transversals_uniform_hypergraphs_property_p_2 / theorem_a]]
 - [[../library/set_systems/tuza_1985_critical_hypergraphs_intersecting_set_pair_systems/_index|tuza_1985_critical_hypergraphs_intersecting_set_pair_systems]]
 - [[../library/set_systems/tuza_1985_critical_hypergraphs_intersecting_set_pair_systems/lemma_4|tuza_1985_critical_hypergraphs_intersecting_set_pair_systems / lemma_4]]
 - [[../library/set_systems/tuza_1985_critical_hypergraphs_intersecting_set_pair_systems/theorem_17|tuza_1985_critical_hypergraphs_intersecting_set_pair_systems / theorem_17]]

@@ -11,14 +11,14 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-05T07:35:06Z
 ---
 
 # Problem 1198
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E1198/claims/_index|claims/]]: The 1 claim page of Problem 1198, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E1198/claims/_index|claims/]]: The 2 claim pages of Problem 1198, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -53,17 +53,25 @@ it, two comments of the erdosproblems.com thread (16 April 2026) deduce a
 $2$-coloring of $\mathbb{N}$ under which no infinite $A$ has all its multilinear
 expressions in one class. The deduction is elementary given Smith's statements.
 It is rewritten below as an authored derivation from those statements as the
-thread quotes them. erdosproblems.com adopted the disproof, crediting the
+paper prints them. erdosproblems.com adopted the disproof, crediting the
 counterexample to Smith [Sm95] in its commentary (page last edited 17 April
 2026). The community database records it (24 April 2026). The claim page
 [[problems/ramsey_theory/E1198/claims/1995_10_01_smith|Smith 1995]] records the
 theorem, the thread's deduction and the acceptance evidence, and the frontmatter
-standing is derived from it. Smith's paper is not held, although the Crossref
-record carries the publisher's open-archive license. The statements used from
-Smith are the thread's restatements, second-hand and marked as such below. The
+standing is derived from it. No file of Smith's paper is held, since the
+publisher's open-archive user license that the Crossref record lists does not
+permit redistribution. The paper was read in full on its page images, and the
+statements used from it are checked against the print below. The
 thread's first comment judged that Hindman's 1980 theorem [Hi80] does not settle
-the problem. Erdős's own guess was "no", "but no counterexample is in sight"
-([Er80], p. 104).
+the problem. It overlooked that the theorem can be applied to the set of
+two-term products $a_{2i}a_{2i+1}$, whose elements, finite products and
+pairwise sums are all multilinear expressions of $A$: by that substitution, an
+authored derivation, Theorem 2.14 of [Hi80] (p. 117) already answers the
+problem no, and the claim page
+[[problems/ramsey_theory/E1198/claims/1980_07_01_hindman|Hindman 1980]]
+records it. Smith's own introduction says that Erdős's question of 1976 "was
+answered in the negative in 1980 [3]" (p. 77), [3] being [Hi80]. Erdős's own
+guess was "no", "but no counterexample is in sight" ([Er80], p. 104).
 
 **Source.** [erdosproblems.com/1198](https://www.erdosproblems.com/1198),
 accessed 2026-09-18: the problem page (DISPROVED, with the erdosproblems.com
@@ -99,10 +107,18 @@ accessed 2026-09-18.
 - [Sm95] Smith, G. L., Partitions and ($m$ and $n$) sums of products. J.
   Combin. Theory Ser. A 72 (1995), no. 1, 77--94,
   doi:10.1016/0097-3165(95)90029-2 (published October 1995 per the Crossref
-  record; zbMATH 0868.05005, whose review text is not served). Not held; the
-  Crossref record lists the publisher's open-archive license (from 2013), so
-  a browser download should be possible. Its Theorem 3.17 and its two-cell
-  theorem for $(n,m)=(1,2)$ are restated second-hand from the thread.
+  record; zbMATH 0868.05005, whose review text is not served). No file of it
+  is held: the Crossref record lists the publisher's open-archive user
+  license (from 2013), which does not permit redistribution. Read in full on
+  the page images of the publisher's scan; its Theorem 3.17 (p. 94) and the
+  two-cell statement of its introduction (p. 78), the case $r=2$ of that
+  theorem, are checked against the print. Library home:
+  [[../library/ramsey_theory/smith_1995_partitions_m_n_sums_products/_index|smith_1995_partitions_m_n_sums_products]]
+  and its
+  [[../library/ramsey_theory/smith_1995_partitions_m_n_sums_products/theorem_3_17|theorem_3_17]]
+  and
+  [[../library/ramsey_theory/smith_1995_partitions_m_n_sums_products/theorem_p78|theorem_p78]]
+  pages.
 - [Sm01] Smith, G. L., Partitions and ($m$ and $n$) sums of products---two
   cell partition. SIAM J. Discrete Math. (2001),
   doi:10.1137/S0895480198349014. Context (a later two-cell paper by the same
@@ -190,24 +206,33 @@ $a_1<a_2<\ldots$ so that all the multilinear expressions formed from the
 a's are in the same class? One would perhaps guess that the answer is no
 but no counter example is in sight."
 
-**Smith's theorem (second-hand).** Smith's paper was not read; the zbMATH
-record serves no review text and the Crossref and OpenAlex records carry no
-abstract, so the statements below are the thread's restatements and nothing
-more. (a)
-Theorem 3.17, as comment (3) states it: for distinct $m_1,\ldots,m_r$ there
-is a partition of $\mathbb{N}$ into $r$ cells such that no cell contains
-both an $SP_{m_i}$-set and an $SP_{m_j}$-set for $i\ne j$, where
-$SP_n((x_t))$ is the set of sums of $n$ increasing block-products of a
-sequence $x_1<x_2<\cdots$; the reading used below is that an "increasing
-block-product" sum is $\prod_{t\in F_1}x_t+\cdots+\prod_{t\in F_n}x_t$ with
-finite nonempty index sets $F_1<\cdots<F_n$, every element of $F_i$ below
-every element of $F_{i+1}$. (b) The two-cell statement for $(n,m)=(1,2)$,
-as comment (2) states it: a $2$-coloring $X\sqcup Y$ of $\mathbb{N}$ such
-that for any infinite $B$ and $C$ some finite product of distinct elements
-of $B$ is outside $X$ and some sum of two finite products of distinct
-elements of $C$ (all indices distinct) is outside $Y$.
+**Smith's theorems (read in the print).** Smith's paper was read in full on
+its page images; the statements below are the printed ones, and the thread's
+restatements follow from them. For $n\in\mathbb{N}$ and any sequence
+$(x_t)$ in $\mathbb{N}$, increasing or not, Smith defines
+$SP_n((x_t))$ as the set of sums
+$\prod_{t\in F_1}x_t+\cdots+\prod_{t\in F_n}x_t$ over finite nonempty
+$F_1,\ldots,F_n\subseteq\mathbb{N}$ with $\max F_k<\min F_{k+1}$ (p. 77),
+the sums of $n$ "increasing block-products" of the thread; $SP_1$ is the set
+of finite products (p. 90). (a)
+[[../library/ramsey_theory/smith_1995_partitions_m_n_sums_products/theorem_3_17|Theorem 3.17]]
+(p. 94): for $m_1,\ldots,m_r\in\mathbb{N}$ with $m_i\ne m_j$ whenever
+$i\ne j$ there is a partition $\mathbb{N}=A_1\cup\cdots\cup A_r$ such that,
+whenever $SP_{m_i}((x_t))\subseteq A_j$ for a sequence $(x_t)$ in
+$\mathbb{N}$, $i=j$. In particular no cell contains
+both an $SP_{m_i}$-set and an $SP_{m_j}$-set for $i\ne j$, the form in which
+comment (3) states it. (b) The two-cell statement of the introduction
+([[../library/ramsey_theory/smith_1995_partitions_m_n_sums_products/theorem_p78|p. 78]]),
+the case $r=2$ of Theorem 3.17: for $m\ne n$ there is a two-cell partition
+of $\mathbb{N}$ with no $SP_n$-system in one cell and no $SP_m$-system in the
+other. At $(n,m)=(1,2)$ it gives a $2$-coloring $X\sqcup Y$ of $\mathbb{N}$
+such that for any infinite $B$ and $C$ some product of elements of $B$ over
+a finite nonempty index set is outside $X$ and some sum
+$\prod_{t\in F_1}c_t+\prod_{t\in F_2}c_t$ with $\max F_1<\min F_2$ is outside
+$Y$; comment (2)'s form, with the indices only required to be distinct,
+follows.
 
-**Authored derivation (made here; valid given the statements above).**
+**Authored derivation (made here from the printed statements above).**
 Suppose $A=\{a_1<a_2<\cdots\}$ is infinite and all its multilinear
 expressions lie in one color class $\mathcal C$. From (a) with $r=2$,
 $m_1=2$, $m_2=3$: every element of $SP_2((a_t))$ is
@@ -225,10 +250,10 @@ $\mathcal C=Y$, every such sum of two products lies in $Y$, against (b).
 Either way no such $A$ exists, so the answer to the erdosproblems.com question
 is no. Both routes use only that the configurations named above are multilinear
 expressions of $A$ other than single terms; nothing about Smith's proof is
-used or checked. By contrast, when every $S_i$ is a singleton the
-expressions are the finite sums, which Hindman's theorem makes monochromatic
-for some infinite $A$; the products are what destroy the partition
-regularity.
+used, and the library's theorem page records how far it was followed. By
+contrast, when every $S_i$ is a singleton the expressions are the finite sums,
+which Hindman's theorem makes monochromatic for some infinite $A$; the
+products are what destroy the partition regularity.
 
 **Hindman's theorem (first-hand).**
 [[../library/ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/theorem_2_14|Theorem 2.14]]
@@ -242,7 +267,20 @@ This is the result the thread's first comment restates in its own notation,
 and the printed statement is equivalent to that restatement. The comment
 judged it not to settle the problem because the theorem requires $A$ itself
 inside the cell. Under the erdosproblems.com wording before April 2026, with the
-$a_i$ required in the class, the theorem applies directly.
+$a_i$ required in the class, the theorem applies directly. Under the present
+wording it applies to the two-term products instead: if all multilinear
+expressions of $A$ other than the single terms lie in $J_t$, then
+$B=\{a_{2i}a_{2i+1}:i\ge1\}$ is an infinite subset of $J_t$, a product of
+$m\ge1$ distinct elements of $B$ is a product of the $a_s$ over $2m$ distinct
+indices, and a sum of two distinct elements is a sum of two products over
+disjoint pairs of indices, so $FP(B)\cup PS(B)\subseteq J_t$, against the
+theorem. The comment overlooked this freedom to apply the theorem to $B$,
+whose elements, finite products and pairwise sums are all values of permitted
+expressions of $A$. The claim page
+[[problems/ramsey_theory/E1198/claims/1980_07_01_hindman|Hindman 1980]]
+writes out this derivation beside Smith's claim page, and Smith's
+introduction (p. 77) says that the question was answered in the negative in
+1980, citing [Hi80].
 
 **Search scope.** On 2026-09-18 none of the routes below showed a text of
 Smith's theorem beyond the thread's quotations, a dispute of the deduction,
@@ -267,11 +305,11 @@ or a second source for the disproof.
 
 Not searched: MathSciNet, Google Scholar, X. Not held: [Sm95], [Sm01].
 
-**Remaining gaps.** (1) Smith's theorem is second-hand: the definition of
-$SP_n$ and the two statements are as the thread quotes them, and the
-derivation from them is valid only for those statements; the reopening
-condition is Smith's text read (JCTA 72 (1995), 77--94; the open-archive
-license suggests a browser download). (2) No formal statement exists; the
+**Remaining gaps.** (1) Smith's Theorem 3.17 and its two-cell case are read
+in the print at the depth of claims checked, and the derivation follows from
+them; the proof of Theorem 3.17 was followed given Smith's Theorem 3.16 and
+Corollary 2.5, whose proofs were read and not checked, and nothing of it is
+independently reviewed. (2) No formal statement exists; the
 derivation from Smith's statements is authored here. (3) Theorem 3.1 of
 Hindman's 1974 paper (p. 9) and Theorem 2.14 of the 1980 paper (p. 117) are
 read first-hand, the latter's proof (pp. 117--118) for structure only and not
@@ -296,5 +334,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/hindman_1974_finite_sums_sequences_within_cells_partition_n/theorem_3_1|hindman_1974_finite_sums_sequences_within_cells_partition_n / theorem_3_1]]
 - [[../library/ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/_index|hindman_1980_partitions_sums_products_two_counterexamples]]
 - [[../library/ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/theorem_2_14|hindman_1980_partitions_sums_products_two_counterexamples / theorem_2_14]]
+- [[../library/ramsey_theory/smith_1995_partitions_m_n_sums_products/_index|smith_1995_partitions_m_n_sums_products]]
+- [[../library/ramsey_theory/smith_1995_partitions_m_n_sums_products/theorem_3_17|smith_1995_partitions_m_n_sums_products / theorem_3_17]]
+- [[../library/ramsey_theory/smith_1995_partitions_m_n_sums_products/theorem_p78|smith_1995_partitions_m_n_sums_products / theorem_p78]]
 
 <!-- END problem library links -->

@@ -2,7 +2,7 @@
 name: group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity
 desc: Independent statement-fidelity review of the seven Problem 1162 targets, with its grade of record and a second grade.
 created: 2026-12-05T06:41:47Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T07:53:40Z
 ---
 
 # group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity
@@ -18,6 +18,11 @@ five assignment defects resolved.
 grading: that the reviewer's model is one of the systems the source names
 as contributors to the Lean formalization. The grade stands, with one
 stated limit.
+
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/grade_addendum_elaboration|grade_addendum_elaboration]]: The grader of record's ruling of 2026-12-05 on the output of the one check
+its grade said only compiling could settle: the elaborated terms of the
+count benchmark and of one target, printed in the built tree. Every
+criterion the grade set is confirmed, and the grade stands.
 
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/grade_second|grade_second]]: A second grade, kept beside the grade of record: pass for the
 statement-fidelity report on the seven Problem 1162 targets, with the
@@ -45,10 +50,9 @@ filed as they were returned except for the changes listed below:
 - [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/grade_second|grade_second]],
   a second grade, kept beside it as a second judgment.
 
-The record checks what the seven target statements say. It checks no proof.
-No replay of the tree has been run, and the card holds no replay receipt, so
-the record accepts nothing: the claim stays `claimed` until a replay receipt
-is filed and Plasma AI signs off.
+The record checks what the seven target statements say. It checks no proof:
+the card's [replay receipt](../replay_receipt.md) of 2026-12-05 checks the
+proof terms, and the claim is accepted on the two records together.
 
 ## Subject custody
 
@@ -213,6 +217,19 @@ numerals, natural division only for `n / 2` and `n % 2`, `subst` at
 `1 / 6` would refute the concentration row or the benchmark, and a
 non-computing example would show the dummy value of `subst`.
 
+The check was run on the built tree on 2026-12-05. The tree's own statement
+check, which contains the example, compiled in the replay, and the two prints
+were compiled after it ([file](../../util/ElabCheck.lean),
+[output](../elaboration_check_output.txt)); the
+[receipt](../replay_receipt.md) records the step. The grader of record ruled
+on the output in a second [addendum](grade_addendum_elaboration.md). Natural
+division occurs only in `n / 2` and `n % 2`. The quotients $1/2$, $1/6$,
+$1/384$ and $3/8$ and the quotient by $n$ are real divisions. `subst` is at
+`τ := Unit`, `S := ℝ`. `exp` is applied at the reals through their
+rational-algebra structure; the output does not unfold `exp`, so the division
+inside it rests on the grader's reading of the library source. Nothing in the
+output bears on a row of the grade, which stands.
+
 ## Changes the filing made
 
 - `review.md` and `grade.md`: `scripts/review/file_record.py` put a
@@ -221,8 +238,9 @@ non-computing example would show the dummy value of `subst`.
 - `grade_second.md`: a frontmatter block with `title` and `desc` and the
   separator after the first heading were added by hand, in the same form; its
   `name` line is left to the wiki tool.
-- `grade_addendum.md`, written afterwards by the grader of record: the same
-  block and separator, added by hand.
+- `grade_addendum.md` and `grade_addendum_elaboration.md`, written
+  afterwards by the grader of record: the same block and separator, added by
+  hand.
 
 No other byte of the three records changed.
 
@@ -230,6 +248,9 @@ No other byte of the three records changed.
 
 On the claim page, Covers sentences 2, 5 and 6 carry the grade of record's
 replacements, word for word; the grade states that its verdict holds with them.
-The Claim paragraph is the reviewed text. The problem page's Statement and
+The Claim paragraph is the reviewed text except for its one status clause,
+which the grade of record ruled immaterial: the reviewed words "states seven
+theorems, with proofs that no check here has replayed" read "states and proves
+seven theorems". The problem page's Statement and
 Formulation and the Statement sections and Source paragraphs of the three
 result pages are the reviewed text.

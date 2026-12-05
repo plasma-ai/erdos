@@ -3,7 +3,7 @@ name: group_theory
 title: "Group Theory"
 desc: "Sources filed under Group Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T07:53:40Z
 ---
 
 # Group Theory
@@ -81,10 +81,10 @@ graph has no infinite complete subgraph are exactly the groups whose
 center has finite index, and then the complete subgraphs have bounded
 size.
 
-[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/_index|plasma_ai_2026_counts_orders_subgroups_symmetric_group/]]: Plasma AI's separate Lean development stating that the number of subgroups
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/_index|plasma_ai_2026_counts_orders_subgroups_symmetric_group/]]: Plasma AI's separate Lean development proving that the number of subgroups
 of S_n is asymptotic to Sarid's leading term and that the order of a
-uniformly random subgroup obeys a Gaussian law; held here, with a graded
-statement review filed and no replay yet.
+uniformly random subgroup obeys a Gaussian law; accepted here on its
+replayed build and a graded statement review.
 
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|plasma_ai_2026_law_uniform_subgroup_orders/]]: Plasma AI's separate Lean development of the order law of a uniformly random
 subgroup of the symmetric group, with bounds on the number of distinct

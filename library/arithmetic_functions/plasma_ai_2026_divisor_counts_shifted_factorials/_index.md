@@ -7,7 +7,7 @@ desc: |
   nondecreasing shift tending to infinity and eventually at most log n.
 license: Apache-2.0
 created: 2026-10-20T18:35:14Z
-updated: 2026-12-05T03:56:21Z
+updated: 2026-12-05T07:00:01Z
 ---
 
 # Divisor counts of shifted factorials
@@ -33,8 +33,8 @@ without its `paper/` folder. The
 has the same proof inputs. Acceptance covers the formalization's statements
 and kernel proofs. The formalization is released under the Apache License 2.0,
 read in the archive's root `LICENSE` on 2026-10-22, whose copyright line is
-left as the license's template placeholder. The repository's
-`formalization.yaml` names a member of Plasma AI's staff as the formalization's
+left as the license's template placeholder. The repository's published
+`formalization.yaml`, read on 2026-12-05, names Plasma AI as the formalization's
 author and records assistance from Claude Code, model `claude-opus-5-5`, with
 parallel proof development. The project claim is attributed to Plasma AI.
 

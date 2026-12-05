@@ -1,0 +1,252 @@
+# Entry for a second reader: nine sets force a 3k/4 bound (Problem 644)
+
+## What is to be checked
+
+A short combinatorial theorem of Plasma AI, proved in about 170 lines of one
+research note of the repository. If it stands, it is to be stated on Problem
+644's page as an upper bound credited to Plasma AI, not as a claim page, since
+it settles neither question of the problem. The page already treats other
+bounds of that kind this way. Say whether the theorem below is proved, exactly
+as written, and whether the corollary for $f(k,r)$ follows from it.
+
+## Definitions
+
+A family $\mathcal H$ is a set of nonempty sets (edges), finite or infinite.
+It has rank at most $k$ if every edge has at most $k$ elements, and it is
+$k$-uniform if every edge has exactly $k$. A transversal is a set of points
+meeting every edge, and $\tau(\mathcal H)$ is the least size of a transversal.
+A two-point transversal is a set of at most two points meeting every edge.
+
+$P_r$ (the note's convention, line 17): every subfamily of at most $r$ edges
+has a two-point transversal.
+
+Problem 644's $f(k,r)$ is the least integer such that every $k$-uniform family
+$A_1,A_2,\ldots$ has $\tau\le f(k,r)$, provided that for every collection of
+$r$ of its members some pair $\{x,y\}$ meets all of them. Under this
+"exactly $r$" convention, a family with fewer than $r$ members satisfies the
+hypothesis vacuously. For a family with at least $r$ members, the hypothesis
+implies $P_9$ whenever $r\ge9$: any at most nine members extend to $r$ members,
+and a two-point transversal of these meets the nine.
+
+## Statement
+
+**Theorem** (the file's statement, lines 220--226 and (3)). Let $k\ge1$. Every
+family $\mathcal H$ of nonempty sets of rank at most $k$ with
+
+$$
+\tau(\mathcal H)>\lceil3k/4\rceil+1
+$$
+
+contains a subfamily of at most nine edges with no two-point transversal.
+Equivalently, $P_9$ implies $\tau(\mathcal H)\le\lceil3k/4\rceil+1$.
+
+**Corollary for Problem 644.** For every $r\ge9$ and $k\ge1$,
+
+$$
+f(k,r)\le\max\{\lceil3k/4\rceil+1,\ r-1\}.
+$$
+
+So $f(k,r)\le\lceil3k/4\rceil+1$ once $\lceil3k/4\rceil\ge r-2$, and
+$\limsup_{k\to\infty}f(k,r)/k\le3/4$ for each fixed $r\ge9$.
+
+The file proves the theorem and the case $r=9$ of the corollary (lines
+244--251, "take the maximum of this right side with eight"). The step to every
+$r\ge9$ is the one-line argument under Definitions; it is not written in the
+file.
+
+An earlier summary of this result stated $f(k,r)\le\lceil3k/4\rceil+1$ for
+every $r\ge9$, without the maximum. That is false for small $k$: $r-1$ pairwise
+disjoint $k$-sets satisfy the hypothesis vacuously and need $r-1$ points.
+
+## What it rests on
+
+Nothing outside the repository and no published theorem. The proof is
+self-contained: a selection lemma, a covering of candidate pairs by six sets,
+and a padding step.
+
+For context only, not as premises, the problem page cites two results of
+Fon-Der-Flaass, Kostochka and Woodall (1999):
+
+- Theorem 2: $f(k,7)\le\lceil7k/8\rceil$ for $k\ge8$;
+- Theorem 1: $f(4q,7)\ge3q+1$ for $q\ge10$.
+
+Their cards are
+`library/set_systems/fon_der_flaass_et_al_1999_transversals_uniform_hypergraphs_property_7_2/theorem_2.md`
+and `.../theorem_1.md` in the same folder. Theorem 2's proof also starts from a
+"good triple". Comparing the two arguments may help, but it is not required.
+
+One source file is supplied for the prior-art question below, not for the
+proof: a saved web page (MaRDI item Q1848148, not held here). It is the MaRDI
+portal page for Kostochka (2002), carrying the zbMATH Open review 0997.05068,
+saved on 2026-12-05. Read it as text; the review sentence is near the words
+"huge r".
+
+## The proof
+
+`wiki/research/erdos_644/degree_bounded_selections.md`, on `main`:
+
+- conventions, lines 15--19 (edges nonempty, size at most $k$; $P_r$ is the
+  at-most-$r$ property; repeated edges allowed in tuples);
+- "A good triple with controlled pair intersections": the selection lemma (1)
+  and its specialization $a=\lfloor5k/8\rfloor$, $T=\lceil3k/4\rceil$, lines
+  90--128;
+- "Six sets covering the candidate pairs": the certificate, the bound (2) and
+  Cases 1--4, lines 130--216;
+- "A nine-edge witness at the three-quarter threshold": the theorem, the
+  uniform case, padding to rank at most $k$, and (3), lines 218--256.
+
+Not used:
+
+- the balanced exclusion lemma, lines 28--88;
+- the remark on five sets, lines 258--280;
+- the eleven-edge certificate and its example, lines 282--358.
+
+Line 239 points to `wiki/research/erdos_644/structural_reductions.md` for
+infinite families. The uniform argument appears not to need finiteness; see
+point 8 below.
+
+The problem's page is `wiki/problems/set_systems/E0644/_index.md`.
+
+## What to check
+
+1. **The selection lemma (1):** $\tau\le\max\{a,2(k-a)\}$ when every good
+   triple (empty common intersection, repetitions allowed) has some pairwise
+   intersection larger than $a$. Check:
+   - both cases of the proof;
+   - the subcase $k-r\le a$;
+   - the size $2k-r-2a$ of $I\cup X\cup Y$;
+   - the edge case $a=k$.
+2. **The arithmetic of the specialization:**
+   $\max\{\lfloor5k/8\rfloor,2\lceil3k/8\rceil\}=2\lceil3k/8\rceil\le T+1$ for
+   every $k\ge1$ (check the eight residues of $3k$ modulo 8). Then
+   $\tau>T+1$ gives a good triple whose pairwise intersections are at most
+   $\lfloor5k/8\rfloor<k$, so its three edges are distinct.
+3. **The candidate pairs.** The two-point transversals of a good triple are
+   exactly the pairs in $P_i\times P_j$ ($i\ne j$) and $P_i\times Q_i$; no
+   single point works. Check the identities $q_i=k-s+p_i$ and
+   $d_i=k-s+2p_i$.
+4. **The $K_4$ device:**
+   - any two edges from different perfect matchings of $K_4$ share exactly one
+     vertex;
+   - placing $P_i\cup R_{i-1}$ on matching $i$ makes every $P_iP_j$ and every
+     $P_iR_i$ pair lie in one of the four sets;
+   - the size bound (2), $\sum_i\lceil n_i/2\rceil\le\lceil M/2\rceil+1$.
+5. **Cases 1--4.** Each auxiliary set must:
+   - have size at most $T$;
+   - contain all of $P_i$ whenever it takes points of $Q_i$;
+   - be fillable as stated.
+
+   Then $M\le2T$ in each case. Also check:
+   - the integrality step in Case 3 (an integer above $3k/4$ is at least $T$);
+   - the two subcases of Case 4;
+   - that Case 2 uses $d_2>T$ to fill to exactly $T$;
+   - that the four cases exhaust all triples with $p_1\le\lfloor5k/8\rfloor$.
+6. **The theorem.**
+   - Each of the at most six sets has size at most $T+1<\tau$, so some edge
+     misses it.
+   - A two-point transversal of the at most nine edges would cover the triple,
+     lie in one of the six sets, and miss that set's edge.
+   - Chosen edges may coincide, which only shrinks the witness.
+7. **Padding to rank at most $k$.**
+   - Private new points keep $\tau$ of every subfamily unchanged, including
+     whether it has a two-point transversal.
+   - A witness for the padded family projects back to the original edges.
+8. **Infinite families**, including $\tau=\infty$. The selection lemma and the
+   choice of an edge missing a set of size below $\tau$ seem not to use
+   finiteness. Check this, or that `structural_reductions.md` supplies what is
+   needed.
+9. **Small $k$:** $k=1,2,3,4$. For example, at $k=1$ the theorem says three
+   distinct singletons have no two-point transversal. No program is part of the
+   proof. An exhaustive check of the theorem for $k\le3$ on small ground sets
+   would be a sanity check only.
+10. **The corollary's conventions:**
+    - "exactly $r$" against "at most $r$";
+    - families with fewer than $r$ members, hence the maximum with $r-1$;
+    - uniform families against rank at most $k$.
+
+## What it is for, and what it is not
+
+Problem 644 asks two questions:
+
+1. Is $f(k,7)=(1+o(1))\frac34k$?
+2. Does a constant $c_r$ with $f(k,r)=(1+o(1))c_rk$ exist for every $r\ge3$?
+
+The bound gives $\limsup f(k,r)/k\le3/4$ for each $r\ge9$. It says nothing
+about $r=7$ or $r=8$, and it proves no limit, so it settles neither question.
+
+**Published bounds for $r\ge9$, as far as the page and a short search show.**
+
+- The repository's page records $f(k,7)\le\lceil7k/8\rceil$ ($k\ge8$; FKW
+  Theorem 2). For families with at least $r$ members, $P_r$ implies $P_7$, so
+  this gives $f(k,r)\le\max\{\lceil7k/8\rceil,r-1\}$ for $r\ge7$.
+- Bucić, Korándi and Sudakov (arXiv:1902.05055) give $f(k,r)\le2k$ and
+  $\liminf_kf(k,r)/k\ge1/(\sqrt r-1)$, which is $1/2$ at $r=9$.
+- The page does not cite A. V. Kostochka, *Transversals in uniform
+  hypergraphs with property $(p,2)$*, Combinatorica 22 (2002), 275--285,
+  doi:10.1007/s004930200013. The repository does not hold it, and I could not
+  read it; it is closed access. Its zbMATH Open review (0997.05068, by
+  A. Recski) reads, in the supplied source file: "Here the author proves that
+  \(f(r,p,2) \leq 1.3 \cdot r/(p^{0.5}-o(p^{0.5}))\) for large \(p\) and huge
+  \(r\)." In this problem's letters, its $r$ is $k$ and its $p$ is $r$, so
+  the bound reads $f(k,r)\le1.3k/(\sqrt r-o(\sqrt r))$ for large $r$ and very
+  large $k$.
+
+For large $r$ that is far below $3k/4$. So the new bound improves the
+published record only for $r$ from 9 up to the unstated point where
+Kostochka's theorem takes over. The claim that it improves the record "for
+every $r\ge9$" is not supported. Whether Kostochka's paper also covers $r=9$ or
+other small $r$ cannot be decided without the paper. Someone must read it
+before the bound is filed.
+
+Two web queries were made on 2026-12-05:
+
+- one on property $(p,2)$ and the $3k/4$ bound, which found Kostochka's paper;
+- one for that paper's statement, which found the review on the MaRDI portal.
+
+Neither found a published $3k/4+O(1)$ bound for any $r$.
+
+**The test for $r=9$.** An earlier summary said that a short test could settle
+$r=9$: if a known family with $\tau\ge3k/4-O(1)$ has $P_9$, then
+$f(k,9)=3k/4+O(1)$, which answers the second question for $r=9$ with
+$c_9=3/4$. Two families with property $P_7$ and $\tau$ about $3k/4$ are known.
+
+- **The parity family of FKW Theorem 1.** It fails $P_8$, so it cannot serve.
+  The following is my own sketch, not checked by anyone else; checking it is
+  optional. Let $q\ge2$, $|S|=7q+1$, $X\subseteq S$ with $|X|=4q$. The family
+  is the $4q$-subsets of $S$ meeting $X$ in an odd number of points.
+  1. Split $S$ into one point $z\notin X$ and seven $q$-sets $V_i$ indexed by
+     the points of a Fano plane. Fix a point $p$ with lines
+     $\{p,c,d\},\{p,e,f\},\{p,a,b\}$.
+  2. Put $|V_p\cap X|=1$, $|V_c\cap X|=|V_d\cap X|=|V_e\cap X|=|V_f\cap X|=q-1$,
+     $|V_a\cap X|=2$ and $|V_b\cap X|=1$.
+  3. Take $(3q+1)$-sets $C$, each with an odd number of points in $X$:
+     - $V_p\cup V_c\cup V_d\cup\{z\}$ and $V_p\cup V_e\cup V_f\cup\{z\}$;
+     - for each of the other five lines, the union of its three classes plus
+       one point outside them, taken in or out of $X$ to make the count odd;
+     - $\{z\}\cup V_a\cup V_b$ plus $q$ points outside $X$.
+  4. These eight sets contain every pair of points of $S$. Two points of
+     $S\setminus\{z\}$ lie in the set of the line through their classes. The
+     point $z$ with $V_a\cup V_b$ lies in the last set, and with the other
+     classes in the first two.
+  5. So the eight complements are members of the family with no two-point
+     transversal.
+- **The complete $k$-uniform family on $\lceil7k/4\rceil-1$ points**
+  (`wiki/research/erdos_644/complete_families.md`). It has $P_9$ for large $k$
+  exactly when $\lambda_9=3/7$. Here $\lambda_r$ is the least possible maximum
+  load of a probability distribution on a pairwise intersecting family of
+  nonempty subsets of an $r$-set. Equivalently, every intersecting family on 9
+  points has fractional matching number at most $7/3$; see that note's
+  sections "A finite parameter" and "Equivalent fractional formulations". It is
+  known that $\lambda_7=3/7$, and the simple averaging gives
+  $1/3\le\lambda_9\le3/7$.
+
+So the test for $r=9$ is the finite optimization that decides whether
+$\lambda_9=3/7$. It is a mixed integer program over the 511 nonempty subsets of
+a 9-point set.
+
+- If $\lambda_9=3/7$, then $\lceil3k/4\rceil\le f(k,9)\le\lceil3k/4\rceil+1$
+  for large $k$, and $c_9=3/4$.
+- If $\lambda_9<3/7$, no known family reaches $3k/4$ under $P_9$, and the test
+  settles nothing.
+
+I did not run it. It is not part of what you are asked to check.

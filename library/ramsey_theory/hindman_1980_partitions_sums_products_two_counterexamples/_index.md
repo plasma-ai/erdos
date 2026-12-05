@@ -10,7 +10,7 @@ desc: |
   (Question 3.3).
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-12-05T07:35:15Z
 ---
 
 # ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples
@@ -251,11 +251,14 @@ unchanged.
 p. 5), "It is not the case that there exist $t$ in $\{0,1\}$ and $A$ in
 $[J_t]^\omega$ such that $FP(A)\cup PS(A)\subseteq J_t$", is the
 two-coloring result the erdosproblems.com thread restates in its own notation,
-and the printed statement is equivalent to that restatement. The problem page
+and the printed statement is equivalent to that restatement. The problem's
+claim page for this theorem,
+[[../wiki/problems/ramsey_theory/E1198/claims/1980_07_01_hindman|Hindman 1980]],
 derives the problem's negative answer from it by the substitution
-$b_i=a_{2i}a_{2i+1}$, an authored step recorded there and on the theorem's
-page; the paper itself presents the theorem as a negative answer to Erdős's
-question with the infinite set inside the cell (abstract and § 1, p. 113).
+$b_i=a_{2i}a_{2i+1}$, an authored step recorded there and, in short, on the
+theorem's page; the paper itself presents the theorem as a negative answer to
+Erdős's question with the infinite set inside the cell (abstract and § 1,
+p. 113).
 
 **Results.**
 

@@ -9,7 +9,7 @@ desc: |
   review.
 license: Apache-2.0
 created: 2026-12-02T23:15:00Z
-updated: 2026-12-05T03:56:21Z
+updated: 2026-12-05T07:00:01Z
 ---
 
 # A density criterion for growing interval widths
@@ -45,16 +45,17 @@ public since 1 December 2026. The source version inspected is commit
 tree is held in the
 [[arithmetic_functions/plasma_ai_2026_density_criterion_growing_interval_widths/evidence/_index|evidence folder]].
 
-The formalization is Plasma AI's. The source's `formalization.yaml` names a
-member of Plasma AI's staff as its author. It records that GPT-6.2 Sol and
-GPT-6.2 Astra, in Codex, and Claude Opus 5.5 and Claude Fable 5.2, in Claude
-Code, contributed to the research that found the criterion and the
-non-clustering proofs, under human direction, and that the same models produced
-the Lean statements, the proof development and the blueprint. The README says
-that the arguments are Plasma AI's apart from the inputs it credits, that Plasma
-AI found the proofs and wrote the Lean formalization with AI agents, which also
-ported the vendored libraries, and that Plasma AI has reviewed the proof
-internally; the source records no independent review.
+The formalization is Plasma AI's. The repository's published
+`formalization.yaml`, read on 2026-12-05, names Plasma AI as its author. It
+records that GPT-6.2 Sol and GPT-6.2 Astra, in Codex, and Claude Opus 5.5 and
+Claude Fable 5.2, in Claude Code, contributed to the research that found the
+criterion and the non-clustering proofs, under human direction, and that the
+same models produced the Lean statements, the proof development and the
+blueprint. The README says that the arguments are Plasma AI's apart from the
+inputs it credits, that Plasma AI found the proofs and wrote the Lean
+formalization with AI agents, which also ported the vendored libraries, and that
+Plasma AI has reviewed the proof internally; the source records no independent
+review.
 
 The source declares Apache-2.0 in `formalization.yaml` and includes the license
 in `LICENSE`. It vendors two libraries, each in its own directory with its

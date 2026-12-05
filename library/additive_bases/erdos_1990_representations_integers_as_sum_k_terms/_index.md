@@ -6,7 +6,7 @@ desc: |
   of order log n.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T16:09:36Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # additive_bases/erdos_1990_representations_integers_as_sum_k_terms
@@ -55,7 +55,7 @@ here have r_k(n) of exact order log n, so they are not examples for the problem'
 sum-of-squares condition; see the Bears-on row.
 
 The copy read for this card is a PDF of the journal article. It prints
-"© 1990 John Wiley & Sons, Inc. CCC 1042-9832/90/030245-17$04.00" on its first
+"© 1990 John Wiley & Sons, Inc. CCC 1042-9832/90/030245-17\$04.00" on its first
 page, every other right reserved.
 
 **Bears on.** [[../wiki/problems/additive_bases/E1192/_index|#1192]]: the

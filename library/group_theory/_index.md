@@ -3,7 +3,7 @@ name: group_theory
 title: "Group Theory"
 desc: "Sources filed under Group Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T07:53:40Z
+updated: 2026-12-05T10:40:20Z
 ---
 
 # Group Theory
@@ -86,10 +86,10 @@ of S_n is asymptotic to Sarid's leading term and that the order of a
 uniformly random subgroup obeys a Gaussian law; accepted here on its
 replayed build and a graded statement review.
 
-[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|plasma_ai_2026_law_uniform_subgroup_orders/]]: Plasma AI's separate Lean development of the order law of a uniformly random
-subgroup of the symmetric group, with bounds on the number of distinct
-subgroup orders; held here with a graded statement review, not yet
-replayed.
+[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|plasma_ai_2026_law_uniform_subgroup_orders/]]: Plasma AI's separate Lean development proving the order law of a uniformly
+random subgroup of the symmetric group and bounds on the number of distinct
+subgroup orders; accepted here on its replayed build and a graded statement
+review.
 
 [[group_theory/pyber_1987_number_pairwise_non_commuting_elements_index/_index|pyber_1987_number_pairwise_non_commuting_elements_index/]]: Proves that a group with at most n pairwise non-commuting elements has
 centre of index at most c^n, answering questions of B. H. Neumann and

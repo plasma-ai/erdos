@@ -8,7 +8,7 @@ desc: |
   containing few triangles and the question of K_4-free graphs.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-07T20:53:41Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # ramsey_theory/shearer_1983_note_independence_number_triangle_free_graphs
@@ -55,7 +55,7 @@ formulas. Provenance: the copy was obtained on 2026-09-22 from the
 publisher's open archive, a free copy downloaded in a browser from the
 article's PDF endpoint on the publisher's site, the DOI
 <https://doi.org/10.1016/0012-365X(83)90273-X> resolving to the same article;
-205,738 bytes. The scan prints "0012-365X/83/$3.00 © 1983,
+205,738 bytes. The scan prints "0012-365X/83/\$3.00 © 1983,
 Elsevier Science Publishers B.V. (North-Holland)" on its first page (printed p.
 83), every other right reserved.
 

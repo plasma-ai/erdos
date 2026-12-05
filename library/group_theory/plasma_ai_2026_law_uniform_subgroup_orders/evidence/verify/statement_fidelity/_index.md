@@ -4,7 +4,7 @@ desc: |
   Graded statement-fidelity review of the seven Problem 1163 targets, with a
   second grade: verdict refutation-failed, the claim partial.
 created: 2026-12-05T06:41:47Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T13:01:48Z
 ---
 
 # group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity
@@ -20,6 +20,12 @@ defects of the assignment are resolved.
 grading: that the reviewer's model is one of the systems the source names
 as contributors to the Lean formalization. The grade stands, with one
 stated limit.
+
+[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity/grade_addendum_elaboration|grade_addendum_elaboration]]: The grader of record's ruling of 2026-12-05 on the points its grade said
+only compiling would settle: the elaborated definitions of the challenge
+file, printed in the built tree, and the cross-module comparison that the
+replay makes. Each point is confirmed, with one correction to the
+grade's account of a mechanism, and the grade stands.
 
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity/grade_second|grade_second]]: A second grade, kept beside the grade of record, of the statement-fidelity
 report on the seven Problem 1163 targets: pass, with the verdict
@@ -50,10 +56,9 @@ The review inputs retained under `evidence/assets/statement_fidelity/` are:
 - `assignment.md`, the reviewer's assignment.
 
 The reviewer read the two subject files in full. It also read four files of an
-extracted, unbuilt copy of the held
-[source archive](../../assets/erdos_1163_formalization.tar.gz), the tree of
-the `plasma-ai/erdos-1163` repository at revision
-`80c3d80830119affc30399d66dcc2e5b91eec7b9`:
+extracted, unbuilt copy of the tree of the `plasma-ai/erdos-1163` repository at
+revision `80c3d80830119affc30399d66dcc2e5b91eec7b9`, the repository's first
+commit:
 
 - [Challenge.lean](https://github.com/plasma-ai/erdos-1163/blob/80c3d80830119affc30399d66dcc2e5b91eec7b9/Challenge.lean)
 - [Solution.lean](https://github.com/plasma-ai/erdos-1163/blob/80c3d80830119affc30399d66dcc2e5b91eec7b9/Solution.lean)
@@ -72,9 +77,23 @@ four Lean files, the Mathlib and core sources at `v4.35.0` from copies supplied
 beside the extracted tree, and the same rule pages at the freeze. For their
 check of the subject each also read the five pages in full as they stood at
 the freeze. Both found the subject identical to those pages and the subject's
-`Challenge.lean` byte for byte the tree's. No replay receipt exists yet, so no
-record on this card compares the extracted copy with the source repository;
-the assignment takes that identity as its explicit assumption.
+`Challenge.lean` byte for byte the tree's. The assignment takes the identity of
+the extracted copy with the source repository as its explicit assumption.
+
+The card holds and replays the tree of the repository's second commit,
+`2ab8c143282e1bd8b0487968a7ecc90e951d66dd`, committed on 5 December 2026 at
+09:34:52 UTC, whose parent is the reviewed commit, committed at 04:45:13 UTC
+that day. The two trees differ in three files, `README.md`, `blueprint/proof.md`
+and `formalization.yaml`, and in no Lean source: a comparison of the two trees
+path by path on 2026-12-05 found every other one of their 1,214 paths identical,
+the four Lean files above among them. The retained `Challenge.lean` is byte for
+byte the held tree's. None of the three files that differ is in the read sets
+this page lists. The reviewed paragraphs report three things those files say:
+that the sharp constant is not determined, that the lower bound is weaker than
+the theorem of Erdős and Turán, and that the README answers the third reading
+from Dixon's theorem. Each holds of the files at both commits. The card's
+[replay receipt](../replay_receipt.md) of 2026-12-05 records that the held tree
+matched the source repository at the held commit.
 
 ## Who reviewed and who graded
 
@@ -227,6 +246,45 @@ each target answers. They differ in wording and in one change:
   identity of the two copies of each definition is left to a compiled
   comparison.
 
+## The checks that only compiling settles
+
+The grade of record names two, under "What only compiling would settle": that
+the elaborated types of the seven targets are the same terms in
+`Challenge.lean` and in the development, and that `Challenge.lean` elaborates
+as read, to be shown by `pp.all` prints of its definitions. The report's
+diagnostic prints `orderModelProbability` with `pp.all`, tests its local
+instance by `rfl` and asks for the same cross-module comparison. The second
+grade names C1, a `pp.numericTypes` print of `orderModelProbability`; C2, the
+report's diagnostic; and C3, the cross-module comparison, with the bare fact
+that `Challenge.lean` compiles.
+
+The cross-module comparison is what Comparator and the kernel replay check:
+each replay that ends `RESULT: PASS` finds the target's type equal to the type
+`Challenge.lean` writes and every definition the statement reaches identical in
+`Challenge` and `Solution`, and the card's
+[replay receipt](../replay_receipt.md) records that result for all seven
+targets.
+
+The prints were compiled on 2026-12-05 in the built tree of the commit the
+review read ([file](../../util/ElabCheck.lean),
+[output](../elaboration_check_output.txt)); the
+[receipt](../replay_receipt.md) records the step. The file prints the six
+definitions of `Challenge.lean` with `pp.all`, prints
+`orderModelProbability` again with `pp.numericTypes`, and states the report's
+`rfl` test. The grader of record ruled on the output in a second
+[addendum](grade_addendum_elaboration.md). The two coercions in `fraction`
+are `Nat.cast` to the reals. The numerals of the last factor of the model are
+real. The leaf coercions and the projection chain elaborate as the grade read
+them. The local instance is the ring's own; it does not appear in the
+`Submodule` type and enters only through the module on the subspace that
+`finrank` uses, which corrects the grade's account of the mechanism and
+changes no value, by an argument that is the grader's and not a line of the
+output. The `rfl` test compiled; the addendum says that this shows only that
+the `Submodule` type is the same with and without the local instance, and
+that the print decides the rest. The grader took the cross-module comparison
+from the statement of the mechanical record, without seeing its logs. Nothing
+in the output bears on a ruling of the grade, which stands.
+
 ## Changes made in filing
 
 `scripts/review/file_record.py` put page metadata (a `name`, a `title` taken
@@ -234,13 +292,14 @@ from the first heading and a `desc`) before the first heading of
 `review.md` and `grade.md`, and the separator `***` after it. The same
 additions were made to `grade_second.md` by hand, and one blank line was put
 before its list item "C2", which followed a wrapped line directly. No other
-byte of the three records changed. `grade_addendum.md`, written afterwards
-by the grader of record, got the same metadata by hand.
+byte of the three records changed. `grade_addendum.md` and
+`grade_addendum_elaboration.md`, written afterwards by the grader of record,
+got the same metadata by hand.
 
 ## Changes since the freeze
 
 On the reviewed pages, three sentences differ from the reviewed text, each
-changed word for word as a grade orders:
+changed word for word as a grade orders, and one sentence is added:
 
 - In the Covers paragraph of the claim page, the grade of record's first
   change: "Item 1 allows the zeroth power of $2$, so its event includes the
@@ -254,19 +313,32 @@ changed word for word as a grade orders:
   second grade's third change: "and the orders $1$ and $3$ are excluded only by
   item 2, whose sets $Q_n$ contain $2$" now reads "and item 2, whose sets $Q_n$
   contain $2$, excludes the orders $1$ and $3$ from its event".
+- The Covers paragraph of the claim page gains one sentence, which no grade
+  orders: "Item 5 adds a formal proof and no new bound: the repository's
+  `formalization.yaml` says that this lower bound is known and that its Lean
+  proof formalizes the prime-cycle construction of Beals, Chang, Gasarch and
+  Torán." The source's credit for item 5 is that of the held commit: the
+  `formalization.yaml` of the reviewed tree listed that work as background and
+  said that the Lean proof uses a disjoint prime-cycle construction, and the
+  held commit's file says that the Lean theorem formalizes that work's lower
+  bound. The review and the grades judged the statement of item 5, which is
+  the same in both trees, and not its credit.
 
-Outside the reviewed paragraphs, the claim page's description and Standing,
+Outside the reviewed paragraphs, the claim page's description and Acceptance,
 the problem page's account of the claim, and the source card's and result
-pages' sentences on review now say that this record is filed. No other
-reviewed paragraph has changed.
+pages' sentences on review and replay say that this record and the card's
+replay receipt are filed; the source card and the claim page name the held
+commit, and they and the page of the distinct-order bounds report the credits
+that its files give. No other reviewed paragraph has changed.
 
 ## What the record does not cover
 
-The record compares statements. It checks no proof, and no replay of the tree
-has been run: nothing here shows that the tree builds, that `Solution.lean`
-proves the statements of `Challenge.lean`, or that the compiled definitions
-agree across modules. It does not cover the identity of the supplied files with
-the repository at the named commit, the theorem of Erdős and Turán, Dixon's
-theorem or the README's use of it, any credit the source gives, or whether the
-result is new. Nothing is accepted on this record alone, and it asserts no
-numerical tier.
+The record compares statements. It checks no proof: the card's
+[replay receipt](../replay_receipt.md) of 2026-12-05 checks the proof terms,
+and the claim is accepted on the two records together. The record itself does
+not cover that the tree builds, that `Solution.lean` proves the statements of
+`Challenge.lean`, that the compiled definitions agree across modules, or that
+the supplied files are those of the repository at the named commit, all of
+which the receipt records. Nor does it cover the theorem of Erdős and Turán,
+Dixon's theorem or the README's use of it, any credit the source gives, or
+whether the result is new. It asserts no numerical tier.

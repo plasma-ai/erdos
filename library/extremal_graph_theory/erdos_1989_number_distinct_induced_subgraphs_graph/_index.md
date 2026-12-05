@@ -5,7 +5,7 @@ desc: |
   canonical after deleting a small fraction of its vertices.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T18:17:13Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/erdos_1989_number_distinct_induced_subgraphs_graph
@@ -27,7 +27,7 @@ induced subgraphs once n is large enough.
 P. Erdős, A. Hajnal: On the number of distinct induced subgraphs of a graph,
 Graph theory and combinatorics (Cambridge, 1988), Discrete Math. 75 (1989) no.
 1--3, 145--154 (MR 90g:05099; Zentralblatt 668.05037). The paper prints
-"0012-365X/89/$3.50 © 1989, Elsevier Science Publishers B.V. (North-Holland)" on
+"0012-365X/89/\$3.50 © 1989, Elsevier Science Publishers B.V. (North-Holland)" on
 its first page, every other right reserved.
 
 Let i(G) count the pairwise non-isomorphic induced subgraphs of an n-vertex

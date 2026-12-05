@@ -10,7 +10,7 @@ desc: |
   chromatic number by non-recurrence in compact dynamical systems.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-07T21:11:03Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # number_theory/katznelson_2001_chromatic_numbers_cayley_graphs_z_recurrence
@@ -66,7 +66,7 @@ repository copy is known here. Provenance: obtained from the publisher on
 2026-09-22 as a DRM-free production PDF through the library's acquisition,
 from <https://doi.org/10.1007/s004930100019>; 186,432 bytes. Page references
 below are printed pages. The file prints "Bolyai Society – Springer-Verlag" and
-"0209–9683/101/$6.00 ©2001 János Bolyai Mathematical Society" on its first page,
+"0209–9683/101/\$6.00 ©2001 János Bolyai Mathematical Society" on its first page,
 every other right reserved.
 
 Read status: claims checked for the opening paragraph with footnote 1, the

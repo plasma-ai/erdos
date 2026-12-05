@@ -8,7 +8,7 @@ desc: |
   theorem 2.1 that such a digraph has e(D) ≡ 2 (mod 4) Eulerian arc sets.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # graph_coloring/fleischner_stiebitz_1992_solution_colouring_problem_erdos
@@ -61,7 +61,7 @@ title. Provenance: the copy was obtained on 2026-09-22 from the publisher's
 open archive, free of charge under the publisher's open-archive user license,
 the DOI <https://doi.org/10.1016/0012-365X(92)90588-7> resolving to the
 article's PDF on the publisher's site; 628,174 bytes. The scan prints
-"0012-365X/92/$05.00 © 1992 - Elsevier Science Publishers B.V. All rights
+"0012-365X/92/\$05.00 © 1992 - Elsevier Science Publishers B.V. All rights
 reserved" at the foot of its first page (printed p. 39), and open-archive
 access is not a reuse grant, every other right reserved.
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Rebuild Plasma AI's Problem 1163 formalization at its own pinned toolchain, with its vendored
 # Problem 1162 library, check its seven theorems with Comparator, and replay them in the Lean kernel
-# from an empty environment: the procedure a receipt in ../verify/ is to record.
+# from an empty environment: the procedure that a receipt in ../verify/ records.
 #
 # usage: replay.sh WORKDIR [fetch|check]
 #   WORKDIR  a scratch folder outside the repository. It receives the extracted tree and its build,
@@ -27,7 +27,7 @@ assets=$here/../assets
 repo=$(git -C "$here" rev-parse --show-toplevel)
 replay=$repo/library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/Replay.lean
 # the commit the archive was made from
-commit=80c3d80830119affc30399d66dcc2e5b91eec7b9
+commit=2ab8c143282e1bd8b0487968a7ecc90e951d66dd
 targets=(Erdos1163.uniform_subgroup_order Erdos1163.uniform_subgroup_prime_factors
     Erdos1163.uniform_subgroup_exponent_gaussian Erdos1163.uniform_subgroup_order_total_variation_model
     Erdos1163.distinct_order_count_lower Erdos1163.distinct_order_count_upper
@@ -112,7 +112,8 @@ check() {
     echo "== axioms"
     (cd "$src" && run lake env lean "$work/PrintAxioms.lean")
     echo "== $(stamp) the tree's own statement check"
-    (cd "$src" && run lake env lean scripts/StatementCheck.lean)
+    # it imports modules outside Solution's closure as well, which lake builds first
+    (cd "$src" && run lake build Erdos1163 && run lake env lean scripts/StatementCheck.lean)
     echo "== $(stamp) done"
 }
 

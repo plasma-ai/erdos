@@ -7,7 +7,7 @@ desc: |
   g(5)=12.
 license: reserved
 created: 2026-09-21T00:00:00Z
-updated: 2026-10-13T04:56:43Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Erdős–Fishburn: Maximum planar sets that determine k distances
@@ -34,7 +34,7 @@ triangular-lattice set has five distances.
 ***
 
 The copy read for this card, an image-only scan of the journal edition with no
-text layer, prints "0012-365X/96/$15.00 © 1996 Elsevier Science B.V. All rights
+text layer, prints "0012-365X/96/\$15.00 © 1996 Elsevier Science B.V. All rights
 reserved" on its first page (printed p. 115, read on the page image), every
 other right reserved.
 

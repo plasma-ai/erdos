@@ -8,7 +8,7 @@ desc: |
   order tends in total variation to an explicit finite law; stated and proved
   in the separate Lean formalization.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T10:40:20Z
 ---
 
 ***
@@ -122,14 +122,18 @@ argument in prose.
 definitions they use were read clause by clause in `Challenge.lean` on
 2026-12-05 against the Statement above, with `Solution.lean`,
 `Erdos1163/Statement.lean` and the definition in
-`Erdos1163/PalomarOrderModel.lean`. The proofs were not read, nothing was
-built, and no replay has been run here. The
+`Erdos1163/PalomarOrderModel.lean`. The proofs were not read line by line. The
+[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/replay_receipt|mechanical receipt]]
+records the build, Comparator, the empty-environment kernel replay and the
+standard-axiom closure of all four targets. The
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity/_index|graded statement review]]
 of 2026-12-05 finds that the four targets state what this page's Statement
 says (verdict refutation-failed). One sentence of the paragraph "Scope of the
 statements", on the orders $1$ and $3$, differs from the reviewed text: it was
-changed word for word as the second grade of that review asks. The prose
-proofs in the source's `blueprint/` are accepted by no check here.
+changed word for word as the second grade of that review asks. Together the
+receipt and the review support acceptance of this external result, with no
+numerical tier. The prose proofs in the source's `blueprint/` are accepted by
+no check here.
 
 **Bears on.**
 

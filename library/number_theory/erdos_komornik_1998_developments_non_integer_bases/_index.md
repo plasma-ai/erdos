@@ -10,7 +10,7 @@ desc: |
   tending to zero give universal developments (Theorem V).
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T15:28:38Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # number_theory/erdos_komornik_1998_developments_non_integer_bases
@@ -86,7 +86,7 @@ images. Provenance: obtained from the publisher
 on 2026-09-22 as a DRM-free production PDF through the library's
 acquisition, the DOI <https://doi.org/10.1023/A:1006557705401> resolving to
 the article's page at the publisher; 1,187,663 bytes. The file prints
-"0236-5294/98/$5.00 © 1998 Akadémiai Kiadó, Budapest" in the footer of its first
+"0236-5294/98/\$5.00 © 1998 Akadémiai Kiadó, Budapest" in the footer of its first
 page (read on the page image), every other right reserved.
 
 Read status: claims checked for the abstract and § 0 (pp. 57--60), that is

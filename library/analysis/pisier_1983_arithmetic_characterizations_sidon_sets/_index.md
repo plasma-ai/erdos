@@ -8,7 +8,7 @@ desc: |
   question whose case of sets of positive integers is E0774.
 license: reserved
 created: 2026-09-17T21:51:07Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Arithmetic characterizations of Sidon sets
@@ -37,7 +37,7 @@ American Mathematical Society* (New Series) **8** (1983), no. 1, 87–89; DOI
 10.1090/S0273-0979-1983-15092-9.
 
 **Copy read.** The copy read for this card is the published article, which
-prints "© 1983 American Mathematical Society 0273-0979/82/0000-1035/$01.75" in
+prints "© 1983 American Mathematical Society 0273-0979/82/0000-1035/\$01.75" in
 its first-page footer, every other right reserved.
 
 ## Scope and notation

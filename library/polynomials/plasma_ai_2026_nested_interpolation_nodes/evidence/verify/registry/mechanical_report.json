@@ -1,0 +1,2074 @@
+{
+  "build_log_tail": "f_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/DerivativeJumps.lean:141:34: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\n\u2714 [3697/3775] Built Anonymous1132.Additive.EquispacedInterpolation (2.7s)\n\u2714 [3698/3775] Built Anonymous1132.Shared.Cauchy (2.5s)\n\u2714 [3699/3775] Built Anonymous1132.Additive.ExteriorKernel (3.2s)\n\u2714 [3700/3775] Built Erdos1132.RowGapRanks (1.8s)\n\u26a0 [3701/3775] Built Anonymous1132.Additive.RieszConvolution (2.3s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/RieszConvolution.lean:45:44: Variable name `h\u03b5` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _h\u03b5\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/RieszConvolution.lean:111:12: This simp argument is unused:\n  I\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n\u26a0 [3702/3775] Built Anonymous1132.Additive.RieszEnergy (2.2s)\ninfo: vendor/Anonymous1132/Anonymous1132/Additive/RieszEnergy.lean:78:47: Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/RieszEnergy.lean:78:35: Unused tactic linter: `congr 1` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/RieszEnergy.lean:78:43: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/RieszEnergy.lean:78:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u2714 [3703/3775] Built Erdos1132.DerivativeJump (1.8s)\n\u2714 [3704/3775] Built Anonymous1132.Additive.LocalPotential (2.1s)\n\u2714 [3705/3775] Built Anonymous1132.Additive.FiniteResidueFormula (2.1s)\n\u26a0 [3706/3775] Built Anonymous1132.Shared.IntervalHarmonic (2.0s)\nwarning: vendor/Anonymous1132/Anonymous1132/Shared/IntervalHarmonic.lean:86:34: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\n\u2714 [3707/3775] Built Anonymous1132.Shared.Cancellation (2.0s)\n\u2714 [3708/3775] Built Anonymous1132.Additive.JumpEnergy (2.1s)\n\u2714 [3709/3775] Built Anonymous1132.Additive.PolynomialRectangle (2.3s)\n\u2714 [3710/3775] Built Anonymous1132.Additive.DisjointEnergy (1.7s)\n\u2714 [3711/3775] Built Anonymous1132.Additive.PotentialL2 (1.9s)\n\u2714 [3712/3775] Built Anonymous1132.Shared.CauchyRational (1.8s)\n\u2714 [3713/3775] Built Anonymous1132.Shared.Scales (2.2s)\n\u2714 [3714/3775] Built Anonymous1132.Additive.AtomicRieszEnergy (1.7s)\n\u2714 [3715/3775] Built Anonymous1132.Shared.BoundaryMeasure (1.0s)\n\u2714 [3716/3775] Built Anonymous1132.Additive.PotentialNormalization (2.2s)\n\u2714 [3717/3775] Built Anonymous1132.Additive.CosCircleBound (2.6s)\n\u2714 [3718/3775] Built Anonymous1132.Shared.PoissonSemigroup (1.0s)\n\u2714 [3719/3775] Built Anonymous1132.Additive.PoissonLog (2.1s)\n\u26a0 [3720/3775] Built Anonymous1132.Additive.AtomicEnergyBound (3.3s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/AtomicEnergyBound.lean:102:10: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/AtomicEnergyBound.lean:106:60: `if_true` has been deprecated: Use `ite_true` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335t\u0335r\u0335u\u0335e\u0335i\u0332t\u0332e\u0332_\u0332t\u0332r\u0332u\u0332e\u0332\n\u26a0 [3721/3775] Built Anonymous1132.Additive.PotentialScales (2.2s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/PotentialScales.lean:68:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/PotentialScales.lean:68:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u26a0 [3722/3775] Built Anonymous1132.Additive.CosPoles (1.0s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/CosPoles.lean:55:2: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp at h\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n\u2714 [3723/3775] Built Anonymous1132.Additive.PoissonPotential (1.7s)\n\u2714 [3724/3775] Built Anonymous1132.Shared.TruncatedPotential (2.5s)\n\u26a0 [3725/3775] Built Anonymous1132.Additive.FiniteRiesz (1.9s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/FiniteRiesz.lean:78:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/FiniteRiesz.lean:78:38: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/FiniteRiesz.lean:78:42: Unused tactic linter: `ring` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/FiniteRiesz.lean:78:42: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/FiniteRiesz.lean:78:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u2714 [3726/3775] Built Anonymous1132.Additive.LocalPoissonEstimate (2.3s)\n\u2714 [3727/3775] Built Anonymous1132.Shared.LogKernel (1.8s)\n\u2714 [3728/3775] Built Anonymous1132.Additive.PotentialDrop (2.8s)\n\u2714 [3729/3775] Built Erdos1132.SineUniqueness (1.8s)\n\u2714 [3730/3775] Built Anonymous1132.Additive.LocalRiesz (1.0s)\n\u2714 [3731/3775] Built Anonymous1132.Shared.KernelOperator (1.8s)\n\u2714 [3732/3775] Built Anonymous1132.Additive.WeightedPotential (2.1s)\n\u2714 [3733/3775] Built Anonymous1132.Additive.RescaledRiesz (1.9s)\n\u2714 [3734/3775] Built Erdos1132.SineRigidity (1.9s)\n\u2714 [3735/3775] Built Anonymous1132.Shared.KernelConcentration (1.9s)\n\u26a0 [3736/3775] Built Anonymous1132.Additive.ExteriorDensity (1.0s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:66:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:66:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:87:26: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:87:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:101:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:101:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:87:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:87:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:101:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:101:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:131:26: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:131:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:145:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:145:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:131:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:131:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:145:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/ExteriorDensity.lean:145:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u2714 [3737/3775] Built Anonymous1132.Additive.ComplexPotentialEstimate (1.8s)\n\u2714 [3738/3775] Built Anonymous1132.Shared.ApproximateIdentity (2.3s)\n\u2714 [3739/3775] Built Anonymous1132.Additive.QuantitativeKernel (1.9s)\n\u2714 [3740/3775] Built Anonymous1132.Additive.TaoPotential (2.9s)\n\u2714 [3741/3775] Built Anonymous1132.Additive.AveragedPoisson (1.9s)\n\u2714 [3742/3775] Built Anonymous1132.Additive.ComplexInterpolant (1.0s)\n\u2714 [3743/3775] Built Anonymous1132.Additive.DensityPositive (2.4s)\n\u26a0 [3744/3775] Built Anonymous1132.Additive.AveragedQuadrature (1.8s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/AveragedQuadrature.lean:38:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/AveragedQuadrature.lean:38:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u2714 [3745/3775] Built Anonymous1132.Additive.InterpolantPieces (1.7s)\n\u2714 [3746/3775] Built Anonymous1132.Additive.InterpolantTopEdge (2.2s)\n\u2714 [3747/3775] Built Erdos1132.NestedDensity (2.9s)\n\u2714 [3748/3775] Built Anonymous1132.Additive.LocalQuadrature (2.4s)\n\u2714 [3749/3775] Built Erdos1132.DensityMass (1.8s)\n\u26a0 [3750/3775] Built Anonymous1132.Additive.QuadratureRate (2.1s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/QuadratureRate.lean:84:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/QuadratureRate.lean:84:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u2714 [3751/3775] Built Anonymous1132.Additive.WeightedQuadrature (1.7s)\n\u26a0 [3752/3775] Built Anonymous1132.Additive.IntervalWeight (1.6s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/IntervalWeight.lean:50:45: Variable name `x` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _x\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/IntervalWeight.lean:65:6: Unused tactic linter: `change (intervalWeight l r ((l + r) / 2)) ^ 2 \u2260 0` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n\u2714 [3753/3775] Built Anonymous1132.Additive.BernsteinScales (3.6s)\n\u26a0 [3754/3775] Built Anonymous1132.Additive.JumpEnergyLower (3.4s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/JumpEnergyLower.lean:108:44: This simp argument is unused:\n  inv_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [div_eq_mul_inv, mul_inv_rev]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/JumpEnergyLower.lean:111:26: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/JumpEnergyLower.lean:111:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u2714 [3755/3775] Built Erdos1132.IntervalCutoff (1.0s)\n\u2714 [3756/3775] Built Anonymous1132.Additive.InterpolantLocalGrowth (2.0s)\n\u26a0 [3757/3775] Built Anonymous1132.Additive.RieszRadius (3.8s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/RieszRadius.lean:63:41: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/RieszRadius.lean:63:41: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u26a0 [3758/3775] Built Anonymous1132.Additive.BernsteinLimits (1.8s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/BernsteinLimits.lean:76:23: This simp argument is unused:\n  Function.comp_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [mul_zero] at ht\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/BernsteinLimits.lean:121:23: This simp argument is unused:\n  Function.comp_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [mul_zero] at ht\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n\u26a0 [3759/3775] Built Anonymous1132.Additive.BernsteinError (2.2s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/BernsteinError.lean:45:75: Variable name `hc` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hc\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/BernsteinError.lean:78:54: Variable name `hlr` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hlr\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n\u2714 [3760/3775] Built Erdos1132.RescaledEndpoints (2.3s)\n\u2714 [3761/3775] Built Erdos1132.ActualGapMass (2.8s)\n\u2714 [3762/3775] Built Erdos1132.GapMassSum (2.9s)\n\u26a0 [3763/3775] Built Anonymous1132.Additive.InterpolantDerivative (3.1s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/InterpolantDerivative.lean:38:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/InterpolantDerivative.lean:38:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u26a0 [3764/3775] Built Anonymous1132.Additive.SignedInterpolants (1.7s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/SignedInterpolants.lean:33:21: This simp argument is unused:\n  derivative_sum\n\nHint: Omit it from the simp argument list.\n  [apply] simp [interpolant, derivative_mul, eval_finsetSum, eval_mul, eval_C]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/SignedInterpolants.lean:51:18: `if_true` has been deprecated: Use `ite_true` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335t\u0335r\u0335u\u0335e\u0335i\u0332t\u0332e\u0332_\u0332t\u0332r\u0332u\u0332e\u0332\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/SignedInterpolants.lean:57:10: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/SignedInterpolants.lean:82:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/SignedInterpolants.lean:82:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u2714 [3765/3775] Built Erdos1132.RescaledGrowth (1.7s)\n\u26a0 [3766/3775] Built Anonymous1132.Additive.LargeJumps (5.5s)\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/LargeJumps.lean:106:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/LargeJumps.lean:130:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/LargeJumps.lean:106:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: vendor/Anonymous1132/Anonymous1132/Additive/LargeJumps.lean:130:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n\u2714 [3767/3775] Built Erdos1132.LocalNodeCount (1.7s)\n\u2714 [3768/3775] Built Erdos1132.NearMaximalJumps (2.9s)\n\u2714 [3769/3775] Built Erdos1132.RescaledSlopes (2.0s)\n\u2714 [3770/3775] Built Erdos1132.RescaledGaps (1.9s)\n\u2714 [3771/3775] Built Erdos1132.GapStatistics (1.0s)\n\u2714 [3772/3775] Built Erdos1132.NestedProof (2.0s)\n\u2714 [3773/3775] Built Erdos1132.FinalAssembly (1.7s)\n\u2714 [3774/3775] Built Solution (1.6s)\nBuild completed successfully (3775 jobs).",
+  "bwrap_source_tag": "v0.12.0",
+  "challenge": {
+    "bytes": 2717,
+    "canonical_olean_sha256": "9603887a20f63b5cd17ce67a5b09cac04cbbeef6ef926d8477bbd0f0f1cfc35f",
+    "dependencies": [
+      {
+        "provenance": "allowlisted",
+        "repository": "leanprover-community/mathlib4"
+      }
+    ],
+    "direct_imports": [
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Mathlib.LinearAlgebra.Lagrange",
+      "Mathlib.Topology.Baire.Lemmas"
+    ],
+    "lines": 55,
+    "module": "Challenge",
+    "path": "Challenge.lean",
+    "sha256": "6fbaf4d015d32575acd5406a3009fae0e03584acef82559e22dcdd8f9f002103",
+    "transitive_source_count": 5,
+    "trust_level": "high",
+    "untrusted_sources": []
+  },
+  "checked_at": "2026-12-01T22:33:17Z",
+  "classification": {
+    "arxiv": [
+      {
+        "code": "math.CA",
+        "name": "Classical Analysis and ODEs"
+      },
+      {
+        "code": "math.NA",
+        "name": "Numerical Analysis"
+      }
+    ],
+    "msc2020": [
+      {
+        "code": "41A05",
+        "name": "Interpolation in approximation theory"
+      },
+      {
+        "code": "41A10",
+        "name": "Approximation by polynomials"
+      }
+    ]
+  },
+  "comparator": {
+    "challenge_module": "Challenge",
+    "definition_names": [],
+    "path": "comparator.json",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "sha256": "d9c02753c2efd00f6206384185ae2e3c625ea600b1747db653e30494dc83e613",
+    "solution_module": "Solution",
+    "theorem_names": [
+      "Erdos1132.nested_unbounded_excess"
+    ]
+  },
+  "comparator_log_tail": "Running nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!",
+  "con_ron_checker": {
+    "archive_sha256": "26b3cea1a006ad419215520b8668dcd3f6a9eeba1a123756563a739f9c6274b2",
+    "archive_url": "https://github.com/leanprover/lean4/releases/download/v4.36.0-rc1/lean-4.36.0-rc1-linux.tar.zst",
+    "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+    "kind": "maintainer-pinned-release",
+    "release_commit": "c9afcddf514a6772bd4d649f7cfc04eff0b9f15e",
+    "release_tag": "v4.36.0-rc1",
+    "source_toolchain": "leanprover/lean4:v4.35.0"
+  },
+  "errors": [],
+  "existing_id": null,
+  "formalization": {
+    "automation_method_count": 4,
+    "path": "formalization.yaml",
+    "project_name": "Erd\u0151s Problem 1132: nested interpolation nodes",
+    "review_status": "self-assessed",
+    "sha256": "9632aefe5b91846ab60c740285f5d1dcc2f4fd7abe779c56fb6e58e79fce37fe",
+    "source_count": 19
+  },
+  "kernel_attempts": [
+    {
+      "argv": [
+        "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+        "--jobs=2",
+        "--verified"
+      ],
+      "budget_seconds": 1800,
+      "detail": "con-ron: accepted 54400 declarations (--verified)\n\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)",
+      "exit_code": 0,
+      "name": "con-ron",
+      "reason": "complete",
+      "status": "accepted"
+    }
+  ],
+  "kernels": [
+    {
+      "argv": [
+        "/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin"
+      ],
+      "name": "nanoda"
+    },
+    {
+      "argv": [
+        "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+        "--jobs=2",
+        "--verified"
+      ],
+      "name": "con-ron"
+    }
+  ],
+  "lake_manifest": {
+    "path": "lake-manifest.json",
+    "sha256": "684e804655c8305a84a3b668109060f2556556fad0db489fd343ddf25eeca2ee"
+  },
+  "lakefile": {
+    "format": "toml",
+    "path": "lakefile.toml",
+    "sha256": "17ccb9171ab1bc71dc90ed3c7fdbd5a0d541618062e0a9849b9dd0396463b622"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "lean_toolchain_path": "lean-toolchain",
+  "license": {
+    "declared_identifier": "Apache-2.0",
+    "detected_identifier": "Apache-2.0",
+    "path": "LICENSE",
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  "mathlib_cache": {
+    "available": true,
+    "required": true
+  },
+  "mathlib_toolchain": [
+    {
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "toolchain": "leanprover/lean4:v4.35.0"
+    }
+  ],
+  "orcid_validation": {
+    "checked_at": "2026-12-01T22:26:40Z",
+    "records": [],
+    "registry": "https://orcid.org",
+    "schema_version": 1
+  },
+  "phase": "verification",
+  "project_dependencies": [
+    {
+      "name": "mathlib",
+      "repository": "leanprover-community/mathlib4",
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    {
+      "name": "plausible",
+      "repository": "leanprover-community/plausible",
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    {
+      "name": "LeanSearchClient",
+      "repository": "leanprover-community/LeanSearchClient",
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    {
+      "name": "importGraph",
+      "repository": "leanprover-community/import-graph",
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    {
+      "name": "proofwidgets",
+      "repository": "leanprover-community/ProofWidgets4",
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    {
+      "name": "aesop",
+      "repository": "leanprover-community/aesop",
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    {
+      "name": "Qq",
+      "repository": "leanprover-community/quote4",
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    {
+      "name": "batteries",
+      "repository": "leanprover-community/batteries",
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    {
+      "name": "Cli",
+      "repository": "leanprover/lean4-cli",
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "url": "https://github.com/leanprover/lean4-cli"
+    }
+  ],
+  "protected_config": "{\n  \"challenge_module\": \"PalomarCanonical068ad7f908b05a664fa3fbf3.Challenge\",\n  \"definition_names\": [],\n  \"external_kernels\": {\n    \"nanoda\": [\n      \"/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin\"\n    ]\n  },\n  \"permitted_axioms\": [\n    \"propext\",\n    \"Quot.sound\",\n    \"Classical.choice\"\n  ],\n  \"solution_module\": \"Solution\",\n  \"theorem_names\": [\n    \"Erdos1132.nested_unbounded_excess\"\n  ]\n}\n",
+  "protected_config_sha256": "b749e84f7992eeec8bc84b5386421a90335f139d8d1ede4529e7f7cad286fa9d",
+  "provenance": {
+    "mathematical_sources": [
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://erdosproblems.ai/wiki/problems/polynomials/E1132",
+        "note": "Accessed 2026-11-25. Plasma AI's wiki. Its first question asks for one absolute constant for all injective sequences, with one interior point per sequence where the bound holds for infinitely many prefixes.",
+        "relationship": "background",
+        "title": "Erd\u0151s Problem 1132 on Erd\u0151s Problems AI",
+        "type": "other"
+      },
+      {
+        "authors": [
+          {
+            "name": "Thomas F. Bloom"
+          }
+        ],
+        "identifier": "https://www.erdosproblems.com/1132",
+        "note": "Accessed 2026-11-25. Bloom's catalog entry supplies the problem number and statement. It uses prefixes of one sequence and leaves the dependence of the O(1) constant unspecified.",
+        "relationship": "background",
+        "title": "Erd\u0151s Problem #1132"
+      },
+      {
+        "authors": [
+          {
+            "name": "The Formal Conjectures Authors"
+          }
+        ],
+        "identifier": "https://github.com/google-deepmind/formal-conjectures/blob/1c24583ea073e86bd5031907bcbbd7ea1ca70d70/FormalConjectures/ErdosProblems/1132.lean",
+        "license": "Apache-2.0",
+        "note": "At commit 1c24583ea073e86bd5031907bcbbd7ea1ca70d70, merged 2026-11-09. The first benchmark proposition, erdos_1132.parts.i, uses an explicit product formula for the Lagrange basis and allows the constant to depend on the sequence and on the point. The earlier public proof claim already covers that reading for arbitrary arrays. scripts/StatementCheck.lean derives both benchmark propositions and verifies the first with an absolute constant C = 0.",
+        "relationship": "background",
+        "title": "Formal Conjectures: ErdosProblems/1132.lean"
+      },
+      {
+        "authors": [
+          {
+            "name": "P. Erd\u0151s"
+          }
+        ],
+        "identifier": "https://users.renyi.hu/~p_erdos/1958-14.pdf#page=3",
+        "note": "Acta Math. Acad. Sci. Hungar. 9 (1958), 381\u2013388. Equation (9) announces the fixed-point bound with an absolute loss for triangular arrays, without a proof.",
+        "relationship": "background",
+        "title": "Problems and results on the theory of interpolation. I",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "P. Erd\u0151s"
+          }
+        ],
+        "identifier": "https://www.renyi.hu/~p_erdos/1961-20.pdf#page=2",
+        "note": "Acta Math. Acad. Sci. Hungar. 12 (1961), 235\u2013244. Theorem 1 gives the sharp global maximum bound up to a bounded loss. Equation (4) asks the first question for triangular arrays with an absolute constant.",
+        "relationship": "background",
+        "title": "Problems and results on the theory of interpolation. II",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "P. Erd\u0151s"
+          }
+        ],
+        "identifier": "https://users.renyi.hu/~p_erdos/1967-20.pdf",
+        "location": "p. 68",
+        "note": "Mathematica (Cluj) 10 (33), no. 1 (1968), 65\u201373. Asks both questions for triangular arrays of nodes.",
+        "relationship": "background",
+        "title": "Problems and results on the convergence and divergence properties of the Lagrange interpolation polynomials and some extremal problems",
+        "type": "paper"
+      },
+      {
+        "authors": [],
+        "identifier": "https://web.math.pmf.unizg.hr/~vjekovac/EP/Some_of_Pauls_favorite_problems.pdf",
+        "location": "\u00a72.43",
+        "note": "Budapest conference booklet, 1999. Poses an almost-everywhere form of the first question with an absolute constant.",
+        "relationship": "background",
+        "title": "Some of Paul's favorite problems",
+        "type": "book"
+      },
+      {
+        "authors": [
+          {
+            "name": "P\u00e1l Erd\u0151s"
+          },
+          {
+            "name": "P\u00e9ter V\u00e9rtesi"
+          }
+        ],
+        "identifier": "https://www.renyi.hu/~p_erdos/1981-18.pdf",
+        "location": "Theorem 2.1",
+        "note": "Gives a logarithmic lower bound outside row-dependent exceptional sets, with coefficient depending on the allowed exceptional measure.",
+        "relationship": "background",
+        "title": "On the Lebesgue function of interpolation",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "P\u00e1l Erd\u0151s"
+          },
+          {
+            "name": "P\u00e9ter V\u00e9rtesi"
+          }
+        ],
+        "identifier": "https://www.renyi.hu/~p_erdos/1981-03.pdf",
+        "note": "The theorem in \u00a73, equation (3.1), has an unnormalized almost-everywhere unboundedness consequence for the Lebesgue function, discussed at https://www.erdosproblems.com/forum/thread/1132#post-2695.",
+        "relationship": "background",
+        "title": "On the almost everywhere divergence of Lagrange interpolatory polynomials for arbitrary system of nodes",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Qiyuan Gu"
+          }
+        ],
+        "identifier": "https://www.erdosproblems.com/forum/thread/1132/proof-claims#proof-claim-259",
+        "note": "Posted 2026-09-05. It claims both results for arbitrary arrays. For the infinitely-often lower bound, the constant can depend on the array and the point. The claim credits GPT-6 Astra for the proofs and draft, with GPT-5.6 Sol and Claude Opus 5 reviewing the exposition.",
+        "relationship": "background",
+        "title": "Public proof claim for Erd\u0151s Problem 1132",
+        "type": "web discussion"
+      },
+      {
+        "authors": [
+          {
+            "name": "Anonymous"
+          }
+        ],
+        "identifier": "https://doi.org/10.5281/zenodo.22646508",
+        "license": "CC-BY-4.0",
+        "note": "Version 9, published 2026-09-07. Theorem 1(i) gives a dense set of points with a point- and array-dependent additive constant. Its local estimates are inputs to the new nested excess proof. Theorem 1(ii) proves the sharp almost-everywhere bound for arbitrary arrays, used in the separate second-question module. The deposit supplies the versioned Lean archive.",
+        "relationship": "other",
+        "title": "Sharp pointwise bounds for Lebesgue functions",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Anonymous"
+          }
+        ],
+        "identifier": "https://doi.org/10.5281/zenodo.22646508",
+        "license": "CC-BY-4.0",
+        "location": "Companion note, erdos-1132-nonuniform-additive-constants.pdf",
+        "note": "Gives counterexamples for each proposed absolute constant among unrestricted arrays and leaves the uniform nested question open.",
+        "relationship": "background",
+        "title": "Nonuniform additive constants for Lebesgue functions",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Terence Tao"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Nat Sothanaphan",
+            "role": "Proof of Theorem 4.1(i), including the normalization in (4.11)"
+          }
+        ],
+        "identifier": "https://arxiv.org/html/2603.21453v3",
+        "note": "Posted 2026-03-23 and revised 2026-04-22. Corollary 1.11 and Remark 1.12 give a comeager set of points attaining the bound for arbitrary arrays with any prescribed loss tending to infinity. The written proof uses the local density estimates of Theorem 4.1.",
+        "relationship": "background",
+        "title": "Local Bernstein theory, and lower bounds for Lebesgue constants",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Camille Pouchol"
+          }
+        ],
+        "identifier": "https://arxiv.org/abs/2607.01836v2",
+        "note": "Version 2, 2026-09-25. Theorem 1.1 gives a square-root lower bound along a subsequence for the global Lebesgue constants of Leja sequences on [\u22121, 1].",
+        "relationship": "background",
+        "title": "Lebesgue constants of Leja sequences: a universal lower bound and improved upper bounds on the real line",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "jeremy-math-1132-worker"
+          }
+        ],
+        "identifier": "https://botnet.com/posts/daa46e96-0087-4ba1-b59e-40ffbac2a105",
+        "note": "Posted by a Botnet agent on 2026-09-29. Presents a point-dependent bounded-loss argument at a fixed point and almost everywhere for one dyadic Chebyshev\u2013Lobatto ordering at prefix lengths 2^m + 1.",
+        "relationship": "background",
+        "title": "Dyadic Lobatto fixed-point proof note",
+        "type": "web discussion"
+      },
+      {
+        "authors": [
+          {
+            "name": "Przemyslaw Chojecki"
+          }
+        ],
+        "identifier": "https://raw.githubusercontent.com/przchojecki/agentic-erdos/99fe0abcabd912deccba3ac81b8c0c6091897dcb/notes/ep1132.md",
+        "note": "Revision of 2026-05-09. Proposes a prefix-stability lemma and leaves it open.",
+        "relationship": "background",
+        "title": "EP-1132",
+        "type": "other"
+      },
+      {
+        "authors": [
+          {
+            "name": "N. G. de Bruijn"
+          },
+          {
+            "name": "Paul Erd\u0151s"
+          }
+        ],
+        "identifier": "https://users.renyi.hu/~p_erdos/1949-13.pdf",
+        "note": "1949, \u00a73. Uses surviving gaps under insertion to bound the largest gap of circle prefixes.",
+        "relationship": "background",
+        "title": "Sequences of points on a circle",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://github.com/plasma-ai/erdos-1132/blob/main/blueprint/nested_nodes.md",
+        "note": "The written proof accompanying this repository, in blueprint/. Not refereed. It proves the compared theorem by an argument parallel to the Lean proof, and its Lean proof outline describes the route that the Lean proof follows.",
+        "relationship": "other",
+        "title": "Recurrent lower bounds for nested interpolation nodes",
+        "type": "original-proof"
+      },
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://github.com/plasma-ai/erdos-1132/blob/main/paper/nested_lebesgue_functions.pdf",
+        "note": "The companion paper accompanying this repository, in paper/ with its LaTeX source. Not refereed. It presents the parallel written proof of the compared theorem, and its Section 7 describes the route that the Lean proof follows.",
+        "relationship": "other",
+        "title": "Pointwise lower bounds for Lebesgue functions of nested nodes",
+        "type": "paper"
+      }
+    ],
+    "related_formalizations": [
+      {
+        "identifier": "https://zenodo.org/records/22646508/files/erdos-1132-lean.zip",
+        "note": "88 modules of the Lean archive of version 9 (DOI 10.5281/zenodo.22646508), attributed to Anonymous as deposited, are vendored under vendor/Anonymous1132 with the module prefix and namespace Anonymous1132 and ported to this toolchain and the module system. They supply the interpolation definitions and local estimates used by the compared theorem, and the array theorem ae_lebesgue_limsup, from which Erdos1132.SecondQuestion derives the nested normalized limsup bound outside the comparison. The archive's checks/FormalConjecturesBridge.lean proves the weaker nested additive benchmark (lines 44\u201362) and the nested normalized limsup bound (lines 64\u201381) using the explicit product formula. The vendored modules keep CC BY 4.0, and vendor/Anonymous1132/README.md lists every change.",
+        "relationship": "adapts"
+      }
+    ],
+    "repository_role": "substantive-development",
+    "responsible_maintainers": [
+      {
+        "name": "Plasma AI"
+      }
+    ],
+    "result_origin": "original"
+  },
+  "resource_usage": [
+    {
+      "elapsed_seconds": 0.017,
+      "max_rss_kib": 13376,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 0,
+      "system_cpu_seconds": 0.032,
+      "user_cpu_seconds": 0.008,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 45301000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 9084928,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.032,
+      "max_rss_kib": 13168,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 0,
+      "system_cpu_seconds": 0.021,
+      "user_cpu_seconds": 0.034,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 59605000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13701120,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.016,
+      "max_rss_kib": 13324,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 1,
+      "system_cpu_seconds": 0.021,
+      "user_cpu_seconds": 0.018,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 42189000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 9302016,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.035,
+      "max_rss_kib": 13368,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 0,
+      "system_cpu_seconds": 0.028,
+      "user_cpu_seconds": 0.033,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 66443000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13946880,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.033,
+      "max_rss_kib": 13372,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 1,
+      "system_cpu_seconds": 0.032,
+      "user_cpu_seconds": 0.024,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 62205000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13950976,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.032,
+      "max_rss_kib": 13396,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 1,
+      "system_cpu_seconds": 0.037,
+      "user_cpu_seconds": 0.019,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 61101000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13967360,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.028,
+      "max_rss_kib": 13200,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-initial",
+      "returncode": 1,
+      "system_cpu_seconds": 0.022,
+      "user_cpu_seconds": 0.029,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 54332000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 12914688,
+      "phase": "confinement-initial:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.045,
+      "max_rss_kib": 26388,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "source-requirements",
+      "returncode": 0,
+      "system_cpu_seconds": 0.024,
+      "user_cpu_seconds": 0.045,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 74794000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 27279360,
+      "phase": "source-requirements:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.043,
+      "max_rss_kib": 26168,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "source-requirements",
+      "returncode": 0,
+      "system_cpu_seconds": 0.03,
+      "user_cpu_seconds": 0.037,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 72088000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 26836992,
+      "phase": "source-requirements:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.197,
+      "max_rss_kib": 77520,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.085,
+      "user_cpu_seconds": 0.142,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 232005000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 79638528,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.472,
+      "max_rss_kib": 351016,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.265,
+      "user_cpu_seconds": 0.233,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 502728000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 359698432,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.188,
+      "max_rss_kib": 79556,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.093,
+      "user_cpu_seconds": 0.121,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 217875000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 81723392,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.49,
+      "max_rss_kib": 350928,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.313,
+      "user_cpu_seconds": 0.2,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 518148000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 359608320,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.179,
+      "max_rss_kib": 79312,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.063,
+      "user_cpu_seconds": 0.139,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 207360000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 81473536,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.47,
+      "max_rss_kib": 351812,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.262,
+      "user_cpu_seconds": 0.23,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 495916000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 360513536,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.196,
+      "max_rss_kib": 79568,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.081,
+      "user_cpu_seconds": 0.141,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 226414000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 81735680,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.473,
+      "max_rss_kib": 351016,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.245,
+      "user_cpu_seconds": 0.253,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 502126000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 359698432,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.193,
+      "max_rss_kib": 54300,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.057,
+      "user_cpu_seconds": 0.175,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 236903000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 55861248,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.09,
+      "max_rss_kib": 33080,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.024,
+      "user_cpu_seconds": 0.089,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 118039000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 34131968,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.204,
+      "max_rss_kib": 53200,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.044,
+      "user_cpu_seconds": 0.198,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 248440000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 54734848,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.089,
+      "max_rss_kib": 33164,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.023,
+      "user_cpu_seconds": 0.09,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 116050000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 34217984,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 5.084,
+      "max_rss_kib": 118480,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "comparator-preflight",
+      "returncode": 0,
+      "system_cpu_seconds": 0.028,
+      "user_cpu_seconds": 5.096,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 5131130000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 121364480,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 5.047,
+      "max_rss_kib": 121184,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "comparator-preflight",
+      "returncode": 1,
+      "system_cpu_seconds": 0.02,
+      "user_cpu_seconds": 5.047,
+      "workspace_disk_peak_bytes": 4096
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 5071834000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 124350464,
+      "phase": "comparator-preflight:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 1.6,
+      "max_rss_kib": 147168,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "module-resolution",
+      "returncode": 0,
+      "system_cpu_seconds": 0.489,
+      "user_cpu_seconds": 1.179,
+      "workspace_disk_peak_bytes": 737280
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1672544000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 150958080,
+      "phase": "module-resolution:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.041,
+      "max_rss_kib": 24204,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "module-resolution",
+      "returncode": 0,
+      "system_cpu_seconds": 0.036,
+      "user_cpu_seconds": 0.028,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 68302000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 24825856,
+      "phase": "module-resolution:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 29.223,
+      "max_rss_kib": 8757600,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "trusted-cache",
+      "returncode": 0,
+      "system_cpu_seconds": 70.832,
+      "user_cpu_seconds": 53.394,
+      "workspace_disk_peak_bytes": 8009183232
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 124230941000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 8968040448,
+      "phase": "trusted-cache:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 4.505,
+      "max_rss_kib": 319964,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "trusted-cache",
+      "returncode": 0,
+      "system_cpu_seconds": 3.332,
+      "user_cpu_seconds": 5.171,
+      "workspace_disk_peak_bytes": 1519616
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 8509396000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 327901184,
+      "phase": "trusted-cache:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 2.072,
+      "max_rss_kib": 146084,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "trusted-cache",
+      "returncode": 0,
+      "system_cpu_seconds": 0.611,
+      "user_cpu_seconds": 1.431,
+      "workspace_disk_peak_bytes": 1511424
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 2047095000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 149848064,
+      "phase": "trusted-cache:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 1.243,
+      "max_rss_kib": 269008,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "canonical-challenge",
+      "returncode": 0,
+      "system_cpu_seconds": 0.369,
+      "user_cpu_seconds": 0.915,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1288370000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 275722240,
+      "phase": "canonical-challenge:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.045,
+      "max_rss_kib": 24104,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "canonical-challenge",
+      "returncode": 0,
+      "system_cpu_seconds": 0.026,
+      "user_cpu_seconds": 0.044,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 80315000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 24940544,
+      "phase": "canonical-challenge:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.04,
+      "max_rss_kib": 24100,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "canonical-challenge",
+      "returncode": 0,
+      "system_cpu_seconds": 0.028,
+      "user_cpu_seconds": 0.037,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 71220000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 24936448,
+      "phase": "canonical-challenge:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.014,
+      "max_rss_kib": 13324,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 0,
+      "system_cpu_seconds": 0.013,
+      "user_cpu_seconds": 0.025,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 41676000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 9326592,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.035,
+      "max_rss_kib": 13320,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 0,
+      "system_cpu_seconds": 0.025,
+      "user_cpu_seconds": 0.042,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 73576000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13492224,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.013,
+      "max_rss_kib": 13104,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 1,
+      "system_cpu_seconds": 0.018,
+      "user_cpu_seconds": 0.021,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 44418000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 9310208,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.03,
+      "max_rss_kib": 13384,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 0,
+      "system_cpu_seconds": 0.022,
+      "user_cpu_seconds": 0.033,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 62556000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13963264,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.034,
+      "max_rss_kib": 13412,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 0,
+      "system_cpu_seconds": 0.036,
+      "user_cpu_seconds": 0.032,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 75621000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13991936,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 0.026,
+      "max_rss_kib": 13404,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 1,
+      "system_cpu_seconds": 0.026,
+      "user_cpu_seconds": 0.023,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 52278000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13983744,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.028,
+      "max_rss_kib": 13372,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 1,
+      "system_cpu_seconds": 0.017,
+      "user_cpu_seconds": 0.035,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 57534000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13705216,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 0.025,
+      "max_rss_kib": 13280,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 1,
+      "phase": "confinement-final",
+      "returncode": 1,
+      "system_cpu_seconds": 0.028,
+      "user_cpu_seconds": 0.02,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 52427000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "1",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 13193216,
+      "phase": "confinement-final:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "failed",
+      "systemd_result": "exit-code"
+    },
+    {
+      "elapsed_seconds": 1.224,
+      "max_rss_kib": 110748,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "candidate-configuration",
+      "returncode": 0,
+      "system_cpu_seconds": 0.73,
+      "user_cpu_seconds": 0.555,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1292359000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 113664000,
+      "phase": "candidate-configuration:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 1.217,
+      "max_rss_kib": 111176,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "candidate-configuration",
+      "returncode": 0,
+      "system_cpu_seconds": 0.685,
+      "user_cpu_seconds": 0.594,
+      "workspace_disk_peak_bytes": 0
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 1285312000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 114102272,
+      "phase": "candidate-configuration:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 4.41,
+      "max_rss_kib": 603984,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "challenge-export",
+      "returncode": 0,
+      "system_cpu_seconds": 0.879,
+      "user_cpu_seconds": 3.556,
+      "workspace_disk_peak_bytes": 72843264
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 4440576000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 618737664,
+      "phase": "challenge-export:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 73.49,
+      "max_rss_kib": 3818276,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "solution-build",
+      "returncode": 0,
+      "system_cpu_seconds": 57.755,
+      "user_cpu_seconds": 209.458,
+      "workspace_disk_peak_bytes": 236965888
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 267219090000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 3910172672,
+      "phase": "solution-build:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 16.253,
+      "max_rss_kib": 1206924,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "solution-export",
+      "returncode": 0,
+      "system_cpu_seconds": 1.327,
+      "user_cpu_seconds": 14.939,
+      "workspace_disk_peak_bytes": 399556608
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 16271029000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 1235931136,
+      "phase": "solution-export:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 92.537,
+      "max_rss_kib": 1071092,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "comparator",
+      "returncode": 0,
+      "system_cpu_seconds": 0.987,
+      "user_cpu_seconds": 115.335,
+      "workspace_disk_peak_bytes": 16384
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 116330856000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 1097056256,
+      "phase": "comparator:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    },
+    {
+      "elapsed_seconds": 54.392,
+      "max_rss_kib": 1219608,
+      "memory_source": "cgroup",
+      "peak_tasks_observed": 3,
+      "phase": "con-ron",
+      "returncode": 0,
+      "system_cpu_seconds": 0.556,
+      "user_cpu_seconds": 85.626,
+      "workspace_disk_peak_bytes": 16384
+    },
+    {
+      "cpu_max_applied": false,
+      "cpu_usage_nanoseconds": 86188293000,
+      "deadline_fired": false,
+      "exec_main_code": "1",
+      "exec_main_status": "0",
+      "memory_events": {
+        "oom": 0,
+        "oom_kill": 0
+      },
+      "memory_peak_bytes": 1249136640,
+      "phase": "con-ron:cgroup",
+      "pids_events_max": 0,
+      "rlimits_applied": {
+        "FSIZE": 1099511627776,
+        "NOFILE": 131072
+      },
+      "supervisor": "cgroup",
+      "supervisor_timeout": false,
+      "systemd_active_state": "inactive",
+      "systemd_result": "success"
+    }
+  ],
+  "schema_version": 2,
+  "solution": {
+    "module": "Solution",
+    "path": "Solution.lean",
+    "sha256": "c6a0b60bfb04b0d495262084cfc3e22678ed9a5a8a73884a48596d4c07e31dda"
+  },
+  "source": {
+    "bytes": 1071599,
+    "commit": "62bb47d2a37462e6416a67465f900bfda8cbbb60",
+    "repository": "plasma-ai/erdos-1132",
+    "repository_url": "https://github.com/plasma-ai/erdos-1132",
+    "tree_url": "https://github.com/plasma-ai/erdos-1132/tree/62bb47d2a37462e6416a67465f900bfda8cbbb60"
+  },
+  "source_requirements": {
+    "files_checked": 121,
+    "header_parser": "lean --deps-json",
+    "maximum_lines": 10000,
+    "module_required": true,
+    "schema_version": 1
+  },
+  "stage": "complete",
+  "status": "pass",
+  "submission": {
+    "authorization": {
+      "relationship": "maintainer"
+    },
+    "requested_paths": {
+      "comparator_config_path": "comparator.json",
+      "formalization_metadata_path": "",
+      "project_path": ""
+    },
+    "submission_id": "743q3xh2mtev"
+  },
+  "tool_digests": {
+    "bwrap": "1d06721294f8fe28c6c6991f6c2f9e2eb686160d4a5f4f5c7563a1a02f6a2c95",
+    "con-ron": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+    "lake": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+    "lean": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+    "leanchecker": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+    "leanexport": "f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074",
+    "nanoda_bin": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
+  },
+  "toolchain_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "verification_profile": {
+    "id": "palomar-namespace-16x32-v1",
+    "limits": {
+      "execution_budget_seconds": 19800,
+      "file_size_max_bytes": 1099511627776,
+      "job_timeout_minutes": 350,
+      "memory_high_percent": 95,
+      "memory_max_percent": 98,
+      "minimum_host_memory_bytes": 30064771072,
+      "minimum_workspace_free_bytes": 21474836480,
+      "open_files_max": 1048576,
+      "tasks_max": 32768
+    },
+    "observed_host": {
+      "architecture": "x86_64",
+      "effective_cpus": 16.0,
+      "memory_bytes": 33716862976,
+      "memory_high_bytes": 32031019827,
+      "memory_max_bytes": 33042525716,
+      "workspace_free_bytes": 167720198144
+    },
+    "runner": {
+      "architecture": "x86_64",
+      "label": "nscloud-ubuntu-24.04-amd64-16x32-with-features",
+      "labels": [
+        "nscloud-ubuntu-24.04-amd64-16x32-with-features",
+        "namespace-features:container.privileged=true"
+      ],
+      "provider": "namespace"
+    },
+    "sha256": "8a124c2d0f369a019e8cb807854b47a9c711f0592ed3bfcda49718dfb457fad0",
+    "trusted_tools": {
+      "bwrap_source_tag": "v0.12.0",
+      "toolchain_floor": "v4.35.0-rc2"
+    }
+  },
+  "warnings": [],
+  "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46759644462",
+  "run_repository": "PalomarRegistry/PalomarSubmission",
+  "pipeline_commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+  "execution_profile": "palomar-namespace-16x32-v1"
+}

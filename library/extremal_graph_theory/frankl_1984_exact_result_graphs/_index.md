@@ -5,7 +5,7 @@ desc: |
   two edges and determines the densest such 3-graph.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T15:05:25Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/frankl_1984_exact_result_graphs
@@ -38,7 +38,7 @@ communicated by A. Hajnal, received 24 January 1984 (p. 323).
 The copy read for this card is a six-page scan of the journal article with the
 publisher's headers (printed pp. 323--328 = PDF pp. 1--6, so printed p. $n$ is
 PDF p. $n-322$) and a text layer; the passages below were read on the rendered
-page images. The copy read prints "0012-365X/84/$3.00 © 1984, Elsevier Science
+page images. The copy read prints "0012-365X/84/\$3.00 © 1984, Elsevier Science
 Publishers B.V. (North-Holland)" (the text layer garbles the copyright sign),
 every other right reserved.
 

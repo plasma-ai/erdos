@@ -9,7 +9,7 @@ desc: |
   nonempty.
 license: reserved
 created: 2026-09-18T02:42:38Z
-updated: 2026-10-08T14:30:02Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # A note on the intersection properties of subsets of integers
@@ -47,7 +47,7 @@ version of record, five pages, printed pages 106--110, read in full. Read
 status: claims checked for Propositions 1--4 and Remarks 1--3, as recorded on
 the result pages; their proofs were read and followed, but no proof was
 independently verified. It prints
-"0097-3165/80/010106-05$02.00/0 Copyright © 1980 by Academic Press, Inc. All
+"0097-3165/80/010106-05\$02.00/0 Copyright © 1980 by Academic Press, Inc. All
 rights of reproduction in any form reserved." in the footer of p. 106, every
 other right reserved.
 

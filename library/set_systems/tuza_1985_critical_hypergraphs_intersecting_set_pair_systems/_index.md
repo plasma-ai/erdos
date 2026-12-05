@@ -7,7 +7,7 @@ desc: |
   critical-core framework but no linear bound.
 license: reserved
 created: 2026-09-21T00:00:00Z
-updated: 2026-10-08T17:25:16Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Tuza: Critical hypergraphs and intersecting set-pair systems
@@ -54,7 +54,7 @@ least 0 the same strict bounds hold for n_1(a,b).
 
 The copy read for this card is the J. Combin. Theory Ser. B 39 article, 12
 pages (PDF p. n is printed p. 133+n). It prints "0095-8956/85
-$3.00 Copyright © 1985 by Academic Press, Inc. All rights of reproduction in any
+\$3.00 Copyright © 1985 by Academic Press, Inc. All rights of reproduction in any
 form reserved." in its first-page footer (the text layer renders the symbol as
 "0") and "© 1985 Academic Press, Inc." after the abstract, every other right
 reserved.

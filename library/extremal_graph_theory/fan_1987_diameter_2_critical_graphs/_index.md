@@ -8,7 +8,7 @@ desc: |
   edges; it bears on Problem 742.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T14:57:04Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/fan_1987_diameter_2_critical_graphs
@@ -56,7 +56,7 @@ Provenance: the copy was obtained free of charge on 2026-09-22 from the
 publisher's site, the DOI
 <https://doi.org/10.1016/0012-365X(87)90174-9> resolving to the article's PDF
 (PII 0012365X87901749) in the journal's open archive; 323,490 bytes. The file
-prints "0012-365X/87/$3.50 © 1987, Elsevier Science Publishers B.V.
+prints "0012-365X/87/\$3.50 © 1987, Elsevier Science Publishers B.V.
 (North-Holland)" on its first page, and the DOI's Crossref record, read on
 2026-10-07, names for the version of record, from 2013-07-17, the Elsevier
 user license <https://www.elsevier.com/open-access/userlicense/1.0/>; that

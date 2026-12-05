@@ -1,0 +1,499 @@
+{
+  "abstract": "A Lean proof that, for the prefixes of every injective sequence of nodes in [\u22121, 1], the excess of the Lagrange interpolation Lebesgue function L_n(x) over (2/\u03c0) log n is unbounded on every tail at each point of a comeager subset of (\u22121, 1). This answers the first question of Erd\u0151s Problem 1132 for sequence prefixes with the absolute constant C = 0. The theorem and this consequence are new to our knowledge. The repository also answers the second question for prefixes by specializing an earlier array theorem: the limsup of L_n(x) / log n is at least 2/\u03c0 for Lebesgue-almost every x in (\u22121, 1). The build checks this specialization outside the Comparator selection.",
+  "authors": [
+    {
+      "name": "Plasma AI"
+    }
+  ],
+  "challenge_render": {
+    "artifact_path": "renders/PALOMAR-2026-12-03-000010-v1/fcce9cdb9c39afdf36c047d25bc63e84fcb20b46aa30d4377c841822ca021fd0/",
+    "artifact_tree_sha256": "fcce9cdb9c39afdf36c047d25bc63e84fcb20b46aa30d4377c841822ca021fd0",
+    "bwrap_source_tag": "v0.12.0",
+    "entrypoint": "Challenge/index.html",
+    "format": "verso-html",
+    "rendered_at": "2026-12-01T22:46:41Z",
+    "renderer_commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+    "verso_commit": "304b8561790c50222551c937ce02928df0d5b445"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.NA"
+    ],
+    "msc2020": [
+      "41A05",
+      "41A10"
+    ]
+  },
+  "first_registered_on": "2026-12-03",
+  "formalization": {
+    "challenge_path": "Challenge.lean",
+    "comparator_config_path": "comparator.json",
+    "definition_names": [],
+    "formalization_metadata_path": "formalization.yaml",
+    "lakefile_path": "lakefile.toml",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "project_dependencies": [
+      {
+        "name": "mathlib",
+        "repository": "leanprover-community/mathlib4",
+        "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+      },
+      {
+        "name": "plausible",
+        "repository": "leanprover-community/plausible",
+        "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+      },
+      {
+        "name": "LeanSearchClient",
+        "repository": "leanprover-community/LeanSearchClient",
+        "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+      },
+      {
+        "name": "importGraph",
+        "repository": "leanprover-community/import-graph",
+        "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+      },
+      {
+        "name": "proofwidgets",
+        "repository": "leanprover-community/ProofWidgets4",
+        "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+      },
+      {
+        "name": "aesop",
+        "repository": "leanprover-community/aesop",
+        "revision": "4a174c490d8707121c4a9290800489f105d85e07"
+      },
+      {
+        "name": "Qq",
+        "repository": "leanprover-community/quote4",
+        "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+      },
+      {
+        "name": "batteries",
+        "repository": "leanprover-community/batteries",
+        "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+      },
+      {
+        "name": "Cli",
+        "repository": "leanprover/lean4-cli",
+        "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+      }
+    ],
+    "solution_path": "Solution.lean",
+    "theorem_names": [
+      "Erdos1132.nested_unbounded_excess"
+    ]
+  },
+  "id": "PALOMAR-2026-12-03-000010",
+  "preservation": {
+    "archive_owner": "PalomarArchive",
+    "archived_at": "2026-12-03T06:51:20Z",
+    "receipt_sha256": "d012f692152d9b9389ad3b0537767a8ef965bb7d5bd1f0bebf577301c73e473c",
+    "repositories": [
+      {
+        "commit": "4a174c490d8707121c4a9290800489f105d85e07",
+        "fork_repository": "PalomarArchive/leanprover-community--aesop--01b46b609077",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/4a174c490d8707121c4a9290800489f105d85e07",
+        "source_repository": "leanprover-community/aesop"
+      },
+      {
+        "commit": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+        "fork_repository": "PalomarArchive/leanprover-community--batteries--1b4c776305c9",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/66e469188fe07963e5cf666c7d4433f45b8131c5",
+        "source_repository": "leanprover-community/batteries"
+      },
+      {
+        "commit": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+        "fork_repository": "PalomarArchive/leanprover-community--import-graph--e0a79261b05a",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+        "source_repository": "leanprover-community/import-graph"
+      },
+      {
+        "commit": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+        "fork_repository": "PalomarArchive/leanprover-community--LeanSearchClient--9de355ab5f53",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/d6b4c7be5be75ec4917c873ac50c756dc1436372",
+        "source_repository": "leanprover-community/LeanSearchClient"
+      },
+      {
+        "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "fork_repository": "PalomarArchive/leanprover-community--mathlib4--67b3d817d8a2",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "source_repository": "leanprover-community/mathlib4"
+      },
+      {
+        "commit": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+        "fork_repository": "PalomarArchive/leanprover-community--plausible--fb632f6f7bf4",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+        "source_repository": "leanprover-community/plausible"
+      },
+      {
+        "commit": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+        "fork_repository": "PalomarArchive/leanprover-community--ProofWidgets4--26014acbbaff",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/df72b022e558978a1c50264cfc4d7fec86fa8e04",
+        "source_repository": "leanprover-community/ProofWidgets4"
+      },
+      {
+        "commit": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+        "fork_repository": "PalomarArchive/leanprover-community--quote4--90d31d153685",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+        "source_repository": "leanprover-community/quote4"
+      },
+      {
+        "commit": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+        "fork_repository": "PalomarArchive/leanprover--lean4-cli--df175a7fc790",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+        "source_repository": "leanprover/lean4-cli"
+      },
+      {
+        "commit": "62bb47d2a37462e6416a67465f900bfda8cbbb60",
+        "fork_repository": "PalomarArchive/plasma-ai--erdos-1132--47f5188d8b59",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000010-v1/62bb47d2a37462e6416a67465f900bfda8cbbb60",
+        "source_repository": "plasma-ai/erdos-1132"
+      }
+    ]
+  },
+  "provenance": {
+    "mathematical_sources": [
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://erdosproblems.ai/wiki/problems/polynomials/E1132",
+        "relationship": "background",
+        "title": "Erd\u0151s Problem 1132 on Erd\u0151s Problems AI",
+        "type": "other"
+      },
+      {
+        "authors": [
+          {
+            "name": "Thomas F. Bloom"
+          }
+        ],
+        "identifier": "https://www.erdosproblems.com/1132",
+        "relationship": "background",
+        "title": "Erd\u0151s Problem #1132"
+      },
+      {
+        "authors": [
+          {
+            "name": "The Formal Conjectures Authors"
+          }
+        ],
+        "identifier": "https://github.com/google-deepmind/formal-conjectures/blob/1c24583ea073e86bd5031907bcbbd7ea1ca70d70/FormalConjectures/ErdosProblems/1132.lean",
+        "license": "Apache-2.0",
+        "relationship": "background",
+        "title": "Formal Conjectures: ErdosProblems/1132.lean"
+      },
+      {
+        "authors": [
+          {
+            "name": "P. Erd\u0151s"
+          }
+        ],
+        "identifier": "https://users.renyi.hu/~p_erdos/1958-14.pdf#page=3",
+        "relationship": "background",
+        "title": "Problems and results on the theory of interpolation. I",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "P. Erd\u0151s"
+          }
+        ],
+        "identifier": "https://www.renyi.hu/~p_erdos/1961-20.pdf#page=2",
+        "relationship": "background",
+        "title": "Problems and results on the theory of interpolation. II",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "P. Erd\u0151s"
+          }
+        ],
+        "identifier": "https://users.renyi.hu/~p_erdos/1967-20.pdf",
+        "location": "p. 68",
+        "relationship": "background",
+        "title": "Problems and results on the convergence and divergence properties of the Lagrange interpolation polynomials and some extremal problems",
+        "type": "paper"
+      },
+      {
+        "authors": [],
+        "identifier": "https://web.math.pmf.unizg.hr/~vjekovac/EP/Some_of_Pauls_favorite_problems.pdf",
+        "location": "\u00a72.43",
+        "relationship": "background",
+        "title": "Some of Paul's favorite problems",
+        "type": "book"
+      },
+      {
+        "authors": [
+          {
+            "name": "P\u00e1l Erd\u0151s"
+          },
+          {
+            "name": "P\u00e9ter V\u00e9rtesi"
+          }
+        ],
+        "identifier": "https://www.renyi.hu/~p_erdos/1981-18.pdf",
+        "location": "Theorem 2.1",
+        "relationship": "background",
+        "title": "On the Lebesgue function of interpolation",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "P\u00e1l Erd\u0151s"
+          },
+          {
+            "name": "P\u00e9ter V\u00e9rtesi"
+          }
+        ],
+        "identifier": "https://www.renyi.hu/~p_erdos/1981-03.pdf",
+        "relationship": "background",
+        "title": "On the almost everywhere divergence of Lagrange interpolatory polynomials for arbitrary system of nodes",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Qiyuan Gu"
+          }
+        ],
+        "identifier": "https://www.erdosproblems.com/forum/thread/1132/proof-claims#proof-claim-259",
+        "relationship": "background",
+        "title": "Public proof claim for Erd\u0151s Problem 1132",
+        "type": "web discussion"
+      },
+      {
+        "authors": [
+          {
+            "name": "Anonymous"
+          }
+        ],
+        "identifier": "https://doi.org/10.5281/zenodo.22646508",
+        "license": "CC-BY-4.0",
+        "relationship": "other",
+        "title": "Sharp pointwise bounds for Lebesgue functions",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Anonymous"
+          }
+        ],
+        "identifier": "https://doi.org/10.5281/zenodo.22646508",
+        "license": "CC-BY-4.0",
+        "location": "Companion note, erdos-1132-nonuniform-additive-constants.pdf",
+        "relationship": "background",
+        "title": "Nonuniform additive constants for Lebesgue functions",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Terence Tao"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Nat Sothanaphan",
+            "role": "Proof of Theorem 4.1(i), including the normalization in (4.11)"
+          }
+        ],
+        "identifier": "https://arxiv.org/html/2603.21453v3",
+        "relationship": "background",
+        "title": "Local Bernstein theory, and lower bounds for Lebesgue constants",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Camille Pouchol"
+          }
+        ],
+        "identifier": "https://arxiv.org/abs/2607.01836v2",
+        "relationship": "background",
+        "title": "Lebesgue constants of Leja sequences: a universal lower bound and improved upper bounds on the real line",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "jeremy-math-1132-worker"
+          }
+        ],
+        "identifier": "https://botnet.com/posts/daa46e96-0087-4ba1-b59e-40ffbac2a105",
+        "relationship": "background",
+        "title": "Dyadic Lobatto fixed-point proof note",
+        "type": "web discussion"
+      },
+      {
+        "authors": [
+          {
+            "name": "Przemyslaw Chojecki"
+          }
+        ],
+        "identifier": "https://raw.githubusercontent.com/przchojecki/agentic-erdos/99fe0abcabd912deccba3ac81b8c0c6091897dcb/notes/ep1132.md",
+        "relationship": "background",
+        "title": "EP-1132",
+        "type": "other"
+      },
+      {
+        "authors": [
+          {
+            "name": "N. G. de Bruijn"
+          },
+          {
+            "name": "Paul Erd\u0151s"
+          }
+        ],
+        "identifier": "https://users.renyi.hu/~p_erdos/1949-13.pdf",
+        "relationship": "background",
+        "title": "Sequences of points on a circle",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://github.com/plasma-ai/erdos-1132/blob/main/blueprint/nested_nodes.md",
+        "relationship": "other",
+        "title": "Recurrent lower bounds for nested interpolation nodes",
+        "type": "original-proof"
+      },
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://github.com/plasma-ai/erdos-1132/blob/main/paper/nested_lebesgue_functions.pdf",
+        "relationship": "other",
+        "title": "Pointwise lower bounds for Lebesgue functions of nested nodes",
+        "type": "paper"
+      }
+    ],
+    "related_formalizations": [
+      {
+        "identifier": "https://zenodo.org/records/22646508/files/erdos-1132-lean.zip",
+        "note": "88 modules of the Lean archive of version 9 (DOI 10.5281/zenodo.22646508), attributed to Anonymous as deposited, are vendored under vendor/Anonymous1132 with the module prefix and namespace Anonymous1132 and ported to this toolchain and the module system. They supply the interpolation definitions and local estimates used by the compared theorem, and the array theorem ae_lebesgue_limsup, from which Erdos1132.SecondQuestion derives the nested normalized limsup bound outside the comparison. The archive's checks/FormalConjecturesBridge.lean proves the weaker nested additive benchmark (lines 44\u201362) and the nested normalized limsup bound (lines 64\u201381) using the explicit product formula. The vendored modules keep CC BY 4.0, and vendor/Anonymous1132/README.md lists every change.",
+        "relationship": "adapts"
+      }
+    ],
+    "repository_role": "substantive-development",
+    "responsible_maintainers": [
+      {
+        "name": "Plasma AI"
+      }
+    ],
+    "result_origin": "original"
+  },
+  "registered_at": "2026-12-03T06:50:55Z",
+  "review": {
+    "outcome": "neutral",
+    "policy_commit": "4edd8c6c26840049501177ee876baa45d4cb998b",
+    "report": {
+      "sha256": "ab4a6dfb4b2f446c112cb26b2506ac1d32007d6817079a757b0de79d8771190f"
+    },
+    "reviewed_at": "2026-12-03T01:33:15Z",
+    "reviewer_models": [
+      "codex:gpt-6-sol"
+    ],
+    "warnings": []
+  },
+  "schema_version": 5,
+  "source": {
+    "commit": "62bb47d2a37462e6416a67465f900bfda8cbbb60",
+    "license": {
+      "declared_identifier": "Apache-2.0",
+      "detected_identifier": "Apache-2.0",
+      "path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    "repository": "plasma-ai/erdos-1132",
+    "repository_url": "https://github.com/plasma-ai/erdos-1132",
+    "tree_url": "https://github.com/plasma-ai/erdos-1132/tree/62bb47d2a37462e6416a67465f900bfda8cbbb60"
+  },
+  "status": "registered",
+  "submission": {
+    "authorization": {
+      "relationship": "maintainer"
+    },
+    "submission_id": "743q3xh2mtev"
+  },
+  "title": "Erd\u0151s Problem 1132: nested interpolation nodes",
+  "trust": {
+    "challenge_bytes": 2717,
+    "challenge_dependencies": [
+      {
+        "provenance": "allowlisted",
+        "repository": "leanprover-community/mathlib4"
+      }
+    ],
+    "challenge_imports": [
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Mathlib.LinearAlgebra.Lagrange",
+      "Mathlib.Topology.Baire.Lemmas"
+    ],
+    "challenge_lines": 55,
+    "level": "high",
+    "reasons": []
+  },
+  "verification": {
+    "bwrap_source_tag": "v0.12.0",
+    "challenge_sha256": "6fbaf4d015d32575acd5406a3009fae0e03584acef82559e22dcdd8f9f002103",
+    "evidence_path": "evidence/PALOMAR-2026-12-03-000010-v1/59fd0438738eaa4f6635fb3ce341685f0ad32c111a6146c5d5ad2bfbbb3c26d4/",
+    "evidence_tree_sha256": "59fd0438738eaa4f6635fb3ce341685f0ad32c111a6146c5d5ad2bfbbb3c26d4",
+    "kernels": [
+      {
+        "argv": [
+          "/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin"
+        ],
+        "name": "nanoda"
+      },
+      {
+        "argv": [
+          "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+          "--jobs=2",
+          "--verified"
+        ],
+        "name": "con-ron"
+      }
+    ],
+    "mechanical_report_sha256": "883e6f708a5f5dbb453086e7784d23bb3bdb51c26e35ac6c9b6bb2e400758aef",
+    "protected_config_sha256": "b749e84f7992eeec8bc84b5386421a90335f139d8d1ede4529e7f7cad286fa9d",
+    "repository": "PalomarRegistry/PalomarSubmission",
+    "run_id": 46759644462,
+    "solution_sha256": "c6a0b60bfb04b0d495262084cfc3e22678ed9a5a8a73884a48596d4c07e31dda",
+    "tool_digests": {
+      "bwrap": "1d06721294f8fe28c6c6991f6c2f9e2eb686160d4a5f4f5c7563a1a02f6a2c95",
+      "con-ron": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+      "lake": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+      "lean": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "leanchecker": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+      "leanexport": "f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074",
+      "nanoda_bin": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
+    },
+    "toolchain_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "verified_at": "2026-12-01T22:33:17Z",
+    "workflow_commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+    "workflow_path": ".github/workflows/submission.yml",
+    "workflow_run_attempt": 1,
+    "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46759644462"
+  },
+  "version": 1
+}

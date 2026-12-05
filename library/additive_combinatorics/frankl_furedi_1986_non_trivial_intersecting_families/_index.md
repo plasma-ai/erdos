@@ -5,7 +5,7 @@ desc: |
   Source record and research digest.
 license: reserved
 created: 2026-09-18T02:42:38Z
-updated: 2026-10-08T16:18:49Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Non-trivial intersecting families
@@ -24,7 +24,7 @@ Combinatorial Theory, Series A* **41** (1986), no. 1, 150--153.
 [doi:10.1016/0097-3165(86)90121-4](https://doi.org/10.1016/0097-3165(86)90121-4).
 
 The copy read for this card is the publisher's version of record, the four
-printed pages 150--153. It prints "0097-3165/86 $3.00 Copyright © 1986 by
+printed pages 150--153. It prints "0097-3165/86 \$3.00 Copyright © 1986 by
 Academic Press, Inc. All rights of reproduction in any form reserved." in the
 footer of p. 150, every other right reserved.
 

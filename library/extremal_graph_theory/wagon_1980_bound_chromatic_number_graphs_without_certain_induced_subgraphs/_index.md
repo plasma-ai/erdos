@@ -7,7 +7,7 @@ desc: |
   induced n·K_2; the source of d(t,2) ≤ C(t,2)+1 for Problem 1111.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T14:30:25Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/wagon_1980_bound_chromatic_number_graphs_without_certain_induced_subgraphs
@@ -47,7 +47,7 @@ archive through the library's acquisition, the DOI
 <https://doi.org/10.1016/0095-8956(80)90093-3> resolving to the article's
 PDF (PII 0095895680900933) under the publisher's open-archive user license,
 which the Crossref record dates 2013-07-17; 167,531 bytes. The file prints
-"0095-8956/80/060345-02$02.00/0 Copyright © 1980 by Academic Press, Inc. All
+"0095-8956/80/060345-02\$02.00/0 Copyright © 1980 by Academic Press, Inc. All
 rights of reproduction in any form reserved." on its first page, every other
 right reserved.
 

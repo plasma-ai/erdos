@@ -7,7 +7,7 @@ desc: |
   and Pach, that some distance other than the diameter occurs at most n times.
 license: reserved
 created: 2026-09-21T00:00:00Z
-updated: 2026-10-08T16:16:06Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Erdős–Fishburn: Multiplicities of interpoint distances in finite planar sets
@@ -38,7 +38,7 @@ realize the multiplicity vector (7,7,1), the proof excluding every vector
 ***
 
 The copy read for this card is the journal edition, which prints
-"0166-218X/95/$09.50 © 1995—Elsevier Science B.V. All rights reserved" (p. 141),
+"0166-218X/95/\$09.50 © 1995—Elsevier Science B.V. All rights reserved" (p. 141),
 every other right reserved.
 
 Paul Erdős and Peter C. Fishburn, "Multiplicities of interpoint distances in

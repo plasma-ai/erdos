@@ -9,7 +9,7 @@ desc: |
   of strong chromatic index exactly ten.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T14:29:36Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/andersen_1992_strong_chromatic_index_cubic_graph_is_at_most_10
@@ -64,7 +64,7 @@ the DOI
 <https://doi.org/10.1016/0012-365X(92)90678-9> resolving to the article's
 page on the publisher's site (PII 0012365X92906789) and its PDF under the
 open-archive terms; 1,648,224 bytes. The publisher's open-archive copy
-prints "0012-365X/92/$05.00 © 1992 — Elsevier Science Publishers B.V. All
+prints "0012-365X/92/\$05.00 © 1992 — Elsevier Science Publishers B.V. All
 rights reserved" at the foot of its first page, every other right reserved.
 
 Read status: claims checked for the title, abstract and introduction

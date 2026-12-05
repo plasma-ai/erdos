@@ -8,7 +8,7 @@ desc: |
   counterexamples for every k >= 5.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T17:04:21Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Tuza: Covering all cliques of a graph
@@ -43,7 +43,7 @@ lower rank at least 3 has transversal number at most (n + m)/4.
 
 The copy read for this card is the publisher's PDF of the Discrete Math. 86
 article, 10 pages (PDF p. n is printed p. 116+n). It prints
-"0012-365X/90/$03.50 © 1990 — Elsevier Science Publishers B.V.
+"0012-365X/90/\$03.50 © 1990 — Elsevier Science Publishers B.V.
 (North-Holland)" on its first page.
 
 Zsolt Tuza, "Covering all cliques of a graph," Discrete Mathematics, 86(1-3),

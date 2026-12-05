@@ -1,0 +1,531 @@
+{
+  "abstract": "A Lean proof of the complete asymptotic order law for a uniformly chosen subgroup of the labelled symmetric group S_n, answering Erd\u0151s Problem 1163 under uniform subgroup sampling. With probability tending to one, the odd part of its order is 1 in even degree and 3 in odd degree, and the prime-factor sets are {2} and {2, 3}, respectively. The exponent of two is asymptotically normal with explicit scale and center asymptotic to 3n/8. The entire order distribution approaches an explicit finite configuration law in total variation. For the related reading that asks about the set of distinct attainable orders, the project bounds the size of that set: the logarithm of the number of distinct subgroup orders has eventual lower and upper bounds ((log 2)\u00b2/4) \u221a(n/log n) and 125 \u221a(n/log n). The order laws do not use these bounds, and the sharp constant of this count is not determined here. The lower bound formalizes a construction of Beals, Chang, Gasarch and Tor\u00e1n, and a known estimate of Erd\u0151s and Tur\u00e1n gives a stronger lower bound for the same count.",
+  "authors": [
+    {
+      "name": "Plasma AI"
+    }
+  ],
+  "challenge_render": {
+    "artifact_path": "renders/PALOMAR-2026-12-05-000046-v1/401932fef28f2788782aa3bef78a5a48c4da727dbc35fc4c9dba010a8e607485/",
+    "artifact_tree_sha256": "401932fef28f2788782aa3bef78a5a48c4da727dbc35fc4c9dba010a8e607485",
+    "bwrap_source_tag": "v0.12.0",
+    "entrypoint": "Challenge/index.html",
+    "format": "verso-html",
+    "rendered_at": "2026-12-05T10:37:55Z",
+    "renderer_commit": "c24b5f1d249c7ada417b13c4875b126a40b693eb",
+    "verso_commit": "5136a4b205444dd987fe9fd45706b95b81feeaac"
+  },
+  "classification": {
+    "arxiv": [
+      "math.GR",
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "20B30",
+      "20D60",
+      "60F05"
+    ]
+  },
+  "first_registered_on": "2026-12-05",
+  "formalization": {
+    "challenge_path": "Challenge.lean",
+    "comparator_config_path": "comparator.json",
+    "definition_names": [],
+    "formalization_metadata_path": "formalization.yaml",
+    "lakefile_path": "lakefile.toml",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "project_dependencies": [
+      {
+        "name": "mathlib",
+        "repository": "leanprover-community/mathlib4",
+        "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+      },
+      {
+        "name": "plausible",
+        "repository": "leanprover-community/plausible",
+        "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+      },
+      {
+        "name": "LeanSearchClient",
+        "repository": "leanprover-community/LeanSearchClient",
+        "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+      },
+      {
+        "name": "importGraph",
+        "repository": "leanprover-community/import-graph",
+        "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+      },
+      {
+        "name": "proofwidgets",
+        "repository": "leanprover-community/ProofWidgets4",
+        "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+      },
+      {
+        "name": "aesop",
+        "repository": "leanprover-community/aesop",
+        "revision": "4a174c490d8707121c4a9290800489f105d85e07"
+      },
+      {
+        "name": "Qq",
+        "repository": "leanprover-community/quote4",
+        "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+      },
+      {
+        "name": "batteries",
+        "repository": "leanprover-community/batteries",
+        "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+      },
+      {
+        "name": "Cli",
+        "repository": "leanprover/lean4-cli",
+        "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+      }
+    ],
+    "solution_path": "Solution.lean",
+    "theorem_names": [
+      "Erdos1163.uniform_subgroup_order",
+      "Erdos1163.uniform_subgroup_prime_factors",
+      "Erdos1163.uniform_subgroup_exponent_gaussian",
+      "Erdos1163.uniform_subgroup_order_total_variation_model",
+      "Erdos1163.distinct_order_count_lower",
+      "Erdos1163.distinct_order_count_upper",
+      "Erdos1163.distinct_order_count_upper_explicit"
+    ]
+  },
+  "id": "PALOMAR-2026-12-05-000046",
+  "preservation": {
+    "archive_owner": "PalomarArchive",
+    "archived_at": "2026-12-05T11:01:14Z",
+    "receipt_sha256": "6fe26ac257c60f1cce02ac35c5bcb932e0491891f938ef1d3885c32793416b64",
+    "repositories": [
+      {
+        "commit": "4a174c490d8707121c4a9290800489f105d85e07",
+        "fork_repository": "PalomarArchive/leanprover-community--aesop--01b46b609077",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/4a174c490d8707121c4a9290800489f105d85e07",
+        "source_repository": "leanprover-community/aesop"
+      },
+      {
+        "commit": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+        "fork_repository": "PalomarArchive/leanprover-community--batteries--1b4c776305c9",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/66e469188fe07963e5cf666c7d4433f45b8131c5",
+        "source_repository": "leanprover-community/batteries"
+      },
+      {
+        "commit": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+        "fork_repository": "PalomarArchive/leanprover-community--import-graph--e0a79261b05a",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+        "source_repository": "leanprover-community/import-graph"
+      },
+      {
+        "commit": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+        "fork_repository": "PalomarArchive/leanprover-community--LeanSearchClient--9de355ab5f53",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/d6b4c7be5be75ec4917c873ac50c756dc1436372",
+        "source_repository": "leanprover-community/LeanSearchClient"
+      },
+      {
+        "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "fork_repository": "PalomarArchive/leanprover-community--mathlib4--67b3d817d8a2",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "source_repository": "leanprover-community/mathlib4"
+      },
+      {
+        "commit": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+        "fork_repository": "PalomarArchive/leanprover-community--plausible--fb632f6f7bf4",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+        "source_repository": "leanprover-community/plausible"
+      },
+      {
+        "commit": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+        "fork_repository": "PalomarArchive/leanprover-community--ProofWidgets4--26014acbbaff",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/df72b022e558978a1c50264cfc4d7fec86fa8e04",
+        "source_repository": "leanprover-community/ProofWidgets4"
+      },
+      {
+        "commit": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+        "fork_repository": "PalomarArchive/leanprover-community--quote4--90d31d153685",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+        "source_repository": "leanprover-community/quote4"
+      },
+      {
+        "commit": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+        "fork_repository": "PalomarArchive/leanprover--lean4-cli--df175a7fc790",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+        "source_repository": "leanprover/lean4-cli"
+      },
+      {
+        "commit": "2ab8c143282e1bd8b0487968a7ecc90e951d66dd",
+        "fork_repository": "PalomarArchive/plasma-ai--erdos-1163--973db918fd42",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-05-000046-v1/2ab8c143282e1bd8b0487968a7ecc90e951d66dd",
+        "source_repository": "plasma-ai/erdos-1163"
+      }
+    ]
+  },
+  "provenance": {
+    "mathematical_sources": [
+      {
+        "authors": [
+          {
+            "name": "Thomas F. Bloom"
+          }
+        ],
+        "identifier": "https://www.erdosproblems.com/1163",
+        "relationship": "background",
+        "title": "Erd\u0151s Problem #1163"
+      },
+      {
+        "authors": [
+          {
+            "name": "tienxion"
+          }
+        ],
+        "identifier": "https://www.erdosproblems.com/forum/thread/1163/proof-claims",
+        "relationship": "background",
+        "title": "Proof claim for Erd\u0151s Problem 1163",
+        "type": "web discussion"
+      },
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://erdosproblems.ai/wiki/problems/group_theory/E1163",
+        "relationship": "background",
+        "title": "Erd\u0151s Problem 1163 on Erd\u0151s Problems AI",
+        "type": "other"
+      },
+      {
+        "authors": [],
+        "contributors": [
+          {
+            "name": "Paul Erd\u0151s",
+            "role": "Co-poser of the problem in entry 5.74"
+          },
+          {
+            "name": "P\u00e1l Tur\u00e1n",
+            "role": "Co-poser of the problem in entry 5.74"
+          }
+        ],
+        "identifier": "https://web.math.pmf.unizg.hr/~vjekovac/EP/Some_of_Pauls_favorite_problems.pdf",
+        "relationship": "background",
+        "title": "Some of Paul's favorite problems",
+        "type": "book"
+      },
+      {
+        "authors": [
+          {
+            "name": "Paul Erd\u0151s"
+          },
+          {
+            "name": "P\u00e1l Tur\u00e1n"
+          }
+        ],
+        "identifier": "https://www.renyi.hu/~p_erdos/1967-14.pdf",
+        "relationship": "background",
+        "title": "On some problems of a statistical group-theory. II",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Paul Erd\u0151s"
+          },
+          {
+            "name": "P\u00e1l Tur\u00e1n"
+          }
+        ],
+        "identifier": "https://www.renyi.hu/~p_erdos/1968-11.pdf",
+        "relationship": "background",
+        "title": "On some problems of a statistical group-theory. IV",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Robert Beals"
+          },
+          {
+            "name": "Richard Chang"
+          },
+          {
+            "name": "William Gasarch"
+          },
+          {
+            "name": "Jacobo Tor\u00e1n"
+          }
+        ],
+        "identifier": "https://doi.org/10.4086/cjtcs.1999.001",
+        "location": "Section 7",
+        "relationship": "formalizes",
+        "title": "On finding the number of graph automorphisms",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Liam Naughton"
+          },
+          {
+            "name": "G\u00f6tz Pfeiffer"
+          }
+        ],
+        "identifier": "https://cs.uwaterloo.ca/journals/JIS/VOL16/Naughton/naughton2.html",
+        "relationship": "background",
+        "title": "Integer sequences realized by the subgroup pattern of the symmetric group",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Colva M. Roney-Dougal"
+          },
+          {
+            "name": "Gareth Tracey"
+          }
+        ],
+        "identifier": "https://arxiv.org/abs/2503.05416",
+        "relationship": "background",
+        "title": "Subgroups of symmetric groups: enumeration and asymptotic properties",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Amir Sarid"
+          }
+        ],
+        "identifier": "https://github.com/aimir/symmetric-subgroup-asymptotics/blob/b1f33ddf5ce490475e4e915dc7b635d1a2d2fc84/paper/main.pdf",
+        "relationship": "background",
+        "title": "Precise asymptotics for subgroups of the symmetric group: The critical model, section capacity, and global reduction",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Max Marquardt"
+          }
+        ],
+        "identifier": "https://github.com/incrediblecrab/armchair-mathematics/blob/5ac76da237c3309e3a6ad9422406ad7622e2148b/NOTES.md#L444-L473",
+        "relationship": "background",
+        "title": "Erd\u0151s problem #1162: working notes",
+        "type": "other"
+      },
+      {
+        "authors": [
+          {
+            "name": "John D. Dixon"
+          }
+        ],
+        "identifier": "https://link.springer.com/article/10.1007/BF01110210",
+        "relationship": "background",
+        "title": "The probability of generating the symmetric group",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Attila Mar\u00f3ti"
+          }
+        ],
+        "identifier": "https://doi.org/10.1016/s0021-8693(02)00646-4",
+        "relationship": "background",
+        "title": "On the orders of primitive groups",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Simon Guest"
+          },
+          {
+            "name": "Joy Morris"
+          },
+          {
+            "name": "Cheryl E. Praeger"
+          },
+          {
+            "name": "Pablo Spiga"
+          }
+        ],
+        "identifier": "https://doi.org/10.1090/s0002-9947-2015-06293-x",
+        "relationship": "background",
+        "title": "On the maximum orders of elements of finite almost simple groups and primitive permutation groups",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "David Easdown"
+          },
+          {
+            "name": "Cheryl E. Praeger"
+          }
+        ],
+        "identifier": "https://doi.org/10.1017/s0004972700027489",
+        "relationship": "background",
+        "title": "On minimal faithful permutation representations of finite groups",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "W. A. Manning"
+          }
+        ],
+        "identifier": "https://doi.org/10.1090/s0002-9947-1911-1500896-4",
+        "location": "\u00a71, p. 375; \u00a7\u00a74\u20136 and 8, pp. 377\u2013379; \u00a710, p. 380",
+        "relationship": "adapts",
+        "title": "On the limit of the degree of primitive groups",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "The Mathlib Community"
+          }
+        ],
+        "identifier": "https://github.com/leanprover-community/mathlib4",
+        "relationship": "background",
+        "title": "Mathlib",
+        "type": "other"
+      },
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://github.com/plasma-ai/erdos-1163/blob/main/blueprint/proof.md",
+        "relationship": "other",
+        "title": "The law of uniform subgroup orders (blueprint)",
+        "type": "other"
+      }
+    ],
+    "related_formalizations": [
+      {
+        "identifier": "https://github.com/plasma-ai/erdos-1162/tree/06da04c85f98077d6ae3e5393f5b7a9915169efa",
+        "note": "Plasma AI's Lean formalization of Erd\u0151s Problem 1162, licensed under Apache-2.0. vendor/erdos-1162/ holds modules from commit 06da04c85f98077d6ae3e5393f5b7a9915169efa. They supply the subgroup-count asymptotic credited to Amir Sarid, the labelled configuration model, and the concentration and Gaussian limits for the base-two logarithm of the order. The upper bounds for distinct orders use its primitive permutation group order estimate.",
+        "relationship": "adapts"
+      },
+      {
+        "identifier": "https://github.com/aimir/symmetric-subgroup-asymptotics/tree/b1f33ddf5ce490475e4e915dc7b635d1a2d2fc84/formal",
+        "note": "Amir Sarid's Lean 4.30.0 development of the subgroup count, which contains a proof term for the exponential-error endpoint from seven named hypotheses. No upstream file is imported or vendored. The vendored Erd\u0151s Problem 1162 proof follows Sarid's mathematics and, in places, the statements and names of his Lean lemmas.",
+        "relationship": "builds-on"
+      }
+    ],
+    "repository_role": "substantive-development",
+    "responsible_maintainers": [
+      {
+        "name": "Plasma AI"
+      }
+    ],
+    "result_origin": "source-based"
+  },
+  "registered_at": "2026-12-05T11:00:51Z",
+  "review": {
+    "outcome": "neutral",
+    "policy_commit": "bd389d234fd153cc8b94b1721055cc11df37d4ce",
+    "report": {
+      "sha256": "732faba4a89789cd46a56a04a4c48dfb146bef53a0172ed23366e6223f144818"
+    },
+    "reviewed_at": "2026-12-05T10:48:35Z",
+    "reviewer_models": [
+      "codex:gpt-6.2-sol"
+    ],
+    "warnings": []
+  },
+  "schema_version": 5,
+  "source": {
+    "commit": "2ab8c143282e1bd8b0487968a7ecc90e951d66dd",
+    "license": {
+      "declared_identifier": "Apache-2.0",
+      "detected_identifier": "Apache-2.0",
+      "path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    "repository": "plasma-ai/erdos-1163",
+    "repository_url": "https://github.com/plasma-ai/erdos-1163",
+    "tree_url": "https://github.com/plasma-ai/erdos-1163/tree/2ab8c143282e1bd8b0487968a7ecc90e951d66dd"
+  },
+  "status": "registered",
+  "submission": {
+    "authorization": {
+      "relationship": "maintainer"
+    },
+    "submission_id": "dfpgxygded04"
+  },
+  "title": "Erd\u0151s Problem 1163: the law of uniform subgroup orders",
+  "trust": {
+    "challenge_bytes": 6883,
+    "challenge_dependencies": [
+      {
+        "provenance": "allowlisted",
+        "repository": "leanprover-community/mathlib4"
+      }
+    ],
+    "challenge_imports": [
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Analysis.Real.Sqrt",
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Data.Finset.Prod",
+      "Mathlib.Data.Nat.Factorization.Basic",
+      "Mathlib.Data.Set.Card",
+      "Mathlib.GroupTheory.OrderOfElement",
+      "Mathlib.GroupTheory.Perm.Finite",
+      "Mathlib.LinearAlgebra.Dimension.Finrank",
+      "Mathlib.Probability.Distributions.Gaussian.Real"
+    ],
+    "challenge_lines": 141,
+    "level": "high",
+    "reasons": []
+  },
+  "verification": {
+    "bwrap_source_tag": "v0.12.0",
+    "challenge_sha256": "3c253b46261df1c6c1d9ba5ee403ed7f6e40536b258e213b429f63d8aa9d628d",
+    "evidence_path": "evidence/PALOMAR-2026-12-05-000046-v1/f8f4f70d5aa10fa2882c9ca30caabb562e4a1fdb9cef8719e751a324f327c8c2/",
+    "evidence_tree_sha256": "f8f4f70d5aa10fa2882c9ca30caabb562e4a1fdb9cef8719e751a324f327c8c2",
+    "kernels": [
+      {
+        "argv": [
+          "/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin"
+        ],
+        "name": "nanoda"
+      },
+      {
+        "argv": [
+          "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+          "--jobs=2",
+          "--verified"
+        ],
+        "name": "con-ron"
+      }
+    ],
+    "mechanical_report_sha256": "18dade7bb5b5384148b022276c699bbb10f3dd56ecf15b037424cd4311a4e476",
+    "protected_config_sha256": "da80f99a358bd005bf8bc0188b1042e3ab49eaed42ac565080062f20a5a7d32e",
+    "repository": "PalomarRegistry/PalomarSubmission",
+    "run_id": 47505168213,
+    "solution_sha256": "aa2683ebff0c20ee8fdbc71e207cca057ecfe757c71bd2dc0f5dc69a59909a9d",
+    "tool_digests": {
+      "bwrap": "4736f03d93aa1003d917ca3e896a031ea944d255233622b402557c8b6ad83e4d",
+      "con-ron": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+      "lake": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+      "lean": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "leanchecker": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+      "leanexport": "f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074",
+      "nanoda_bin": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
+    },
+    "toolchain_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "verified_at": "2026-12-05T10:29:18Z",
+    "workflow_commit": "c24b5f1d249c7ada417b13c4875b126a40b693eb",
+    "workflow_path": ".github/workflows/submission.yml",
+    "workflow_run_attempt": 1,
+    "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47505168213"
+  },
+  "version": 1
+}

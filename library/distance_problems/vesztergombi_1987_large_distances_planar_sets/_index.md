@@ -7,7 +7,7 @@ desc: |
   states attains the bound.
 license: reserved
 created: 2026-09-21T00:00:00Z
-updated: 2026-10-08T16:16:06Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Vesztergombi: On large distances in planar sets
@@ -26,7 +26,7 @@ paper calls sharp; the bound exceeds the n of Problem 132.
 ***
 
 Read in full on the page images of the print. The copy read for this card
-prints "0012-365X/87/$3.50 © 1987, Elsevier Science Publishers B.V.
+prints "0012-365X/87/\$3.50 © 1987, Elsevier Science Publishers B.V.
 (North-Holland)" on its first page, every other right reserved.
 
 Katalin Vesztergombi, "On large distances in planar sets," Discrete Mathematics,

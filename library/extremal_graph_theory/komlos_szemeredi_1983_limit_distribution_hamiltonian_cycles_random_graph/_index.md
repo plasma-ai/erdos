@@ -8,7 +8,7 @@ desc: |
   the minimum-degree-2 condition is almost surely sufficient.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T15:11:47Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/komlos_szemeredi_1983_limit_distribution_hamiltonian_cycles_random_graph
@@ -75,7 +75,7 @@ library's acquisition, the article's PDF endpoint on the publisher's site
 reached from the DOI <https://doi.org/10.1016/0012-365X(83)90021-3> under
 the publisher's open-archive license (the Crossref record carries the
 license dated 2013); 911,222 bytes. The file prints
-"0012-365X/83/0000-0000/$03.00 © 1983 North-Holland" at the foot of its first
+"0012-365X/83/0000-0000/\$03.00 © 1983 North-Holland" at the foot of its first
 page (printed p. 55, read on the page image; the text layer reads the © as
 "0"), and the user license that the Crossref record names for the version
 of record from 17 July 2013,

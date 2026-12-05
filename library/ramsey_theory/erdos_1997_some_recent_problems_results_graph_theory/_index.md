@@ -10,7 +10,7 @@ desc: |
   Erdős–Faudree–Ordman edge-disjoint monochromatic triangles question.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # ramsey_theory/erdos_1997_some_recent_problems_results_graph_theory
@@ -56,7 +56,7 @@ subscripts, superscripts, inequality signs and every display. Provenance:
 the copy was obtained on 2026-09-22 from the publisher's platform through
 the library's acquisition, free of charge, the DOI
 <https://doi.org/10.1016/S0012-365X(96)00044-1> resolving to the article's
-PDF; 256,072 bytes. The scan prints "0012-365X/97/$17.00 © 1997 Published by
+PDF; 256,072 bytes. The scan prints "0012-365X/97/\$17.00 © 1997 Published by
 Elsevier Science B.V. All rights reserved" in the footer of its first page,
 every other right reserved.
 

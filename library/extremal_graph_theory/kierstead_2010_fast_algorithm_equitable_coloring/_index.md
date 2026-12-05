@@ -8,7 +8,7 @@ desc: |
   algorithm running in time O(rn²).
 license: reserved
 created: 2026-09-19T07:40:00Z
-updated: 2026-10-08T15:11:47Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/kierstead_2010_fast_algorithm_equitable_coloring
@@ -48,7 +48,7 @@ page,
 <https://www.lix.polytechnique.fr/~dambrosio/teaching/MPRO/INITREC/Files/CP3.pdf>;
 on 2026-09-19T07:29:38Z that URL still served byte-identical bytes (HTTP
 200, `application/pdf`, one request). 408,320 bytes. The file prints
-"0209–9683/110/$6.00 ©2010 János Bolyai Mathematical Society and
+"0209–9683/110/\$6.00 ©2010 János Bolyai Mathematical Society and
 Springer-Verlag", every other right reserved.
 
 Read status: claims checked for Theorem 1 (p. 217) and the introduction's

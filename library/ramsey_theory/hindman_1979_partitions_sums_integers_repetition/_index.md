@@ -10,7 +10,7 @@ desc: |
   restriction, and results on finite sums with repetition.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # ramsey_theory/hindman_1979_partitions_sums_integers_repetition
@@ -99,7 +99,7 @@ Provenance: the copy was obtained on 2026-09-22 from the publisher's open
 archive, free of charge under the publisher's open-archive user license,
 the DOI
 <https://doi.org/10.1016/0097-3165(79)90004-9> resolving to the article's
-PDF; 919,691 bytes. The file prints "0097-3165/79/040019--14$2.00/0 Copyright ©
+PDF; 919,691 bytes. The file prints "0097-3165/79/040019--14\$2.00/0 Copyright ©
 1979 by Academic Press, Inc. All rights of reproduction in any form reserved."
 in the footer of its first page, every other right reserved; the publisher's
 open-archive user license under which the copy is free to read is not a Creative

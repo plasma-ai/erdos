@@ -7,7 +7,7 @@ desc: |
   n - sqrt(2n) + O(1).
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices
@@ -104,7 +104,7 @@ PDF p. 8; the substitution and Lemmas 3-4 on p. 287 = PDF p. 9; Theorem 5, the
 acknowledgment and the Note added in proof on p. 288 = PDF p. 10). Its text
 layer drops exponents and fractions; every statement below was read on page
 images rendered at 130 dpi, the constants of Theorems 1-3, Theorem 5 and the
-Note on 300 dpi crops. The scan prints "0012-365X/92/$05.00 © 1992 — Elsevier
+Note on 300 dpi crops. The scan prints "0012-365X/92/\$05.00 © 1992 — Elsevier
 Science Publishers B.V. All rights reserved" on its first page, every other
 right reserved.
 

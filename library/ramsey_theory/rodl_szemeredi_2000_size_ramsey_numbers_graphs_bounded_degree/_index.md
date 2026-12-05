@@ -8,7 +8,7 @@ desc: |
   conjecture n^(1+ε) ≤ r̂(n,Δ) ≤ n^(2-ε) for every Δ ≥ 3.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T15:25:44Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # ramsey_theory/rodl_szemeredi_2000_size_ramsey_numbers_graphs_bounded_degree
@@ -58,7 +58,7 @@ displayed fractions and exponents (the constants $\frac1{10}$ and
 $\frac1{60}$ come out as separated digits). Provenance: obtained from the
 publisher on 2026-09-22 as a DRM-free production PDF through the library's
 acquisition, from <https://doi.org/10.1007/s004930070024>; 147,633 bytes. The
-file prints "0209–9683/100/$6.00 ©2000 János Bolyai Mathematical Society" on its
+file prints "0209–9683/100/\$6.00 ©2000 János Bolyai Mathematical Society" on its
 first page (printed p. 257), every other right reserved.
 
 Read status: claims checked for the abstract, the definition of the size

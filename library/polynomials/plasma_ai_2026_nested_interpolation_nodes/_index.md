@@ -8,7 +8,7 @@ desc: |
   its replayed build and a graded statement review.
 license: Apache-2.0
 created: 2026-12-02T23:06:00Z
-updated: 2026-12-05T07:00:01Z
+updated: 2026-12-05T10:40:20Z
 ---
 
 # Nested interpolation nodes
@@ -147,7 +147,13 @@ same three axioms. The
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity/grade|graded fresh-context statement review]]
 found the compared target faithful to the claim. These records support
 acceptance of the first theorem, without a numerical tier. They accept nothing
-for the second theorem, which no statement review covers.
+for the second theorem, which no statement review covers. The Palomar registry
+also rebuilt this commit in its sandbox and ran Comparator against
+`Challenge.lean`; the Lean and nanoda kernels accepted the compared target with
+the three standard axioms (entry PALOMAR-2026-12-03-000010, version 1). The
+[[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/registry_record|registry record]]
+states what that run checked; it and the source metadata's own Comparator runs
+are reported there, not counted.
 
 Read status: claims checked. The README, `formalization.yaml`, `Challenge.lean`,
 `Solution.lean`, `comparator.json`, the dependency configuration, the vendored

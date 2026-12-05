@@ -10,7 +10,7 @@ desc: |
   the edges forcing a subgraph on epsilon n vertices.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-07T20:53:42Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/erdos_1990_subgraphs_minimal_degree_k
@@ -70,7 +70,7 @@ inequality signs). Provenance: the copy was obtained free of charge on
 2026-09-22 from the publisher's site, the
 DOI <https://doi.org/10.1016/0012-365X(90)90162-B> resolving to the article
 page <https://www.sciencedirect.com/science/article/pii/0012365X9090162B>
-and its PDF; 421,198 bytes. The scan prints "0012-365X/90/$03.50 © 1990 —
+and its PDF; 421,198 bytes. The scan prints "0012-365X/90/\$03.50 © 1990 —
 Elsevier Science Publishers B.V. (North-Holland)" on its first page, every other
 right reserved.
 

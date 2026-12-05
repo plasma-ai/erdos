@@ -7,7 +7,7 @@ desc: |
   most (3√3/4)r/(√p − o(√p)); the o-term is asymptotic in p and not made
   explicit, so the bound gives no number for a fixed p.
 created: 2026-12-05T06:53:35Z
-updated: 2026-12-05T06:53:35Z
+updated: 2026-12-05T08:21:13Z
 ---
 
 ***
@@ -41,7 +41,7 @@ to infinity. It comes from the $o(r^2/f^2)$ of Theorem 2, taken as $r/f$
 tends to infinity, and from Lemma 2, which assumes $x=r/f$ "sufficiently
 large" (p. 277) so that the Iwaniec--Pintz Lemma 1 applies above a threshold
 $n_0$ that the paper does not give; Theorem 2 is proved only for $f/6$ and
-$r/(48f)$ integers, "since we are interested only in large $f$ and $r/f$"
+$r/(48f)$ integers, "Since we are interested only in large $f$ and $r/f$"
 (p. 277). So the theorem is asymptotic in $p$ and gives no explicit bound at
 any fixed $p$. The main term alone is not a valid bound for small $p$: at
 $p=6$ it would be about $0.53r$, while $f(r,6,2)=r$ (cited p. 276); at $p=7$

@@ -7,7 +7,7 @@ desc: |
   2k plus 2, with equality only when one of its blocks is that complete graph.
 license: reserved
 created: 2026-09-17T10:45:00Z
-updated: 2026-10-08T15:28:38Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # graph_coloring/gyarfas_1992_graphs_k_odd_cycle_lengths
@@ -35,7 +35,7 @@ relation symbols are garbled; the statements below were read in it and
 checked on the page image of p. 41.
 Provenance: the copy came from the repository's survey download set of
 September 2026; the download URL was not recorded; 379,820 bytes. The file
-prints "0012-365X/92/$05.00 © 1992 — Elsevier Science Publishers B.V. All
+prints "0012-365X/92/\$05.00 © 1992 — Elsevier Science Publishers B.V. All
 rights reserved" at the foot of its first page (printed p. 41), every other
 right reserved.
 

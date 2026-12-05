@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 1163, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-12-05T06:41:02Z
+updated: 2026-12-05T10:40:07Z
 ---
 
 # problems/group_theory/E1163/claims
@@ -19,7 +19,7 @@ distribution asked for.
 [[problems/group_theory/E1163/claims/2026_12_05_plasma_ai|2026_12_05_plasma_ai]]: Plasma AI's Lean theorems on the order of a uniformly random subgroup of
 S_n (its parity class, its prime factors, a Gaussian law for its exponent of
 2 and closeness in total variation to an explicit finite law) and bounds on
-the number of distinct subgroup orders; pending, its statements reviewed and
-found partial, its tree not yet replayed.
+the number of distinct subgroup orders; a partial claim, accepted on its
+replayed Lean proof and a graded statement review.
 
 ***

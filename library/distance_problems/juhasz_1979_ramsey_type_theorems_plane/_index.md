@@ -6,7 +6,7 @@ desc: |
   twelve-point configuration for which this fails.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:15:59Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # distance_problems/juhasz_1979_ramsey_type_theorems_plane
@@ -84,7 +84,7 @@ pp. 534–535) and improves to twelve points.
 
 The copy read for this card is the nine-page published article, printed pages
 152–160, with the journal's figures and reference list. The article prints
-"0097-3165/79/050152–09$02.00/0 Copyright © 1979 by Academic Press, Inc. All
+"0097-3165/79/050152–09\$02.00/0 Copyright © 1979 by Academic Press, Inc. All
 rights of reproduction in any from [sic] reserved." on its first page (printed
 p. 152), every other right reserved.
 

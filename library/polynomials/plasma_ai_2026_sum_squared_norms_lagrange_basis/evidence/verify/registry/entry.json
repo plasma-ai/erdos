@@ -1,0 +1,470 @@
+{
+  "abstract": "A Lean proof of the sharp first-order asymptotic for Erd\u0151s Problem 1131, first proved in October 2026 in an unsigned manuscript attributed to Liam Price and in a manuscript by Kaiwen Jin. For n distinct nodes in [\u22121, 1], let I be the integral over that interval of the sum of squares of the Lagrange basis polynomials and let m\u2099 be its infimum over node sets. Lean proves n(2 \u2212 m\u2099) \u2192 \u0393(1/4)\u2074/(16\u03c0\u00b2), with matching upper and lower bounds, and rules out coefficient 1. As a supporting estimate, Lean proves I \u2265 2 \u2212 807/n for every node set with n \u2265 1.",
+  "authors": [
+    {
+      "name": "Plasma AI"
+    }
+  ],
+  "challenge_render": {
+    "artifact_path": "renders/PALOMAR-2026-12-03-000011-v1/b334579d0cf36400f326ee3f9ea921825b07d642c0015e4d3ab450d1d729e3bc/",
+    "artifact_tree_sha256": "b334579d0cf36400f326ee3f9ea921825b07d642c0015e4d3ab450d1d729e3bc",
+    "bwrap_source_tag": "v0.12.0",
+    "entrypoint": "Challenge/index.html",
+    "format": "verso-html",
+    "rendered_at": "2026-12-01T23:20:36Z",
+    "renderer_commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+    "verso_commit": "01a09f320122475119588526857a07d218aef600"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CA"
+    ],
+    "msc2020": [
+      "41A05",
+      "41A44",
+      "33C45"
+    ]
+  },
+  "first_registered_on": "2026-12-03",
+  "formalization": {
+    "challenge_path": "Challenge.lean",
+    "comparator_config_path": "comparator.json",
+    "definition_names": [],
+    "formalization_metadata_path": "formalization.yaml",
+    "lakefile_path": "lakefile.toml",
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc4",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "project_dependencies": [
+      {
+        "name": "mathlib",
+        "repository": "leanprover-community/mathlib4",
+        "revision": "1f414401f69059aa7eead47b53ee40bd38455eeb"
+      },
+      {
+        "name": "plausible",
+        "repository": "leanprover-community/plausible",
+        "revision": "aef59637faa9e85fa2486acaaf906ce3f572af7c"
+      },
+      {
+        "name": "LeanSearchClient",
+        "repository": "leanprover-community/LeanSearchClient",
+        "revision": "234d9e074fbd6e911b920baf32db5291c3125be0"
+      },
+      {
+        "name": "importGraph",
+        "repository": "leanprover-community/import-graph",
+        "revision": "579f558774c4ac6840e715ba60dabf3030619349"
+      },
+      {
+        "name": "proofwidgets",
+        "repository": "leanprover-community/ProofWidgets4",
+        "revision": "d5ad4a0b79fa7f9818fe1380d05a3f6143823c09"
+      },
+      {
+        "name": "aesop",
+        "repository": "leanprover-community/aesop",
+        "revision": "04879b1e1de744d5c9777c8cf63fa55a8f652e5e"
+      },
+      {
+        "name": "Qq",
+        "repository": "leanprover-community/quote4",
+        "revision": "e7c4cdd2f1bf9df361ef7f621b4d6867012ab65e"
+      },
+      {
+        "name": "batteries",
+        "repository": "leanprover-community/batteries",
+        "revision": "b71aaf60877e673fdb921f06f20987d12ee8a290"
+      },
+      {
+        "name": "Cli",
+        "repository": "leanprover/lean4-cli",
+        "revision": "82c11b9717083154aefc5fe8d4cba4bbf046298f"
+      }
+    ],
+    "solution_path": "Solution.lean",
+    "theorem_names": [
+      "Erdos1131.erdos_1131",
+      "Erdos1131.minI_upper_bound",
+      "Erdos1131.minI_lower_bound",
+      "Erdos1131.not_tendsto_one",
+      "Erdos1131.lagrangeIntegral_explicit_lower_bound"
+    ]
+  },
+  "id": "PALOMAR-2026-12-03-000011",
+  "preservation": {
+    "archive_owner": "PalomarArchive",
+    "archived_at": "2026-12-03T06:59:41Z",
+    "receipt_sha256": "4530c5fa856b1db3a4574bd7e9d51a5ed75321047578f32ca9568072e1f1eff8",
+    "repositories": [
+      {
+        "commit": "04879b1e1de744d5c9777c8cf63fa55a8f652e5e",
+        "fork_repository": "PalomarArchive/leanprover-community--aesop--01b46b609077",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/04879b1e1de744d5c9777c8cf63fa55a8f652e5e",
+        "source_repository": "leanprover-community/aesop"
+      },
+      {
+        "commit": "b71aaf60877e673fdb921f06f20987d12ee8a290",
+        "fork_repository": "PalomarArchive/leanprover-community--batteries--1b4c776305c9",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/b71aaf60877e673fdb921f06f20987d12ee8a290",
+        "source_repository": "leanprover-community/batteries"
+      },
+      {
+        "commit": "579f558774c4ac6840e715ba60dabf3030619349",
+        "fork_repository": "PalomarArchive/leanprover-community--import-graph--e0a79261b05a",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/579f558774c4ac6840e715ba60dabf3030619349",
+        "source_repository": "leanprover-community/import-graph"
+      },
+      {
+        "commit": "234d9e074fbd6e911b920baf32db5291c3125be0",
+        "fork_repository": "PalomarArchive/leanprover-community--LeanSearchClient--9de355ab5f53",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/234d9e074fbd6e911b920baf32db5291c3125be0",
+        "source_repository": "leanprover-community/LeanSearchClient"
+      },
+      {
+        "commit": "1f414401f69059aa7eead47b53ee40bd38455eeb",
+        "fork_repository": "PalomarArchive/leanprover-community--mathlib4--67b3d817d8a2",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/1f414401f69059aa7eead47b53ee40bd38455eeb",
+        "source_repository": "leanprover-community/mathlib4"
+      },
+      {
+        "commit": "aef59637faa9e85fa2486acaaf906ce3f572af7c",
+        "fork_repository": "PalomarArchive/leanprover-community--plausible--fb632f6f7bf4",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/aef59637faa9e85fa2486acaaf906ce3f572af7c",
+        "source_repository": "leanprover-community/plausible"
+      },
+      {
+        "commit": "d5ad4a0b79fa7f9818fe1380d05a3f6143823c09",
+        "fork_repository": "PalomarArchive/leanprover-community--ProofWidgets4--26014acbbaff",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/d5ad4a0b79fa7f9818fe1380d05a3f6143823c09",
+        "source_repository": "leanprover-community/ProofWidgets4"
+      },
+      {
+        "commit": "e7c4cdd2f1bf9df361ef7f621b4d6867012ab65e",
+        "fork_repository": "PalomarArchive/leanprover-community--quote4--90d31d153685",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/e7c4cdd2f1bf9df361ef7f621b4d6867012ab65e",
+        "source_repository": "leanprover-community/quote4"
+      },
+      {
+        "commit": "82c11b9717083154aefc5fe8d4cba4bbf046298f",
+        "fork_repository": "PalomarArchive/leanprover--lean4-cli--df175a7fc790",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/82c11b9717083154aefc5fe8d4cba4bbf046298f",
+        "source_repository": "leanprover/lean4-cli"
+      },
+      {
+        "commit": "45f16ed254bd0fc300f94413458a817bf5aa706c",
+        "fork_repository": "PalomarArchive/plasma-ai--erdos-1131--65ce93a80b11",
+        "ref": "refs/tags/palomar/PALOMAR-2026-12-03-000011-v1/45f16ed254bd0fc300f94413458a817bf5aa706c",
+        "source_repository": "plasma-ai/erdos-1131"
+      }
+    ]
+  },
+  "provenance": {
+    "mathematical_sources": [
+      {
+        "authors": [
+          {
+            "name": "Thomas F. Bloom"
+          }
+        ],
+        "identifier": "https://www.erdosproblems.com/1131",
+        "relationship": "background",
+        "title": "Erd\u0151s Problem #1131"
+      },
+      {
+        "authors": [
+          {
+            "name": "L. Fej\u00e9r"
+          }
+        ],
+        "identifier": "https://www.numdam.org/item/ASNSP_1932_2_1_3_263_0/",
+        "relationship": "background",
+        "title": "Bestimmung derjenigen Abszissen eines Intervalles, f\u00fcr welche die Quadratsumme der Grundfunktionen der Lagrangeschen Interpolation im Intervalle ein m\u00f6glichst kleines Maximum besitzt",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "J. Szabados"
+          }
+        ],
+        "identifier": "https://link.springer.com/article/10.1007/BF02020451",
+        "relationship": "background",
+        "title": "On a problem of P. Erd\u0151s",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "P. Erd\u0151s"
+          },
+          {
+            "name": "J. Szabados"
+          },
+          {
+            "name": "A. K. Varma"
+          },
+          {
+            "name": "P. V\u00e9rtesi"
+          }
+        ],
+        "identifier": "https://real-j.mtak.hu/5471/1/StudScientMath_29.pdf",
+        "relationship": "background",
+        "title": "On an interpolation theoretical extremal problem",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "L. Brutman"
+          },
+          {
+            "name": "D. Toledano"
+          }
+        ],
+        "identifier": "https://doi.org/10.1016/S0898-1221(97)00232-0",
+        "relationship": "background",
+        "title": "An extremal problem of Erd\u0151s in interpolation theory",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Rafik Zeraoulia"
+          }
+        ],
+        "identifier": "https://www.preprints.org/manuscript/202601.0875",
+        "relationship": "background",
+        "title": "Asymptotics of Erd\u0151s's L\u00b2 Lagrange interpolation problem: arcsine distribution and Airy endpoint universality",
+        "type": "paper"
+      },
+      {
+        "authors": [],
+        "contributors": [
+          {
+            "name": "Liam Price",
+            "role": "forum poster"
+          }
+        ],
+        "identifier": "https://www.erdosproblems.com/forum/thread/1131#post-5917",
+        "relationship": "background",
+        "title": "Perturbed Lobatto nodes",
+        "type": "web discussion"
+      },
+      {
+        "authors": [
+          {
+            "name": "seanm27lol"
+          }
+        ],
+        "identifier": "https://github.com/seanm27lol/erdos-1131-lean/blob/31574acf09ae50430c08da92288800fe7d26c7fd/SOLUTION.md",
+        "relationship": "independently-proves",
+        "title": "Erd\u0151s Problem 1131 is false",
+        "type": "other"
+      },
+      {
+        "authors": [
+          {
+            "name": "Patrick White"
+          }
+        ],
+        "identifier": "https://raw.githubusercontent.com/pw/erdosproblemaday-verification/fc14c82ce5ab736fefe3cb6c79bebc54cde77e1c/1131/n4-exact/README.md",
+        "relationship": "background",
+        "title": "Exact four-node minimum for Erd\u0151s Problem 1131",
+        "type": "other"
+      },
+      {
+        "authors": [],
+        "contributors": [
+          {
+            "name": "Liam Price",
+            "role": "attributed author"
+          }
+        ],
+        "identifier": "https://github.com/Leeham06972452/1131-sharp-asymptotic/blob/36c0067b522ef5cc7b923d06b393509c7f3f8722/main.pdf",
+        "relationship": "formalizes",
+        "title": "Sharp asymptotics for quadratic Lagrange interpolation",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Kaiwen Jin"
+          }
+        ],
+        "identifier": "https://github.com/yuiyuiui/awards/blob/f76795e4767c71cedad883129ba82ab788a2f154/papers/JSP-000938-sharp-asymptotics-v1.pdf",
+        "relationship": "formalizes",
+        "title": "Sharp first-order asymptotics for the squared Lagrange interpolation integral",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "Will Howe"
+          },
+          {
+            "name": "Grant Huffman"
+          },
+          {
+            "name": "Jensen Kohlmeyer"
+          },
+          {
+            "name": "Liam Kruer"
+          }
+        ],
+        "identifier": "https://hexagonmath.org/2611.00757v1",
+        "relationship": "background",
+        "title": "An exact algebraic construction for Erd\u0151s's interpolation minimum",
+        "type": "paper"
+      },
+      {
+        "authors": [
+          {
+            "name": "G. Szeg\u0151"
+          }
+        ],
+        "identifier": "Amer. Math. Soc. Colloquium Publications 23, 4th ed., Providence (1975)",
+        "relationship": "background",
+        "title": "Orthogonal Polynomials",
+        "type": "book"
+      },
+      {
+        "authors": [
+          {
+            "name": "Plasma AI"
+          }
+        ],
+        "identifier": "https://github.com/plasma-ai/erdos-1131/blob/main/blueprint/proof.md",
+        "relationship": "other",
+        "title": "Blueprint: the sharp asymptotic for the sum of squared L\u00b2 norms of the Lagrange basis",
+        "type": "other"
+      }
+    ],
+    "related_formalizations": [
+      {
+        "identifier": "https://github.com/seanm27lol/erdos-1131-lean/tree/31574acf09ae50430c08da92288800fe7d26c7fd",
+        "note": "Lean proof of the disproof of convergence to 1, published on 2026-07-23. It proves the content of not_tendsto_one.",
+        "relationship": "independent"
+      },
+      {
+        "identifier": "https://github.com/google-deepmind/formal-conjectures/pull/4585",
+        "note": "Open as of 2026-11-25. Proposes Lean statements for both questions and links to the July proof for the second question.",
+        "relationship": "independent"
+      },
+      {
+        "identifier": "https://jig.so/p/345?s=3",
+        "note": "savcab ported seanm27lol's Lean proof of the Chebyshev refutation to Jig on 2026-09-07.",
+        "relationship": "independent"
+      },
+      {
+        "identifier": "https://github.com/Ghuffy1/erdos-1131-exact-minimum/tree/c92a579e22deadb32960c97fe11779e3d9df3251",
+        "note": "Lean proof of attainment and an exact algebraic formula for the minimum at each positive n. It also ports the July disproof.",
+        "relationship": "independent"
+      }
+    ],
+    "repository_role": "substantive-development",
+    "responsible_maintainers": [
+      {
+        "name": "Plasma AI"
+      }
+    ],
+    "result_origin": "source-based"
+  },
+  "registered_at": "2026-12-03T06:59:13Z",
+  "review": {
+    "outcome": "neutral",
+    "policy_commit": "4edd8c6c26840049501177ee876baa45d4cb998b",
+    "report": {
+      "sha256": "c625042dbf54b417270434dfd2fd9f051ba8071b9e04aac1ccfffabc20284f22"
+    },
+    "reviewed_at": "2026-12-03T01:36:41Z",
+    "reviewer_models": [
+      "codex:gpt-6-sol"
+    ],
+    "warnings": []
+  },
+  "schema_version": 5,
+  "source": {
+    "commit": "45f16ed254bd0fc300f94413458a817bf5aa706c",
+    "license": {
+      "declared_identifier": "Apache-2.0",
+      "detected_identifier": "Apache-2.0",
+      "path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    "repository": "plasma-ai/erdos-1131",
+    "repository_url": "https://github.com/plasma-ai/erdos-1131",
+    "tree_url": "https://github.com/plasma-ai/erdos-1131/tree/45f16ed254bd0fc300f94413458a817bf5aa706c"
+  },
+  "status": "registered",
+  "submission": {
+    "authorization": {
+      "relationship": "maintainer"
+    },
+    "submission_id": "bg60tm1ipfnu"
+  },
+  "title": "Erd\u0151s Problem 1131: the sum of squared L\u00b2 norms of the Lagrange basis on [-1, 1]",
+  "trust": {
+    "challenge_bytes": 5448,
+    "challenge_dependencies": [
+      {
+        "provenance": "allowlisted",
+        "repository": "leanprover-community/mathlib4"
+      }
+    ],
+    "challenge_imports": [
+      "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+      "Mathlib.LinearAlgebra.Lagrange",
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic"
+    ],
+    "challenge_lines": 109,
+    "level": "high",
+    "reasons": []
+  },
+  "verification": {
+    "bwrap_source_tag": "v0.12.0",
+    "challenge_sha256": "1097795c17167872c9a39c84ec65b01939e955fc4ba08920fb325582644b4117",
+    "evidence_path": "evidence/PALOMAR-2026-12-03-000011-v1/ec2fbc331bc3f26dfb746e465fcb78ce1182be052aa325f048204067e7468f17/",
+    "evidence_tree_sha256": "ec2fbc331bc3f26dfb746e465fcb78ce1182be052aa325f048204067e7468f17",
+    "kernels": [
+      {
+        "argv": [
+          "/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0-rc4/bin/nanoda_bin"
+        ],
+        "name": "nanoda"
+      },
+      {
+        "argv": [
+          "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+          "--jobs=2",
+          "--verified"
+        ],
+        "name": "con-ron"
+      }
+    ],
+    "mechanical_report_sha256": "4230a415cd6673ff0e40f71ed8d439b259c6c532b9847c772204dcbafc54d6c3",
+    "protected_config_sha256": "1205706065ad1da5c208869b6ad6c144aa1ed0b5f9335bda4ab2e1d0815af740",
+    "repository": "PalomarRegistry/PalomarSubmission",
+    "run_id": 46763073318,
+    "solution_sha256": "047c085a7f1070b045d66b1b3170dc5b67302a8245d4459ca82a348379da3c78",
+    "tool_digests": {
+      "bwrap": "83700dafec32ff66902eef27315e869233eeed57302f92a0d652511cd8455bae",
+      "con-ron": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+      "lake": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+      "lean": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "leanchecker": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+      "leanexport": "c7c33370e238b31a7eb763c9c3f42f17677112d2c3e443a9155432480d791375",
+      "nanoda_bin": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
+    },
+    "toolchain_commit": "c29b6dda4f7c20e3eeaa717c4e565663c5cfa364",
+    "verified_at": "2026-12-01T22:53:41Z",
+    "workflow_commit": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+    "workflow_path": ".github/workflows/submission.yml",
+    "workflow_run_attempt": 1,
+    "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46763073318"
+  },
+  "version": 1
+}

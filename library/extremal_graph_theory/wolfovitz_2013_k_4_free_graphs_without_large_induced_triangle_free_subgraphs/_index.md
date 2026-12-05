@@ -9,7 +9,7 @@ desc: |
   ln f_{3,4}(n) = 0.5 ln n + O(ln ln n).
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T15:04:33Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/wolfovitz_2013_k_4_free_graphs_without_large_induced_triangle_free_subgraphs
@@ -72,7 +72,7 @@ displayed inequalities (McDiarmid's inequality on p. 627 and the tail bounds
 on pp. 628 and 630). Provenance: obtained from the publisher on 2026-09-22 as
 a DRM-free production PDF through the library's acquisition, from
 <https://doi.org/10.1007/s00493-013-2845-x>; 374,496 bytes. The file prints
-"0209–9683/113/$6.00 ©2013 János Bolyai Mathematical Society and Springer-Verlag
+"0209–9683/113/\$6.00 ©2013 János Bolyai Mathematical Society and Springer-Verlag
 Berlin Heidelberg" on its first page, every other right reserved.
 
 Read status: claims checked for the abstract with its definition of

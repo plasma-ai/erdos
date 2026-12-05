@@ -5,7 +5,7 @@ desc: |
   Proves balancedness for intersection matrices of neighborhood subtrees, distinguishes an equality-polyhedron theorem from fractional covering examples, and gives two restricted polynomial location cases.
 license: reserved
 created: 2026-09-06T00:01:49Z
-updated: 2026-10-08T18:28:39Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # A class of balanced matrices arising from location problems
@@ -40,7 +40,7 @@ Arie Tamir, *A class of balanced matrices arising from location problems*,
 [10.1137/0604036](https://doi.org/10.1137/0604036). The copy read for this
 card has eight pages; PDF pp. 1–8 are printed pp. 363–370. That copy prints
 "© 1983 Society for Industrial and Applied Mathematics" and
-"0196-5212/83/0403-0007 $01.25/0" in the header of its first page (printed p.
+"0196-5212/83/0403-0007 \$01.25/0" in the header of its first page (printed p.
 363, read on the rendered image since the scan has no text layer), every other
 right reserved.
 

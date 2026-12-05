@@ -10,7 +10,7 @@ desc: |
   (Question 3.3).
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-12-05T07:35:15Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples
@@ -68,7 +68,7 @@ inequalities of the proofs. Provenance: the copy was obtained on 2026-09-22
 from the publisher's open archive, free of charge under the publisher's
 open-archive user license, the DOI
 <https://doi.org/10.1016/0097-3165(80)90052-7> resolving to the article's
-PDF. The first page's footer prints "0097-3165/80/040113--08$02.00/0
+PDF. The first page's footer prints "0097-3165/80/040113--08\$02.00/0
 Copyright © 1980 by Academic Press, Inc. All rights of reproduction in any
 form reserved.", every other right reserved; the publisher's open-archive
 user license under which the copy is free to read is not a Creative Commons

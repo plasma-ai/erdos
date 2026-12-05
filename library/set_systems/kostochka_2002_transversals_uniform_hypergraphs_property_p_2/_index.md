@@ -9,7 +9,7 @@ desc: |
   as Theorem A.
 license: reserved
 created: 2026-12-05T06:53:35Z
-updated: 2026-12-05T06:53:35Z
+updated: 2026-12-05T20:45:00Z
 ---
 
 # Kostochka: Transversals in uniform hypergraphs with property (p,2)
@@ -177,3 +177,6 @@ first question of Problem 644. The paper settles neither question.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+No transcription of the work is made: its terms are reserved, and the
+result pages of this card restate each theorem that a claim or a page uses,
+checked against the print.

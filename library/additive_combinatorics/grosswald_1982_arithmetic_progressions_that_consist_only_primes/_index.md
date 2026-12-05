@@ -6,7 +6,7 @@ desc: |
   strong form of the prime k-tuple conjecture.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T16:14:02Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # additive_combinatorics/grosswald_1982_arithmetic_progressions_that_consist_only_primes
@@ -32,7 +32,7 @@ a_1 = 7/2 - log 2 and a_2 given in closed form.
 Emil Grosswald, Arithmetic progressions that consist only of primes. Journal of
 Number Theory 14 (1982), no. 1, 9-31. doi:10.1016/0022-314X(82)90055-5. The
 copy read for this card is the publisher's scan of the article, printed pp.
-9-31. It prints "0022-314X/82/010009-23$02.00/0 Copyright © 1982 by Academic
+9-31. It prints "0022-314X/82/010009-23\$02.00/0 Copyright © 1982 by Academic
 Press, Inc. All rights of reproduction in any form reserved." in the footer of
 p. 9, every other right reserved.
 

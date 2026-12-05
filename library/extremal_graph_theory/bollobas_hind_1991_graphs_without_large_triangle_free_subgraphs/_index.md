@@ -9,7 +9,7 @@ desc: |
   hyperedges.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/bollobas_hind_1991_graphs_without_large_triangle_free_subgraphs
@@ -55,7 +55,7 @@ signs and the displays. Provenance: the copy was obtained on 2026-09-22
 from the publisher's open archive through the library's acquisition, a free
 copy, the DOI <https://doi.org/10.1016/0012-365X(91)90042-Z> resolving to
 the article's PDF on the publisher's site; 784,596 bytes. The scan prints
-"0012-365X/91/$03.50 © 1991 — Elsevier Science Publishers B.V. (North-Holland)"
+"0012-365X/91/\$03.50 © 1991 — Elsevier Science Publishers B.V. (North-Holland)"
 at the foot of its first page, every other right reserved.
 
 Read status: claims checked for the abstract, the statement of the problem

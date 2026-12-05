@@ -5,14 +5,15 @@ desc: |
   laws, as its repository's tree at the pinned commit, with statement-review
   inputs and this corpus's verification records.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T07:53:40Z
+updated: 2026-12-05T10:40:20Z
 ---
 
 # group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence
 
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/_index|..]]
 
-[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/_index|verify/]]: Kernel replay and statement-fidelity records for the seven Problem 1162 targets.
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/_index|verify/]]: Kernel replay and statement-fidelity records for the seven Problem 1162
+targets, with the Palomar registry's run, reported and not counted.
 
 ***
 
@@ -38,7 +39,11 @@ Statement.
 
 The
 [[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/replay_receipt|build and replay receipt]]
-of 2026-12-05 is filed under `verify/` as well.
+of 2026-12-05 is filed under `verify/` as well. The
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/registry_record|registry record]]
+gives the Palomar registry's verification run of the same commit, reported and
+not counted, with copies of the registry's entry and run report under
+`verify/registry/`.
 
 The reproduction script is [util/replay.sh](util/replay.sh). From the corpus
 root, give it a fresh scratch directory:

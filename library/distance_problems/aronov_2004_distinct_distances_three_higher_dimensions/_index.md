@@ -5,7 +5,7 @@ desc: |
   roughly n^0.546, distinct distances, beating the earlier n^(1/2) bound.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T17:41:31Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # distance_problems/aronov_2004_distinct_distances_three_higher_dimensions
@@ -38,7 +38,7 @@ version, whose Theorems 1.1 and 1.2 and Corollary 1.3 are on its second page. It
 prints on its first page "Permission to make digital or hard copies of all or
 part of this work for personal or classroom use is granted without fee ...
 requires prior specific permission and/or a fee. ... Copyright 2003 ACM
-1-58113-674-9/03/0006 ...$5.00.", which grants personal and classroom copying
+1-58113-674-9/03/0006 ...\$5.00.", which grants personal and classroom copying
 only, every other right reserved.
 
 Theorem 1.1 proves that any set P of n points in R^3 determines

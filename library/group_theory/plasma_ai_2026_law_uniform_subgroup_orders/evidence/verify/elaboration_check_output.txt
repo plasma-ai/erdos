@@ -1,0 +1,543 @@
+def Erdos1163.fraction : (n : Nat) →
+  (P : @Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n)) → Prop) → Real :=
+fun (n : Nat) (P : @Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n)) → Prop) =>
+  @HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@Nat.cast.{0} Real Real.instNatCast
+      (Nat.card.{0}
+        (@Subtype.{1} (@Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n)))
+          fun (H : @Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n))) => P H)))
+    (@Nat.cast.{0} Real Real.instNatCast
+      (Nat.card.{0} (@Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n)))))
+def Erdos1163.goodOrder : (n order : Nat) → Prop :=
+fun (n order : Nat) =>
+  @Exists.{1} Nat fun (k : Nat) =>
+    @Eq.{1} Nat order
+      (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+        (@ite.{1} Nat
+          (@Eq.{1} Nat
+            (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+          (instDecidableEqNat
+            (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+          (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) k))
+def Erdos1163.exponentCenter : (n : Nat) → (r : Real) → Real :=
+fun (n : Nat) (r : Real) =>
+  @HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@OfNat.ofNat.{0} Real (nat_lit 3)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast Erdos1163.exponentCenter._proof_1))
+          (@Nat.cast.{0} Real Real.instNatCast
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 4)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast Erdos1163.exponentCenter._proof_2)))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) r
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@OfNat.ofNat.{0} Real (nat_lit 24)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 24) Real.instNatCast Erdos1163.exponentCenter._proof_3))))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) r
+      (@OfNat.ofNat.{0} Real (nat_lit 8)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 8) Real.instNatCast Erdos1163.exponentCenter._proof_4)))
+def Erdos1163.attainableOrders : (n : Nat) → Set.{0} Nat :=
+fun (n : Nat) =>
+  @Set.range.{0, 1} Nat (@Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n)))
+    fun (H : @Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n))) =>
+    Nat.card.{0}
+      (@Subtype.{1} (Equiv.Perm.{1} (Fin n)) fun (x : Equiv.Perm.{1} (Fin n)) =>
+        @Membership.mem.{0, 0} (Equiv.Perm.{1} (Fin n))
+          (@Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n)))
+          (@SetLike.instMembership.{0, 0} (@Subgroup.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n)))
+            (Equiv.Perm.{1} (Fin n))
+            (@Subgroup.instSetLike.{0} (Equiv.Perm.{1} (Fin n)) (@Equiv.Perm.permGroup.{0} (Fin n))))
+          H x)
+def Erdos1163.logCount : (n : Nat) → Real :=
+fun (n : Nat) => Real.log (@Nat.cast.{0} Real Real.instNatCast (@Set.ncard.{0} Nat (Erdos1163.attainableOrders n)))
+def Erdos1163.orderModelProbability : (n : Nat) → (orders : Set.{0} Nat) → Real :=
+fun (n : Nat) (orders : Set.{0} Nat) =>
+  let R : Nat :=
+    @HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)));
+  have box : Finset.{0} Nat :=
+    Finset.range
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) R
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))));
+  have profiles : Finset.{0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) :=
+    @Finset.filter.{0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool)
+      (fun (p : Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) =>
+        And
+          (@Eq.{1} Bool (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p) Bool.true →
+            @Eq.{1} Nat
+              (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+          (@Eq.{1} Nat
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                  (@Prod.snd.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                    (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                      (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p)))
+                  (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                      (@Prod.fst.{0, 0} Nat Nat
+                        (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                          (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                            (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p))))
+                      (@Prod.snd.{0, 0} Nat Nat
+                        (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                          (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                            (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p)))))))
+                (Bool.toNat (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p)))
+              (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                  (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p))))
+            R))
+      (fun (a : Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) =>
+        @instDecidableAnd
+          (@Eq.{1} Bool (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a) Bool.true →
+            @Eq.{1} Nat
+              (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+          (@Eq.{1} Nat
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                  (@Prod.snd.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                    (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                      (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)))
+                  (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                      (@Prod.fst.{0, 0} Nat Nat
+                        (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                          (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                            (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a))))
+                      (@Prod.snd.{0, 0} Nat Nat
+                        (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                          (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                            (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)))))))
+                (Bool.toNat (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)))
+              (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                  (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a))))
+            R)
+          (@forall_prop_decidable
+            (@Eq.{1} Bool (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a) Bool.true)
+            (fun
+                (a :
+                  @Eq.{1} Bool (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)
+                    Bool.true) =>
+              @Eq.{1} Nat
+                (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) n
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+            (instDecidableEqBool (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)
+              Bool.true)
+            fun
+              (h :
+                @Eq.{1} Bool (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)
+                  Bool.true) =>
+            instDecidableEqNat
+              (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+          (instDecidableEqNat
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                  (@Prod.snd.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                    (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                      (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)))
+                  (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                      (@Prod.fst.{0, 0} Nat Nat
+                        (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                          (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                            (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a))))
+                      (@Prod.snd.{0, 0} Nat Nat
+                        (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                          (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                            (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)))))))
+                (Bool.toNat (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a)))
+              (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                  (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool a))))
+            R))
+      (@SProd.sprod.{0, 0, 0} (Finset.{0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat)) (Finset.{0} Bool)
+        (Finset.{0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool))
+        (@Finset.instSProd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool)
+        (@SProd.sprod.{0, 0, 0} (Finset.{0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat)) (Finset.{0} Nat)
+          (Finset.{0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat))
+          (@Finset.instSProd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat)
+          (@SProd.sprod.{0, 0, 0} (Finset.{0} (Prod.{0, 0} Nat Nat)) (Finset.{0} Nat)
+            (Finset.{0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat)) (@Finset.instSProd.{0, 0} (Prod.{0, 0} Nat Nat) Nat)
+            (@SProd.sprod.{0, 0, 0} (Finset.{0} Nat) (Finset.{0} Nat) (Finset.{0} (Prod.{0, 0} Nat Nat))
+              (@Finset.instSProd.{0, 0} Nat Nat) box box)
+            box)
+          box)
+        (@Finset.univ.{0} Bool Bool.fintype));
+  have w : (d k : Nat) → Real := fun (d k : Nat) =>
+    @HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@Nat.cast.{0} Real Real.instNatCast d))
+        k)
+      (@Nat.cast.{0} Real Real.instNatCast (Nat.factorial k));
+  have weight : (p : Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) → Real :=
+    fun (p : Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) =>
+    @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+            (w (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))
+              (@Prod.fst.{0, 0} Nat Nat
+                (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                  (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                    (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p)))))
+            (w (@OfNat.ofNat.{0} Nat (nat_lit 24) (instOfNatNat (nat_lit 24)))
+              (@Prod.snd.{0, 0} Nat Nat
+                (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                  (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                    (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p))))))
+          (w (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+            (@Prod.snd.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+              (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p)))))
+        (w (@OfNat.ofNat.{0} Nat (nat_lit 384) (instOfNatNat (nat_lit 384)))
+          (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+            (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@OfNat.ofNat.{0} Real (nat_lit 6)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast Erdos1163.orderModelProbability._proof_1)))
+        (Bool.toNat (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p)));
+  let U : Type :=
+    @Submodule.{0, 0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@CommSemiring.toSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@Semifield.toCommSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@Field.toSemifield.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) Nat.fact_prime_two))))
+      (@Pi.addCommMonoid.{0, 0} (Fin R)
+        (fun (a : Fin R) => ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) fun (i : Fin R) =>
+        @Semiring.toAddCommMonoid.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@CommSemiring.toSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@Semifield.toCommSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@Field.toSemifield.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) Nat.fact_prime_two)))))
+      (@Pi.Function.module.{0, 0, 0} (Fin R) (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@CommSemiring.toSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@Semifield.toCommSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@Field.toSemifield.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) Nat.fact_prime_two))))
+        (@Semiring.toAddCommMonoid.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@CommSemiring.toSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@Semifield.toCommSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@Field.toSemifield.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) Nat.fact_prime_two)))))
+        (@Semiring.toModule.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@CommSemiring.toSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@Semifield.toCommSemiring.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@Field.toSemifield.{0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) Nat.fact_prime_two))))));
+  @HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@Finset.sum.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) Real
+      Real.instAddCommMonoid profiles
+      fun (p : Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) =>
+      @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (weight p)
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@Nat.cast.{0} Real Real.instNatCast
+            (Nat.card.{0}
+              (@Subtype.{1} U fun (u : U) =>
+                @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) orders
+                  (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                    (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                      (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid)))
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                          (@Module.finrank.{0, 0} (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                            (@Subtype.{1} (Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                              fun (x : Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) =>
+                              @Membership.mem.{0, 0}
+                                (Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) U
+                                (@SetLike.instMembership.{0, 0} U
+                                  (Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@Submodule.setLike.{0, 0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@CommSemiring.toSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Semifield.toCommSemiring.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@Field.toSemifield.{0}
+                                          (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                          (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                            Nat.fact_prime_two))))
+                                    (@Pi.addCommMonoid.{0, 0} (Fin R)
+                                      (fun (a : Fin R) =>
+                                        ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      fun (i : Fin R) =>
+                                      @Semiring.toAddCommMonoid.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@CommSemiring.toSemiring.{0}
+                                          (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                          (@Semifield.toCommSemiring.{0}
+                                            (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                            (@Field.toSemifield.{0}
+                                              (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                              (@ZMod.instField
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                                Nat.fact_prime_two)))))
+                                    (@Pi.Function.module.{0, 0, 0} (Fin R)
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@CommSemiring.toSemiring.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@Semifield.toCommSemiring.{0}
+                                          (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                          (@Field.toSemifield.{0}
+                                            (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                            (@ZMod.instField
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                              Nat.fact_prime_two))))
+                                      (@Semiring.toAddCommMonoid.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@CommSemiring.toSemiring.{0}
+                                          (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                          (@Semifield.toCommSemiring.{0}
+                                            (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                            (@Field.toSemifield.{0}
+                                              (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                              (@ZMod.instField
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                                Nat.fact_prime_two)))))
+                                      (@Semiring.toModule.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@CommSemiring.toSemiring.{0}
+                                          (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                          (@Semifield.toCommSemiring.{0}
+                                            (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                            (@Field.toSemifield.{0}
+                                              (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                              (@ZMod.instField
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                                Nat.fact_prime_two))))))))
+                                u x)
+                            (@CommSemiring.toSemiring.{0}
+                              (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                              (@Semifield.toCommSemiring.{0}
+                                (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                (@Field.toSemifield.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                    Nat.fact_prime_two))))
+                            (@Submodule.addCommMonoid.{0, 0}
+                              (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                              (Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                              (@CommSemiring.toSemiring.{0}
+                                (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                (@Semifield.toCommSemiring.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@Field.toSemifield.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                      Nat.fact_prime_two))))
+                              (@Pi.addCommMonoid.{0, 0} (Fin R)
+                                (fun (a : Fin R) => ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                fun (i : Fin R) =>
+                                @Semiring.toAddCommMonoid.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@CommSemiring.toSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@Semifield.toCommSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Field.toSemifield.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                          Nat.fact_prime_two)))))
+                              (@Pi.Function.module.{0, 0, 0} (Fin R)
+                                (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                (@CommSemiring.toSemiring.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@Semifield.toCommSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@Field.toSemifield.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                        Nat.fact_prime_two))))
+                                (@Semiring.toAddCommMonoid.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@CommSemiring.toSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@Semifield.toCommSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Field.toSemifield.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                          Nat.fact_prime_two)))))
+                                (@Semiring.toModule.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@CommSemiring.toSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@Semifield.toCommSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Field.toSemifield.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                          Nat.fact_prime_two))))))
+                              u)
+                            (@AddSubgroupClass.instZModModule.{0, 0}
+                              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) U
+                              (Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                              (@Pi.addCommGroup.{0, 0} (Fin R)
+                                (fun (a : Fin R) => ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                fun (i : Fin R) =>
+                                @Ring.toAddCommGroup.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@DivisionRing.toRing.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@Field.toDivisionRing.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                        Nat.fact_prime_two))))
+                              (@Submodule.setLike.{0, 0}
+                                (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                (Fin R → ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                (@CommSemiring.toSemiring.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@Semifield.toCommSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@Field.toSemifield.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                        Nat.fact_prime_two))))
+                                (@Pi.addCommMonoid.{0, 0} (Fin R)
+                                  (fun (a : Fin R) =>
+                                    ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  fun (i : Fin R) =>
+                                  @Semiring.toAddCommMonoid.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@CommSemiring.toSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Semifield.toCommSemiring.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@Field.toSemifield.{0}
+                                          (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                          (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                            Nat.fact_prime_two)))))
+                                (@Pi.Function.module.{0, 0, 0} (Fin R)
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@CommSemiring.toSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@Semifield.toCommSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Field.toSemifield.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                          Nat.fact_prime_two))))
+                                  (@Semiring.toAddCommMonoid.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@CommSemiring.toSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Semifield.toCommSemiring.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@Field.toSemifield.{0}
+                                          (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                          (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                            Nat.fact_prime_two)))))
+                                  (@Semiring.toModule.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@CommSemiring.toSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Semifield.toCommSemiring.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@Field.toSemifield.{0}
+                                          (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                          (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                            Nat.fact_prime_two)))))))
+                              (Erdos1163.orderModelProbability._proof_2 n) u
+                              (@Pi.Function.module.{0, 0, 0} (Fin R)
+                                (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                (@CommSemiring.toSemiring.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@CommRing.toCommSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (ZMod.commRing (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                                (@Semiring.toAddCommMonoid.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@Ring.toSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@DivisionRing.toRing.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (@Field.toDivisionRing.{0}
+                                        (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                        (@ZMod.instField (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                          Nat.fact_prime_two)))))
+                                (@Semiring.toModule.{0}
+                                  (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                  (@CommSemiring.toSemiring.{0}
+                                    (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                    (@CommRing.toCommSemiring.{0}
+                                      (ZMod (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                                      (ZMod.commRing
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))))
+                          (@Prod.fst.{0, 0} Nat Nat
+                            (@Prod.fst.{0, 0} (Prod.{0, 0} Nat Nat) Nat
+                              (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                                (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p)))))
+                        (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat
+                          (@Prod.fst.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p))))
+                    (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                      (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid)))
+                      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                      (Bool.toNat
+                        (@Prod.snd.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool p)))))))
+          (@Nat.cast.{0} Real Real.instNatCast (Nat.card.{0} U))))
+    (@Finset.sum.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) Real
+      Real.instAddCommMonoid profiles
+      fun (p : Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} (Prod.{0, 0} Nat Nat) Nat) Nat) Bool) => weight p)
+def Erdos1163.orderModelProbability : ℕ → Set ℕ → ℝ :=
+fun n orders =>
+  let R := n / (2 : ℕ);
+  have box := Finset.range (R + (1 : ℕ));
+  have profiles :=
+    {p ∈ (((box ×ˢ box) ×ˢ box) ×ˢ box) ×ˢ Finset.univ |
+      (p.2 = true → n % (2 : ℕ) = (1 : ℕ)) ∧
+        p.1.1.2 + (2 : ℕ) * (p.1.1.1.1 + p.1.1.1.2) + p.2.toNat + (4 : ℕ) * p.1.2 = R};
+  have w := fun d k => ((1 : ℝ) / ↑d) ^ k / ↑k.factorial;
+  have weight := fun p =>
+    w (8 : ℕ) p.1.1.1.1 * w (24 : ℕ) p.1.1.1.2 * w (2 : ℕ) p.1.1.2 * w (384 : ℕ) p.1.2 * (1 / 6 : ℝ) ^ p.2.toNat;
+  let U := Submodule (ZMod (2 : ℕ)) (Fin R → ZMod (2 : ℕ));
+  (∑ p ∈ profiles,
+      weight p *
+        (↑(Nat.card
+              { u //
+                (2 : ℕ) ^ (Module.finrank (ZMod (2 : ℕ)) ↥u + p.1.1.1.1 + p.1.2) * (3 : ℕ) ^ p.2.toNat ∈ orders }) /
+          ↑(Nat.card U))) /
+    ∑ p ∈ profiles, weight p

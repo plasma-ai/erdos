@@ -5,7 +5,7 @@ desc: |
   and the induced Ramsey bound 2^(c n log n) for n-vertex graphs.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # ramsey_theory/conlon_2012_two_problems_graph_ramsey_theory
@@ -36,7 +36,7 @@ and match apart from the wording changes listed below. The proofs (Sections
 preprint's unless marked "printed"; the page map below converts them. The arXiv
 record names arXiv's non-exclusive distribution license for the preprint
 (arXiv:1002.0045), every other right reserved. The published version prints
-"0209–9683/112/$6.00 © 2012 János Bolyai Mathematical Society and
+"0209–9683/112/\$6.00 © 2012 János Bolyai Mathematical Society and
 Springer-Verlag" at the foot of its first page (printed p. 513), every other
 right reserved.
 

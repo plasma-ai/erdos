@@ -5,7 +5,7 @@ desc: |
   meet in exactly t elements, for all large n.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T15:50:52Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # set_systems/frankl_1984_hypergraphs_without_two_edges_intersecting_given
@@ -33,7 +33,7 @@ inequality.
 Frankl, P. and Füredi, Z., On hypergraphs without two edges intersecting in
 a given number of vertices. J. Combin. Theory Ser. A 36 (1984), 230-236; DOI
 10.1016/0097-3165(84)90008-6. The copy read for this card is the journal
-print, a seven-page scan, which prints "0097-3165/84 $3.00 Copyright © 1984 by
+print, a seven-page scan, which prints "0097-3165/84 \$3.00 Copyright © 1984 by
 Academic Press, Inc. All rights of reproduction in any form reserved." at the
 foot of its first page (printed p. 230), every other right reserved.
 

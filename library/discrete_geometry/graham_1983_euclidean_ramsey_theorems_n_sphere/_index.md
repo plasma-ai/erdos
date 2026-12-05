@@ -7,7 +7,7 @@ desc: |
   bricks of small diagonal are sphere-Ramsey.
 license: reserved
 created: 2026-09-21T00:00:00Z
-updated: 2026-10-08T17:41:31Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Graham: Euclidean Ramsey theorems on the n‐sphere
@@ -36,7 +36,7 @@ is not bipartite.
 R. L. Graham, "Euclidean Ramsey theorems on the n‐sphere," Journal of Graph
 Theory, 7(1), 105-114, 1983. https://doi.org/10.1002/jgt.3190070114 The copy
 read for this card prints "© 1983 by John Wiley & Sons, Inc. CCC
-0364-9024/83/010105-10$02.00" on its first page, read from the page image since
+0364-9024/83/010105-10\$02.00" on its first page, read from the page image since
 that copy has no text layer, every other right reserved.
 
 ## Overview

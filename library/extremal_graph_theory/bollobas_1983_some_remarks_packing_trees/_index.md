@@ -8,7 +8,7 @@ desc: |
   that the Erdős–Sós conjecture would raise the bound to (√3/2) n.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T14:23:05Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/bollobas_1983_some_remarks_packing_trees
@@ -55,7 +55,7 @@ publisher's open archive through the library's acquisition, by a browser
 download from the article's PDF endpoint, the DOI
 <https://doi.org/10.1016/0012-365X(83)90254-6> resolving to the article page
 (the publisher's open-archive license is dated 2013 in the Crossref record);
-84,832 bytes. The scan prints "0012-365X/83/$3.00 © 1983, Elsevier Science
+84,832 bytes. The scan prints "0012-365X/83/\$3.00 © 1983, Elsevier Science
 Publishers B.V. (North-Holland)" at the foot of its first page, every other
 right reserved.
 

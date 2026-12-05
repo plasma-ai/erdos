@@ -6,7 +6,7 @@ desc: |
   nonzero distance are asymptotically Ramanujan.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:54:55Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # discrete_geometry/medrano_1996_finite_analogues_euclidean_space
@@ -39,7 +39,7 @@ F_q^n gives exactly two nonisomorphic graphs, E_q(n,0) and E_q(n,1).
 
 A. Medrano, P. Myers, H. M. Stark, A. Terras, Finite analogues of Euclidean
 space. Journal of Computational and Applied Mathematics 68 (1996), 221-238.
-doi:10.1016/0377-0427(95)00261-8. The file prints "0377-0427/96/$15.00 © 1996
+doi:10.1016/0377-0427(95)00261-8. The file prints "0377-0427/96/\$15.00 © 1996
 Elsevier Science B.V. All rights reserved", every other right reserved.
 
 The paper studies the finite Euclidean graph E_q(n,a) on the vertex set of

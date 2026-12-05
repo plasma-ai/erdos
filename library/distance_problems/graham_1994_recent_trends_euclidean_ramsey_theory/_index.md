@@ -5,7 +5,7 @@ desc: |
   theorems, chromatic numbers, and fixed-dimension partition results.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T18:17:13Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # distance_problems/graham_1994_recent_trends_euclidean_ramsey_theory
@@ -72,7 +72,7 @@ triangle of rational area, and closes with the prize conjecture that the
 two-color van der Waerden function W(n) is at most a tower of n twos.
 
 Source: <https://doi.org/10.1016/0012-365X(94)00110-5>. The file prints
-"0012-365X/94/$07.00 © 1994—Elsevier Science B.V. All rights reserved", every
+"0012-365X/94/\$07.00 © 1994—Elsevier Science B.V. All rights reserved", every
 other right reserved.
 
 **Bears on.**

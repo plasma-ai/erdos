@@ -8,7 +8,7 @@ desc: |
   which answers Problem 1198 no.
 license: reserved
 created: 2026-12-05T06:53:35Z
-updated: 2026-12-05T06:53:35Z
+updated: 2026-12-05T20:45:00Z
 ---
 
 # ramsey_theory/smith_1995_partitions_m_n_sums_products
@@ -66,8 +66,8 @@ non-commercial purposes"; it is not an open license, and every other right
 is reserved.
 
 Read status: all eighteen pages were read on the page images, rendered at 300
-dpi with enlarged crops where a mark was in doubt, on 2026-12-05, and
-transcribed by hand. Claims checked, clause by clause: the abstract and the
+dpi with enlarged crops where a mark was in doubt, on 2026-12-05. Claims
+checked, clause by clause: the abstract and the
 introduction with the definition of $SP_n$ (pp. 77--78); Definitions 2.1 and
 2.3, Lemma 2.2, Theorem 2.4 and Corollary 2.5 (pp. 78--81); Definitions
 3.1--3.3 and Lemmas 3.4--3.15 (pp. 81--91); Theorems 3.16 and 3.17 (pp. 91
@@ -133,8 +133,8 @@ Theorem 3.16 attaches $SP_n$ to $\langle x_t\rangle$ and $SP_m$ to
 $\langle y_t\rangle$, while Lemma 3.13 and the proof attach them the other
 way, which changes nothing since both sequences are arbitrary; Case 4 of that proof cites "Lemma 13.14(a)" [sic]
 for Lemma 3.14(a) (p. 94); and the proof of Lemma 3.13 says "divisible by
-$k+1$" [sic] where the next sentence has $p^{k+1}$ (p. 89). The transcription
-keeps these as printed.
+$k+1$" [sic] where the next sentence has $p^{k+1}$ (p. 89). The result pages
+keep what they quote as printed.
 
 ## Compiled scope
 
@@ -170,3 +170,6 @@ question and says that Hindman's 1980 counterexample answered it (p. 77).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+No transcription of the work is made: its terms are reserved, and the
+result pages of this card restate each theorem that a claim or a page uses,
+checked against the print.

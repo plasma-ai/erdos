@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T06:41:02Z
+updated: 2026-12-05T10:40:07Z
 ---
 
 # Problem 1163
@@ -28,9 +28,11 @@ proof claim: a count of the subgroups of the symmetric group of a prescribed
 power-of-two order. erdosproblems.com shows no verdict, and its label was
 unchanged (proof-claims thread accessed 2026-10-06). The claim is recorded on
 its claim page. A second claim, Plasma AI's separate Lean formalization made
-public on 5 December 2026, states limit laws for the order of a uniformly
+public on 5 December 2026, proves limit laws for the order of a uniformly
 random subgroup and bounds on the number of distinct subgroup orders; it is
-pending and partial, and is recorded on its claim page.
+accepted and partial, and is recorded on its claim page. It is accepted on this
+corpus's rebuild, Comparator check and kernel replay of the formalization and a
+graded fresh-context statement review, as the claim page states.
 
 **Source.** [erdosproblems.com/1163](https://www.erdosproblems.com/1163),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1163,
@@ -42,14 +44,14 @@ https://www.erdosproblems.com/1163.
   conference "Paul Erdős and his mathematics", Budapest, July 1999 (1999).
 
 **Formalization.** Plasma AI's separate Lean development
-[plasma-ai/erdos-1163](https://github.com/plasma-ai/erdos-1163) states seven
-theorems on the order of a uniformly random subgroup of $S_n$ and on the number
-of distinct subgroup orders, recorded on
+[plasma-ai/erdos-1163](https://github.com/plasma-ai/erdos-1163) states and
+proves seven theorems on the order of a uniformly random subgroup of $S_n$ and
+on the number of distinct subgroup orders, recorded on
 [[problems/group_theory/E1163/claims/2026_12_05_plasma_ai|its claim page]] and
 its
 [[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|source card]].
-A graded statement review of it is filed on the source card and finds the
-claim partial; no replay of it has been run here.
+The card holds this corpus's replay receipt for the seven theorems and a graded
+statement review of their statements, which finds the claim partial.
 
 ## Current assessment
 
@@ -62,7 +64,7 @@ statement; this page records no interpretation of its own and no assessment
 of the mathematics, and no literature search beyond erdosproblems.com and this
 corpus's library was made.
 
-**Claims.** Two pending partial claims. The first,
+**Claims.** Two partial claims, one pending and one accepted. The first,
 [[problems/group_theory/E1163/claims/2026_09_04_tienxion|a count of the subgroups of prescribed power-of-two order]]
 (2026-09-04, developed with OpenAI GPT-6, as the erdosproblems.com entry names
 the system), asserts that for $\lfloor n/4\rfloor\le j\le\lfloor n/2\rfloor$ the
@@ -80,12 +82,17 @@ law in total variation. It also bounds the logarithm of the number of distinct
 subgroup orders between $\tfrac{(\log2)^2}{4}\sqrt{n/\log n}$ and
 $125\sqrt{n/\log n}$ for large $n$. These bear on the first two readings listed
 below, the second only by bounds, and on neither as this page's own reading.
-A graded statement review of the formalization is filed: its verdict is
-refutation-failed, and the review and both its grades find the claim partial,
-since the first reading is answered by limit laws, the second only bounded and
-the third not addressed. No replay of the formalization has been run here, and
-the claim stays `claimed`. The frontmatter standing stays open. This page
-records nothing about the standing of
+This corpus built the formalization on its pinned toolchain and replayed the
+seven theorems from an empty kernel environment on 2026-12-05
+([[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/replay_receipt|receipt]]).
+A graded statement review of the same day
+([[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity/_index|its record]])
+finds the seven statements faithful, with the verdict refutation-failed, and
+the review and both its grades find the claim partial, since the first reading
+is answered by limit laws, the second only bounded and the third not
+addressed. The claim is accepted on that basis and is partial, so the
+frontmatter standing stays open. This page records nothing about the standing
+of
 [[problems/group_theory/E1162/_index|Problem 1162]], whose second question the
 same order laws concern.
 
@@ -120,8 +127,9 @@ beyond Roney-Dougal and Tracey's paper the literature on the orders of
 subgroups of $S_n$, including the work of Kovács and Praeger that the claim
 cites, was not searched. (2) The first pending claim has no referee or
 reviewer and no manuscript record, and no check of its argument is recorded.
-(3) The second pending claim's Lean development has not been replayed here; a
-graded statement review of it is filed and finds the claim partial.
+(3) The accepted claim is partial: it gives limit laws without rates for the
+first reading, only bounds the size of the set of orders for the second, with
+the sharp constant open, and does not address the third.
 
 ## Scoped deduction
 

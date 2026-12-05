@@ -7,7 +7,7 @@ desc: |
   blocks of a sequence lies inside a cell only if that cell is A_i; at r = 2,
   m_1 = 2, m_2 = 3 it answers Problem 1198 no.
 created: 2026-12-05T06:53:35Z
-updated: 2026-12-05T06:53:35Z
+updated: 2026-12-05T08:18:47Z
 ---
 
 ***
@@ -90,8 +90,7 @@ page images, rendered at 300 dpi, on 2026-12-05. The proof of Theorem 3.17
 (p. 94) was followed given Theorem 3.16 and Corollary 2.5, including the
 case $i=r$, which the proof leaves to the reader. The proofs of Theorem 2.4
 (pp. 79--80), on which Corollary 2.5 rests, and of Theorem 3.16 with Lemmas
-3.4--3.15 (pp. 82--94) were read in full in transcribing the paper and were
-not checked step by step. Nothing here is independently reviewed.
+3.4--3.15 (pp. 82--94) were read in full and were not checked step by step. Nothing here is independently reviewed.
 
 ## Proof pointer
 

@@ -5,7 +5,7 @@ desc: |
   n unit distances.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T18:17:13Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # distance_problems/furedi_1990_maximum_number_unit_distances_convex_n_gon
@@ -52,7 +52,7 @@ the lower bound to f(n) >= 2n - 7; Erdős conjectures that no finite convex set
 has property E_4 (every point has four others at a common distance from it),
 while Danzer has arbitrarily large finite convex sets with property E_3.
 
-Source: <https://users.renyi.hu/~furedi/>. The file prints "0097-3165/90 $3.00
+Source: <https://users.renyi.hu/~furedi/>. The file prints "0097-3165/90 \$3.00
 Copyright © 1990 by Academic Press, Inc. All rights of reproduction in any form
 reserved.", every other right reserved.
 

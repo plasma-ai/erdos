@@ -9,7 +9,7 @@ desc: |
   constant times n to the three halves, against odd cycles.
 license: reserved
 created: 2026-09-17T10:30:00Z
-updated: 2026-10-08T15:26:23Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # ramsey_theory/pikhurko_2001_size_ramsey_numbers_stars_versus_3_chromatic_graphs
@@ -45,7 +45,7 @@ typesetting, ten pages, printed pp. 403--412; physical PDF p. $n$ is printed
 p. $402+n$), with a complete text layer on which the statements below were
 read. Provenance: obtained in a survey download of
 September 2026; the download URL was not recorded; 189,400 bytes. The file
-prints "0209–9683/101/$6.00 ©2001 János Bolyai Mathematical Society" on its
+prints "0209–9683/101/\$6.00 ©2001 János Bolyai Mathematical Society" on its
 first page (printed p. 403), every other right reserved.
 
 Read status: claims checked for Theorem 1, the surrounding account of

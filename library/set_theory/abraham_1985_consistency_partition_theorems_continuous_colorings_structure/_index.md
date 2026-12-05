@@ -8,7 +8,7 @@ desc: |
   proof that MA + OCA implies 2^aleph_0 = aleph_2.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T18:25:18Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # set_theory/abraham_1985_consistency_partition_theorems_continuous_colorings_structure
@@ -52,7 +52,7 @@ Abraham, Uri and Rubin, Matatyahu and Shelah, Saharon, On the consistency of
 some partition theorems for continuous colorings, and the structure of
 {$\aleph_1$}-dense real order types. Ann. Pure Appl. Logic 29 (1985), 123--206.
 The copy read for this card is the publisher's PDF from the Shelah archive
-(shelah.logic.at/papers/153/); it prints "0168-0072/85/$3.30 © 1985, Elsevier
+(shelah.logic.at/papers/153/); it prints "0168-0072/85/\$3.30 © 1985, Elsevier
 Science Publishers B.V. (North-Holland)" in its first-page footer (the text
 layer renders the symbol as "0"), every other right reserved.
 

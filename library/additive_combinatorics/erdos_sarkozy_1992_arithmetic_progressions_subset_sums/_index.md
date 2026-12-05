@@ -10,7 +10,7 @@ desc: |
   817.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T14:30:02Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # additive_combinatorics/erdos_sarkozy_1992_arithmetic_progressions_subset_sums
@@ -80,7 +80,7 @@ file, free at
 <https://www.sciencedirect.com/science/article/pii/0012365X9290119Z/pdf>,
 the DOI <https://doi.org/10.1016/0012-365x(92)90119-z> resolving to the
 same article; 724,396 bytes. No other version is known. The file prints
-"0012-365X/92/$05.00 © 1992 — Elsevier Science Publishers B.V. All rights
+"0012-365X/92/\$05.00 © 1992 — Elsevier Science Publishers B.V. All rights
 reserved" in the footer of p. 249, every other right reserved.
 
 Read status: claims checked for the notation (p. 249), the definitions of

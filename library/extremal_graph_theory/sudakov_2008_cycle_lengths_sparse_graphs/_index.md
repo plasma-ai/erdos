@@ -5,7 +5,7 @@ desc: |
   at least order d^{floor((g-1)/2)} distinct cycle lengths.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T18:17:13Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/sudakov_2008_cycle_lengths_sparse_graphs
@@ -42,7 +42,7 @@ paper sketches the proof.
 Sudakov, Benny and Verstraëte, Jacques, Cycle lengths in sparse graphs.
 Combinatorica 28 (2008), no. 3, 357--372. DOI 10.1007/s00493-008-2300-6. The
 copy read for this card, the publisher's typeset version obtained from the
-author's web page, prints "0209–9683/108/$6.00 ©2008 János
+author's web page, prints "0209–9683/108/\$6.00 ©2008 János
 Bolyai Mathematical Society and Springer-Verlag" on its first page, every other
 right reserved.
 

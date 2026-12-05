@@ -6,7 +6,7 @@ desc: |
   is eventually at least ((log 2)^2/4) sqrt(n/log n) and at most
   125 sqrt(n/log n); stated and proved in the separate Lean formalization.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T06:41:47Z
+updated: 2026-12-05T10:40:20Z
 ---
 
 ***
@@ -58,31 +58,42 @@ permutation with one cycle of each chosen prime length; unique factorization
 makes the orders distinct, and Chebyshev's lower estimate supplies the primes
 (`Erdos1163/CycleOrders.lean`, `Erdos1163/PrimeBudget.lean`,
 `Erdos1163/FinalAssembly.lean`). The source credits this construction to the
-remark of Beals, Chang, Gasarch and Torán. For the upper bounds, each order is
-determined by its prime exponents: the exponents at small primes are recorded
-directly, and on each dyadic range of larger primes the exponents are counted
-with a separate budget. For large primes a fixed-point estimate is proved by
-induction on the degree, using Jordan's theorem, Manning's orbit-merging
-argument and the Sylow normalizer; the moderate ranges use the order bound for
-primitive groups from the Problem 1162 development
-(`Erdos1163/LargePrimeFixedPointInduction.lean`,
+remark of Beals, Chang, Gasarch and Torán, which its `formalization.yaml`
+places in Section 7 of their paper, and says that
+`Erdos1163.distinct_order_count_lower` formalizes their lower bound with the
+explicit constant of item 1 and that the Lean proof does not use the theorem of
+Erdős and Turán. For the upper bounds, each order is determined by its prime
+exponents: the exponents at small primes are recorded directly, and on each
+dyadic range of larger primes the exponents are counted with a separate budget.
+For large primes a fixed-point estimate is proved by induction on the degree,
+using Jordan's theorem, Manning's orbit-merging argument and the Sylow
+normalizer; the moderate ranges use the order bound for primitive groups from
+the Problem 1162 development (`Erdos1163/LargePrimeFixedPointInduction.lean`,
 `Erdos1163/DistinctOrderUpperShells.lean`,
 `Erdos1163/DistinctOrderUpperUnconditional.lean`,
-`Erdos1163/DistinctOrderUpperExplicit.lean`). The source says that these
-bounds improve the bound $\log|D_n|=O(\sqrt{n\log n})$ of Beals, Chang,
-Gasarch and Torán by a factor $\log n$; no literature search was made here.
-Sections 5 to 7 of the source's `blueprint/proof.md` give the argument in
-prose.
+`Erdos1163/DistinctOrderUpperExplicit.lean`). The source cites W. A. Manning,
+*On the limit of the degree of primitive groups* (1911), Sections 1 to 8 and 10,
+for the orbit-merging argument, and says that the upper-bound proofs adapt it to
+conjugation-stable families of permutations of prime order $p>2$ with at most
+$q<p$ nontrivial cycles. The source says that these bounds improve the bound
+$\log|D_n|=O(\sqrt{n\log n})$ of Beals, Chang, Gasarch and Torán by a factor
+$\log n$; no literature search was made here. Sections 5 to 7 of the source's
+`blueprint/proof.md` give the argument in prose.
 
 **Read status.** Claims checked: the three target statements and the two
 definitions they use were read clause by clause in `Challenge.lean` on
 2026-12-05 against the Statement above, with `Solution.lean` and
-`Erdos1163/Statement.lean`. The proofs were not read, nothing was built, and
-no replay has been run here. The
+`Erdos1163/Statement.lean`. The proofs were not read line by line. The
+[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/replay_receipt|mechanical receipt]]
+records the build, Comparator, the empty-environment kernel replay and the
+standard-axiom closure of all three targets. The
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity/_index|graded statement review]]
 of 2026-12-05 finds that the three targets state what this page's Statement
-says (verdict refutation-failed). The theorem of Erdős and Turán is cited as
-the source cites it and was not read here.
+says (verdict refutation-failed). Together they support acceptance of this
+external result, with no numerical tier. The prose proofs in the source's
+`blueprint/` are accepted by no check here. The theorem of Erdős and Turán and
+the works of Beals, Chang, Gasarch and Torán and of Manning are cited as the
+source cites them and were not read here.
 
 **Bears on.**
 

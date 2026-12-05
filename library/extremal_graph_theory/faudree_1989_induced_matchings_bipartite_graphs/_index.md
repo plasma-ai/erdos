@@ -9,7 +9,7 @@ desc: |
   graphs have strong chromatic index at most d².
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/faudree_1989_induced_matchings_bipartite_graphs
@@ -43,7 +43,7 @@ every statement below was read on the rendered page images. The copy was
 retrieved from Gyárfás's publication list,
 <https://users.renyi.hu/~gyarfas/index_files/publications_1980_1989.htm>;
 the retrieval date is not recorded. The file prints
-"0012-365X/89/$3.50 © 1989, Elsevier Science Publishers B.V. (North-Holland)" on
+"0012-365X/89/\$3.50 © 1989, Elsevier Science Publishers B.V. (North-Holland)" on
 its first page, every other right reserved.
 
 Read status: claims checked for the introduction (p. 83, the two problems,

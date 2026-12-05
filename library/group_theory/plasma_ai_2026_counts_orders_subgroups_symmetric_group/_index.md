@@ -8,7 +8,7 @@ desc: |
   replayed build and a graded statement review.
 license: Apache-2.0
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T07:53:40Z
+updated: 2026-12-05T10:40:20Z
 ---
 
 # Counts and orders of subgroups of the symmetric group
@@ -249,7 +249,14 @@ the reviewer's verdict is refutation-failed, and the review and both of its
 grades find that each of the seven targets says what its result page says and
 that the claim is full against the problem's Statement. These records support
 acceptance of the seven results, without a numerical tier. They do not review
-the paper proofs and orbit notes in the source's `blueprint/`.
+the paper proofs and orbit notes in the source's `blueprint/`. The Palomar
+registry also built this commit in its sandbox and ran Comparator against
+`Challenge.lean`; the nanoda kernel and Lean's default kernel accepted the
+solution with the three standard axioms permitted, and a separate con-ron check
+accepted it as well (entry PALOMAR-2026-12-05-000037, version 1). The
+[[group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/registry_record|registry record]]
+states what that run checked; it and the source metadata's own Comparator runs
+are reported there, not counted.
 
 **Read status.** Claims checked. The README, `formalization.yaml`,
 `comparator.json`, `Challenge.lean`, `Solution.lean`,

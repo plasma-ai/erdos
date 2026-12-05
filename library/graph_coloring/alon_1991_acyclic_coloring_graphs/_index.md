@@ -7,7 +7,7 @@ desc: |
   a K_{2,gamma+1} on a nonadjacent pair and O(d) acyclic edge colorings.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T18:25:18Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # graph_coloring/alon_1991_acyclic_coloring_graphs
@@ -36,7 +36,7 @@ Alon, Noga and McDiarmid, Colin and Reed, Bruce, Acyclic coloring of graphs.
 Random Structures Algorithms 2 (1991), no. 3, 277-288.
 DOI 10.1002/rsa.3240020303. The copy read for this card, the publisher's version of
 record obtained from the first author's publication list, prints "© 1991 John
-Wiley & Sons, Inc. CCC 1042-9832/91/030277-12$04.00" after the journal line at
+Wiley & Sons, Inc. CCC 1042-9832/91/030277-12\$04.00" after the journal line at
 the foot of its first page (the OCR text layer renders the symbol as "0"), every
 other right reserved.
 

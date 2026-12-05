@@ -6,7 +6,7 @@ desc: |
   graphs.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/erdos_1988_problems_results_combinatorial_analysis_graph_theory
@@ -27,7 +27,7 @@ P. Erdős: Problems and results in combinatorial analysis and graph theory,
 Proceedings of the First Japan Conference on Graph Theory and Applications
 (Hakone, 1986), Discrete Math. 72 (1988) no. 1--3, 81--92 MR 89k:05048;
 Zentralblatt 661.05037. The copy read for this card is the Rényi archive's
-scan `1988-27.pdf`; it prints "0012-365X/88/$3.50 © 1988, Elsevier
+scan `1988-27.pdf`; it prints "0012-365X/88/\$3.50 © 1988, Elsevier
 Science Publishers B.V. (North-Holland)" on its first page, every other right
 reserved.
 

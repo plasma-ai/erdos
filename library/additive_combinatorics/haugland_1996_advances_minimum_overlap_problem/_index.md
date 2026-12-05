@@ -7,7 +7,7 @@ desc: |
   bounds Problem 36's constant above by 0.382003 from a 21-step candidate.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T16:18:49Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # Haugland: Advances in the Minimum Overlap Problem
@@ -38,7 +38,7 @@ function with values in [0,1] gives lim M(n)/n at most 0.3820029881...
 ***
 
 The copy read for this card is the publisher's version of record, printed
-pp. 71--78. It prints "0022-314X/96 $18.00 Copyright © 1996 by Academic Press,
+pp. 71--78. It prints "0022-314X/96 \$18.00 Copyright © 1996 by Academic Press,
 Inc. All rights of reproduction in any form reserved." in the footer of p. 71,
 every other right reserved.
 

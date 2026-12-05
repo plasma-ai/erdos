@@ -10,7 +10,7 @@ desc: |
   points below n infinitely often.
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # ramsey_theory/erdos_galvin_1991_some_ramsey_type_theorems
@@ -91,7 +91,7 @@ on 2026-09-22 from the publisher's open archive through the library's
 acquisition, free of charge, the DOI
 <https://doi.org/10.1016/0012-365X(91)90135-O> resolving to the article's
 PDF on the publisher's platform under its open-archive license; 670,191
-bytes. The scan prints "0012-365X/91/$03.50 © 1991 — Elsevier Science Publishers
+bytes. The scan prints "0012-365X/91/\$03.50 © 1991 — Elsevier Science Publishers
 B.V. (North-Holland)" in the footer of its first page (the OCR layer reads the ©
 as "fQ"), every other right reserved; the publisher's open-archive user license
 under which the copy was obtained is not a Creative Commons license.

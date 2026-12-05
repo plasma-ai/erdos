@@ -5,7 +5,7 @@ desc: |
   or asymptotic bounds for target diameters two, three, and five.
 license: reserved
 created: 2026-09-05T04:30:00Z
-updated: 2026-10-07T20:23:45Z
+updated: 2026-12-05T08:25:15Z
 ---
 
 # extremal_graph_theory/erdos_1998_decrease_diameter_triangle_free_graphs
@@ -63,7 +63,7 @@ Diameter of Triangle-Free Graphs*, Combinatorica 18(4) (1998), 493--501,
 DOI `10.1007/s004930050035`.
 The copy read for this card is the nine-page published author PDF from
 András Gyárfás's Rényi Institute author page; its first page prints
-"0209–9683/98/$6.00 ©1998 János Bolyai Mathematical Society", every other
+"0209–9683/98/\$6.00 ©1998 János Bolyai Mathematical Society", every other
 right reserved.
 
 For a triangle-free graph $G$, the paper defines $h_d(G)$ as the least number

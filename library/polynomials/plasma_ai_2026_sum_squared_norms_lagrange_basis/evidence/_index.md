@@ -5,14 +5,15 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs and
   this corpus's verification records.
 created: 2026-12-02T22:56:00Z
-updated: 2026-12-03T23:47:29Z
+updated: 2026-12-05T10:40:20Z
 ---
 
 # polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence
 
 [[polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/_index|..]]
 
-[[polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence/verify/_index|verify/]]: Kernel replay and statement-fidelity records for the five Problem 1131 targets.
+[[polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence/verify/_index|verify/]]: Kernel replay and statement-fidelity records for the five Problem 1131
+targets, with the Palomar registry's run, reported and not counted.
 
 ***
 
@@ -46,6 +47,12 @@ With Mathlib's prebuilt cache the whole run took about seven minutes on the
 machine of the receipt; allow several GB of disk. A successful run checks the
 formal proof terms; it does not by itself check that their statements express
 the intended mathematics.
+
+The
+[[polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/evidence/verify/registry_record|registry record]]
+gives the Palomar registry's verification run of the same commit, reported and
+not counted, with copies of the registry's entry and run report under
+`verify/registry/`.
 
 These records follow the route of `docs/verification.md` "A separate Lean
 formalization".

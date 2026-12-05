@@ -1,0 +1,207 @@
+# Entry for a second reader: three counting steps in Mansfield and Passant's proof, and their repairs (Problem 132)
+
+## What is to be checked
+
+A result on Problem 132 that is not yet filed uses Theorem 1.6 of Mansfield
+and Passant, *A structural theorem for sets with few triangles*
+(arXiv:2206.09740v2, supplied with this entry as a PDF; no file of it is in the
+repository). An earlier reading says that three counting steps in the paper's
+printed proof are wrong as printed, and gives a repair for each. Before
+anything is filed, each claim needs a second reading against the paper.
+
+There are three points, A, B and C. For each, give two answers:
+
+1. **The printed step.** Does the step hold as the paper prints it? Answer
+   HOLDS or FAILS. If FAILS, give a counterexample you have checked yourself.
+2. **The repair.** Does the repair below prove what the rest of the proof
+   needs? Answer STANDS (as written), REPAIRED (true after a correction that
+   you write out) or BROKEN.
+
+Your first line is `VERDICT:` followed by six words in the order A-printed,
+A-repair, B-printed, B-repair, C-printed, C-repair.
+
+Read the paper's own pages for every quotation below. If a quotation here
+differs from the print, say so and work from the print.
+
+## Definitions, from the paper
+
+$P\subset\mathbb R^2=\mathbb C$ is a finite set and $N=|P|$. $SE_2(\mathbb R)$
+is the group of direct rigid motions $z\mapsto az+b$, $|a|=1$. For a motion
+$\theta$ write $\nu(\theta)=|P\cap\theta P|$. The paper calls $\theta$
+"$k$-rich" when $|P\cap\theta P|=k$ (p. 3, and again at the start of Section
+2, p. 5) and "at least $k$-rich" when $|P\cap\theta P|\ge k$; $S_{\ge k}$ is
+the set of at least $k$-rich motions. For a subset $S$ of a group,
+
+$$E(S)=|\{(g_1,g_2,g_3,g_4)\in S^4:g_1g_2^{-1}=g_3g_4^{-1}\}|$$
+
+(p. 3). Equation (1) (p. 5) is the bound of Guth and Katz, as the paper
+prints it: $|S_{\ge k}(P)|\le C|P|^3/k^2$. The triangle energy $E_T(P)$ is
+defined in Section 2.1 (p. 5) as the number of six-tuples
+$(p,q,r,p',q',r')\in P^6$ with the triangles $pqr$ and $p'q'r'$ congruent,
+and is counted there as $\sum_{k=3}^{|P|}|S_{=k}|\binom k3$; equation (4) is
+$\sum_{k=3}^{|P|}|S_{\ge k}|k^2\le C|P|^4$.
+
+In the proof of Lemma 3.1 the paper writes $P(x)$ for the indicator of
+$x\in P$, and $r_{SS^{-1}}(\varphi)=|\{(\theta,\phi)\in S\times S:
+\phi\theta^{-1}=\varphi\}|$.
+
+## The statements in the paper that the points concern
+
+- **Lemma 3.1** (p. 7). "Let $S_{\ge k}$ be a set of at least $k$-rich rigid
+  motions in $SE_2(\mathbb R)$. Then $k^6|S_{\ge k}|^4/(C|P|^7)\le
+  E(S_{\ge k})$."
+- **Theorem 1.6** (p. 4). A set of $C_1|P|$ motions, each $(C_2|P|)$-rich,
+  forces either large additive energy with a line structure, or a point $t$
+  with $E_\times(P-t)\ge C_4|P|^3$ and a circle containing $\Omega(|P|)$
+  points of $P$.
+- **Proposition 5.2** (p. 13). If a coset $\theta(T(z)\cap SE_2(\mathbb R))$
+  of the rotations about $z$ contains at least $C_2|P|$ elements of $S$, each
+  at least $(C_1|P|)$-rich, then a circle contains at least $C_3|P|$ points of
+  $P$.
+
+## Point A: the change of variables (p. 8)
+
+**As printed.** After $k|S|\le\sum_{p\in P}\sum_{\theta\in S}P(\theta p)$ and
+Cauchy–Schwarz, the proof says: "So letting $p'=\theta p$ this allows us to
+write
+
+$$\sum_{p\in P}\sum_{\theta,\phi}P(\theta p)P(\phi p)
+=\sum_{p'\in P}\sum_{\varphi}P(\varphi p')\,r_{SS^{-1}}(\varphi).$$"
+
+**The claim.** The equality fails. The left side counts triples
+$(p,\theta,\phi)$ with $p$, $\theta p$ and $\phi p$ in $P$. The right side
+counts triples $(p',\theta,\phi)$ with $p'$ and $\phi\theta^{-1}p'$ in $P$:
+it has lost the condition $\theta^{-1}p'\in P$. Example: $P=\{0,1,\ldots,40\}$
+on the real line and $S=\{z\mapsto z+1\}$; the left side is $40$ and the right
+side is $41$.
+
+**The repair.** The map $(p,\theta,\phi)\mapsto(\theta p,\theta,\phi)$ is
+injective from the triples of the left side into those of the right, so the
+equality becomes "$\le$". That is the direction the proof uses: it gives
+
+$$k^2|S|^2\le|P|\sum_{\varphi\in SS^{-1}}r_{SS^{-1}}(\varphi)\,\nu(\varphi).$$
+
+## Point B: the Hölder factor (p. 8)
+
+**As printed.** "We apply Hölder to obtain
+
+$$k^2|S|^2\le|P|\Bigl(\sum_\varphi r_{SS^{-1}}^{3/2}(\varphi)\Bigr)^{2/3}
+\Bigl(\sum_\varphi\sum_{p,p',p''\in P}P(\varphi p)P(\varphi p')P(\varphi p'')
+\Bigr)^{1/3}.$$
+
+The second sum is exactly the triangle energy discussed in Section 2. Indeed,
+we are counting the size of the set
+$E_T(P)=\{(p,p',p'',\varphi p,\varphi p',\varphi p'')\in P^6:
+\varphi\in SE_2(\mathbb R)\}$, which, as in (4), is bounded by $C|P|^4$."
+
+**The claim.** The second sum is $\sum_{\varphi\in SS^{-1}}\nu(\varphi)^3$.
+It is not the triangle energy and is not bounded by $C|P|^4$ in general, for
+two reasons. It counts triples with repeated points, and a triple
+$p=p'=p''$ does not determine $\varphi$, so one six-tuple is counted once for
+each $\varphi\in SS^{-1}$ that sends $p$ to the same point. And equation (1)
+holds only for an integer $2\le k\le N$: there can be infinitely many motions
+with $\nu=1$ (every rotation about $0$ acts on $\{0,1\}$ with $\nu=1$, except
+the identity), so the motions of $SS^{-1}$ with one overlap are bounded only
+by their number.
+
+**The repair.** Let $S$ be finite with $s=|S|$ and let $G$ be the constant of
+(1). There are at most $s^2$ elements of $SS^{-1}$. Summing by layers,
+
+$$\sum_{u\in SS^{-1}}\nu(u)^3\ \le\ s^2+\sum_{v=2}^{N}\bigl[v^3-(v-1)^3\bigr]
+\frac{GN^3}{v^2}\ \le\ s^2+3GN^4.$$
+
+With Hölder as printed and $(\sum_u r(u)^{3/2})^2\le(\sum_u r(u))(\sum_u
+r(u)^2)=s^2E(S)$, this gives
+
+$$E(S)\ \ge\ \frac{k^6s^4}{N^3\,(s^2+3GN^4)}.$$
+
+For Theorem 1.6, with motions that are at least $C_2N$-rich: put
+$a_0=\min(C_1,1)$, keep $s=\lfloor a_0N\rfloor$ of the motions and put
+$k=\lceil C_2N\rceil$. For $N\ge2/a_0$ one has $a_0N/2\le s\le N$, so
+
+$$E(S)\ \ge\ \eta\,s^3,\qquad\eta=\frac{a_0C_2^6}{2(1+3G)}.$$
+
+This replaces Lemma 3.1 in the range where the number of motions and their
+richness are both linear in $N$, which is the range Theorem 1.6 uses.
+
+## Point C: the edge count in Proposition 5.2 (p. 13)
+
+**As printed.** "Define a digraph with vertex set $P$ and directed edges
+$(p\to q)$ if there exists an element of $\theta T(z)$ taking $p$ to $q$. By
+assumption there are $C_2|P|$ elements of $\theta T(z)$ each at least
+$C_1|P|$-rich, and so there are $C_1C_2|P|^2$ edges in this graph. By the
+handshaking lemma and the pigeon-hole principle there is a vertex of
+out-degree $C_3|P|$, for a positive constant $C_3$." Lemma 5.3 says that the
+orbit of a point $p$ under the coset is a circle.
+
+**The claim.** The count is not a valid lower bound. Every motion of the
+coset sends $z$ to the same point, so when $z\in P$ and its image is in $P$
+the one edge out of $z$ is counted once for each motion. Example: the $d$
+vertices of a regular polygon with its center, and the $d$ rotations about
+the center that preserve the polygon: there are $d(d+1)$ pairs (motion,
+point of $P$ sent into $P$) and only $d^2+1$ distinct directed edges. The
+orbit of $z$ itself is one point, not a circle.
+
+**The repair.** Let $H$ be the number of motions of $S$ in the coset, each
+at least $k$-rich. Leave out $p=z$: at least $H(k-1)$ pairs remain. For a
+fixed $p\ne z$, distinct motions of the coset send $p$ to distinct points, and
+all of them lie on one circle of radius $|p-z|>0$. So the pairs with $p\ne z$
+give $H(k-1)$ distinct edges, some $p\ne z$ has out-degree at least
+$H(k-1)/N$, and a circle contains at least $H(k-1)/N$ points of $P$. With
+$H\ge C_2N$ and $k\ge C_1N$ this is at least $C_2(C_1N-1)$.
+
+## What to check
+
+1. **The quotations.** Read pp. 3–5, 7–8 and 13 of the paper. Say whether
+   each quotation is what is printed, and whether anything earlier in the
+   paper (a convention, a definition, a standing assumption on $k$ or on $S$)
+   makes a printed step right after all.
+2. **Point A.** Check the example by hand. Check that "$\le$" always holds,
+   and that nothing later in the proof needs the equality.
+3. **Point B, the printed step.** Decide whether the paper's bound $C|P|^4$
+   for the second sum can fail for a finite set $S$ of at least $k$-rich
+   motions. If it can, give $P$, $S$ and $k$. Decide separately whether it
+   fails in the range Theorem 1.6 uses ($s$ and $k$ both linear in $N$), or
+   only outside it. Say whether Lemma 3.1 as stated, for every $k\ge1$ and
+   every finite set of at least $k$-rich motions, is false, and for which $k$
+   it holds with some absolute constant.
+4. **Point B, the repair.** Check each inequality: the count of $SS^{-1}$,
+   the layer sum (which values of $v$ use (1), and that none uses $v=1$), the
+   bound $3GN^4$, the Hölder step, the bound on $\sum r^{3/2}$, the choice of
+   $s$ and $k$, and the constant $\eta$. Say what the constants depend on.
+5. **Point C.** Check the example. Check that distinct motions of a coset
+   $\theta(T(z)\cap SE_2(\mathbb R))$ send a point $p\ne z$ to distinct points
+   of one circle, from the formula for the coset on p. 14. Check the constant.
+   Say whether the paper's conclusion (a circle with $C_3|P|$ points) is
+   true as stated for large $|P|$ even without the repair, because the vertex
+   of large out-degree cannot be $z$.
+6. **Richness.** The paper defines "$k$-rich" by equality, and Theorem 1.6 is
+   stated for "$(C_2|P|)$-rich" motions. Say which hypothesis the proof with
+   the repairs supports: exactly $C_2|P|$ overlaps, or at least; exactly
+   $C_1|P|$ motions, or at least; and from which $N$ on.
+7. **One plain sentence for each point**: is it true that the paper as
+   printed does not prove the step as it states it?
+
+## What is not to be checked
+
+- The line alternative of Theorem 1.6 (Section 5.2: the Balog–Szemerédi–Gowers
+  and Green–Ruzsa steps). The result that uses Theorem 1.6 excludes that
+  alternative by convexity and does not use the line structure.
+- Theorem 4.1 (Petridis, Roche-Newton, Rudnev and Warren) and the bound of
+  Guth and Katz: take both as published.
+- Section 2 and Lemma 2.1, which concern sets with few triangles.
+- The result on Problem 132 itself.
+
+## What it is for, and what it is not
+
+If the points stand, a page of the public record will say that a result on
+Problem 132 rests on Theorem 1.6 with these repairs, that the repairs are
+this project's and its readers', and that the paper as printed does not prove
+the three steps as it states them. That is a public statement about a
+published paper. A wrong FAILS here would put a false statement about the
+paper on the record, so say FAILS only with a counterexample you have
+checked, and say plainly where a point is a slip that does not harm the
+paper's conclusion.
+
+The claims above come from one earlier reader's report and one further
+reading. Treat them as unconfirmed.

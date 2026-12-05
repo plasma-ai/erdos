@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # Problem 158
@@ -34,7 +34,7 @@ $$
 answers the question yes for sets in which each integer has at most one
 representation, as the erdosproblems.com remark records. No claim answers it for
 sets in which some integer has two. In a
-[[problems/additive_bases/E0158/claims/2026_12_05_plasma_ai|partial claim]],
+[[problems/additive_bases/E0158/claims/2026_10_19_plasma_ai|partial claim]],
 Plasma AI constructs one infinite set with at most two representations of each
 integer and $|A\cap[1,x]|\ge x^\gamma\exp\{-C\sqrt{\ln x\,\ln\ln x}\}$ for every
 large real $x$, where $\gamma=\sqrt6-2=0.449\ldots$; since $\gamma<1/2$, it
@@ -73,7 +73,7 @@ different hypotheses described under Known Results.
 no manuscript, theorem statement or venue, so its scope is unknown.
 
 Plasma AI's
-[[problems/additive_bases/E0158/claims/2026_12_05_plasma_ai|partial claim]]
+[[problems/additive_bases/E0158/claims/2026_10_19_plasma_ai|partial claim]]
 gives one infinite set with at most two representations of each integer and
 counting function at least $x^{\sqrt6-2}\exp\{-C\sqrt{\ln x\,\ln\ln x}\}$ at
 every large real $x$. Its exponent $\sqrt6-2=0.449\ldots$ exceeds the
@@ -131,7 +131,7 @@ The separate author-recorded
 [[research/leads/balanced_auxiliary_prime_density/_index|balanced auxiliary-prime lead]]
 holds research on a balanced schedule for that loss term, which lowers it to
 $\exp\{-C\sqrt{\ln x\,\ln\ln x}\}$; that result is
-[[problems/additive_bases/E0158/claims/2026_12_05_plasma_ai|Plasma AI's partial claim]],
+[[problems/additive_bases/E0158/claims/2026_10_19_plasma_ai|Plasma AI's partial claim]],
 and it alters no L4 statement, status or tier.
 
 Since $3/7<\gamma<1/2$, neither result answers the square-root question

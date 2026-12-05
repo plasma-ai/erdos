@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T04:02:17Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # Problem 699
 
 [[problems/factorials_binomials/_index|..]]
 
-[[problems/factorials_binomials/E0699/claims/_index|claims/]]: The 4 claim pages of Problem 699, one per claimant's result; the problem's standing derives from them.
+[[problems/factorials_binomials/E0699/claims/_index|claims/]]: The 3 claim pages of Problem 699, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -87,11 +87,9 @@ restrictions at $i=3$ named on the Plasma AI claim page, are subsequent
 deductions by Plasma AI; the guide gives their proof and computation
 trail, and the
 [[research/leads/binomial_common_prime_indices/_index|index-exclusion lead]]
-records their route and what blocks it. A
-[[problems/factorials_binomials/E0699/claims/2026_12_05_plasma_ai|second Plasma AI claim page]]
-names Plasma AI's exclusion of the rows with $4\nmid n$ and $9\nmid n$ at
-$i=4$, and of those with $8\nmid n$ and $9\nmid n$ at $i=5$; the guide gives
-its proof. The
+records their route and what blocks it. The same claim page names Plasma
+AI's exclusion of the rows with $4\nmid n$ and $9\nmid n$ at $i=4$, and of
+those with $8\nmid n$ and $9\nmid n$ at $i=5$; the guide gives its proof. The
 manuscripts' proofs have not been reviewed here, and a complete independent
 review of the repository deductions is not claimed; the full problem remains
 unresolved. erdosproblems.com's falsifiable label means that a single bad triple
@@ -101,7 +99,7 @@ one. This page records no literature-status search supporting
 erdosproblems.com's falsifiable label beyond the erdosproblems.com record
 (accessed 2026-09-04) and the sources named here.
 
-**Claims.** The four results claimed about the problem have claim pages, from
+**Claims.** The three results claimed about the problem have claim pages, from
 which the frontmatter standing derives. Price's partial claim of 2026-07-18, on
 the
 [[problems/factorials_binomials/E0699/claims/2026_07_18_price|Price claim page]],
@@ -112,14 +110,12 @@ partial claim of 2026-07-25, on the
 is the forum posting of the first manuscript above, with the second added to the
 same Overleaf project later, and is pending. Plasma AI's partial claim, on the
 [[problems/factorials_binomials/E0699/claims/2026_10_19_plasma_ai|Plasma AI claim page]],
-proves the cases $i=7$ and $i\ge9$, building on both manuscripts, and excludes
+proves the cases $i=7$ and $i\ge9$, building on both manuscripts, excludes
 the rows at $i=3$ with $n\le10^{19}$, with $v_2(n)\le48$, or with $(n-2)/2$
-divisible by at most two distinct primes; it is author-recorded at tier 0 and
-pending. Plasma AI's second partial claim, on the
-[[problems/factorials_binomials/E0699/claims/2026_12_05_plasma_ai|claim page for indices four and five]],
-excludes the rows at $i=4$ with $4\nmid n$ and $9\nmid n$ and those at $i=5$
-with $8\nmid n$ and $9\nmid n$; it is author-recorded in a research note and
-pending. None settles the problem, and no claim settles the case $i=3$: Price's
+divisible by at most two distinct primes, and excludes the rows at $i=4$ with
+$4\nmid n$ and $9\nmid n$ and those at $i=5$ with $8\nmid n$ and $9\nmid n$; it
+is author-recorded and pending. None settles the problem, and no claim settles
+the case $i=3$: Price's
 and van Doorn and Rocca's cover only its triples with $j=4$, Price's also those
 with $n=2j$, and Plasma AI's only its rows named above. A proof posted to the
 erdosproblems.com thread on 2026-04-30, since deleted, was judged invalid by the

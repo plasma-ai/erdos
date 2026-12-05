@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # Problem 963
 
 [[problems/number_theory/_index|..]]
 
-[[problems/number_theory/E0963/claims/_index|claims/]]: The 2 claim pages of Problem 963, one per claimant's result; the problem's standing derives from them.
+[[problems/number_theory/E0963/claims/_index|claims/]]: The 1 claim page of Problem 963, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -124,8 +124,8 @@ set of reals whose largest dissociated subset has $d\le4$ elements then has
 at most $2^{d+1}-1$ elements, so every set of $32$ reals contains a
 dissociated five-element subset and $f(n)\ge\lfloor\log_2 n\rfloor$ for every
 $n\le63$. The argument stops there: for $n=64$ the asked size is six, and it
-guarantees five. It is recorded in a second pending
-[[problems/number_theory/E0963/claims/2026_12_05_plasma_ai|claim by Plasma AI]],
+guarantees five. It is part of the pending
+[[problems/number_theory/E0963/claims/2026_10_19_plasma_ai|claim by Plasma AI]],
 whose page records its standing.
 
 The finite comparison below rules out the initial interval as a universal

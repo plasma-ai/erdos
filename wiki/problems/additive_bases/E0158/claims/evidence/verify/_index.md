@@ -4,7 +4,7 @@ desc: Review records for the claim pages of Problem 158.
 tags: []
 sources: []
 created: 2026-12-05T03:53:20Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # problems/additive_bases/E0158/claims/evidence/verify
@@ -21,7 +21,7 @@ sign-off.
 These records cover the claim pages of Problem 158. The
 [[problems/additive_bases/E0158/claims/evidence/verify/second_reader_sqrt6_construction/_index|second reader's examination]]
 of 2026-12-05 concerns
-[[problems/additive_bases/E0158/claims/2026_12_05_plasma_ai|Plasma AI's partial claim]].
+[[problems/additive_bases/E0158/claims/2026_10_19_plasma_ai|Plasma AI's partial claim]].
 The fresh-context review and grade of 15 September 2026 of the same proof are
 filed with its
 [[research/leads/balanced_auxiliary_prime_density/_index|research lead]].

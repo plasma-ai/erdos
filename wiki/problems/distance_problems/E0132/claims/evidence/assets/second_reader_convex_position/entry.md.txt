@@ -1,0 +1,243 @@
+# Entry for a second reader: rarity growth in convex position (Problem 132)
+
+## What is to be checked
+
+Two results, to be filed together on a new claim page of Plasma AI on Problem
+132 (under `wiki/problems/distance_problems/E0132/claims/`, beside the existing
+Plasma AI page `2026_10_19_plasma_ai.md`), as a partial answer to the
+problem's second question. The proofs are research notes of the repository,
+author-recorded and not reviewed. Give one verdict for Result 1 and one for
+Result 2. Result 1 does not depend on Result 2, so Result 1 can stand if
+Result 2 fails.
+
+## Definitions
+
+$A\subset\mathbb R^2$ is finite, $n=|A|$. For $r>0$, $m_A(r)$ is the number of
+unordered pairs of $A$ at distance $r$. $q(A)$ is the number of distinct
+positive distances of $A$. $R(A)=\#\{r>0:1\le m_A(r)\le n\}$, the number of
+distances that occur at least once but between at most $n$ pairs ("rare"
+distances; the others are "rich"). A set is in strictly convex position if no
+point of it lies in the convex hull of the others (so every point is a hull
+vertex and no three are collinear). $A$ is covered by $L$ strictly convex
+subsets if $A=C_1\cup\dots\cup C_L$ with each $C_i$ in strictly convex position
+(overlaps allowed). $\lambda=\log(2n)$, natural logarithm.
+
+## Statement
+
+**Result 1** (`short_incident_inverse.md`, Sections 4 and 5).
+
+- (a) If $(A_k)$ is a sequence of planar sets in strictly convex position with
+  $|A_k|\to\infty$, then $R(A_k)\to\infty$.
+- (b) The same holds when each $A_k$ is the union of at most $L$ sets in
+  strictly convex position, for a fixed $L$.
+- (c) The same holds when at most $L$ sets in strictly convex position cover
+  all but $o(|A_k|)$ points of $A_k$, for a fixed $L$.
+
+The file states (a) to (c) in this sequence form. Its proof gives the uniform
+form: for all $K,L$ there are $\delta>0$ and $n_0$ such that every $A$ with
+$n\ge n_0$ points, all but at most $\delta n$ of them covered by $L$ strictly
+convex subsets, has $R(A)>K$. Say whether the proof supports that form too.
+
+**Result 2** (`quantitative_short_incidence.md`, displays (2) and (10)). There
+is an absolute constant $c>0$ such that every $n$-point $A\subset\mathbb R^2$
+covered by $L\ge1$ strictly convex subsets satisfies
+
+$$R(A)+1\ \ge\ c\,\frac{n^{1/64}}{L^{7/8}\lambda^{1/8}},$$
+
+and, if $b$ points of $A$ are not covered by the $L$ subsets,
+
+$$R(A)+1\ \gg\ \min\Bigl\{\frac{n}{b+1},\ \frac{n^{1/64}}{L^{7/8}\lambda^{1/8}}\Bigr\}$$
+
+with an absolute implied constant. In particular $R(A)\to\infty$ whenever
+$L=o(n^{1/56}/\lambda^{1/7})$ and $b=o(n)$. For one strictly convex set this is
+$R(A)\gg n^{1/64}(\log 2n)^{-1/8}$.
+
+An earlier account describes the result as divergence "at a polynomial rate";
+that rate is Result 2, which rests on a longer chain than Result 1.
+
+## What it rests on
+
+Outside theorems:
+
+- **(MP1) Mansfield and Passant, Theorem 1.6.** S. Mansfield and J. Passant,
+  *A structural theorem for sets with few triangles*, Combinatorica 44 (2024),
+  155--178; arXiv:2206.09740v2, PDF p. 4, quoted: "Suppose that P is a point set
+  in $\mathbb R^2$, let $C_1$ and $C_2$ be positive constants. Suppose there is
+  a set S in $SE_2(\mathbb R)$ of $C_1|P|$ actions, each of which are
+  $(C_2|P|)$-rich with respect to the points in P. Then at least one of the
+  following holds: 1. There is a sharp energy bound $E_+(P)\ge C_3|P|^3$.
+  [...] 2. There is a $t\in\mathbb R^2$ such that the sharp energy bound
+  $E_\times(P-t)\ge C_4|P|^3$ holds. [...] There is a circle $\gamma$ which
+  contains $\Omega(|P|)$ points of P." The paper says (p. 4) that Theorem 1.6
+  "can be proved by using the constants C1 and C2 in place of those provided
+  by Corollary 3.2 in Sections 3, 4 and 5"; it writes the proof out only for
+  its Theorem 1.4. Used by Result 1 and Result 2.
+- **(MP2) The rich-motion bound**, equation (1) of the same paper (p. 5),
+  quoted from Guth and Katz, Proposition 2.5: $|S_{\ge k}(P)|\le C|P|^3/k^2$,
+  where $S_{\ge k}(P)$ is the set of rigid motions $g$ with $|P\cap gP|\ge k$.
+  Used by Result 2.
+- **(MP3) Theorem 4.1 of the same paper** (p. 9), the
+  Petridis--Roche-Newton--Rudnev--Warren energy bound: for a finite
+  $S\subset\mathrm{Aff}(\mathbb C)$ with at most $H$ points on any nonvertical
+  line and at most $V$ on any vertical line,
+  $\max\{E(S),E^*(S)\}=O(V^{1/2}|S|^{5/2}+H|S|^2)$. Used by Result 2.
+- **(PR) Plünnecke--Ruzsa**, as Theorem 1.2 of G. Petridis, *New proofs of
+  Plünnecke-type estimates for product sets in groups*, arXiv:1101.3507v3,
+  p. 2: in an abelian group, $|A+B|\le\alpha|A|$ implies
+  $|kB-lB|\le\alpha^{k+l}|A|$ for $k+l>1$. Used by the circle theorem
+  (Section 4 of `circle_incidence.md`).
+- **(Al) Altman's bound**: the vertices of a convex $m$-gon determine at least
+  $\lfloor m/2\rfloor$ distinct distances. Repository card
+  `library/distance_problems/altman_1963_problem_p_erdos/theorem_p149.md` (no
+  file of the paper is held).
+- Standard facts used inside the proofs and proved or sketched there: Bézout's
+  bound, the crossing lemma (proved in `circle_incidence.md` lines 176--181),
+  Ruzsa's covering lemma (proved at lines 336--346 of the same note).
+
+Source files given with this entry:
+`mansfield_passant_arxiv_2206.09740v2.pdf` (MP1--MP3; the published
+Combinatorica version was not compared with it) and
+`petridis_arxiv_1101.3507v3.pdf` (PR).
+
+Repository notes the proof uses, all author-recorded research, none reviewed:
+`wiki/research/erdos_132/motion_incidence.md` (the convex rich-motion
+criterion), `wiki/research/erdos_132/circle_incidence.md` (the positive-circle
+theorem), and for Result 2 also `moving_frames.md` and
+`weighted_circle_energy.md` in the same folder. None of these notes says its
+argument came from another author or from the folder's `independent/` inputs.
+
+## The proof
+
+All paths are under `wiki/research/erdos_132/`.
+
+Result 1:
+
+1. `motion_incidence.md` lines 95--136: the criterion. If a strictly convex
+   $m$-point $C$ has at least $\alpha m$ distinct direct rigid motions $g$ with
+   $|C\cap gC|\ge\beta m$, then for $m$ large a circle holds
+   $\Omega_{\alpha,\beta}(m)$ points of $C$. It is (MP1) plus the bound
+   $E_+(C)\le3m^2-2m$ for strictly convex $C$ (lines 116--134).
+2. `short_incident_inverse.md` Section 1 (lines 61--231): the narrow-chain
+   triangle lemma. Section 2 (lines 233--242): a vertex has at most $6s$
+   neighbours at a distance with at most $s-1$ smaller distances. Section 3
+   (lines 244--272): the incident-edge theorem (a strictly convex subset
+   incident with $\alpha n$ pairs at a fixed short rank forces a circle with
+   $cn$ points of $A$, when $q(A)\le Bn$). Sections 4--5 (lines 274--307):
+   Result 1.
+3. `circle_incidence.md` lines 18--476: the theorem that $m\ge cn$ points on
+   one circle give $R(A)\ge(m-1)/2-C_cn^{2/3}$.
+
+Result 2:
+
+4. `moving_frames.md` lines 31--97: the external estimates and the
+   rich-motion inequality (3) for $s=O(m)$ motions.
+5. `quantitative_short_incidence.md` lines 42--71 (inequality (3) with no
+   restriction on the number of motions), 73--158 (the explicit narrow-chain
+   estimate (4)), 160--205 (displays (9), (2) and (10)). Lines 207--215 (the
+   patch radius) are not part of the result.
+6. `weighted_circle_energy.md` lines 14--164: a circle with
+   $m\ge C(q(A)+1)^{7/8}$ points forces $R(A)\ge m/4$; it gives display (9),
+   $\max_\gamma|A\cap\gamma|\ll n^{7/8}+R(A)$ when $q(A)\le n$. It uses
+   Sections 1--3 of `circle_incidence.md`, and the whole circle theorem when
+   $m>n/2$ (line 162).
+7. `layers_and_obstructions.md` lines 74--77: $n\le2q(A)^2+2$ (two anchors),
+   used for the case where every distance is rare.
+
+No computation is part of either proof.
+
+## What to check
+
+1. **(MP1), the weakest outside link.** Its proof in the paper is a pointer:
+   Theorem 1.4's proof with Corollary 3.2's constants replaced. Check that
+   Sections 3--5 of the paper use nothing of the few-triangle hypothesis beyond
+   the three properties listed in Corollary 3.2, and that those follow from
+   $C_1|P|$ motions that are each at least $C_2|P|$-rich (by Lemma 3.1). Check
+   that $C_3$, $C_4$ and the $\Omega$ depend only on $C_1,C_2$; that "rich"
+   means "at least rich" (the paper defines $k$-rich as $|P\cap\theta P|=k$ on
+   p. 5 but works with $S_{\ge k}$); and whether translations and the identity
+   are allowed in $S$.
+2. **The convex energy bound** (`motion_incidence.md` lines 116--134): a
+   nonzero vector has at most two representations as a difference of points of
+   a strictly convex set. The argument uses concavity of the width of
+   horizontal sections. Check the three-heights step.
+3. **Pinned monotonicity** (`short_incident_inverse.md` (1), lines 81--97):
+   each chord $p_t-p_i$ must lie in the same sector of width $\pi/3$ as the
+   edges, in both directions along the chain. Then check: points with pinned
+   distance in a half-open interval of length $r$ span arc length $<2r$; the
+   four parts of arc length $r/2$ each have all their distances below $r$;
+   Altman gives at most $2s-1$ points per part, including parts of one or two
+   points; hence $M=8(2s-1)$ per interval, both sides together.
+4. **Bin deletion** (lines 117--158): $T=\lceil12MB\rceil+1$, at most $q/T$
+   bad bins, $3Mq/T\le m/4$ using $q\le Bm$. Check the neighbouring-bin claim
+   for the off-chain anchor point $q_0$ with half-open bins.
+5. **Types and motions** (lines 160--231): at most $6qT$ types; the
+   Cauchy--Schwarz bound (4); "at least $\kappa E^2/2$ anchor pairs have
+   $\nu_C(g)\ge\kappa m/2$"; "a fixed motion occurs for at most $E$ anchor
+   pairs"; equal types force $g$ to map apex to apex. The lemma then calls the
+   criterion with $a=\kappa\alpha/2$, $b=\kappa/2$. Check the removal of the
+   identity.
+6. **Chains and degrees** (Sections 2--3): the six-arc degree bound $6s$ needs
+   no convexity; the split of a convex polygon into at most $J=12$ chains with
+   edge directions in sectors of width $\pi/3$; orientation of edges with both
+   endpoints in $C_0$; $m\ge\alpha n/(6sJ)$; the new constants
+   $B'=6sJB/\alpha$ and $\alpha'=\alpha/J$ are uniform.
+7. **Section 4.** $R(A)\le K$ gives $q(A)\le n/2+K$ by the pair budget;
+   Altman makes the $K+1$ smallest distances exist; a rich one among them has
+   rank $s\le K+1$. Check that the circle found has $cn$ points of $A$, with
+   $c$ depending only on $K$, and that the circle theorem then gives
+   $R(A)>K$ for large $n$. **Section 5:** the bound $6s\cdot o(n)$ on edges at
+   uncovered points, and the existence of the first $K+1$ distances for a
+   union of $L$ convex sets (not written out; one covering set has $\ge n/L$
+   points).
+8. **The circle theorem** (`circle_incidence.md`):
+   - irreducibility of (4) for $a>0$, $(a,b)\ne(1,0)$;
+   - coincidence multiplicity at most two;
+   - at most nine curves through two points, and the antipodal case $b=0$;
+   - the crossing-lemma reduction on the cut torus (arcs, edge
+     multiplicities, $O(|\mathcal C|^2)$ crossings);
+   - Lemma (8) with its factor $1/2$;
+   - Section 3: $K=4/c$ in (10), and $L=\lceil4/c\rceil$ radii give a union
+     of size at least $2n-O(n^{2/3})$;
+   - Section 4: covering and (PR);
+   - Section 5: distinct radius pairs have distinct $(u_\tau,v_\tau)$; the
+     same-circle bound $\le|B_i|$ and the cross bound $\le2\min$; the centre
+     point; the final case $q>n$.
+
+   The note cites "Theorem 2.1 of Pach--de Zeeuw" for the Pach--Sharir
+   incidence theorem. In arXiv:1308.0177v4 that theorem is numbered 2.3, and
+   2.1 is Bézout's inequality. The proof does not use it.
+9. **Result 2.**
+   - $f(g)\le6j\nu_C(g)$ (6);
+   - inequality (3) for an unrestricted number of motions: the vertical
+     bound $V\le3m^2/t^2$, the coset bound $H\ll mh/t$, and the one-point
+     overlaps;
+   - the absorption step ($k^5$ against $m^3n$);
+   - (8) and the geometric sums, the two cases giving the second and third
+     terms of (4), and the low-overlap and rounding cases;
+   - display (9) from `weighted_circle_energy.md`. Check there: (1)--(4), the
+     occupied-radius count needing $m\ge C_2H^7$, and the case $m>n/2$;
+   - the final exponents $n\ll L^{56}j^{64}\lambda^8$;
+   - the all-rare case;
+   - whether $c$ is absolute for every $n\ge1$, small $n$ included.
+
+## What it is for, and what it is not
+
+Problem 132's second question asks whether $R(A)\to\infty$ as $n\to\infty$ over
+all planar sets. These results answer it only for sets in strictly convex
+position and for sets almost covered by boundedly many such sets (Result 2:
+slowly growing many). They say nothing for general sets. The notes say why: a
+rich short class can lie inside, away from any large convex subset
+(`short_incident_inverse.md` lines 309--337).
+
+The first question in convex position (two rare distances for $n\ge5$) is
+Theorem 1.2 of Clemen, Dumitrescu and Liu (accepted partial claim). That paper
+does not address the second question. Jones's manuscript of 25 September 2026
+(pending claim page `2026_09_25_jones.md`) claims, without formal
+verification, a positive answer to the second question for convex sets with
+all but $o(n)$ of their points on one circle. That is a special case of
+Result 1(a). No novelty against the literature is established. Three web
+searches on 2026-12-05 for growth of rare distances in convex position and for
+concentrated sets found nothing beyond these.
+
+The positive-circle theorem (step 3) is itself a candidate claim. The note
+`circle_incidence.md` says "No novelty claim is made".

@@ -9,7 +9,7 @@ desc: |
   a four-term quintic identity over the cube roots of unity that is not real,
   and the precise reasons the other transfers fail.
 created: 2026-09-28T06:59:01Z
-updated: 2026-10-28T16:29:39Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 [[research/erdos_939/_index|..]]
@@ -459,7 +459,7 @@ density of the complement, hence infinitude, is accepted on a separate Lean
 formalization, in
 [[problems/diophantine_problems/E0940/claims/2026_07_26_beyer_de_ryke|Beyer de Ryke's accepted partial claim]]
 and the
-[[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|accepted quartic claim]]; the prose argument at $r=4$ is the
+[[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|accepted quartic claim]]; the prose argument at $r=4$ is the
 [[research/erdos_940/quartic_complement|quartic complement argument]].
 
 **Outcome: fails.** The construction produces, for each $r\ge6$, integers

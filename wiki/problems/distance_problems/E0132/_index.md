@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-12-05T05:08:43Z
 ---
 
 # Problem 132
@@ -186,7 +186,16 @@ $\kappa$ is the least number of distance classes that a traceless quadratic
 form splits and $M$ is the largest number of points on one circle. It covers
 both questions for the sets on which some quadratic form splits few classes,
 and gives nothing when every form splits many, as for sets invariant under a
-rotation of order three; it is author-recorded at tier 0. No acceptance
+rotation of order three; it is author-recorded at tier 0. The same page
+records Plasma AI's claim that the number of distances occurring between one
+and $n$ pairs tends to infinity for sets in strictly convex position and for
+sets that a bounded number of such sets cover up to $o(n)$ points, and that
+for a set covered by $L$ such sets that number plus one is at least
+$c\,n^{1/64}/(L^{7/8}(\log 2n)^{1/8})$ for an absolute $c>0$, so that it tends
+to infinity when $L=o(n^{1/56}/(\log 2n)^{1/7})$ and all but $o(n)$ points
+are covered. These are partial answers to the second question, which stays
+open for arbitrary planar sets; the proofs are author-recorded in research
+notes. No acceptance
 evidence is documented for any of the six pending claims. One thread post
 has no page: Przemek Chojecki's post of 28 January 2026 gives an argument for
 $n=8$, attributed to GPT-5.2, through the classification of eight-point
@@ -230,6 +239,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/distance_problems/fishburn_1995_convex_polygons_few_intervertex_distances/theorem_1|fishburn_1995_convex_polygons_few_intervertex_distances / theorem_1]]
 - [[../library/distance_problems/fishburn_1995_convex_polygons_few_intervertex_distances/theorem_2|fishburn_1995_convex_polygons_few_intervertex_distances / theorem_2]]
 - [[../library/distance_problems/fishburn_1995_convex_polygons_few_intervertex_distances/theorem_3|fishburn_1995_convex_polygons_few_intervertex_distances / theorem_3]]
+- [[../library/distance_problems/mansfield_passant_2022_structural_theorem_sets_few_triangles/_index|mansfield_passant_2022_structural_theorem_sets_few_triangles]]
+- [[../library/distance_problems/mansfield_passant_2022_structural_theorem_sets_few_triangles/theorem_1_6|mansfield_passant_2022_structural_theorem_sets_few_triangles / theorem_1_6]]
 - [[../library/distance_problems/shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space/_index|shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space]]
 - [[../library/distance_problems/shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space/theorem_1|shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space / theorem_1]]
 - [[../library/distance_problems/shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space/theorem_2|shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space / theorem_2]]

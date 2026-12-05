@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-05T03:53:20Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # problems/integer_sequences/E0025/claims/evidence/verify/second_reader_bounded_omega
@@ -25,7 +25,7 @@ logarithmic density to correct before filing.
 ## What was examined
 
 The theorem filed as
-[[problems/integer_sequences/E0025/claims/2026_12_05_plasma_ai|Plasma AI's claim on Problem 25]]:
+[[problems/integer_sequences/E0025/claims/2026_10_19_plasma_ai|Plasma AI's claim on Problem 25]]:
 for every integer $r\ge0$, every finite or infinite set $Q$ of distinct
 positive integers with $\lambda(q)\le r$ for all $q\in Q$, where $\lambda(q)$
 is the number of primes dividing $q$ exactly once, and every choice of one
@@ -44,7 +44,7 @@ harmonic estimate", lines 37--105. The examination was made on 2026-12-05.
 
 [The entry put to the reader](../../assets/second_reader_bounded_omega/entry.md.txt)
 is kept as it was put, verbatim, with the wording the report corrects; it
-holds no private path, so nothing in it is changed. The reader received the
+holds no local path, so nothing in it is changed. The reader received the
 entry after a preamble of ten lines of working instructions, which is not
 filed, so the report's line numbers in the entry run ten ahead of the filed
 copy's: its "lines 56–59" (section 2) are lines 46--49 here, and its "lines

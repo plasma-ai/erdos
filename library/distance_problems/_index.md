@@ -3,7 +3,7 @@ name: distance_problems
 title: "Distance Problems"
 desc: "Sources filed under Distance Problems, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-18T10:10:48Z
+updated: 2026-12-05T05:09:04Z
 ---
 
 # Distance Problems
@@ -239,6 +239,11 @@ triples isosceles is the regular pentagon plus its center.
 [[distance_problems/kreisel_2008_there_are_integral_heptagons_no_three/_index|kreisel_2008_there_are_integral_heptagons_no_three/]]: Exhaustive computer search finds a seven-point plane set with pairwise
 integral distances, no three collinear and no four concyclic, of minimal
 diameter 22270, and a restricted search finds a second one.
+
+[[distance_problems/mansfield_passant_2022_structural_theorem_sets_few_triangles/_index|mansfield_passant_2022_structural_theorem_sets_few_triangles/]]: Mansfield and Passant show that a finite planar set with few congruence
+classes of triangles has a rich family of parallel lines or a circle holding
+a positive proportion of its points, and that linearly many linearly rich
+rigid motions force the same alternatives.
 
 [[distance_problems/mathialagan_2021_bipartite_distinct_distances_plane/_index|mathialagan_2021_bipartite_distinct_distances_plane/]]: Proves a square-root-of-mn over log n bipartite distance lower bound
 for m between the cube root of n and n, and treats smaller m separately.

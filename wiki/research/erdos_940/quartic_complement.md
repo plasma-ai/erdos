@@ -5,7 +5,7 @@ desc: Author-recorded argument for positive lower density of the quartic complem
 tags: []
 sources: []
 created: 2026-09-22T02:24:55Z
-updated: 2026-10-28T16:29:39Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # Positive lower density of the quartic complement
@@ -21,7 +21,7 @@ separate Lean proof follows this route for the positive-density-complement
 conclusion; its source and checking status are recorded on the
 [[../library/diophantine_problems/plasma_ai_2026_powerful_sum_complements/_index|formalization source card]].
 That conclusion is an
-[[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|accepted partial claim]].
+[[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|accepted partial claim]].
 The stronger progression statement below is not one of the four comparison
 targets in the formalization. The argument does not address the density-zero
 question.

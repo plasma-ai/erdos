@@ -5,7 +5,7 @@ desc: Open density and higher-exponent questions, retained mechanisms, and rejec
 tags: []
 sources: []
 created: 2026-09-22T02:24:55Z
-updated: 2026-10-28T16:29:39Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 
@@ -18,7 +18,7 @@ updated: 2026-10-28T16:29:39Z
 Positive lower density of the complement is accepted for $r=3$, on
 [[problems/diophantine_problems/E0940/claims/2026_07_26_beyer_de_ryke|Beyer de Ryke's claim]],
 and for $r=4$, on
-[[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|Plasma AI's claim]].
+[[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|Plasma AI's claim]].
 Both acceptances rest on the
 [[../library/diophantine_problems/plasma_ai_2026_powerful_sum_complements/_index|separate Lean formalization]].
 The [quartic argument](quartic_complement.md) remains author-recorded as

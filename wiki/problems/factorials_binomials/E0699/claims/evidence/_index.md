@@ -4,7 +4,7 @@ desc: Frozen inputs and examination records for the claim pages of Problem 699.
 tags: []
 sources: []
 created: 2026-12-05T03:53:20Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # problems/factorials_binomials/E0699/claims/evidence
@@ -17,8 +17,8 @@ updated: 2026-12-05T03:53:20Z
 
 `assets/second_reader_row_exclusions/` holds the
 [entry put to the reader](assets/second_reader_row_exclusions/entry.md.txt),
-the frozen subject of a second reader's examination of the result of the
-[[problems/factorials_binomials/E0699/claims/2026_12_05_plasma_ai|Plasma AI claim page for indices four and five]],
+the frozen subject of a second reader's examination of item 3 of the
+[[problems/factorials_binomials/E0699/claims/2026_10_19_plasma_ai|Plasma AI claim page]],
 the exclusions at $i=4$ and $i=5$. The report and the reader's program are
 filed under
 [[problems/factorials_binomials/E0699/claims/evidence/verify/second_reader_row_exclusions/_index|verify/second_reader_row_exclusions]].

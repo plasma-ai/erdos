@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # Problem 25
@@ -33,7 +33,7 @@ coprime
 Plasma AI claims the same whenever a bounded number of primes divide each $n_i$
 exactly once, which includes every sequence whose moduli have a bounded number
 of distinct prime factors
-([[problems/integer_sequences/E0025/claims/2026_12_05_plasma_ai|claim page]]).
+([[problems/integer_sequences/E0025/claims/2026_10_19_plasma_ai|claim page]]).
 The general question is open.
 
 **Source.** [erdosproblems.com/25](https://www.erdosproblems.com/25), accessed
@@ -59,7 +59,7 @@ its quotient sieves
 ([[problems/integer_sequences/E0025/claims/2026_03_19_chojecki_conditional|conditional
 page]]). The note is unrefereed and neither page counts toward the standing.
 Plasma AI claims a proof
-([[problems/integer_sequences/E0025/claims/2026_12_05_plasma_ai|claim page]])
+([[problems/integer_sequences/E0025/claims/2026_10_19_plasma_ai|claim page]])
 that $A$ has natural density, and so logarithmic density, whenever a bounded
 number $r$ of primes divide each $n_i$ exactly once. This includes every
 sequence whose moduli have a bounded number of distinct prime factors,

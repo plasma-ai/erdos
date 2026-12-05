@@ -4,7 +4,7 @@ desc: Examination records for the claim pages of Problem 699.
 tags: []
 sources: []
 created: 2026-12-05T03:53:20Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # problems/factorials_binomials/E0699/claims/evidence/verify
@@ -19,5 +19,5 @@ examination, not a graded review and not a sign-off.
 ***
 
 These records cover results stated on the claim pages. The one record here
-is a second reader's examination of the result of the
-[[problems/factorials_binomials/E0699/claims/2026_12_05_plasma_ai|Plasma AI claim page for indices four and five]].
+is a second reader's examination of item 3 of the
+[[problems/factorials_binomials/E0699/claims/2026_10_19_plasma_ai|Plasma AI claim page]].

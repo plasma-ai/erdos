@@ -7,7 +7,7 @@ desc: |
   r-powerful numbers for every r at least 6, with the distinctness step
   supplied.
 created: 2026-09-28T04:32:26Z
-updated: 2026-10-28T16:29:39Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 [[research/erdos_939/_index|..]]
@@ -301,7 +301,7 @@ non-representable integers have positive lower density is accepted for $r=3$
 and $r=4$ on a separate Lean formalization, in
 [[problems/diophantine_problems/E0940/claims/2026_07_26_beyer_de_ryke|Beyer de Ryke's accepted partial claim]]
 and the
-[[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|accepted quartic claim]]; the prose arguments, Beyer de
+[[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|accepted quartic claim]]; the prose arguments, Beyer de
 Ryke's manuscript and the
 [[research/erdos_940/quartic_complement|quartic complement argument]], use
 the sieve and class-field-theoretic methods recorded in

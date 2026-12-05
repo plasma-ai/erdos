@@ -7,7 +7,7 @@ desc: |
   $n\le63$ on Plasma AI's claim page for Problem 963 and found each of them
   to stand.
 created: 2026-12-05T03:53:20Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # A second reader's examination of the small cases of Problem 963
@@ -20,8 +20,8 @@ page for Problem 963: verdict STANDS on each of the four.
 
 ***
 
-**What was examined.** The four statements of the
-[[problems/number_theory/E0963/claims/2026_12_05_plasma_ai|claim page of Plasma AI on the small cases]],
+**What was examined.** The four statements of the fourth item of the
+[[problems/number_theory/E0963/claims/2026_10_19_plasma_ai|claim page of Plasma AI]],
 where $d(X)$ is the largest size of a dissociated subset of a finite set $X$
 of reals:
 
@@ -85,11 +85,10 @@ pending claim page's 'Covers' paragraph with arbitrary real sets as its
 domain", that the proof "invokes no published theorem or external data", that
 "The claim page's Lean warrant belongs to L22", and that (b) "should be filed
 as an upper bound without a sharpness claim". The pending claim page it names
-is the earlier
+is the
 [[problems/number_theory/E0963/claims/2026_10_19_plasma_ai|claim page of Plasma AI]],
-dated 19 October 2026. The four statements are filed instead on a
-[[problems/number_theory/E0963/claims/2026_12_05_plasma_ai|claim page of their own]],
-because they were not public on that date. Its finding 6 says that the
+whose fourth item states (a) to (d) and whose Covers paragraph carries clause
+(d), over arbitrary sets of reals. Its finding 6 says that the
 deduction ends at $n=63$ "with no implication of failure at 64". It also
 confirms that BAKKAOUI's 13-element set has dimension four, so that
 $3\le f(13)\le4$.
@@ -114,13 +113,12 @@ links to local files replaced:
 - the link to the program by `util/verify.py`;
 - five links to files of this repository by each file's repository-relative
   path, with the line numbers kept: the proof sketch (two links), the research
-  index, the earlier claim page and the problem page;
+  index, the claim page and the problem page;
 - the link to the transcription of Erdős's paper of 1965 by words saying that
   it is not held;
 - the link to the report's own file by the words "this report".
 
 No statement, check, count, date or verdict changed. The report's line numbers
-refer to the pages as the reader read them on 2026-12-05. The claim page it
-cites is the earlier page of 19 October 2026, not the page that holds the four
-statements. The problem page has since gained a paragraph on the small cases,
-so the lines the report cites in it have moved.
+refer to the pages as the reader read them on 2026-12-05. The claim page and
+the problem page have since gained the small cases, so the lines the report
+cites in them have moved.

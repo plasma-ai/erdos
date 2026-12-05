@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T23:56:31Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # Problem 940
@@ -64,7 +64,7 @@ The Lean development
 proves the complement statements for $r=3$ and $r=4$, the formal basis of
 [[problems/diophantine_problems/E0940/claims/2026_07_26_beyer_de_ryke|Beyer de Ryke's claim]]
 and the
-[[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|quartic claim]].
+[[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|quartic claim]].
 
 ## Current assessment
 
@@ -73,7 +73,7 @@ numbers have positive lower natural density for $r=3$ and $r=4$. The cubic
 result is Beyer de Ryke's
 [[problems/diophantine_problems/E0940/claims/2026_07_26_beyer_de_ryke|accepted partial claim]];
 the quartic result is
-[[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|Plasma AI's accepted partial claim]].
+[[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|Plasma AI's accepted partial claim]].
 Both acceptances rest on the
 [[../library/diophantine_problems/plasma_ai_2026_powerful_sum_complements/_index|separate Lean formalization]],
 with a pinned build, Comparator, kernel replay and independently graded
@@ -114,7 +114,7 @@ is recorded on this page.
   supported here by the separate Lean formalization.
 - For $r=4$, the complement of sums of at most four $4$-powerful numbers has
   positive lower natural density:
-  [[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|Plasma AI's accepted partial claim]],
+  [[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|Plasma AI's accepted partial claim]],
   supported by the same formalization project.
 - For $r=3$, conditionally on three unproved $L$-function conjectures, the
   sums of at most three $3$-powerful numbers have positive lower density:

@@ -4,7 +4,7 @@ desc: The 8 claim pages of Problem 132, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-05T05:08:43Z
 ---
 
 # problems/distance_problems/E0132/claims
@@ -45,6 +45,9 @@ and the second-largest distance each occur at most $n$ times. It also bounds
 the smaller multiplicity of the second-largest and smallest distances by
 $4n/3$ plus a constant.
 
-[[problems/distance_problems/E0132/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI proves that a planar point set has at least (n-1-2 kappa(M+2))/4 distances occurring at most n times, where kappa counts the distance classes some traceless quadratic form splits and M is the largest number of points on one circle. Author-recorded at tier 0; acceptance here is pending.
+[[problems/distance_problems/E0132/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI proves that a planar point set has at least (n-1-2 kappa(M+2))/4 distances occurring at most n times, where kappa counts the distance classes some traceless quadratic form splits and M is the largest number of points on one circle. Their number also tends to infinity for sets in strictly convex position and for covers, up to o(n) points, by boundedly many such sets, with R+1 >= c n^(1/64)/(L^(7/8) log(2n)^(1/8)) for L covering sets. Author-recorded; acceptance here is pending.
+
+[[problems/distance_problems/E0132/claims/evidence/_index|evidence/]]: Frozen entries and verification records for Plasma AI's two results on
+convex position: two second readers' examinations of 2026-12-05.
 
 ***

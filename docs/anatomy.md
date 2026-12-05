@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T01:22:27Z
-updated: 2026-12-05T03:56:35Z
+updated: 2026-12-05T05:15:02Z
 ---
 
 # anatomy
@@ -631,24 +631,29 @@ preferred, and a link that only points at a project uses the project URL.
 it: the earliest day the result was public, a preprint, arXiv posting or forum
 post included, and not the date a journal printed it, whose refereeing
 `evidence` records as `refereed`. A public registration that describes the
-result, such as a registry entry, counts as the day it was public. It is written
-to the precision known: `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only the month
-or the year is known, so that filling its missing parts with `01` gives the
-name's date. A claim not yet public, such as the project's own unreleased
-result, has `published: null`, and its page name carries the day the page was
-filed, which the check does not compare; its `links` are `[]` or list only
-postings that will be public by its release day, such as the project's
-formalization repository. On the day the claim is made public, `published`
-becomes that day, the page is renamed to it and its public postings are added.
-`links` is empty only while `published` is `null`. `claim_id`, just after
-`submitted`, is the claim's id on the site the claim was submitted to, so that
-the site can match the claim page to that claim; it is absent unless the site
-gave one, never `null`, and no two claim pages carry the same id. `submitted` is
-the date the claim was submitted to erdosproblems.com, as a proof claim or a
-forum post, to erdosproblems.ai, as a proof claim, or to the Palomar registry:
-the date its **Submission note** gives, as `YYYY-MM-DD`, and `null` when no such
-submission is known. On this repository's claim pages, `claim_id` is the claim's
-id on erdosproblems.ai.
+result, such as a registry entry, counts as the day it was public. So does a
+page of this repository: a result of the project that a public research or
+theory page states with its proof is public from the day the release first
+carried that statement. A claim page filed later is dated by that day, and its
+**Dating.** paragraph gives the page and the place of the statement in it, the
+day the claim page was filed, and, where a part of the claim is later than the
+rest, which part has which day. It is written to the precision known:
+`YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only the month or the year is known,
+so that filling its missing parts with `01` gives the name's date. A claim not
+yet public, such as the project's own unreleased result, has `published: null`,
+and its page name carries the day the page was filed, which the check does not
+compare; its `links` are `[]` or list only postings that will be public by its
+release day, such as the project's formalization repository. On the day the
+claim is made public, `published` becomes that day, the page is renamed to it
+and its public postings are added. `links` is empty only while `published` is
+`null`. `claim_id`, just after `submitted`, is the claim's id on the site the
+claim was submitted to, so that the site can match the claim page to that claim;
+it is absent unless the site gave one, never `null`, and no two claim pages
+carry the same id. `submitted` is the date the claim was submitted to
+erdosproblems.com, as a proof claim or a forum post, to erdosproblems.ai, as a
+proof claim, or to the Palomar registry: the date its **Submission note** gives,
+as `YYYY-MM-DD`, and `null` when no such submission is known. On this
+repository's claim pages, `claim_id` is the claim's id on erdosproblems.ai.
 
 The body of a claim page is a series of sections, each opening with a bold
 label, in an order the pages share. **Claim.** comes first and states the result

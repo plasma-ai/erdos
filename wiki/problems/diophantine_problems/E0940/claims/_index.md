@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 940, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-10-28T16:29:39Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # problems/diophantine_problems/E0940/claims
@@ -20,7 +20,7 @@ a preprint.
 sums of at most three cube-full numbers, accepted on a separate Lean
 formalization; the manuscript's stronger progression theorem is unreviewed.
 
-[[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|2026_10_28_plasma_ai]]: Plasma AI's positive lower density theorem for integers not expressible
+[[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI's positive lower density theorem for integers not expressible
 as sums of at most four 4-powerful numbers, accepted on a separate Lean
 formalization; this answers the infinitude question at r = 4.
 

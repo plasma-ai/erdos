@@ -4,7 +4,7 @@ desc: Verification records for the claim pages of Problem 25.
 tags: []
 sources: []
 created: 2026-12-05T03:53:20Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # problems/integer_sequences/E0025/claims/evidence/verify
@@ -20,5 +20,5 @@ definition to correct.
 
 One record: a second reader's examination of 2026-12-05 of the theorem and
 proof behind
-[[problems/integer_sequences/E0025/claims/2026_12_05_plasma_ai|Plasma AI's claim]].
+[[problems/integer_sequences/E0025/claims/2026_10_19_plasma_ai|Plasma AI's claim]].
 It covers that claim and no other claim page of Problem 25.

@@ -7,7 +7,7 @@ desc: |
 sources: []
 research_state: closed
 created: 2026-09-23T07:03:23Z
-updated: 2026-09-24T22:12:56Z
+updated: 2026-12-05T05:08:43Z
 ---
 
 
@@ -42,7 +42,7 @@ Neither conclusion supplies such a cover for arbitrary planar sets.
 ## Rich motions without a restriction on their number
 
 Let $C$ be strictly convex, $|C|=m$, and suppose every circle contains
-at most $h$ points of $C$. For a finite family $S$ of $s$ direct motions
+at most $h$ points of $C$. For a finite set $S$ of $s$ direct motions
 having overlap $\nu_C(g)=|C\cap gC|\ge t\ge2$, we have
 
 $$t^5s^2\ll

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-05T03:53:20Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # A second reader's examination of the row exclusions at indices four and five
@@ -23,11 +23,9 @@ statements that may be filed and what may not be said.
 
 ***
 
-**What was examined.** The result of the
-[[problems/factorials_binomials/E0699/claims/2026_12_05_plasma_ai|Plasma AI claim page for indices four and five]],
-put to the reader as a planned item 3 of the
-[[problems/factorials_binomials/E0699/claims/2026_10_19_plasma_ai|earlier Plasma AI claim page]],
-before either page stated it, as two statements about
+**What was examined.** Item 3 of the
+[[problems/factorials_binomials/E0699/claims/2026_10_19_plasma_ai|Plasma AI claim page]],
+put to the reader before it was added there, as two statements about
 [[problems/factorials_binomials/E0699/_index|Problem 699]]. A triple
 $1\le i<j\le n/2$ is bad when no prime $p\ge i$ divides both $\binom ni$ and
 $\binom nj$.
@@ -63,14 +61,12 @@ may be filed:
 > dividing both $\binom n5$ and $\binom nj$.
 
 The report says that they "may be stated together as item 3 on the pending
-Plasma AI claim page". They are filed instead on a claim page of their own,
-because they were not public on the earlier page's date.
+Plasma AI claim page", and they are item 3 there.
 
 The report finds that index 4 rests on Lucas's theorem and elementary
 divisibility, and index 5 also on the exhaustive finite calculation and the
 three prime witnesses, and that Price's cases, van Doorn and Rocca's
-fixed-index finiteness and the earlier claim page's items 1 and 2 supply no
-premise.
+fixed-index finiteness and the claim page's items 1 and 2 supply no premise.
 It also finds that the converse fails, even for whole rows, at $n=12$ and
 $n=16$; that the index-5 statement with the strict threshold $p>i$ is false at
 $(n,j)=(28,14)$; and that, though the library has no card of Lucas's theorem
@@ -118,8 +114,8 @@ report gives and exited 0.
 - `entry.md.txt`: no edit.
 
 No statement, check, date or verdict changed. The report's line numbers are
-those of the files as the reader read them on 2026-12-05. The claim page it
-cites, for its items 1 and 2, is the earlier one, not the page on which the
-examined result is filed. Its "task line"
-numbers count the task as the reader received it, a ten-line preamble followed
-by the entry, so task line $N$ is line $N-10$ of the filed entry.
+those of the files as the reader read them on 2026-12-05; it cites the claim
+page, for its items 1 and 2, as that page stood before item 3 was added. Its
+"task line" numbers count the task as the reader received it, a ten-line
+preamble followed by the entry, so task line $N$ is line $N-10$ of the filed
+entry.

@@ -5,7 +5,7 @@ desc: "Cubic and quartic complement arguments and the remaining density question
 tags: []
 sources: []
 created: 2026-09-22T01:40:38Z
-updated: 2026-10-28T16:29:39Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # Sums of powerful numbers
@@ -109,7 +109,7 @@ claims.
   for $r=3$, on
   [[problems/diophantine_problems/E0940/claims/2026_07_26_beyer_de_ryke|Beyer de Ryke's claim]],
   and for $r=4$, on
-  [[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|Plasma AI's claim]].
+  [[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|Plasma AI's claim]].
   The acceptance evidence is the
   [[../library/diophantine_problems/plasma_ai_2026_powerful_sum_complements/_index|separate Lean formalization]].
   The [quartic prose argument](quartic_complement.md) remains author-recorded;

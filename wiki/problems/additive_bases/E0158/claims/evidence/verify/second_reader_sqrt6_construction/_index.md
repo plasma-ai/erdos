@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-05T03:53:20Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # problems/additive_bases/E0158/claims/evidence/verify/second_reader_sqrt6_construction
@@ -25,7 +25,7 @@ step of the proof marked correct.
 ## What this record is
 
 One reader's examination of the statement and proof of
-[[problems/additive_bases/E0158/claims/2026_12_05_plasma_ai|Plasma AI's partial claim]]
+[[problems/additive_bases/E0158/claims/2026_10_19_plasma_ai|Plasma AI's partial claim]]
 on Problem 158. It is not a graded review and not a sign-off: no grader has
 assessed the report, it confers no tier, and the claim is `claimed` until
 Plasma AI signs off.
@@ -59,7 +59,7 @@ transcription of Cilleruelo's paper that this repository does not hold, and
 The [entry put to the reader](../../assets/second_reader_sqrt6_construction/entry.md.txt)
 is filed as the frozen subject of the examination. It is a verbatim copy but for
 one sentence, on how the result would be filed, which is left out; it holds no
-private path.
+local path.
 
 ## Who read it
 

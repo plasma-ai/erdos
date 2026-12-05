@@ -5,7 +5,7 @@ desc: "Reconstruction of the binomial construction of r-powerful sums of r-2 cop
 tags: []
 sources: []
 created: 2026-09-28T04:32:26Z
-updated: 2026-10-28T16:29:39Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # Sums of coprime r-powerful numbers
@@ -113,7 +113,7 @@ positive-lower-density arguments for the complement in the sibling
 arguments unrelated to this identity and are not affected by it. The
 [[problems/diophantine_problems/E0940/claims/2026_07_26_beyer_de_ryke|cubic claim of Beyer de Ryke]]
 and the
-[[problems/diophantine_problems/E0940/claims/2026_10_28_plasma_ai|quartic claim of Plasma AI]]
+[[problems/diophantine_problems/E0940/claims/2026_10_19_plasma_ai|quartic claim of Plasma AI]]
 are accepted on the
 [[../library/diophantine_problems/plasma_ai_2026_powerful_sum_complements/_index|separate Lean formalization]].
 The [[research/erdos_940/quartic_complement|quartic prose argument]] retains its

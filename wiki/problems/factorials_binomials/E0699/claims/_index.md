@@ -1,10 +1,10 @@
 ---
 name: problems/factorials_binomials/E0699/claims
-desc: The 4 claim pages of Problem 699, one per claimant's result; the problem's standing derives from them.
+desc: The 3 claim pages of Problem 699, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:37:55Z
-updated: 2026-12-05T04:02:17Z
+updated: 2026-12-05T05:13:48Z
 ---
 
 # problems/factorials_binomials/E0699/claims
@@ -21,15 +21,11 @@ that no counterexample has $i=1$, $i=2$ or $i\ge1476$, and that each fixed
 $i\ge4$ allows only finitely many. They leave $i=3$ open.
 
 [[problems/factorials_binomials/E0699/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Every triple with $i=7$ or $i\ge9$ has a prime $p\ge i$ dividing both
-$\binom ni$ and $\binom nj$, and at $i=3$ no bad triple has $n\le10^{19}$,
-$v_2(n)\le48$ or at most two primes dividing $(n-2)/2$; computer-assisted,
-building on van Doorn and Rocca's unreviewed manuscripts, author-recorded at
-tier 0, acceptance here pending.
-
-[[problems/factorials_binomials/E0699/claims/2026_12_05_plasma_ai|2026_12_05_plasma_ai]]: Every bad triple of Problem 699 with $i=4$ has $4\mid n$ or $9\mid n$, and
-every one with $i=5$ has $8\mid n$ or $9\mid n$; elementary at $i=4$ and
-computer-assisted at $i=5$, author-recorded in a research note, and a
-second reader found that both parts stand.
+$\binom ni$ and $\binom nj$; at $i=3$ no bad triple has $n\le10^{19}$,
+$v_2(n)\le48$ or at most two primes dividing $(n-2)/2$; a bad triple has
+$4\mid n$ or $9\mid n$ at $i=4$, and $8\mid n$ or $9\mid n$ at $i=5$. The
+first two are computer-assisted and build on van Doorn and Rocca's
+unreviewed manuscripts; all are author-recorded, acceptance here pending.
 
 [[problems/factorials_binomials/E0699/claims/evidence/_index|evidence/]]: Frozen inputs and examination records for the claim pages of Problem 699.
 

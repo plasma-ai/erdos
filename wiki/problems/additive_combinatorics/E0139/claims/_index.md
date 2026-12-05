@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 139, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/additive_combinatorics/E0139/claims
@@ -36,7 +36,7 @@ first $N$ integers with no $k$-term progression by
 $N\exp(-(\log\log N)^{c_k})$ for every $k\ge5$, which gives those instances of
 Problem 139 with a rate. It is a preprint, so it is claimed.
 
-[[problems/additive_combinatorics/E0139/claims/2026_09_23_openai|2026_09_23_openai]]: The OpenAI release states the bound
+[[problems/additive_combinatorics/E0139/claims/2026_10_06_openai|2026_10_06_openai]]: The OpenAI release states the bound
 $r_k(N)\le C_kN\exp(-c_k(\log N)^{\varepsilon_k})$ for each fixed $k\ge3$,
 which gives $r_k(N)=o(N)$ at once. It is accepted as a second route, on a
 built Lean declaration of a weaker saving that suffices.

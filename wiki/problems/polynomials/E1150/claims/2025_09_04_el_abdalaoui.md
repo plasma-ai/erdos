@@ -17,7 +17,7 @@ links:
   kind: preprint
   date: 2025-09-04
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-07T21:33:46Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -38,7 +38,7 @@ answered yes. The preprint presents this as generalizing the author's April
 
 **Depends on.** No page of this wiki for the claim itself; the rejection
 below rests on the accepted
-[[problems/polynomials/E1150/claims/2026_09_23_openai|OpenAI 2026]] page.
+[[problems/polynomials/E1150/claims/2026_10_06_openai|OpenAI 2026]] page.
 
 **Rejection.** The accepted Theorem 1.1 of the OpenAI release contradicts the
 bound directly: for every $\eta>0$ and every large $N$ it gives signs with

@@ -7,7 +7,7 @@ desc: |
   of the repaired transfer with its grade; every review is conditional on the
   stated external interfaces.
 created: 2026-09-16T20:10:00Z
-updated: 2026-12-04T01:49:46Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 # Verification of the Saff--Sheil-Small chain
@@ -120,4 +120,6 @@ credit follows.
 
 In the filed grade of the third-round blind review, words of the run's
 vocabulary are replaced by neutral ones; no statement, scope, date or verdict
-changes.
+changes. In the filed publication review, the sentence that cites the review's
+byte-comparison record `verification.json` says that the repository does not
+hold that file; no statement, check, scope, date or verdict changes.

@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 354, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:51:25Z
-updated: 2026-11-29T06:30:44Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # problems/additive_bases/E0354/claims
@@ -29,12 +29,14 @@ proof and paid the bounty in September 2026.
 [[problems/additive_bases/E0354/claims/2026_09_13_yu_chen|2026_09_13_yu_chen]]: Yu and Chen's unrefereed manuscript of September 2026, with its own Lean
 formalization, claims that the nonzero values of $\lfloor2^n\alpha\rfloor$ and
 $\lfloor2^n\beta\rfloor$ for two reals with irrational ratio stay complete
-after any finite deletion. It has no outside review; Plasma AI's internal review graded it sound, and it stays claimed until Jacob Parish at Plasma AI signs off.
+after any finite deletion. It has no outside review; Plasma AI's internal review
+graded it sound, and it stays claimed until Plasma AI signs off.
 
 [[problems/additive_bases/E0354/claims/2026_09_20_geneson|2026_09_20_geneson]]: Geneson's unrefereed preprint of September 2026 gives a Salem base between
 $6/5$ and $13/10$ and two coefficients with irrational ratio whose interleaved
 floors are all even, so the sequence is not complete. This answers the
-every-base reading of the second question no. Plasma AI's internal review graded it sound; it stays claimed until Jacob Parish at Plasma AI signs off.
+every-base reading of the second question no. Plasma AI's internal review graded
+it sound; it stays claimed until Plasma AI signs off.
 
 [[problems/additive_bases/E0354/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI's deduction from the accepted indexed dyadic theorem proves
 strong completeness of every positive-coefficient single ray at a base

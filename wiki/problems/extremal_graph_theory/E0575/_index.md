@@ -13,7 +13,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 575
@@ -87,7 +87,7 @@ The claim pages record both routes.
 is `claimed`, since no outside acceptance of it is documented. The
 erdosproblems.com commentary does not mention it, and the report's p. 237
 restates the values without reviewing the note.
-[[problems/extremal_graph_theory/E0575/claims/2026_08_01_openai|OpenAI's Theorem 1.1]]
+[[problems/extremal_graph_theory/E0575/claims/2026_10_06_openai|OpenAI's Theorem 1.1]]
 is `accepted` on erdosproblems.com's acceptance alone (evidence `reviewed`: the
 curator's label and commentary of 31 August 2026), with no refereed publication
 and no independent review. The frontmatter standing is derived from the accepted

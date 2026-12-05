@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 174, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/discrete_geometry/E0174/claims
@@ -34,7 +34,7 @@ form a set that is not Ramsey. This is the first claimed disproof of Graham's
 conjecture that every spherical set is Ramsey, and the author attributes the
 proof to ChatGPT.
 
-[[problems/discrete_geometry/E0174/claims/2026_09_23_openai|2026_09_23_openai]]: OpenAI shows that a finite set is Ramsey exactly when an explicit linear
+[[problems/discrete_geometry/E0174/claims/2026_10_06_openai|2026_10_06_openai]]: OpenAI shows that a finite set is Ramsey exactly when an explicit linear
 system over the tensor square of its coordinate field has a solution. The
 result is kernel-checked in Lean and was built and axiom-audited here, but no
 decision procedure is proved.

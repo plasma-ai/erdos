@@ -10,7 +10,7 @@ problems:
 research_state: closed
 review_status: unreviewed
 created: 2026-09-06T05:34:39Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Public dimension-63 Borsuk claims and their verification boundaries
@@ -23,7 +23,7 @@ updated: 2026-10-08T01:29:59Z
 
 This lead is closed as superseded. Its target, a counterexample to Borsuk's
 assertion in $\mathbb R^{63}$, is covered by the accepted result on
-[[problems/discrete_geometry/E0505/claims/2026_09_23_openai|OpenAI's claim page]]:
+[[problems/discrete_geometry/E0505/claims/2026_10_06_openai|OpenAI's claim page]]:
 the compact set of rank-one projectors of $\mathbb R^4$ is a counterexample
 in $\mathbb R^9$, kernel-checked in Lean and built here with its axioms
 checked, and a corollary of the same paper adjoins $d-9$ points at diameter

@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T07:12:04Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 184
@@ -44,10 +44,11 @@ by $n$, and the conjectured sharp constant is not fixed by the statement.
 because the standing rests on a theorem the label did not reflect. The
 erdosproblems.com page was last edited before any of the 2026 claims, and the
 release's theorem below was never on the erdosproblems.com proof-claim tab.
-Theorem 1.1 of the OpenAI mathematics release's preprint of 24 September 2026
-gives an absolute $C$ with $f(n)\le Cn$ for every $n$. It is recorded as
+Theorem 1.1 of the OpenAI mathematics release's preprint, dated 24 September
+2026 and public with the release on 6 October 2026, gives an absolute $C$ with
+$f(n)\le Cn$ for every $n$. It is recorded as
 accepted on
-[[problems/extremal_graph_theory/E0184/claims/2026_09_24_openai|its claim page]],
+[[problems/extremal_graph_theory/E0184/claims/2026_10_06_openai|its claim page]],
 with evidence formalized only. The curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the claim, as a claim and not an endorsement, and says
@@ -58,12 +59,13 @@ revision. It found exactly the axioms `propext`, `Classical.choice` and
 `Quot.sound`. It also audited the formal statement for fidelity to the question.
 That audit belongs to that evidence and is not an outside review. No outside
 reviewer is recorded. The informal manuscript is unrefereed, and its proof was
-read for structure only. A second full claim, Ryan Coffey's Lean-formalized
-proof of the formal-conjectures statement (1 October 2026), is recorded as
-claimed on
+read for structure only. Two other full claims are recorded as claimed. Ryan
+Coffey's Lean-formalized proof of the formal-conjectures statement was public
+on 1 October 2026, five days before the release, and is the earliest of the
+three by the day each was public; it is on
 [[problems/extremal_graph_theory/E0184/claims/2026_10_01_coffey|its claim page]].
-A third, Jaehoon Kim's arXiv preprint (v1 6 October 2026, v2 9 October 2026),
-proves the statement by a different route and is recorded as claimed on
+Jaehoon Kim's arXiv preprint (v1 6 October 2026, the day the release became
+public; v2 9 October 2026) proves the statement by a different route and is on
 [[problems/extremal_graph_theory/E0184/claims/2026_10_06_kim|its claim page]].
 
 Before these claims, the best upper bound in the refereed record was
@@ -333,7 +335,7 @@ special class, not the general problem.
   2026-10-07 built it at the pinned revision, found exactly the three standard
   axioms and audited the formal statement for fidelity, the formalized
   evidence, and the only kind, recorded on
-  [[problems/extremal_graph_theory/E0184/claims/2026_09_24_openai|the claim page]].
+  [[problems/extremal_graph_theory/E0184/claims/2026_10_06_openai|the claim page]].
   The derived standing of this page follows from it. The informal proof is
   unrefereed and not independently reviewed.
 - Ryan Coffey's paper *A proof of the Erdős–Gallai cycle decomposition
@@ -425,7 +427,7 @@ standing is derived from the claim pages, not from the label.
 
 ## Known results
 
-- [[problems/extremal_graph_theory/E0184/claims/2026_09_24_openai|OpenAI 2026, Theorem 1.1]]
+- [[problems/extremal_graph_theory/E0184/claims/2026_10_06_openai|OpenAI 2026, Theorem 1.1]]
   (accepted on the formal proof; unrefereed): $f(n)\le Cn$ for an absolute
   $C$, the problem's answer;
   [[problems/extremal_graph_theory/E0184/claims/2026_10_01_coffey|Coffey 2026]]

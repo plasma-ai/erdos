@@ -3,7 +3,7 @@ name: set_systems
 title: "Set Systems, Designs and Hypergraphs"
 desc: "Sources filed under Set Systems, Designs and Hypergraphs, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-03T09:01:24Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Set Systems, Designs and Hypergraphs
@@ -36,6 +36,10 @@ and proves a sharp version for robust sunflowers.
 [[set_systems/asgarli_2025_blocking_sets_union_plane_curves/_index|asgarli_2025_blocking_sets_union_plane_curves/]]: Fixed-degree curve obstructions to blocking in large characteristic, and
 logarithmic-size curve families giving blocking sets. The consumed
 Frobenius class count is recorded at statement-reading depth.
+
+[[set_systems/baber_talbot_2011_hypergraphs_do_jump/_index|baber_talbot_2011_hypergraphs_do_jump/]]: Uses flag algebras and the Frankl-Rödl criterion to prove the first jumps
+for 3-graphs above 2/9: every density in [0.2299, 0.2316) and in
+[0.2871, 8/27) is a jump.
 
 [[set_systems/ball_1996_multiple_blocking_sets_arcs/_index|ball_1996_multiple_blocking_sets_arcs/]]: Size bounds for multiple blocking sets and small-plane arc constructions, with the author manuscript distinguished from the journal edition.
 
@@ -307,6 +311,11 @@ log(pk))^k sets of size k contains a p-sunflower.
 
 [[set_systems/shangguan_2026_thresholds_spread_set_systems_bounded_vc_dimension/_index|shangguan_2026_thresholds_spread_set_systems_bounded_vc_dimension/]]: Reports threshold and spread estimates with logarithmic dependence on VC dimension, including a sunflower bound for bounded VC dimension.
 
+[[set_systems/shaw_2026_minimal_hypergraph_non_jumps/_index|shaw_2026_minimal_hypergraph_non_jumps/]]: Recasts the Frankl-Rödl method for hypergraph non-jumps in the language of
+finite patterns, proves that 2r!/r^r is a non-jump for r >= 4 and that
+0.4552... is one for r = 3, and shows these are the smallest non-jumps the
+method can give.
+
 [[set_systems/solymosi_2017_small_cores_3_uniform_hypergraphs/_index|solymosi_2017_small_cores_3_uniform_hypergraphs/]]: Proves that for every c > 0 and large n, any 3-uniform hypergraph on n
 vertices with at least cn^2 edges contains a core, a subgraph of minimum
 degree two, on at most 15 vertices.
@@ -453,6 +462,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/set_systems/E0857/_index|E0857]]
 - [[ramsey_theory/burr_1989_maximal_anti_ramsey_graphs_strong_chromatic/_index|burr_1989_maximal_anti_ramsey_graphs_strong_chromatic]]
   - [[../wiki/problems/set_systems/E1178/_index|E1178]]
+- [[ramsey_theory/erdos_1990_problems_results_graphs_hypergraphs_similarities_differences/_index|erdos_1990_problems_results_graphs_hypergraphs_similarities_differences]]
+  - [[../wiki/problems/set_systems/E1075/_index|E1075]]
 - [[ramsey_theory/erdos_1997_some_recent_problems_results_graph_theory/_index|erdos_1997_some_recent_problems_results_graph_theory]]
   - [[../wiki/problems/set_systems/E0644/_index|E0644]]
 - [[set_theory/erdos_1958_structure_set_mappings/_index|erdos_1958_structure_set_mappings]]

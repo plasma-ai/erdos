@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 180
@@ -80,7 +80,7 @@ recorded as
 [[problems/extremal_graph_theory/E0180/claims/2022_07_25_wigderson|a rejected claim page]].
 The modified Statement is answered no by Theorem 1.1 of Chapter 10 of OpenAI's
 2026 report, a family of connected bipartite graphs each containing a cycle, on
-[[problems/extremal_graph_theory/E0180/claims/2026_08_01_openai|its claim page]].
+[[problems/extremal_graph_theory/E0180/claims/2026_10_06_openai|its claim page]].
 The commentary excludes only the two-member families: a family that adds to such
 a pair further members with at least two edges still has bounded joint extremal
 number, while each added member's own is unbounded, so it remains a
@@ -100,7 +100,7 @@ substituted into the statement; the accepted disproof below refutes it as well.
 **Status.** DISPROVED (LEAN), the erdosproblems.com label. It records the
 disproof of the modified Statement, and the answer is no. The accepted claim is
 Theorem 1.1 of Chapter 10 of OpenAI's 2026 report, on
-[[problems/extremal_graph_theory/E0180/claims/2026_08_01_openai|its claim page]].
+[[problems/extremal_graph_theory/E0180/claims/2026_10_06_openai|its claim page]].
 It gives a finite family of connected bipartite graphs, each containing a cycle,
 whose joint extremal number is $O(n^{4/3-1/48})$ while every member's is
 $\Omega(n^{4/3})$. The erdosproblems.com curator, Thomas Bloom, attached the

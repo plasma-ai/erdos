@@ -3,7 +3,7 @@ name: number_theory
 title: "Other Number Theory"
 desc: "Sources filed under Other Number Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Other Number Theory
@@ -187,6 +187,10 @@ claims without proof that in any partition of the integers into k classes
 some class has subset sums of upper logarithmic density at least 1/2, with
 a block example said to cap the constant at 3/4 that in fact caps it at
 14/15.
+
+[[number_theory/erdos_1985_applications_probability_methods_number_theory/_index|erdos_1985_applications_probability_methods_number_theory/]]: Erdős's survey of unsolved problems in probabilistic number theory, among
+them the conjecture that the partial sums of a random completely
+multiplicative sign function are almost surely not O(sqrt(x)).
 
 [[number_theory/erdos_1990_characterization_unique_expansions_related_problems/_index|erdos_1990_characterization_unique_expansions_related_problems/]]: Characterizes, for a base 1 < q < 2, which expansions of one with digits 0
 and 1 are the greedy and which the unique expansion, and shows that for

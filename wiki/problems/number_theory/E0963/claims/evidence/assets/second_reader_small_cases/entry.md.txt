@@ -1,0 +1,130 @@
+# Entry for a second reader: the asked bound for every n up to 63 (Problem 963)
+
+## What is to be checked
+
+A finite-range case of Problem 963's definite question, to be added as a
+further item to Plasma AI's pending claim page
+`wiki/problems/number_theory/E0963/claims/2026_10_19_plasma_ai.md`. The page
+now has three items: L22, L213 and L212. The proof is a section of a research
+note of the repository, author-recorded and not reviewed. It is elementary,
+with no outside input and no computation. Say whether the statement below
+follows from it.
+
+## Definitions
+
+A set $B\subset\mathbb R$ is dissociated if distinct subsets of $B$ have
+distinct sums (the empty subset has sum 0). Equivalently, no nontrivial
+relation $\sum_{b\in B}\varepsilon_bb=0$ with $\varepsilon_b\in\{-1,0,1\}$
+holds. For finite $X\subset\mathbb R$, $d(X)$ is the largest size of a
+dissociated subset of $X$. $f(n)$ is the largest $k$ such that every
+$n$-element $A\subset\mathbb R$ has a dissociated subset of size at least $k$.
+The problem asks whether $f(n)\ge\lfloor\log_2n\rfloor$ for every $n$
+(`wiki/problems/number_theory/E0963/_index.md`). $v_2$ is the 2-adic
+valuation.
+
+## Statement
+
+- (a) Every finite set $O$ of positive odd integers with $d(O)\le4$ has
+  $|O|\le2^{d(O)-1}$.
+- (b) Every finite set $P$ of positive reals with $d(P)\le4$ has
+  $|P|\le2^{d(P)}-1$.
+- (c) Every finite set $A\subset\mathbb R$ with $d(A)\le4$ has
+  $|A|\le2^{d(A)+1}-1$. In particular every 32-element set of reals contains a
+  dissociated 5-element subset.
+- (d) Consequently $f(n)\ge\lfloor\log_2n\rfloor$ for every $1\le n\le63$.
+
+Step from (c) to (d): if $d(A)\le4$ then $|A|<2^{d(A)+1}$, so
+$\lfloor\log_2|A|\rfloor\le d(A)$. If $d(A)\ge5$, then
+$\lfloor\log_2n\rfloor\le5\le d(A)$ for $n\le63$. The range stops at 63
+because $n=64$ needs $d\ge6$, which (a) does not reach. (a) at $d(O)=0$ is the
+empty set; the cases $d(O)\le2$ are stated in the note as "odd sets of
+dimensions one and two have at most one and two elements".
+
+## What it rests on
+
+No outside theorem and no outside data. The argument uses parity, the 2-adic
+valuation, and a rational approximation that realizes a real configuration
+by integers.
+
+## The proof
+
+`wiki/research/erdos_963/proof_sketch.md`:
+
+- Lines 59--73, "Proved reductions":
+  - $P=\{|a|:a\in A,a\ne0\}$ has $d(P)=d(A)$ and $|A|\le2|P|+1$;
+  - a finite real set can be replaced by integers with the same ternary
+    relations, the same distinctness and the same positivity.
+- Lines 688--705, "The odd-slice reduction and low dimensions":
+  - the assertion (2), $|O|\le2^{d(O)-1}$;
+  - the valuation layers $P_1,\dots,P_r$ with $d(P_i)\le d(P)-i+1$;
+  - the sum $\sum_{i\le r}2^{d(P)-i}\le2^{d(P)}-1$.
+- Lines 709--724: (2) for $d\le3$, with the five-odd-integers argument.
+- Lines 726--760, "Nine positive odd integers contain a dissociated
+  five-set": (2) for $d=4$, and the conclusions $|P|\le15$, $|A|\le31$ and
+  "the requested floor bound for every $n\le63$".
+
+The note's own summary is at `wiki/research/erdos_963/_index.md`
+lines 106--110: "established through $d=4$ (the real-set assertion through
+$n=63$)".
+
+## What to check
+
+1. **The reduction to positive sets** (lines 61--65): a dissociated set
+   contains neither 0 nor a pair $\{a,-a\}$; changing signs preserves
+   dissociation. So $d(P)=d(A)$ and $|A|\le2|P|+1$.
+2. **The integer realization** (lines 67--73): choose a rational basis of the
+   $\mathbb Q$-span. A rational functional close to the real one keeps the
+   sign of every nonzero $\{-1,0,1\}$ combination (finitely many), and keeps
+   zero combinations zero. Then clear denominators. The valuation argument
+   needs integers.
+3. **The layer bound** (lines 697--705). Choose one representative from each
+   earlier layer. A relation that uses one of them has a unique term of least
+   2-adic valuation, so it cannot vanish. Check:
+   - $d(P_i)\le d(P)-i+1$, and $r\le d(P)$;
+   - scaling a layer by $2^{-v_2}$ preserves $d$;
+   - (2) is needed only for $d\le d(P)\le4$.
+4. **(2) for $d\le3$** (lines 709--724):
+   - on positive odd integers a relation has even support, and support two is
+     impossible;
+   - on four positive odd $a<b<c<d$ the only relations are $d=a+b+c$ and
+     $a+d=b+c$;
+   - the deduction $d=b+c-a$, $e=a+b+c$, then $b=3a$, then a contradiction.
+     The orderings used in the quadruples $(a,b,d,e)$ and $(a,c,d,e)$ must
+     hold.
+5. **(2) for $d=4$** (lines 726--755):
+   - nine odd elements force $d(O)=4$ by the previous case;
+   - every $x\notin D$ is $\pm$ a signed sum of exactly three members of a
+     dissociated 4-set $D$;
+   - the only signed sum of a triple $p<q<r$ that can be below $p$ is
+     $|p+q-r|$, so each triple represents at most one element below $\min D$;
+   - the four largest elements are dependent, with $M=u+v+w$ or $u+M=v+w$;
+   - $\{x_5,v,w,M\}$ is dissociated;
+   - the triple $\{v,w,M\}$ yields only $u>x_5$, so four elements below $x_5$
+     meet only three useful triples.
+6. **The final arithmetic and boundaries**:
+   - $d\le4$ gives $|P|\le1+2+4+8=15$ and $|A|\le31$;
+   - the smaller cases $|A|\le1,3,7,15$ for $d=0,1,2,3$;
+   - $n=1$, sets containing 0, and sets with negative elements;
+   - the range ends at 63, not 64.
+
+## What it is for, and what it is not
+
+The question asks whether $f(n)\ge\lfloor\log_2n\rfloor$ for every $n$. This
+proves it for $n\le63$ only. The problem page notes that no finite computation
+can settle the question. The claim page's other bounds lie below
+$\lfloor\log_2n\rfloor$: L22 gives $\log_2n-\log_2(\log_2n+1)$, for example
+$d\ge3$ at $n=32$. So (d) is the only Plasma AI result that reaches the asked
+value, on a finite range. The page's "Covers" paragraph, which now says the
+definite question "stays open", would need a sentence for this range.
+
+Related records:
+- Erdős's greedy bound gives only $\lfloor\log_3n\rfloor$.
+- BAKKAOUI's posts give a 13-element set with $d=4$, so $f(13)\le4$; this is
+  consistent, since $\lfloor\log_2 13\rfloor=3$.
+- The thread's window searches through $n=16$ are bounded, not exhaustive over
+  the reals.
+
+One web search on 2026-12-05 found no earlier proof of these small cases. The
+research index (`wiki/research/erdos_963/_index.md` line 108) states the
+equivalent positive-set target through $d=4$. No note on this result says it
+came from another author.

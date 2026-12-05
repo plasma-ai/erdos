@@ -7,7 +7,7 @@ desc: |
   and no change to a page required; the report's optional rewording of one
   Covers sentence is rejected.
 created: 2026-12-04T05:53:04Z
-updated: 2026-12-04T05:53:04Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # Grade: statement-fidelity review of the Problem 508 targets
@@ -152,7 +152,7 @@ character for character.
   What was left out is standing, sources, navigation and a pointer to an
   outside formalization. None of it is a statement about the subject that the
   review needed.
-- `wiki/problems/discrete_geometry/E0508/claims/2026_09_23_openai.md`: kept,
+- `wiki/problems/discrete_geometry/E0508/claims/2026_10_06_openai.md`: kept,
   the **Claim.** paragraph up to "not exhibited." and the **Covers.**
   paragraph. Left out: the front matter (standing fields, the scope field and
   the links); the Claim paragraph's last sentence, on a footnote about another

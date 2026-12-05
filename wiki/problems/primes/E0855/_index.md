@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T10:59:05Z
+updated: 2026-12-05T02:48:09Z
 ---
 
 # Problem 855
@@ -139,16 +139,15 @@ none of them names this problem or claims anything about
 $\pi(x+y)\le\pi(x)+\pi(y)$. Their only bearing is on the hypothesis of
 Granville's conditional interval constructions, recorded on
 [[../library/integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|the source card]],
-which assume infinitely many Siegel zeros. That hypothesis is false
-outright, whatever the manuscripts' standing: no Dirichlet $L$-function
-vanishes in $\operatorname{Re}s>1/2$
-([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]), and Siegel zeros, real zeros tending to $1$,
-lie above $1/2$ once the conductor is large; the manuscripts, if correct,
-would also exclude them. The constructions are therefore vacuous, and the
-inequality itself is untouched. The manuscripts' claims are unverified
-here.
+which assume infinitely many Siegel zeros. That hypothesis is false: the
+generalized Riemann hypothesis for Dirichlet $L$-functions is accepted in
+this record
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+under it no Dirichlet $L$-function has a real zero above $1/2$, so there are
+no Siegel zeros. The results are therefore true and decide nothing about
+Problem 855. The manuscripts' claims, unverified here, exclude Siegel zeros
+as well.
 
 
 The author-recorded [[research/covering_prime_interfaces/prime_pattern_uniformity|prime-pattern comparison]] states the parameter ranges and missing uniformity needed to use the available results here. Its source dependence and unresolved implications remain explicit.

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-25T01:21:28Z
-updated: 2026-11-27T21:16:39Z
+updated: 2026-12-05T03:56:09Z
 ---
 
 # research/erdos_809/evidence
@@ -26,11 +26,14 @@ over Mathlib alone with a deliberate `sorry` in place of the proof;
 and lake files with their own Lean and Mathlib pins; and, under `paper/`, the
 write-up of the seven-cycle proof with further bounds at higher edge
 densities, `c7_threshold.tex` and its compiled `c7_threshold.pdf`, under the
-project's Apache License 2.0 (`LICENSE`). They are retained bytes,
-not pages, and are not built here: a `sorry` cannot live in the accepted Lean
-closure, and the proof development itself is ported under
-`lean/Erdos/Library/Problem809/` as the [formalization
-account](../formalization.md) describes.
+project's Apache License 2.0 (`LICENSE`). The retained `formalization.yaml`
+differs from the published file in two fields, `authors` and
+`responsible_maintainers`: the published file names people there, members of
+Plasma AI's staff, and the retained copy says Plasma AI. Nothing else in it
+differs. They are retained bytes, not pages, and are not built here: a `sorry`
+cannot live in the accepted Lean closure, and the proof development itself is
+ported under `lean/Erdos/Library/Problem809/` as the
+[formalization account](../formalization.md) describes.
 
 The files are those of the project's repository,
 <https://github.com/plasma-ai/erdos-809>, at commit `dfc1cd9` of 19 October

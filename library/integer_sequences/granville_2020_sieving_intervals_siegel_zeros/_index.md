@@ -6,7 +6,7 @@ desc: |
   context, and the consequence for the least diameter of admissible k-tuples.
 license: reserved
 created: 2026-09-18T02:00:29Z
-updated: 2026-11-25T10:59:20Z
+updated: 2026-12-05T03:47:43Z
 ---
 
 # Sieving intervals and Siegel zeros
@@ -104,13 +104,17 @@ would not be merely an artifact of applying a general sieve to intervals:
 genuine intervals would attain it. This is the parity-barrier phenomenon
 relevant to admissible tuples.
 
-That hypothesis is false: no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$
-([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]), and Siegel zeros, real zeros tending to $1$, lie
-above $1/2$ once the conductor is large. Corollary 1 is vacuous: no interval is
-shown to attain $F(v)$ or $f(v)$, and whether intervals attain them is open.
+That hypothesis is false: the generalized Riemann hypothesis for Dirichlet
+$L$-functions is accepted in this record
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and under
+it no Dirichlet $L$-function has a real zero above $1/2$, so there are no
+Siegel zeros. The results are therefore true and decide nothing about Problems
+[[../wiki/problems/integer_sequences/E1204/_index|1204]],
+[[../wiki/problems/primes/E0855/_index|855]],
+[[../wiki/problems/primes/E0004/_index|4]] and
+[[../wiki/problems/integer_sequences/E0970/_index|970]]. No interval is shown
+to attain $F(v)$ or $f(v)$, and whether intervals attain them is open.
 
 ## Jacobsthal's function
 
@@ -135,11 +139,8 @@ $$
 J(m)\gg\omega(m)(\log\omega(m))^B.
 $$
 
-That hypothesis is false
-([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]), so the remark is vacuous: no lower bound for $J(m)$
-follows from it.
+That hypothesis is false (see above), so no lower bound for $J(m)$ follows
+from the remark.
 
 Jacobsthal's problem concerns the *minimum* number of survivors in an interval,
 whereas E1204 is reached from the *maximum* number of survivors. They are
@@ -257,19 +258,14 @@ $$
 \frac{A(k_j)}{k_j\log k_j}\longrightarrow\frac12.}
 $$
 
-This conclusion is conditional on infinitely many Siegel zeros, and Siegel zeros
-do not exist: they are real zeros tending to $1$, so they lie above $1/2$ once
-the conductor is large, and no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$
-([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]). The conclusion therefore says nothing about E1204,
-whose proposed asymptotic $A(k)\sim k\log k$ stays open. The paper does not
-determine the mean-value quantity $B(k)$ asked for in E1204.
+This conclusion is conditional on infinitely many Siegel zeros, a hypothesis
+that is false (see above), so it says nothing about E1204, whose proposed
+asymptotic $A(k)\sim k\log k$ stays open. The paper does not determine the
+mean-value quantity $B(k)$ asked for in E1204.
 
 For [[../wiki/problems/primes/E0855/_index|Problem 855]], Corollary 3, whose
-hypothesis is false, would give admissible sets of about $2y/\log y$ elements
-in $[0,y]$, about twice $\pi(y)$, and so supplies none; the paper does not
+hypothesis is false (see above), would give admissible sets of about
+$2y/\log y$ elements in $[0,y]$, about twice $\pi(y)$; the paper does not
 mention the inequality $\pi(x+y)\leq\pi(x)+\pi(y)$, and the route to a failure
 of it, recorded on the problem page, also needs the prime $k$-tuples
 conjecture.
@@ -279,25 +275,24 @@ conjecture.
 gives admissible sets of $\sim2y/\log y$ elements in $[0,y]$; the inversion
 above, made in the corpus and not in the paper, turns this into
 $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, so $A(k)\sim k\log k$ would
-fail under that hypothesis. The hypothesis is false, so the route decides
-nothing. Nothing is said about $B(k)$.
+fail under that hypothesis. The hypothesis is false (see above), so the route
+decides nothing. Nothing is said about $B(k)$.
 [[../wiki/problems/primes/E0855/_index|#855]]: Corollary 3, whose hypothesis
-is false, would give admissible sets of about $2y/\log y$ elements, about
-twice $\pi(y)$, and so supplies none; the paper does not mention the
-inequality, and the route to a failure of it also needs the prime $k$-tuples
-conjecture.
+is false (see above), would give admissible sets of about $2y/\log y$
+elements, about twice $\pi(y)$; the paper does not mention the inequality,
+and the route to a failure of it also needs the prime $k$-tuples conjecture.
 [[../wiki/problems/primes/E0004/_index|#4]]: under the hypothesis of
 [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/corollary_2|Corollary 2]] with $B\ge2$, its gaps
 $\gg\log p_n\log\log p_n$ exceed the problem's bound for every $C$ (an
-observation made here); that hypothesis is false, so nothing follows; the
-problem is already settled unconditionally, and this adds nothing to that
-standing.
+observation made here); that hypothesis is false (see above), so nothing
+follows; the problem is already settled unconditionally, and this adds
+nothing to that standing.
 [[../wiki/problems/integer_sequences/E0970/_index|#970]]: the
 [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/remark_p4|remark on p. 4]] gives, under infinitely many Siegel zeros with
 $1-\beta<(\log q)^{-B}$, integers $m$ with
 $J(m)\gg\omega(m)(\log\omega(m))^B$, a lower bound for the problem's $h(k)$
-at $k=\omega(m)$ far below $k^2$. The hypothesis is false, so no lower bound
-for $h(k)$ follows; the remark decides neither question.
+at $k=\omega(m)$ far below $k^2$. The hypothesis is false (see above), so no
+lower bound for $h(k)$ follows; the remark decides neither question.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

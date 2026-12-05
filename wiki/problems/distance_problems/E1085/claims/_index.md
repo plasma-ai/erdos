@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 1085, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/distance_problems/E1085/claims
@@ -34,7 +34,7 @@ one less otherwise.
 sets in $\mathbb{R}^d$ with the most unit distances are Lenz configurations.
 This gives the exact value of $f_d(n)$ for every even $d\ge6$.
 
-[[problems/distance_problems/E1085/claims/2026_09_23_openai|2026_09_23_openai]]: Theorem 1.1 of the OpenAI release manuscript of 23 September 2026 proves that
+[[problems/distance_problems/E1085/claims/2026_10_06_openai|2026_10_06_openai]]: Theorem 1.1 of the OpenAI release manuscript of 23 September 2026 proves that
 $n$ points in the plane determine at most $Cn^{\beta}$ unit distances, for
 absolute constants $C$ and $\beta<4/3$. It is accepted on built Lean as a
 partial claim, for the plane only.

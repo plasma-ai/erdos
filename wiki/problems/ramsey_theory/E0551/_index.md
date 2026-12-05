@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:36:27Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 551
@@ -55,7 +55,7 @@ standing, solved, proved, departs from erdosproblems.com's DECIDABLE by counting
 an accepted full claim. A full proof of the identity, closing that check, is
 given by the OpenAI release's preprint of 25 September 2026. It is accepted on
 the claim page
-[[problems/ramsey_theory/E0551/claims/2026_09_25_openai|OpenAI 2026]] on its
+[[problems/ramsey_theory/E0551/claims/2026_10_06_openai|OpenAI 2026]] on its
 Lean proof, which this corpus built, checked for axioms and found identical to
 the release's comparator challenge. The preprint itself is unrefereed and
 unreviewed. The curator's blog post
@@ -198,7 +198,7 @@ the revision its claim page pins, states the theorem as
 corpus built `thm_main`, found its axioms to be exactly `propext`,
 `Classical.choice` and `Quot.sound` and its fingerprint identical to the
 comparator challenge, and the claim page
-[[problems/ramsey_theory/E0551/claims/2026_09_25_openai|OpenAI 2026]] records
+[[problems/ramsey_theory/E0551/claims/2026_10_06_openai|OpenAI 2026]] records
 the files and the statement comparison.
 
 ## Current assessment
@@ -303,7 +303,7 @@ release's README states that its manuscripts were produced by an internal OpenAI
 model, which it does not name, and that the collection includes results at
 different stages of verification, not all with accompanying Lean formalizations;
 the claimant is the organization. It is accepted on the claim page
-[[problems/ramsey_theory/E0551/claims/2026_09_25_openai|OpenAI 2026]] on its
+[[problems/ramsey_theory/E0551/claims/2026_10_06_openai|OpenAI 2026]] on its
 Lean proof: this corpus built `OAI.CycleClique.thm_main` at the release's pinned
 revision, checked its axioms and found it identical to the comparator challenge,
 and its statement is the identity for every $k\ge n\ge3$ except $n=k=3$ together

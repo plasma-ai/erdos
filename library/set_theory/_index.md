@@ -3,7 +3,7 @@ name: set_theory
 title: "Set Theory and Infinite Combinatorics"
 desc: "Sources filed under Set Theory and Infinite Combinatorics, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-18T02:15:08Z
+updated: 2026-12-05T03:11:47Z
 ---
 
 # Set Theory and Infinite Combinatorics
@@ -135,6 +135,12 @@ Erdos-Hajnal problem list, recording which remain open.
 [[set_theory/kumar_2017_question_about_families_entire_functions/_index|kumar_2017_question_about_families_entire_functions/]]: Shows that Erdos's question on a continuum-sized family of entire functions
 taking fewer than continuum many values at each point is undecidable in ZFC
 plus the negation of CH.
+
+[[set_theory/larson_2000_ordinal_partition_avoiding_pentagrams/_index|larson_2000_ordinal_partition_avoiding_pentagrams/]]: Larson's 2000 graph on Darby's good sets of finite sequences with no
+independent set of full order type and no five pairwise joined vertices:
+ω^α ↛ (ω^α, 5)^2 for every countable α additively but not multiplicatively
+indecomposable (Theorem 4.1), so ω^{ω^2} ↛ (ω^{ω^2}, 5)^2, sharpening
+Darby's 6 to a 5.
 
 [[set_theory/laver_1982_saturated_ideal_omega1/_index|laver_1982_saturated_ideal_omega1/]]: Laver's 1982 paper building, from a huge cardinal, a model of 2^ℵ₀ = ℵ₁ and
 2^ℵ₁ = ℵ₂ with a normal (ℵ₂, ℵ₂, ℵ₀)-saturated ideal on ω₁, and showing that

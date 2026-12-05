@@ -1,10 +1,10 @@
 ---
 name: problems/integer_sequences/E0025/claims
-desc: The 2 claim pages of Problem 25, one per claimant's result; the problem's standing derives from them.
+desc: The 3 claim pages of Problem 25, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T03:53:20Z
 ---
 
 # problems/integer_sequences/E0025/claims
@@ -19,5 +19,12 @@ the reciprocals of the moduli are summable or the moduli are pairwise coprime.
 Problem 25 exists and equals the limit of the truncation densities. The
 deduction rests on an unproved uniform harmonic estimate for the set's
 first-kill quotient sieves.
+
+[[problems/integer_sequences/E0025/claims/2026_12_05_plasma_ai|2026_12_05_plasma_ai]]: If a bounded number of primes divide each modulus exactly once, in
+particular if the moduli have a bounded number of distinct prime factors,
+the sifted set of Problem 25 has natural and logarithmic density
+$1-\mu(U)$; a second reader found that the proof stands.
+
+[[problems/integer_sequences/E0025/claims/evidence/_index|evidence/]]: Frozen inputs and verification records for the claim pages of Problem 25.
 
 ***

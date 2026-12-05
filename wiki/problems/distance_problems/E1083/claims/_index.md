@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 1083, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/distance_problems/E1083/claims
@@ -16,7 +16,7 @@ three-dimensional space determine at least $N^{2/3-o(1)}$ distinct distances.
 With Erdős's grid bound this gives $f_3(n)=n^{2/3-o(1)}$ and answers the
 particular question for $d=3$.
 
-[[problems/distance_problems/E1083/claims/2026_09_23_openai|2026_09_23_openai]]: An OpenAI release preprint, with no Lean formalization, claims that for every
+[[problems/distance_problems/E1083/claims/2026_10_06_openai|2026_10_06_openai]]: An OpenAI release preprint, with no Lean formalization, claims that for every
 $d\ge3$ each set of $n$ points in $\mathbb{R}^d$ determines at least
 $c_d\,n^{2/d}$ distinct distances, so that $f_d(n)$ has order $n^{2/d}$.
 

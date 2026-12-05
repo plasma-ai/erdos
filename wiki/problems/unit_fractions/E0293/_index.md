@@ -4,14 +4,16 @@ title: Problem 293
 desc: |
   Asks for the growth of $v(k)$, the least integer greater than $1$ that is not
   a denominator in any representation of $1$ as a sum of $k$ distinct unit
-  fractions.
+  fractions. Read as asking for the order of growth, it is answered by
+  Corollary 1.3 of the OpenAI release (2026), $\log\log v(k)=\Theta(k)$,
+  accepted on Lean evidence.
 tags:
 - Number theory
 - Unit fractions
-status: open
-claim: none
+status: solved
+claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T22:33:12Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 293
@@ -63,19 +65,22 @@ own and counts for nothing. The standing judges the modified Statement.
 some $k$-term representation of $1$ by distinct unit fractions,
 $v(k)=\min\{m>1:m\notin D_k\}$. Van Doorn and Tang's Lemma 2.1 records
 $D_2=\emptyset$ and $D_3=\{2,3,6\}$, and $D_1=\{1\}$, so $v(1)=v(2)=2$ and
-$v(3)=4$.
+$v(3)=4$. "Estimate the growth of $v(k)$" is read as asking for its order of
+growth, as erdosproblems.com's commentary reads it: the erdosproblems.com page,
+read on 2026-11-25 (last edited 16 October 2026), lists Thomas Bloom and Wouter
+van Doorn's expository note of 14 October 2026 as the problem's proof
+exposition and says that $v(k)$ "grows doubly exponentially with $k$". For this
+doubly exponential quantity the order of growth is the order of
+$\log\log v(k)$, and the accepted theorem $\log\log v(k)=\Theta(k)$ gives it
+(see Status). Still unknown are whether $\log\log v(k)/k$ tends to $\log2$ and
+any asymptotic for $v(k)$.
 
-**Status.** Labeled open on erdosproblems.com: the label was OPEN, and the
-commentary attaches it to the modified Statement. The page was last edited 29
-December 2025 and read 2026-10-07, and there was no proof claim on its tab. The
-standing derived from the claim pages is open, since every claim is partial.
-
-The growth of $v(k)$ is fixed at the double-logarithmic scale and not beyond.
-For all large $k$, $e^{e^{k/600}}\le v(k)$ and $\log\log v(k)=\Theta(k)$, with
-$\liminf\log\log v(k)/k\ge\log2/257$ and $\limsup\le\log2$. This is Corollary
-1.3 of the OpenAI mathematics release's manuscript of 25 September 2026,
-accepted as a partial claim on `formalized` evidence
-([[problems/unit_fractions/E0293/claims/2026_09_25_openai|its claim page]]). The
+**Status.** Solved, as an order of growth: $\log\log v(k)=\Theta(k)$, the order
+that the question is read as asking for (see Formulation). For all large $k$,
+$e^{e^{k/600}}\le v(k)$, with $\liminf\log\log v(k)/k\ge\log2/257$ and
+$\limsup\le\log2$. This is Corollary 1.3 of the OpenAI mathematics release's
+manuscript of 25 September 2026, which the release also proves in Lean
+([[problems/unit_fractions/E0293/claims/2026_10_06_openai|its claim page]]). The
 curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the release's claims on this problem and on Problems 148
@@ -85,17 +90,19 @@ formalized. Thomas Bloom and Wouter van Doorn's expository note of 14 October
 $\log\log v(k)\gg k$, as an exposition and simplification of the release's
 proofs (see Connection to Problem 304 below). The erdosproblems.com page, read
 on 2026-11-25 (last edited 16 October 2026), lists the note as the problem's
-proof exposition and says that $v(k)$ "grows doubly exponentially with $k$".
-The best upper bound remains $v(k)\le c_0^{(2/5+o(1))2^k}$, where
-$c_0=1.26408\ldots$ is the Vardi constant. It comes from van Doorn and Tang's
-inequality (1.2) and the Elsholtz–Planitzer count. The paper prints
+proof exposition. The best upper bound remains $v(k)\le c_0^{(2/5+o(1))2^k}$,
+where $c_0=1.26408\ldots$ is the Vardi constant. It comes from van Doorn and
+Tang's inequality (1.2) and the Elsholtz–Planitzer count. The paper prints
 $(1/5+o(1))2^k$ (see the Upper bound below). Whether the slope tends to $\log2$,
-and any asymptotic for $v(k)$, are open. Before the release the best lower bound
-was $v(k)\ge e^{ck^2}$ (van Doorn and Tang, Theorem 1.1, for every $k\ge1$),
-accepted as a refereed partial claim
+and any asymptotic for $v(k)$, are still unknown. Before the release the best
+lower bound was $v(k)\ge e^{ck^2}$ (van Doorn and Tang, Theorem 1.1, for every
+$k\ge1$), accepted as a refereed partial claim
 ([[problems/unit_fractions/E0293/claims/2025_12_26_van_doorn_tang|its claim page]]).
 A claimed intermediate bound, doubly exponential in $\sqrt k$, has its own page
 ([[problems/unit_fractions/E0293/claims/2026_09_16_van_doorn|van Doorn and GPT-6 Astra Pro, 16 September 2026]]).
+Bloom's catalog labeled the problem OPEN, and its commentary attaches the label
+to the modified Statement; the page was last edited 29 December 2025 and read
+2026-10-07, with no proof claim on its tab.
 
 **Source.** [erdosproblems.com/293](https://www.erdosproblems.com/293),
 read 2026-09-17: the problem page (OPEN; last edited 29 December 2025), its
@@ -134,9 +141,8 @@ October 2026 that would add one formalizes the setting only and says it is not
 a solution. The community database (fetched 2026-09-17 and 2026-10-06)
 records the problem as unformalized with no formal-proof URL, and the
 erdosproblems.com status label carried no Lean suffix. The release's Lean proof
-of the partial result, Corollary 1.3, built and audited by the corpus's
-verification, is recorded on
-[[problems/unit_fractions/E0293/claims/2026_09_25_openai|its claim page]];
+of Corollary 1.3, built and audited by the corpus's verification, is recorded on
+[[problems/unit_fractions/E0293/claims/2026_10_06_openai|its claim page]];
 the author-side Lean file of the van Doorn note is a formalization link on
 [[problems/unit_fractions/E0293/claims/2026_09_16_van_doorn|that note's claim page]]
 and is not built.
@@ -156,8 +162,8 @@ says "It is easy to see that $v(n)>cn!$ using results of Bleicher and
 Erdős" with all three papers cited, and adds that $v(n)$ "may" grow "more
 like $2^{2^{\sqrt n}}$ or $2^{2^{n(1-\varepsilon)}}$".
 
-**Claims.** Four claim pages, all partial, so the derived standing is open.
-The first,
+**Claims.** Four claim pages; the third is full and settles the problem, and
+the other three are partial. The first,
 [[problems/unit_fractions/E0293/claims/2025_12_26_van_doorn_tang|van Doorn and Tang's Theorem 1.1 (26 December 2025)]],
 status accepted on `refereed` evidence, claim proved: $v(k)\ge e^{ck^2}$ for
 every $k\ge1$, with the upper bound $v(k)\le c_0^{(2/5+o(1))2^k}$ from their
@@ -165,10 +171,12 @@ inequality (1.2) and the Elsholtz–Planitzer count. The second,
 [[problems/unit_fractions/E0293/claims/2026_09_16_van_doorn|the van Doorn note's Theorem 1.3 (16 September 2026)]],
 status claimed, claim proved: $v(k)\ge\exp\exp\sqrt{k/(2c_0)}$ with
 $c_0=14/\log2$ for all large $k$, described below. The third,
-[[problems/unit_fractions/E0293/claims/2026_09_25_openai|the OpenAI release's Corollary 1.3 (25 September 2026)]],
-status accepted, scope partial, claim proved: $e^{e^{k/600}}\le v(k)\le
+[[problems/unit_fractions/E0293/claims/2026_10_06_openai|the OpenAI release's Corollary 1.3 (25 September 2026)]],
+status accepted, scope full, claim proved: $e^{e^{k/600}}\le v(k)\le
 1+k^{2^{k-1}}$ for all large $k$ and $\log2/257\le\liminf\log\log v(k)/k\le
-\limsup\log\log v(k)/k\le\log2$. The page states what is and is not covered,
+\limsup\log\log v(k)/k\le\log2$, so $\log\log v(k)=\Theta(k)$, the order of
+growth that the Formulation reads the question as asking for. The page states
+what the theorem gives and what is still unknown,
 names the two Lean declarations the corpus's verification built, their axioms
 and the comparator challenge that pins them; the manuscript is unrefereed,
 unreviewed outside the repository and attributed by the release to an internal
@@ -314,7 +322,7 @@ verified, and nothing below is verified in this corpus.
   $2307\le v(8)\le27539$, and says the asymptotic question remains open. The two
   sources agree where they overlap.
 
-**Search scope.** The status rests on the following
+**Search scope.** The search covered the following
 routes; none found a proof, disproof, preprint or claim of the growth
 rate.
 
@@ -344,11 +352,10 @@ theorem is used as restated in [vDTa25b] (Lemma 2.2).
 
 **Proof coverage.** Theorem 1.1 is paged as statement, locator and sketch
 (claims checked); neither its proof nor Vose's theorem is reconstructed or
-independently reviewed in this corpus. The release's partial claim rests on
-its Lean development, built and audited by the corpus's verification as its
-page records, with its prose proof read for structure only on the source card.
-The van Doorn note's claim is unverified. The status is a two-sided estimate,
-not a resolution, so there is no status-defining proof to compile.
+independently reviewed in this corpus. The status rests on the release's
+claim, and that claim rests on its Lean development, built and audited by the
+corpus's verification as its page records, with its prose proof read for
+structure only on the source card. The van Doorn note's claim is unverified.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

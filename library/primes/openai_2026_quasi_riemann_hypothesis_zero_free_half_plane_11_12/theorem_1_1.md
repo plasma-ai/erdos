@@ -7,7 +7,7 @@ desc: |
   L-function and not the zeta function, has a zero with real part above 11/12,
   proved from a mean-square bound for sextic-twisted Möbius sums.
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-25T10:59:20Z
+updated: 2026-12-05T03:47:43Z
 ---
 
 ***
@@ -178,12 +178,18 @@ evidence.
   of the unaccepted claim the page records only through the exponent; the
   claim's write-up was not read here, and nothing is stated in the manuscript.
 - [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]] and
-  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the "infinitely many
-  Siegel zeros" hypothesis of the conditional constructions on
+  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the conditional
+  constructions on
   [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Granville's card]],
-  which bears on both pages, is false outright
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]), so they are vacuous; the manuscript's claim to
-  rule out Landau--Siegel zeros would, if correct, also exclude them. The
-  manuscript proves nothing about either question.
+  which bears on both pages, assume infinitely many Siegel zeros. That
+  hypothesis is false: the generalized Riemann hypothesis for Dirichlet
+  $L$-functions is accepted in this record
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+  under it no Dirichlet $L$-function has a real zero above $1/2$, so there
+  are no Siegel zeros. Granville's results are therefore true and decide
+  nothing about Problems
+  [[../wiki/problems/integer_sequences/E1204/_index|1204]] and
+  [[../wiki/problems/primes/E0855/_index|855]]. The manuscript claims that
+  Theorem 1.1 rules out Landau--Siegel zeros as well. The manuscript proves
+  nothing about either question.

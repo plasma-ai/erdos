@@ -5,7 +5,7 @@ desc: |
   Retains the review that accepted the positive-degree restriction of Theorem
   2 and the exact one-sided Problem 225 transfer.
 created: 2026-09-16T20:10:00Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 ***
@@ -65,8 +65,8 @@ does not authorize a broader, unqualified degree-zero statement.
 The reviewer authored neither the source reconstruction nor this
 publication successor. The review uses the prior independent full-chain review only for
 mathematical passages that are proved byte-identical in `verification.json`,
-the review's own machine-readable byte-comparison record (working storage;
-not retained here).
+the review's own machine-readable byte-comparison record, which the repository
+does not hold.
 It independently checks every new endpoint and publication delta. It does
 not claim to repeat the prior full proof review.
 

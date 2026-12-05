@@ -1,6 +1,6 @@
 ---
 name: research/leads/two_colour_triples_stepping_up/bounded_query_obstruction
-title: Bounded-query two-colour lifts of graphs to triples
+title: Bounded-query two-color lifts of graphs to triples
 desc: |
   Every red/blue colouring of the triples of {0,1}^M that reads the two
   deltas, bits at boundedly many positions fixed by those deltas, and the
@@ -9,10 +9,10 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-16T14:25:13Z
-updated: 2026-10-16T14:25:13Z
+updated: 2026-12-05T02:48:09Z
 ---
 
-# Bounded-query two-colour lifts of graphs to triples
+# Bounded-query two-color lifts of graphs to triples
 
 ***
 

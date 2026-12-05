@@ -22,7 +22,7 @@ links:
   kind: preprint
   date: 2026-07-03
 created: 2026-10-07T14:38:22Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -43,7 +43,7 @@ sum of three arbitrary infinite sets is not measure universal, and notes that
 the conclusion applies to $\{2^{-n}\}+A$ for every infinite $A$ even though the
 dyadic sequence itself was open when the paper was written. Read depth: the
 arXiv record and abstract; the proof was not read. The release's geometric
-manuscript ([[problems/analysis/E0120/claims/2026_10_05_openai|claim page]])
+manuscript ([[problems/analysis/E0120/claims/2026_10_06_openai_ii|claim page]])
 cites the result in its history section.
 
 **Covers.** The question, answered yes for every set of the form $G\pm A$

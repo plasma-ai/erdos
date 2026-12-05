@@ -14,7 +14,7 @@ status: claimed
 claim: answered
 parts: [ell_ck, ell_two, ell_sqrt_k]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T10:11:03Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 176
@@ -96,17 +96,17 @@ does not block the standing. The
 erdosproblems.com label, as accessed 2026-09-04, was OPEN. No full claim
 exists, and the standing derives from the claim pages.
 
-The OpenAI release of 23 September 2026 gives the superexponential lower bound
+The OpenAI release of 6 October 2026 gives the superexponential lower bound
 $W(k)>k^{k/100000}$ for all large $k$. It is recorded as a pending partial claim on the claim page
-[[problems/discrepancy/E0176/claims/2026_09_23_openai|OpenAI 2026]]. Through the
+[[problems/discrepancy/E0176/claims/2026_10_06_openai|OpenAI 2026]]. Through the
 identity above, it makes $N(k,k)\le C^k$ fail for every $C$, and since the first
 displayed question asks for every $c>0$, a failure at $c=1$ answers that
 question, as stated, no. The bound itself is accepted, formalized, on Problem
 138. The only step beyond it is the identity $N(k,k)=W(k)$, which follows from
-the definition; Plasma AI checked it. The claim stays claimed until Jacob
-Parish at Plasma AI signs off, and once accepted it answers the first displayed
-question no. Erdős and Graham's strict form [ErGr79], which leaves out $c=1$
-(Formulation), is a separate variant, open for $0<c<1$.
+the definition; Plasma AI checked it. The claim stays claimed until Plasma AI
+signs off, and once accepted it answers the first displayed question no. Erdős
+and Graham's strict form [ErGr79], which leaves out $c=1$ (Formulation), is a
+separate variant, open for $0<c<1$.
 
 Lean developments posted in the erdosproblems.com thread in June 2026 claim yes
 answers, with polynomial bounds, to the questions $N(k,2)\le C^k$ and
@@ -151,16 +151,15 @@ comments on 2026-10-06 and the proof-claim tab was empty.
 **Claims.** The three claim pages named under Status: the OpenAI release's
 bound for $W(k)$, which rules out the case $c=1$ of the first displayed
 question through $N(k,k)=W(k)$ and so answers that question, as stated, no
-(checked by Plasma AI, partial, pending the sign-off of Jacob Parish at Plasma AI), and Kitamura's two Lean developments
-of June 2026, which answer the displayed questions for $N(k,2)$ and
-$N(k,\sqrt k)$ with polynomial bounds (pending partial catalog claims; their supplied mathematical arguments
-have a whole-proof examination and distinct passing grade, without Lean
-execution or a formal axiom audit). The
-thread also records, on 21 June 2026, a screening check of the first
-development by another commenter and the remark that its argument generalizes
-to the bound $N(k,c\sqrt k)=O(k^3)$ that Zach Hunter announced in the thread
-on 1 April 2026; Hunter's announcement has no manuscript or note and gets no
-page.
+(checked by Plasma AI, partial, pending the sign-off of Plasma AI), and
+Kitamura's two Lean developments of June 2026, which answer the displayed
+questions for $N(k,2)$ and $N(k,\sqrt k)$ with polynomial bounds (pending
+partial catalog claims; their supplied mathematical arguments have a whole-proof
+examination and distinct passing grade, without Lean execution or a formal axiom
+audit). The thread also records, on 21 June 2026, a screening check of the first
+development by another commenter and the remark that its argument generalizes to
+the bound $N(k,c\sqrt k)=O(k^3)$ that Zach Hunter announced in the thread on 1
+April 2026; Hunter's announcement has no manuscript or note and gets no page.
 
 **Results without a claim page.** Spencer's exact value
 $N(k,1)=2^t(k-1)+1$ for $k=2^tm$, $m$ odd, settles the case $\ell=1$ of the
@@ -189,13 +188,13 @@ variant that leaves out $c=1$, is open for $0<c<1$, and no upper bound for it
 is recorded here. The no to the first displayed question as stated rests on its
 case $c=1$, which rests on the release's bound for $W(k)$, accepted on Problem
 138, through the identity $N(k,k)=W(k)$, which follows from the definition and
-which Plasma AI checked; the claim stays claimed until Jacob Parish at Plasma AI signs off; the two
-polynomial bounds have the exact independently graded proof examination
+which Plasma AI checked; the claim stays claimed until Plasma AI signs off; the
+two polynomial bounds have the exact independently graded proof examination
 linked above, including all finite bases and both exponential consequences.
 Their catalog acceptance remains pending, and the nine-conclusion examination
 does not cover the separate linear-target formulation or certify any Lean
-execution. The erdosproblems.com commentary records none of these three
-claims in the historical search recorded here.
+execution. The erdosproblems.com commentary records none of these three claims
+in the historical search recorded here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

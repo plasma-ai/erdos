@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 986, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/ramsey_theory/E0986/claims
@@ -23,7 +23,7 @@ This is the case $s=4$ of the problem, with $c(4)=4$.
 fixed $s\ge3$, which answers the problem with $c(s)=2s-4$. It is an arXiv
 preprint, accepted by the erdosproblems.com curator and not refereed.
 
-[[problems/ramsey_theory/E0986/claims/2026_09_24_openai|2026_09_24_openai]]: Two unreviewed manuscripts of the OpenAI mathematics release prove
+[[problems/ramsey_theory/E0986/claims/2026_10_06_openai|2026_10_06_openai]]: Two unreviewed manuscripts of the OpenAI mathematics release prove
 $r(s,t)=t^{s-1}/(\log t)^{s-2+o(1)}$ for $s=5$ and for every fixed $s\ge6$.
 The claim is accepted as a partial answer on the two Lean declarations that
 the corpus's verification built and audited.

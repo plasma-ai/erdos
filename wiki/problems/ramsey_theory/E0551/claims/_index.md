@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 551, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/ramsey_theory/E0551/claims
@@ -23,7 +23,7 @@ $n\ge4$ and $k\ge4n+2$, a linear threshold. It is refereed.
 $C$ with $R(C_k,K_n)=(k-1)(n-1)+1$ whenever $k\ge C\log n/\log\log n$, so the
 identity holds for all large $n$. Finitely many pairs remain unchecked.
 
-[[problems/ramsey_theory/E0551/claims/2026_09_25_openai|2026_09_25_openai]]: The OpenAI release's preprint of 25 September 2026 proves
+[[problems/ramsey_theory/E0551/claims/2026_10_06_openai|2026_10_06_openai]]: The OpenAI release's preprint of 25 September 2026 proves
 $R(C_k,K_n)=(k-1)(n-1)+1$ for every $k\ge n\ge3$ other than $k=n=3$, where
 $R(C_3,K_3)=6$, by a reduction to 3,099 finite pattern instances. It is
 accepted on its built Lean proof.

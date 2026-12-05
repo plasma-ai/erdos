@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 304, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:47:56Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # problems/unit_fractions/E0304/claims
@@ -24,7 +24,7 @@ September 2026 on Problem 18's proof-claims tab, states that every $a/b$ with
 $b$ large is a sum of at most $2c_0(\log\log b)^2$ distinct unit fractions,
 where $c_0=14/\log2$.
 
-[[problems/unit_fractions/E0304/claims/2026_09_25_openai|2026_09_25_openai]]: Theorem 1.1 of the OpenAI mathematics release of 25 September 2026 states that
+[[problems/unit_fractions/E0304/claims/2026_10_06_openai|2026_10_06_openai]]: Theorem 1.1 of the OpenAI mathematics release of 6 October 2026 states that
 every $a/b$ with $1\le a<b$ is a sum of at most $c\log\log b$ distinct unit
 fractions. It is accepted on the Lean declarations that the corpus's
 verification built and audited.

@@ -9,14 +9,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T03:53:20Z
 ---
 
 # Problem 25
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0025/claims/_index|claims/]]: The 2 claim pages of Problem 25, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0025/claims/_index|claims/]]: The 3 claim pages of Problem 25, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -25,7 +25,16 @@ each with an associated residue class $a_i\pmod{n_i}$. Let $A$ be the set of
 integers $n$ such that for every $i$ either $n<n_i$ or $n\not\equiv
 a_i\pmod{n_i}$. Must the logarithmic density of $A$ exist?
 
-**Status.** Open.
+**Status.** Open. The answer yes is claimed for special families of moduli,
+with any residues. Chojecki's unrefereed note claims natural, hence
+logarithmic, density when $\sum_i1/n_i<\infty$ and when the $n_i$ are pairwise
+coprime
+([[problems/integer_sequences/E0025/claims/2026_03_19_chojecki|claim page]]).
+Plasma AI claims the same whenever a bounded number of primes divide each $n_i$
+exactly once, which includes every sequence whose moduli have a bounded number
+of distinct prime factors
+([[problems/integer_sequences/E0025/claims/2026_12_05_plasma_ai|claim page]]).
+The general question is open.
 
 **Source.** [erdosproblems.com/25](https://www.erdosproblems.com/25), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #25,
@@ -41,14 +50,31 @@ whether the set $A$ of integers that avoid, for every modulus $n_i$ not
 exceeding them, the residue class $a_i$ modulo $n_i$ must have a logarithmic
 density; Bloom's catalog labeled the problem OPEN and notes it as a special case
 of [[problems/divisors/E0486/_index|Problem 486]]. The standing is open with no
-full claim. One pending partial claim is recorded: Chojecki's note of 19
-March 2026 ([[problems/integer_sequences/E0025/claims/2026_03_19_chojecki|claim
-page]]) proves that $A$ has natural, hence logarithmic, density when
+full claim. Chojecki's note of 19 March 2026
+([[problems/integer_sequences/E0025/claims/2026_03_19_chojecki|claim page]])
+claims that $A$ has natural, hence logarithmic, density when
 $\sum_i1/n_i<\infty$ and when the $n_i$ are pairwise coprime, and the same
 note reduces the general case to an unproved uniform harmonic estimate for
 its quotient sieves
 ([[problems/integer_sequences/E0025/claims/2026_03_19_chojecki_conditional|conditional
 page]]). The note is unrefereed and neither page counts toward the standing.
+Plasma AI claims a proof
+([[problems/integer_sequences/E0025/claims/2026_12_05_plasma_ai|claim page]])
+that $A$ has natural density, and so logarithmic density, whenever a bounded
+number $r$ of primes divide each $n_i$ exactly once. This includes every
+sequence whose moduli have a bounded number of distinct prime factors,
+whatever their exponents. The density is $1-\mu(U)$, where $\mu(U)$ is the
+supremum, over finite sets of the $n_i$, of the density of the union of their
+classes $a_i\bmod n_i$. The proof is elementary. It sets aside the moduli
+with a large powerful part, which remove few integers because the powerful
+numbers have a convergent reciprocal sum, refines the others modulo a common
+multiple of the small powerful parts, and applies a counting inequality for
+classes whose moduli are squarefree with at most $r$ prime factors. This
+bounds the upper density of the excluded integers inside any periodic set $W$
+by $2^r\mu(U\cap W)$, defined like $\mu(U)$, and taking for $W$ the complement
+of a finite union of the classes squeezes the density of the excluded integers
+to $\mu(U)$. Sequences in which unboundedly many primes divide the moduli
+exactly once are not covered.
 The zero-residue case, every $a_i=0$, makes $A$ the complement of the set of
 multiples of the $n_i$, whose logarithmic density exists by Theorem 1 of
 Davenport and Erdős
@@ -59,8 +85,11 @@ proposed counterexample to Problem 486, a sieve with several forbidden
 residues per modulus and no logarithmic density, does not transfer to a
 single residue per modulus, as its card explains
 ([[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/_index|card]]).
-No literature search beyond these sources and no independent review of any
-proof is recorded.
+Beyond these sources, the one literature search recorded is a short search of
+2026-12-05 for an earlier statement of Plasma AI's result, described on its
+claim page. Plasma AI's proof is the only one examined here, by a second reader
+whose report is filed with its claim page; no proof has had a graded
+independent review.
 
 ## Research
 

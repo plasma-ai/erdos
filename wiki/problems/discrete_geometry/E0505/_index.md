@@ -9,7 +9,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 505
@@ -55,7 +55,7 @@ Cite as: T. F. Bloom, Erdős Problem #505, https://www.erdosproblems.com/505.
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/505.lean).
 The proofs are recorded on the claim pages. The release's Lean development,
 built here with its axioms checked, is the acceptance evidence on
-[[problems/discrete_geometry/E0505/claims/2026_09_23_openai|OpenAI's claim page]].
+[[problems/discrete_geometry/E0505/claims/2026_10_06_openai|OpenAI's claim page]].
 Boris Alexeev's repository holds a Lean 4 file, auto-formalized by Aristotle
 (Harmonic) and announced on the erdosproblems.com discussion thread on 3
 February 2026, whose header declares it a formalization of Kahn and Kalai's
@@ -88,7 +88,7 @@ Four results settle it, each with an accepted
   (Electron. J. Combin. 2014, refereed; credited by the erdosproblems.com
   curator for the smallest dimension it records) give 352 points in
   $\mathbb R^{64}$ that need at least 71 parts where 65 are allowed.
-- [[problems/discrete_geometry/E0505/claims/2026_09_23_openai|OpenAI's release]]
+- [[problems/discrete_geometry/E0505/claims/2026_10_06_openai|OpenAI's release]]
   (preprint of 23 September 2026) proves that the compact set of rank-one
   projectors of $\mathbb R^4$, of diameter $\sqrt2$ in the nine-dimensional
   space of trace-one symmetric matrices, is covered by no ten sets of
@@ -180,7 +180,7 @@ diameter one disproves the exact question in dimension 64. Jenrich's
 is a separate solo arXiv manuscript, not the joint EJC publication.
 
 The release's
-[[problems/discrete_geometry/E0505/claims/2026_09_23_openai|nine-dimensional counterexample]]
+[[problems/discrete_geometry/E0505/claims/2026_10_06_openai|nine-dimensional counterexample]]
 replaces finite configurations by the whole compact image of
 $\mathbb{RP}^3$ under $u\mapsto uu^{\mathsf T}$, and replaces the
 Frankl--Wilson counting by topology: a ten-set cover of smaller diameter

@@ -22,7 +22,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-10-15T23:12:24Z
-updated: 2026-10-15T23:12:24Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Difference domains admit no uniform color-losing thinning
@@ -48,7 +48,7 @@ takes $X=\{4^0,\ldots,4^{n-1}\}$, where every relation $a+b=c$ among
 differences is an endpoint triangle, so each triangle-free edge coloring of
 $K_n$ becomes a Schur-free coloring of $D(X)$ and a subset losing a color
 has at most $R_{k-1}(3)-1$ points. Its one premise is the statement of
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|the accepted claim on Problem 183]],
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|the accepted claim on Problem 183]],
 which makes the ratios $(R_k(3)-1)/(R_{k-1}(3)-1)$ unbounded.
 
 ## Scope and reopening

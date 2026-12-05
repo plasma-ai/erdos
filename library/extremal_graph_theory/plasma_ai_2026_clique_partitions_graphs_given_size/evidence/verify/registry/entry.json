@@ -2,7 +2,7 @@
   "abstract": "A Lean proof that f(n, k), the least number such that the edges of every graph with n vertices and k edges can be partitioned into at most f(n, k) cliques, satisfies f(n, k) = n\u00b2 B(k/n\u00b2) + o(n\u00b2) uniformly in 0 \u2264 k \u2264 n(n \u2212 1)/2, for an explicit continuous piecewise-algebraic function B on [0, 1/2]. B(d) = d for d \u2264 1/4; above 1/4 it is the larger of two curves built from explicit dual certificates on split, mixed and two-head graphs. This provides an asymptotic resolution of Erd\u0151s Problem 1017, as posed by Erd\u0151s and as stated by Bloom, who asks for an estimate of f(n, k) for k > n\u00b2/4. The formula is new to our knowledge. The proof passes through the fractional relaxation and proves again, in Lean, the case of the fractional-to-integral transfer of Balogh, He, Krueger, Nguyen and Wigal that it needs.",
   "authors": [
     {
-      "name": "Ryan Pettry"
+      "name": "Plasma AI"
     }
   ],
   "challenge_render": {
@@ -398,13 +398,7 @@
     "repository_role": "substantive-development",
     "responsible_maintainers": [
       {
-        "name": "Ryan Pettry"
-      },
-      {
-        "name": "Jacob Parish"
-      },
-      {
-        "name": "Andrew Turner"
+        "name": "Plasma AI"
       }
     ],
     "result_origin": "original"

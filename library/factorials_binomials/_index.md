@@ -3,7 +3,7 @@ name: factorials_binomials
 title: "Factorials and Binomial Coefficients"
 desc: "Sources filed under Factorials and Binomial Coefficients, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-25T19:10:07Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Factorials and Binomial Coefficients
@@ -220,6 +220,7 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/factorials_binomials/E0684/_index|E0684]]
 - [[number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
   - [[../wiki/problems/factorials_binomials/E0384/_index|E0384]]
+  - [[../wiki/problems/factorials_binomials/E0390/_index|E0390]]
   - [[../wiki/problems/factorials_binomials/E0397/_index|E0397]]
   - [[../wiki/problems/factorials_binomials/E0398/_index|E0398]]
   - [[../wiki/problems/factorials_binomials/E0399/_index|E0399]]

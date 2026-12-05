@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 146
@@ -60,7 +60,7 @@ OpenAI. The announcement attributes the arguments to an internal model, and
 manuscript preparation to humans working with that model.
 
 The claim page
-[[problems/extremal_graph_theory/E0146/claims/2026_08_01_openai|OpenAI's Theorem 1.2]]
+[[problems/extremal_graph_theory/E0146/claims/2026_10_06_openai|OpenAI's Theorem 1.2]]
 records the result, its postings and erdosproblems.com's acceptance, and the
 frontmatter standing is derived from it. The curator's credit is its only
 acceptance evidence (listed as `reviewed`). This is a source-supported solution

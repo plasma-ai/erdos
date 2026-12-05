@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 228
@@ -47,7 +47,7 @@ or audited here. The formal-conjectures file under Formalization states the
 theorem and carries no proof. The OpenAI release of October 2026 claims a
 stronger form, with the ratio of $\lvert P(z)\rvert$ to $\sqrt n$ forced to $1$
 uniformly on the circle. That claim stays pending on
-[[problems/polynomials/E0228/claims/2026_10_05_openai|OpenAI 2026]].
+[[problems/polynomials/E0228/claims/2026_10_06_openai|OpenAI 2026]].
 
 **Source.** [erdosproblems.com/228](https://www.erdosproblems.com/228), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #228,
@@ -98,7 +98,7 @@ the circle, with the same family claimed to answer
 [[problems/polynomials/E1150/_index|Problem 1150]] negatively. The release's
 Lean states only the upper bound and a finite-exponent flatness, not the
 lower bound the question needs, so the claim rests on manuscripts and stays
-`claimed` on [[problems/polynomials/E0228/claims/2026_10_05_openai|its
+`claimed` on [[problems/polynomials/E0228/claims/2026_10_06_openai|its
 page]]; it does not change this problem's standing, which the accepted
 answer already fixes. The complex-coefficient relative, where unimodular
 ultraflat polynomials exist by Kahane's theorem, is

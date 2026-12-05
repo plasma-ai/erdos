@@ -3,7 +3,7 @@ name: covering_systems
 title: "Covering Systems"
 desc: "Sources filed under Covering Systems, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-16T18:48:42Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Covering Systems
@@ -50,6 +50,11 @@ arithmetic progression.
 
 [[covering_systems/chen_2005_disjoint_arithmetic_progressions/_index|chen_2005_disjoint_arithmetic_progressions/]]: Complete historical unrestricted upper bound for disjoint progressions,
 with bounded-exponent counts, prime selection and high-power reduction.
+
+[[covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover/_index|chen_2026_one_residue_class_modulo_each_prime_cover/]]: Wanfang Chen's 2026 manuscript, with a Lean 4 development, claiming that for
+every $k\ge3$ one least residue modulo each prime covers every large integer
+as $r_p+tp$ with $t\ge k$, by a hub prime, a multiplicative semigroup and a
+deterministic sieve; the yes answer claimed for Problem 279.
 
 [[covering_systems/cochrane_1996_covering_congruences_higher_dimensions/_index|cochrane_1996_covering_congruences_higher_dimensions/]]: Constructs a primitive homogeneous cover of the integer plane from an
 explicit twenty-class composite covering system.
@@ -154,6 +159,10 @@ systems of congruences.
 [[covering_systems/simpson_1985_regular_coverings_integers_arithmetic_progressions/_index|simpson_1985_regular_coverings_integers_arithmetic_progressions/]]: Proves Znam's conjecture that any minimal covering of the integers by
 arithmetic progressions has at least f(P)+1 progressions.
 
+[[covering_systems/simpson_1986_exact_coverings_integers_arithmetic_progressions/_index|simpson_1986_exact_coverings_integers_arithmetic_progressions/]]: Bounds the largest prime dividing a modulus of an exact covering in which
+each modulus repeats at most M times; its Lemma 2.3, as later sources cite
+it, shows that equal residues cover the least of the integers.
+
 [[covering_systems/simpson_1997_crittenden_vanden_eynden_coverings/_index|simpson_1997_crittenden_vanden_eynden_coverings/]]: Gives necessary conditions and an explicit size bound for counterexamples
 to the Crittenden–Vanden Eynden conjecture with a lower modulus cutoff.
 
@@ -185,6 +194,10 @@ answers affirmatively a 1980 question of Erdos on forced divisor moduli.
 k 2^n + 1 prime for some n have positive lower density, unless a
 coprimality test modulo the odd part of the modulus fails, when they have
 density zero and the progression comes from a covering system.
+
+[[covering_systems/tao_2026_rogers_theorem_sieving/_index|tao_2026_rogers_theorem_sieving/]]: Tao's blog post restating Rogers' theorem that, for fixed moduli, the
+integers avoiding one class per modulus are densest when every class is
+zero, with a short proof through cyclic groups of prime-power order.
 
 [[covering_systems/zribi_2026_conditional_sharp_estimate_erdos_problem_1190/_index|zribi_2026_conditional_sharp_estimate_erdos_problem_1190/]]: Shows, assuming the sharp asymptotic for the maximum number of disjoint
 residue classes with distinct moduli at most N, that the supremum of
@@ -240,10 +253,13 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/covering_systems/E0002/_index|E0002]]
   - [[../wiki/problems/covering_systems/E0027/_index|E0027]]
   - [[../wiki/problems/covering_systems/E0277/_index|E0277]]
+  - [[../wiki/problems/covering_systems/E0278/_index|E0278]]
 - [[number_theory/canfield_1983_problem_oppenheim_factorisatio_numerorum/_index|canfield_1983_problem_oppenheim_factorisatio_numerorum]]
   - [[../wiki/problems/covering_systems/E0007/_index|E0007]]
 - [[number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
   - [[../wiki/problems/covering_systems/E0273/_index|E0273]]
+  - [[../wiki/problems/covering_systems/E0278/_index|E0278]]
+  - [[../wiki/problems/covering_systems/E0279/_index|E0279]]
 - [[number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
   - [[../wiki/problems/covering_systems/E1190/_index|E1190]]
 - [[number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]

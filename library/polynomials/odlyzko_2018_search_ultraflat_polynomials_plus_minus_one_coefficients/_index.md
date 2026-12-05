@@ -5,7 +5,7 @@ desc: |
   Source record and research digest.
 license: unstated
 created: 2026-09-18T02:59:03Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # Search for Ultraflat Polynomials with Plus and Minus One Coefficients
@@ -75,7 +75,7 @@ after equations (8)--(10)). If true, that conjecture would answer Problem 1150
 affirmatively: any fixed $c<M-1$ would work for all sufficiently large $n$
 after accounting for the factor $\sqrt{(n+1)/n}$. The paper does not prove the
 existence or value of this limit, and the construction recorded on the
-[[../wiki/problems/polynomials/E1150/claims/2026_09_23_openai|accepted claim]],
+[[../wiki/problems/polynomials/E1150/claims/2026_10_06_openai|accepted claim]],
 under which $M_n\to1$, contradicts the conjectured value.
 
 The rigorous comparison results point in the opposite direction and delimit

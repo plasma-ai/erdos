@@ -7,7 +7,7 @@ desc: |
   The R^9 statement is formalized in the release, built and axiom-checked here.
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T01:50:25Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # discrete_geometry/openai_2026_nine_dimensional_counterexample_borsuk_covering_assertion
@@ -83,7 +83,7 @@ diameter $\sqrt2$ with no family of ten subsets covering it each of diameter
 below $\sqrt2$) and `OAI.BorsukNine.main_theorem` and checked their axioms
 (`propext`, `Classical.choice` and `Quot.sound` only); their standing for the
 problem is recorded on
-[[../wiki/problems/discrete_geometry/E0505/claims/2026_09_23_openai|Problem 505's claim page]].
+[[../wiki/problems/discrete_geometry/E0505/claims/2026_10_06_openai|Problem 505's claim page]].
 
 The manuscript is the only member of its family in the release; no companion
 manuscript is listed.
@@ -260,7 +260,7 @@ figures illustrate finite configurations and carry no proof weight.
   which the answer is negative. Theorem 1.1 is the statement the release
   formalizes, built and axiom-checked by the corpus's verification; its
   standing for the problem is recorded on
-  [[../wiki/problems/discrete_geometry/E0505/claims/2026_09_23_openai|Problem 505's claim page]].
+  [[../wiki/problems/discrete_geometry/E0505/claims/2026_10_06_openai|Problem 505's claim page]].
   Corollary 7.1 has no comparator statement and is unverified here.
 - [[../wiki/research/leads/borsuk_dimension_63_public_claims/_index|Public dimension-63 Borsuk claims]]:
   the lead compares finite two-distance constructions claimed to fail

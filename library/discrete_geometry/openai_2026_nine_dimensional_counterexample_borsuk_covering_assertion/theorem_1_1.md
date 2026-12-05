@@ -7,7 +7,7 @@ desc: |
   sqrt(2) and no cover by ten subsets of smaller diameter; formalized in the
   release, built and axiom-checked by the corpus's verification.
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -48,7 +48,7 @@ lists a comparator statement for this theorem; the
 [[discrete_geometry/openai_2026_nine_dimensional_counterexample_borsuk_covering_assertion/_index|card]]
 records the declarations the corpus's verification built and axiom-checked,
 and their standing for the problem is recorded on
-[[../wiki/problems/discrete_geometry/E0505/claims/2026_09_23_openai|Problem 505's claim page]].
+[[../wiki/problems/discrete_geometry/E0505/claims/2026_10_06_openai|Problem 505's claim page]].
 
 **Read depth.** Claims checked: the statement, the definitions it rests on
 (Frobenius norm, trace-one hyperplane, projector) and the statements of
@@ -145,4 +145,4 @@ text or treated there as standard.
   the least such $n$. This theorem is the statement the release formalizes,
   built and axiom-checked by the corpus's verification; its standing for the
   problem is recorded on
-  [[../wiki/problems/discrete_geometry/E0505/claims/2026_09_23_openai|Problem 505's claim page]].
+  [[../wiki/problems/discrete_geometry/E0505/claims/2026_10_06_openai|Problem 505's claim page]].

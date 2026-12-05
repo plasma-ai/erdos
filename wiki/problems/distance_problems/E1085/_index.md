@@ -15,7 +15,7 @@ parts:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 1085
@@ -75,7 +75,7 @@ with the open question whether it is also an upper bound, Lenz's lower bound and
 Erdős's upper bound for $d\ge4$, and the two-sided bound of [ErPa90] for odd
 $d\ge5$. Its planar variant `upper_d2`, the bound $f_2(n)=O(n^{4/3})$, follows
 from the planar power saving, whose Lean proof is recorded on
-[[problems/distance_problems/E1085/claims/2026_09_23_openai|its claim page]].
+[[problems/distance_problems/E1085/claims/2026_10_06_openai|its claim page]].
 The file has no statement of the problem's question in every dimension.
 
 ## Current assessment
@@ -88,7 +88,7 @@ problem, [[problems/distance_problems/E0090/_index|Problem 90]]: the lower
 side is the fixed-power constructions $f_2(n)>n^{1+c}$ along unbounded
 sequences of sizes recorded on that page, above Erdős's lattice bound
 $n^{1+c/\log\log n}$, and the upper side is
-[[problems/distance_problems/E1085/claims/2026_09_23_openai|OpenAI's power
+[[problems/distance_problems/E1085/claims/2026_10_06_openai|OpenAI's power
 saving]], an accepted partial claim: $f_2(n)\le Cn^{\beta}$ for every $n$
 with absolute constants $C>0$ and $\beta<4/3$, a fixed power below the
 $O(n^{4/3})$ bound of [SST84], accepted on the Lean declaration that this
@@ -149,7 +149,7 @@ that the planar lower bound be updated after the solution of Problem 90.
 ## Progress
 
 For $d=2$,
-[[problems/distance_problems/E1085/claims/2026_09_23_openai|OpenAI's Theorem
+[[problems/distance_problems/E1085/claims/2026_10_06_openai|OpenAI's Theorem
 1.1]] gives $f_2(n)\le Cn^{\beta}$ for every $n\ge0$ with absolute $C>0$ and
 $1\le\beta<4/3$, improving the exponent $4/3$ of [SST84] by a fixed amount;
 its introduction outlines the proof as a point--circle incidence argument

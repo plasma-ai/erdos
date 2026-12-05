@@ -3,7 +3,7 @@ name: research/schur_number_growth/signed_cube_reduction
 title: Signed cubes as a sufficient condition for exponential Schur growth
 desc: A linear lower bound for signed-cube colorings would give exponential Schur growth. The relation to sum-free colorings of finite vector spaces remains useful although uniform Bohr-cell avoidance is refuted by a sparse slice.
 created: 2026-10-15T23:02:04Z
-updated: 2026-10-17T22:11:11Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Signed cubes as a sufficient condition for exponential Schur growth
@@ -100,7 +100,7 @@ $\chi_r$-coloring of $K_{2^r}$, so $2^r<R_{\chi_r}(3)$. With
 $R_k(3)\le ek!+1$, the classical bound that
 [[../library/ramsey_theory/eliahou_2020_adaptive_upper_bound_ramsey_numbers_r_3_3/_index|Eliahou's card]]
 records, this gives $\chi_r\ge(1-o(1))\,r\log2/\log r$. By
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|the accepted claim on Problem 183]],
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|the accepted claim on Problem 183]],
 $R_k(3)^{1/k}\to\infty$, so no argument through general triangle-free
 colorings can give more than $o(r)$: they need only $o(r)$ colors on
 $K_{2^r}$, and L264 asks whether invariance under differences forces

@@ -5,7 +5,7 @@ desc: "Source notes and audits of claimed flatness proofs for Littlewood polynom
 tags: []
 sources: []
 created: 2026-09-21T23:49:04Z
-updated: 2026-10-08T14:21:57Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Littlewood polynomial flatness
@@ -23,7 +23,7 @@ updated: 2026-10-08T14:21:57Z
 ## Where things stand
 
 **Disproved.** For length $N=n+1$, the OpenAI release's construction
-([[problems/polynomials/E1150/claims/2026_09_23_openai|claim page]])
+([[problems/polynomials/E1150/claims/2026_10_06_openai|claim page]])
 gives, for every $\eta>0$ and every large $N$, Littlewood polynomials
 with $\|P\|_\infty\le(1+\eta)\sqrt N$, so no uniform gap exists.
 The [source audits](source_proof_audit.md) and

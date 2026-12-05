@@ -7,7 +7,7 @@ desc: |
   nondecreasing shift tending to infinity and eventually at most log n.
 license: Apache-2.0
 created: 2026-10-20T18:35:14Z
-updated: 2026-10-23T17:38:29Z
+updated: 2026-12-05T03:56:21Z
 ---
 
 # Divisor counts of shifted factorials
@@ -34,10 +34,9 @@ has the same proof inputs. Acceptance covers the formalization's statements
 and kernel proofs. The formalization is released under the Apache License 2.0,
 read in the archive's root `LICENSE` on 2026-10-22, whose copyright line is
 left as the license's template placeholder. The repository's
-`formalization.yaml` credits
-Jacob Parish as the formalization's author and records assistance from Claude
-Code, model `claude-opus-5-5`, with parallel proof development. The project
-claim is attributed to Plasma AI.
+`formalization.yaml` names a member of Plasma AI's staff as the formalization's
+author and records assistance from Claude Code, model `claude-opus-5-5`, with
+parallel proof development. The project claim is attributed to Plasma AI.
 
 The main result is
 [[arithmetic_functions/plasma_ai_2026_divisor_counts_shifted_factorials/density_theorem|density for every monotone shift bounded by the logarithm]].

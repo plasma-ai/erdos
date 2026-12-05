@@ -20,7 +20,7 @@ links:
   kind: preprint
   date: 2024-01-17
 created: 2026-10-07T10:53:17Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -43,4 +43,4 @@ equivalent, since finitely many steps join the origin to any Gaussian prime.
 the comment "The width of the moat was not correctly computed". The claim
 was never accepted: the erdosproblems.com page, thread and label never mentioned
 it. The problem's standing is unaffected; the negative answer is proved by
-[[problems/number_theory/E0952/claims/2026_09_26_openai|the accepted 2026 claim]].
+[[problems/number_theory/E0952/claims/2026_10_06_openai|the accepted 2026 claim]].

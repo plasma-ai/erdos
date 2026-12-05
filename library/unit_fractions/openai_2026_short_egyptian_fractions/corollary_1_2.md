@@ -4,10 +4,10 @@ title: "Corollary 1.2: log log F(k) has order k"
 desc: |
   The manuscript's claimed two-sided bound ck <= log log F(k) <= Ck for all
   large k, deduced from Theorem 1.1 by splitting a divisor-rich denominator
-  and an injective padding; a claimed partial answer to Problem 148,
-  unverified here.
+  and an injective padding; a claimed answer to Problem 148, read as asking
+  for the order of growth, unverified here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 ***
@@ -88,7 +88,8 @@ here.
 ## Bears on
 
 - [[../wiki/problems/unit_fractions/E0148/_index|Problem 148]]: for the page's
-  $F(k)$ (the same definition), a claimed partial answer fixing the order of
+  $F(k)$ (the same definition), a claimed answer to the order of growth,
+  which the page reads the question as asking for, fixing the order of
   $\log\log F(k)$ as $k$; it would remove the $1/\log k$ from the recorded
   lower bound $\exp(\exp(ck/\log k))$ while its upper bound $k^{2^k-1}$ is
   weaker than the recorded Elsholtz--Planitzer bound $E^{(2/5+o(1))2^k}$.

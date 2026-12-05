@@ -5,7 +5,7 @@ desc: |
   Links the review of 2026-10-12 that carries the release's Lean bound on
   Jacobsthal's function to Problem 687's covering function.
 created: 2026-10-13T05:29:01Z
-updated: 2026-12-04T06:41:54Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 # Review of the covering-function deduction
@@ -29,4 +29,7 @@ review the manuscript's prose proof, its Theorem 1.2 or the declaration
 `erdos_970_iterated_log`, and it confers no numerical tier.
 
 Edits to the filed record: the report's private working paths are replaced by
-plain descriptions; no repository path, scope, date or verdict changes.
+plain descriptions, and the claim pages of Problems 687 and 970 are named by
+their present paths (each `2026_10_06_openai.md`; both were named
+`2026_09_25_openai.md` when the report was written); no scope, date or verdict
+changes.

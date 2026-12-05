@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T10:49:17Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 929
@@ -73,9 +73,9 @@ arbitrary primes, taken at $r=\pi(x)$, and it remains the best refereed lower
 bound. The best claimed lower bound is $S(k)\gg k^{1/2}\log k$, with an
 unspecified constant: the inversion of $Y(x)\ll x^2/(\log x)^2$, which is
 pending, not refereed, on Problem 687
-([[problems/integer_sequences/E0687/claims/2026_09_25_openai|its claim page]])
+([[problems/integer_sequences/E0687/claims/2026_10_06_openai|its claim page]])
 and rests on the Lean bound for Jacobsthal's function of the OpenAI release of
-25 September 2026. If that claim stands, it answers yes Erdős's request in
+6 October 2026. If that claim stands, it answers yes Erdős's request in
 [Er79d] p. 79 for $B(n)>Cn^{1/2}$ for every $C$; the exponent stays $1/2$
 (Current assessment).
 
@@ -250,10 +250,10 @@ $$
 
 smaller than (ii) by the factor $(\log_3k)^2/\log_2k$, which tends to $0$.
 (vi) The pending partial claim on Problem 687
-([[problems/integer_sequences/E0687/claims/2026_09_25_openai|its claim page]])
+([[problems/integer_sequences/E0687/claims/2026_10_06_openai|its claim page]])
 gives $Y(x)\le C_0x^2/(\log x)^2$ for every $x\ge2$, with an absolute but
 unspecified $C_0$: the Lean declaration `erdos_970_quadratic` of the OpenAI
-release of 25 September 2026, $h(k)\le C_0'k^2$ for Jacobsthal's function,
+release of 6 October 2026, $h(k)\le C_0'k^2$ for Jacobsthal's function,
 with $Y(x)\le h(\pi(x))-1$ and Chebyshev's bound, a step that is reviewed
 there and not formalized. At $x=S(k)$ this gives
 $k\le Y(x)\le C_0x^2/(\log x)^2$, so $x\ge(k/C_0)^{1/2}\log x$; since

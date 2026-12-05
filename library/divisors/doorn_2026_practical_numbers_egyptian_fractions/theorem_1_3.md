@@ -6,7 +6,7 @@ desc: |
   in some k-term decomposition of one, for large k; claimed, bears on
   Problem 293.
 created: 2026-09-28T03:05:00Z
-updated: 2026-11-27T01:08:16Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -72,6 +72,6 @@ Problem 293 was empty on 2026-09-27); the Lean file was not built here.
   by a doubly exponential one, the growth Erdős and Graham raised as a
   possibility; not adopted as proved, and implied for large $k$ by the
   accepted $v(k)\ge e^{e^{k/600}}$ of
-  [[../wiki/problems/unit_fractions/E0293/claims/2026_09_25_openai|the OpenAI release's Corollary 1.3]].
+  [[../wiki/problems/unit_fractions/E0293/claims/2026_10_06_openai|the OpenAI release's Corollary 1.3]].
 - [[../wiki/problems/divisors/E0018/_index|Problem 18]]: an application of the construction
   behind the first question.

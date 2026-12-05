@@ -21,7 +21,7 @@ links:
   kind: discussion
   date: 2026-02-04
 created: 2026-10-07T12:03:40Z
-updated: 2026-10-08T03:54:33Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -57,7 +57,7 @@ polynomials and post no answer to this problem.
 
 **Depends on.** No page of this wiki for the claim itself; the rejection
 below rests on the accepted
-[[problems/polynomials/E1150/claims/2026_09_23_openai|OpenAI 2026]] page.
+[[problems/polynomials/E1150/claims/2026_10_06_openai|OpenAI 2026]] page.
 
 **Rejection.** The claim is rejected on three grounds. In the thread, on
 2026-02-04, the erdosproblems.com curator, Thomas F. Bloom, replied that the

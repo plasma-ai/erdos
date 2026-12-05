@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:25Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 4
@@ -44,7 +44,7 @@ which the curator credits in the commentary and expounds on erdosproblems.com.
 [[problems/primes/E0004/claims/1938_10_01_rankin|Rankin's 1938 bound]], refereed
 in the Journal of the London Mathematical Society, is an accepted partial result
 for every $C$ below $1/3$. Two claims are pending:
-[[problems/primes/E0004/claims/2026_09_03_openai|a further strengthening by OpenAI]]
+[[problems/primes/E0004/claims/2026_10_06_openai|a further strengthening by OpenAI]]
 and
 [[problems/primes/E0004/claims/2026_08_26_alexeev|a Lean proof in Boris Alexeev's lean-proofs repository]].
 
@@ -93,7 +93,7 @@ recorded on
 module formalizing the 2026 manuscript is recorded on
 [[problems/primes/E0004/claims/2026_08_26_dottedcalculator|that claim page]];
 OpenAI's repository formalizing its own 2026 note is recorded on
-[[problems/primes/E0004/claims/2026_09_03_openai|its claim page]]. This corpus
+[[problems/primes/E0004/claims/2026_10_06_openai|its claim page]]. This corpus
 has built none of them.
 
 ## Progress

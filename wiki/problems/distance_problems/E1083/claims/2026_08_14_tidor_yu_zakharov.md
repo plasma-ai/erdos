@@ -23,7 +23,7 @@ links:
   kind: discussion
   date: 2026-08-17
 created: 2026-10-07T11:53:37Z
-updated: 2026-10-07T21:38:27Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -47,7 +47,7 @@ general-space context, on the page of
 **Covers.** The case $d=3$ of the question whether $f_d(n)=n^{2/d-o(1)}$.
 Nothing is claimed for $d\ge4$, and the $o(1)$ in the exponent is not
 removed; the release preprint recorded on
-[[problems/distance_problems/E1083/claims/2026_09_23_openai|OpenAI's claim
+[[problems/distance_problems/E1083/claims/2026_10_06_openai|OpenAI's claim
 page]] claims the constant-factor bound $f_d(n)\gg_d n^{2/d}$ for every
 $d\ge3$, which would supersede this result.
 

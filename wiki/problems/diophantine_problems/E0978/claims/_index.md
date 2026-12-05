@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 978, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-10-14T01:01:57Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/diophantine_problems/E0978/claims
@@ -38,7 +38,7 @@ is $4$-power-free.
 density of squarefree values for monic irreducible polynomials of degree $2q$
 whose field has a Galois subfield of degree $q$. This class includes $n^4+2$.
 
-[[problems/diophantine_problems/E0978/claims/2026_09_24_openai|2026_09_24_openai]]: OpenAI's release proves that an irreducible integer polynomial of degree
+[[problems/diophantine_problems/E0978/claims/2026_10_06_openai|2026_10_06_openai]]: OpenAI's release proves that an irreducible integer polynomial of degree
 $k\geq4$ with no fixed prime $(k-2)$-th power divisor takes $(k-2)$-power-free
 values on a set of positive density. So $n^4+2$ is squarefree infinitely
 often.

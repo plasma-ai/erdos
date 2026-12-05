@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:37:29Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 219
@@ -90,7 +90,7 @@ as its formal proof since 2026-09-13; it is carried as formalization links on
 the Green–Tao claim page, and this corpus has not built or audited it. A second
 route, the reciprocal-sum theorem of the OpenAI release manuscript of 23
 September 2026 applied to the primes, is accepted on
-[[problems/additive_combinatorics/E0219/claims/2026_09_23_openai|its claim page]]:
+[[problems/additive_combinatorics/E0219/claims/2026_10_06_openai|its claim page]]:
 the release's `manuscriptReciprocalProgressionTheorem` states that every set of
 naturals with divergent reciprocal sum contains $k$-term progressions with
 positive common difference for every $k$, and Mathlib's

@@ -6,7 +6,7 @@ desc: |
   triangle, so triangle-free edge colorings become Schur-free colorings of
   difference domains and no proportion of the vertices survives a color.
 created: 2026-10-15T23:12:24Z
-updated: 2026-10-15T23:12:24Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -16,7 +16,7 @@ We refute
 the notation of its statement. A coloring of $D(X)$ is Schur-free when no
 class contains $a$, $b$ and $a+b$, with $a=b$ allowed. The only outside
 premise is the statement of
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|the accepted claim on Problem 183]],
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|the accepted claim on Problem 183]],
 $R_k(3)\ge(ck^{1/3}/\log k)^k$ for every $k\ge2$, used only at the
 statement interface. The argument is author-recorded by Plasma AI.
 

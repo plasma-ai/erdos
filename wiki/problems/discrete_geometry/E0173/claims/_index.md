@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 173, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-11-26T05:27:43Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # problems/discrete_geometry/E0173/claims
@@ -31,8 +31,8 @@ congruent copy of every triangle, collinear triples of distinct points
 included, except at most one, which if present is equilateral, building on
 OpenAI's 2026 plane-coloring manuscript. It is accepted on Plasma AI's
 rebuild, Comparator check and kernel replay of its Lean formalization, a
-graded review of the formal statements, and the sign-off of Jacob Parish at
-Plasma AI; the whole conclusion is tier 1.
+graded review of the formal statements, and the sign-off of Plasma AI; the whole
+conclusion is tier 1.
 
 [[problems/discrete_geometry/E0173/claims/2026_11_09_bernshteyn_kaul|2026_11_09_bernshteyn_kaul]]: Rauch-Müller and Sagdeev's preprint, submitted to arXiv on 9 November
 2026, reports in a footnote a proof by Anton Bernshteyn and Hemanshu Kaul,

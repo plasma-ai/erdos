@@ -1,6 +1,6 @@
 ---
 name: research/leads/two_colour_triples_stepping_up/higher_uniformity_transfer
-title: The conditional two-colour transfer from triples to higher uniformity
+title: The conditional two-color transfer from triples to higher uniformity
 desc: |
   A complete two-colour stepping-up argument for k >= 3, with vertex order
   2^N and forbidden size 2n+k-4, and its conditional implication from a
@@ -8,10 +8,10 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-16T15:39:01Z
-updated: 2026-10-16T15:39:01Z
+updated: 2026-12-05T02:48:09Z
 ---
 
-# The conditional two-colour transfer from triples to higher uniformity
+# The conditional two-color transfer from triples to higher uniformity
 
 ***
 

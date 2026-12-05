@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 230
@@ -71,7 +71,7 @@ GPT-5.6 Sol as formal authors (`Erdos230.not_erdos_230`); this corpus has not
 built or checked it, and that file is a formalization link on the Kahane claim
 page, which records the details. The release's declaration
 `OAI.AsymptoticallyMinimalLittlewood.main`, built and audited here, is recorded
-on [[problems/polynomials/E0230/claims/2026_09_23_openai|its claim page]].
+on [[problems/polynomials/E0230/claims/2026_10_06_openai|its claim page]].
 
 ## Current assessment
 
@@ -86,7 +86,7 @@ release's construction of 2026 reaches $(1+\eta)\sqrt n$ for every $\eta>0$
 with coefficients $\pm1$ for every large $n$. The three claim pages,
 [[problems/polynomials/E0230/claims/1980_09_01_kahane|Kahane 1980]],
 [[problems/polynomials/E0230/claims/2009_06_30_bombieri_bourgain|Bombieri and Bourgain 2009]]
-and [[problems/polynomials/E0230/claims/2026_09_23_openai|OpenAI 2026]], are
+and [[problems/polynomials/E0230/claims/2026_10_06_openai|OpenAI 2026]], are
 accepted on different evidence: the first two are refereed papers credited by
 the erdosproblems.com curator, and the third rests on this corpus's build of the
 release's Lean declaration and its audit of that declaration's statement,

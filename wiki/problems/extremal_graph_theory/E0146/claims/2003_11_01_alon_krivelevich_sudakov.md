@@ -24,7 +24,7 @@ links:
 - url: https://www.erdosproblems.com/146
   kind: discussion
 created: 2026-10-07T10:56:35Z
-updated: 2026-10-07T21:33:46Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -58,7 +58,7 @@ and the erdosproblems.com commentary credits the case to this paper.
 at most $r$, for every $r\ge1$. It says nothing about the other
 $r$-degenerate bipartite graphs, and the statement fails for some of them:
 OpenAI's Theorem 1.2, on
-[[problems/extremal_graph_theory/E0146/claims/2026_08_01_openai|its claim page]],
+[[problems/extremal_graph_theory/E0146/claims/2026_10_06_openai|its claim page]],
 gives a connected bipartite $2$-degenerate $H$ with
 $\mathrm{ex}(n,H)\ge c\,n^{3/2+\varepsilon}$. The paper's Theorem 3.5, the
 exponent $2-1/4r$ for every bipartite $r$-degenerate $H$, settles no

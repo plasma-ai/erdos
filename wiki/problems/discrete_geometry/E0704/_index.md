@@ -15,7 +15,7 @@ parts:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 704
@@ -120,13 +120,13 @@ release preprint *The Euclidean plane is not five-colorable* (OpenAI Math
 Release, 23 September 2026;
 [[../library/discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/_index|card]])
 proves that $6\le\chi(G_2)\le7$, which is the accepted partial claim on
-[[problems/discrete_geometry/E0508/claims/2026_09_23_openai|Problem 508's
+[[problems/discrete_geometry/E0508/claims/2026_10_06_openai|Problem 508's
 claim page]]. It is a result about the plane alone, claims nothing about the
 growth of $\chi(G_n)$ in $n$, and so gets no claim page here; its transfer
 theorem between arbitrary and measurable colorings is stated for the plane.
 
 Search scope: the erdosproblems.com page and proof-claims thread, and the
-release of 23 September 2026; no further literature search. A search of arXiv's
+release of 6 October 2026; no further literature search. A search of arXiv's
 new mathematics listings found Davies's preprint.
 
 ## Route analysis

@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 293, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:47:56Z
-updated: 2026-11-25T06:43:50Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # problems/unit_fractions/E0293/claims
@@ -21,10 +21,11 @@ author-side Lean file, states that for large $k$ every integer between $2$ and
 $\exp\exp\sqrt{k/(2c_0)}$, where $c_0=14/\log2$, occurs as a denominator in
 some $k$-term decomposition of $1$. So $v(k)$ exceeds that bound.
 
-[[problems/unit_fractions/E0293/claims/2026_09_25_openai|2026_09_25_openai]]: Corollary 1.3 of the OpenAI mathematics release of 25 September 2026 states
+[[problems/unit_fractions/E0293/claims/2026_10_06_openai|2026_10_06_openai]]: Corollary 1.3 of the OpenAI mathematics release of 6 October 2026 states
 $e^{e^{k/600}}\le v(k)\le1+k^{2^{k-1}}$ for large $k$, with the liminf and
-limsup of $\log\log v(k)/k$ between $\log2/257$ and $\log2$. It is accepted as
-a partial answer.
+limsup of $\log\log v(k)/k$ between $\log2/257$ and $\log2$. So
+$\log\log v(k)=\Theta(k)$, the order of growth that the problem is read as
+asking for, and it is accepted on Lean evidence.
 
 [[problems/unit_fractions/E0293/claims/2026_10_10_van_doorn|2026_10_10_van_doorn]]: Does not improve the best known bound ($v(k)\ge e^{e^{k/600}}$, the OpenAI
 release's Corollary 1.3). Wouter van Doorn's forum post of 10 October 2026

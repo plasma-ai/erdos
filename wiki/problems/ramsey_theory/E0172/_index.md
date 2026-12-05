@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 172
@@ -57,7 +57,7 @@ $\mathbb{N}$ with three or more colors was open when that search was made. This
 is a bounded negative finding, not a certificate of openness. After that search,
 the OpenAI release's preprint of 23 September 2026 claimed the full statement
 for every $n$ and every finite coloring. The claim page
-[[problems/ramsey_theory/E0172/claims/2026_09_23_openai|OpenAI 2026]] records it
+[[problems/ramsey_theory/E0172/claims/2026_10_06_openai|OpenAI 2026]] records it
 as claimed, since it is unrefereed and unreviewed, and the third-party Lean
 proof of the statement that formal-conjectures links has not been built or
 audited here. The curator's blog post
@@ -159,7 +159,7 @@ repository credits the theorem to the same preprint and reports a
 build without `sorry` whose theorem uses only the three standard axioms, a
 kernel replay, and Comparator checks in which the Lean kernel and the
 independent checker nanoda accept the proof; the claim page
-[[problems/ramsey_theory/E0172/claims/2026_09_23_openai|OpenAI 2026]]
+[[problems/ramsey_theory/E0172/claims/2026_10_06_openai|OpenAI 2026]]
 describes it. The
 [community database](https://github.com/teorth/erdosproblems/blob/3c68e941162f81d650fc886eed34e58bed3a6a01/data/problems.yaml)
 records the statement as formalized (since 25 November 2025), the problem as
@@ -271,7 +271,7 @@ $2(2^m-1)-m$ expressions distinct apart from the shared singletons. This is
 the problem's statement for every $n$. The manuscript is carded at
 [[../library/ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/_index|openai_2026_monochromatic_finite_sums_products_positive_integers]]
 and recorded on the claim page
-[[problems/ramsey_theory/E0172/claims/2026_09_23_openai|OpenAI 2026]]: a
+[[problems/ramsey_theory/E0172/claims/2026_10_06_openai|OpenAI 2026]]: a
 release preprint, unrefereed, whose release has no Lean statement of the
 theorem, and with no independent review known; its proofs are not checked here.
 A third-party Lean proof of the statement, linked by formal-conjectures on 11

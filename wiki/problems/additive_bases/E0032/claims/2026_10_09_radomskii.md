@@ -25,7 +25,7 @@ links:
   kind: preprint
   date: 2026-11-01
 created: 2026-11-25T07:33:24Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -87,7 +87,7 @@ rewording of the same text) state Theorem 1.1 and the corollary and argue the
 deduction from that lemma. Version 3, retitled and expanded to 32 pages, adds
 a proof of the lemma in Section 3. It adapts the truncated divisor-sum weights
 of OpenAI's preprint *Improved Long Gaps Between Primes*, recorded on
-[[problems/primes/E0004/claims/2026_09_03_openai|Problem 4's claim page]],
+[[problems/primes/E0004/claims/2026_10_06_openai|Problem 4's claim page]],
 to shifts of large absolute value, after discarding the auxiliary primes that
 divide differences of shifts. The bound is the same in all three versions.
 

@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:36:40Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 928
@@ -41,7 +41,7 @@ the theorem in Lean. This corpus built that Lean with only the three standard
 axioms, and its fingerprint is identical to the release's comparator challenge.
 The statement audit found it exact, and the elementary bridge to the Statement's
 strict inequalities is stated on the claim page. So the claim is accepted on
-[[problems/arithmetic_functions/E0928/claims/2026_09_24_openai|OpenAI 2026]],
+[[problems/arithmetic_functions/E0928/claims/2026_10_06_openai|OpenAI 2026]],
 and the problem stands solved. No outside review is known.
 
 Wang [Wa21] proved the density under the Elliott–Halberstam conjecture for

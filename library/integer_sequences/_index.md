@@ -3,7 +3,7 @@ name: integer_sequences
 title: "Sequences and Densities of Integers"
 desc: "Sources filed under Sequences and Densities of Integers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T00:03:29Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Sequences and Densities of Integers
@@ -121,6 +121,11 @@ after the simpler estimate (6), g(n) < (1 + λ) n^(1/2) + o(n^(1/2)) with
 
 [[integer_sequences/chojecki_2026_distinct_consecutive_products/_index|chojecki_2026_distinct_consecutive_products/]]: Claims a density-one set of integers whose distinct consecutive blocks all
 have distinct products, answering a question of Erdos and Graham.
+
+[[integer_sequences/chojecki_2026_erdos_problem_489_extended_limit_theorem/_index|chojecki_2026_erdos_problem_489_extended_limit_theorem/]]: Claims that, when |A∩[1,x]| = o(x^{1/2}), the mean squared gap of the
+integers divisible by no member of A has a limit in [0,+∞] equal to
+1 + 2 Σ q_A(h), and that it is finite for pairwise coprime A whose
+semigroup has index in (0,1).
 
 [[integer_sequences/chojecki_2026_second_term_strongly_2_primitive_sets/_index|chojecki_2026_second_term_strongly_2_primitive_sets/]]: A five-page manuscript hosted at ulam.ai proving that the largest subset of
 one through n in which no member divides the product of two others has size
@@ -792,12 +797,14 @@ Explicit links to this subject's problems support these cross-references.
 - [[number_theory/erdos_1961_unsolved_problems/_index|erdos_1961_unsolved_problems]]
   - [[../wiki/problems/integer_sequences/E0487/_index|E0487]]
   - [[../wiki/problems/integer_sequences/E0488/_index|E0488]]
+  - [[../wiki/problems/integer_sequences/E0489/_index|E0489]]
   - [[../wiki/problems/integer_sequences/E0490/_index|E0490]]
 - [[number_theory/erdos_1965_recent_advances_current_problems_number_theory/_index|erdos_1965_recent_advances_current_problems_number_theory]]
   - [[../wiki/problems/integer_sequences/E0487/_index|E0487]]
   - [[../wiki/problems/integer_sequences/E0540/_index|E0540]]
   - [[../wiki/problems/integer_sequences/E0968/_index|E0968]]
   - [[../wiki/problems/integer_sequences/E0970/_index|E0970]]
+  - [[../wiki/problems/integer_sequences/E0971/_index|E0971]]
   - [[../wiki/problems/integer_sequences/E0985/_index|E0985]]
 - [[number_theory/erdos_1966_szamelmeleti_megjegyzesek/_index|erdos_1966_szamelmeleti_megjegyzesek]]
   - [[../wiki/problems/integer_sequences/E0488/_index|E0488]]
@@ -926,6 +933,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/integer_sequences/E0695/_index|E0695]]
   - [[../wiki/problems/integer_sequences/E0770/_index|E0770]]
   - [[../wiki/problems/integer_sequences/E0980/_index|E0980]]
+- [[primes/leung_2024_moments_primes_progressions_large_modulus/_index|leung_2024_moments_primes_progressions_large_modulus]]
+  - [[../wiki/problems/integer_sequences/E0971/_index|E0971]]
 - [[primes/maynard_2016_large_gaps_between_primes/_index|maynard_2016_large_gaps_between_primes]]
   - [[../wiki/problems/integer_sequences/E0689/_index|E0689]]
 - [[primes/mccorvie_2026_lean_formalization_masullo_music_primes/_index|mccorvie_2026_lean_formalization_masullo_music_primes]]

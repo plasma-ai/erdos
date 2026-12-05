@@ -21,7 +21,7 @@ links:
 - url: https://doi.org/10.7169/facm/2016.55.2.5
   kind: paper
 created: 2026-11-20T17:51:57Z
-updated: 2026-11-29T04:08:45Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 ***
@@ -54,7 +54,7 @@ range.
 hypothesis for every Dirichlet $L$-function]] discharges the hypothesis
 of McGown, Treviño and Trudgian's theorem.
 
-**Standing.** Claimed, with the sign-off of Jacob Parish at Plasma AI pending.
-The claim rests on the refereed papers and the finite check, which together
-cover every prime in the modified Statement. The page is named by the day
-arXiv records for the preprint's first version, 21 August 2015 (UTC).
+**Standing.** Claimed, with the sign-off of Plasma AI pending. The claim rests
+on the refereed papers and the finite check, which together cover every prime in
+the modified Statement. The page is named by the day arXiv records for the
+preprint's first version, 21 August 2015 (UTC).

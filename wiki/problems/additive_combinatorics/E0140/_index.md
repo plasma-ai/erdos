@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:35:19Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 140
@@ -37,7 +37,7 @@ page lists no `refereed` evidence. The frontmatter standing derives from this
 claim. A second route is the September 2026 release preprint of OpenAI, with a
 Lean library two of whose declarations combine to prove the problem at $k=3$. It
 is accepted on
-[[problems/additive_combinatorics/E0140/claims/2026_09_23_openai|its claim page]]
+[[problems/additive_combinatorics/E0140/claims/2026_10_06_openai|its claim page]]
 on those declarations, which this corpus's verification built and axiom-checked.
 No comparator challenge pins them, and the preprint itself is unreviewed. The
 erdosproblems.com commentary adds that [ErGr80] and [Er81] conjecture the same
@@ -90,7 +90,7 @@ https://www.erdosproblems.com/140, accessed 2026-10-07.
 - [OAI26] OpenAI, Quasipolynomial Bounds for Arithmetic Progressions.
   OpenAI Math Release preprint, 23 September 2026 (family 159, with a Lean
   library); see the
-  [[problems/additive_combinatorics/E0140/claims/2026_09_23_openai|claim page]].
+  [[problems/additive_combinatorics/E0140/claims/2026_10_06_openai|claim page]].
   Library home:
   [[../library/additive_combinatorics/openai_2026_quasipolynomial_bounds_arithmetic_progressions/_index|openai_2026_quasipolynomial_bounds_arithmetic_progressions]].
 
@@ -119,7 +119,7 @@ revision with the toolchain `leanprover/lean4:v4.34.1` and found each to use
 only `propext`, `Classical.choice` and `Quot.sound`; no comparator challenge
 pins either, and their statements were audited against the problem, so the
 release's Lean gives `formalized` evidence on its
-[[problems/additive_combinatorics/E0140/claims/2026_09_23_openai|claim page]],
+[[problems/additive_combinatorics/E0140/claims/2026_10_06_openai|claim page]],
 where the one-line combination is stated. The suffix gives no `formalized`
 evidence.
 

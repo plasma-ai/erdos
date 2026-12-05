@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 4, one per claimant's result; the problem's s
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/primes/E0004/claims
@@ -40,7 +40,7 @@ DottedCalculator proves prime gaps of order
 $\log n\log\log n/\log\log\log\log n$, beyond the question's bound. The result
 is credited by the curator.
 
-[[problems/primes/E0004/claims/2026_09_03_openai|2026_09_03_openai]]: A short OpenAI note attributing its proof to GPT 6 Astra claims that the
+[[problems/primes/E0004/claims/2026_10_06_openai|2026_10_06_openai]]: A short OpenAI note attributing its proof to GPT 6 Astra claims that the
 largest prime gap below $X$ exceeds a constant times
 $\log X(\log\log X)^2\log\log\log\log X/(\log\log\log X)^2$. The claim is
 pending.

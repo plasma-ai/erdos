@@ -3,14 +3,16 @@ name: problems/unit_fractions/E0148
 title: Problem 148
 desc: |
   Asks for good estimates of $F(k)$, the number of ways to write $1$ as a sum of
-  reciprocals of $k$ distinct positive integers.
+  reciprocals of $k$ distinct positive integers. Read as asking for the order of
+  growth, it is answered by Corollary 1.2 of the OpenAI release (2026),
+  $\log\log F(k)=\Theta(k)$, accepted on Lean evidence.
 tags:
 - Number theory
 - Unit fractions
-status: open
-claim: none
+status: solved
+claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T11:32:11Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 148
@@ -33,18 +35,29 @@ $F(k)$.
 **Formulation.** A solution is a set of $k$ distinct positive integers whose
 reciprocals sum to $1$, counted once; $n_1=1$ occurs only for $k=1$, so
 $F(1)=1$, $F(2)=0$ and $F(3)=1$ (the set $\{2,3,6\}$). The question is about
-the growth of $F(k)$ as $k\to\infty$. It counts representations of a fixed
-length $k$; the number of subsets of $\{1,\ldots,N\}$ with reciprocal sum
-$1$, a count with a denominator cutoff and no length restriction, is
-[[problems/unit_fractions/E0297/_index|Problem 297]] and is not $F(k)$.
+the growth of $F(k)$ as $k\to\infty$, and "good estimates" is read as asking for
+its order of growth, as erdosproblems.com's commentary reads it: the
+erdosproblems.com page, read on 2026-11-25 (last edited 16 October 2026), says
+that the bound $\log\log F(k)\gg k$ determines "the order of growth of $F(k)$ up
+to constant factors". For this doubly exponential count the order of growth is
+the order of $\log\log F(k)$, and the accepted theorem $\log\log F(k)=\Theta(k)$
+gives it (see Status). Still unknown are an asymptotic formula, $F(k)$ itself
+up to constant factors and the constant in $\log\log F(k)$. $F(k)$ counts
+representations of a fixed length $k$; the number of subsets of
+$\{1,\ldots,N\}$ with reciprocal sum $1$, a count with a denominator cutoff and
+no length restriction, is [[problems/unit_fractions/E0297/_index|Problem 297]]
+and is not $F(k)$.
 
-**Status.** Labeled open on erdosproblems.com: the label was OPEN (page last
-edited 27 September 2025), with no proof claim on its tab. The order of the
-double logarithm is fixed: $ck\le\log\log F(k)\le Ck$ for all large $k$. This is
-Corollary 1.2 of the OpenAI mathematics release's manuscript of 25 September
-2026
-([[problems/unit_fractions/E0148/claims/2026_09_25_openai|its claim page]]). The
-curator's blog post
+**Status.** Solved, as an order of growth: $\log\log F(k)=\Theta(k)$, that is,
+$ck\le\log\log F(k)\le Ck$ for all large $k$, the order that the question is
+read as asking for (see Formulation). This is Corollary 1.2 of the OpenAI
+mathematics release's manuscript of 25 September 2026, which the release also
+proves in Lean
+([[problems/unit_fractions/E0148/claims/2026_10_06_openai|its claim page]]). The
+lower half is new and replaces the published bound $\exp(\exp(ck/\log k))$. The
+upper half was known from explicit bounds of the form $c^{2^k}$. The best of
+these are due to Browning and Elsholtz and to Elsholtz and Planitzer (see Upper
+bound below). The curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the release's claims on this problem and on Problems 293
 and 304, as claims and not an endorsement, and says that their proofs have been
@@ -54,14 +67,10 @@ for the length and number of unit fraction representations* (14 October 2026,
 2026-11-25) presents a shorter human-written proof of the lower half, its
 Theorem 2, as an exposition and simplification of the release's proofs (see
 Lower bound below). The erdosproblems.com page, read on 2026-11-25 (last edited
-16 October 2026), lists the note as the problem's proof exposition and says that
-the bound $\log\log F(k)\gg k$ determines "the order of growth of $F(k)$ up to
-constant factors". The lower half is new and replaces the published bound
-$\exp(\exp(ck/\log k))$. The upper half was known from explicit bounds of the
-form $c^{2^k}$. The best of these are due to Browning and Elsholtz and to
-Elsholtz and Planitzer (see Upper bound below). No asymptotic formula, no
-estimate of $F(k)$ itself up to constant factors and no value of the constant in
-$\log\log F(k)$ is known.
+16 October 2026), lists the note as the problem's proof exposition. Bloom's
+catalog labeled the problem OPEN (page last edited 27 September 2025), with no
+proof claim on its tab. No asymptotic formula, no estimate of $F(k)$ itself up
+to constant factors and no value of the constant in $\log\log F(k)$ is known.
 
 **Source.** [erdosproblems.com/148](https://www.erdosproblems.com/148), accessed
 2026-09-17: the problem page (OPEN; last edited 27 September 2025; source keys
@@ -129,16 +138,18 @@ constant it calls the Vardi constant, attributed to Elsholtz and Planitzer
 $\exp(\exp((\log c)\,k/\log k+\log\log2))$, the shape of Konyagin's bound; the
 upper bound's constant is discussed below.
 
-**Claims.** Four claim pages, each partial and proved; three are accepted:
+**Claims.** Four claim pages, each proved; three are accepted:
 [[problems/unit_fractions/E0148/claims/2014_01_01_konyagin|Konyagin's lower
 bound]] and
 [[problems/unit_fractions/E0148/claims/2020_12_10_elsholtz_planitzer|Elsholtz
-and Planitzer's upper bound]], both on their refereed publication (see Lower
-bound and Upper bound below), and
-[[problems/unit_fractions/E0148/claims/2026_09_25_openai|the OpenAI release's
-Corollary 1.2 (25 September 2026)]], on `formalized` evidence:
+and Planitzer's upper bound]], both partial and both on their refereed
+publication (see Lower bound and Upper bound below), and
+[[problems/unit_fractions/E0148/claims/2026_10_06_openai|the OpenAI release's
+Corollary 1.2 (25 September 2026)]], full, on `formalized` evidence:
 $ck\le\log\log F(k)\le Ck$ for all $k\ge k_0$, the constants not made explicit.
-That page states what is and is not covered, names the two Lean declarations the
+This is the order of growth that the Formulation reads the question as asking
+for, so this claim settles the problem. That page states what the theorem gives
+and what is still unknown, names the two Lean declarations the
 corpus's verification built, their axioms and the comparator challenge that pins
 them; the manuscript is unrefereed, unreviewed outside the repository and
 attributed by the release to an internal model. Its lower half replaces the
@@ -261,7 +272,8 @@ constant does not match Konyagin's theorem; see the
 Elsholtz and Planitzer's 2020 paper, arXiv:1805.02945v1, p. 1, states it as
 $E^{(5/24+\varepsilon)2^k}$ with $u_1=1$).
 
-**The gap.** $\log F(k)$ lies between $\exp(ck)$ and
+**The gap.** The order of $\log\log F(k)$ is settled; its constant is not.
+$\log F(k)$ lies between $\exp(ck)$ and
 $(\tfrac5{24}+o(1))2^k\log E$ for large $k$ (Browning and Elsholtz's bound as
 the later papers restate it; $(\tfrac15+o(1))2^k\log E$ if Corollary 3(2) is
 read with $u_1=1$), so $\log\log F(k)/k$ is eventually between $c$ and
@@ -311,7 +323,7 @@ and with OEIS A006585, which erdosproblems.com links together with A076393. A
 computation of finitely many values settles nothing in an estimate
 question, so it has no claim page.
 
-**Search scope (2026-09-17 UTC).** The status rests on these routes; none
+**Search scope (2026-09-17 UTC).** The search covered these routes; none
 had found a proof of an asymptotic formula, an improved bound or a proof claim.
 The release's manuscript of 25 September 2026, recorded under Claims, postdates
 this search.
@@ -342,14 +354,14 @@ Not searched: MathSciNet, zbMATH, Google Scholar full text, X. Not held:
 Browning--Elsholtz 2011, Sándor 2003, the journal versions of [ElPl21] and
 [El16], the English translation of [Ko14].
 
-**Proof coverage.** Nothing establishes a status other than open, so there is no
-resolving proof to compile. The release's partial claim rests on its Lean
-development, built and audited by the corpus's verification as its page records,
-with its prose proof recorded for structure only on the source card. The two
-published bounds, accepted on their refereed publication, are recorded at
-statement level on their result pages; Konyagin's printed proof has the known
-false step, and the proof of Elsholtz--Planitzer's corollary is delegated to
-earlier papers not held. No proof has been rewritten or independently reviewed.
+**Proof coverage.** The status rests on the release's claim, and that claim
+rests on its Lean development, built and audited by the corpus's verification as
+its page records, with its prose proof recorded for structure only on the source
+card. The two published bounds, accepted on their refereed publication, are
+recorded at statement level on their result pages; Konyagin's printed proof has
+the known false step, and the proof of Elsholtz--Planitzer's corollary is
+delegated to earlier papers not held. No proof has been rewritten or
+independently reviewed.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T05:55:22Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 604
@@ -47,12 +47,12 @@ https://www.erdosproblems.com/604.
 
 **Formalization.** No statement of the problem's question is recorded. The
 Lean proof of the first question in its $\varepsilon$ form is recorded on
-[[problems/distance_problems/E0604/claims/2026_09_23_openai|its claim page]].
+[[problems/distance_problems/E0604/claims/2026_10_06_openai|its claim page]].
 
 ## Current assessment
 
 The standing is derived from the claim pages in `claims/`. The one claim is
-[[problems/distance_problems/E0604/claims/2026_09_23_openai|OpenAI's weak
+[[problems/distance_problems/E0604/claims/2026_10_06_openai|OpenAI's weak
 pinned planar distance theorem]], an accepted partial claim: for every fixed
 $\varepsilon>0$ and every sufficiently large $n$, every $n$-point planar set
 has a point from which at least $n^{1-\varepsilon}$ distinct distances are
@@ -73,17 +73,17 @@ follow from the existence of one. The release's companion manuscript in the same
 family, *A power saving for planar unit distances*, bounds the number of unit
 distances in the plane and concerns
 [[problems/distance_problems/E1085/_index|Problem 1085]], where it is recorded
-on [[problems/distance_problems/E1085/claims/2026_09_23_openai|its claim page]];
+on [[problems/distance_problems/E1085/claims/2026_10_06_openai|its claim page]];
 it settles nothing asked here and has no claim page in this folder. The search
 scope is the erdosproblems.com page export of 2026-09-04 (last edited on
 erdosproblems.com on 23 March 2026, labeled OPEN), its proof-claims tab, which
-listed no claim on 2026-10-06, and the release of 23 September 2026, whose
+listed no claim on 2026-10-06, and the release of 6 October 2026, whose
 manuscript is carded at
 [[../library/distance_problems/openai_2026_weak_pinned_planar_distance_theorem/_index|openai_2026_weak_pinned_planar_distance_theorem]].
 
 ## Progress
 
-[[problems/distance_problems/E0604/claims/2026_09_23_openai|OpenAI's Theorem
+[[problems/distance_problems/E0604/claims/2026_10_06_openai|OpenAI's Theorem
 1.1 and Corollary 1.2]] give, for every fixed $\varepsilon>0$, that all but
 $o(n)$ points of an $n$-point planar set see at least $n^{1-\varepsilon}$
 distinct distances, with no hypothesis on the set and no rate of decay; the

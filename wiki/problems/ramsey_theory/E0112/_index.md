@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 112
@@ -351,7 +351,7 @@ immediate.
 
 **The power of the logarithm.** For $m=3$ it is $1$, by
 $k(n,3)=\Theta(n^2/\log n)$ above. For every fixed $m\ge5$ the two manuscripts
-of the OpenAI release of 24 September 2026, on
+of the OpenAI release of 6 October 2026, on
 [[../library/ramsey_theory/openai_2026_sharp_logarithmic_exponent_r_5_t/theorem_1_1|$r(5,t)$]]
 and for
 [[../library/ramsey_theory/openai_2026_sharp_logarithmic_exponents_fixed_off_diagonal_ramsey_numbers/theorem_1_1|every fixed $s\ge6$]],
@@ -366,7 +366,7 @@ for Problem 986, added on 9 October, links the manuscript for $s\ge6$ and its
 comparator challenge; the post says that the curator has not yet looked
 seriously at the proofs or checked the Lean, and that it is not an endorsement.
 Problem 986 accepts them as a partial claim
-([[problems/ramsey_theory/E0986/claims/2026_09_24_openai|claim page]]) on the
+([[problems/ramsey_theory/E0986/claims/2026_10_06_openai|claim page]]) on the
 corpus's build and audit of their two Lean declarations, which state these
 lower bounds for the true Ramsey number. Neither manuscript treats $m=4$, where
 the power of the logarithm lies between $2$ and $4$.

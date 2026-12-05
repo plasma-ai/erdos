@@ -7,7 +7,7 @@ desc: |
   p/(p-1)^2 log(p/(p-1)); unreviewed, and resting on Proposition 5.3 of an
   unrefereed manuscript.
 created: 2026-10-14T22:07:06Z
-updated: 2026-10-19T06:04:51Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -99,7 +99,7 @@ and $C_p(x)$ for the number of totients $v\le x$ with $p\mid\ell(v)$.
   of OpenAI, *An asymptotic formula for the number of totients* (p. 4),
   through its last clause only: $V(cx)/V(x)\to c$ for every fixed $c>0$.
   That clause is
-  [[../wiki/problems/arithmetic_functions/E0416/claims/2026_09_25_openai|accepted on Problem 416]]
+  [[../wiki/problems/arithmetic_functions/E0416/claims/2026_10_06_openai|accepted on Problem 416]]
   with formalized evidence.
 - Proposition 5.3 of the same manuscript (p. 27), its common prefix for all
   preimages: outside a small exceptional set, with bounds for the exceptional

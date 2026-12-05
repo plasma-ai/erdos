@@ -7,7 +7,7 @@ desc: |
   large sieve); proposed input for Problems 770, 985, 969, 769, 1204 and 855.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-25T10:59:20Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 # primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12
@@ -371,20 +371,21 @@ through the manuscript.
   evidence.
 - [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: removal of a
   conditional obstruction. Granville's card, which bears on the page, records
-  constructions that assume infinitely many Siegel zeros and would make
-  $A(k)\sim k\log k$ fail. That hypothesis is false outright: Siegel zeros lie
-  above $1/2$ once the conductor is large, and no Dirichlet $L$-function
-  vanishes in $\operatorname{Re}s>1/2$
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]), so those constructions are vacuous. The
+  constructions that would make $A(k)\sim k\log k$ fail and that assume
+  infinitely many Siegel zeros. That hypothesis is false: the generalized
+  Riemann hypothesis for Dirichlet $L$-functions is accepted in this record
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+  under it no Dirichlet $L$-function has a real zero above $1/2$, so there
+  are no Siegel zeros. Granville's results are therefore true and decide
+  nothing about
+  [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]. The
   manuscript claims (abstract and Section 1.1) that Theorem 1.1 rules out
-  Landau--Siegel zeros, which, if correct, would also exclude those zeros. It
-  proves nothing about $A(k)$ or $B(k)$ and changes no status. Unverified;
-  the page's status rests on acceptance evidence.
+  Landau--Siegel zeros. It proves nothing about $A(k)$ or $B(k)$ and changes
+  no status. Unverified; the page's status rests on acceptance evidence.
 - [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same conditional
-  obstruction, through the same card, whose hypothesis is false outright by
-  the same Lean proof; the manuscript says nothing about
+  obstruction, through the same card, whose hypothesis is false (see the
+  Problem 1204 row); the manuscript says nothing about
   $\pi(x+y)\le\pi(x)+\pi(y)$ or primes in short intervals (Corollary 1.2 has
   error $x^{11/12}\log x$, far above any short-interval scale). Unverified;
   the page's status rests on acceptance evidence.
@@ -397,15 +398,9 @@ through the manuscript.
   not checked here.
 - [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Sieving intervals and Siegel zeros]]:
   the card's Corollary 3, Proposition 2 and the conditional consequence for
-  $A(k)$ assume infinitely many Siegel zeros. That hypothesis is false
-  outright: Siegel zeros lie above $1/2$ once the conductor is large, and no
-  Dirichlet $L$-function vanishes in $\operatorname{Re}s>1/2$
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]). Those results are vacuous: they have no
-  unconditional content. The manuscript claims to exclude Landau--Siegel
-  zeros, which, if its claim stands, would also refute the hypothesis.
-  Unverified.
+  $A(k)$ assume infinitely many Siegel zeros, a hypothesis that is false (see
+  the Problem 1204 row). The manuscript claims to exclude Landau--Siegel
+  zeros. Unverified.
 - [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Estimates for representation numbers of quadratic forms]]:
   the card's Theorem 5 has a sharper form "when there are no Siegel zeros"
   (its (1.15), on real primitive characters); that hypothesis holds for any

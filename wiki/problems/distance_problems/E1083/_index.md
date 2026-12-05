@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 1083
@@ -44,7 +44,7 @@ it.
 $f_d(n)\gg_d n^{2/d}$ for every fixed $d\ge3$, which would answer the question
 in the affirmative for every $d$. The erdosproblems.com label was OPEN (page
 last edited 16 October 2025, proof-claims tab empty on 2026-10-06). The
-[[problems/distance_problems/E1083/claims/2026_09_23_openai|OpenAI claim page]]
+[[problems/distance_problems/E1083/claims/2026_10_06_openai|OpenAI claim page]]
 records it as a pending full claim without acceptance evidence. The curator's
 blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
@@ -79,7 +79,7 @@ https://www.erdosproblems.com/1083.
 ## Current assessment
 
 The standing is derived from the claim pages in `claims/`. The full claim,
-[[problems/distance_problems/E1083/claims/2026_09_23_openai|OpenAI's
+[[problems/distance_problems/E1083/claims/2026_10_06_openai|OpenAI's
 constant-factor bound]], carded in the library as
 [[../library/distance_problems/openai_2026_higher_dimensional_erdos_distinct_distances_conjecture/_index|OpenAI's
 higher-dimensional distinct-distances manuscript]], asserts

@@ -12,7 +12,7 @@ status: solved
 claim: proved
 parts: [expectation, almost_sure]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:38:22Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 1155
@@ -65,10 +65,10 @@ either displayed question as asked, since both concern the order $n^{3/2}$
 itself.
 
 One partial claim is accepted. A preprint of the OpenAI mathematics release of
-2026-09-25 proves $f(n)/n^{3/2}\to1/(2\sqrt2)$ in $L^2$, hence in probability
+2026-10-06 proves $f(n)/n^{3/2}\to1/(2\sqrt2)$ in $L^2$, hence in probability
 and in mean. This answers both displayed questions with the sharp constant. It
 is recorded on
-[[problems/extremal_graph_theory/E1155/claims/2026_09_25_openai|its claim page]]
+[[problems/extremal_graph_theory/E1155/claims/2026_10_06_openai|its claim page]]
 as `accepted` on its Lean declaration, which the corpus's verification built and
 audited. The manuscript has no independent review. The claim does not address
 the request for the typical structure, for which no claim is recorded; that question is open-ended and does not block the standing. No literature search beyond the sources named on this page
@@ -122,7 +122,7 @@ it at the pinned revision with the toolchain `leanprover/lean4:v4.34.1`, found
 its axioms to be exactly `propext`, `Classical.choice` and `Quot.sound` and its
 fingerprint identical to the comparator challenge, and audited the model against
 the process of the Statement, as recorded on
-[[problems/extremal_graph_theory/E1155/claims/2026_09_25_openai|the claim page]].
+[[problems/extremal_graph_theory/E1155/claims/2026_10_06_openai|the claim page]].
 It certifies the three limits for the edge count and nothing about the structure
 of the terminal graph.
 
@@ -211,7 +211,7 @@ corpus's audit found that model faithful to the process of the Statement.
 - [[../library/extremal_graph_theory/openai_2026_sharp_terminal_leave_random_triangle_removal/theorem_1_1|OpenAI 2026, Theorem 1.1]]
   (release preprint, formally verified): $f(n)/n^{3/2}\to1/(2\sqrt2)$ in
   $L^2$; accepted as partial on its Lean declaration on
-  [[problems/extremal_graph_theory/E1155/claims/2026_09_25_openai|its claim page]],
+  [[problems/extremal_graph_theory/E1155/claims/2026_10_06_openai|its claim page]],
   with no outside review of the manuscript.
 <!-- BEGIN problem library links -->
 

@@ -7,7 +7,7 @@ desc: |
   names no Erdős problem and deduces a polylogarithmic least-nonresidue bound.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-26T00:27:42Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 # primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8
@@ -343,31 +343,29 @@ through the manuscript, whose own claims stay unverified here.
   nothing about $A(k)$ or $B(k)$. The conditional route to
   $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, recorded on the Granville
   card linked from the page, assumes infinitely many Siegel zeros. That
-  hypothesis is false outright: Siegel zeros lie above $1/2$ once the
-  conductor is large, and no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]). The route therefore proves nothing. Theorem
-  1.1, unverified here, would also exclude those zeros if correct.
-  Obstruction removal only.
+  hypothesis is false: the generalized Riemann hypothesis for Dirichlet
+  $L$-functions is accepted in this record
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+  under it no Dirichlet $L$-function has a real zero above $1/2$, so there
+  are no Siegel zeros. Granville's result is therefore true and decides
+  nothing about
+  [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]. The
+  manuscript's Theorem 1.1, unverified here, claims a half-plane that
+  excludes those zeros as well. Obstruction removal only.
 - [[../wiki/problems/primes/E0855/_index|Problem 855]]: the Siegel-zero
   hypothesis behind the conditional interval constructions the Granville card
-  records for this page is false outright, by the same Lean proof, so those
-  constructions are vacuous. Theorem 1.1, unverified here, would also remove
-  that hypothesis if correct, and says nothing about
+  records for this page is false (see the Problem 1204 row). The
+  manuscript's Theorem 1.1, unverified here, claims a half-plane that
+  excludes those zeros as well, and says nothing about
   $\pi(x+y)\le\pi(x)+\pi(y)$ itself.
 - [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Granville, Sieving intervals and Siegel zeros]]:
   the card's Corollaries 1--3 and Proposition 2 assume infinitely many Siegel
   zeros, real zeros $\beta_q$ of primitive real characters with
-  $1-\beta_q\to0$ along the sequence. That hypothesis is false outright: such
-  zeros lie above $1/2$ once $q$ is large, and no Dirichlet $L$-function
-  vanishes in $\operatorname{Re}s>1/2$
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]). Those results are vacuous. Theorem 1.1, which
-  forbids every real zero in $(7/8,1)$, would also contradict the hypothesis
-  if correct; it is unverified here.
+  $1-\beta_q\to0$ along the sequence, a hypothesis that is false (see the
+  Problem 1204 row). The manuscript's Theorem 1.1, unverified here, claims
+  that no real zero lies in $(7/8,1)$, which contradicts the hypothesis as
+  well.
 - [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Blomer and Granville, representation numbers of quadratic forms]]:
   the card records Theorem 5's sharper form "when there are no Siegel
   zeros" (its (1.15), on real primitive characters); that hypothesis holds

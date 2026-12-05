@@ -2,7 +2,7 @@
 name: distance_problems/openai_2026_weak_pinned_planar_distance_theorem/evidence/verify/statement_fidelity
 desc: Independent statement-fidelity review and grading for the Lean target that carries the answer to the first question of Problem 604.
 created: 2026-12-04T05:50:00Z
-updated: 2026-12-04T05:53:04Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 # distance_problems/openai_2026_weak_pinned_planar_distance_theorem/evidence/verify/statement_fidelity
@@ -133,3 +133,7 @@ the claim page's description, one clause of its Formalization paragraph, which
 said that the statement has no hypothesis and now names its one hypothesis,
 $\varepsilon>0$, and its paragraph on acceptance; and the problem page's
 sentence on what the acceptance rests on.
+
+The grade names the claim page by its present path,
+`wiki/problems/distance_problems/E0604/claims/2026_10_06_openai.md`; at the
+review the page was named `2026_09_23_openai.md`. Only the path differs.

@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 554
@@ -47,7 +47,7 @@ accepted bounds. The first is the refereed upper bound
 $R_k(C_{2n+1})\le(4n-2)^kk^{k/n}+1$ of Axenovich, Cames van Batenburg, Janzer,
 Michel and Rundström [ACJMR25]. The second is the lower bound
 $R_k(K_3)\ge(ck^{1/3}/\log k)^k$ of the 2026 OpenAI report. The claim page
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|OpenAI 2026]] of Problem
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|OpenAI 2026]] of Problem
 183 records this bound as accepted. It comes from an unrefereed report and was
 reviewed by the erdosproblems.com curator and through Rob Morris's exposition
 hosted on erdosproblems.com. The research report of 1 August 2026 linked from
@@ -254,7 +254,7 @@ corpus's own fresh-context review with a distinct grade, recorded on the
 chapter's evidence page; that review awards no acceptance, the report is
 not a refereed publication, and this page relies on the theorem at the
 standing its claim page records: the claim page
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|OpenAI 2026]] of
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|OpenAI 2026]] of
 [[problems/ramsey_theory/E0183/_index|Problem 183]] records the bound as
 accepted, reviewed by the erdosproblems.com curator, who labeled that problem
 SOLVED (LEAN) and credits the result, and through Rob Morris's exposition hosted

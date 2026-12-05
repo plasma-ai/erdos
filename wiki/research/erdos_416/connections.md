@@ -9,7 +9,7 @@ desc: |
   accepted family (a lead), and the precise obstructions for Problems 821,
   694, 51, 49, 1003, 1004 and the two totient leads.
 created: 2026-09-28T06:18:00Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 [[research/erdos_416/_index|..]]
@@ -364,7 +364,7 @@ and whose second is the asymptotic formula; the problem page records the
 standing claimed, through the OpenAI release's pending full claim on the second
 question. The variant itself is settled: the problem page records the same
 release's fixed-scale law, $V(cx)/V(x)\to c$ for every fixed real $c>0$, as
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai|an accepted partial claim]]
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai|an accepted partial claim]]
 on its built and audited Lean declaration. It supersedes this section's
 reduction as a route to the variant, as the closed lead
 [[research/leads/general_scale_totient_doubling/_index|general_scale_totient_doubling]]
@@ -483,7 +483,7 @@ Filed as the lead
 $g(n)=\#\{m:\varphi(m)=n\}$, is $g(n)>n^{1-\epsilon}$ for infinitely
 many $n$, for every $\epsilon>0$? Its page records the standing claimed,
 with the question proved, through
-[[problems/arithmetic_functions/E0821/claims/2026_09_24_openai|the OpenAI release's pending full claim]]
+[[problems/arithmetic_functions/E0821/claims/2026_10_06_openai|the OpenAI release's pending full claim]]
 of 24 September 2026, beside Baker and Harman's accepted partial claim and
 Lichtman's pending one. Its references record the chain from Erdős 1935 (some
 positive exponent) through Baker–Harman 1998 (values with more than

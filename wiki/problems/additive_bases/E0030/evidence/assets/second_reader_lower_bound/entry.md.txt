@@ -1,0 +1,101 @@
+# Entry for a second reader: an explicit lower bound for Sidon sets (Problem 30)
+
+## What is to be checked
+
+A derivation of four lines from two published theorems. It is to go on
+Problem 30's page as a consequence credited to its sources, not as a result of
+ours. Say whether the statement below follows, exactly as written, from the
+two inputs.
+
+## Definitions
+
+A set $A$ of integers is a Sidon set if the sums $a+b$ with $a\le b$ in $A$
+are all distinct. $h(N)$ is the largest size of a Sidon set contained in
+$\{1,\ldots,N\}$. $\log$ is the natural logarithm.
+
+## Statement
+
+For every integer $N\ge120$,
+
+$$h(N)\ \ge\ \sqrt{N+1}-\tfrac{11}{25}\,(N+1)^{1/4}\log(N+1).$$
+
+## Inputs
+
+**(I1) Primes in short intervals.** Carneiro, Milinovich and Soundararajan,
+*Fourier optimization and prime gaps*, Comment. Math. Helv. 94 (2019),
+533--568, arXiv:1708.04122v2, Theorem 5: "Assume the Riemann hypothesis. Then,
+for $x\ge4$, there is always a prime number in the interval
+$[x,x+\frac{22}{25}\sqrt x\log x]$."
+
+The Riemann hypothesis here is the one for the Riemann zeta function. The
+project records it as a theorem (a Lean proof), so the bound is stated without
+the hypothesis. The reader is not asked to check that proof; treat the
+Riemann hypothesis as given and say so in the verdict.
+
+**(I2) Bose's construction.** R. C. Bose, *An affine analogue of Singer's
+theorem*, J. Indian Math. Soc. (N.S.) 6 (1942), 1--15: for a prime power $q$
+there are $q$ integers whose sums of two (a term may be used twice) are
+pairwise distinct modulo $q^2-1$. Taking their representatives in
+$\{1,\ldots,q^2-1\}$ gives a Sidon set of $q$ integers there, since sums that
+differ modulo $q^2-1$ differ as integers. Hence $h(N)\ge p$ for every prime
+$p$ with $p^2-1\le N$.
+
+**Where to read them.** (I1): the paper is the source file
+`carneiro_milinovich_soundararajan_arxiv_1708.04122v2.pdf` given with this
+entry (Theorem 5 is on its p. 5, in Section 1.2, and is proved in Section 6);
+the repository quotes it at
+`library/primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/theorem_5.md`.
+(I2): the repository does not hold Bose's paper. O'Bryant's survey, of which no file is held here, states the construction
+in its Section 3.3, "Bose's sets"
+(the set $\mathrm{Bose}_h(q,\theta,1)\subseteq[q^h-1]$ is a $B_h$ set modulo
+$q^h-1$; here $h=2$). The survey does not print the size of that set; check
+that it is $q$. Problem 30's page is
+`wiki/problems/additive_bases/E0030/_index.md`.
+
+## Derivation
+
+1. Put $y=\sqrt{N+1}$ and $x=y-\frac{22}{25}\sqrt y\log y$. Then
+   $\sqrt y=(N+1)^{1/4}$ and $\log y=\frac12\log(N+1)$, so
+   $x=\sqrt{N+1}-\frac{11}{25}(N+1)^{1/4}\log(N+1)$, the right side of the
+   statement.
+2. $x\ge4$ for $N\ge120$. At $N=120$, $y=11$ and
+   $x=11-\frac{22}{25}\sqrt{11}\log11=4.0013\ldots$. The derivative of $x$ in
+   $y$ is $1-\frac{22}{25}\cdot\frac{\log y+2}{2\sqrt y}$; the fraction
+   $(\log y+2)/(2\sqrt y)$ decreases for $y>1$ and is $0.663\ldots$ at $y=11$,
+   so the derivative is positive for $y\ge11$ and $x$ increases there.
+3. The interval of (I1) that starts at $x$ ends at or below $y$: since
+   $x\le y$ and $t\mapsto\sqrt t\log t$ increases for $t\ge1$,
+   $x+\frac{22}{25}\sqrt x\log x\le x+\frac{22}{25}\sqrt y\log y=y$. So by
+   (I1) there is a prime $p$ with $x\le p\le y$.
+4. $p\le y$ gives $p^2-1\le N$, so by (I2) $h(N)\ge p\ge x$.
+
+## What to check
+
+1. That Theorem 5 of (I1) reads as quoted, that its range is every real
+   $x\ge4$ with no further condition, and that its only hypothesis is the
+   Riemann hypothesis for the zeta function.
+2. That (I2) is Bose's theorem as stated, and that it gives a Sidon set of $p$
+   integers inside $\{1,\ldots,p^2-1\}$ for every prime $p$ (the case $p=2$
+   included, though the derivation uses only $p\ge5$).
+3. Steps 1 to 4: the algebra of step 1; the value at $N=120$ and the
+   monotonicity in step 2 (is $N=120$ the right starting point, and does the
+   bound hold from there for every integer $N$, not only for large $N$?); the
+   inequality of step 3, including the closed endpoints; and step 4.
+4. Whether the statement is misleading in any way as a lower bound for
+   $h(N)$: the base of the logarithm, $N+1$ against $N$, the constant
+   $\frac{11}{25}$.
+
+## What the statement is for, and what it is not
+
+Problem 30 asks whether $h(N)=N^{1/2}+O_\epsilon(N^\epsilon)$ for every
+$\epsilon>0$. The statement does not answer it. It bounds the lower side by
+$(\frac{11}{25}+o(1))N^{1/4}\log N$, where the published unconditional record
+is $N^{0.2625}$ (from primes in intervals of length $n^{0.525}$). The route is
+not new: O'Bryant (*On the size of finite Sidon sets*, arXiv:2207.07800, p. 1)
+notes that under the Riemann hypothesis these constructions give an error
+$N^{1/4+\epsilon}$, and a note of an outside collection states the bound with
+the constant $\frac2\pi$ in place of $\frac{11}{25}$ for every $N\ge3$, from a
+weaker prime-gap theorem. No novelty is claimed.
+
+A numerical check, for sanity only: for every $N$ from $3$ to $4\cdot10^6$ the
+largest prime $p\le\sqrt{N+1}$ satisfies $p\ge x$; the worst case is $N=23$.

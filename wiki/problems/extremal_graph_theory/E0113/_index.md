@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 113
@@ -33,7 +33,7 @@ on its publication and erdosproblems.com's acceptance
 OpenAI's refutation of the other direction of the equivalence also disproves the
 equivalence. It is accepted on erdosproblems.com's acceptance of the same
 theorem for Problem 146
-([[problems/extremal_graph_theory/E0113/claims/2026_08_01_openai|claim page]]).
+([[problems/extremal_graph_theory/E0113/claims/2026_10_06_openai|claim page]]).
 The label's Lean suffix is erdosproblems.com's formal status. It reflects the
 outside Lean formalization of Janzer's result, which is linked on its claim page
 and which this corpus has not built.
@@ -113,7 +113,7 @@ erdosproblems.com's acceptance
 The other direction, that every 2-degenerate bipartite graph has
 $\operatorname{ex}(n,H)=O(n^{3/2})$, is refuted by Theorem 1.2 of Chapter 10
 of OpenAI's 2026 report, accepted here
-([[problems/extremal_graph_theory/E0113/claims/2026_08_01_openai|claim page]])
+([[problems/extremal_graph_theory/E0113/claims/2026_10_06_openai|claim page]])
 on erdosproblems.com's crediting of the same theorem in labeling
 [[problems/extremal_graph_theory/E0146/_index|Problem 146]] DISPROVED (LEAN),
 where the corpus records it as accepted. Earlier Erdős and Erdős--Simonovits
@@ -147,7 +147,7 @@ transfer used here. This counterexample does not decide whether every
 2-degenerate bipartite graph satisfies the proposed upper bound. OpenAI's
 Chapter 10 Theorem 1.2 gives a counterexample to that direction, the $r=2$
 case of Conjecture 1.2 below
-([[problems/extremal_graph_theory/E0113/claims/2026_08_01_openai|claim page]]).
+([[problems/extremal_graph_theory/E0113/claims/2026_10_06_openai|claim page]]).
 
 Janzer's arXiv v2, p. 1, also records the broader sufficient-condition
 conjecture as Conjecture 1.2: every $r$-degenerate bipartite graph $H$ should

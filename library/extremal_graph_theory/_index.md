@@ -3,7 +3,7 @@ name: extremal_graph_theory
 title: "Extremal and Structural Graph Theory"
 desc: "Sources filed under Extremal and Structural Graph Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -687,6 +687,11 @@ n - sqrt(2n) + O(1).
 [[extremal_graph_theory/erdos_1992_my_favourite_problems_various_branches_combinatorics/_index|erdos_1992_my_favourite_problems_various_branches_combinatorics/]]: A problem list reviewing progress on Erdos's Catania graph problems and
 posing new ones in graph theory, combinatorial number theory and geometry.
 
+[[extremal_graph_theory/erdos_1993_clique_partitions_chordal_graphs/_index|erdos_1993_clique_partitions_chordal_graphs/]]: Shows that the edges of every chordal graph on n vertices can be partitioned
+into at most (1 - c)n^2/4 cliques for some c > 0, and conjectures that
+n^2/6 plus a term linear in n always suffice, the question of Erdős
+Problem 81.
+
 [[extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/]]: Erdős's 1993 Quaestiones Mathematicae survey of his favorite graph
 problems, without proofs, in five chapters: Turán numbers of bipartite
 graphs and C_4, Ramsey numbers with the prize offers,
@@ -1236,6 +1241,10 @@ for those close in edit distance to a balanced blowup of the Petersen graph.
 [[extremal_graph_theory/norin_2016_triangle_independent_sets_vs_cuts/_index|norin_2016_triangle_independent_sets_vs_cuts/]]: Proves the sharp triangle-independent-set and cut inequality, its exact
 equality classification, and the source’s constructive and local corollaries.
 
+[[extremal_graph_theory/okechukwu_2026_clique_partitions_bounded_simplicial_defect/_index|okechukwu_2026_clique_partitions_bounded_simplicial_defect/]]: An unrefereed 2026 preprint asserting the eventual maximum clique partition
+number of graphs of bounded rooted simplicial defect, which for chordal
+graphs is floor(n(n+1)/6) at all large n and n^2/6 + n/6 + O(1) at every n.
+
 [[extremal_graph_theory/openai_2026_linear_cycle_edge_decomposition_graph/_index|openai_2026_linear_cycle_edge_decomposition_graph/]]: A 32-page manuscript of the OpenAI mathematics release claiming that every
 n-vertex graph has an edge partition into at most Cn cycles and single
 edges, for an absolute C, by a multiscale induction built on the
@@ -1522,6 +1531,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/extremal_graph_theory/E0802/_index|E0802]]
 - [[number_theory/erdos_1961_unsolved_problems/_index|erdos_1961_unsolved_problems]]
   - [[../wiki/problems/extremal_graph_theory/E0500/_index|E0500]]
+- [[number_theory/erdos_1995_my_favourite_problems_number_theory_combinatorics/_index|erdos_1995_my_favourite_problems_number_theory_combinatorics]]
+  - [[../wiki/problems/extremal_graph_theory/E0081/_index|E0081]]
 - [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
   - [[../wiki/problems/extremal_graph_theory/E1155/_index|E1155]]
   - [[../wiki/problems/extremal_graph_theory/E1157/_index|E1157]]

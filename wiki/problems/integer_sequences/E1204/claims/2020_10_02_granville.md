@@ -22,7 +22,7 @@ links:
 - url: https://doi.org/10.4064/aa201002-25-6
   kind: paper
 created: 2026-10-07T21:33:46Z
-updated: 2026-11-25T06:01:50Z
+updated: 2026-12-05T02:48:09Z
 ---
 
 ***
@@ -52,14 +52,14 @@ $A(k)\sim k\log k$, the question of
 **Hypothesis.** The claim is conditional on the existence of infinitely
 many Siegel zeros: real zeros $\beta_q$ of the $L$-functions of real
 primitive characters of conductor $q$ with $(1-\beta_q)\log q\to0$ along
-a sequence. That hypothesis is false: such a zero exceeds $1/2$ once $q$
-is large, and no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$
-([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]). The corollary is therefore vacuous, and the
-claim shows nothing about $A(k)$; both asymptotic questions of the problem
-stay open.
+a sequence. That hypothesis is false: the generalized Riemann hypothesis
+for Dirichlet $L$-functions is accepted in this record
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+under it no Dirichlet $L$-function has a real zero above $1/2$, so there are
+no Siegel zeros. The result is therefore true and decides nothing about
+$A(k)$; both asymptotic questions of
+[[problems/integer_sequences/E1204/_index|Problem 1204]] stay open.
 
 **Acceptance.** Refereed: Acta Arithmetica 205 (2022). erdosproblems.com does
 not cite the paper.

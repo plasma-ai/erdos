@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 970, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/integer_sequences/E0970/claims
@@ -20,7 +20,7 @@ and Tao, applied through (1.3) at $x=p_k$, gives the refereed lower bound
 $h(k)\gg k(\log k)^2\log_3k/\log_2k$, stronger than the erdosproblems.com
 display. The order of $h(k)$ stays open.
 
-[[problems/integer_sequences/E0970/claims/2026_09_25_openai|2026_09_25_openai]]: OpenAI's theorem $h(k)\ll k^2/(\log\log 3k)^2$ answers the displayed question
+[[problems/integer_sequences/E0970/claims/2026_10_06_openai|2026_10_06_openai]]: OpenAI's theorem $h(k)\ll k^2/(\log\log 3k)^2$ answers the displayed question
 $h(k)\ll k^2$ yes. This partial claim is accepted on the Lean declaration
 erdos_970_quadratic ($h(k)\le Ck^2$), built and audited here, and the order of
 $h(k)$ stays open.

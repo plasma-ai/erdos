@@ -2,7 +2,7 @@
 name: discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/evidence/verify/statement_fidelity
 desc: Independent statement-fidelity review and grading for the two Lean targets of OpenAI's plane-coloring formalization.
 created: 2026-12-04T05:28:13Z
-updated: 2026-12-04T05:53:04Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 # discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/evidence/verify/statement_fidelity
@@ -75,7 +75,9 @@ separator after the first heading, and one mark: the report's first line
 carried a doubled heading mark, which the reviewer's operating instructions had
 asked for by mistake, and the filing removed one. No statement, argument, scope
 or verdict changed. The Lean files under `util/` are the reviewer's and the
-grader's own, kept as they wrote them.
+grader's own, kept as they wrote them. The grade names the claim page by its
+present path, `wiki/problems/discrete_geometry/E0508/claims/2026_10_06_openai.md`;
+at the review the page was named `2026_09_23_openai.md`. Only the path differs.
 
 ## Scope
 

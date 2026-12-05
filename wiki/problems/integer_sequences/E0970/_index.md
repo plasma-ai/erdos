@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 970
@@ -54,7 +54,7 @@ answered yes by the accepted partial claim recorded under Status
 between the lower bounds below and the accepted quadratic bound. The displayed
 question, $h(k)\ll k^2$, is answered yes by the accepted partial claim of 25
 September 2026 (the
-[[problems/integer_sequences/E0970/claims/2026_09_25_openai|claim page]]). This
+[[problems/integer_sequences/E0970/claims/2026_10_06_openai|claim page]]). This
 claim is the OpenAI release's Lean declaration
 `OAI.Erdos970.Erdos970Final.erdos_970_quadratic`, which states $h(k)\le Ck^2$
 for one absolute $C$. This corpus built it, axiom-checked it and audited it
@@ -157,7 +157,7 @@ displayed question is in the OpenAI release's Lean tree at the revision pinned
 on the claim page, the declaration
 `OAI.Erdos970.Erdos970Final.erdos_970_quadratic`, built, axiom-checked and
 audited here as the
-[[problems/integer_sequences/E0970/claims/2026_09_25_openai|claim page]]
+[[problems/integer_sequences/E0970/claims/2026_10_06_openai|claim page]]
 records; no formalization reaches the order-of-magnitude question. The file
 [`ErdosProblems/970.lean`](https://github.com/google-deepmind/formal-conjectures/blob/fe0601160638ba1feedc32858970070c326b7534/FormalConjectures/ErdosProblems/970.lean)
 of formal-conjectures (Apache License 2.0) at the linked commit (the head of
@@ -300,7 +300,7 @@ Read depth: claims checked for (29), (30), (1.2) and (1.3); the proofs behind
 from the covering theorem accepted on Problem 4 through the authored identity,
 the best refereed one being (b), $k(\log k)^2\log_3k/\log_2k$; the upper bound
 from the accepted partial claim of 25 September 2026 (the
-[[problems/integer_sequences/E0970/claims/2026_09_25_openai|claim page]]),
+[[problems/integer_sequences/E0970/claims/2026_10_06_openai|claim page]]),
 which answers Jacobsthal's conjecture $h(k)\ll k^2$ yes and rests on the Lean
 declaration `erdos_970_quadratic`, built, axiom-checked and audited here, not
 on a refereed source; the manuscript's sharper claim

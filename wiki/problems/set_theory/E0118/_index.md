@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-12-05T02:32:11Z
 ---
 
 # Problem 118
@@ -41,7 +41,13 @@ https://www.erdosproblems.com/118.
   1, 2, 3. (2010), Vol. 1: xiv+736 pp.; Vol. 2: pp. i-xiv and 737-1447; Vol. 3:
   pp. i-xiv and 1449-2197.
 - [La00] Larson, Jean A., An ordinal partition avoiding pentagrams. J. Symbolic
-  Logic (2000), 969-978.
+  Logic 65 (2000), no. 3, 969--978, doi:10.2307/2586684. Theorem 4.1
+  (p. 977), with the abstract and the introduction (pp. 969--970). Library
+  home:
+  [[../library/set_theory/larson_2000_ordinal_partition_avoiding_pentagrams/_index|larson_2000_ordinal_partition_avoiding_pentagrams]]
+  and its
+  [[../library/set_theory/larson_2000_ordinal_partition_avoiding_pentagrams/theorem_4_1|theorem_4_1]]
+  page.
 - [Sc10] Schipperus, Rene, Countable partition ordinals. Ann. Pure Appl.
   Logic 161 (2010), 1195--1215, doi:10.1016/j.apal.2009.12.007 (received 9
   May 2007, accepted 26 December 2009, available online 13 May 2010, per
@@ -75,17 +81,23 @@ $\omega^{\omega^2}\not\to(\omega^{\omega^2},6)^2$ (Theorem 29(1)); the paper
 credits Darby [Da99] with an independent proof of the negative relations for
 $\omega^{\omega^\beta}$ with $\beta$ finite and reports that Darby also proved
 the positive one independently, citing no paper for it. Larson [La00] sharpened
-the $6$ to a $5$, and Schipperus reports without proof that Larson also proved
-$\omega^{\omega^2}\to(\omega^{\omega^2},4)^2$, so $5$ is the exact boundary for
-this $\alpha$. The three results have accepted claim pages,
+the $6$ to a $5$: its Theorem 4.1 (p. 977) gives
+$\omega^\alpha\not\to(\omega^\alpha,5)^2$ for every countable $\alpha$ that is
+additively but not multiplicatively indecomposable, and $\alpha=\omega^2$ gives
+$\omega^{\omega^2}\not\to(\omega^{\omega^2},5)^2$. [La00] (p. 970) credits
+$\omega^{\omega^2}\to(\omega^{\omega^2},4)^2$ to a joint paper of Darby and
+Larson that it lists as in preparation, and Schipperus reports that relation as
+Larson's; neither [La00] nor [Sc10] proves it. On that report $5$ is the exact
+boundary for this $\alpha$. The three results have accepted claim pages,
 [[problems/set_theory/E0118/claims/1999_01_01_schipperus|Schipperus 1999]],
 [[problems/set_theory/E0118/claims/1999_07_01_darby|Darby 1999]] and
 [[problems/set_theory/E0118/claims/2000_09_01_larson|Larson 2000]]. Schipperus's
 page carries a refereed journal paper and the erdosproblems.com curator's
-credit; Darby's and Larson's carry the curator's credit alone: each account
-rests on the paper's journal record, on Schipperus's report (p. 1197) and, for
-Darby, on Erdős 1995 §1, and each rests on Schipperus's proof of the positive
-relation for the half those sources do not supply. [HST10], Chapter 2.9, gives
+credit; Darby's and Larson's carry the curator's credit alone: Darby's account
+rests on the paper's journal record, on Schipperus's report (p. 1197) and on
+Erdős 1995 §1, Larson's on the paper itself, read here in full, and each rests
+on Schipperus's proof of the positive relation for the half those sources do
+not supply. [HST10], Chapter 2.9, gives
 the background. Search scope: the erdosproblems.com problem page, discussion
 thread and proof-claims page; the proof-claims page carried no further claim,
 and on 2026-10-07 the page and thread carried none. Nothing on this page is
@@ -111,6 +123,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/set_theory/darby_1999_negative_partition_relations_ordinals/theorem_6_2|darby_1999_negative_partition_relations_ordinals / theorem_6_2]]
 - [[../library/set_theory/erdos_1987_problems_finite_infinite_graphs/_index|erdos_1987_problems_finite_infinite_graphs]]
 - [[../library/set_theory/erdos_1987_problems_finite_infinite_graphs/problem_2|erdos_1987_problems_finite_infinite_graphs / problem_2]]
+- [[../library/set_theory/larson_2000_ordinal_partition_avoiding_pentagrams/_index|larson_2000_ordinal_partition_avoiding_pentagrams]]
+- [[../library/set_theory/larson_2000_ordinal_partition_avoiding_pentagrams/theorem_4_1|larson_2000_ordinal_partition_avoiding_pentagrams / theorem_4_1]]
 - [[../library/set_theory/schipperus_2010_countable_partition_ordinals/_index|schipperus_2010_countable_partition_ordinals]]
 - [[../library/set_theory/schipperus_2010_countable_partition_ordinals/theorem_28|schipperus_2010_countable_partition_ordinals / theorem_28]]
 - [[../library/set_theory/schipperus_2010_countable_partition_ordinals/theorem_29|schipperus_2010_countable_partition_ordinals / theorem_29]]

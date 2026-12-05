@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 138, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/additive_combinatorics/E0138/claims
@@ -31,7 +31,7 @@ formal-conjectures variant $W(k)/2^k\to\infty$ of Problem 138, Erdős's
 question in [Er80]. The formal-conjectures file marks it solved through a
 verified copy, and the result is claimed.
 
-[[problems/additive_combinatorics/E0138/claims/2026_09_23_openai|2026_09_23_openai]]: Theorem 1.1 of the OpenAI release manuscript of 23 September 2026 proves
+[[problems/additive_combinatorics/E0138/claims/2026_10_06_openai|2026_10_06_openai]]: Theorem 1.1 of the OpenAI release manuscript of 23 September 2026 proves
 $W(k)>k^{k/100000}$ for all large $k$, so $W(k)^{1/k}\to\infty$, the example
 question of Problem 138. It is accepted on built Lean as a partial result.
 

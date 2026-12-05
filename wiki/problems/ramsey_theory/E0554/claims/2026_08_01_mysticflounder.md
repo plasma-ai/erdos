@@ -21,7 +21,7 @@ links:
   kind: discussion
   date: 2026-08-01
 created: 2026-10-07T10:45:01Z
-updated: 2026-10-07T22:51:54Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -76,7 +76,7 @@ of $R_k(C_{2n+1})/R_k(K_3)$ as $k\to\infty$ is $0$. Not covered: $n=2$
 and $n=3$, which the report leaves open.
 
 **Depends on.**
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|OpenAI 2026]],
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|OpenAI 2026]],
 the accepted claim page of Problem 183 recording the lower bound, which the
 report takes as its denominator input; the upper bound is the refereed
 theorem linked above.

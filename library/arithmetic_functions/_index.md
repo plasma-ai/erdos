@@ -3,7 +3,7 @@ name: arithmetic_functions
 title: "Arithmetic Functions"
 desc: "Sources filed under Arithmetic Functions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-03T00:08:46Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Arithmetic Functions
@@ -15,6 +15,11 @@ prime-support bound for pairwise sums in Erdős Problem 126.
 
 [[arithmetic_functions/atherfold_2025_almost_sure_bounds_weighted_sums_rademacher/_index|atherfold_2025_almost_sure_bounds_weighted_sums_rademacher/]]: Gives almost sure upper and lower bounds for weighted partial sums of
 Rademacher random multiplicative functions.
+
+[[arithmetic_functions/atherfold_2026_two_almost_sure_upper_bounds_sums_random_multiplicative/_index|atherfold_2026_two_almost_sure_upper_bounds_sums_random_multiplicative/]]: Unrefereed arXiv preprint proving almost sure upper bounds with exponent
+1/4 + epsilon on the iterated logarithm for the partial sums of the
+completely multiplicative Rademacher model and for the weighted sums of the
+squarefree one; it supersedes arXiv:2501.11076v4.
 
 [[arithmetic_functions/baker_1998_shifted_primes_without_large_prime_factors/_index|baker_1998_shifted_primes_without_large_prime_factors/]]: Shows many primes p up to x have p-a free of prime factors above x^0.2961,
 improving earlier exponents and the Carmichael number count.
@@ -101,6 +106,10 @@ for prime factors of polynomial products, and a stronger unproved display.
 [[arithmetic_functions/erdos_1955_amicable_numbers/_index|erdos_1955_amicable_numbers/]]: Proves the amicable numbers have density zero, and states that the method
 could bound their count below n by a constant times n over log log log n.
 
+[[arithmetic_functions/erdos_1959_remarks_number_theory_ii_problems_sigma_function/_index|erdos_1959_remarks_number_theory_ii_problems_sigma_function/]]: Erdős's 1959 note on the equation sigma(a)/a = sigma(b)/b, counting the
+distinct values of sigma(n)/n and closing with three questions, the last
+whether the coprime solutions of sigma(a) = sigma(b) up to x outnumber x.
+
 [[arithmetic_functions/erdos_1967_problems_prime_factors_consecutive_integers/_index|erdos_1967_problems_prime_factors_consecutive_integers/]]: Poses and partly settles elementary questions on prime factors of
 consecutive integers, proving v_0(n) > 1 for all n outside an explicit
 finite list.
@@ -177,6 +186,11 @@ divisor, prime-divisor or totient function, with upper bounds 0.94x and
 [[arithmetic_functions/garaev_2011_number_common_values_arithmetic_functions_below/_index|garaev_2011_number_common_values_arithmetic_functions_below/]]: Shows that for every A > 0 and large x there are at least exp((log log x)^A)
 integers up to x that are common values of Euler's phi and sigma.
 
+[[arithmetic_functions/gou_xu_2026_large_fluctuations_extended_rademacher_random_multiplicative/_index|gou_xu_2026_large_fluctuations_extended_rademacher_random_multiplicative/]]: Unrefereed arXiv preprint proving that the partial sums of a random
+completely multiplicative function with independent fair signs at the
+primes almost surely reach both signs at the scale
+sqrt(x)(log log x)^(1/4)/V(x), which answers Erdős Problem 1144 yes.
+
 [[arithmetic_functions/gpt_5_5_pro_2026_totient_fibre_extremes/_index|gpt_5_5_pro_2026_totient_fibre_extremes/]]: A five-page note whose title page credits GPT-5.5 PRO, proving that the
 largest ratio of a maximal to a minimal totient preimage over totient
 values up to x is (e^gamma + o(1)) log log x; the written form of the
@@ -229,6 +243,11 @@ of Problem 417 by bounding how often primes divide least preimages and
 applying Jensen's inequality; it takes two inputs from an unrefereed
 manuscript and settles neither question.
 
+[[arithmetic_functions/leanmeanbean_2026_partial_result_erdos_problem_824/_index|leanmeanbean_2026_partial_result_erdos_problem_824/]]: An eleven-page write-up of August 2026, with no author line and hosted on
+GitHub, claiming h(x) > x^gamma for every gamma < 13/8 in Problem 824 from
+Pascadi's level 5/8 of distribution for primes with triply-well-factorable
+weights; it settles no instance of the question.
+
 [[arithmetic_functions/lebowitz_lockard_et_al_2021_distribution_mod_p_eulers_totient_sum_proper_divisors/_index|lebowitz_lockard_et_al_2021_distribution_mod_p_eulers_totient_sum_proper_divisors/]]: Proves that the sum of proper divisors of composite n is equidistributed
 modulo every prime up to a fixed power of log x, with companion asymptotics
 for Euler's totient, a residue-class tool for Problem 955.
@@ -241,6 +260,11 @@ sigma(a)+sigma(b)=sigma(a+b) exceeds x times any fixed power of log x.
 
 [[arithmetic_functions/li_2026_square_annular_dynamics_coalescence_frontiers_n/_index|li_2026_square_annular_dynamics_coalescence_frontiers_n/]]: Recasts the Erdos-Graham coalescence question for iterates of n plus the
 divisor count as synchronization of finite square-annular transfer maps.
+
+[[arithmetic_functions/li_zhuang_2026_coprime_pairs_equal_sum_divisors_assuming_smooth_shifted_primes/_index|li_zhuang_2026_coprime_pairs_equal_sum_divisors_assuming_smooth_shifted_primes/]]: A four-page preprint deriving h(x) > x^(2-epsilon) for Problem 824 from a
+hypothesis A+ on primes p with p+1 free of large prime factors, with a Lean
+proof of that implication, and arguing that OpenAI's weighted-dilation
+manuscript, rerun with a change of sign, supplies A+.
 
 [[arithmetic_functions/lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/]]: Proves there are infinitely many primes whose shift by a fixed integer has
 no prime factor above the 0.2844 power of the prime.
@@ -461,6 +485,8 @@ This folder holds sources whose primary subject is
 
 Explicit links to this subject's problems support these cross-references.
 
+- [[additive_bases/pascadi_2025_exponents_distribution_primes_smooth_numbers/_index|pascadi_2025_exponents_distribution_primes_smooth_numbers]]
+  - [[../wiki/problems/arithmetic_functions/E0824/_index|E0824]]
 - [[additive_bases/romanoff_1934_uber_einige_satze_der_additiven/_index|romanoff_1934_uber_einige_satze_der_additiven]]
   - [[../wiki/problems/arithmetic_functions/E0205/_index|E0205]]
 - [[diophantine_problems/luca_2014_squares_factorials_products_factorials/_index|luca_2014_squares_factorials_products_factorials]]
@@ -491,6 +517,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E0371/_index|E0371]]
   - [[../wiki/problems/arithmetic_functions/E0416/_index|E0416]]
   - [[../wiki/problems/arithmetic_functions/E0821/_index|E0821]]
+- [[number_theory/erdos_1961_unsolved_problems/_index|erdos_1961_unsolved_problems]]
+  - [[../wiki/problems/arithmetic_functions/E1144/_index|E1144]]
 - [[number_theory/erdos_1965_recent_advances_current_problems_number_theory/_index|erdos_1965_recent_advances_current_problems_number_theory]]
   - [[../wiki/problems/arithmetic_functions/E0976/_index|E0976]]
   - [[../wiki/problems/arithmetic_functions/E0977/_index|E0977]]
@@ -509,6 +537,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E0416/_index|E0416]]
 - [[number_theory/erdos_1982_some_new_problems_results_number_theory/_index|erdos_1982_some_new_problems_results_number_theory]]
   - [[../wiki/problems/arithmetic_functions/E0334/_index|E0334]]
+- [[number_theory/erdos_1985_applications_probability_methods_number_theory/_index|erdos_1985_applications_probability_methods_number_theory]]
+  - [[../wiki/problems/arithmetic_functions/E1144/_index|E1144]]
 - [[number_theory/erdos_1995_my_favourite_problems_number_theory_combinatorics/_index|erdos_1995_my_favourite_problems_number_theory_combinatorics]]
   - [[../wiki/problems/arithmetic_functions/E0050/_index|E0050]]
 - [[number_theory/gupta_2026_erdos_problem_notes/_index|gupta_2026_erdos_problem_notes]]
@@ -532,6 +562,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E1060/_index|E1060]]
   - [[../wiki/problems/arithmetic_functions/E1061/_index|E1061]]
   - [[../wiki/problems/arithmetic_functions/E1064/_index|E1064]]
+- [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
+  - [[../wiki/problems/arithmetic_functions/E1144/_index|E1144]]
 - [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
   - [[../wiki/problems/arithmetic_functions/E0420/_index|E0420]]
   - [[../wiki/problems/arithmetic_functions/E0694/_index|E0694]]

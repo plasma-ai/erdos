@@ -28,7 +28,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-10-15T23:51:29Z
-updated: 2026-10-15T23:51:29Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Uniform color avoidance fails even on large Bohr cells
@@ -49,7 +49,7 @@ cell's differences. The
 [[theory/ramsey_theory/L266_bohr_cell_uniform_avoidance/_refutation|refutation]]
 constructs a counterexample for every $(\rho,A,k_0)$, using only the
 statement of
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|the accepted superexponential triangle Ramsey bound]].
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|the accepted superexponential triangle Ramsey bound]].
 
 The obstruction is that Bohr cells of unrestricted rank can be extremely
 sparse. In a sufficiently large base, digit conditions cut out the $0/1$

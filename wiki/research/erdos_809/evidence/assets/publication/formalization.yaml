@@ -11,11 +11,10 @@ project:
     and formalizes the stronger full-density result of Bucić, Chen, and Ma
     for odd cycles of length at least nine.
   authors:
-    - "Jacob Parish"
+    - "Plasma AI"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "Jacob Parish"
-    - "Andrew Turner"
+    - "Plasma AI"
 
 classification:
   arxiv: ["math.CO"]

@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 507, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/discrete_geometry/E0507/claims
@@ -35,7 +35,7 @@ collinear triple in its lower bound.
 $n$ points in the unit square span a triangle of area at most $n^{-7/6+o(1)}$.
 This gives the upper bound $\alpha(n)\ll n^{-7/6+o(1)}$ for the disk.
 
-[[problems/discrete_geometry/E0507/claims/2026_09_25_openai|2026_09_25_openai]]: OpenAI's preprint claims that for every large $n$ some $n$ points in the unit
+[[problems/discrete_geometry/E0507/claims/2026_10_06_openai|2026_10_06_openai]]: OpenAI's preprint claims that for every large $n$ some $n$ points in the unit
 square have every triangle of area at least $cn^{-2+\eta}$, for an absolute
 and extremely small $\eta$, which refutes the almost-$n^{-2}$ formulation. The
 bound carries over to the disk.

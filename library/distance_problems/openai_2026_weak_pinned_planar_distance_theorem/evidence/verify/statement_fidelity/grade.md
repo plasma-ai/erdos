@@ -7,7 +7,7 @@ desc: |
   in full, the partial scope found accurate and no change to a page
   required; four points about the assignment are resolved.
 created: 2026-12-04T05:53:04Z
-updated: 2026-12-04T05:53:04Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # Grade: statement-fidelity review of the Problem 604 target
@@ -61,7 +61,7 @@ and data discipline" and "Statement fidelity and validation".
   this subject (none).
 - For the subject check only, the three pages the subject's section headings
   name, at that commit: `wiki/problems/distance_problems/E0604/_index.md`,
-  `wiki/problems/distance_problems/E0604/claims/2026_09_23_openai.md` and
+  `wiki/problems/distance_problems/E0604/claims/2026_10_06_openai.md` and
   `<card>/corollary_1_2.md`.
 - In the tree: `PinsChallenge.lean`, `OAI/Geometry/PinnedDistances/Model.lean`
   and `OAI/Geometry/PinnedDistances/Pins.lean`, in full (proof text visible,
@@ -181,7 +181,7 @@ changed. I compared each section with its page by `diff`: identical.
   review needed none: claims are scoped against the Statement the page shows,
   which travelled whole, and the review found the absence of a rate itself.
 - **Claim page**
-  (`wiki/problems/distance_problems/E0604/claims/2026_09_23_openai.md`). Kept:
+  (`wiki/problems/distance_problems/E0604/claims/2026_10_06_openai.md`). Kept:
   the Claim paragraph up to the word "The", and the Covers paragraph. Left
   out: the front matter (status, claim value, scope, evidence, description,
   links), the Claim paragraph's last sentence (acceptance and the unreviewed

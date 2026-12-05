@@ -7,7 +7,7 @@ desc: |
   continuation after a Joos-Kuhn prefix; bears on 1155.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-14T00:32:35Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # extremal_graph_theory/openai_2026_sharp_terminal_leave_random_triangle_removal
@@ -83,7 +83,7 @@ and printed its axioms, as the
 [[extremal_graph_theory/openai_2026_sharp_terminal_leave_random_triangle_removal/evidence/verify/lean_build|build receipt]]
 filed under this card records, and its statement was audited against the
 problem, as the
-[[../wiki/problems/extremal_graph_theory/E1155/claims/2026_09_25_openai|Problem 1155 claim page]]
+[[../wiki/problems/extremal_graph_theory/E1155/claims/2026_10_06_openai|Problem 1155 claim page]]
 records; no fidelity between the comparator statement and Theorem 1.1 is
 asserted here.
 

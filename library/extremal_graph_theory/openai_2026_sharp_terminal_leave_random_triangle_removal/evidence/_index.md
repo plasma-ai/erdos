@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-14T00:32:35Z
-updated: 2026-10-14T00:32:46Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # Evidence for the release's sharp terminal leave
@@ -30,5 +30,5 @@ The build runs the release's own Lean tree outside this repository, and the
 receipt gives the commands to rerun it, so the folder holds no executable check
 of its own. Nothing in it reviews the manuscript's prose proof, its result
 pages or the statement's fidelity to the problem, which the
-[[../wiki/problems/extremal_graph_theory/E1155/claims/2026_09_25_openai|claim page]]
+[[../wiki/problems/extremal_graph_theory/E1155/claims/2026_10_06_openai|claim page]]
 records.

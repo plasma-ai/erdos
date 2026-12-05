@@ -26,7 +26,7 @@ links:
 - url: https://www.erdosproblems.com/174
   kind: discussion
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-07T22:51:53Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -65,7 +65,7 @@ lie on a sphere is not Ramsey, and every finite orthogonal product of Ramsey
 sets, in particular every rectangular box and each of its subsets, is Ramsey.
 The paper does not decide which spherical sets are Ramsey; the full
 classification is
-[[problems/discrete_geometry/E0174/claims/2026_09_23_openai|OpenAI's accepted claim]],
+[[problems/discrete_geometry/E0174/claims/2026_10_06_openai|OpenAI's accepted claim]],
 whose criterion refines the sphere condition proved here.
 
 **Depends on.** No page of this wiki.

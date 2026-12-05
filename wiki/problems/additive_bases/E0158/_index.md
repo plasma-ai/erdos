@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-05T03:53:20Z
 ---
 
 # Problem 158
 
 [[problems/additive_bases/_index|..]]
 
-[[problems/additive_bases/E0158/claims/_index|claims/]]: The 1 claim page of Problem 158, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_bases/E0158/claims/_index|claims/]]: The 2 claim pages of Problem 158, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -32,10 +32,15 @@ $$
 **Status.** Open, in the erdosproblems.com label. The accepted partial claim
 [[problems/additive_bases/E0158/claims/1955_01_01_erdos|Erdős's theorem for Sidon sets]]
 answers the question yes for sets in which each integer has at most one
-representation, as the erdosproblems.com remark records. No claim covers sets in
-which some integer has two. No proof claim on erdosproblems.com, no release item
-and no other claimed resolution names the problem, and the two research leads
-naming it are recorded under Progress.
+representation, as the erdosproblems.com remark records. No claim answers it for
+sets in which some integer has two. In a
+[[problems/additive_bases/E0158/claims/2026_12_05_plasma_ai|partial claim]],
+Plasma AI constructs one infinite set with at most two representations of each
+integer and $|A\cap[1,x]|\ge x^\gamma\exp\{-C\sqrt{\ln x\,\ln\ln x}\}$ for every
+large real $x$, where $\gamma=\sqrt6-2=0.449\ldots$; since $\gamma<1/2$, it
+settles no instance of the question, which stays open. No proof claim on
+erdosproblems.com, no release item and no other claimed resolution names the
+problem, and the two research leads naming it are recorded under Progress.
 
 **Source.** [erdosproblems.com/158](https://www.erdosproblems.com/158), accessed
 2026-09-10. Cite as: T. F. Bloom, Erdős Problem #158,
@@ -66,6 +71,16 @@ different hypotheses described under Known Results.
 [Robin Riblet's author page](https://robin.riblet.go.yj.fr/) lists
 *Existence of infinite $B_h[g]$-sets with large density* as forthcoming, with
 no manuscript, theorem statement or venue, so its scope is unknown.
+
+Plasma AI's
+[[problems/additive_bases/E0158/claims/2026_12_05_plasma_ai|partial claim]]
+gives one infinite set with at most two representations of each integer and
+counting function at least $x^{\sqrt6-2}\exp\{-C\sqrt{\ln x\,\ln\ln x}\}$ at
+every large real $x$. Its exponent $\sqrt6-2=0.449\ldots$ exceeds the
+exponents $\sqrt2-1$ and $2/5$ of the lower bounds at every large $x$ under
+Known Results, but it lies below $1/2$, so the claim settles no instance
+of the question, which stays open. It makes no claim of priority, on which
+the forthcoming work of Riblet above may bear.
 
 L2 and L4 are author-recorded at tier 0, with no independent acceptance,
 formal-verification or record credit, and
@@ -114,8 +129,10 @@ the specified auxiliary-prime intervals and shells; it asserts neither a
 positive constant multiple of $x^\gamma$ nor an optimized-schedule bound.
 The separate author-recorded
 [[research/leads/balanced_auxiliary_prime_density/_index|balanced auxiliary-prime lead]]
-holds research on a balanced schedule for that loss term; it is not a claim
-and alters no L4 statement, status or tier.
+holds research on a balanced schedule for that loss term, which lowers it to
+$\exp\{-C\sqrt{\ln x\,\ln\ln x}\}$; that result is
+[[problems/additive_bases/E0158/claims/2026_12_05_plasma_ai|Plasma AI's partial claim]],
+and it alters no L4 statement, status or tier.
 
 Since $3/7<\gamma<1/2$, neither result answers the square-root question
 above. Neither makes a claim of priority,

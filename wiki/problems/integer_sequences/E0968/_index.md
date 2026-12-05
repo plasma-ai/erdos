@@ -8,7 +8,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 968
@@ -70,7 +70,7 @@ with $u_n<u_{n+1}$ have positive lower asymptotic density. This is the question
 the modified Statement asks. The release's Lean declaration states both results.
 This corpus built it, checked its axioms and found it identical to the release's
 comparator challenge. So the result is accepted on
-[[problems/integer_sequences/E0968/claims/2026_09_25_openai|its claim page]].
+[[problems/integer_sequences/E0968/claims/2026_10_06_openai|its claim page]].
 The curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the claim, as a claim and not an endorsement, and says

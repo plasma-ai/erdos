@@ -26,7 +26,7 @@ links:
 - url: https://www.erdosproblems.com/293
   kind: discussion
 created: 2026-10-07T12:08:09Z
-updated: 2026-10-07T20:39:38Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -69,7 +69,7 @@ this corpus.
 $v(k)\le c_0^{(2/5+o(1))2^k}$ for large $k$. The lower bound is the best one
 valid for every $k\ge1$; for all large $k$ it is exceeded by the OpenAI
 release's $e^{e^{k/600}}$, recorded on
-[[problems/unit_fractions/E0293/claims/2026_09_25_openai|its claim page]],
+[[problems/unit_fractions/E0293/claims/2026_10_06_openai|its claim page]],
 whose threshold is existential. The upper bound is the best recorded. Not
 settled: the growth of $v(k)$ beyond these bounds; the paper's Section 3
 expresses the expectation, not a theorem, that the conjecture of

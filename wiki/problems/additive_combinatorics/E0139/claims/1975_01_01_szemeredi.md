@@ -30,7 +30,7 @@ links:
 - url: https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/ErdosProblems/Erdos139.md
   kind: record
 created: 2026-10-07T07:40:09Z
-updated: 2026-10-07T21:38:53Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -116,6 +116,6 @@ page
 because each bound also proves its instances of the statement; the OpenAI
 release's
 claimed quasipolynomial bound for every fixed $k\ge3$ has
-[[problems/additive_combinatorics/E0139/claims/2026_09_23_openai|its own claim page]].
+[[problems/additive_combinatorics/E0139/claims/2026_10_06_openai|its own claim page]].
 The asymptotic question for $r_k(N)$ is
 [[problems/additive_combinatorics/E0142/_index|Problem 142]].

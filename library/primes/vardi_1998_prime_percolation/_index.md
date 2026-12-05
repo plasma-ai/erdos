@@ -6,7 +6,7 @@ desc: |
   exists.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # primes/vardi_1998_prime_percolation
@@ -134,7 +134,7 @@ Source: <https://www.lix.polytechnique.fr/Labo/Ilan.Vardi/>.
   manuscript cites; that manuscript's Theorem 1.1 asserts the content of
   Conjectures 1.1 and 1.2 for every real step bound, and its standing is
   recorded on
-  [[../wiki/problems/number_theory/E0952/claims/2026_09_26_openai|the claim page]].
+  [[../wiki/problems/number_theory/E0952/claims/2026_10_06_openai|the claim page]].
 - [[../wiki/problems/primes/E1212/_index|#1212]]: through item (c) of p. 277
   only, a question about the coprime pairs of the whole plane joined at
   distance one, the problem's adjacency without its restriction to pairs

@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T00:44:24Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 142
@@ -24,7 +24,7 @@ $\{1,\ldots,N\}$ that does not contain any non-trivial $k$-term arithmetic
 progression. Prove an asymptotic formula for $r_k(N)$.
 
 **Status.** Open. The erdosproblems.com label was OPEN (page last edited 4 April
-2026). The OpenAI mathematics release of 23 September 2026 claims
+2026). The OpenAI mathematics release of 6 October 2026 claims
 $r_k(N)\le C_kN\exp(-c_k(\log N)^{\varepsilon_k})$ for every fixed $k\ge3$. For
 $k\ge4$ this upper bound goes beyond those recorded below. It gives no
 asymptotic formula and no order of magnitude, and it does not answer whether
@@ -34,9 +34,9 @@ formal-conjectures file linked under Formalization states this as the open
 variant `erdos_142.variants.lower`, but the erdosproblems.com commentary
 attaches that statement to Problem 3, not to this problem. The theorem is
 recorded on
-[[problems/additive_combinatorics/E0139/claims/2026_09_23_openai|the claim page of Problem 139]],
+[[problems/additive_combinatorics/E0139/claims/2026_10_06_openai|the claim page of Problem 139]],
 and its reciprocal-sum corollary is accepted on
-[[problems/additive_combinatorics/E0003/claims/2026_09_23_openai|the claim page of Problem 3]].
+[[problems/additive_combinatorics/E0003/claims/2026_10_06_openai|the claim page of Problem 3]].
 
 **Source.** [erdosproblems.com/142](https://www.erdosproblems.com/142), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #142,

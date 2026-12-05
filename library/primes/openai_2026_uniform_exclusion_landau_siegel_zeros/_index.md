@@ -7,7 +7,7 @@ desc: |
   determinant; names no Erdős problem, touches pages via Siegel-zero inputs.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 # primes/openai_2026_uniform_exclusion_landau_siegel_zeros
@@ -235,34 +235,33 @@ $\operatorname{Re}s>1/2$]] and
 Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), not
 through Theorem 1.
 
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: would remove a
+- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: removal of a
   conditional obstruction, not progress. The contact runs through
   Granville's card, which the page cites and whose Bears-on row targets the
-  page. That card's Corollary 3 assumes "infinitely many Siegel
-  zeros", defined in Granville's Section 2 as a sequence of real zeros with
-  $(1-\beta_j)\log q_j\le\kappa$ for every $\kappa>0$, and the card derives
-  from it, in its section on the conditional consequence for the problem,
-  $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, which would refute
-  $A(k)\sim k\log k$. That hypothesis is false outright: such zeros exceed
-  $1/2$ once $q_j$ is large, and no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]), so the conditional refutation is vacuous.
-  Theorem 1, which holds with $c=(\log3)/2$, also excludes such a sequence;
-  the manuscript proves nothing about $A(k)$ or $B(k)$, and the page's status
-  is unchanged.
+  page. That card derives from its Corollary 3, in its section on the
+  conditional consequence for the problem, $A(k_j)/(k_j\log k_j)\to1/2$ along
+  a sequence, which would refute $A(k)\sim k\log k$. Corollary 3 assumes
+  "infinitely many Siegel zeros", defined in Granville's Section 2 as a
+  sequence of real zeros with $(1-\beta_j)\log q_j\le\kappa$ for every
+  $\kappa>0$. That hypothesis is false: the generalized Riemann hypothesis
+  for Dirichlet $L$-functions is accepted in this record
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+  under it no Dirichlet $L$-function has a real zero above $1/2$, so there
+  are no Siegel zeros. Granville's result is therefore true and decides
+  nothing about
+  [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]. Theorem
+  1, which holds with $c=(\log3)/2$, also excludes such a sequence; the
+  manuscript proves nothing about $A(k)$ or $B(k)$, and the page's status is
+  unchanged.
 - [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same conditional
   obstruction. Granville's interval constructions, recorded on Granville's card,
   which the page cites and whose Bears-on row targets the page, assume
   hypotheses that Theorem 1 refutes: Corollary 1 outright, and
   Proposition 2 only in its cases with $1-\beta$ smaller than $c/\log q$.
-  Both hypotheses are false outright, since each puts real zeros above $1/2$
-  once the conductor is large, and no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$ (the same Lean proof); the constructions are
-  vacuous. Nothing about $\pi(x+y)\le\pi(x)+\pi(y)$ follows either way.
-  The manuscript's proof of Theorem 1 is unverified here; the page's status
-  rests on its own evidence.
+  Both hypotheses are false (see the Problem 1204 row). Nothing about
+  $\pi(x+y)\le\pi(x)+\pi(y)$ follows either way. The manuscript's proof of
+  Theorem 1 is unverified here; the page's status rests on its own evidence.
 - [[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]: background
   through the Fan--Pollack card. The unconditional construction behind the
   page's $H(n)$ lower bound deletes one prime from a possible exceptional
@@ -313,20 +312,16 @@ through Theorem 1.
   as numbered in the arXiv v1 text read for that card, that for every
   $\kappa>0$ there is a sequence of primitive real characters and real zeros
   with $(1-\beta_j)\log q_j\le\kappa$. Theorem 1 asserts the negation for
-  every $\kappa<c$, so Corollaries 1 and 3, and Corollary 2 for $B\ge2$, are
-  conditional on a false hypothesis. Corollary 2 with $B=1$ assumes
+  every $\kappa<c$, and so excludes the hypotheses of Corollaries 1 and 3,
+  and of Corollary 2 for $B\ge2$. Corollary 2 with $B=1$ assumes
   $1-\beta<1/\log q$ along a sequence, and Propositions 1--2 assume
   exceptional zeros in Landau's fixed-constant sense,
   $\beta\ge1-c'/\log Q$ for moduli $q\le Q$, with Landau's constant $c'$;
   Theorem 1 excludes these only when its $c$ is at least the constant in
   question. The card's read status is unchanged. All of these hypotheses
-  are false outright: each puts real zeros above $1/2$ once the conductor is
-  large (in Landau's sense once $\log Q>2c'$), and no
-  Dirichlet $L$-function vanishes in $\operatorname{Re}s>1/2$
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]). Granville's conditional results are therefore
-  vacuous, whatever the standing of the manuscript's proof.
+  are false (see the Problem 1204 row), whatever the standing of the
+  manuscript's proof: each puts real zeros above $1/2$ once the conductor is
+  large (in Landau's sense once $\log Q>2c'$).
 - [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Blomer and Granville, Estimates for representation numbers of quadratic forms]]:
   supplies, up to constants, the hypothesis (1.15) of that paper's Theorem 5,
   that $L(\sigma,\chi_\delta)\ne0$ for $\sigma\ge1-c_0/\log D$ and every

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-11T18:30:36Z
-updated: 2026-11-11T21:05:20Z
+updated: 2026-12-05T03:56:21Z
 ---
 
 # extremal_graph_theory/plasma_ai_2026_clique_partitions_graphs_given_size/evidence/verify/registry
@@ -19,3 +19,8 @@ updated: 2026-11-11T21:05:20Z
 are copies of Palomar registry entry PALOMAR-2026-11-11-000003, version 1, and
 of its verification run's mechanical report, read on 2026-11-11; they are
 reported, not counted, as the [registry record](../registry_record.md) states.
+The copies differ from the registry's published records in three fields: the
+entry's own `authors` and `responsible_maintainers` in `entry.json`, and
+`responsible_maintainers` in `mechanical_report.json`. The published records
+name people there, members of Plasma AI's staff; the copies say Plasma AI.
+Nothing else differs.

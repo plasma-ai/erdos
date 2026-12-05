@@ -7,7 +7,7 @@ desc: |
   asymptotically 2y/log y elements, against the belief that y/log y is the
   largest possible size.
 created: 2026-10-08T16:16:06Z
-updated: 2026-11-25T10:59:20Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 ***
@@ -35,13 +35,14 @@ The display means the number of elements, $\#A(y)$, as the proof on
 p. 10 writes it.
 
 Granville proved Corollary 3 assuming infinitely many Siegel zeros. That
-hypothesis is false: no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$
-([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]), and the zeros of display (3) lie above $1/2$
-once the conductor is large. The corollary is vacuous: it proves nothing
-about the size of admissible sets.
+hypothesis is false: the generalized Riemann hypothesis for Dirichlet
+$L$-functions is accepted in this record
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+under it no Dirichlet $L$-function has a real zero above $1/2$, so there are
+no Siegel zeros. The result is therefore true and decides nothing about
+Problems [[../wiki/problems/integer_sequences/E1204/_index|1204]] and
+[[../wiki/problems/primes/E0855/_index|855]].
 
 ## Proof pointer
 
@@ -66,10 +67,7 @@ Nothing here is independently reviewed.
 
 [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/corollary_1|Corollary 1]]
 (upper extreme, with $v=1/(1-\epsilon)$). The hypothesis, infinitely many
-Siegel zeros, is false
-([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]).
+Siegel zeros, is false (see above).
 
 **Source.** A. Granville, Sieving intervals and Siegel zeros, Acta Arith.
 205 (2022), 1--19, doi:10.4064/aa201002-25-6; labels and pages are those of
@@ -89,12 +87,11 @@ arXiv:2010.01211v1, the edition named on the
   and the problem's
   [[../wiki/problems/integer_sequences/E1204/claims/2020_10_02_granville|claim page]].
   It is conditional on infinitely many Siegel zeros, a hypothesis that is
-  false, so this route to $A(k_j)/(k_j\log k_j)\to1/2$ proves nothing: the
-  known bounds recorded on the problem page stand. It says nothing about
-  the problem's $B(k)$.
+  false (see above), and the known bounds recorded on the problem page
+  stand. It says nothing about the problem's $B(k)$.
 - [[../wiki/problems/primes/E0855/_index|Problem 855]]: Corollary 3, whose
-  hypothesis is false, would give admissible sets of about $2y/\log y$
-  elements, about twice $\pi(y)$, and so supplies none; the paper does not
+  hypothesis is false (see above), would give admissible sets of about
+  $2y/\log y$ elements, about twice $\pi(y)$; the paper does not
   mention the inequality $\pi(x+y)\le\pi(x)+\pi(y)$, and the route to a
   failure of it, recorded on the problem page, also needs the prime
   $k$-tuples conjecture.

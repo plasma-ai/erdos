@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-12-04T04:37:52Z
+updated: 2026-12-05T02:48:50Z
 ---
 
 # math_authoring
@@ -364,7 +364,8 @@ this guidance wiki stay formatter-owned.
 Prose is written in American spelling: pages, guides, code comments, docstrings
 and printed messages alike. A quotation, the title of a source and its
 bibliographic entry, a code identifier, a link target, a file name and a URL
-keep their own spelling.
+keep their own spelling. So does the `title` of an existing native claim, which
+is part of the claim's reviewed text.
 
 ### Maintenance
 

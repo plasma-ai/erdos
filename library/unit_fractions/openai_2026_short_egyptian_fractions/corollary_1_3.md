@@ -6,9 +6,10 @@ desc: |
   for large k and log 2/257 <= liminf log log v(k)/k <= limsup <= log 2,
   from a reserved-marker greedy prefix, a direct tail construction with an
   explicit length coefficient and a marker-preserving padding; a claimed
-  partial answer to Problem 293, unverified here.
+  answer to Problem 293, read as asking for the order of growth, unverified
+  here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 ***
@@ -144,8 +145,9 @@ level; none was checked here.
 ## Bears on
 
 - [[../wiki/problems/unit_fractions/E0293/_index|Problem 293]]: for the page's
-  reading of $v(k)$ (the same definition), a claimed partial answer: the
-  order of $\log\log v(k)$ is fixed as $k$, with the explicit lower slope
+  reading of $v(k)$ (the same definition), a claimed answer to the order of
+  growth, which the page reads the question as asking for: the order of
+  $\log\log v(k)$ is fixed as $k$, with the explicit lower slope
   $\log2/257$ and the eventual bound $v(k)\ge e^{e^{k/600}}$, which would
   replace the recorded lower bound $e^{ck^2}$ (van Doorn--Tang, Theorem
   1.1) and realize the doubly exponential growth their Section 3

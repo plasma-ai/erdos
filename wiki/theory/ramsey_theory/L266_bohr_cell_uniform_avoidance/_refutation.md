@@ -6,7 +6,7 @@ desc: |
   of a large base. Ramsey colorings on those powers give cells on which
   every color meets every fixed-radius rank-one Bohr neighborhood.
 created: 2026-10-15T23:51:29Z
-updated: 2026-10-15T23:51:29Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -15,7 +15,7 @@ We refute
 [[theory/ramsey_theory/L266_bohr_cell_uniform_avoidance/_index|L266]].
 The argument is author-recorded by Plasma AI. Its only external premise is
 the statement of
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|the accepted claim on Problem 183]],
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|the accepted claim on Problem 183]],
 $R_k(3)^{1/k}\to\infty$. No property of that source's particular coloring
 construction is required.
 

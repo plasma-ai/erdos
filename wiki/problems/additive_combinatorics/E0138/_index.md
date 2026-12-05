@@ -11,7 +11,7 @@ status: solved
 claim: proved
 parts: [kth_root]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T10:11:14Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 138
@@ -77,7 +77,7 @@ $W(k)^{1/k}\to\infty$ as `erdos_138` with a `sorry` body. Until that commit
 attribute linking the release's
 [`uniform_lower_bound`](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/ProgressionColoring/Main.lean#L12)
 at the revision pinned on
-[[problems/additive_combinatorics/E0138/claims/2026_09_23_openai|its claim page]].
+[[problems/additive_combinatorics/E0138/claims/2026_10_06_openai|its claim page]].
 That declaration states the uniform bound
 $W_r(k)>k^{k\lfloor\log_2r\rfloor/100000}$; the limit is the release's
 `kthRoot_tendsto` in the same file, and this corpus built both. Two of the
@@ -89,11 +89,10 @@ Lean proof derived from the Atlas proofs of facebookresearch/atlas-lean. Neither
 was built by this corpus, neither is a formalization of the accepted OpenAI
 claim under Claims, and each is linked from its claim page.
 
-**Claims.** Five results have claim pages. The OpenAI mathematics release of 23
-September 2026 proves $W_r(k)>k^{k\lfloor\log_2r\rfloor/100000}$ for every
+**Claims.** Five results have claim pages. The OpenAI mathematics release of 6 October 2026 proves $W_r(k)>k^{k\lfloor\log_2r\rfloor/100000}$ for every
 $r\ge2$ and every $k$ above an absolute threshold, so $W(k)^{1/k}\to\infty$, the
 example question the problem names; the result is accepted as a partial claim on
-[[problems/additive_combinatorics/E0138/claims/2026_09_23_openai|its claim page]],
+[[problems/additive_combinatorics/E0138/claims/2026_10_06_openai|its claim page]],
 on Lean declarations this corpus built and audited, and the open-ended request
 to improve the bounds stays open, with no upper bound touched. The curator's
 blog post
@@ -123,7 +122,7 @@ concerns three colors, not the problem's two-color number, and has no page.
 ## Current assessment
 
 The accepted uniform lower bound recorded on the
-[[problems/additive_combinatorics/E0138/claims/2026_09_23_openai|OpenAI claim page]]
+[[problems/additive_combinatorics/E0138/claims/2026_10_06_openai|OpenAI claim page]]
 gives $W(k)^{1/k}>k^{1/100000}$ for all sufficiently large $k$, answering
 the displayed root-growth question. This uses the bound at its recorded
 standing and does not add a proof examination.

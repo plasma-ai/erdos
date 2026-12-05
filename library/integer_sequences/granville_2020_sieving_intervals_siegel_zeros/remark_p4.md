@@ -7,7 +7,7 @@ desc: |
   give integers m with J(m) >> omega(m)(log omega(m))^B, against the
   conjectured size omega(m)(log omega(m))^{3+o(1)} when B > 3.
 created: 2026-10-08T16:16:06Z
-updated: 2026-11-25T06:02:11Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 ***
@@ -43,12 +43,13 @@ paper adds that this also follows easily from the discussion in Ford's
 paper on large prime gaps (its reference [4]).
 
 Granville drew the remark assuming infinitely many Siegel zeros with
-$1-\beta<1/(\log q)^B$. That hypothesis is false: no Dirichlet
-$L$-function vanishes in $\operatorname{Re}s>1/2$
-([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]), and such zeros lie above $1/2$ once $q$ is
-large. The remark is vacuous: no lower bound for $J(m)$ follows from it.
+$1-\beta<1/(\log q)^B$. That hypothesis is false: the generalized Riemann
+hypothesis for Dirichlet $L$-functions is accepted in this record
+([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+under it no Dirichlet $L$-function has a real zero above $1/2$, so there are
+no Siegel zeros. The result is therefore true and decides nothing about
+[[../wiki/problems/integer_sequences/E0970/_index|Problem 970]].
 
 ## Proof pointer
 
@@ -71,10 +72,7 @@ independently reviewed.
 and, through it,
 [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/proposition_1|Proposition 1]].
 The hypothesis, infinitely many Siegel zeros with $1-\beta<1/(\log q)^B$, is
-false
-([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]).
+false (see above).
 
 **Source.** A. Granville, Sieving intervals and Siegel zeros, Acta Arith.
 205 (2022), 1--19, doi:10.4064/aa201002-25-6; labels and pages are those of
@@ -88,5 +86,4 @@ arXiv:2010.01211v1, the edition named on the
   prime factors, so under the remark's hypothesis $h(k)\gg k(\log k)^B$ at
   the values $k=\omega(m)$ of the integers it supplies. This is far below
   $k^2$ and decides neither the order of magnitude nor the question
-  $h(k)\ll k^2$; the hypothesis is false, so no lower bound for $J(m)$ or
-  $h(k)$ follows.
+  $h(k)\ll k^2$; the hypothesis is false (see above).

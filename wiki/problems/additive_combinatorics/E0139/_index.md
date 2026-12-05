@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:35:01Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 139
@@ -34,7 +34,7 @@ That development declares itself a formalization of Szemerédi's theorem and is
 linked from its claim page. This corpus has neither built nor audited it. The
 OpenAI release's quasipolynomial bound for every fixed $k\ge3$ is a second
 route. It is accepted on
-[[problems/additive_combinatorics/E0139/claims/2026_09_23_openai|its claim page]]
+[[problems/additive_combinatorics/E0139/claims/2026_10_06_openai|its claim page]]
 through its Lean declaration of a weaker saving that still gives $r_k(N)=o(N)$.
 This corpus's verification built and axiom-checked that declaration. No
 comparator challenge pins it, and the manuscript's own bound is unreviewed. The
@@ -81,7 +81,7 @@ this corpus's verification built at the pinned revision with the toolchain
 `leanprover/lean4:v4.34.1` and found to use only `propext`, `Classical.choice`
 and `Quot.sound`; no comparator challenge pins it, and its statement was audited
 against the problem, so it gives `formalized` evidence on
-[[problems/additive_combinatorics/E0139/claims/2026_09_23_openai|its claim page]].
+[[problems/additive_combinatorics/E0139/claims/2026_10_06_openai|its claim page]].
 
 ## Progress
 

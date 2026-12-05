@@ -3,7 +3,7 @@ name: polynomials
 title: "Polynomials"
 desc: "Sources filed under Polynomials, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-02T23:39:55Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Polynomials
@@ -262,6 +262,8 @@ Explicit links to this subject's problems support these cross-references.
 - [[analysis/erdos_1976_extremal_problems_polynomials/_index|erdos_1976_extremal_problems_polynomials]]
   - [[../wiki/problems/polynomials/E0230/_index|E0230]]
   - [[../wiki/problems/polynomials/E1150/_index|E1150]]
+- [[analysis/erdos_1981_correction_misprints_our_paper_almost_everywhere/_index|erdos_1981_correction_misprints_our_paper_almost_everywhere]]
+  - [[../wiki/problems/polynomials/E1152/_index|E1152]]
 - [[analysis/pommerenke_1959_some_problems_erdos_herzog_piranian/_index|pommerenke_1959_some_problems_erdos_herzog_piranian]]
   - [[../wiki/problems/polynomials/E0114/_index|E0114]]
   - [[../wiki/problems/polynomials/E0509/_index|E0509]]
@@ -281,6 +283,7 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/polynomials/E0521/_index|E0521]]
   - [[../wiki/problems/polynomials/E0524/_index|E0524]]
 - [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
+  - [[../wiki/problems/polynomials/E1152/_index|E1152]]
   - [[../wiki/problems/polynomials/E1153/_index|E1153]]
 
 <!-- END library subjects -->

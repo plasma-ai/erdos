@@ -7,7 +7,7 @@ desc: |
   its pole s = 1; in particular no Dirichlet L-function has a real zero in
   (1/2, 1).
 created: 2026-11-25T05:15:46Z
-updated: 2026-11-26T20:25:07Z
+updated: 2026-12-05T03:47:43Z
 ---
 
 ***
@@ -71,11 +71,14 @@ does not discuss it.
   states $h(n)\le\max\{P(n),\lceil420(\log n)^2\rceil\}$ for every $n\ge2$
   and the third question, with a Lean proof, not built here, that in one
   form applies this theorem. The problem stays open.
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: the
-  hypothesis of Granville's accepted conditional claim, infinitely many
-  Siegel zeros, is false: such a zero is real and exceeds $1/2$ once its
-  conductor is large, and the theorem excludes every real zero in $(1/2,1)$.
-  The claim decides nothing.
+- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]:
+  Granville's accepted conditional claim assumes infinitely many Siegel
+  zeros. That hypothesis is false: the Lean proof of this theorem is accepted
+  in this record and gives the generalized Riemann hypothesis for Dirichlet
+  $L$-functions, under which no Dirichlet $L$-function has a real zero above
+  $1/2$, so there are no Siegel zeros. Granville's result is therefore true
+  and decides nothing about
+  [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]].
 - [[../wiki/problems/primes/E0855/_index|Problem 855]]: Granville's
-  Siegel-zero interval constructions rest on the same false hypothesis and
-  are vacuous.
+  Siegel-zero interval constructions rest on the same hypothesis, which is
+  false (see the Problem 1204 row), and decide nothing about the problem.

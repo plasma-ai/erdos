@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T23:47:12Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 304
@@ -46,7 +46,7 @@ $N(b)\le c_2\log\log b$ for every $b\ge b_0$. So $N(b)\ll\log\log b$, and with
 Erdős's lower bound of 1950, $N(b)\asymp\log\log b$. The claim is accepted on
 `formalized` evidence alone, namely the Lean declarations that the corpus's
 verification built and audited, as
-[[problems/unit_fractions/E0304/claims/2026_09_25_openai|its claim page]]
+[[problems/unit_fractions/E0304/claims/2026_10_06_openai|its claim page]]
 records. It has no outside review and no refereed publication. The curator's
 blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
@@ -155,7 +155,7 @@ only $(\log n)^c$, which would then imply $N(b)<c'\log\log b$"; and, on
 p. 38, that $n(b)=\frac1b\sum_{a=1}^bN(a,b)$ satisfies $n(b)>c\log\log b$.
 
 **Claims.** Five claim pages. The first,
-[[problems/unit_fractions/E0304/claims/2026_09_25_openai|the OpenAI release's Theorem 1.1 (25 September 2026)]],
+[[problems/unit_fractions/E0304/claims/2026_10_06_openai|the OpenAI release's Theorem 1.1 (25 September 2026)]],
 status accepted, scope full, claim proved: $c_1\log\log b\le N(b)\le
 c_2\log\log b$ for all $b\ge b_0$, with the constants not made explicit. The
 page names the two Lean declarations the corpus's verification built, their

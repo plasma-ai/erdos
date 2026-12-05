@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 431
@@ -30,7 +30,7 @@ the frontmatter standing is that of the accepted claim below. The
 erdosproblems.com commentary expects the answer no. It records the
 Elsholtz--Harper square-root bounds on a hypothetical decomposition as the best
 result in that direction. One accepted full claim is recorded on
-[[problems/primes/E0431/claims/2026_09_24_openai|the OpenAI release's claim page]].
+[[problems/primes/E0431/claims/2026_10_06_openai|the OpenAI release's claim page]].
 A manuscript of 24 September 2026 proves Ostmann's inverse Goldbach conjecture:
 no sumset $A+B$ with $|A|,|B|\ge2$ differs from the primes in finitely many
 elements. This answers the question in the negative. The release's Lean proofs

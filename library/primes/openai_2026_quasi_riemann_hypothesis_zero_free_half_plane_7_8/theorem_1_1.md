@@ -6,7 +6,7 @@ desc: |
   character, conductor and height, for finite-order Hecke L-functions over
   Q(sqrt(-3)) and for all Dirichlet L-functions. Claims checked only.
 created: 2026-10-06T23:57:54Z
-updated: 2026-12-04T06:39:17Z
+updated: 2026-12-05T03:47:43Z
 ---
 
 ***
@@ -180,15 +180,21 @@ not through the manuscript, whose own claims stay unverified here.
   $E(x)\ll x^{11/35+\varepsilon}$, stated under the Riemann hypothesis and so
   unconditional.
 - [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]] and
-  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the "infinitely many
-  Siegel zeros" hypothesis of the conditional constructions on
+  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the conditional
+  constructions on
   [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|the Granville card]]
-  that both pages link is false outright
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]); the theorem, which forbids every real zero in
-  $(7/8,1)$, would also exclude those zeros if correct; it says nothing about
-  either question itself.
+  that both pages link assume infinitely many Siegel zeros. That hypothesis
+  is false: the generalized Riemann hypothesis for Dirichlet $L$-functions is
+  accepted in this record
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+  under it no Dirichlet $L$-function has a real zero above $1/2$, so there
+  are no Siegel zeros. Granville's results are therefore true and decide
+  nothing about Problems
+  [[../wiki/problems/integer_sequences/E1204/_index|1204]] and
+  [[../wiki/problems/primes/E0855/_index|855]]. The manuscript's Theorem 1.1,
+  unverified here, claims that no real zero lies in $(7/8,1)$, which excludes
+  those zeros as well; it says nothing about either question itself.
 - [[integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/unconditional_good_moduli|Fan and Pollack, unconditional good moduli]]:
   once that page's $W$ exceeds $8$, the window of its exceptional-conductor
   deletion lies inside the half-plane Theorem 1.1 claims, which is unverified

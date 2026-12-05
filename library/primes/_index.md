@@ -3,7 +3,7 @@ name: primes
 title: "Primes"
 desc: "Sources filed under Primes, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-25T23:46:19Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Primes
@@ -181,6 +181,11 @@ construction; the statements retain their existence quantifiers.
 prime factors decrease: at most about 2 sqrt(x)/log x unconditionally,
 and of order at least sqrt(x)/(log x)^2 under a Cramér-type prime gap
 conjecture.
+
+[[primes/leung_2024_moments_primes_progressions_large_modulus/_index|leung_2024_moments_primes_progressions_large_modulus/]]: Shows, under a uniform q-variant of the prime k-tuple conjecture, that the
+prime counts in the reduced classes mod q are asymptotically Gaussian or
+Poisson as the class varies, and that the least prime of a class, scaled by
+phi(q) log q, is exponentially distributed.
 
 [[primes/martineau_2022_coprime_percolation_visibility_graphon_local_limit/_index|martineau_2022_coprime_percolation_visibility_graphon_local_limit/]]: Identifies the local limit of the coprimality coloring of the integer
 lattice around a uniform point, and records percolation properties of the

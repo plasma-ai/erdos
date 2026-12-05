@@ -7,7 +7,7 @@ desc: |
   by a weighted count with nilsequence models and nilpotent recurrence.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T03:52:51Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers
@@ -68,7 +68,7 @@ imported by the root module), whose top declaration
 `SourceRawMenu.alignment` states and proves Principle 2.4 (Alignment) and
 not Theorem 1.1, the Prediction Principle (Principle 2.3) or the deduction
 of Section 2.5, as the
-[[../wiki/problems/ramsey_theory/E0172/claims/2026_09_23_openai|claim page]]
+[[../wiki/problems/ramsey_theory/E0172/claims/2026_10_06_openai|claim page]]
 also reads it; nothing built or audited.
 
 Companions: the release groups this manuscript alone in its family

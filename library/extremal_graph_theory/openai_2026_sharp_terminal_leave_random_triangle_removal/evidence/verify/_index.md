@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-14T00:32:45Z
-updated: 2026-10-14T00:34:43Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # Build receipt for the sharp terminal leave
@@ -25,7 +25,9 @@ The
 [[extremal_graph_theory/openai_2026_sharp_terminal_leave_random_triangle_removal/evidence/verify/lean_build|build receipt]]
 retains Plasma AI's build of 2026-10-14 of the release's Lean tree at the
 revision the
-[[../wiki/problems/extremal_graph_theory/E1155/claims/2026_09_25_openai|Problem 1155 claim page]]
+[[../wiki/problems/extremal_graph_theory/E1155/claims/2026_10_06_openai|Problem 1155 claim page]]
 pins: the commands, the toolchain, the result and the axioms Lean printed for
 `OAI.SharpTerminalLeave.sharp_terminal_leave`. It confers no numerical tier and
-reviews neither the manuscript nor the statement's fidelity to the problem.
+reviews neither the manuscript nor the statement's fidelity to the problem. The
+receipt links the claim page by its present path; when the receipt was written
+the page was named `2026_09_25_openai.md`. Only the path differs.

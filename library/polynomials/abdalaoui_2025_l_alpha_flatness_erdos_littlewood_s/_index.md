@@ -6,7 +6,7 @@ desc: |
   accepted Theorem 1.1 of the OpenAI 2026 release.
 license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-07T20:33:22Z
+updated: 2026-12-05T03:47:43Z
 ---
 
 # polynomials/abdalaoui_2025_l_alpha_flatness_erdos_littlewood_s
@@ -37,7 +37,7 @@ maximum modulus at most (1+o(1)) sqrt(n) would be L^alpha-flat for every finite
 alpha. In the problem's discussion thread Thomas Bloom reported that the final
 step of the argument on page 9 does not in fact contradict the paper's own
 Lemma 5 and that it did not look fixable, and Terence Tao asked that its claims
-be treated as unconfirmed. Theorem 1.1 of the OpenAI release of 23 September
+be treated as unconfirmed. Theorem 1.1 of the OpenAI release of 6 October
 2026
 ([[polynomials/openai_2026_asymptotically_minimal_maxima_real_littlewood_polynomials/_index|card]])
 gives, for every eta > 0 and every large N, sign polynomials of length N with

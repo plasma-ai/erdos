@@ -6,7 +6,7 @@ desc: |
   nonprincipal real Dirichlet L-function of conductor q>=3 has (1-beta) log q
   at least c, by an interpolation-determinant comparison; claims checked only.
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-25T07:50:26Z
+updated: 2026-12-05T03:47:43Z
 ---
 
 ***
@@ -130,19 +130,22 @@ not apply. Theorem 1 holds, with $c=(\log3)/2$, by the Lean proof (see the
 Statement); the manuscript's own proof is unverified here, and no page's
 status rests on it.
 
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: the
-  hypothesis "infinitely many Siegel zeros", under which Granville's card,
-  whose Bears-on row targets the page, derives from its Corollary 3 that
-  $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, is false outright
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]), as Theorem 1 itself shows; the theorem proves
-  nothing about $A(k)$ or $B(k)$, and the page's status is unchanged.
+- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]:
+  Granville's card, whose Bears-on row targets the page, derives from its
+  Corollary 3 that $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, under the
+  hypothesis "infinitely many Siegel zeros". That hypothesis is false: the
+  generalized Riemann hypothesis for Dirichlet $L$-functions is accepted in
+  this record
+  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+  under it no Dirichlet $L$-function has a real zero above $1/2$, so there
+  are no Siegel zeros. Granville's result is therefore true and decides
+  nothing about
+  [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]. Theorem 1
+  itself also excludes such zeros; the theorem proves nothing about $A(k)$ or
+  $B(k)$, and the page's status is unchanged.
 - [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same hypothesis,
-  false outright
-  ([[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-  Lean proof that no Dirichlet $L$-function vanishes in
-  $\operatorname{Re}s>1/2$]]), underlies the conditional interval
-  constructions on Granville's card, which bears on the page, so those
-  constructions are vacuous; nothing about $\pi(x+y)\le\pi(x)+\pi(y)$
-  follows. The page's status rests on its own evidence.
+  which is false (see the Problem 1204 row), underlies the conditional
+  interval constructions on Granville's card, which bears on the page;
+  nothing about $\pi(x+y)\le\pi(x)+\pi(y)$ follows. The page's status rests
+  on its own evidence.

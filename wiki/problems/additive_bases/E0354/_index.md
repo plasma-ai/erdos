@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 354
@@ -65,20 +65,23 @@ which answers it yes for all $\alpha,\beta>0$ with $\alpha/\beta$ irrational.
 The other is
 [[problems/additive_bases/E0354/claims/1989_03_01_hegyvari|Hegyvári's 1989 theorem]]
 (Acta Math. Hungar.; refereed), which answers it yes when one coefficient is a
-dyadic rational and the other is not. A third partial claim, [[problems/additive_bases/E0354/claims/2026_09_13_yu_chen|the Yu–Chen manuscript]], proves the stronger strong completeness; Plasma AI's internal review graded it sound, and it stays claimed until Jacob Parish at Plasma AI signs off. The full answer to the first question rests on this corpus's
-rebuild of the Conjectures.io file on the repository's pinned toolchain (Lean
-v4.34.1) and its kernel replay of the target, with Conjectures.io's
-certification reported, not counted; there is no refereed publication and no
-erdosproblems.com acceptance. The Current assessment records its provenance and
-limits.
+dyadic rational and the other is not. A third partial claim,
+[[problems/additive_bases/E0354/claims/2026_09_13_yu_chen|the Yu–Chen manuscript]],
+proves the stronger strong completeness; Plasma AI's internal review graded it
+sound, and it stays claimed until Plasma AI signs off. The full answer to the
+first question rests on this corpus's rebuild of the Conjectures.io file on the
+repository's pinned toolchain (Lean v4.34.1) and its kernel replay of the
+target, with Conjectures.io's certification reported, not counted; there is no
+refereed publication and no erdosproblems.com acceptance. The Current assessment
+records its provenance and limits.
 
 The second question has results under each of its two readings.
 [[problems/additive_bases/E0354/claims/2026_09_05_kitamura|Kitamura's Lean proof at one base]]
 answers yes under the reading "for some $\gamma\in(1,2)$".
 [[problems/additive_bases/E0354/claims/2026_09_20_geneson|Geneson's Salem-base counterexample]]
 answers no under the reading "for every $\gamma\in(1,2)$", graded sound by
-Plasma AI's internal review with the sign-off of Jacob Parish at Plasma AI
-pending; Kitamura's claim is pending too. The separate
+Plasma AI's internal review with the sign-off of Plasma AI pending; Kitamura's
+claim is pending too. The separate
 [[theory/additive_bases/L33_dyadic_root_floor_completeness/_index|Plasma AI deduction at $\sqrt2$]]
 answers the existential reading yes; its whole-conclusion examination and
 separate grade are internal to Plasma AI, and it is recorded as a pending
@@ -340,9 +343,9 @@ claims the stronger strong completeness of the nonzero value set, which would
 imply the first answer; it is dated 13 September 2026, its repository was
 created 12 September, it is listed on the erdosproblems.com proof-claims tab and
 in an open formal-conjectures PR, and it has no outside review; it stays
-claimed, pending the sign-off of Jacob Parish at Plasma AI after the internal
-review below, and, being stronger than the answer already accepted, changes no
-standing here. Its argument is reconstructed section by section in
+claimed, pending the sign-off of Plasma AI after the internal review below, and,
+being stronger than the answer already accepted, changes no standing here. Its
+argument is reconstructed section by section in
 [[research/erdos_354/_index|the research folder for this problem]], with
 Dirichlet's approximation theorem imported and the finite certificate of its
 Appendix A rechecked; an internal review of 2026-09-28 graded each of that
@@ -350,10 +353,10 @@ folder's fourteen pages, the Fan and Geneson reconstructions included, faithful
 to its source and its argument sound
 ([[research/erdos_354/evidence/verify/grade|the grade]]). That internal review
 assigns no tier; it covers the whole Yu--Chen argument, and the Yu--Chen claim
-stays claimed until Jacob Parish at Plasma AI signs off. Van Doorn's results of
-September and October 2025 are thread posts, so they have no claim page. [He91],
-[He94], [JiMa24] and [FaHe25] settle no instance of the problem, since [He91] is
-a measure statement and the other three concern pairs with $\beta=2^k\alpha$, a
+stays claimed until Plasma AI signs off. Van Doorn's results of September and
+October 2025 are thread posts, so they have no claim page. [He91], [He94],
+[JiMa24] and [FaHe25] settle no instance of the problem, since [He91] is a
+measure statement and the other three concern pairs with $\beta=2^k\alpha$, a
 rational ratio; they have no claim page either.
 
 **Standing of the second question: unresolved, two readings.** Under
@@ -371,30 +374,29 @@ it "does not resolve the original question with base 2" (p. 13). A preprint
 of 20 September 2026 with no outside review; its Theorem 9 and Corollary 12
 are reconstructed in the same research folder, with Dubickas's theorem
 imported, and the internal review graded both reconstructions faithful and
-sound, with no tier; Geneson's claim stays claimed until Jacob Parish at
-Plasma AI signs off.
+sound, with no tier; Geneson's claim stays claimed until Plasma AI signs off.
 Under "for some $\gamma\in(1,2)$", the formal-conjectures catalog's existential
 form,
 [[../library/additive_bases/kitamura_2026_lean_proof_erdos_problem_354_ii/erdos_354_part_ii_solved|Kitamura's theorem]]
 ([Ki26]) answers yes with $\gamma=\sqrt\varphi$: the single sequence
-$\lfloor\gamma^n\alpha\rfloor$ is complete for every $\alpha>0$, so the
-second sequence and the irrational ratio are not needed; an unreviewed
-GitHub proof of 5 September 2026 (the author's axiom report only), its
-formal-conjectures PR open and the existential quantifier disputed as a
-misformalization in issue #6542. The thread adds two erdosproblems.com-attested
-items, neither verified by anyone in the thread or by this corpus: van Doorn's
-remark of 20 September 2025 that the proof of completeness for
-$\min(\alpha,\beta)<2$, $\max(\alpha,\beta)<3$ carries over at once to every
-base $\gamma\in(1,2)$, and van Doorn's suspicion of 19 October 2025 that
-Hegyvári 1989 settles $\gamma=\sqrt2$ or even $1<\gamma\le\sqrt2$, which nobody
-in the thread verified. Fan's Remark 4.2 ([Fa26],
+$\lfloor\gamma^n\alpha\rfloor$ is complete for every $\alpha>0$, so the second
+sequence and the irrational ratio are not needed; an unreviewed GitHub proof of
+5 September 2026 (the author's axiom report only), its formal-conjectures PR
+open and the existential quantifier disputed as a misformalization in
+issue #6542. The thread adds two erdosproblems.com-attested items, neither
+verified by anyone in the thread or by this corpus: van Doorn's remark of 20
+September 2025 that the proof of completeness for $\min(\alpha,\beta)<2$,
+$\max(\alpha,\beta)<3$ carries over at once to every base $\gamma\in(1,2)$, and
+van Doorn's suspicion of 19 October 2025 that Hegyvári 1989 settles
+$\gamma=\sqrt2$ or even $1<\gamma\le\sqrt2$, which nobody in the thread
+verified. Fan's Remark 4.2 ([Fa26],
 [[../library/additive_bases/fan_2026_strongly_complete_sets_conjecture_erdos/remark_4_2|Remark 4.2]])
 concerns base $2$ only (the threshold $M_2^*=2$ would imply Hegyvári's
-conjecture; the paper proves $2\le M_2^*\le5$) and is context. Neither
-reading has a refereed or erdosproblems.com-accepted source; the every-base
-reading's no is claimed, graded sound by Plasma AI's internal review with its
-sign-off pending. The some-base reading's yes is claimed, with an outside
-sign-off pending, through the Plasma AI deduction
+conjecture; the paper proves $2\le M_2^*\le5$) and is context. Neither reading
+has a refereed or erdosproblems.com-accepted source; the every-base reading's no
+is claimed, graded sound by Plasma AI's internal review with its sign-off
+pending. The some-base reading's yes is claimed, with an outside sign-off
+pending, through the Plasma AI deduction
 [[theory/additive_bases/L33_dyadic_root_floor_completeness/_index|L33]] at
 $\gamma=\sqrt2$, which uses the accepted indexed base-two theorem. Kitamura's
 separate proof remains pending. The two readings have opposite answers, so their

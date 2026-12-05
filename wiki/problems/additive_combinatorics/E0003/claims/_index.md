@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 3, one per claimant's result; the problem's s
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/additive_combinatorics/E0003/claims
@@ -20,7 +20,7 @@ numbers with divergent reciprocal sum contains infinitely many three-term
 arithmetic progressions. This is the case $k=3$ of the problem, and it is
 claimed, with no journal version.
 
-[[problems/additive_combinatorics/E0003/claims/2026_09_23_openai|2026_09_23_openai]]: Corollary 1.2 of the OpenAI release manuscript of 23 September 2026 answers
+[[problems/additive_combinatorics/E0003/claims/2026_10_06_openai|2026_10_06_openai]]: Corollary 1.2 of the OpenAI release manuscript of 23 September 2026 answers
 Problem 3 yes. Its Lean declaration, pinned by a comparator challenge, was
 built and audited by this corpus, so the claim is accepted.
 

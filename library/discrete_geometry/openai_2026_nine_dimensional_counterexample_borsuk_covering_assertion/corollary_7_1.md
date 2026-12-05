@@ -6,7 +6,7 @@ desc: |
   diameter sqrt(2) is not covered by d+1 subsets of strictly smaller diameter,
   by adjoining d-9 points to the projector set of Theorem 1.1. Unverified here.
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T03:52:05Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -67,7 +67,7 @@ projector set forbidden by Theorem 1.1.
 Theorem 1.1 of the manuscript (the whole of Sections 2--6), the statement the
 release formalizes; the corpus's verification built the release's declarations
 for it and checked their axioms, and its standing is recorded on
-[[../wiki/problems/discrete_geometry/E0505/claims/2026_09_23_openai|Problem 505's claim page]].
+[[../wiki/problems/discrete_geometry/E0505/claims/2026_10_06_openai|Problem 505's claim page]].
 The adjoining-points pattern is credited to Hinrichs and Richter
 (*Discrete Math.* 270 (2003), Lemma 9) and Bondarenko (*Discrete Comput.
 Geom.* 51 (2014), proof of Corollary 1) as antecedents, not used as inputs;

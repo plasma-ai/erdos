@@ -18,7 +18,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-15T23:12:24Z
-updated: 2026-10-15T23:12:24Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # The signed cube needs linearly many colors
@@ -41,7 +41,7 @@ Equivalently, $\chi_r$ is the least number of colors in a triangle-free
 coloring of the edges of the complete graph on $\{0,1\}^r$ in which the
 color of $\{x,y\}$ depends only on $\pm(y-x)$. General triangle-free
 colorings of that graph need only $o(r)$ colors, by
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|the accepted claim on Problem 183]],
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|the accepted claim on Problem 183]],
 so the claim asserts that invariance under differences costs a factor that
 grows without bound.
 

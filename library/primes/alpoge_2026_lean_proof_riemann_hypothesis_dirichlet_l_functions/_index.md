@@ -9,7 +9,7 @@ desc: |
   without a rebuild here; it covers no other L-functions.
 license: unstated
 created: 2026-11-25T05:15:46Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-05T03:47:43Z
 ---
 
 # Alpöge: Lean proof of the Riemann hypothesis and of GRH for Dirichlet L-functions
@@ -369,8 +369,13 @@ problem's page; each problem's standing rests on its own claim pages.
   Chahal, Elma, Fellini, Vatwani and Vo proved under the Riemann hypothesis
   holds unconditionally. Axler's preprint claims a range under that
   hypothesis, and so claims it without hypothesis; its proof was not checked
-  here. Granville's Siegel-zero constructions are vacuous. The problem stays
-  open.
+  here. Granville's interval constructions assume infinitely many Siegel
+  zeros. That hypothesis is false: this Lean proof is accepted in this record
+  and gives the generalized Riemann hypothesis for Dirichlet $L$-functions,
+  under which no Dirichlet $L$-function has a real zero above $1/2$, so there
+  are no Siegel zeros. Granville's results are therefore true and decide
+  nothing about [[../wiki/problems/primes/E0855/_index|Problem 855]]. The
+  problem stays open.
 - [[../wiki/problems/integer_sequences/E0879/_index|Problem 879]]: the note
   results/0879 of the same collection states $G(n)\ge H(n)-6n^{5/4}\log n$
   for all large $n$, by Hall's theorem and Büthe's form of Schoenfeld's
@@ -407,7 +412,8 @@ problem's page; each problem's standing rests on its own claim pages.
   Younis's theorems, which would give more. The problem stays open.
 - [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: the
   hypothesis of Granville's accepted conditional claim, infinitely many
-  Siegel zeros, is false, so that claim decides nothing.
+  Siegel zeros, is false (see the Problem 855 row), so that claim decides
+  nothing.
 
 The rows for Problems 683, 685, 770, 950 and 1184 name native claims of this
 corpus. For each, a search of 2026-11-25 for earlier statements covered the

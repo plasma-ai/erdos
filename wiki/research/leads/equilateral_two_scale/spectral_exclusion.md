@@ -8,7 +8,7 @@ desc: |
   coloring when x is algebraic, granting the Lean rigidity theorem of
   OpenAI's plane-coloring release.
 created: 2026-10-16T14:00:00Z
-updated: 2026-10-16T14:00:00Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -247,7 +247,7 @@ the proof of `OAI.EuclideanFiveColor.no_proper_five_coloring`, through
 `proper_to_borel_weak`, `exists_label_field`, `fieldVector_unit_correlation`
 and `projected_unit_correlation`, and that declaration was built with only
 the standard axioms in the verification recorded on the
-[[problems/discrete_geometry/E0508/claims/2026_09_23_openai|Problem 508
+[[problems/discrete_geometry/E0508/claims/2026_10_06_openai|Problem 508
 claim page]].
 The statement and this dependency chain were read here in the Lean source of
 the release; the five files involved are identical at revision adc7f1241 and

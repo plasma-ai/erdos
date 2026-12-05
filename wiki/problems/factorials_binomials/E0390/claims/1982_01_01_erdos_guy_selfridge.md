@@ -19,7 +19,7 @@ links:
 - url: https://users.renyi.hu/~p_erdos/1982-01.pdf
   kind: paper
 created: 2026-10-07T19:40:10Z
-updated: 2026-10-07T22:02:12Z
+updated: 2026-12-05T03:09:03Z
 ---
 
 ***
@@ -38,8 +38,8 @@ $$
 
 for all sufficiently large $n$, so $f(n)-2n$ has exact order $n/\log n$. The
 proof rests on prime-counting estimates over $(n,2n]$; it allows $c_1$
-arbitrarily close to $1/9$ (p. 255) and gives no explicit $c_2$. The authors add
-(p. 244) that no doubt $f(n)=2n+cn/\ln n+o(n/\ln n)$ for some constant $c$,
+arbitrarily close to $1/9$ (p. 255) and gives $c_2=1.7$ (p. 256). The authors
+add (p. 244) that no doubt $f(n)=2n+cn/\ln n+o(n/\ln n)$ for some constant $c$,
 which is the question the problem asks. The paper is carded at
 [[../library/factorials_binomials/erdos_1982_another_property_239_related_questions/_index|Erdős, Guy and Selfridge 1982]].
 The proceedings carry no finer date than the year, by which this page is named.

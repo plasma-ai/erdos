@@ -4,7 +4,7 @@ title: Problem 836
 desc: |
   Asks whether an intersecting $r$-uniform hypergraph with chromatic number $3$
   must have $O(r^2)$ vertices, and whether two of its edges must meet in $\gg r$
-  vertices. Plasma AI's internal whole-statement reviews with separate passing grades support the negative vertex-count answer and the positive linear-intersection answer under the exact-chromatic formulation; both claims await the sign-off of Jacob Parish at Plasma AI.
+  vertices. Plasma AI's internal whole-statement reviews with separate passing grades support the negative vertex-count answer and the positive linear-intersection answer under the exact-chromatic formulation; both claims await the sign-off of Plasma AI.
 tags:
 - Graph theory
 - Hypergraphs
@@ -15,7 +15,7 @@ parts:
 - vertex_count
 - linear_intersection
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 836
@@ -60,10 +60,9 @@ asserts the answers no for the quadratic vertex bound and yes for the linear
 intersection bound. The same two answers have claimed arguments that Plasma AI's
 internal review graded sound, Erdős and Lovász's construction for the first
 and Liam Price's note for the second; each of these claims awaits the sign-off
-of Jacob Parish at Plasma AI. Bloom's catalog labeled the problem OPEN.
-erdosproblems.com credits a counterexample to the first question to Alon. The
-same construction gives the lower bound of Erdős and Lovász's Theorem 8,
-recorded on
+of Plasma AI. Bloom's catalog labeled the problem OPEN. erdosproblems.com
+credits a counterexample to the first question to Alon. The same construction
+gives the lower bound of Erdős and Lovász's Theorem 8, recorded on
 [[problems/graph_coloring/E0836/claims/1975_01_01_erdos_lovasz|their claim page]].
 
 **Source.** [erdosproblems.com/836](https://www.erdosproblems.com/836), accessed
@@ -99,12 +98,16 @@ below, which it credits to Shelah and the authors jointly. For the requested
 linear bound, a note that Liam Price posted in the erdosproblems.com thread on
 27 April 2026, produced with GPT-5.5 Pro, claims the answer yes: for exact
 $\chi(G)=3$ some two edges meet in at least $\lfloor r/2\rfloor$ vertices.
-The recorded intersection argument has a reconstruction reviewed internally by Plasma AI with a separate passing grade; its partial claim stays claimed on [[problems/graph_coloring/E0836/claims/2026_04_27_price|its claim page]] until Jacob Parish at Plasma AI signs off.
-An external Lean development by Linmiao Xu claims both answers and includes
-the finite bound $r\le2t+1$ when all distinct edges meet in at most $t$
-vertices. Its
+The recorded intersection argument has a reconstruction reviewed internally by
+Plasma AI with a separate passing grade; its partial claim stays claimed on
+[[problems/graph_coloring/E0836/claims/2026_04_27_price|its claim page]] until
+Plasma AI signs off. An external Lean development by Linmiao Xu claims both
+answers and includes the finite bound $r\le2t+1$ when all distinct edges meet in
+at most $t$ vertices. Its
 [[problems/graph_coloring/E0836/claims/2026_10_14_xu|full claim]] retains
-claimed standing pending local formal verification. The two prose claims cover both named parts but are pending, so the problem's derived status is claimed, with claim answered. Neither the external registry report nor the
+claimed standing pending local formal verification. The two prose claims cover
+both named parts but are pending, so the problem's derived status is claimed,
+with claim answered. Neither the external registry report nor the
 formal-conjectures label supplies the acceptance warrant.
 
 **Evidence and search window.** The source assessment covers the

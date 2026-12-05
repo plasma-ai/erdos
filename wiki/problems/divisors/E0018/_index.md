@@ -13,7 +13,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 18
@@ -40,11 +40,16 @@ Is it true that $h(n!)<n^{o(1)}$? Or perhaps even $h(n!)<(\log n)^{O(1)}$?
 with the prize attached to the first question. The frontmatter standing `open`
 derives from the claim pages. The accepted partial claim
 [[problems/divisors/E0018/claims/2026_09_16_jenw1n|JenW1N's Lean proof]] settles
-the second question, $h(n!)<n^{o(1)}$. The first question carries the pending partial claim [[problems/divisors/E0018/claims/2026_09_16_van_doorn|van Doorn and GPT-6 Astra Pro's]], graded sound by Plasma AI's internal review with the sign-off of Jacob Parish at Plasma AI pending, and the pending partial claim [[problems/divisors/E0018/claims/2026_07_24_price|Price's]].
-The third question, $h(n!)<(\log n)^{O(1)}$, has no claim. The claim pages and
-the assessment below carry the evidence for each part. The erdosproblems.com
-wording attaching the prize to the first question was settled on 11 April 2026
-after wavering. The assessment gives the history.
+the second question, $h(n!)<n^{o(1)}$. The first question carries the pending
+partial claim
+[[problems/divisors/E0018/claims/2026_09_16_van_doorn|van Doorn and GPT-6 Astra Pro's]],
+graded sound by Plasma AI's internal review with the sign-off of Plasma AI
+pending, and the pending partial claim
+[[problems/divisors/E0018/claims/2026_07_24_price|Price's]]. The third question,
+$h(n!)<(\log n)^{O(1)}$, has no claim. The claim pages and the assessment below
+carry the evidence for each part. The erdosproblems.com wording attaching the
+prize to the first question was settled on 11 April 2026 after wavering. The
+assessment gives the history.
 
 **Source.** [erdosproblems.com/18](https://www.erdosproblems.com/18), accessed
 2026-09-27 (OPEN; last edited 11 April 2026; Comments (7); Proof claims (3): the
@@ -169,16 +174,16 @@ page-level standing stays open because the third question is not settled.
 **Part (a): the van Doorn claim.** Two proof claims, both answering
 only the first question (erdosproblems.com headed both as proof claims); the van
 Doorn claim is graded sound by Plasma AI's internal review and stays claimed
-until Jacob Parish at Plasma AI signs off. (i) Price, 24 July 2026 (made with
-GPT-5.6 Sol Pro, as the claim states): $h(n)\ll(\log\log n)^2$ for infinitely
-many practical $n$; the write-up sits behind an Overleaf read link whose text
-this corpus does not have; per the comment of 6 August 2026 the argument rests
-on Bourgain's arbitrary-modulus multilinear exponential-sum theorem (J. Anal.
-Math. 106 (2008), Theorem (**), whose size hypothesis the CRAS announcement
-omits) and a modular-lifting lemma, and that comment reports a third-party Lean
-certification of the elementary layer (repository
-`scottdhughes/erdos18-lean-certification`, Lean v4.32.2, 15 theorems) whose
-README states that it does not certify a solution. Card:
+until Plasma AI signs off. (i) Price, 24 July 2026 (made with GPT-5.6 Sol Pro,
+as the claim states): $h(n)\ll(\log\log n)^2$ for infinitely many practical $n$;
+the write-up sits behind an Overleaf read link whose text this corpus does not
+have; per the comment of 6 August 2026 the argument rests on Bourgain's
+arbitrary-modulus multilinear exponential-sum theorem (J. Anal. Math. 106
+(2008), Theorem (**), whose size hypothesis the CRAS announcement omits) and a
+modular-lifting lemma, and that comment reports a third-party Lean certification
+of the elementary layer (repository `scottdhughes/erdos18-lean-certification`,
+Lean v4.32.2, 15 theorems) whose README states that it does not certify a
+solution. Card:
 [[../library/divisors/price_2026_sparse_divisor_sums/_index|price_2026_sparse_divisor_sums]].
 (ii) van Doorn and GPT-6 Astra Pro, 16 September 2026:
 [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/theorem_1_1|Theorem 1.1]],
@@ -197,7 +202,7 @@ bound would improve Problems 293 and 304, and the note claims those improvements
 Plasma AI's internal review graded the van Doorn proof sound (Proof coverage
 below);
 [[problems/divisors/E0018/claims/2026_09_16_van_doorn|van Doorn's claim page]]
-stays claimed until Jacob Parish at Plasma AI signs off, as does
+stays claimed until Plasma AI signs off, as does
 [[problems/divisors/E0018/claims/2026_07_24_price|Price's claim page]]; both are
 partial claims covering the first question only.
 
@@ -272,18 +277,17 @@ was found faithful to its source, five of them with corrections that were then
 applied, and every argument sound as reconstructed, the later van Doorn steps
 taking the earlier ones as claimed inputs. These internal reviews assign no
 tier. The six van Doorn reviews together cover the note's proof of Theorem 1.1,
-every step graded sound; van Doorn's claim stays claimed until Jacob Parish at
-Plasma AI signs off. The part-(b) statement rests on this corpus's rebuild of
-the Conjectures.io file on the repository's pinned toolchain (Lean v4.34.1)
-and its kernel replay of the target from an empty environment, with
-Conjectures.io's kernel check and review reported, not counted; the part-(a)
-claim has Plasma AI's internal review, its sign-off pending. The local
-criterion and counting obstruction for part (c) are author-recorded, outside
-those reviews' scope. The folder's
+every step graded sound; van Doorn's claim stays claimed until Plasma AI signs
+off. The part-(b) statement rests on this corpus's rebuild of the Conjectures.io
+file on the repository's pinned toolchain (Lean v4.34.1) and its kernel replay
+of the target from an empty environment, with Conjectures.io's kernel check and
+review reported, not counted; the part-(a) claim has Plasma AI's internal
+review, its sign-off pending. The local criterion and counting obstruction for
+part (c) are author-recorded, outside those reviews' scope. The folder's
 [[research/erdos_18/connections|connections page]] holds author-recorded
-research on carrying the reconstructed mechanisms to Problems 304, 293 and
-1099 and on the limits of the note's extension step; it is not a claim. The
-route through the erdosproblems.com discussion's proposed divisor-gap bound for
+research on carrying the reconstructed mechanisms to Problems 304, 293 and 1099
+and on the limits of the note's extension step; it is not a claim. The route
+through the erdosproblems.com discussion's proposed divisor-gap bound for
 $\mathrm{lcm}(1,\dots,x)$ is
 [[research/leads/lcm_divisor_gap_greedy_route/_index|the divisor-gap lead]],
 whose hypothesis no result proves and no claim settles.

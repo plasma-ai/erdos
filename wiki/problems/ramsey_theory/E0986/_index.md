@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:37:52Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 986
@@ -52,9 +52,9 @@ The frontmatter standing is derived from the claim pages. Bradač's result is an
 accepted full claim
 ([[problems/ramsey_theory/E0986/claims/2026_06_16_bradac|claim page]]), with the
 curator's review as its evidence. The two manuscripts of the OpenAI release of
-24 September 2026 claim the sharp logarithmic exponent $s-2+o(1)$ for every
+6 October 2026 claim the sharp logarithmic exponent $s-2+o(1)$ for every
 fixed $s\ge5$. They are an accepted partial claim
-([[problems/ramsey_theory/E0986/claims/2026_09_24_openai|claim page]]), with the
+([[problems/ramsey_theory/E0986/claims/2026_10_06_openai|claim page]]), with the
 corpus's build and audit of the release's two Lean declarations as its evidence.
 The curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
@@ -151,7 +151,7 @@ formal proof or formal-proof URL. The erdosproblems.com status label carried no
 Lean suffix. None of these files was built or audited here. The OpenAI release's
 two Lean declarations for its $s\ge5$ claim, built and audited by the corpus's
 verification, are recorded on
-[[problems/ramsey_theory/E0986/claims/2026_09_24_openai|that claim's page]];
+[[problems/ramsey_theory/E0986/claims/2026_10_06_openai|that claim's page]];
 they certify the sharp exponent for every fixed $s\ge5$ and nothing for $s=3$ or
 $s=4$.
 
@@ -187,7 +187,7 @@ Spencer's case $s=3$
 Mattheus and Verstraete's case $s=4$
 ([[problems/ramsey_theory/E0986/claims/2023_06_06_mattheus_verstraete|accepted, partial]])
 and the OpenAI release's sharp-exponent manuscripts
-([[problems/ramsey_theory/E0986/claims/2026_09_24_openai|accepted, partial]]).
+([[problems/ramsey_theory/E0986/claims/2026_10_06_openai|accepted, partial]]).
 
 **Status-defining source.** Bradač's
 [[../library/ramsey_theory/bradac_2026_off_diagonal_ramsey_numbers/theorem_1_1|Theorem 1.1]]
@@ -267,7 +267,7 @@ where the exponent of $k$ was $(s+1)/2$; after it the remaining gap is the power
 of the logarithm, $2s-4$ against $s-2$, which the release manuscripts below
 close for $s\ge5$.
 
-**Later claim for $s\ge5$ (OpenAI release, 24 September 2026; accepted,
+**Later claim for $s\ge5$ (OpenAI release, 6 October 2026; accepted,
 partial).** Two preprints of the OpenAI mathematics release, authored by OpenAI,
 carded as
 [[../library/ramsey_theory/openai_2026_sharp_logarithmic_exponent_r_5_t/_index|openai_2026_sharp_logarithmic_exponent_r_5_t]]
@@ -278,7 +278,7 @@ and
 (its statement paged at
 [[../library/ramsey_theory/openai_2026_sharp_logarithmic_exponents_fixed_off_diagonal_ramsey_numbers/theorem_1_1|Theorem 1.1]]),
 state in the release's TeX sources, at the revision pinned on the
-[[problems/ramsey_theory/E0986/claims/2026_09_24_openai|claim page]], that there
+[[problems/ramsey_theory/E0986/claims/2026_10_06_openai|claim page]], that there
 is an absolute $C>0$ with
 $t^4/(\log t)^{3+\varepsilon}\le r(5,t)\le Ct^4/(\log t)^3$ for every
 $\varepsilon>0$ and all large $t$, and that for every fixed $s\ge6$ there is

@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 1063, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-18T00:07:21Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # problems/integer_sequences/E1063/claims
@@ -16,8 +16,10 @@ credited with $n_k\le k!$ for $k\ge3$ and with a proof of the Erdős–Selfridge
 exception. It is refereed in The American Mathematical Monthly.
 
 [[problems/integer_sequences/E1063/claims/2026_07_25_white|2026_07_25_white]]: White's eventual bound n_k <= exp(C k log log k / log k) and its two
-asymptotic consequences have a proof examined by Plasma AI with a separate passing grade under explicit classical interfaces, which is coverage; the claim stays claimed until Jacob Parish at Plasma AI signs off. This is a
-partial result; the sharp growth of n_k remains open.
+asymptotic consequences have a proof examined by Plasma AI with a separate
+passing grade under explicit classical interfaces, which is coverage; the claim
+stays claimed until Plasma AI signs off. This is a partial result; the sharp
+growth of n_k remains open.
 
 [[problems/integer_sequences/E1063/claims/2026_07_27_cipollini|2026_07_27_cipollini]]: Ricky Cipollini's proof claim, posted to the erdosproblems.com proof-claim tab
 on 27 July 2026, asserts that

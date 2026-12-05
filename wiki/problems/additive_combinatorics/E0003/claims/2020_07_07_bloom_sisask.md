@@ -21,7 +21,7 @@ links:
 - url: https://www.erdosproblems.com/3
   kind: discussion
 created: 2026-10-07T11:52:14Z
-updated: 2026-10-07T21:33:46Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -47,7 +47,7 @@ on its
 [[problems/additive_combinatorics/E0003/_index|Problem 3]]: progressions of
 length three. Longer progressions are the full question, answered yes by the
 OpenAI release on
-[[problems/additive_combinatorics/E0003/claims/2026_09_23_openai|its claim page]],
+[[problems/additive_combinatorics/E0003/claims/2026_10_06_openai|its claim page]],
 whose bounds for $k\ge4$ are of a different form. The later bound
 $r_3(N)\ll N\exp(-c(\log N)^{1/12})$ of Kelley and Meka, cited on the problem
 page, reproves this case with room to spare and has no page of its own: it

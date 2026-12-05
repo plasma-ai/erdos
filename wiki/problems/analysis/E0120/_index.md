@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 120
@@ -33,10 +33,10 @@ was withdrawn by its authors.
 The erdosproblems.com commentary names the dyadic sequence
 $\{1,1/2,1/4,\ldots\}$ as an open special case. That case is settled by an
 accepted partial claim of the OpenAI mathematics release,
-[[problems/analysis/E0120/claims/2026_09_25_openai|the dyadic case]]. This
+[[problems/analysis/E0120/claims/2026_10_06_openai_i|the dyadic case]]. This
 corpus's verification built and audited its Lean declaration. Four pending
 partial claims assert further special cases. One is the release's
-[[problems/analysis/E0120/claims/2026_10_05_openai|geometric-progression case for each fixed ratio]],
+[[problems/analysis/E0120/claims/2026_10_06_openai_ii|geometric-progression case for each fixed ratio]],
 of which only the ratio $1/2$ is formally verified. The curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists that claim, as a claim and not an endorsement, and says
@@ -81,7 +81,7 @@ https://www.erdosproblems.com/120.
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/120.lean).
 The OpenAI release's Lean declaration for the dyadic case, built and audited by
 the corpus's verification, is recorded on
-[[problems/analysis/E0120/claims/2026_09_25_openai|its claim page]]; it fixes
+[[problems/analysis/E0120/claims/2026_10_06_openai_i|its claim page]]; it fixes
 the set $\{2^{-n}:n\ge1\}$ and certifies no other infinite set, in particular no
 geometric progression of another ratio.
 
@@ -144,13 +144,13 @@ Both claim pages rest on the arXiv record and abstract, and both stay claimed.
 claim the geometric cases. [OAI26a] proves, for every $\eta\in(0,1)$, a compact
 $E\subseteq[0,1]$ of measure above $1-\eta$ containing no $x+s\{2^{-n}\}$ with
 $s\ne0$ of either sign, the dyadic case erdosproblems.com names as open;
-[[problems/analysis/E0120/claims/2026_09_25_openai|its claim page]] is accepted
+[[problems/analysis/E0120/claims/2026_10_06_openai_i|its claim page]] is accepted
 as partial on the comparator theorem `OAI.Problem310.dyadic_affine_avoidance`,
 which this corpus's verification built at the pinned revision, checked for its
 axioms, matched to its comparator challenge and audited clause by clause against
 the claim. [OAI26b] claims the same conclusion for $\{q^n:n\ge1\}$ with every
 fixed ratio $q\in(0,1)$, the avoiding set depending on $q$, on
-[[problems/analysis/E0120/claims/2026_10_05_openai|its claim page]]; it has no
+[[problems/analysis/E0120/claims/2026_10_06_openai_ii|its claim page]]; it has no
 formalization of its own, and the dyadic declaration certifies only its instance
 $q=1/2$. Both manuscripts say that the conjecture for arbitrary infinite sets is
 not addressed. Both are partial claims: they claim the question for geometric

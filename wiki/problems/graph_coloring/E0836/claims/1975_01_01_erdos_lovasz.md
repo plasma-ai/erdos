@@ -4,7 +4,7 @@ title: Erdős and Lovász's 3-chromatic cliques with exponentially many points
 desc: |
   Theorem 8 of Erdős and Lovász (1975) bounds the largest number of points of a
   $3$-chromatic $r$-uniform clique below by $\frac12\binom{2r-2}{r-1}+2r-2$, so
-  the first question's $O(r^2)$ bound fails. Plasma AI's internal whole-statement review and separate grade pass its self-contained construction and negative answer; it stays claimed until Jacob Parish at Plasma AI signs off.
+  the first question's $O(r^2)$ bound fails. Plasma AI's internal whole-statement review and separate grade pass its self-contained construction and negative answer; it stays claimed until Plasma AI signs off.
 authors:
 - P. Erdős
 - L. Lovász
@@ -21,7 +21,7 @@ links:
 - url: https://www.erdosproblems.com/836
   kind: discussion
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-18T00:09:26Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 ***
@@ -115,16 +115,18 @@ question, whether two edges must meet in $\gg r$ vertices.
 **Depends on.** No native claim or external theorem is used as a premise:
 the construction and its properties are established directly above.
 
-**Standing.** Claimed, with the sign-off of Jacob Parish at Plasma AI pending. Plasma AI's independent examination of the self-contained reconstruction is coverage and lists no evidence. The
+**Standing.** Claimed, with the sign-off of Plasma AI pending. Plasma AI's
+independent examination of the self-contained reconstruction is coverage and
+lists no evidence. The
 [[research/erdos_836/evidence/verify/vertex_count/report|whole-statement report]]
-and its [[research/erdos_836/evidence/verify/vertex_count/grade|separate grade]],
-both dated 14 October 2026, give **refutation-failed** and **pass** for
-all stated properties, the exact count, superquadratic growth and the
-negative answer under both first-question formulations. An independent
-reviewer and a distinct independent grader, each using model gpt-6-astra
-in a fresh context, performed the examination and grading. The preserved
-mathematical extracts match the Claim, The argument, Covers and Depends
-on sections above exactly.
+and its
+[[research/erdos_836/evidence/verify/vertex_count/grade|separate grade]], both
+dated 14 October 2026, give **refutation-failed** and **pass** for all stated
+properties, the exact count, superquadratic growth and the negative answer under
+both first-question formulations. An independent reviewer and a distinct
+independent grader, each using model gpt-6-astra in a fresh context, performed
+the examination and grading. The preserved mathematical extracts match the
+Claim, The argument, Covers and Depends on sections above exactly.
 
 The grade accepts independence on the supplied record while retaining its
 limits: the historical native read trace is incomplete and two private

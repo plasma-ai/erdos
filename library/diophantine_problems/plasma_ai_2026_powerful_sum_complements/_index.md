@@ -8,7 +8,7 @@ desc: |
   conclusions are accepted on checked formalizations.
 license: Apache-2.0
 created: 2026-10-20T15:09:38Z
-updated: 2026-10-28T16:23:48Z
+updated: 2026-12-05T03:56:21Z
 ---
 
 # Cubic and quartic powerful-sum complements
@@ -33,15 +33,16 @@ The source version inspected is commit
 That tree is held in the
 [[diophantine_problems/plasma_ai_2026_powerful_sum_complements/evidence/_index|evidence folder]].
 
-The source's `formalization.yaml` names Jacob Parish as author and maintainer.
-It records that GPT-6 Sol, in Codex, produced the Lean proofs of both cases
-under iterative human direction, and that Claude Opus 5.5, in Claude Code,
-ported them to Lean `v4.35.0-rc4`. The source declares Apache-2.0 in
-`formalization.yaml` and includes the license in `LICENSE`. Its two vendored
-libraries retain their own Apache-2.0 licenses and provenance READMEs: Naganori
-Yamaguchi's ClassFieldTheory and Chris Birkbeck's AINTLIB Chebotarev
-development. These notices were read on 2026-10-20; this card records their
-terms without changing their attribution.
+The formalization is Plasma AI's. The source's `formalization.yaml` names
+members of Plasma AI's staff as its author and maintainers. It records that
+GPT-6 Sol, in Codex, produced the Lean proofs of both cases under iterative
+human direction, and that Claude Opus 5.5, in Claude Code, ported them to Lean
+`v4.35.0-rc4`. The source declares Apache-2.0 in `formalization.yaml` and
+includes the license in `LICENSE`. Its two vendored libraries retain their own
+Apache-2.0 licenses and provenance READMEs: Naganori Yamaguchi's
+ClassFieldTheory and Chris Birkbeck's AINTLIB Chebotarev development. These
+notices were read on 2026-10-20; this card records their terms without changing
+their attribution.
 
 ## Results and scope
 

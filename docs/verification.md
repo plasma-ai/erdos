@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-12-04T02:01:15Z
+updated: 2026-12-05T02:48:50Z
 ---
 
 # verification
@@ -711,14 +711,18 @@ replay from an empty environment of every declaration its target depends on,
 with no axioms beyond `propext`, `Classical.choice` and `Quot.sound`, and a
 graded fresh-context review that finds the target to be the problem's Statement,
 or for a partial claim the result the claim states, as [[anatomy]] "Tiers" asks
-of a replayed external formal proof. The claim page's own check of the target is
-not that review. Until the review is filed the claim stays `claimed`, and the
-page reports the replay and its own check as coverage. A port to the pinned
-toolchain may change proofs, never the target's statement. Where the target
-alone falls short of the Statement, acceptance rests on the replayed lemma that
-meets it, and the review covers that lemma's statement. The claim page lists
-this acceptance as `formalized`. A claim accepted on its page's own check of the
-target keeps that standing while its review is pending, and its page says so.
+of a replayed external formal proof. The one other route for an external Lean
+proof is the named exception in the same section of [[anatomy]], which accepts
+it on a published verification record in place of the local rebuild and replay,
+for exactly the theorems its source card lists. The claim page's own check of
+the target is not that review. Until the review is filed the claim stays
+`claimed`, and the page reports the replay and its own check as coverage. A port
+to the pinned toolchain may change proofs, never the target's statement. Where
+the target alone falls short of the Statement, acceptance rests on the replayed
+lemma that meets it, and the review covers that lemma's statement. The claim
+page lists this acceptance as `formalized`. A claim accepted on its page's own
+check of the target keeps that standing while its review is pending, and its
+page says so.
 
 A grade may find the reviewed target or argument sound and still correct the
 page's wording. Where the grade says that its verdict holds once the correction

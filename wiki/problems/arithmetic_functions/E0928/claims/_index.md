@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 928, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/arithmetic_functions/E0928/claims
@@ -16,7 +16,7 @@ integers, the $n\le x$ with largest prime factor $P(n)\le x^s$ and
 $P(n+1)\le x^t$ have density $\rho(1/s)\rho(1/t)$. The result is refereed but
 conditional, so it settles no standing.
 
-[[problems/arithmetic_functions/E0928/claims/2026_09_24_openai|2026_09_24_openai]]: The OpenAI release claims that the integers $n$ with largest prime factor
+[[problems/arithmetic_functions/E0928/claims/2026_10_06_openai|2026_10_06_openai]]: The OpenAI release claims that the integers $n$ with largest prime factor
 $P(n)\le n^\alpha$ and $P(n+1)\le n^\beta$ have natural density
 $\rho(1/\alpha)\rho(1/\beta)$, the independence Erdős asked for. Its Lean
 proof was built and audited by this corpus, so the claim is accepted.

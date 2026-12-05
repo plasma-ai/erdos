@@ -12,7 +12,7 @@ problems:
 research_state: closed
 review_status: reviewed
 created: 2026-09-28T06:18:00Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # General-Scale Doubling from the Accepted Totient Family
@@ -29,7 +29,7 @@ Closed, superseded. The target of this lead, $V(cx)/V(x)\to c$
 as real $x\to\infty$ for every fixed $c>1$, is the last clause of Theorem 2.1
 of the OpenAI release manuscript of 25 September 2026, proved for every fixed
 real $c>0$ and recorded as the
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai|accepted partial claim]]
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai|accepted partial claim]]
 on [[problems/arithmetic_functions/E0416/_index|Problem 416]]: its Lean
 declaration `OAI.TotientAsymptotic.totient_asymptotic_formula` was built by
 this corpus's verification with the axioms `propext`, `Classical.choice` and

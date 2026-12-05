@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-05T02:37:01Z
 ---
 
 # Problem 281
@@ -81,6 +81,8 @@ Not yet compiled.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/covering_systems/tao_2026_rogers_theorem_sieving/_index|tao_2026_rogers_theorem_sieving]]
+- [[../library/covering_systems/tao_2026_rogers_theorem_sieving/theorem_1|tao_2026_rogers_theorem_sieving / theorem_1]]
 - [[../library/integer_sequences/davenport_1936_sequences_positive_integers/_index|davenport_1936_sequences_positive_integers]]
 
 <!-- END problem library links -->

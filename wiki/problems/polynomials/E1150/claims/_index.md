@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 1150, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/polynomials/E1150/claims
@@ -24,7 +24,7 @@ disproof.
 $L^\alpha$-flat for any $\alpha>0$, so their maximum modulus exceeds
 $(1+d)\sqrt n$. The claim was rejected after the accepted disproof.
 
-[[problems/polynomials/E1150/claims/2026_09_23_openai|2026_09_23_openai]]: Theorem 1.1 of the OpenAI release manuscript of 23 September 2026 states that
+[[problems/polynomials/E1150/claims/2026_10_06_openai|2026_10_06_openai]]: Theorem 1.1 of the OpenAI release manuscript of 23 September 2026 states that
 for every $\eta>0$ and every large $N$, some signs give a polynomial of
 maximum modulus at most $(1+\eta)\sqrt N$. So the answer is no.
 

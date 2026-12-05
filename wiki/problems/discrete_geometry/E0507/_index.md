@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 507
@@ -85,7 +85,7 @@ above for the disk is the square's bound [CPZ24] read through this second
 inclusion.
 
 The claimed partial result on
-[[problems/discrete_geometry/E0507/claims/2026_09_25_openai|OpenAI's claim page]]
+[[problems/discrete_geometry/E0507/claims/2026_10_06_openai|OpenAI's claim page]]
 would replace the lower bound by a power: Theorem 1.1 of the release preprint
 [OAI26]
 ([[../library/discrete_geometry/openai_2026_power_improvement_heilbronn_triangle_lower_bound/_index|card]])

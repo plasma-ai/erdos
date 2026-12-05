@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 952, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/number_theory/E0952/claims
@@ -23,7 +23,7 @@ September 2024, saying that the paths of its Theorem 3 miss primes.
 bounded-step walk on the Gaussian primes reaches infinity. The author withdrew
 it the next day, saying that the width of the moat was not correctly computed.
 
-[[problems/number_theory/E0952/claims/2026_09_26_openai|2026_09_26_openai]]: OpenAI's release manuscript proves that for every step bound $D$ the
+[[problems/number_theory/E0952/claims/2026_10_06_openai|2026_10_06_openai]]: OpenAI's release manuscript proves that for every step bound $D$ the
 components of the distance-$D$ graph on the Gaussian primes have bounded size.
 So no infinite bounded-step sequence of distinct Gaussian primes exists. The
 Lean proof was built here.

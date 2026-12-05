@@ -6,7 +6,7 @@ desc: |
   conjecture and the Erdos-Graham problems on representing rationals as sums
   of unit fractions.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-12T00:09:36Z
+updated: 2026-12-05T03:11:35Z
 ---
 
 # Unit Fractions
@@ -27,7 +27,9 @@ A}1/a>\delta\log N$ has a subset whose reciprocals sum to $1$.
 
 [[problems/unit_fractions/E0148/_index|E0148/]]: Asks for good estimates of
 $F(k)$, the number of ways to write $1$ as a sum of reciprocals of $k$ distinct
-positive integers.
+positive integers. Read as asking for the order of growth, it is answered by
+Corollary 1.2 of the OpenAI release (2026), $\log\log F(k)=\Theta(k)$, accepted
+on Lean evidence.
 
 [[problems/unit_fractions/E0206/_index|E0206/]]: Asks whether, for almost every
 $x>0$, the best underapproximations of $x$ by sums of $n$ distinct unit
@@ -84,7 +86,9 @@ fractions have density $1$.
 
 [[problems/unit_fractions/E0293/_index|E0293/]]: Asks for the growth of $v(k)$,
 the least integer greater than $1$ that is not a denominator in any
-representation of $1$ as a sum of $k$ distinct unit fractions.
+representation of $1$ as a sum of $k$ distinct unit fractions. Read as asking
+for the order of growth, it is answered by Corollary 1.3 of the OpenAI release
+(2026), $\log\log v(k)=\Theta(k)$, accepted on Lean evidence.
 
 [[problems/unit_fractions/E0294/_index|E0294/]]: Asks for estimates of $t(N)$,
 the least $t$ such that $1$ is not a sum of distinct unit fractions with

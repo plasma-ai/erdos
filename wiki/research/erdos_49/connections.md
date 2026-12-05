@@ -8,7 +8,7 @@ desc: |
   author-recorded transfers with their proofs and gaps, and the precise
   obstruction wherever a transfer fails.
 created: 2026-09-28T06:16:37Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 [[research/erdos_49/_index|..]]
@@ -468,7 +468,7 @@ parallel lead named above.
 **Target.** The second question of
 [[problems/arithmetic_functions/E0416/_index|Problem 416]], an asymptotic formula
 for $V(x)$. Its page records the standing claimed, through
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai_formula|the OpenAI release's pending full claim]]
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai_formula|the OpenAI release's pending full claim]]
 of an asymptotic equivalent for $V(x)$ whose coefficient has no closed form,
 with the first question ($V(2x)/V(x)\to2$) answered by two accepted partial
 claims and Ford's Theorem 1 as the best formula-type result before the
@@ -571,7 +571,7 @@ factor and cannot create unbounded ratios.
 **Target.** [[problems/arithmetic_functions/E0821/_index|Problem 821]] asks
 whether, for every $\epsilon>0$, infinitely many $n$ have more than
 $n^{1-\epsilon}$ preimages. Its page records the standing claimed, through
-[[problems/arithmetic_functions/E0821/claims/2026_09_24_openai|the OpenAI release's pending full claim]];
+[[problems/arithmetic_functions/E0821/claims/2026_10_06_openai|the OpenAI release's pending full claim]];
 the known results it references, Baker and Harman's accepted partial claim
 and Lichtman's pending one, come from shifted primes without large prime
 factors.

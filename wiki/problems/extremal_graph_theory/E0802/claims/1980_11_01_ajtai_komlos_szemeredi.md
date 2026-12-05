@@ -23,7 +23,7 @@ links:
 - url: https://www.erdosproblems.com/802
   kind: discussion
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -49,7 +49,7 @@ a simpler proof with the better constant $\alpha\ge n(t\ln t-t+1)/(t-1)^2$.
 **Covers.** The case $r=3$ of the question, for every $n$ and every average
 degree $t\ge1$. Not covered: every $r\ge4$, which the question poses
 separately for each fixed $r$ and which the accepted full claim on
-[[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|the release's page]]
+[[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|the release's page]]
 settles.
 
 **Depends on.** Nothing in this wiki: the proof (pp. 355--357, an induction

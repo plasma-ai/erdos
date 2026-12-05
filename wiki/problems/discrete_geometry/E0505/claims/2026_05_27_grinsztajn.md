@@ -20,7 +20,7 @@ links:
   kind: formalization
   date: 2026-09-04
 created: 2026-10-07T07:15:32Z
-updated: 2026-10-07T22:00:37Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -53,7 +53,7 @@ recorded. The question itself was already answered no by
 and in dimension 64 by
 [[problems/discrete_geometry/E0505/claims/2014_11_06_jenrich_brouwer|Jenrich and Brouwer]],
 and
-[[problems/discrete_geometry/E0505/claims/2026_09_23_openai|OpenAI's accepted counterexample in dimension 9]]
+[[problems/discrete_geometry/E0505/claims/2026_10_06_openai|OpenAI's accepted counterexample in dimension 9]]
 gives a far smaller failing dimension, so this claim does not set the
 smallest known one; its own truth is unaffected by that.
 

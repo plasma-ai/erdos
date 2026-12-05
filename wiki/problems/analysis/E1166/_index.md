@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 1166
@@ -63,8 +63,9 @@ which combines two refereed theorems. The erdosproblems.com page states that
 combination itself, so the curator who labeled the problem proved is the
 deduction's claimant, and his label is not independent acceptance. The page
 credits the eventual bound, through Problem 1165, to Tóth. That is a
-misattribution, since Hao–Li–Okada–Zheng Theorem 1.1 supplies it. Plasma AI checked the deduction in full; the claim stays claimed until Jacob Parish at Plasma AI signs off. An
-independent Lean proof of the deduction is a separate pending claim, on
+misattribution, since Hao–Li–Okada–Zheng Theorem 1.1 supplies it. Plasma AI
+checked the deduction in full; the claim stays claimed until Plasma AI signs
+off. An independent Lean proof of the deduction is a separate pending claim, on
 [[problems/analysis/E1166/claims/2026_08_23_alexeev|its own claim page]].
 
 **Source.** [erdosproblems.com/1166](https://www.erdosproblems.com/1166),
@@ -97,10 +98,12 @@ was not built or audited here.
 
 The recorded favorite-union deduction combines the eventual favorite-count bound
 from Hao–Li–Okada–Zheng with the Erdős–Taylor maximum-local-time upper bound.
-The corollary and essential Hao chain are written in full. That writing is Plasma AI's check of the deduction, which is coverage; no outside review has examined the deduction, and the sign-off of Jacob Parish at Plasma AI is pending.
-On 2026-09-05 the erdosproblems.com discussion and proof-claims pages carried no
-comments or proof claims. The stronger printed display (4.35) remains
-uncertified and is not assumed by the recorded proof.
+The corollary and essential Hao chain are written in full. That writing is
+Plasma AI's check of the deduction, which is coverage; no outside review has
+examined the deduction, and the sign-off of Plasma AI is pending. On 2026-09-05
+the erdosproblems.com discussion and proof-claims pages carried no comments or
+proof claims. The stronger printed display (4.35) remains uncertified and is not
+assumed by the recorded proof.
 
 ## Progress
 

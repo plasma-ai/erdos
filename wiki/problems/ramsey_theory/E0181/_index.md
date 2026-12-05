@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 181
@@ -52,7 +52,7 @@ the linear bound, no counterexample, no preprint and no proof claim. This is a
 bounded negative finding, not a certificate of openness. After that search, the
 OpenAI release's preprint of 23 September 2026 claimed the linear bound
 $R(Q_n)\le C2^n$ in full. The claim page
-[[problems/ramsey_theory/E0181/claims/2026_09_23_openai|OpenAI 2026]] records it
+[[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI 2026]] records it
 as claimed, since it is unrefereed and unreviewed, and the third-party Lean
 proof of the theorem that formal-conjectures links has not been built or
 audited here. The curator's blog post
@@ -138,7 +138,7 @@ https://www.erdosproblems.com/181, accessed 2026-09-18.
   result page
   [[../library/ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/theorem_1_1|theorem_1_1]].
   Claim page:
-  [[problems/ramsey_theory/E0181/claims/2026_09_23_openai|OpenAI 2026]].
+  [[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI 2026]].
 
 **Formalization.** A third-party Lean proof, not built or audited here. The
 file
@@ -158,7 +158,7 @@ at its tag v1.0.0 of 8 October 2026. The repository credits the theorem to
 [OAI26] and reports a build without `sorry` whose theorem uses only the three
 standard axioms, a kernel replay, and Comparator checks in which the Lean
 kernel and the independent checker nanoda accept the proof; the claim page
-[[problems/ramsey_theory/E0181/claims/2026_09_23_openai|OpenAI 2026]]
+[[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI 2026]]
 describes it. The community database (teorth/erdosproblems) lists the problem
 as open and its statement as formalized, with entries last updated 31 August
 2025 and 7 September 2026, and the formal status as unformalized; the
@@ -272,7 +272,7 @@ $n\ge0$, which with the two-block lower bound $R(Q_n)\ge3\cdot2^{n-1}-1$
 would determine the order of $R(Q_n)$; the manuscript gives no value of $C$
 and does not decide whether $R(Q_n)/2^n$ converges. It is recorded on the
 claim page
-[[problems/ramsey_theory/E0181/claims/2026_09_23_openai|OpenAI 2026]]: a
+[[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI 2026]]: a
 release preprint, unrefereed, with Lean in the release for its Lemma 2.1 only
 and no independent review known, carded at
 [[../library/ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/_index|openai_2026_hypercube_ramsey_number_has_linear_order]]

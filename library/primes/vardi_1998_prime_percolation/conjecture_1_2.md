@@ -7,7 +7,7 @@ desc: |
   size, reported proved for k = sqrt 2 by Jordan and Rabung and for k = 2
   by Gethner and Stark.
 created: 2026-10-08T14:54:07Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -51,4 +51,4 @@ read.
   Theorem 1.1 of the 2026 OpenAI manuscript asserts a bound on every
   component for every real step bound, without naming the conjecture; its
   standing is recorded on
-  [[../wiki/problems/number_theory/E0952/claims/2026_09_26_openai|the claim page]].
+  [[../wiki/problems/number_theory/E0952/claims/2026_10_06_openai|the claim page]].

@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 148, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:47:56Z
-updated: 2026-11-25T06:43:50Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # problems/unit_fractions/E0148/claims
@@ -21,10 +21,10 @@ representations of $1$ by a constant to the power $(2/5+\varepsilon)2^{k-1}$,
 an upper bound of the form $c^{2^k}$. It is accepted on the refereed
 publication.
 
-[[problems/unit_fractions/E0148/claims/2026_09_25_openai|2026_09_25_openai]]: Corollary 1.2 of the OpenAI mathematics release of 25 September 2026 states
-that $ck\le\log\log F(k)\le Ck$ for all large $k$. It is accepted as a partial
-answer on the Lean declarations that the corpus's verification built and
-audited.
+[[problems/unit_fractions/E0148/claims/2026_10_06_openai|2026_10_06_openai]]: Corollary 1.2 of the OpenAI mathematics release of 6 October 2026 states
+that $ck\le\log\log F(k)\le Ck$ for all large $k$, the order of growth that
+the problem is read as asking for. It is accepted on the Lean declarations
+that the corpus's verification built and audited.
 
 [[problems/unit_fractions/E0148/claims/2026_10_10_van_doorn|2026_10_10_van_doorn]]: Does not improve the best known bound ($\log\log F(k)\ge ck$, the OpenAI
 release's Corollary 1.2). Wouter van Doorn's forum post of 10 October 2026

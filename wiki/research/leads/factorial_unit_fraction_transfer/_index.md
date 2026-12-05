@@ -12,7 +12,7 @@ problems:
 research_state: closed
 review_status: reviewed
 created: 2026-09-28T06:15:52Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Unit-Fraction Bounds from the Accepted Factorial Divisor Bound
@@ -38,12 +38,12 @@ note's claimed $N(b)\le2c_0(\log\log b)^2$ is a pending claim.
 [[problems/unit_fractions/E0293/_index|Problem 293]] asks for the growth of $v(k)$,
 the least integer above $1$ that occurs in no decomposition
 $1=1/n_1+\cdots+1/n_k$ with $1\le n_1<\cdots<n_k$. The problem page records it
-as open: Corollary 1.3 of the same manuscript, accepted as a partial claim on
-its Lean evidence, gives $e^{e^{k/600}}\le v(k)$ for all large $k$, so
-$\log\log v(k)=\Theta(k)$, and the best upper bound remains
-$v(k)\le c_0^{(2/5+o(1))2^k}$. Before the release the best lower bound was
-$e^{ck^2}\le v(k)$ (van Doorn and Tang), and the note's claimed doubly
-exponential bound is a pending claim.
+as solved, the question read as asking for the order of growth: Corollary 1.3
+of the same manuscript, accepted on its Lean evidence, gives
+$e^{e^{k/600}}\le v(k)$ for all large $k$, so $\log\log v(k)=\Theta(k)$, and the
+best upper bound remains $v(k)\le c_0^{(2/5+o(1))2^k}$. Before the release the
+best lower bound was $e^{ck^2}\le v(k)$ (van Doorn and Tang), and the note's
+claimed doubly exponential bound is a pending claim.
 
 Both questions are the exact erdosproblems.com questions; no variant is
 substituted.
@@ -202,10 +202,10 @@ that this route cannot reach, $N(b)\ll\log\log b$ and $v(k)\ge e^{e^{ck}}$ for
 large $k$, by a different method, a divisor-selected descent with no practical
 numbers and no $h(N)$; the corpus's verification built and audited the Lean
 declarations, and the results are recorded on
-[[problems/unit_fractions/E0304/claims/2026_09_25_openai|the Problem 304 claim page]]
+[[problems/unit_fractions/E0304/claims/2026_10_06_openai|the Problem 304 claim page]]
 (accepted, full) and
-[[problems/unit_fractions/E0293/claims/2026_09_25_openai|the Problem 293 claim page]]
-(accepted, partial). Those bounds imply (304.1) and (293.1) without the
+[[problems/unit_fractions/E0293/claims/2026_10_06_openai|the Problem 293 claim page]]
+(accepted, full). Those bounds imply (304.1) and (293.1) without the
 Problem 18 premise, since $\log\log b=o((\log b)^{\varepsilon})$ and
 $e^{k/600}$ eventually exceeds every power of $k$, so the problem pages carry
 the accepted bounds and not this route's conditional ones. The transfer itself

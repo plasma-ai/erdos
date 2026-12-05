@@ -9,7 +9,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 993
@@ -41,9 +41,8 @@ the Palomar registry, proves that the independence sequence of every finite
 forest is unimodal. Acceptance rests on Plasma AI's build and comparator replay
 of that formalization on the source's own toolchain (Lean v4.35.0-rc2), on
 Plasma AI's inspection of its statement and of Palomar's verification records,
-and on the sign-off of Jacob Parish at Plasma AI recorded on the claim page;
-Palomar's own verification is reported, not counted. Fang, Lu, Nevo, Yao and
-Zheng's
+and on the sign-off of Plasma AI recorded on the claim page; Palomar's own
+verification is reported, not counted. Fang, Lu, Nevo, Yao and Zheng's
 [[problems/extremal_graph_theory/E0993/claims/2026_09_17_fang_lu_nevo_yao_zheng|partial claim]]
 concerns all forests above an unspecified absolute threshold and remains
 recorded separately.
@@ -86,8 +85,8 @@ The full forest statement is accepted on Plasma AI's build and comparator replay
 of the formalization registered as PALOMAR-2026-10-11-000012 and on its
 inspection of the definitions and theorem statements, which found no mismatch
 with Problem 993. Plasma AI also confirmed that the challenge, solution and
-comparator were the exact files in Palomar's successful verification. Jacob
-Parish at Plasma AI signed off on acceptance on 2026-10-16 UTC; the
+comparator were the exact files in Palomar's successful verification. Plasma AI
+signed off on acceptance on 2026-10-16 UTC; the
 [[problems/extremal_graph_theory/E0993/claims/2026_09_27_zhang_li|claim page]]
 records the scope, source revision and verification report.
 

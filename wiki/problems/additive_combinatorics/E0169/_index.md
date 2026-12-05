@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 169
@@ -52,14 +52,14 @@ stay claimed.
 
 Corollary 11.2 of the OpenAI release manuscript *Quasipolynomial bounds for
 arithmetic progressions* (23 September 2026;
-[[problems/additive_combinatorics/E0169/claims/2026_09_23_openai|claim page]])
+[[problems/additive_combinatorics/E0169/claims/2026_10_06_openai|claim page]])
 claims that $f(k)$ is finite for every $k\ge3$. It gives the bound
 $f(k)\le\sum_{m\ge0}2^{-m}r_k(2^m)$ and no numerical value. The finiteness
 itself follows from the reciprocal-sum theorem of
 [[problems/additive_combinatorics/E0003/_index|Problem 3]], by Gerver's
 equivalence recorded in the erdosproblems.com commentary. This corpus accepts
 that theorem on
-[[problems/additive_combinatorics/E0003/claims/2026_09_23_openai|that problem's claim page]].
+[[problems/additive_combinatorics/E0003/claims/2026_10_06_openai|that problem's claim page]].
 The explicit bound stays claimed. Neither gives an estimate of $f(k)$ or
 anything on the displayed limit question.
 
@@ -75,7 +75,7 @@ der Waerden numbers* (23 September 2026; intake card
 [[../library/additive_combinatorics/openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers/_index|openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers]])
 proves $W(k)>k^{ck}$ with $c=10^{-5}$ for all large $k$, hence
 $\log W(k)\ge ck\log k$. The result is accepted with formalized evidence on
-[[problems/additive_combinatorics/E0138/claims/2026_09_23_openai|Problem 138's claim page]].
+[[problems/additive_combinatorics/E0138/claims/2026_10_06_openai|Problem 138's claim page]].
 It makes no claim about $f(k)$ or the ratio $f(k)/\log W(k)$, and it does not
 name this problem. So it is recorded here as an input to the limit question and
 gets no claim page. Gerver's lower bound and the trivial $f(k)/\log W(k)\ge1/2$

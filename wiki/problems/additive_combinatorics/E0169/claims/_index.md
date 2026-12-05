@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 169, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/additive_combinatorics/E0169/claims
@@ -30,14 +30,14 @@ four-term arithmetic progression and reciprocal sum 4.43975, and one with no
 ten-term progression and reciprocal sum 14.056. The preprint also showed that
 Kempner sets suffice for $f(k)$, and the result is claimed.
 
-[[problems/additive_combinatorics/E0169/claims/2026_09_23_openai|2026_09_23_openai]]: Corollary 11.2 of the OpenAI release manuscript of 23 September 2026 claims
-that every set with no $k$-term progression has reciprocal sum at most
-$H_k=\sum_m 2^{-m}r_k(2^m)<\infty$, so $f(k)$ is finite for each $k\ge3$. It
-gives no numerical bound.
-
 [[problems/additive_combinatorics/E0169/claims/2026_09_26_kiichi|2026_09_26_kiichi]]: Kiichi, Shiori and Rin claim two explicit finite sets, one with no three-term
 and one with no four-term arithmetic progression, whose reciprocal sums exceed
 the records of Wróblewski (1984) and Walker (2025). Each bound is stated as
 the claimants' own Lean theorem.
+
+[[problems/additive_combinatorics/E0169/claims/2026_10_06_openai|2026_10_06_openai]]: Corollary 11.2 of the OpenAI release manuscript of 23 September 2026 claims
+that every set with no $k$-term progression has reciprocal sum at most
+$H_k=\sum_m 2^{-m}r_k(2^m)<\infty$, so $f(k)$ is finite for each $k\ge3$. It
+gives no numerical bound.
 
 ***

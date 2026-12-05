@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T10:49:17Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 687
@@ -56,12 +56,12 @@ recorded under Status; and the second, $Y(x)\ll x^{1+o(1)}$, open.
 does the second displayed question, $Y(x)\ll x^{1+o(1)}$: the exponent $2$ is
 not lowered. The first displayed question, $Y(x)=o(x^2)$, is answered yes by
 the pending partial claim of 25 September 2026
-([[problems/integer_sequences/E0687/claims/2026_09_25_openai|its claim page]]).
+([[problems/integer_sequences/E0687/claims/2026_10_06_openai|its claim page]]).
 Apart from that claim, the search whose scope the Current assessment records
 found no upper bound below Iwaniec's $Y(x)\ll x^2$; this is a bounded negative
 finding, not a certificate of openness.
 
-The OpenAI mathematics release of 25 September 2026 proves in Lean the
+The OpenAI mathematics release of 6 October 2026 proves in Lean the
 declaration `erdos_970_quadratic`, $h(k)\le Ck^2$ for every $k\ge1$ with one
 absolute $C>0$, for Jacobsthal's function $h$; this corpus built,
 axiom-checked and audited it for
@@ -75,12 +75,11 @@ $$
 
 a saving of $(\log x)^2$ over Iwaniec's bound. The step from $h$ to $Y$ is
 authored, not formalized; Plasma AI reviewed it on 2026-10-12, and the claim
-stays claimed until Jacob Parish at Plasma AI signs off. The constant is not
-explicit. The manuscript's
-Theorem 1.2 states the covering form directly with constant 1,
-$Y(z)<z^2/(\log z)^2$ for large $z$, without naming $Y(x)$ or this problem;
-that form is unreviewed. Theorem 1.2 and the Lean bound are one argument, not
-two independent sources. In the inverse form under Formulation the answer reads
+stays claimed until Plasma AI signs off. The constant is not explicit. The
+manuscript's Theorem 1.2 states the covering form directly with constant 1,
+$Y(z)<z^2/(\log z)^2$ for large $z$, without naming $Y(x)$ or this problem; that
+form is unreviewed. Theorem 1.2 and the Lean bound are one argument, not two
+independent sources. In the inverse form under Formulation the answer reads
 $B(n)/\sqrt n\to\infty$, a yes to Erdős's request in [Er79d] p. 79 for
 $B(n)>Cn^{1/2}$ for every $C$ and all large $n$.
 
@@ -333,7 +332,7 @@ this page.
 **Bounds map.** From refereed and attested sources,
 $x\log x\log_3x/\log_2x\ll Y(x)\ll x^2$; the pending partial claim of 25
 September 2026 (the
-[[problems/integer_sequences/E0687/claims/2026_09_25_openai|claim page]]) lowers
+[[problems/integer_sequences/E0687/claims/2026_10_06_openai|claim page]]) lowers
 the upper bound to $x^2/(\log x)^2$ with an unspecified constant and so answers
 the first displayed question; the covering theorem accepted on
 [[problems/primes/E0004/claims/2026_08_26_dottedcalculator|Problem 4's claim page]]
@@ -397,10 +396,11 @@ here. (4) The Maier--Pomerance conjecture is recorded only as attested by
 checked here. (6) The claimed answer to the first displayed question rests on
 the release's Lean declaration `erdos_970_quadratic`, built and audited for
 Problem 970, and on an authored step from $h$ to $Y$ ([FGKMT18]'s (1.3),
-$\omega(P(x))=\pi(x)$ and Chebyshev's bound) that Plasma AI reviewed, with the sign-off of Jacob Parish at Plasma AI pending, and that is not formalized; its constant is not explicit. The manuscript's constant-1 form
-$Y(z)<z^2/(\log z)^2$ (its Theorem 1.2, whose survivor form in the release's
-tree is an interior declaration, not audited) and the sharper declaration
-`erdos_970_iterated_log`, which would give
+$\omega(P(x))=\pi(x)$ and Chebyshev's bound) that Plasma AI reviewed, with the
+sign-off of Plasma AI pending, and that is not formalized; its constant is not
+explicit. The manuscript's constant-1 form $Y(z)<z^2/(\log z)^2$ (its Theorem
+1.2, whose survivor form in the release's tree is an interior declaration, not
+audited) and the sharper declaration `erdos_970_iterated_log`, which would give
 $Y(x)\ll x^2/((\log x)^2(\log\log x)^2)$, are not accepted here; a refereed
 version, an independent review of the manuscript, or an audited formal statement
 would be needed for either.

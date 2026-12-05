@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T18:23:33Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 183
@@ -38,7 +38,7 @@ expositions. The source is OpenAI's August 6, 2026 version of
 [[../library/ramsey_theory/openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/theorem_1_1|Chapter 9, Theorem 1.1]].
 The accompanying upstream Lean file is linked at a pinned revision. It was not
 built or independently audited in this repository. The claim page
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|OpenAI 2026]] records
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|OpenAI 2026]] records
 the theorem and its postings as an accepted claim, and the frontmatter standing
 derives from that page. The acceptance evidence is the credit of the
 erdosproblems.com curator, T. F. Bloom, and Morris's signed exposition. The

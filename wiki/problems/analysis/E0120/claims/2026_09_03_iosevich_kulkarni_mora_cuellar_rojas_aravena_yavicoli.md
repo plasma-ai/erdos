@@ -22,7 +22,7 @@ links:
   kind: preprint
   date: 2026-09-03
 created: 2026-10-07T14:38:22Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -42,7 +42,7 @@ family of low-density periodic blockers, using no quantitative rate of Fourier
 decay, and adds a refinement of a theorem of Ivašev-Musatov on the dimensions of
 null compact Rajchman supports. Read depth: the arXiv record and abstract; the
 proof was not read. The release's geometric manuscript
-([[problems/analysis/E0120/claims/2026_10_05_openai|claim page]]) cites the
+([[problems/analysis/E0120/claims/2026_10_06_openai_ii|claim page]]) cites the
 result in its history section.
 
 **Covers.** The question, answered yes for every set $A$ that supports a

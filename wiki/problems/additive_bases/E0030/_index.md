@@ -11,12 +11,16 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T19:09:42Z
+updated: 2026-12-05T03:53:20Z
 ---
 
 # Problem 30
 
 [[problems/additive_bases/_index|..]]
+
+[[problems/additive_bases/E0030/evidence/_index|evidence/]]: A second reader's examination of the one derivation on Problem 30's page
+that is made here: the explicit lower bound from a prime-gap theorem under
+the Riemann hypothesis and Bose's construction.
 
 ***
 
@@ -52,6 +56,12 @@ https://www.erdosproblems.com/30.
   Sidon sets. arXiv:2103.15850 (2021).
 - [CHO25] Carter, D. and Hunter, Z. and O'Bryant, K., On the diameter of finite
   Sidon sets. Acta Math. Hungar. (2025), 108-126.
+- [CMS19] Carneiro, E. and Milinovich, M. B. and Soundararajan, K., Fourier
+  optimization and prime gaps. Comment. Math. Helv. 94 (2019), 533--568;
+  arXiv:1708.04122v2 (14 September 2018), Theorem 5, §1.2, p. 5 of the arXiv
+  version: under the Riemann hypothesis, a prime in
+  $[x,x+\frac{22}{25}\sqrt x\log x]$ for every $x\ge4$. Library home:
+  [[../library/primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/_index|carneiro_et_al_2017_fourier_optimization_prime_gaps]].
 - [ErTu41] Erdős, P. and Turán, P., On a problem of Sidon in additive number
   theory, and on some related problems. J. London Math. Soc. (1941), 212-215.
 - [Gu04] Guy, Richard K., Unsolved problems in number theory. Third edition,
@@ -106,6 +116,39 @@ collection is AI-assisted and unrefereed, and the proof was not checked
 here. The bound settles no instance of the question, so it has no claim
 page. The note's main theorem, an asymptotic for weighted sums over
 maximum-size Sidon sets, concerns a question of Ding's, not this problem.
+
+The same route with a sharper prime-gap theorem gives a slightly stronger
+explicit bound. Under the Riemann hypothesis,
+[[../library/primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/theorem_5|Theorem 5]]
+of Carneiro, Milinovich and Soundararajan [CMS19] puts a prime in
+$[x,x+\frac{22}{25}\sqrt x\log x]$ for every real $x\ge4$; for
+$x\le4\cdot10^{18}$ the paper takes this from the prime-gap computation of
+Oliveira e Silva, Herzog and Pardi. Put $y=\sqrt{N+1}$ and
+$x=y-\frac{22}{25}\sqrt y\log y$. For $N\ge120$ one has $x\ge4.0014\ldots$ and
+$x+\frac{22}{25}\sqrt x\log x\le y$, so there is a prime $p$ with
+$x\le p\le y$. Then $p^2-1\le N$, and Bose's construction gives a Sidon set of
+$p$ integers in $\{1,\ldots,p^2-1\}$ [OB04, §3.3 and the annotation of its
+reference 6]: the survey states the set, its size and its property modulo
+$p^2-1$, from which the property for integers follows. Hence, the Riemann
+hypothesis being a theorem as above, for every integer $N\ge120$,
+
+$$
+h(N)\ \ge\ \sqrt{N+1}-\tfrac{11}{25}\,(N+1)^{1/4}\log(N+1),
+$$
+
+with the natural logarithm. This is a consequence of the two cited results
+and of that hypothesis, credited to their authors. It is not a claim of this
+project and it is not new as a route, as the paragraph above shows. It implies
+the note's bound for every $N\ge2$, and it says nothing on the
+$O_\epsilon(N^\epsilon)$ question. In the published literature Theorem 5 is
+conditional on the Riemann hypothesis. A second reader (Claude Opus, in a fresh
+context, 2026-12-05) examined the derivation and found the statement to hold as
+written with the Riemann hypothesis taken as given; its
+[record](evidence/verify/second_reader_lower_bound/_index.md) also checks by
+computation, without that hypothesis, that the inequality holds for every $N$
+from $2$ to about $10^{22}$ and fails at $N=1$. The reader did not check the
+proof of Theorem 5 line by line, the computation it rests on, Bose's paper
+itself, which is not held, or the proof of the Riemann hypothesis.
 
 ## Route analysis
 

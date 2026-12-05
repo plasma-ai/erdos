@@ -9,7 +9,7 @@ desc: |
   floor for the extension method, and the precise obstruction where a
   transfer fails.
 created: 2026-09-28T06:15:52Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 [[research/erdos_18/_index|..]]
@@ -266,7 +266,7 @@ $N(b)=\max_{1\le a<b}N(a,b)$ and whether $N(b)\ll\log\log b$. Its page records
 the problem as solved, with the question proved: Theorem 1.1 of the OpenAI
 mathematics release's manuscript of 25 September 2026 gives
 $N(b)\ll\log\log b$, accepted on its Lean evidence as
-[[problems/unit_fractions/E0304/claims/2026_09_25_openai|its claim page]]
+[[problems/unit_fractions/E0304/claims/2026_10_06_openai|its claim page]]
 records, so $N(b)\asymp\log\log b$ with Erdős's 1950 lower bound. The note's
 Theorem 1.2 is
 [[problems/unit_fractions/E0304/claims/2026_09_16_van_doorn|a pending partial claim]]
@@ -374,11 +374,11 @@ but no gap input of the required strength is known.
 ## Problem 293: the least denominator missing from k-term decompositions of 1
 
 **Target.** [[problems/unit_fractions/E0293/_index|Problem 293]] asks for the growth
-of $v(k)$. Its page records the status *open*, since every claim is partial,
-with $e^{e^{k/600}}\le v(k)$ for all large $k$, Corollary 1.3 of the OpenAI
-mathematics release's manuscript of 25 September 2026, accepted on its Lean
-evidence as
-[[problems/unit_fractions/E0293/claims/2026_09_25_openai|its claim page]]
+of $v(k)$. Its page records the status *solved*, the question read as asking
+for the order of growth, with $e^{e^{k/600}}\le v(k)$ for all large $k$,
+Corollary 1.3 of the OpenAI mathematics release's manuscript of 25 September
+2026, accepted on its Lean evidence as
+[[problems/unit_fractions/E0293/claims/2026_10_06_openai|its claim page]]
 records, and $v(k)\le c_0^{(2/5+o(1))2^k}$ (van Doorn–Tang; the
 Elsholtz–Planitzer count), so $\log\log v(k)=\Theta(k)$, the doubly
 exponential growth the monograph guessed. The earlier

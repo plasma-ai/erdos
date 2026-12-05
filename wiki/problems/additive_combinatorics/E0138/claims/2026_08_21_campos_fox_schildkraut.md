@@ -25,7 +25,7 @@ links:
 - url: https://www.erdosproblems.com/138
   kind: discussion
 created: 2026-10-07T11:52:14Z
-updated: 2026-10-07T20:31:26Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -56,7 +56,7 @@ cites; it gives $W(k)/2^k\to\infty$, the question Erdős asked in [Er80]
 and the commentary records. Not covered: $W(k)^{1/k}\to\infty$, the example
 question, since the bound is exponential, which the OpenAI release's
 superexponential bound settles on
-[[problems/additive_combinatorics/E0138/claims/2026_09_23_openai|its claim page]];
+[[problems/additive_combinatorics/E0138/claims/2026_10_06_openai|its claim page]];
 and the upper bound.
 
 **Depends on.** No page of this wiki.

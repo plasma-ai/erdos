@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-17T23:31:29Z
+updated: 2026-12-05T03:53:20Z
 ---
 
 # Problem 963
 
 [[problems/number_theory/_index|..]]
 
-[[problems/number_theory/E0963/claims/_index|claims/]]: The 1 claim page of Problem 963, one per claimant's result; the problem's standing derives from them.
+[[problems/number_theory/E0963/claims/_index|claims/]]: The 2 claim pages of Problem 963, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -113,6 +113,20 @@ records the bound for every $n\ge5$ and the remaining loss. The separate
 [[theory/number_theory/L270_recentered_pivot_obstruction/_index|L270]]
 refutes a stronger recentered odd-set certificate requirement, not the
 catalog inequality. The sharp $\lfloor\log_2n\rfloor$ target remains open.
+
+For small $n$ an author-recorded argument in the
+[[research/erdos_963/proof_sketch|research proof sketch]] reaches the asked
+bound itself. It passes from a real set to the absolute values of its nonzero
+elements, realizes these by positive integers with the same signed subset-sum
+relations, splits the integers by their 2-adic valuation, and bounds each
+layer by arguments on positive odd integers that use parity and order. Every
+set of reals whose largest dissociated subset has $d\le4$ elements then has
+at most $2^{d+1}-1$ elements, so every set of $32$ reals contains a
+dissociated five-element subset and $f(n)\ge\lfloor\log_2 n\rfloor$ for every
+$n\le63$. The argument stops there: for $n=64$ the asked size is six, and it
+guarantees five. It is recorded in a second pending
+[[problems/number_theory/E0963/claims/2026_12_05_plasma_ai|claim by Plasma AI]],
+whose page records its standing.
 
 The finite comparison below rules out the initial interval as a universal
 minimizer of the largest dissociated-subset size. It does not resolve the

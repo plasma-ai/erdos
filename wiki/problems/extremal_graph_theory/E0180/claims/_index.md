@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 180, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/extremal_graph_theory/E0180/claims
@@ -22,7 +22,7 @@ number has bounded extremal number exactly when it contains a star and a
 matching, and linear extremal number otherwise. The post is unreviewed, and
 its Lean development has not been built.
 
-[[problems/extremal_graph_theory/E0180/claims/2026_08_01_openai|2026_08_01_openai]]: Theorem 1.1 of Chapter 10 of OpenAI's 2026 report gives a finite family of
+[[problems/extremal_graph_theory/E0180/claims/2026_10_06_openai|2026_10_06_openai]]: Theorem 1.1 of Chapter 10 of OpenAI's 2026 report gives a finite family of
 connected bipartite graphs with cycles whose joint extremal number is a power
 of $n$ below every member's. The erdosproblems.com curator credits the
 disproof.

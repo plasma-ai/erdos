@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T01:22:27Z
-updated: 2026-12-04T06:36:27Z
+updated: 2026-12-05T03:56:35Z
 ---
 
 # anatomy
@@ -547,17 +547,24 @@ filing day, with a suffix from `_i` when the plain name is taken or another
 pending page of the claimant shares that day. The release renames it to the
 release day and assigns the final suffixes. It renames a public page only when
 its name gives a day later than the first day its result was public, and then to
-that day. The claim's date is the earliest date the result was public, such as
-an arXiv posting or an online-first date before the print issue. No day or month
-is invented: where only the year or the month is known, the name fills the rest
-with `01` (`1936_04_01` for April 1936), and the claim page's `published` gives
-only what is known (`1936-04`, not `1936-04-01`). The project's own theorems are
-claim cards (`L<n>`) and keep their form. When one of them settles a problem,
-the problem derives its standing like any other: a claim page names the project
-as claimant, under the name it uses for itself, links the card under **Depends
-on.** and lists only the evidence that exists, `formalized` when a landed Lean
-proof checks the statement and `reviewed` only for an outside reviewer; without
-either it stays `claimed`.
+that day. The one exception is the OpenAI mathematics release: its manuscripts
+print dates from August to early October 2026, and its repository became public
+on 6 October 2026, so its claims are dated 6 October 2026 and their pages, once
+named for the printed dates, carry that day. The claim's date is the earliest
+date the result was public, such as an arXiv posting or an online-first date
+before the print issue. An arXiv claim is dated by the day its first version was
+submitted, the date arXiv prints for it, also when arXiv announced that version
+a day or more later; where that gap decides which of two claims is the earlier,
+the claim pages concerned say so. No day or month is invented: where only the
+year or the month is known, the name fills the rest with `01` (`1936_04_01` for
+April 1936), and the claim page's `published` gives only what is known
+(`1936-04`, not `1936-04-01`). The project's own theorems are claim cards
+(`L<n>`) and keep their form. When one of them settles a problem, the problem
+derives its standing like any other: a claim page names the project as claimant,
+under the name it uses for itself, links the card under **Depends on.** and
+lists only the evidence that exists, `formalized` when a landed Lean proof
+checks the statement and `reviewed` only for an outside reviewer; without either
+it stays `claimed`.
 
 A problem page carries `status`, `claim` and `tags`. `status` is derived from
 the claim pages: `solved` when an accepted claim of scope `full` settles the
@@ -693,9 +700,15 @@ or published and refereed) that the problem page lists from before its date; a
 pending claim's bound counts once it is accepted. A bound that does not improve
 it is recorded among the page's known results. A submitted claim (one with a
 `submitted` date) that does not improve it keeps its claim page, with `status`
-`rejected` and the reason "does not improve the best known bound". That a
-problem is falsifiable or verifiable is a body note on an open problem, not a
-claim.
+`rejected` and the reason "does not improve the best known bound". A claim is
+also rejected for an error found in this repository's own reading, on two
+conditions: its claim page states the error, the step of the source where it
+lies and why that step fails; and a second reader, who did not find the error,
+confirms it in a filed record that the page links. The page then takes `status`
+`rejected` with the reason "has an error" and keeps its account of the error.
+Until the second reader has confirmed it the claim keeps its standing, and the
+page states the doubt as a doubt. That a problem is falsifiable or verifiable is
+a body note on an open problem, not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow
@@ -824,10 +837,18 @@ page navigation under [[math_authoring]].
   person. The project has a claim page on each problem where it has a result on
   that problem's own question, whether or not the result settles the problem;
   the shared Problems and claims section states only the settling case, and each
-  such page is filed under that section's scoping rules. Acceptance prose names
-  the project's reviewer, for a review or a sign-off, as "Jacob Parish at Plasma
-  AI", and an agent reviewer by role and model, as [[verification]]
-  "Independence and the assignment" states for review records.
+  such page is filed under that section's scoping rules. No page names a member
+  of the project's staff, by name or by login: a review or a sign-off is Plasma
+  AI's, and a pending one reads "until Plasma AI signs off". A page may leave a
+  name out, but it never says that a file says what it does not say: where a
+  formalization file or a registry record names people as author or maintainers,
+  the page says that it names members of Plasma AI's staff and that the
+  formalization is Plasma AI's. A retained copy of such a file may carry "Plasma
+  AI" in those fields; its index page then says in which fields the copy differs
+  from the published file and that the published file names people there. A name
+  printed as the author of a cited outside work stays. An agent reviewer is
+  named by role and model, as [[verification]] "Independence and the assignment"
+  states for review records.
 
 #### Page layout
 
@@ -1021,7 +1042,9 @@ the best known bound (...)" or "Does not improve the best known bound (...)",
 the parentheses naming that bound and its source. A rejected claim page that
 answers a variant opens its `desc` the same way, with "Correct, but answers a
 variant (...), not the Statement (...)" or "Answers a variant (...), not the
-Statement (...)", the parentheses naming the variant and the page's reading.
+Statement (...)", the parentheses naming the variant and the page's reading. A
+claim page rejected for an error found here opens its `desc` with "Has an error
+(...)", the parentheses naming the step that fails.
 
 ### Library
 

@@ -3,7 +3,7 @@ name: additive_combinatorics
 title: "Sumsets and Arithmetic Progressions"
 desc: "Sources filed under Sumsets and Arithmetic Progressions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-04T04:08:08Z
+updated: 2026-12-05T02:37:23Z
 ---
 
 # Sumsets and Arithmetic Progressions
@@ -343,6 +343,11 @@ arithmetic progression, improving the seven of Davis, Entringer, Graham
 and Simmons, and bounds the densities of sets of integers that can be
 permuted to avoid short progressions.
 
+[[additive_combinatorics/geneson_2026_density_bounds_permutations_avoiding_monotone_arithmetic_progressions/_index|geneson_2026_density_bounds_permutations_avoiding_monotone_arithmetic_progressions/]]: States that sets of positive integers, and of integers, with upper density
+approaching 2/3 can be listed without monotone 3-term progressions,
+refuting the conjectured value 1/2, and that the lower density of sets of
+integers listable without monotone 4-term progressions can approach 1.
+
 [[additive_combinatorics/georgiev_2025_mathematical_exploration_discovery_at_scale/_index|georgiev_2025_mathematical_exploration_discovery_at_scale/]]: Applies the AlphaEvolve evolutionary coding agent to 67 open problems,
 matching known records and improving several bounds.
 
@@ -459,6 +464,12 @@ printed, 1.61226.
 
 [[additive_combinatorics/leng_2024_improved_bounds_szemeredi_s_theorem/_index|leng_2024_improved_bounds_szemeredi_s_theorem/]]: Shows that sets of integers up to N with no k-term progression have size
 O(N exp(-(log log N)^{c_k})), with some c_k in (0,1), for every k at least 5.
+
+[[additive_combinatorics/lesaulnier_2011_permutations_avoiding_arithmetic_progressions/_index|lesaulnier_2011_permutations_avoiding_arithmetic_progressions/]]: Shows that the number of permutations of 1 to n with no 3-term progression
+is at least (1/2)2.152^n for n >= 8, that permutations of the positive
+integers can avoid 4-term but not 3-term progressions of odd difference,
+and bounds the densities of sets that can be permuted to avoid 3- and
+4-term progressions.
 
 [[additive_combinatorics/lev_2017_isoperimetric_stability/_index|lev_2017_isoperimetric_stability/]]: Bounds from below the size of a set with small Cayley-graph edge boundary
 and bounds from above the independent dimension of popular-difference sets.
@@ -779,6 +790,7 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_combinatorics/E0476/_index|E0476]]
 - [[number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
   - [[../wiki/problems/additive_combinatorics/E0186/_index|E0186]]
+  - [[../wiki/problems/additive_combinatorics/E0197/_index|E0197]]
   - [[../wiki/problems/additive_combinatorics/E0272/_index|E0272]]
   - [[../wiki/problems/additive_combinatorics/E0328/_index|E0328]]
   - [[../wiki/problems/additive_combinatorics/E0350/_index|E0350]]

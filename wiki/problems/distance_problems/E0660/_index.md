@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 660
@@ -66,7 +66,7 @@ dimensions, so the reported proof is not in it, and the search of 6 September
 available bound for the convex case are not compiled here.
 
 No claim page is recorded for this problem. The OpenAI mathematics release of
-23 September 2026 claims, in its manuscript *The higher-dimensional Erdős
+6 October 2026 claims, in its manuscript *The higher-dimensional Erdős
 distinct-distances conjecture*, carded at
 [[../library/distance_problems/openai_2026_higher_dimensional_erdos_distinct_distances_conjecture/_index|openai_2026_higher_dimensional_erdos_distinct_distances_conjecture]],
 that every set of $n\ge2$ points in $\mathbb R^d$ determines at least
@@ -74,7 +74,7 @@ $c_d\,n^{2/d}$ distinct distances for every fixed $d\ge3$. In $\mathbb R^3$
 that is $c\,n^{2/3}$ without any convexity hypothesis, which is the question
 of [[problems/distance_problems/E1083/_index|Problem 1083]], where the claim
 belongs and is recorded on
-[[problems/distance_problems/E1083/claims/2026_09_23_openai|its claim page]];
+[[problems/distance_problems/E1083/claims/2026_10_06_openai|its claim page]];
 it settles no part of the question asked here, a linear bound with the
 coefficient $1/2$ for the vertices of a convex polyhedron, and it lies below
 the linear bound Erdős attributes to Altman for that convex case, so it

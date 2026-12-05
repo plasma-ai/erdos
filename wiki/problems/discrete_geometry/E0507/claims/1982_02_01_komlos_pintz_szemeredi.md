@@ -24,7 +24,7 @@ links:
 - url: https://www.erdosproblems.com/507
   kind: discussion
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-07T21:55:30Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -51,7 +51,7 @@ so $\alpha(n)\ge\Delta(n)\ge c(\log n)/n^2$ for all large $n$ (the transfer
 is a remark of this page). No upper bound, and not the order of $\alpha(n)$;
 the bound is the best published lower bound, with the pending power
 improvement on
-[[problems/discrete_geometry/E0507/claims/2026_09_25_openai|OpenAI's claim page]].
+[[problems/discrete_geometry/E0507/claims/2026_10_06_openai|OpenAI's claim page]].
 
 **Depends on.** No page of this wiki.
 

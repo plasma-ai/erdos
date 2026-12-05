@@ -5,7 +5,7 @@ desc: |
   Hartley and Olson show that $D_3(X)\asymp\sqrt X$ and $D_k(X)\asymp X$ for
   $k=4,5,6$, the order of growth of $D_k$ for every $k$ from 3 to 6, including
   the Erdős–Graham conjecture that $D_6$ has positive lower density. It is
-  accepted on the review of Jacob Parish at Plasma AI and on the corpus's build
+  accepted on the review of Plasma AI and on the corpus's build
   and audit of its Lean.
 authors:
 - Jonathan S. Hartley
@@ -32,7 +32,7 @@ links:
   kind: discussion
   date: 2026-10-02
 created: 2026-10-07T07:03:21Z
-updated: 2026-10-08T03:53:38Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 ***
@@ -145,8 +145,8 @@ Pell equations and a case bounded by Gallagher's larger sieve with the Weil
 bound, the two balanced to give the exponent $2/5$. They differ in the Pell
 count and in how the block length is bounded.
 
-**Acceptance.** Reviewed and formalized. Reviewed: Jacob Parish at Plasma AI
-checked the claim and accepted it; the acceptance was recorded on 2026-10-12.
+**Acceptance.** Reviewed and formalized. Reviewed: Plasma AI checked the claim
+and accepted it; the acceptance was recorded on 2026-10-12.
 
 Formalized: this corpus's verification built the repository at the pinned commit
 `24533265` of 2026-10-06 (Lean `v4.35.0-rc2`, with the Mathlib commit its

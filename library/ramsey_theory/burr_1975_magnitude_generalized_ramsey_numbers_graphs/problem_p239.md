@@ -6,7 +6,7 @@ desc: |
   Ramsey numbers, with a prize offered for deciding it; the origin of
   Erdős problem 181, stated as a question and not as a conjecture.
 created: 2026-09-18T11:30:00Z
-updated: 2026-10-08T00:15:20Z
+updated: 2026-12-05T03:47:43Z
 ---
 
 ***
@@ -50,7 +50,7 @@ were not read.
 None; a question. The best bound known is
 [[ramsey_theory/tikhomirov_2024_remark_ramsey_number_hypercube/corollary_1_2|Corollary 1.2]]
 of Tikhomirov, $r(Q_n)\le2^{2n-cn+1}+2$ with $c=0.03656$ for large $n$. A
-preprint of the OpenAI mathematics release of 23 September 2026 claims the
+preprint of the OpenAI mathematics release of 6 October 2026 claims the
 linear bound $r(Q_n)\le C\,2^n$
 ([[ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/theorem_1_1|Theorem 1.1]]);
 it is unrefereed and is recorded as claimed on

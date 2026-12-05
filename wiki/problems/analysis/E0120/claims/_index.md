@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 120, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-13T12:25:21Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/analysis/E0120/claims
@@ -26,13 +26,13 @@ Yavicoli asserts that every set supporting a probability measure whose
 Fourier–Stieltjes transform vanishes at infinity is avoided by a closed
 periodic set of relative measure at least $1-\varepsilon$.
 
-[[problems/analysis/E0120/claims/2026_09_25_openai|2026_09_25_openai]]: An OpenAI release manuscript proves that for every $0<\eta<1$ a compact set in
+[[problems/analysis/E0120/claims/2026_10_06_openai_i|2026_10_06_openai_i]]: An OpenAI release manuscript proves that for every $0<\eta<1$ a compact set in
 $[0,1]$ of measure above $1-\eta$ contains no affine copy of
 $\{2^{-n}:n\ge1\}$ with nonzero dilation of either sign. The corpus accepts it
 as a partial answer on the Lean declaration its verification built and
 audited.
 
-[[problems/analysis/E0120/claims/2026_10_05_openai|2026_10_05_openai]]: An OpenAI release manuscript claims that for each fixed ratio $q\in(0,1)$ and
+[[problems/analysis/E0120/claims/2026_10_06_openai_ii|2026_10_06_openai_ii]]: An OpenAI release manuscript claims that for each fixed ratio $q\in(0,1)$ and
 each $\eta\in(0,1)$ some compact subset of $[0,1]$ of measure above $1-\eta$
 contains no affine copy of $\{q^n:n\ge1\}$ with nonzero dilation. The claim is
 pending, and only the ratio $q=1/2$ is formally verified.

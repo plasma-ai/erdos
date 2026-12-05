@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 802
@@ -49,7 +49,7 @@ $r=3$ bound "is best possible up to constant multiple".
 remark that the problem cannot be resolved by a finite computation, and its
 proof-claims tab was empty. The question is settled by one accepted full claim,
 on
-[[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|its claim page]].
+[[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|its claim page]].
 Theorem 1.1 of the OpenAI release manuscript of 25 September 2026 proves the
 bound for every fixed $r\ge4$. Its Lean declaration was built by this corpus's
 verification with the three standard axioms only. This corpus's own
@@ -177,7 +177,7 @@ declaration from the release's pinned revision with the three standard axioms
 only, its comparator fingerprint was identical, and the corpus's own
 statement-fidelity audit compared the formal statement with the Statement and Formulation above
 clause by clause and found it exact; no outside reviewer is recorded; the
-[[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|claim page]]
+[[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|claim page]]
 records the declaration, the audit and the limits. The manuscript is
 unrefereed and attributed by its release to an internal OpenAI model; proof
 coverage is structure only (the card records the depth), and the kernel
@@ -381,7 +381,7 @@ on $r(4,t)$ is not a result on this statement and is not used.
 - [[../library/extremal_graph_theory/openai_2026_logarithmic_independence_bound_clique_free_graphs/theorem_1_1|OpenAI 2026, Theorem 1.1]]
   (release preprint, Lean declaration built and audited by
   the corpus's verification; accepted on
-  [[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|its claim
+  [[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|its claim
   page]]): $\alpha(G)\ge c_r\,n\log d/d$ for $K_r$-free graphs of average degree
   $d\ge2$, every fixed $r\ge4$; the conjecture, up to the constant.
 - [[../library/extremal_graph_theory/ajtai_1981_turan_s_theorem_sparse_graphs/conjecture_3|Ajtai--Erdős--Komlós--Szemerédi, display (3)]]

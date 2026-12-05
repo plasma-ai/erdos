@@ -6,7 +6,7 @@ desc: |
   extension of a natural-number permutation argument, and the structural or
   numerical hypotheses missing from two proposed finite reductions.
 created: 2026-10-14T22:16:04Z
-updated: 2026-10-14T22:16:04Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Limits of progression and rearrangement transfers
@@ -21,7 +21,7 @@ implication below does not refute the corresponding Erdős problem.
 
 For [[problems/additive_combinatorics/E0138/_index|Problem 138]], the
 accepted bound recorded on the
-[[problems/additive_combinatorics/E0138/claims/2026_09_23_openai|claim page]]
+[[problems/additive_combinatorics/E0138/claims/2026_10_06_openai|claim page]]
 is $W_r(k)>k^{k\lfloor\log_2r\rfloor/100000}$ for all sufficiently large
 $k$. At $r=2$ it gives $W(k)^{1/k}>k^{1/100000}\to\infty$, answering the
 displayed example question. This uses the recorded bound, not a new

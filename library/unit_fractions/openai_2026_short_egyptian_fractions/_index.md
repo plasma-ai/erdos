@@ -7,7 +7,7 @@ desc: |
   consequences log log F(k) and log log v(k) of order k (Problems 148, 293).
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-14T07:41:33Z
+updated: 2026-12-05T02:48:17Z
 ---
 
 # unit_fractions/openai_2026_short_egyptian_fractions
@@ -16,14 +16,15 @@ updated: 2026-10-14T07:41:33Z
 
 [[unit_fractions/openai_2026_short_egyptian_fractions/corollary_1_2|corollary_1_2]]: The manuscript's claimed two-sided bound ck <= log log F(k) <= Ck for all
 large k, deduced from Theorem 1.1 by splitting a divisor-rich denominator
-and an injective padding; a claimed partial answer to Problem 148,
-unverified here.
+and an injective padding; a claimed answer to Problem 148, read as asking
+for the order of growth, unverified here.
 
 [[unit_fractions/openai_2026_short_egyptian_fractions/corollary_1_3|corollary_1_3]]: The manuscript's claimed bounds exp(exp(k/600)) <= v(k) <= 1 + k^(2^(k-1))
 for large k and log 2/257 <= liminf log log v(k)/k <= limsup <= log 2,
 from a reserved-marker greedy prefix, a direct tail construction with an
 explicit length coefficient and a marker-preserving padding; a claimed
-partial answer to Problem 293, unverified here.
+answer to Problem 293, read as asking for the order of growth, unverified
+here.
 
 [[unit_fractions/openai_2026_short_egyptian_fractions/theorem_1_1|theorem_1_1]]: The manuscript's main claim: for all b at least an absolute b_0, every a/b
 with 1 <= a < b is a sum of at most c_2 log log b distinct unit fractions,
@@ -320,7 +321,8 @@ places); the slope $\log2/257$ of Corollary 1.3 is explicit.
   Section 2. The claim is unverified here; the page's status rests on
   acceptance evidence.
 - [[../wiki/problems/unit_fractions/E0293/_index|Problem 293]]: Corollary 1.3 is a
-  claimed partial answer. For the page's reading of $v(k)$ (the least
+  claimed answer to the order of growth, which the page reads the question as
+  asking for. For the page's reading of $v(k)$ (the least
   $m>1$ absent from every $k$-term distinct expansion of $1$, which is the
   manuscript's definition), it claims $\log\log v(k)=\Theta(k)$, with
   $v(k)\ge e^{e^{ck}}$ for every fixed $c<\log2/257$ and large $k$, hence
@@ -333,13 +335,13 @@ places); the slope $\log2/257$ of Corollary 1.3 is explicit.
   double-logarithmic order is not determined. Unverified here; the page's
   status rests on acceptance evidence.
 - [[../wiki/problems/unit_fractions/E0148/_index|Problem 148]]: Corollary 1.2 is a
-  claimed partial answer. For the page's $F(k)$ (increasing $k$-tuples with
+  claimed answer to the order of growth, which the page reads the question as
+  asking for. For the page's $F(k)$ (increasing $k$-tuples with
   reciprocal sum $1$, the manuscript's definition), it claims
   $\log\log F(k)=\Theta(k)$, which would remove the $1/\log k$ from the
   recorded lower bound $\exp(\exp(ck/\log k))$ (Konyagin; Elsholtz). The
   corollary's upper bound $F(k)\le k^{2^k-1}$ is weaker than the recorded
   Elsholtz--Planitzer bound and is not an improvement. No asymptotic formula
-  or constant is claimed, so "good estimates" remains open beyond the order
-  of the double logarithm. Unverified here; the page's status rests on
-  acceptance evidence. The manuscript cites the question to Erdős--Graham
-  p. 32 and does not name the problem number.
+  or constant is claimed, and none is known. Unverified here; the page's
+  status rests on acceptance evidence. The manuscript cites the question to
+  Erdős--Graham p. 32 and does not name the problem number.

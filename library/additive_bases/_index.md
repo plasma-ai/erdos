@@ -3,7 +3,7 @@ name: additive_bases
 title: "Additive Bases and Sidon Sets"
 desc: "Sources filed under Additive Bases and Sidon Sets, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-25T19:10:07Z
+updated: 2026-12-05T03:53:39Z
 ---
 
 # Additive Bases and Sidon Sets
@@ -56,6 +56,10 @@ representations, and that its n-th term falls below (pi^2/16)n^2 by more
 than 0.57 n^(1/2) log n infinitely often.
 
 [[additive_bases/chen_2026_explicit_second_order_bound_sidon_sets/_index|chen_2026_explicit_second_order_bound_sidon_sets/]]: Reports an explicit Sidon bound with coefficient 2 sqrt(2)/3 and a limitation for a specified scalar fixed-kernel method.
+
+[[additive_bases/chojecki_2026_counterexample_literal_formulation_erdos_problem_326/_index|chojecki_2026_counterexample_literal_formulation_erdos_problem_326/]]: Shows that the positive integers with ternary digits 0 and 1 form a basis of
+order 2 every sub-basis of which has b_k/k^2 tending to 0, answering no the
+erdosproblems.com wording that Problem 326 had until April 2026.
 
 [[additive_bases/cilleruelo_1993_additive_completion_kth_powers/_index|cilleruelo_1993_additive_completion_kth_powers/]]: Improves the lower bound on the size of a set that additively completes the
 kth powers up to N, with an explicit gamma-function constant.
@@ -210,6 +214,11 @@ of order log n.
 
 [[additive_bases/erdos_1994_sum_sets_sidon_sets_i/_index|erdos_1994_sum_sets_sidon_sets_i/]]: Shows the sum set of a Sidon set is highly fragmented, with many blocks and
 large gaps, and poses nine unsolved problems on Sidon sets.
+
+[[additive_bases/erdos_1995_independence_solution_sets_minimal_asymptotic_bases/_index|erdos_1995_independence_solution_sets_minimal_asymptotic_bases/]]: Gives criteria, a representation count tending to infinity plus two
+independence conditions on the summands, under which an asymptotic basis of
+order k contains a minimal one, and shows that the Erdos-Tetali random basis
+with about log n representations meets them.
 
 [[additive_bases/erdos_et_al_1995_sum_sets_sidon_sets_ii/_index|erdos_et_al_1995_sum_sets_sidon_sets_ii/]]: Proves a Sidon set in [1, N] has fewer than L/2 + 7L^(1/2)N^(1/4) sums in
 any length-L interval, builds an infinite Sidon set whose sum set has more
@@ -441,6 +450,10 @@ A(n)(log n)^{1/4}/n^{1/4} finite, the B_4 analog of Erdos's B_2 bound.
 counts, characterizes when finite ones exist, and uses König's lemma to pass
 from finite bases to infinite ones.
 
+[[additive_bases/nathanson_2010_cassels_bases/_index|nathanson_2010_cassels_bases/]]: Presents the classical thin bases of finite order and gives a complete
+account of Cassels's construction of bases of order h whose nth element is
+asymptotic to a constant times n^h.
+
 [[additive_bases/nathanson_2013_additive_systems_theorem_de_bruijn/_index|nathanson_2013_additive_systems_theorem_de_bruijn/]]: Proves de Bruijn's theorem that every additive system decomposing the
 nonnegative integers is a British (mixed-radix) number system or a contraction
 of one.
@@ -648,6 +661,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_bases/E0861/_index|E0861]]
 - [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
   - [[../wiki/problems/additive_bases/E0010/_index|E0010]]
+  - [[../wiki/problems/additive_bases/E0030/_index|E0030]]
+- [[primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/_index|carneiro_et_al_2017_fourier_optimization_prime_gaps]]
   - [[../wiki/problems/additive_bases/E0030/_index|E0030]]
 - [[primes/chen_2023_conjecture_erdos_p_2_k/_index|chen_2023_conjecture_erdos_p_2_k]]
   - [[../wiki/problems/additive_bases/E0016/_index|E0016]]

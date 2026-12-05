@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T05:55:22Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 508
@@ -60,7 +60,7 @@ $$
 $$
 
 The lower bound is the accepted partial claim on
-[[problems/discrete_geometry/E0508/claims/2026_09_23_openai|OpenAI's claim
+[[problems/discrete_geometry/E0508/claims/2026_10_06_openai|OpenAI's claim
 page]]: Theorem 1.1 of the release preprint [OAI26]
 ([[../library/discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/_index|card]])
 proves that no coloring

@@ -8,7 +8,7 @@ desc: |
   forbidden subgraph; it names no Erdős problem.
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
-updated: 2026-11-29T21:56:51Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 # graph_coloring/openai_2026_correspondence_coloring_graphs_forbidden_clique
@@ -97,7 +97,7 @@ independence bound for clique-free graphs* (September 25, 2026), filed at
 which claims the Ajtai--Erdős--Komlós--Szemerédi bound $\alpha\ge c_rn\log d/d$
 for $K_r$-free graphs of average degree $d\ge2$, $r\ge4$, and whose Theorem 1.1
 is recorded as accepted, with formalized evidence, on
-[[../wiki/problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|its claim page under Problem 802]].
+[[../wiki/problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|its claim page under Problem 802]].
 This manuscript cites the companion's Sections 2--5 as the source of the
 weighted multipliers, neighborhood walks and vertex splitting that it adapts,
 and says it proves every ingredient it needs itself, with the extra bound on

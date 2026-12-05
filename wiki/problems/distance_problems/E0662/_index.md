@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 662
@@ -141,7 +141,7 @@ threshold equality for $1\le t<\sqrt2$, Snyder's strict-threshold
 counterexample and Snyder's positive answer to a repaired final clause, are
 variants and are not counted.
 
-OpenAI's release of 23 September 2026 claims universal optimality of the
+OpenAI's release of 6 October 2026 claims universal optimality of the
 triangular lattice, with a Lean formalization: at fixed density it minimizes
 the energy of every completely monotone function of the squared distance, as
 its preprint

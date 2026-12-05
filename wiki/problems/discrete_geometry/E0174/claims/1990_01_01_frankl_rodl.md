@@ -22,7 +22,7 @@ links:
 - url: https://www.erdosproblems.com/174
   kind: discussion
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-07T22:51:53Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -52,7 +52,7 @@ the card is
 **Covers.** The class of nondegenerate simplices: every finite affinely
 independent set is Ramsey, with the stronger density property. The paper does
 not decide affinely dependent sets; the full classification is
-[[problems/discrete_geometry/E0174/claims/2026_09_23_openai|OpenAI's accepted claim]].
+[[problems/discrete_geometry/E0174/claims/2026_10_06_openai|OpenAI's accepted claim]].
 
 **Depends on.** No page of this wiki.
 

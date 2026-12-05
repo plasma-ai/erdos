@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T23:47:12Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 90
@@ -232,13 +232,13 @@ distinct paper with the same title as a one-page proof it credits to Levent
 Alpöge. The corpus has not verified the proof.
 
 In the other direction, the manuscript *A power saving for planar unit
-distances* of the OpenAI mathematics release of 23 September 2026, carded at
+distances* of the OpenAI mathematics release of 6 October 2026, carded at
 [[../library/distance_problems/openai_2026_power_saving_planar_unit_distances/_index|openai_2026_power_saving_planar_unit_distances]],
 gives in its Theorem 1.1 an upper bound $u(n)\le Cn^{\beta}$ for every $n$,
 with absolute constants $C$ and $\beta<4/3$ that it does not estimate. The
 result is recorded on [[problems/distance_problems/E1085/_index|Problem 1085]],
 whose question it bears on, as an
-[[problems/distance_problems/E1085/claims/2026_09_23_openai|accepted partial
+[[problems/distance_problems/E1085/claims/2026_10_06_openai|accepted partial
 claim]] on the corpus's built Lean proof of the planar bound, and has no claim
 page here: this problem asks about an upper bound that the constructions above
 refute, and a weaker upper bound neither supports nor contradicts the

@@ -21,7 +21,7 @@ links:
   kind: discussion
   date: 2026-09-23
 created: 2026-10-07T07:33:23Z
-updated: 2026-10-07T22:51:53Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -66,7 +66,7 @@ particular it says nothing about which spherical sets are Ramsey, and the
 author's note leaves the rival Leader–Russell–Walters conjecture open. The
 same conjecture is refuted, three days later, by the twelve-point set
 in
-[[problems/discrete_geometry/E0174/claims/2026_09_23_openai|OpenAI's accepted classification]],
+[[problems/discrete_geometry/E0174/claims/2026_10_06_openai|OpenAI's accepted classification]],
 whose criterion applies to every finite set.
 
 **Depends on.** No page of this wiki.

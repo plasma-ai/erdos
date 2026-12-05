@@ -9,7 +9,7 @@ desc: |
   statement review.
 license: Apache-2.0
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-05T03:56:21Z
 ---
 
 # Sets without r equal pairwise gcds
@@ -39,15 +39,16 @@ source version inspected is commit `f71f5b894d008b4ddafe13754b350b7fb3417692`,
 of 1 December 2026, of that separate repository. That tree is held in the
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/_index|evidence folder]].
 
-The source's `formalization.yaml` names Ryan Pettry as author. It records that
-Plasma AI developed the Lean formalization with AI agents under human
-direction: GPT-6.2 Sol and GPT-6.2 Astra, in Codex, assisted the Lean
-implementation of the arithmetic transfers, the port of the vendored sources
-and the recovery of the build, and wrote the blueprint from the Lean sources;
-Claude Opus 5.5 and Claude Fable 5.2, in Claude Code, were used without a
-task-by-task record. It says that the models and frameworks used to find the
-arguments were not recorded. The README says that Plasma AI has reviewed the
-statements internally; the source records no independent review.
+The formalization is Plasma AI's. The source's `formalization.yaml` names a
+member of Plasma AI's staff as its author. It records that Plasma AI developed
+the Lean formalization with AI agents under human direction: GPT-6.2 Sol and
+GPT-6.2 Astra, in Codex, assisted the Lean implementation of the arithmetic
+transfers, the port of the vendored sources and the recovery of the build, and
+wrote the blueprint from the Lean sources; Claude Opus 5.5 and Claude Fable 5.2,
+in Claude Code, were used without a task-by-task record. It says that the models
+and frameworks used to find the arguments were not recorded. The README says
+that Plasma AI has reviewed the statements internally; the source records no
+independent review.
 
 The source declares Apache-2.0 in `formalization.yaml` and includes the license
 in `LICENSE`. It vendors three libraries, each in its own directory with its

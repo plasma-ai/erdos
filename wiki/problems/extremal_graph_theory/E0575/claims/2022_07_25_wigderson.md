@@ -19,7 +19,7 @@ links:
   kind: discussion
   date: 2026-01-14
 created: 2026-10-07T02:28:15Z
-updated: 2026-10-07T20:39:38Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -43,7 +43,7 @@ note credits the example to Jordan Lefkowitz, points to Chvátal and Hanson for 
 more general form, and reports Simonovits's view that such examples were long
 known; it then states (p. 2), as Simonovits's suggestion, the no-forest form of
 the conjecture, which it assigns no status and which
-[[problems/extremal_graph_theory/E0575/claims/2026_08_01_openai|OpenAI 2026]]
+[[problems/extremal_graph_theory/E0575/claims/2026_10_06_openai|OpenAI 2026]]
 disproves.
 
 **Standing.** Claimed, not accepted. The note is unpublished and

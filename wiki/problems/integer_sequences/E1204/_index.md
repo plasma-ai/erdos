@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T07:57:11Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 1204
@@ -277,10 +277,17 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [El65],
 [HeRi73].
 
 **Outside results.** The proof-claim tab was empty, and no outside
-claim settles any part of the problem; Granville's conditional disproof of the
-asymptotic, whose hypothesis is false, has its own
+claim settles any part of the problem. Granville's conditional disproof of the
+asymptotic, which has its own
 [[problems/integer_sequences/E1204/claims/2020_10_02_granville|claim page]],
-which leaves the standing open. The OpenAI mathematics release (public
+assumes infinitely many Siegel zeros. That hypothesis is false: the
+generalized Riemann hypothesis for Dirichlet $L$-functions is accepted in
+this record
+([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]), and
+under it no Dirichlet $L$-function has a real zero above $1/2$, so there are
+no Siegel zeros. The result is therefore true and decides nothing about
+Problem 1204, whose standing stays open. The OpenAI mathematics release (public
 repository `openai/math`) holds three manuscripts of its family 003, in its
 release folder for that family, that bear on this page without claiming anything
 about $A(k)$ or $B(k)$, which is why none has a claim page here: *The
@@ -298,12 +305,9 @@ linked below, assumes infinitely many Siegel zeros and under that hypothesis
 gives admissible sets of size $\sim2y/\log y$ in $[0,y]$ for arbitrarily large
 $y$, and Granville states that under it the belief that the largest admissible
 set of length $y$ has $\sim y/\log y$ elements is untrue. The hypothesis is
-false outright
-([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|the
-Lean proof that no Dirichlet $L$-function vanishes in
-$\operatorname{Re}s>1/2$]]), whatever the manuscripts' standing, so the
-conditional route proves nothing; each of the three manuscripts, if correct,
-would also refute it. None of this is progress on either asymptotic. The
+false (see above), so the conditional route proves nothing; the three
+manuscripts' claims, unverified here, exclude Siegel zeros as well. None of
+this is progress on either asymptotic. The
 manuscripts are unreviewed release preprints with no arXiv or journal record
 known here; the release's Lean declarations cover the half-plane and the Siegel
 bound and no application to admissible tuples, and nothing was built or audited

@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 508, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-12-04T05:55:22Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/discrete_geometry/E0508/claims
@@ -21,7 +21,7 @@ bound on unit-independent subsets of a circle. It is rejected because OpenAI's
 release preprint records that the bound fails for a half-open arc and that the
 formal theorem assumes it.
 
-[[problems/discrete_geometry/E0508/claims/2026_09_23_openai|2026_09_23_openai]]: OpenAI proves that every coloring of the plane with five colors, with no
+[[problems/discrete_geometry/E0508/claims/2026_10_06_openai|2026_10_06_openai]]: OpenAI proves that every coloring of the plane with five colors, with no
 regularity assumed, has two points at distance one of the same color, and
 seven colors suffice. This partial claim is accepted because this corpus
 rebuilt the Lean proofs, replayed them in the kernel and had their

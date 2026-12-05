@@ -337,7 +337,7 @@
         "event": "Confirmed both formalizations and specifically noted Park-Pham input was formalized"
       }
     ],
-    "central_snapshot": [
+    "site_snapshot": [
       {
         "number": 202,
         "kind": "problem",

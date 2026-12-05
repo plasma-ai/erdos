@@ -7,7 +7,7 @@ desc: |
   Lean v4.34.1: both built, and the declaration's axioms are exactly propext,
   Classical.choice and Quot.sound.
 created: 2026-10-14T00:34:43Z
-updated: 2026-10-14T00:34:43Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -17,7 +17,7 @@ updated: 2026-10-14T00:34:43Z
 Builder: Plasma AI. Date of the run: 2026-10-14 (UTC). The builder had not
 written the claim page's acceptance or the corpus's earlier, undated record of
 a build of the same declaration. This is the build on which the
-[[../wiki/problems/extremal_graph_theory/E1155/claims/2026_09_25_openai|Problem 1155 claim page]]
+[[../wiki/problems/extremal_graph_theory/E1155/claims/2026_10_06_openai|Problem 1155 claim page]]
 accepts the declaration `OAI.SharpTerminalLeave.sharp_terminal_leave`.
 
 The record covers the build, the axiom check and one statement check, each

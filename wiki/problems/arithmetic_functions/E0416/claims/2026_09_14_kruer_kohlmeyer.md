@@ -33,7 +33,7 @@ links:
   kind: discussion
   date: 2026-09-27
 created: 2026-10-07T10:44:32Z
-updated: 2026-11-29T07:05:34Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -140,7 +140,7 @@ link to the OpenAI release's theorem, not to this file ([`416.lean` at that
 commit](https://github.com/google-deepmind/formal-conjectures/blob/3dfd999dfe5a3a1c739d362d3189daf9e08d9fa8/FormalConjectures/ErdosProblems/416.lean)).
 A second, independent formal proof of the same limit, for every real scale
 $c>0$, is the OpenAI release's
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai|accepted partial claim]].
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai|accepted partial claim]].
 
 **Replay record.**
 [[../library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/receipt_e0416_51923647|The receipt of the kernel replay]].

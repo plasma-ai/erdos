@@ -3,7 +3,7 @@ name: research/schur_number_growth/proof_sketch
 title: "Proof sketch: is the Schur forcing threshold exponential?"
 desc: The exponential Schur-growth target, failures of uniform color elimination and of palette and fixed-quotient transfer models, the surviving arc and signed-cube implications, and the precise nonlinear-fibre and extremal-recursion gaps.
 created: 2026-10-15T23:02:04Z
-updated: 2026-10-17T22:11:11Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Proof sketch: is the Schur forcing threshold exponential?
@@ -45,7 +45,7 @@ The conditional small-value Palomar lead and the formal-conjectures
 statement with `sorry` supply no asymptotic proof.
 
 The
-[[problems/ramsey_theory/E0183/claims/2026_08_01_openai|accepted claim on Problem 183]]
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|accepted claim on Problem 183]]
 gives $R_k(3)^{1/k}\to\infty$. This excludes an exponential upper bound
 through general triangle Ramsey numbers. The inequality
 $f(k)\le R_k(3)-1$ cannot transfer that lower bound to $f(k)$.

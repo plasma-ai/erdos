@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 620
@@ -215,7 +215,7 @@ Problem #620, https://www.erdosproblems.com/620, accessed 2026-09-18.
   result page
   [[../library/extremal_graph_theory/openai_2026_logarithmic_independence_bound_clique_free_graphs/theorem_1_1|Theorem 1.1]].
   Accepted with formalized evidence on
-  [[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|Problem 802's claim page]].
+  [[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|Problem 802's claim page]].
 - [Er99] Erdős, Paul, A selection of problems and results in combinatorics.
   Combin. Probab. Comput. 8 (1999), 1--6. erdosproblems.com source key; not
   held.
@@ -401,7 +401,7 @@ each is stated above with its library result page.
 of [OAI26] states that for each $r\ge4$ there is a constant $c_r>0$ such that
 every $K_r$-free graph on $n$ vertices with average degree $d\ge2$ has
 $\alpha(G)\ge c_rn\ln d/d$. It is accepted with formalized evidence on
-[[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|Problem 802's claim page]];
+[[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|Problem 802's claim page]];
 the manuscript is unrefereed. No claim page applies it to this problem. With it
 in place of Shearer's Corollary 1, the neighborhood argument gives
 $f(n)\ge c\sqrt{n\log n}$ for large $n$: a vertex of degree at least
@@ -552,7 +552,7 @@ journal texts of [MuVe24] and [Kr94] are not compared with the editions read.
   would give $f(n)\gg\sqrt{n\log n}$ in one line (Current assessment).
 - [[../library/extremal_graph_theory/openai_2026_logarithmic_independence_bound_clique_free_graphs/theorem_1_1|OpenAI, Theorem 1.1]]
   (2026, unrefereed; accepted with formalized evidence on
-  [[problems/extremal_graph_theory/E0802/claims/2026_09_25_openai|Problem 802's claim page]]):
+  [[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|Problem 802's claim page]]):
   $\alpha\ge c_rn\ln d/d$ for $K_r$-free graphs of average degree $d\ge2$,
   $r\ge4$; with the neighborhood argument it gives $f(n)\gg\sqrt{n\log n}$,
   and no claim page applies it to this problem (Current assessment).

@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 1150
@@ -38,7 +38,7 @@ edited 23 January 2026; problem page accessed 2026-10-06, its proof-claims tab
 empty), and it predates the release. This corpus's verification built its Lean
 declaration `OAI.AsymptoticallyMinimalLittlewood.main` with only the three
 standard axioms and audited its statement. The corpus accepts it on
-[[problems/polynomials/E1150/claims/2026_09_23_openai|the claim page]].
+[[problems/polynomials/E1150/claims/2026_10_06_openai|the claim page]].
 Outside this repository two acknowledgments are known, neither a review. The
 curator's post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
@@ -93,7 +93,7 @@ linked proof, which is the bridge the claim page writes out. The
 release's declaration `OAI.AsymptoticallyMinimalLittlewood.main`, built and
 audited by this corpus's verification against the Statement above, is
 recorded on
-[[problems/polynomials/E1150/claims/2026_09_23_openai|the claim page]]; the
+[[problems/polynomials/E1150/claims/2026_10_06_openai|the claim page]]; the
 statement audit recorded there also compared the declaration with the
 formal-conjectures statement `erdos_1150`: its eventual range in $n$, its
 coefficient class fixed by the natural degree, and its supremum over the
@@ -135,7 +135,7 @@ whole circle for every large $N$, is claimed by one release manuscript of
 2026-10-05, and a second manuscript of the same date claims the lower bound
 $\sqrt N/16\le\lvert P(z)\rvert$ with the same upper bound; both are without
 Lean and are `claimed` on
-[[problems/polynomials/E0228/claims/2026_10_05_openai|Problem 228's pending claim page]];
+[[problems/polynomials/E0228/claims/2026_10_06_openai|Problem 228's pending claim page]];
 neither is part of this problem's question.
 
 Three claims of an answer by el Abdalaoui are rejected on their claim pages.
@@ -169,7 +169,7 @@ Search scope: the erdosproblems.com problem page and proof-claims tab (accessed
 2026-10-06) and its discussion thread (accessed 2026-10-07), the release's
 manuscripts, family document and `lean/` folder at the pinned revision, the
 acceptance recorded on
-[[problems/polynomials/E1150/claims/2026_09_23_openai|the claim page]], and
+[[problems/polynomials/E1150/claims/2026_10_06_openai|the claim page]], and
 the retained cards linked below. The proof-claims tab is empty; the thread's
 one proof posting, el Abdalaoui's preprint, has the rejected claim page
 above. No wider literature search was made.

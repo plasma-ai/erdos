@@ -9,7 +9,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T13:36:26Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 371
@@ -32,7 +32,7 @@ problem asks for. This corpus built the manuscript's Lean proof of that
 corollary with only the three standard axioms, and its fingerprint is identical
 to the release's comparator challenge. The statement audit found it exact. The
 claim is therefore accepted on
-[[problems/arithmetic_functions/E0371/claims/2026_09_24_openai|the release's joint Dickman law]],
+[[problems/arithmetic_functions/E0371/claims/2026_10_06_openai|the release's joint Dickman law]],
 and the problem stands solved. The manuscript has no outside review. The
 curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
@@ -82,7 +82,7 @@ the claim page records.
 The Statement asks for the natural density of the $n$ with $P(n)<P(n+1)$,
 asserted to be $1/2$. The standing is `solved` through one accepted full claim,
 the OpenAI release's corollary of its joint Dickman law, recorded on
-[[problems/arithmetic_functions/E0371/claims/2026_09_24_openai|its claim page]].
+[[problems/arithmetic_functions/E0371/claims/2026_10_06_openai|its claim page]].
 Its acceptance rests on the formalization: this corpus built the release's Lean
 declaration from the pinned revision with the three standard axioms only, its
 comparator fingerprint was identical, and the statement audit found it exact for
@@ -140,7 +140,7 @@ Elliott–Halberstam conjecture for friable integers, the third conjecture on
 The accepted joint Dickman law answers this question without hypothesis, by a
 corollary drawn here rather than in the manuscript. Theorem 1.1, accepted as
 formalized on
-[[problems/arithmetic_functions/E0928/claims/2026_09_24_openai|Problem 928's claim page]],
+[[problems/arithmetic_functions/E0928/claims/2026_10_06_openai|Problem 928's claim page]],
 gives the joint law of $U_n=\log P(n)/\log n$ and $V_n=\log P(n+1)/\log n$.
 The manuscript's proof of Corollary 1.2 (its Section 11.4, recorded on the
 library's

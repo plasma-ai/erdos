@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:25Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 821
@@ -36,7 +36,7 @@ infinitely many $n$ have $g(n)>n^{1-\epsilon}$. The proof uses a count of
 $x^{1-o(1)}$ primes $p$ with $2x<p\le5x$ whose predecessor $p-1$ has no prime
 factor above $x^{\delta}$, for every fixed $\delta>0$. The release has no Lean
 for it and no outside review is known, so the claim is pending on
-[[problems/arithmetic_functions/E0821/claims/2026_09_24_openai|OpenAI 2026]].
+[[problems/arithmetic_functions/E0821/claims/2026_10_06_openai|OpenAI 2026]].
 The curator's blog post
 [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
 (8 October 2026) lists the claim, as a claim and not an endorsement, and says

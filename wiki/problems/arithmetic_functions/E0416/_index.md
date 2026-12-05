@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 416
@@ -37,9 +37,9 @@ full claim on the second question stands against this reading.
 **Status.** Claimed:
 [[problems/arithmetic_functions/E0416/claims/2026_09_14_kruer_kohlmeyer|Kruer and Kohlmeyer]]
 and
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai|the OpenAI release's fixed-scale limit]]
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai|the OpenAI release's fixed-scale limit]]
 answer the first question yes, and
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai_formula|the release's asymptotic equivalent]]
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai_formula|the release's asymptotic equivalent]]
 for $V(x)$, a pending full claim, is presented as the answer to the second. No
 refereed publication exists for any of them. Bloom's catalog labeled the problem
 OPEN (page last edited 30 September 2025, fetched 2026-09-27). It marks the
@@ -182,7 +182,7 @@ shifted-prime collision control of Maier, Pomerance and Ford); its declaration
 `OAI.TotientAsymptotic.totient_asymptotic_formula` was built by this corpus's
 verification with only `propext`, `Classical.choice` and `Quot.sound`, its
 comparator fingerprint checked, and its statement audited, so it is the
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai|second accepted partial claim]]
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai|second accepted partial claim]]
 on the first question (not reviewed outside, not refereed; formal-conjectures
 has linked it as the formal proof of `parts.i` since 11 October 2026, a
 formal-conjectures label). On the second question the same theorem gives
@@ -191,7 +191,7 @@ a positive bounded function of the phase
 $\theta(x)=\{(\log B-\log\log B)/\lambda\}$, $B=\log\log x$ (with $\rho$,
 $\lambda=\log(1/\rho)\approx0.6114$ and the manuscript's constant
 $\gamma\approx0.3235$, not Euler's constant, defined on
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai_formula|the claim page]]),
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai_formula|the claim page]]),
 defined without reference to $V$ as the uniform limit of finite
 inclusion–exclusion sums over bounded prime data. Settled by it: Ford's
 $e^{O(1)}$ factor converges to one explicit periodic function of $\theta$,
@@ -207,7 +207,7 @@ convergence rate, and whether that limit is constant is not known, so whether
 the release delivers the formula in elementary functions that Erdős asked for in
 1974 (remark_p201) and doubted in 1979 is unsettled; the release's own catalog
 entry names only the scaling question as answered. The
-[[problems/arithmetic_functions/E0416/claims/2026_09_25_openai_formula|full claim]]
+[[problems/arithmetic_functions/E0416/claims/2026_10_06_openai_formula|full claim]]
 is therefore recorded as pending. Before it, the best progress on the second
 question was Ford's Theorem 1
 ([[../library/arithmetic_functions/ford_1998_distribution_totients/_index|library card]]),
@@ -331,7 +331,7 @@ known to be elementary, is the pending claim on the second question.
   declaration was built here with the three standard axioms and its
   statement audited, and it is accepted as a partial claim on the first
   question
-  ([[problems/arithmetic_functions/E0416/claims/2026_09_25_openai|claim page]]).
+  ([[problems/arithmetic_functions/E0416/claims/2026_10_06_openai|claim page]]).
   Not refereed and not reviewed outside this corpus.
 - Proof claim without a page (unreviewed, self-published, submitted
   2026-07-29 by Rafik Zeraoulia using OpenAI GPT-5.6 Thinking):
@@ -354,7 +354,7 @@ known to be elementary, is the pending claim on the second question.
   closed form, computed value or convergence rate, and whether it is constant is
   not known, so whether it is the formula in elementary functions Erdős asked
   for is unsettled and the claim stays pending
-  ([[problems/arithmetic_functions/E0416/claims/2026_09_25_openai_formula|claim page]]).
+  ([[problems/arithmetic_functions/E0416/claims/2026_10_06_openai_formula|claim page]]).
   Before it, no source beyond Ford's order-of-magnitude theorem was found;
   `erdos_416.parts.ii` has no accepted proof.
 - The convenient-integer construction of Pollack, Pomerance and Treviño's

@@ -1,0 +1,216 @@
+# Entry for a second reader: a B₂[2] set with exponent √6 − 2 (Problem 158)
+
+## What is to be checked
+
+An existence theorem of Plasma AI with a proof of about 600 lines, held in one
+research note of the repository. If it stands, it is to be filed on Problem
+158 as a result of Plasma AI. Problem 158 asks a yes-or-no question about the
+exponent $1/2$, which this result does not reach. So the filed text says
+plainly that the result settles no instance of the question. It is filed
+either as a claim page with that statement or as a sentence on the problem's
+page. Say
+whether the statement below is proved, exactly as written, by the proof named
+under "The proof".
+
+## Definitions
+
+For $A\subseteq\mathbb Z_{>0}$, an integer $n$ and a real $x$,
+
+$$
+r_A(n)=\bigl|\{(a,b)\in A^2:a\le b,\ a+b=n\}\bigr|,\qquad
+A(x)=|A\cap[1,x]|.
+$$
+
+Representations are unordered, and a diagonal $a+a$ counts once. This is
+Problem 158's convention ("at most 2 solutions to $a+b=n$ with $a\le b$"). A set
+with $r_A(n)\le2$ for every $n$ is a $B_2[2]$ set. Every Sidon set is one.
+$\ln$ is the natural logarithm, and
+
+$$
+\gamma=\sqrt6-2=0.44948\ldots,
+$$
+
+the positive root of $\gamma^2+4\gamma-2=0$.
+
+## Statement
+
+There exist one infinite set $A\subseteq\mathbb Z_{>0}$, a real $C>0$ and a real
+$x_0>e$ such that
+
+$$
+r_A(n)\le2\quad\text{for every integer }n,\qquad
+A(x)\ge x^\gamma\exp\bigl\{-C\sqrt{\ln x\,\ln\ln x}\bigr\}
+\quad\text{for every real }x\ge x_0.
+$$
+
+Consequently the same set has $\liminf_{x\to\infty}\ln A(x)/\ln x\ge\gamma$.
+For every real $\alpha<\gamma$ it has $A(x)\ge x^\alpha$ for all sufficiently
+large real $x$; only that threshold depends on $\alpha$.
+
+The set is obtained by a probabilistic choice of auxiliary primes followed by a
+finite deletion in each shell. Its existence is proved; no explicit set is
+given. Since $\sqrt{\ln\ln x}\le\ln\ln x$ for $x\ge e^e$, the statement implies
+the repository's native claim L4 (same $\gamma$, weaker loss
+$\exp\{-C\sqrt{\ln x}\,\ln\ln x\}$). L4 has its own proof with a different
+schedule of auxiliary primes. That proof is not needed here.
+
+An earlier summary of this result gave it as stated here. The file proves
+exactly this statement (lines 13--29 of the proof file).
+
+## What it rests on
+
+Standard external results, with the locators the proof file gives at lines
+670--684. No source file is supplied for them; treat them as known, and say so
+if a step uses one beyond its standard form.
+
+1. **Bertrand's postulate.** Every integer $m\ge1$ has a prime $q$ with
+   $m<q\le2m$. It is applied at $m=2^{w_j}$, so every interval in (2) holds a
+   prime. Locator: Erdős (1932), *Beweis eines Satzes von Tschebyschef*, §5.
+2. **The prime number theorem.** $\pi(x)\sim x/\ln x$, used for the dyadic
+   counts behind (5) and the shell counts (7). Locator: Zagier (1997),
+   *Newman's short proof of the prime number theorem*, p. 705.
+3. **Cyclicity.** The multiplicative group of $\mathbb Z/q\mathbb Z$ is cyclic
+   for each prime $q$, which gives the discrete-logarithm digits (8). Locator:
+   Conrad, *Cyclicity of $(\mathbb Z/(p))^\times$*, Theorem 2.6.
+4. **Probability.** There is a product probability measure on countably many
+   finite spaces. Markov's inequality and the first Borel--Cantelli lemma
+   (or the union bound over all failures after $J$) are used at (29)--(30).
+   Locator: Durrett, *Probability: Theory and Examples*, 5th version,
+   Theorems 2.1.21, 1.6.4, 2.3.1.
+
+Everything else is proved in the file: the divisor bound (17), the
+plane-lattice count (19), and the independent-set bound (31). Unique
+factorization, Bézout and gcd facts are used freely.
+
+The method follows Cilleruelo's discrete-logarithm construction of infinite
+Sidon sets (arXiv:1209.0326v2), whose card is
+`library/additive_bases/cilleruelo_2014_infinite_sidon_sequences/_index.md`.
+That paper is background; none of its theorems is a premise.
+
+## The proof
+
+`wiki/research/leads/balanced_auxiliary_prime_density/loss_refinement.md`, on
+`main`. Base-two logarithms unless written $\ln$ (lines 60--63).
+
+| Lines | Section | Content |
+|---|---|---|
+| 13--29 | Statement | |
+| 65--137 | Auxiliary primes and deterministic scales | (2)--(5): $w_j=\lceil j\log_2(j+1)\rceil$, $S_k$, $R_k$, the atom bound (5) |
+| 139--248 | Source shells and digital properties | (6)--(12): labels, carry-free sums, same-shell uniqueness, fibers and the band (11) |
+| 250--360 | Fixed-modulus estimate in the lower part of the band | (13)--(18), for $\lambda\le2/3$ |
+| 362--432 | Integer points on a collision plane | (19)--(21) |
+| 434--530 | Averaging over the lower modulus | (22)--(27) |
+| 532--635 | Critical exponent, summability, and simultaneous selection | (28)--(33) |
+| 637--668 | Every real cutoff and the sharper loss | (34)--(35) |
+
+A frozen copy of the same proof is
+`wiki/research/leads/balanced_auxiliary_prime_density/evidence/assets/loss_refinement_reviewed.txt`.
+Its mathematics is the same as the proof file's: the two differ only in their
+standing paragraphs (lines 20--41 and 675--689 of the proof file).
+
+A fresh-context review of that copy, dated 15 September 2026, found no error.
+It is
+`wiki/research/leads/balanced_auxiliary_prime_density/evidence/verify/loss_refinement_review.md`,
+with a grade beside it. Neither is a premise. To keep this check independent,
+form your own view before reading them, if you read them at all.
+
+The problem's page is `wiki/problems/additive_bases/E0158/_index.md`.
+
+## What to check
+
+1. **Labels (8)--(9).**
+   - The digit $x_j(p)\in[q_j+1,2q_j-1]$ exists and is unique.
+   - Sums of two labels have no carries.
+   - The digit ranges recover the unordered shell pair.
+   - Same-shell uniqueness uses $X_K^2<Q_K$, that is $2\gamma<1$.
+   - Diagonals are included.
+2. **Unequal shells (10)--(11).**
+   - Equal sums imply equality under $\Phi_{K,L}$, and both projections of a
+     fiber are injective.
+   - Every cancellation needs the source primes to exceed the auxiliary primes
+     concerned, which is the choice of $k_0$.
+   - The band $1-\gamma<\lambda<\gamma/(1-\gamma)$ is exact because the lower
+     bounds in (3) are strict.
+3. **The fixed-modulus count (13)--(18), for $1-\gamma<\lambda\le2/3$.**
+   - The elimination (13), $|d|<W$, and $d\ne0$.
+   - Expand the identity (16) and confirm $F\ne0$.
+   - The branch $\Delta=0$.
+   - Reconstruction of a triple from a factor pair of $F$.
+   - The divisor bound (17).
+   - The main exponent $5\gamma-3+4\gamma\lambda$ in (18) and the saving
+     $\eta=3-20\gamma/3=(49-20\sqrt6)/3\approx0.0034$. It is small but fixed and
+     positive.
+4. **The lattice count (19) and (21).**
+   - The line term $Y/\ell$ is kept; without it the argument fails.
+   - The normal $((t-s)P_1,-tP_2,sP_3)$ is primitive after reducing $s,t$.
+   - The shortest-vector bound $\min\{N/(3h),b/(gh)\}$.
+   - The small-coefficient hypothesis, verified through (23) across the whole
+     band.
+5. **The averaging (22)--(27).**
+   - The atom bound (5) survives conditioning on $q_{L+1},\ldots,q_K$.
+   - Indicators of configurations that share one value of $M$ may be summed.
+   - The gcd sum (24).
+   - Each of the four exponents in (26), and the comparisons "first minus
+     fourth" and "third minus fourth".
+6. **The critical endpoint (28), the most delicate point.** At the edge of the
+   band, $D_\gamma(\gamma/(1-\gamma))=\gamma$ exactly, so there is no slack.
+   Every error must be $2^{O(R_K)}$ uniformly in $L$, in the outcome and in the
+   real cutoff:
+   - the conditioned atom bound;
+   - the factors $1+\ln U$ and $2^{\gamma w_K}$ in (25);
+   - the fewer than $K$ lower shells summed in (29).
+7. **The loss.** $S_K\asymp K^2\log K$ and $R_K=K\log_2(K+1)$ give
+   $R_K\ll\sqrt{S_K\log S_K}$ (4). With (35) this yields the loss
+   $\sqrt{\ln x\,\ln\ln x}$. Check (4), (35) and the change to natural
+   logarithms.
+8. **The probabilistic step (29)--(30).**
+   - Markov's inequality and the summable failures give one outcome with
+     finitely many failures.
+   - No independence between shells is used.
+   - Thresholds that depend on the outcome only enlarge $x_0$.
+9. **The selection (31)--(33).**
+   - The independent-set bound (31).
+   - Edges are defined from full lower shells, so selections in different
+     shells do not interact.
+   - The exceptional shells are taken empty.
+   - The conclusion $r_A(n)\le2$ holds for every $n$, diagonals included.
+10. **Every real cutoff (34)--(35).**
+    - For each large real $x$ there is a $K$ with $B_K\le x<B_{K+1}$.
+    - All selected labels of shell $K$ lie below $B_K$.
+    - The set $A$ is infinite.
+
+No program and no computation is part of the proof.
+
+## What it is for, and what it is not
+
+Problem 158 asks whether every infinite $B_2[2]$ set has
+$\liminf_N A(N)/N^{1/2}=0$. Since $\gamma<1/2$, the theorem does not answer it.
+It shows that an infinite $B_2[2]$ set can have $A(x)\ge x^{\gamma-o(1)}$ at
+every scale. Not claimed:
+
+- a positive constant times $x^\gamma$;
+- any square-root density;
+- optimality of $\gamma$.
+
+Earlier lower exponents for one infinite $B_2[2]$ set, as the problem page and
+the library record them:
+
+- $\sqrt2-1=0.4142\ldots$, for Sidon sets, which are $B_2[2]$: Ruzsa's
+  construction, and Cilleruelo's Theorem 1.2 (arXiv:1209.0326v2);
+- $2/5$, for $g=2$: Cilleruelo (2010), Theorem 2, up to logarithms, card at
+  `library/additive_bases/cilleruelo_2010_probabilistic_constructions_b_2_g_sequences/`;
+  Pliego (arXiv:2405.04154v1), Theorem 1.1, without them.
+
+The new exponent is $0.4494\ldots$. The expression $\sqrt{g(g+1)}-g$ equals
+$\sqrt2-1$ at $g=1$ and $\sqrt6-2$ at $g=2$. So the exponent is the natural
+extension of the Sidon exponent to two representations, and an extension of
+this kind may exist in print. Three web queries on 2026-12-05 found none:
+
+- $B_2[g]$ sequences with exponent $\sqrt{g(g+1)}-g$;
+- $B_2[2]$ sets with counting function $x^{\sqrt6-2}$;
+- extensions of Ruzsa's method to $B_2[g]$.
+
+The problem page also names a forthcoming work of Riblet, *Existence of
+infinite $B_h[g]$-sets with large density*, with no manuscript, so its scope is
+unknown. That is a priority risk. If you know a printed source for this
+exponent, say so.

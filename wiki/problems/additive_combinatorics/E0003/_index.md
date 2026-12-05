@@ -11,7 +11,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 3
@@ -25,7 +25,7 @@ updated: 2026-12-04T04:44:24Z
 **Statement.** If $A\subseteq \mathbb{N}$ has $\sum_{n\in A}\frac{1}{n}=\infty$
 then must $A$ contain arbitrarily long arithmetic progressions?
 
-**Status.** Solved: the OpenAI mathematics release of 23 September 2026 answers
+**Status.** Solved: the OpenAI mathematics release of 6 October 2026 answers
 the question yes. The erdosproblems.com label was OPEN (page last edited 4 April
 2026, as accessed 2026-09-04). The release's manuscript states
 $r_k(N)\le C_kN\exp(-c_k(\log N)^{\varepsilon_k})$ for every fixed $k\ge3$
@@ -39,9 +39,9 @@ bound. The release's model file states that bound as its
 `QuantitativeDensityBound`, which matches the bound above. This corpus built the
 reciprocal-sum declaration, checked its axioms and found it identical to the
 release's comparator challenge. So the result is accepted on
-[[problems/additive_combinatorics/E0003/claims/2026_09_23_openai|its claim page]].
+[[problems/additive_combinatorics/E0003/claims/2026_10_06_openai|its claim page]].
 Theorem 1.1's bound is not formalized. It is recorded on
-[[problems/additive_combinatorics/E0139/claims/2026_09_23_openai|Problem 139's claim page]].
+[[problems/additive_combinatorics/E0139/claims/2026_10_06_openai|Problem 139's claim page]].
 It bears on [[problems/additive_combinatorics/E0142/_index|Problem 142]] as an
 improved upper bound but settles no instance of it, so it has no claim page
 there. The case $k=3$, proved by Bloom and Sisask, is a claimed partial result
@@ -107,7 +107,7 @@ The erdosproblems.com formulation (page last edited 4 April 2026) asks whether
 every $A\subseteq\mathbb N$ with divergent reciprocal sum contains arbitrarily
 long arithmetic progressions. The answer is yes by Corollary 1.2 of the
 OpenAI release manuscript of 23 September 2026, accepted on
-[[problems/additive_combinatorics/E0003/claims/2026_09_23_openai|its claim page]]
+[[problems/additive_combinatorics/E0003/claims/2026_10_06_openai|its claim page]]
 on the release's Lean declaration, which this corpus built and whose axioms
 it checked; the erdosproblems.com label was OPEN and the release has no journal
 record or outside review.
@@ -133,10 +133,10 @@ The formal-conjectures file records the three-term case and the four $r_k$
 bounds as its solved variants.
 
 Search scope: the erdosproblems.com page as accessed 2026-09-04 and 2026-10-06,
-its references, the curator's post on the release of 8 October 2026, the
+its references, the curator's post of 8 October 2026 on the release, the
 formal-conjectures statement file as it stood on 2026-10-06 (last changed on
 2026-09-27) and at its commits of 2026-10-10, which added the conditional proof
-link, and 2026-10-11, and the OpenAI release of 23 September 2026 at the
+link, and 2026-10-11, and the OpenAI release of 6 October 2026 at the
 revision pinned on the claim page.
 <!-- BEGIN problem library links -->
 

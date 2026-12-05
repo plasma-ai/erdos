@@ -6,7 +6,7 @@ desc: |
   h(k) <= Ck^2, with Y(x) = j(P(x)) - 1 and Chebyshev's bound, gives
   Y(x) << x^2/(log x)^2, a yes to Problem 687's first displayed question.
 created: 2026-10-13T05:29:01Z
-updated: 2026-10-13T05:29:01Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -16,7 +16,7 @@ updated: 2026-10-13T05:29:01Z
 Reviewer: Plasma AI. Date of the review: 2026-10-12. The review ran three
 independent checks, of the definitions, of the bound and of the asymptotics,
 against the sources named below; all three hold. It is the review on which
-[[../wiki/problems/integer_sequences/E0687/claims/2026_09_25_openai|Problem 687's claim page for the OpenAI release]]
+[[../wiki/problems/integer_sequences/E0687/claims/2026_10_06_openai|Problem 687's claim page for the OpenAI release]]
 accepts the answer $Y(x)=o(x^2)$.
 
 This record was filed on 2026-10-13 from the reviewer's report, which is
@@ -100,7 +100,7 @@ request for good estimates stay open.
    `n.primeFactors.card ≤ k` (distinct primes) and every integer $a$ some
    $a+i$, $0\le i<m$, has $\gcd(|a+i|,n)=1$. For $n$ with $\omega(n)\le k$
    this is $j(n)\le m$, so $h(k)\le m\le Ck^2$. Acceptance is taken from the
-   970 claim page `wiki/problems/integer_sequences/E0970/claims/2026_09_25_openai.md`
+   970 claim page `wiki/problems/integer_sequences/E0970/claims/2026_10_06_openai.md`
    (status accepted, evidence formalized): built on 2026-10-07 at the pinned
    release revision, axioms exactly `propext`, `Classical.choice`,
    `Quot.sound`, comparator fingerprint identical (the corpus's build and

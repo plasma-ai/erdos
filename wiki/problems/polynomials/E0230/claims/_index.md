@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 230, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # problems/polynomials/E0230/claims
@@ -19,7 +19,7 @@ uniformly on the unit circle, so the answer is no.
 on the unit circle is $\sqrt n$ up to an error of order
 $n^{7/18+\varepsilon}$. Theorem 7 gives the same by an effective construction.
 
-[[problems/polynomials/E0230/claims/2026_09_23_openai|2026_09_23_openai]]: Theorem 1.1 of the OpenAI release manuscript of 23 September 2026 states that
+[[problems/polynomials/E0230/claims/2026_10_06_openai|2026_10_06_openai]]: Theorem 1.1 of the OpenAI release manuscript of 23 September 2026 states that
 for every $\eta>0$ and every large $N$, some signs $\pm1$ give a polynomial of
 maximum modulus at most $(1+\eta)\sqrt N$.
 

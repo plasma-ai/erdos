@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-26T05:30:05Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 173
@@ -50,30 +50,28 @@ which is then equilateral; that claim, on
 [[problems/discrete_geometry/E0173/claims/2026_10_19_plasma_ai|the Plasma AI page]],
 is accepted on this corpus's rebuild, Comparator check and kernel replay of its
 Lean formalization, a graded review of the formal statements and the sign-off
-of Jacob Parish at Plasma AI. Its prose argument has an independent
-whole-conclusion review and a separate passing grade. Till Rauch-Müller and
-Arsenii Sagdeev's unrefereed preprint, submitted to arXiv on 9 November 2026,
-claims that every triangle with two sides in ratio $\sqrt{7/3}$, and each of
-$32$ listed triangles with vertices on the triangular lattice, has a
-monochromatic congruent copy in every two-coloring of the plane, by finite
-configurations on that lattice. It is on
+of Plasma AI. Its prose argument has an independent whole-conclusion review and
+a separate passing grade. Till Rauch-Müller and Arsenii Sagdeev's unrefereed
+preprint, submitted to arXiv on 9 November 2026, claims that every triangle with
+two sides in ratio $\sqrt{7/3}$, and each of $32$ listed triangles with vertices
+on the triangular lattice, has a monochromatic congruent copy in every
+two-coloring of the plane, by finite configurations on that lattice. It is on
 [[problems/discrete_geometry/E0173/claims/2026_11_09_rauch_muller_sagdeev|Rauch-Müller and Sagdeev 2026]]
-with status claimed. Anton Bernshteyn and Hemanshu Kaul's claim is known
-from a footnote of that preprint, which dates its page to the same day: the
-footnote reports their proof that every measurable two-coloring of the plane
-has a monochromatic copy of each non-equilateral triangle, of which
-Bernshteyn told its authors in August 2026, and their manuscript in
-preparation, said to contain a proof of the conjecture; no text of the work
-was found. It is on
+with status claimed. Anton Bernshteyn and Hemanshu Kaul's claim is known from a
+footnote of that preprint, which dates its page to the same day: the footnote
+reports their proof that every measurable two-coloring of the plane has a
+monochromatic copy of each non-equilateral triangle, of which Bernshteyn told
+its authors in August 2026, and their manuscript in preparation, said to contain
+a proof of the conjecture; no text of the work was found. It is on
 [[problems/discrete_geometry/E0173/claims/2026_11_09_bernshteyn_kaul|Bernshteyn and Kaul 2026]],
 a pending full claim, with status claimed. Henry Bass's repository
 euclidean-chromatic-transfer states, in an unrefereed manuscript, that every
 collinear triple with algebraic ratio and every triangle with algebraic side
 ratios whose shortest side is at most $0.88465$ times its longest has a
-monochromatic congruent copy in every two-coloring of the plane, in files
-dated 14 and 15 October 2026 by GitHub's records; the day it became public is
-not on record, and its claim page is dated 15 November 2026, the earliest day
-on which a public record found shows it cited in public. It is on
+monochromatic congruent copy in every two-coloring of the plane, in files dated
+14 and 15 October 2026 by GitHub's records; the day it became public is not on
+record, and its claim page is dated 15 November 2026, the earliest day on which
+a public record found shows it cited in public. It is on
 [[problems/discrete_geometry/E0173/claims/2026_11_15_bass|Bass 2026]] with
 status claimed.
 

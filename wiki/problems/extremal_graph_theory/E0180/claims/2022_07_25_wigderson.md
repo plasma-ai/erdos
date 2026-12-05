@@ -21,7 +21,7 @@ links:
   kind: discussion
   date: 2025-08-19
 created: 2026-10-07T06:45:44Z
-updated: 2026-10-08T03:43:48Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -70,7 +70,7 @@ commentary last edited 31 August 2026). But the curator credits the thread post
 rather than this note. The curator also writes that the conjecture may still
 hold for every other family, and attaches the DISPROVED (LEAN) label to the
 accepted
-[[problems/extremal_graph_theory/E0180/claims/2026_08_01_openai|OpenAI disproof]]
+[[problems/extremal_graph_theory/E0180/claims/2026_10_06_openai|OpenAI disproof]]
 of the form that excludes forests. That credit does not treat the family as
 settling the problem, so `reviewed` is not listed. The note is unpublished, so
 `refereed` is not listed. The elementary check on the problem page is this

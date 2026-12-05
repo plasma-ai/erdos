@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:09:59Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 349
@@ -109,10 +109,13 @@ standing is `open`/`none`.
 
 One claim is accepted on refereed evidence:
 [[problems/additive_bases/E0349/claims/1964_01_01_graham|Graham's 1964
-determination of the complete pairs with $0<t<1$, $1<\alpha<2$]]. The other six are pending, Geneson's among them: Plasma AI's internal review graded it sound, and it awaits the sign-off of Jacob Parish at Plasma AI. [[problems/additive_bases/E0349/claims/2025_09_08_van_doorn|van
-Doorn's 2026 preprint]], together with Graham's results, decides every
-$\alpha\ge(1+\sqrt5)/2$. It also classifies entire completeness for
-$1<\alpha\le5^{1/3}$ and proves completeness regions below the golden ratio.
+determination of the complete pairs with $0<t<1$, $1<\alpha<2$]]. The other six
+are pending, Geneson's among them: Plasma AI's internal review graded it sound,
+and it awaits the sign-off of Plasma AI.
+[[problems/additive_bases/E0349/claims/2025_09_08_van_doorn|van Doorn's 2026 preprint]],
+together with Graham's results, decides every $\alpha\ge(1+\sqrt5)/2$. It also
+classifies entire completeness for $1<\alpha\le5^{1/3}$ and proves completeness
+regions below the golden ratio.
 [[problems/additive_bases/E0349/claims/2026_03_09_sothanaphan|Sothanaphan's note
 with GPT-5.2 Thinking]] sharpens van Doorn's infinite-area region. Of
 [[problems/additive_bases/E0349/claims/2026_06_10_cepadugato|the formal-conjectures catalog's Lean proofs of the elementary regions of the erdosproblems.com wording]],
@@ -172,8 +175,10 @@ which refutes the conjecture of completeness for every $t>0$ below the golden
 ratio while leaving the classification there open. Only Graham's paper is
 refereed; the 2026 results are preprints, a shared note and merged
 formal-conjectures statements with third-party Lean proofs, none reviewed or
-accepted by erdosproblems.com. Geneson's proof of Theorem 9 was reviewed internally and graded sound; his claim stays claimed until Jacob Parish at Plasma AI signs off. The Progress note records author-recorded transfers from research
-folders and is not independently reviewed.
+accepted by erdosproblems.com. Geneson's proof of Theorem 9 was reviewed
+internally and graded sound; his claim stays claimed until Plasma AI signs off.
+The Progress note records author-recorded transfers from research folders and is
+not independently reviewed.
 
 **Search.** The erdosproblems.com thread and proof-claims tab, the
 formal-conjectures file and the linked library cards; the internal review of

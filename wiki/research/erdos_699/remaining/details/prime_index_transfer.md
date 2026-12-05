@@ -1,12 +1,12 @@
 ---
 name: research/erdos_699/remaining/details/prime_index_transfer
-title: "Erdős 699: what the proved neighbouring indices force"
+title: "Erdős 699: what the proved neighboring indices force"
 desc: "Prime-index exclusions impose explicit prime-square congruences on five remaining indices. Exact Lucas alternatives describe the forced common primes, but do not yet transfer complete exclusions across a threshold prime."
 created: 2026-09-22T04:53:15Z
-updated: 2026-10-13T05:25:33Z
+updated: 2026-12-05T02:48:09Z
 ---
 
-# Erdős 699: what the proved neighbouring indices force
+# Erdős 699: what the proved neighboring indices force
 
 [[research/erdos_699/_index|P699 research]] ·
 [[research/erdos_699/archive/previous_bounds/cutoff_21|The complete small-index cases]]

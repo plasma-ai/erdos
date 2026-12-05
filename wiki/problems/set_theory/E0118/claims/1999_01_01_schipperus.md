@@ -23,7 +23,7 @@ links:
 - url: https://www.erdosproblems.com/118
   kind: discussion
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-07T21:33:46Z
+updated: 2026-12-05T02:32:11Z
 ---
 
 ***
@@ -73,7 +73,9 @@ reports, without proof, that Larson found the exact boundary at $\beta=2$:
 $\omega^{\omega^2}\to(\omega^{\omega^2},4)^2$ but
 $\omega^{\omega^2}\not\to(\omega^{\omega^2},5)^2$ (the problem page's
 [La00], with its own claim page,
-[[problems/set_theory/E0118/claims/2000_09_01_larson|Larson 2000]]), so the
+[[problems/set_theory/E0118/claims/2000_09_01_larson|Larson 2000]], and the
+negative relation on the library page
+[[../library/set_theory/larson_2000_ordinal_partition_avoiding_pentagrams/theorem_4_1|Theorem 4.1]]), so the
 smallest $n$ at which the question fails for this $\alpha$ is $5$. Chapter
 2.9 of the Handbook of Set Theory [HST10] gives the background and proof
 sketches.

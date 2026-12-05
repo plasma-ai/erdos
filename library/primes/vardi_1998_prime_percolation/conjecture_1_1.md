@@ -6,7 +6,7 @@ desc: |
   bound k the Gaussian primes joined at distance at most k have no infinite
   connected component; the paper proves it in general for no k.
 created: 2026-10-08T14:54:07Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -48,4 +48,4 @@ were read on the printed page.
   step-$\sqrt2$ case (Theorem 7.1). Theorem 1.1 of the
   2026 OpenAI manuscript asserts this content for every real step bound,
   without naming the conjecture; its standing is recorded on
-  [[../wiki/problems/number_theory/E0952/claims/2026_09_26_openai|the claim page]].
+  [[../wiki/problems/number_theory/E0952/claims/2026_10_06_openai|the claim page]].

@@ -8,7 +8,7 @@ desc: |
   question of Problem 111; it carries a prose blueprint of the proof.
 license: Apache-2.0
 created: 2026-10-18T02:15:08Z
-updated: 2026-10-19T06:23:35Z
+updated: 2026-12-05T03:56:21Z
 ---
 
 # set_theory/plasma_ai_2026_bipartizing_finite_subgraphs_uncountably_chromatic_graphs
@@ -58,9 +58,8 @@ two models working in alternating steps, GPT-6 Astra in Codex and Claude Opus
 ```
 
 The result is credited to Plasma AI; the repository's README says the proof
-is Plasma AI's. Its `formalization.yaml` names Jacob Parish as the
-formalization's author, Jacob Parish and Andrew Turner as its responsible
-maintainers, and records that it was written with
+is Plasma AI's. Its `formalization.yaml` names members of Plasma AI's staff as
+the formalization's author and maintainers, and records that it was written with
 Claude Code (model `claude-opus-5-5`) and parallel subagents.
 
 **The results.** The

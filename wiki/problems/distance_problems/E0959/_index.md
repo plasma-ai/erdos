@@ -10,7 +10,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 959
@@ -95,9 +95,9 @@ stay claimed and the problem's standing is open. The open question is the order
 of $M(n)$. Trivially $M(n)\leq f(d_1)\leq u(n)$, where $u(n)$ is the maximum
 number of unit distances among $n$ points (a remark of this page). The bound
 $u(n)=O(n^{4/3})$ of Spencer, Szemerédi and Trotter, which [CDL25] recalls, is
-improved by Theorem 1.1 of the OpenAI release of 23 September 2026, accepted as
+improved by Theorem 1.1 of the OpenAI release of 6 October 2026, accepted as
 formalized on
-[[problems/distance_problems/E1085/claims/2026_09_23_openai|Problem 1085's claim page]]:
+[[problems/distance_problems/E1085/claims/2026_10_06_openai|Problem 1085's claim page]]:
 $u(n)\leq Cn^{\beta}$ for every $n$, with absolute constants $C$ and
 $\beta<4/3$. So $M(n)\leq Cn^{\beta}$, the best upper bound recorded here, and
 no claim on this problem asserts a better one. Search scope: the

@@ -5,7 +5,7 @@ desc: |
   Every fraction a/b with b large is a sum of at most 2c0 (log log b)^2
   distinct unit fractions; claimed, bears on Problem 304.
 created: 2026-09-28T03:05:00Z
-updated: 2026-12-04T06:39:17Z
+updated: 2026-12-05T02:20:36Z
 ---
 
 ***
@@ -63,7 +63,7 @@ Problem 304 was empty on 2026-09-27); the Lean file was not built here.
 - [[../wiki/problems/unit_fractions/E0304/_index|Problem 304]]: if correct, improves Vose's
   upper bound $N(b)\ll(\log b)^{1/2}$ to $2c_0(\log\log b)^2$; not adopted
   as proved, and implied by the accepted $N(b)\le c_2\log\log b$ of
-  [[../wiki/problems/unit_fractions/E0304/claims/2026_09_25_openai|the OpenAI release's Theorem 1.1]],
+  [[../wiki/problems/unit_fractions/E0304/claims/2026_10_06_openai|the OpenAI release's Theorem 1.1]],
   which answers the problem's question $N(b)\ll\log\log b$.
 - [[../wiki/problems/divisors/E0018/_index|Problem 18]]: an application of the construction
   behind the first question.

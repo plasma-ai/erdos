@@ -26,7 +26,7 @@ links:
 - url: https://www.erdosproblems.com/507
   kind: discussion
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-07T21:55:30Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 ***
@@ -40,7 +40,7 @@ The paper proves lower bounds for incidences between points of the unit
 square and $\delta$-tubes, one tube through each point, under regularity
 conditions. Its consequence for Heilbronn's triangle problem, Theorem 1.8 in
 the numbering the release preprint on
-[[problems/discrete_geometry/E0507/claims/2026_09_25_openai|OpenAI's claim page]]
+[[problems/discrete_geometry/E0507/claims/2026_10_06_openai|OpenAI's claim page]]
 cites, states that for every $\varepsilon>0$ and all large $n$, any $n$
 points in the unit square contain three points forming a triangle of area at
 most $n^{-7/6+\varepsilon}$; that is, $\Delta(n)\le n^{-7/6+o(1)}$ for the

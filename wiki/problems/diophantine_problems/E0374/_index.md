@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 # Problem 374
@@ -33,17 +33,17 @@ question yes
 ([[problems/diophantine_problems/E0374/claims/2026_09_29_hartley_olson|claim page]],
 [[problems/diophantine_problems/E0374/claims/2026_10_01_yudin|claim page]]).
 OPEN was the erdosproblems.com label; its discussion thread was read 2026-10-07.
-Jacob Parish at Plasma AI checked and accepted both, and this corpus built
-Hartley and Olson's Lean development and audited the statements it proves, which
-are also the statements with which Yudin's claim answers the question. The
-erdosproblems.com curator has credited neither claim. The erdosproblems.com
-proof-claims tab carries three proof claims. Hartley and Olson and Yudin each
-claim the full determination. Hartley and Olson's forum submission covered the
-positive lower density of $D_6$, and their revised paper adds the orders of
-growth of $D_3$ through $D_5$. Zeraoulia's partial claim of 2026-07-27 is the
-bound $D_6(x)=\omega(x/\log x)$ with certified computations. It determines no
-order of growth and does not reach $D_6(x)\gg x$. So it settles no instance and
-has no claim page.
+Plasma AI checked and accepted both, and this corpus built Hartley and Olson's
+Lean development and audited the statements it proves, which are also the
+statements with which Yudin's claim answers the question. The erdosproblems.com
+curator has credited neither claim. The erdosproblems.com proof-claims tab
+carries three proof claims. Hartley and Olson and Yudin each claim the full
+determination. Hartley and Olson's forum submission covered the positive lower
+density of $D_6$, and their revised paper adds the orders of growth of $D_3$
+through $D_5$. Zeraoulia's partial claim of 2026-07-27 is the bound
+$D_6(x)=\omega(x/\log x)$ with certified computations. It determines no order of
+growth and does not reach $D_6(x)\gg x$. So it settles no instance and has no
+claim page.
 
 **Source.** [erdosproblems.com/374](https://www.erdosproblems.com/374), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #374,
@@ -104,19 +104,19 @@ $D_3(X)=\kappa_3\sqrt X+O_\varepsilon(X^{2/5+\varepsilon})$,
 $\kappa_3=2.709751\ldots$, and $D_5(X)\asymp D_6(X)\asymp X$
 ([[problems/diophantine_problems/E0374/claims/2026_10_01_yudin|claim page]]).
 Neither has been refereed or credited by the curator, and the two agree in their
-conclusions. Both claims are accepted: Jacob Parish at Plasma AI checked and
-accepted each, and on 2026-10-12 this corpus built Hartley and Olson's Lean
-development, checked its axioms and audited its statements against the question;
-they are also the statements with which Yudin's claim answers it. Hartley and
-coauthors were first with $D_6$ (SSRN, 2026-09-29) and Yudin with the full
-determination (arXiv, 2026-10-01). Whether Hartley and Olson's arguments for
-$D_3$ and $D_5$, first public on 2026-10-04 and citing Yudin's preprint until
-2026-10-05, were found independently is not settled by the record, as both claim
-pages record. Search scope: the erdosproblems.com problem page and discussion
-thread, read 2026-10-07, its proof-claims tab with its comments, the arXiv
-record, the Zenodo record and the GitHub repository named on the Hartley–Olson
-claim page; the SSRN posting is outside that scope. This corpus holds no
-independent verification record of either proof.
+conclusions. Both claims are accepted: Plasma AI checked and accepted each, and
+on 2026-10-12 this corpus built Hartley and Olson's Lean development, checked
+its axioms and audited its statements against the question; they are also the
+statements with which Yudin's claim answers it. Hartley and coauthors were first
+with $D_6$ (SSRN, 2026-09-29) and Yudin with the full determination (arXiv,
+2026-10-01). Whether Hartley and Olson's arguments for $D_3$ and $D_5$, first
+public on 2026-10-04 and citing Yudin's preprint until 2026-10-05, were found
+independently is not settled by the record, as both claim pages record. Search
+scope: the erdosproblems.com problem page and discussion thread, read
+2026-10-07, its proof-claims tab with its comments, the arXiv record, the Zenodo
+record and the GitHub repository named on the Hartley–Olson claim page; the SSRN
+posting is outside that scope. This corpus holds no independent verification
+record of either proof.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

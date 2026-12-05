@@ -25,7 +25,7 @@ links:
   kind: discussion
   date: 2026-09-06
 created: 2026-10-07T05:45:20Z
-updated: 2026-10-22T19:39:22Z
+updated: 2026-12-05T03:47:30Z
 ---
 
 ***
@@ -81,15 +81,14 @@ not this arbitrary-$\varepsilon$ assertion.
 records the pinned build, Comparator, empty-environment kernel replay and
 standard-axiom closure, and the [[../library/diophantine_problems/plasma_ai_2026_powerful_sum_complements/evidence/verify/statement_fidelity/grade|independently graded statement review]]
 checks the mathematical statement. The statement reviewer and grader worked
-in separate fresh contexts. Jacob Parish at Plasma AI signed off on this
-acceptance on 2026-10-20. This is `formalized` evidence, with no numerical
-tier; it does not constitute review of the prose proofs or their stronger
-progression statements. The Claim's attribution differs from the reviewed
-snapshot, `evidence/assets/statement_fidelity/mathematical_subject.md` on the
-formalization's source card, which reads "This is Corollary 1.2"; the Claim
-now cites Corollary 1.2 with equation (3) and says why sums with one or two
-positive summands do not change the density. The stated result and Covers are
-unchanged.
+in separate fresh contexts. Plasma AI signed off on this acceptance on
+2026-10-20. This is `formalized` evidence, with no numerical tier; it does not
+constitute review of the prose proofs or their stronger progression statements.
+The Claim's attribution differs from the reviewed snapshot,
+`evidence/assets/statement_fidelity/mathematical_subject.md` on the
+formalization's source card, which reads "This is Corollary 1.2"; the Claim now
+cites Corollary 1.2 with equation (3) and says why sums with one or two positive
+summands do not change the density. The stated result and Covers are unchanged.
 
 **Depends on.** The result is attributed to the manuscript above; its
 acceptance rests on the checked proof terms in the

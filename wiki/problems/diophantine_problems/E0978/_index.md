@@ -14,7 +14,7 @@ parts:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:01:57Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 978
@@ -61,7 +61,7 @@ three questions as the problem's parts, and each is settled by an accepted
 partial claim page.
 [[problems/diophantine_problems/E0978/claims/1967_06_01_hooley|Hooley's asymptotic]]
 settles the first question.
-[[problems/diophantine_problems/E0978/claims/2026_09_24_openai|OpenAI's density theorem]]
+[[problems/diophantine_problems/E0978/claims/2026_10_06_openai|OpenAI's density theorem]]
 settles the second and third. The erdosproblems.com page was last edited on 31
 March 2026, and its proof-claims tab was empty on 2026-10-06.
 
@@ -129,7 +129,7 @@ calls those questions intractable.
 
 The remaining range $4\leq k\leq 8$ of the second question, and with it the
 third question, are settled by the accepted partial claim
-[[problems/diophantine_problems/E0978/claims/2026_09_24_openai|OpenAI 2026]],
+[[problems/diophantine_problems/E0978/claims/2026_10_06_openai|OpenAI 2026]],
 whose source card is
 [[../library/diophantine_problems/openai_2026_squarefree_values_quartics_power_free_values_polynomials/_index|OpenAI 2026, squarefree values of quartics]]:
 for every irreducible $f$ of degree $k\geq 4$ meeting the local condition, the

@@ -1,6 +1,6 @@
 ---
 name: research/leads/two_colour_triples_stepping_up/copy_squaring_obstruction
-title: Copy-squaring of a two-colour triple system loses a factor of two
+title: Copy-squaring of a two-color triple system loses a factor of two
 desc: |
   Squaring a red/blue colouring of triples by copying it on first and second
   coordinates, with either natural rule for the mixed triples, yields a
@@ -8,10 +8,10 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-16T14:25:13Z
-updated: 2026-10-16T14:25:13Z
+updated: 2026-12-05T02:48:09Z
 ---
 
-# Copy-squaring of a two-colour triple system loses a factor of two
+# Copy-squaring of a two-color triple system loses a factor of two
 
 ***
 

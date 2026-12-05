@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-05T02:20:28Z
 ---
 
 # Problem 952
@@ -46,7 +46,7 @@ concern walks that start there.
 
 **Status.** Disproved. Bloom's catalog labeled the problem OPEN (page last
 edited 08 April 2026; accessed 2026-09-18). The accepted claim is
-[[problems/number_theory/E0952/claims/2026_09_26_openai|the 2026 OpenAI manuscript]].
+[[problems/number_theory/E0952/claims/2026_10_06_openai|the 2026 OpenAI manuscript]].
 It answers the question negatively for every step bound and every starting
 point. Its Lean proof of exactly this statement was built and checked for axioms
 by the corpus's verification. The curator's blog post
@@ -137,7 +137,7 @@ Erdős Problem #952, https://www.erdosproblems.com/952, accessed 2026-09-18.
   and
   [[../library/number_theory/openai_2026_bounded_step_walks_gaussian_primes/proposition_2_1|proposition_2_1]]).
   The accepted claim; see
-  [[problems/number_theory/E0952/claims/2026_09_26_openai|its page]].
+  [[problems/number_theory/E0952/claims/2026_10_06_openai|its page]].
 
 **Formalization.** Proved in Lean by the release and built here. The
 declaration `OAI.GaussianMoat.fullMain` of [OAI26]'s Lean development,
@@ -210,7 +210,7 @@ with every real step bound, every starting point, and associates and axis
 primes included. No refereed publication or review independent of the release
 is recorded, and the erdosproblems.com label was unchanged. The statement audit
 and the links are on
-[[problems/number_theory/E0952/claims/2026_09_26_openai|the claim page]]; the
+[[problems/number_theory/E0952/claims/2026_10_06_openai|the claim page]]; the
 manuscript's statements are on the library card cited in the References, with
 no step of their proofs checked here.
 

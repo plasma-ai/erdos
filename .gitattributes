@@ -62,3 +62,5 @@ library/extremal_graph_theory/plasma_ai_2026_clique_partitions_graphs_given_size
 library/arithmetic_functions/plasma_ai_2026_density_criterion_growing_interval_widths/evidence/assets/erdos_122_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
 library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/assets/erdos_535_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
 library/ramsey_theory/leshner_2026_size_ramsey_numbers_star_forests/evidence/assets/erdos_561_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
+library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/assets/erdos_1162_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
+library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/assets/erdos_1163_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text

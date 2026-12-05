@@ -9,14 +9,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T12:38:34Z
+updated: 2026-12-05T06:41:02Z
 ---
 
 # Problem 1163
 
 [[problems/group_theory/_index|..]]
 
-[[problems/group_theory/E1163/claims/_index|claims/]]: The 1 claim page of Problem 1163, one per claimant's result; the problem's standing derives from them.
+[[problems/group_theory/E1163/claims/_index|claims/]]: The 2 claim pages of Problem 1163, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -27,7 +27,10 @@ orders of subgroups of $S_n$.
 proof claim: a count of the subgroups of the symmetric group of a prescribed
 power-of-two order. erdosproblems.com shows no verdict, and its label was
 unchanged (proof-claims thread accessed 2026-10-06). The claim is recorded on
-its claim page.
+its claim page. A second claim, Plasma AI's separate Lean formalization made
+public on 5 December 2026, states limit laws for the order of a uniformly
+random subgroup and bounds on the number of distinct subgroup orders; it is
+pending and partial, and is recorded on its claim page.
 
 **Source.** [erdosproblems.com/1163](https://www.erdosproblems.com/1163),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1163,
@@ -38,7 +41,15 @@ https://www.erdosproblems.com/1163.
 - [Va99] Various, Some of Paul's favorite problems. Booklet produced for the
   conference "Paul Erdős and his mathematics", Budapest, July 1999 (1999).
 
-**Formalization.** None recorded.
+**Formalization.** Plasma AI's separate Lean development
+[plasma-ai/erdos-1163](https://github.com/plasma-ai/erdos-1163) states seven
+theorems on the order of a uniformly random subgroup of $S_n$ and on the number
+of distinct subgroup orders, recorded on
+[[problems/group_theory/E1163/claims/2026_12_05_plasma_ai|its claim page]] and
+its
+[[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|source card]].
+A graded statement review of it is filed on the source card and finds the
+claim partial; no replay of it has been run here.
 
 ## Current assessment
 
@@ -51,15 +62,32 @@ statement; this page records no interpretation of its own and no assessment
 of the mathematics, and no literature search beyond erdosproblems.com and this
 corpus's library was made.
 
-**Claims.** One pending partial claim,
+**Claims.** Two pending partial claims. The first,
 [[problems/group_theory/E1163/claims/2026_09_04_tienxion|a count of the subgroups of prescribed power-of-two order]]
 (2026-09-04, developed with OpenAI GPT-6, as the erdosproblems.com entry names
 the system), asserts that for $\lfloor n/4\rfloor\le j\le\lfloor n/2\rfloor$ the
 number of subgroups of $S_n$ of order $2^j$ has base-two logarithm
 $n^2/16+O(n\log n)$, uniformly in $j$. It counts subgroups of one range of
 orders and, as its author states, does not describe the distribution of the
-orders of a random subgroup; it is unreviewed and stays `claimed`, and the
-frontmatter standing stays open.
+orders of a random subgroup; it is unreviewed and stays `claimed`. The second,
+[[problems/group_theory/E1163/claims/2026_12_05_plasma_ai|Plasma AI's Lean theorems on the order of a uniformly random subgroup]]
+(2026-12-05), states that for a subgroup drawn uniformly from all subgroups of
+$S_n$ the order is, with probability tending to one, a power of $2$ for even
+$n$ and $3$ times a power of $2$ for odd $n$, with prime factors $\{2\}$ and
+$\{2,3\}$ respectively; that its exponent of $2$ has a Gaussian limit after
+explicit centering and scaling; and that its law approaches an explicit finite
+law in total variation. It also bounds the logarithm of the number of distinct
+subgroup orders between $\tfrac{(\log2)^2}{4}\sqrt{n/\log n}$ and
+$125\sqrt{n/\log n}$ for large $n$. These bear on the first two readings listed
+below, the second only by bounds, and on neither as this page's own reading.
+A graded statement review of the formalization is filed: its verdict is
+refutation-failed, and the review and both its grades find the claim partial,
+since the first reading is answered by limit laws, the second only bounded and
+the third not addressed. No replay of the formalization has been run here, and
+the claim stays `claimed`. The frontmatter standing stays open. This page
+records nothing about the standing of
+[[problems/group_theory/E1162/_index|Problem 1162]], whose second question the
+same order laws concern.
 
 **Related results.** Roney-Dougal and Tracey's preprint (arXiv:2503.05416,
 unrefereed), carded as
@@ -70,7 +98,8 @@ almost every subgroup has a Sylow $2$-subgroup of order at least $2^{\nu n}$,
 so the $2$-adic valuation of its order is at least $\nu n$ with probability
 tending to one (Theorem 6), and almost every nilpotent subgroup is a $2$-group
 (Theorem 5). Its count of $p$-subgroups, $p^{n^2/(4p^2)}2^{O(n\log n)}$
-(Theorem 2), gives for $p=2$ the upper half of the pending claim's estimate.
+(Theorem 2), gives for $p=2$ the upper half of the first pending claim's
+estimate.
 The paper is not a claim on this problem: erdosproblems.com does not credit it
 here, and this page adopts no reading under which these theorems would settle
 anything.
@@ -89,8 +118,10 @@ searched.
 **Remaining gaps.** (1) The intended question has not been pinned down, and
 beyond Roney-Dougal and Tracey's paper the literature on the orders of
 subgroups of $S_n$, including the work of Kovács and Praeger that the claim
-cites, was not searched. (2) The pending claim has no referee or reviewer and
-no manuscript record, and no check of its argument is recorded.
+cites, was not searched. (2) The first pending claim has no referee or
+reviewer and no manuscript record, and no check of its argument is recorded.
+(3) The second pending claim's Lean development has not been replayed here; a
+graded statement review of it is filed and finds the claim partial.
 
 ## Scoped deduction
 
@@ -100,3 +131,15 @@ $p$ it derives an exponentially small probability of being a $p$-group
 from the held statements, which says nothing by itself about $p$ dividing
 the order. It also preserves the source's nilpotence condition and gives
 no complete arithmetic distribution.
+<!-- BEGIN problem library links -->
+
+## Linked library material
+
+These entries are derived from explicit links on library pages. They are
+navigation only and do not by themselves record mathematical progress.
+
+- [[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|plasma_ai_2026_law_uniform_subgroup_orders]]
+- [[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/distinct_order_count|plasma_ai_2026_law_uniform_subgroup_orders / distinct_order_count]]
+- [[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/uniform_subgroup_order_laws|plasma_ai_2026_law_uniform_subgroup_orders / uniform_subgroup_order_laws]]
+
+<!-- END problem library links -->

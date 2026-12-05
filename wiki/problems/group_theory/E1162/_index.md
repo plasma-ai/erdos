@@ -6,20 +6,20 @@ desc: |
   group $S_n$, and for statistical results on their orders.
 tags:
 - Group theory
-status: open
-claim: none
+status: claimed
+claim: answered
 parts:
 - asymptotic_formula
 - order_statistics
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-05T06:45:42Z
 ---
 
 # Problem 1162
 
 [[problems/group_theory/_index|..]]
 
-[[problems/group_theory/E1162/claims/_index|claims/]]: The 1 claim page of Problem 1162, one per claimant's result; the problem's standing derives from them.
+[[problems/group_theory/E1162/claims/_index|claims/]]: The 2 claim pages of Problem 1162, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -37,13 +37,17 @@ statement about the orders would answer it yes, among them Roney-Dougal and
 Tracey's Theorem 6 (below), an unrefereed preprint result that would make the
 question claimed.
 
-**Status.** Open, the erdosproblems.com label (page last edited 2026-01-23). The
-erdosproblems.com proof-claims tab carries one proof claim. Amir Sarid submitted
-it on 2026-10-01 as a full proof, and it is pending on
-[[problems/group_theory/E1162/claims/2026_10_01_sarid|its claim page]]. It gives
-a formula for the number of subgroups of $S_n$ whose relative error decays
-exponentially in $n$. It answers the first question but not the question on
-orders.
+**Status.** Claimed. The erdosproblems.com label is OPEN (page last edited
+2026-01-23). Plasma AI's separate Lean formalization, public since 2026-12-05,
+is a pending full claim
+([[problems/group_theory/E1162/claims/2026_12_05_plasma_ai|its claim page]]):
+it states the count of the subgroups of $S_n$ as a relative limit against
+Sarid's leading term, without his rate, and a Gaussian limit law for the order
+of a uniformly random subgroup. The count is Amir Sarid's theorem. He submitted
+it on 2026-10-01 on the erdosproblems.com proof-claims tab as a full proof, as
+a formula whose relative error decays exponentially in $n$, and it is pending
+on [[problems/group_theory/E1162/claims/2026_10_01_sarid|its claim page]]; it
+answers the first question but not the question on orders.
 
 **Source.** [erdosproblems.com/1162](https://www.erdosproblems.com/1162),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1162,
@@ -56,7 +60,15 @@ https://www.erdosproblems.com/1162.
 - [RoTr25] C. Roney-Dougal and G. Tracey, Subgroups of symmetric groups:
   enumeration and asymptotic properties. arXiv:2503.05416 (2025).
 
-**Formalization.** None recorded.
+**Formalization.** Plasma AI's separate Lean development
+([[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/_index|card]])
+states seven theorems from Mathlib alone and supplies proofs of them: that
+$f(n)$ divided by Sarid's leading term tends to $1$, a Gaussian limit law for
+$\log_2$ of the order of a uniformly random subgroup, the concentration of
+$\log_2|H|/n$ at $3/8$ given the count, and lower bounds that need no upper
+count. A graded statement review of the seven statements is filed on the
+card; the tree has not been replayed here. Sarid's own Lean development,
+linked from his claim page, takes outside results as hypotheses.
 
 ## Current assessment
 
@@ -80,7 +92,7 @@ probability that a random subgroup is nilpotent stays bounded away from $1$
 (Theorem 4). They bound the $2$-part of a typical order from below and give no
 law for the order, so under the Formulation they leave the second question open.
 
-One pending claim,
+Two claims are pending. The first,
 [[problems/group_theory/E1162/claims/2026_10_01_sarid|Sarid 2026]], asserts
 $f(n)=L_n(1+O(2^{-cn}))$ for an explicit $L_n$, the product of $n!$, the
 number of subspaces of $\mathbb{F}_2^{\lfloor n/2\rfloor}$ and a coefficient
@@ -89,8 +101,23 @@ small share of the subgroups are built from four small permutation groups.
 It is unreviewed and unpublished, and its Lean development takes outside
 results as hypotheses, so it stays claimed. The claimant files it as a full
 proof, but it answers only the first question, so its page settles the
-formula question alone; the question on the orders of the subgroups has no
-claim, and the derived standing is open.
+formula question alone.
+
+The second,
+[[problems/group_theory/E1162/claims/2026_12_05_plasma_ai|Plasma AI 2026]], is
+a separate Lean formalization whose compared theorems state $f(n)/L_n\to1$,
+with no rate, and, for a uniformly random subgroup $H$ of $S_n$, that
+$(\log_2|H|-\mu_n)/\sigma_n$ converges in distribution to the standard normal
+law, with an explicit centering $\mu_n\sim3n/8$ and a scale $\sigma_n$ of
+order $n^{1/4}$; under the Formulation that is a limit law of the kind the
+second question asks for. The count is Sarid's theorem; the order law is
+credited to Plasma AI by the formalization. A graded statement review of its
+theorems is filed on the formalization's card
+([[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/verify/statement_fidelity/_index|its record]]):
+it finds both questions stated, the first by the count limit and the second by
+the Gaussian law. The claim is full and pending, so the problem's standing is
+claimed. No replay of its tree has been run here, and the claim is accepted
+only with a replay receipt.
 
 Search scope: the erdosproblems.com problem page, its proof-claims tab and the
 claimant's repository, and the preprint of Roney-Dougal and Tracey.
@@ -111,6 +138,12 @@ are inspected, without an independent proof audit.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/_index|plasma_ai_2026_counts_orders_subgroups_symmetric_group]]
+- [[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/count_asymptotic|plasma_ai_2026_counts_orders_subgroups_symmetric_group / count_asymptotic]]
+- [[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/order_concentration|plasma_ai_2026_counts_orders_subgroups_symmetric_group / order_concentration]]
+- [[../library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/order_gaussian_law|plasma_ai_2026_counts_orders_subgroups_symmetric_group / order_gaussian_law]]
+- [[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|plasma_ai_2026_law_uniform_subgroup_orders]]
+- [[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/uniform_subgroup_order_laws|plasma_ai_2026_law_uniform_subgroup_orders / uniform_subgroup_order_laws]]
 - [[../library/group_theory/roneydougal_2025_subgroups_symmetric_groups_enumeration_asymptotic_properties/_index|roneydougal_2025_subgroups_symmetric_groups_enumeration_asymptotic_properties]]
 
 <!-- END problem library links -->

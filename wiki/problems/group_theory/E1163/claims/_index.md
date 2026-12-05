@@ -1,10 +1,10 @@
 ---
 name: problems/group_theory/E1163/claims
-desc: The 1 claim page of Problem 1163, one per claimant's result; the problem's standing derives from them.
+desc: The 2 claim pages of Problem 1163, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T06:41:02Z
 ---
 
 # problems/group_theory/E1163/claims
@@ -15,5 +15,11 @@ updated: 2026-10-11T22:24:14Z
 of order $2^j$ in the symmetric group on $n$ letters has base-two logarithm
 $n^2/16+O(n\log n)$. This is a count for one range of orders, not the
 distribution asked for.
+
+[[problems/group_theory/E1163/claims/2026_12_05_plasma_ai|2026_12_05_plasma_ai]]: Plasma AI's Lean theorems on the order of a uniformly random subgroup of
+S_n (its parity class, its prime factors, a Gaussian law for its exponent of
+2 and closeness in total variation to an explicit finite law) and bounds on
+the number of distinct subgroup orders; pending, its statements reviewed and
+found partial, its tree not yet replayed.
 
 ***

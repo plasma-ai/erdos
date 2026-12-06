@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-06T00:45:19Z
+updated: 2026-12-06T05:03:21Z
 ---
 
 # Problem 13
@@ -281,7 +281,7 @@ has a check of its proof filed in this repository.
   which the author has published with a verifier. A program written here from
   the text of the proof confirms in exact arithmetic that every row of that
   file satisfies what the proof asks of it; the card's evidence folder keeps
-  the program. The proof was read here and no error was found, but neither
+  the program and the file. The proof was read here and no error was found, but neither
   that reading nor the check of the file is a filed check of the theorem; the
   card says how far each went.
 

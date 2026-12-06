@@ -1,4 +1,3 @@
-# evidence: manual
 """Check a bank of rational certificates for a local exclusion.
 
 Lemma 3 on the owning card considers a set B in [1, n] and a member a of it,
@@ -52,8 +51,9 @@ The program also recomputes the two margins the paper prints for the bank,
 its margin for alpha <= 1/60 and its lower bound for r eta'', and compares
 the minimizer and the margin each row records with its own.
 
-The certificate file is not held here. Give its path as the argument; see
-_index.md for where it is published. All arithmetic is exact, on Python
+The fixed input is assets/certificates149.json beside this script, the
+author's file unchanged; _index.md says where it comes from. A path given as
+the argument is read in its place. All arithmetic is exact, on Python
 fractions. Dependencies are the standard library and the installed root
 tools package. The run takes about a second. The check covers the finite
 calculation only: it does not check the deductions of the proof that lead
@@ -403,8 +403,13 @@ def main() -> int:
     parser = tools.evidence_parser(
         'Check a bank of rational certificates for a local exclusion.', quick=False
     )
+    held = pathlib.Path(__file__).resolve().parent / 'assets' / 'certificates149.json'
     parser.add_argument(
-        'certificates', type=pathlib.Path, help='path of certificates149.json'
+        'certificates',
+        nargs='?',
+        type=pathlib.Path,
+        default=held,
+        help='another copy of certificates149.json to check in place of the held one',
     )
     args = parser.parse_args()
     checker = tools.Checker()

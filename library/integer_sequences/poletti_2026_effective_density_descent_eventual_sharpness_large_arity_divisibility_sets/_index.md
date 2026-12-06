@@ -5,9 +5,9 @@ desc: |
   divides a sum of exactly r larger members has at most the ceiling of
   N/(r+1) members once N passes an explicit threshold, with the sets that
   attain the bound; the proof rests on a file of 177 rational certificates.
-license: reserved
+license: CC-BY-4.0
 created: 2026-12-06T00:41:31Z
-updated: 2026-12-06T01:20:41Z
+updated: 2026-12-06T05:03:37Z
 ---
 
 # integer_sequences/poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets
@@ -99,25 +99,33 @@ The paper does not treat fewer than sixteen summands: "Extension to smaller
 arities requires an appropriate local exclusion and is not inferred from this
 argument" (p. 9).
 
-**License.** The file prints no notice. The author's repository, read
-2026-12-06, says of the manuscripts other than the first that they "retain
-their respective publication terms; no additional blanket license is asserted
-for the code or data", and the alphaXiv page of the paper, read 2026-12-04,
-shows that site's non-exclusive distribution license. Neither is an open
-license, so the term is `reserved`. No file of this source is held, and the
-library keeps no transcription of it; the theorem and the lemma used are
-restated on their result pages.
+**License.** The file prints no notice. The author's repository carries a rights
+notice, `RIGHTS.md`, read 2026-12-06 at commit
+`710af5b8e0a7310f219c14868b021037ea5a96df`, by which the author makes available
+under the Creative Commons Attribution 4.0 International license "Paper 2: the
+published preprint, including the exact R4 PDF and LaTeX source in paper-2/",
+and which adds: "The grant covers these identified editions, including their
+identical copies at earlier commits." The PDF at that commit is byte for byte
+the edition read, so the term is CC-BY-4.0. The notice says that the publication
+platforms' own terms remain applicable; the alphaXiv page of the paper, read
+2026-12-04, shows that site's non-exclusive distribution license. A second
+notice in the repository, `paper-2/LICENSES.md`, licenses by file name the
+certificate file under the same license and the author's verifier under the
+Apache License 2.0. The library holds the PDF and its transcription, which was
+made from the author's LaTeX source of the same edition and compared with the
+text of the PDF; the certificate file is held under
+[evidence/](evidence/_index.md), beside the check that reads it.
 
-**Read status.** Claims checked for Theorem 7 and Lemma 3, read clause by
-clause on the print on 2026-12-06. The whole paper was read step by step on
-2026-12-04 and the proof of Lemma 3 again on 2026-12-06, each inequality
-recomputed, and no error was found; that reading is not a filed check, so the
-results are recorded as stated, not as verified here. The finite calculation
-is rechecked under [evidence/](evidence/_index.md): the certificate file the
-author published has the digest the paper prints, and a program written here
-from the text of the proof confirms that each of its 177 rows satisfies what
-the proof asks of it, in exact rational arithmetic. That check covers the
-calculation only, not the deductions that lead to it or follow from it.
+**Read status.** Claims checked for Theorem 7 and Lemma 3, read clause by clause
+on the print on 2026-12-06. The whole paper was read step by step on 2026-12-04
+and the proof of Lemma 3 again on 2026-12-06, each inequality recomputed, and no
+error was found; that reading is not a filed check, so the results are recorded
+as stated, not as verified here. The finite calculation is rechecked under
+[evidence/](evidence/_index.md): the certificate file the author published, held
+there, has the digest the paper prints, and a program written here from the text
+of the proof confirms that each of its 177 rows satisfies what the proof asks of
+it, in exact rational arithmetic. That check covers the calculation only, not
+the deductions that lead to it or follow from it.
 
 Source: <https://github.com/PabloPoletti/Erdos-13/tree/9ab412dfaed22fb486024634d29e3e467d10ec2d/paper-2>.
 

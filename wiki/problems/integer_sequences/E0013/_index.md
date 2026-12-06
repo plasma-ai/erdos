@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T00:03:15Z
+updated: 2026-12-06T00:45:19Z
 ---
 
 # Problem 13
@@ -109,6 +109,12 @@ https://www.erdosproblems.com/13, accessed 2026-09-18.
   p. 5, and Theorem 4, p. 6. An AI-assisted preprint, not peer reviewed.
   Library home:
   [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/_index|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half]].
+- [Po26b] Poletti, P., Effective density descent and eventual sharpness for
+  large-arity divisibility sets. Preprint (December 2026), 10 pp., in the
+  author's repository <https://github.com/PabloPoletti/Erdos-13>, folder
+  `paper-2`; Theorem 7, pp. 7--8, and Lemma 3, pp. 3--5. An AI-assisted
+  preprint, not peer reviewed. Library home:
+  [[../library/integer_sequences/poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets/_index|poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets]].
 - [Er73] Erdős, P., Problems and results on combinatorial number theory
   (1973), 117--138; printed p. 133: "Probably
   $\max k=x/3+\mathrm o(1)$" [sic], read as $O(1)$ since $\max k$ is an
@@ -235,8 +241,8 @@ no field for a formal proof's location.
 erdosproblems.com gives it, asks whether $|A|\le N/(r+1)+O(1)$ when no
 $a\in A$ divides a sum of $r$ members of $A$ larger than $a$; the summands may
 repeat and there are exactly $r$ of them. It is a variant, so the results on it
-are recorded here as known results and carry no claim page. Neither has a check
-filed in this repository.
+are recorded here as known results and carry no claim page. None of the three
+has a check of its proof filed in this repository.
 
 - *The bound up to a constant.* Conjectures.io holds a Lean proof, credited
   there to Jordan, of the proposition of formal-conjectures'
@@ -259,16 +265,37 @@ filed in this repository.
   It sharpens the estimate $N/(r+1)+6+r$ that the Lean proof gives for the
   upper half. The proofs were read here and no error was found, but that
   reading is not a filed check; the card says how far it went.
+- *The exact bound for all sets, sixteen or more summands.* For $r\ge16$, a
+  second preprint of Poletti [Po26b], AI-assisted and not peer reviewed,
+  states that there is an explicit threshold $M_0(r)$, with
+  $\log M_0=O(r^2(\log r)^2)$, such that every $A\subseteq\{1,\ldots,N\}$ with
+  this property has at most $\lceil N/(r+1)\rceil$ members once
+  $N\ge(r+1)M_0$, the bound being attained, and that a set with this property
+  and maximum $M\ge M_0$ has $\lceil M/(r+1)\rceil$ members exactly when it
+  is one of the two sets named above
+  ([[../library/integer_sequences/poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets/theorem_7|Theorem 7]]).
+  It is the analogue of Bedert's Theorem 2 for these $r$. The proof uses the
+  first preprint's theorems and a local exclusion
+  ([[../library/integer_sequences/poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets/lemma_3|Lemma 3]])
+  that rests, for part of its range, on a file of 177 rational certificates,
+  which the author has published with a verifier. A program written here from
+  the text of the proof confirms in exact arithmetic that every row of that
+  file satisfies what the proof asks of it; the card's evidence folder keeps
+  the program. The proof was read here and no error was found, but neither
+  that reading nor the check of the file is a filed check of the theorem; the
+  card says how far each went.
 
 Open in this record: whether $\lceil N/(r+1)\rceil$ is the exact bound for all
-subsets of $\{1,\ldots,N\}$ and large $N$ when $r\ge3$, the analogue of
-Bedert's Theorem 2. The preprint leaves that question outside its scope, and
-no source recorded here settles it.
+subsets of $\{1,\ldots,N\}$ and large $N$ when $3\le r\le15$. The first
+preprint leaves that question outside its scope, the second says that its
+argument does not extend to fewer than sixteen summands, and no source
+recorded here settles it.
 
 **Search scope.** None of the routes below found a
-journal version of [Be23] or a review or dispute of its proof. The two results
-on the version with $r$ summands are later than the search of 2026-09-18 and
-were read on 2026-12-04.
+journal version of [Be23] or a review or dispute of its proof. The three
+results on the version with $r$ summands are later than the search of
+2026-09-18; they were read on 2026-12-04, the second preprint again on
+2026-12-06.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab;
   formal-conjectures at the pinned commit; the community database; the
@@ -290,6 +317,9 @@ were read on 2026-12-04.
   April 2026, no comment and no proof claim, the general version still worded
   as a question); and two web searches for an earlier exact bound for $r\ge3$,
   which found none.
+- On 2026-12-06: the second preprint [Po26b] with the certificate file and
+  the verifier it names, in the author's repository at the commit its card
+  records.
 
 Not searched: MathSciNet, Google Scholar, X. Not held: [Er95c], [Er97],
 [Er97e] and [Er98]; [Er97b] is cited from the publisher's open-archive
@@ -302,11 +332,12 @@ qualification. (2) The proof is compiled at statement level only. (3) Erdős's
 own distinct-terms conjecture, with maximum $[x/3]+1$, is a separate variant
 that Bedert's theorem as stated does not decide. (4) For the version with $r$
 summands, the bound up to a constant rests on a Lean proof certified at
-Conjectures.io and not rebuilt here; the exact bound is stated only for sets in
-the upper half and $r\ge3$, in a preprint that is not peer reviewed; and the
-exact bound for all subsets of $\{1,\ldots,N\}$ is open in this record for
-$r\ge3$. The source's printed $x/r$ against erdosproblems.com's $N/(r+1)$ is
-recorded on the 1992 card.
+Conjectures.io and not rebuilt here; the exact bound is stated for sets in the
+upper half when $r\ge3$, and for all subsets of $\{1,\ldots,N\}$ beyond an
+explicit threshold when $r\ge16$, in two preprints that are not peer reviewed;
+and the exact bound for all subsets of $\{1,\ldots,N\}$ is open in this record
+for $3\le r\le15$. The source's printed $x/r$ against erdosproblems.com's
+$N/(r+1)$ is recorded on the 1992 card.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -325,6 +356,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1992_my_forgotten_problems_number_theory/_index|erdos_1992_my_forgotten_problems_number_theory]]
 - [[../library/integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics/_index|erdos_1997_some_old_new_problems_various_branches_combinatorics]]
 - [[../library/integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics/section_9|erdos_1997_some_old_new_problems_various_branches_combinatorics / section_9]]
+- [[../library/integer_sequences/poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets/_index|poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets]]
 - [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/_index|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half]]
 - [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/theorem_1|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half / theorem_1]]
 - [[../library/integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/theorem_2|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half / theorem_2]]

@@ -3,7 +3,7 @@ name: integer_sequences
 title: "Sequences and Densities of Integers"
 desc: "Sources filed under Sequences and Densities of Integers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-06T00:45:29Z
 ---
 
 # Sequences and Densities of Integers
@@ -480,6 +480,11 @@ upper bound, the limit of the normalized logarithm of f_r(N) as the
 logarithm of the sunflower constant, and three statements on Erdős's
 stronger variant; accepted here on its replayed build and a graded
 statement review.
+
+[[integer_sequences/poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets/_index|poletti_2026_effective_density_descent_eventual_sharpness_large_arity_divisibility_sets/]]: States that, for r at least 16, a subset of {1,...,N} in which no member
+divides a sum of exactly r larger members has at most the ceiling of
+N/(r+1) members once N passes an explicit threshold, with the sets that
+attain the bound; the proof rests on a file of 177 rational certificates.
 
 [[integer_sequences/poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/_index|poletti_2026_sharp_bounds_extremal_configurations_divisible_sum_free_sets_upper_half/]]: States that, for r at least 3, a set in the upper half (M/2, M] of its
 maximum M in which no member divides a sum of exactly r larger members has

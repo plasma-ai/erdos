@@ -3,7 +3,7 @@ name: additive_bases
 title: "Additive Bases and Sidon Sets"
 desc: "Sources filed under Additive Bases and Sidon Sets, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T03:53:39Z
+updated: 2026-12-05T23:10:14Z
 ---
 
 # Additive Bases and Sidon Sets
@@ -50,6 +50,12 @@ functions, which fails for n at most 2; a coverage model for E156.
 
 [[additive_bases/carter_2025_diameter_finite_sidon_sets/_index|carter_2025_diameter_finite_sidon_sets/]]: Improves the Erdos-Turan bound, showing a k-element Sidon set has diameter
 at least k^2 - 1.96365 k^{3/2} - O(k).
+
+[[additive_bases/carter_obryant_tao_2026_diameter_distribution_sidon_sets/_index|carter_obryant_tao_2026_diameter_distribution_sidon_sets/]]: An unrefereed preprint stating explicit lower bounds on the diameter of Sidon
+sets and gamma-Golomb rulers from window-and-table triples: a Sidon set A in
+[1,N] has |A| <= N^{1/2} + 0.945 N^{1/4} + 0.447, and |A| <= N^{1/2} +
+0.94304 N^{1/4} + 0.44466 when |A| >= 483; with bounds on the spread and the
+largest gap of dense Golomb rulers.
 
 [[additive_bases/chen_2017_additive_complements_squares/_index|chen_2017_additive_complements_squares/]]: Shows every additive complement of the squares has an unbounded excess of
 representations, and that its n-th term falls below (pi^2/16)n^2 by more

@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:53:20Z
+updated: 2026-12-05T23:10:03Z
 ---
 
 # Problem 30
@@ -43,7 +43,17 @@ of the bound carries no formal-verification credit in this corpus. The claim
 settles no instance of the question, so it has no claim page. The thread
 listed it without comment. The discussion thread (accessed 2026-10-07)
 reports further bounds on the same $N^{1/4}$ coefficient, among them $0.9435$ by
-Hou and Zhao (arXiv:2607.01169, 2026). None of these bounds touches the
+Hou and Zhao (arXiv:2607.01169, 2026). Carter, O'Bryant and Tao state in their
+[[../library/additive_bases/carter_obryant_tao_2026_diameter_distribution_sidon_sets/corollary_1_2|Corollary 1.2]]
+[COT26] that a Sidon set in $\{1,\ldots,N\}$ with $k\ge483$ elements has
+$k\le\sqrt N+0.94304N^{1/4}+0.44466$, a coefficient $0.94304$ below the
+$0.98183$ of [CHO25] and the $0.9435$ of Hou and Zhao and above Chen's
+$0.9428\ldots$. An AI-generated Lean formalization of their paper in Google
+DeepMind's formal-papers collection, not built here, says in its README that
+the paper's derivation does not establish the constant $0.44466$ for
+$483\le k\le9349$, and that its Lean proves the weaker
+$k\le\sqrt N+0.94304N^{1/4}+0.448$ for $k\ge483$ and the constant $0.44466$
+only for $k\ge9350$. None of these bounds touches the
 $O_\epsilon(N^\epsilon)$ question.
 
 **Source.** [erdosproblems.com/30](https://www.erdosproblems.com/30), accessed
@@ -62,6 +72,11 @@ https://www.erdosproblems.com/30.
   version: under the Riemann hypothesis, a prime in
   $[x,x+\frac{22}{25}\sqrt x\log x]$ for every $x\ge4$. Library home:
   [[../library/primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/_index|carneiro_et_al_2017_fourier_optimization_prime_gaps]].
+- [COT26] Carter, D. and O'Bryant, K. and Tao, T., On the diameter and
+  distribution of Sidon sets. arXiv:2610.36207v1 (26 October 2026),
+  Corollary 1.2, p. 1: a Sidon set in $\{1,\ldots,N\}$ with $k\ge483$
+  elements has $k\le\sqrt N+0.94304N^{1/4}+0.44466$. Library home:
+  [[../library/additive_bases/carter_obryant_tao_2026_diameter_distribution_sidon_sets/_index|carter_obryant_tao_2026_diameter_distribution_sidon_sets]].
 - [ErTu41] Erdős, P. and Turán, P., On a problem of Sidon in additive number
   theory, and on some related problems. J. London Math. Soc. (1941), 212-215.
 - [Gu04] Guy, Richard K., Unsolved problems in number theory. Third edition,
@@ -174,6 +189,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/balogh_2021_upper_bound_size_sidon_sets/_index|balogh_2021_upper_bound_size_sidon_sets]]
 - [[../library/additive_bases/balogh_2021_upper_bound_size_sidon_sets/theorem_1_1|balogh_2021_upper_bound_size_sidon_sets / theorem_1_1]]
 - [[../library/additive_bases/carter_2025_diameter_finite_sidon_sets/_index|carter_2025_diameter_finite_sidon_sets]]
+- [[../library/additive_bases/carter_obryant_tao_2026_diameter_distribution_sidon_sets/_index|carter_obryant_tao_2026_diameter_distribution_sidon_sets]]
+- [[../library/additive_bases/carter_obryant_tao_2026_diameter_distribution_sidon_sets/corollary_1_2|carter_obryant_tao_2026_diameter_distribution_sidon_sets / corollary_1_2]]
 - [[../library/additive_bases/chen_2026_explicit_second_order_bound_sidon_sets/_index|chen_2026_explicit_second_order_bound_sidon_sets]]
 - [[../library/additive_bases/erdos_1941_problem_sidon_additive_number_theory_related/_index|erdos_1941_problem_sidon_additive_number_theory_related]]
 - [[../library/additive_bases/erdos_1941_problem_sidon_additive_number_theory_related/theorem_p212_lower_bound|erdos_1941_problem_sidon_additive_number_theory_related / theorem_p212_lower_bound]]

@@ -9,7 +9,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-05T23:48:13Z
 ---
 
 # Problem 120
@@ -76,6 +76,14 @@ https://www.erdosproblems.com/120.
   [[../library/discrete_geometry/erdos_1978_set_theoretic/_index|erdos_1978_set_theoretic]].
 - [Sv00] Svetic, R. E., The Erdős similarity problem: a survey. Real Anal.
   Exchange (2000/01), 525-539.
+- [Kol97] M. N. Kolountzakis, Infinite patterns that can be avoided by
+  measure. Bull. London Math. Soc. 29 (1997), no. 4, 415--424. Theorem 3,
+  p. 9 of the author's copy. Library home:
+  [[../library/analysis/kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure/_index|kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure]].
+- [Kol23] M. N. Kolountzakis, Sets of full measure avoiding Cantor sets. Bull.
+  Hellenic Math. Soc. 67 (2023), 1--11; arXiv:2209.10823v2. Section 1.2, p. 3
+  of the arXiv version. Library home:
+  [[../library/analysis/kolountzakis_2023_sets_full_measure_avoiding_cantor_sets/_index|kolountzakis_2023_sets_full_measure_avoiding_cantor_sets]].
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/120.lean).
@@ -113,8 +121,15 @@ universal (Theorem 3.6, Gallagher, Lai and Weber), and by its Section 3.3
 neither is a Cantor set of positive Hausdorff dimension (Corollary 3.8). Its
 status line, a 2024 record, says the conjecture is open for exponentially
 decaying sequences such as $2^{-n}$ and for Cantor sets of zero Newhouse
-thickness and zero Hausdorff dimension. The 1978 survey of Erdős [Er78] states
-the conjecture for every infinite set on the line (its card is
+thickness and zero Hausdorff dimension. Not every such Cantor set is open:
+by the observation of Kolountzakis's paper of 2023 [Kol23] recorded below,
+Bourgain's theorem settles every symmetric Cantor set, among them those whose
+dissection ratios stay below $1/3$ and tend to $0$, which have zero Newhouse
+thickness, by that paper's formula for it (display (1.5), p. 5), and zero
+Hausdorff dimension; the survey itself records that paper as showing certain
+Cantor sets of zero Newhouse thickness not measure universal (p. 4). The 1978
+survey of Erdős [Er78] states the conjecture for every infinite set on the
+line (its card is
 [[../library/discrete_geometry/erdos_1978_set_theoretic/_index|erdos_1978_set_theoretic]]);
 the manuscripts below cite his 1974 problem list instead. A 2020 preprint of
 Cruz, Lai and Pramanik claimed the full conjecture and was withdrawn three days
@@ -186,29 +201,78 @@ positive measure; and a bounded infinite set contains a positive null sequence
 after a translation and possibly a reflection. So if Jiang and Xi's theorem
 holds, the question is settled for every infinite set with an accumulation
 point $p$ approached from one side by points of the set whose distances to $p$
-shrink by at most a fixed factor at each step. It stays open for the bounded
+shrink by at most a fixed factor at each step. That theorem leaves the bounded
 infinite sets with no accumulation point of that kind: at each accumulation
 point $p$ and on each side of it, for every $\alpha\in(0,1)$ there are
 arbitrarily small $t>0$ such that no point of the set on that side lies at
 distance between $\alpha t$ and $t$ from $p$. Among positive null sequences
 these are exactly the sequences whose terms, listed in decreasing order, have
 $\liminf a_{n+1}/a_n=0$, such as $2^{-2^n}$, the paper's example of where its
-estimate fails, or $1/n!$. None of the claims recorded here reaches them, and
-the whole conjecture reduces to them, as the paper's closing remark notes:
-every positive null sequence has a subsequence $(c_j)$ with
-$c_{j+1}\le2^{-j}c_j$. Among uncountable sets they include the Cantor sets
-whose dissection ratios tend to $0$, which have Hausdorff dimension zero; the
-Rajchman-measure claim above reaches those of them that support such a
-measure.
+estimate fails, or $1/n!$, and the whole conjecture reduces to them, as the
+paper's closing remark notes: every positive null sequence has a subsequence
+$(c_j)$ with $c_{j+1}\le2^{-j}c_j$. Among uncountable sets they include the
+Cantor sets whose dissection ratios tend to $0$, which have Hausdorff
+dimension zero.
+
+**Within that class.** Refereed theorems settle some of these sets.
+Kolountzakis's criterion,
+[[../library/analysis/kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure/theorem_3|Theorem 3 of his paper of 1997]]
+[Kol97], says that an infinite set is not measure universal when it contains,
+"for arbitrarily large $n$", points $a_1>\cdots>a_n>0$ with
+$-\log\delta_n=o(n)$, where $\delta_n=\min_{1\le i\le n-1}(a_i-a_{i+1})/a_1$;
+the survey [JLM24] restates it as its
+[[../library/analysis/jung_2024_fifty_years_erdos_similarity_conjecture/theorem_1_5|Theorem 1.5]]
+with such points "for each $n$", a special case. The criterion asks only for a
+smallest gap of $e^{-o(n)}a_1$, and it settles sets of the class, such as the
+example below. Bourgain's theorem that a sum of three infinite sets is not
+measure universal (the survey's
+[[../library/analysis/jung_2024_fifty_years_erdos_similarity_conjecture/theorem_1_4|Theorem 1.4]])
+settles every symmetric Cantor set: Kolountzakis's paper of 2023 [Kol23]
+observes, crediting the remark to its referee, that the left endpoints of the
+intervals of such a set form a sum of three infinite sets
+([[../library/analysis/kolountzakis_2023_sets_full_measure_avoiding_cantor_sets/section_1_2|its Section 1.2]]),
+symmetric meaning there that each stage removes from every interval a middle
+open interval longer than each of the two it keeps. A symmetric Cantor set
+whose dissection ratios tend to $0$ is of that kind from some stage on, and
+its part in one interval of that stage is a scaled copy of a set of that kind,
+so it is settled too (this corpus's remark). The Rajchman-measure claim above
+states the answer for every set that supports such a measure. On these
+sources the question stays open for $2^{-2^n}$ and $1/n!$. By this corpus's
+count, any $n\ge3$ points of either set have smallest gap less than
+$2^{2-2^{n-2}}$, respectively $2/(n-1)!$, times their spread; an affine map
+keeps that ratio, and $\delta_n$ is below it, since $a_1$ exceeds the spread
+$a_1-a_n$. So $-\log\delta_n$ grows faster than $n$ in every affine image, and
+the criterion reaches neither set. Bourgain's theorem does not either, since a
+sum of three infinite sets inside a bounded set has infinitely many
+accumulation points and these sets have one, and none of the claims recorded
+here reaches them.
+
+**A worked example.** This example is this corpus's own, not taken from a
+source, and each line of it was checked here. For $k\ge1$ let
+$b_k=2^{-2^k}$ and $B_k=\{b_k(1+j/k):0\le j\le k\}$, and let
+$A=\bigcup_{k\ge1}B_k$. (i) $B_k\subset[b_k,2b_k]$, and
+$2b_{k+1}=2b_k^2\le b_k/2$, so the blocks are disjoint and in decreasing
+order, and $A\subset(0,1/2]$ is a bounded infinite set whose only accumulation
+point is $0$. (ii) The criterion: for $n\ge2$ take $k=n-1$ and the $n$ points
+of $B_k$; then $a_1=2b_k$, $a_n=b_k>0$ and every gap is $b_k/k$, so
+$\delta_n=1/(2(n-1))$ and $-\log\delta_n=\log(2(n-1))=o(n)$. This holds for
+every $n\ge2$, so $A$ meets the criterion in both forms and is not measure
+universal. (iii) The class: listed in decreasing order, the term after $b_k$
+is $2b_{k+1}=2b_k^2$, a ratio $2b_k\to0$; no point of $A$ lies left of $0$;
+and for $\alpha\in(0,1)$ and $t=b_k/2$ no point of $A$ lies at distance
+between $\alpha t$ and $t$ from $0$ once $b_k<\alpha/4$, since the points of
+$B_j$ for $j\le k$ are at least $b_k>t$ and the others are at most
+$2b_k^2<\alpha t$.
 
 **Search scope.** The erdosproblems.com problem page and proof-claims tab, the
 release's two manuscripts, family Lean page and comparator file (linked at the
 pinned revision from the claim pages), the library cards named above, and the
 bibliographies of the two release manuscripts, from which the 2026 preprints in
-Known results come. A later search of arXiv's new mathematics listings found
-Jiang and Xi's preprint. No other literature search was made; the refereed
-theorems Known results cites through [JLM24] are not separately listed in
-References.
+Known results come, and of [JLM24], from which Kolountzakis's papers of 1997
+and 2023 come. A later search of arXiv's new mathematics listings found
+Jiang and Xi's preprint. No other literature search was made; the other
+refereed theorems Known results cites through [JLM24] are not separately
+listed in References.
 
 **A deduction and its scope.**
 [[research/erdos_120/superlacunary_route_obstructions|A superlacunary test for similarity criteria]] gives the author-recorded
@@ -231,6 +295,10 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/analysis/jung_2024_fifty_years_erdos_similarity_conjecture/theorem_3_6|jung_2024_fifty_years_erdos_similarity_conjecture / theorem_3_6]]
 - [[../library/analysis/jung_2024_fifty_years_erdos_similarity_conjecture/theorem_4_2|jung_2024_fifty_years_erdos_similarity_conjecture / theorem_4_2]]
 - [[../library/analysis/jung_2024_fifty_years_erdos_similarity_conjecture/theorem_7_1|jung_2024_fifty_years_erdos_similarity_conjecture / theorem_7_1]]
+- [[../library/analysis/kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure/_index|kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure]]
+- [[../library/analysis/kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure/theorem_3|kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure / theorem_3]]
+- [[../library/analysis/kolountzakis_2023_sets_full_measure_avoiding_cantor_sets/_index|kolountzakis_2023_sets_full_measure_avoiding_cantor_sets]]
+- [[../library/analysis/kolountzakis_2023_sets_full_measure_avoiding_cantor_sets/section_1_2|kolountzakis_2023_sets_full_measure_avoiding_cantor_sets / section_1_2]]
 - [[../library/analysis/openai_2026_dyadic_case_erdos_similarity_conjecture/_index|openai_2026_dyadic_case_erdos_similarity_conjecture]]
 - [[../library/analysis/openai_2026_dyadic_case_erdos_similarity_conjecture/lemma_2_1|openai_2026_dyadic_case_erdos_similarity_conjecture / lemma_2_1]]
 - [[../library/analysis/openai_2026_dyadic_case_erdos_similarity_conjecture/theorem_1_1|openai_2026_dyadic_case_erdos_similarity_conjecture / theorem_1_1]]

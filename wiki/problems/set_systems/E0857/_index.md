@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-05T23:10:03Z
 ---
 
 # Problem 857
 
 [[problems/set_systems/_index|..]]
 
-[[problems/set_systems/E0857/claims/_index|claims/]]: The 2 claim pages of Problem 857, one per claimant's result; the problem's standing derives from them.
+[[problems/set_systems/E0857/claims/_index|claims/]]: The 3 claim pages of Problem 857, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -28,7 +28,13 @@ intersection.
 
 Estimate $m(n,k)$, or even better, give an asymptotic formula.
 
-**Status.** Open.
+**Status.** Open. For $k=3$, Naslund and Sawin proved
+$m(n,3)\le(3/2^{2/3})^{(1+o(1))n}$, and Ahmadi and Norouzi's preprint claims
+the sharper $m(n,3)=O(n^{1/6}(3/2^{2/3})^n)$, with the same base and a
+smaller polynomial factor
+([[problems/set_systems/E0857/claims/2026_06_29_ahmadi_norouzi|its claim page]]);
+Bucić, He and Lee's preprint, described below, claims a base below $2$ for
+every $k\ge3$. None of these gives an asymptotic formula.
 
 **Source.** [erdosproblems.com/857](https://www.erdosproblems.com/857), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #857,
@@ -36,6 +42,9 @@ https://www.erdosproblems.com/857.
 
 **References.**
 
+- [AhNo26] Ahmadi, Omran and Norouzi, Hassan, A Polynomial Improvement of
+  Naslund–Sawin Bound for Sunflower-Free Families Using Triangular Tensors.
+  arXiv:2606.30593v1 (2026).
 - [ASU13] Alon, Noga and Shpilka, Amir and Umans, Christopher, On sunflowers and
   matrix multiplication. Comput. Complexity (2013), 219-243.
 - [Er70] Erdős, Paul, Some extremal problems in combinatorial number theory.
@@ -45,6 +54,11 @@ https://www.erdosproblems.com/857.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/857.lean).
+The formal-papers collection of google-deepmind holds an AI-generated Lean
+formalization of Ahmadi and Norouzi's bound $O(n^{1/6}(3/2^{2/3})^n)$ for
+$k=3$; it is described on
+[[problems/set_systems/E0857/claims/2026_06_29_ahmadi_norouzi|their claim page]],
+was not built here, and is not verification evidence.
 
 ## Current assessment
 
@@ -70,6 +84,20 @@ gives only $1.938$. On that date erdosproblems.com credited no asymptotic
 formula and no bound for $k\ge4$. Erdős's 1970 formulation [Er70]
 ([[../library/divisors/erdos_1970_extremal_problems_combinatorial_number_theory/_index|card]])
 asks the equivalent question with unions in place of intersections.
+
+Omran Ahmadi and Hassan Norouzi's preprint of 29 June 2026 [AhNo26]
+([[problems/set_systems/E0857/claims/2026_06_29_ahmadi_norouzi|claim page]])
+claims, as its Theorem 1.4, that a family of subsets of $\{1,\ldots,n\}$ with
+no three distinct members of pairwise equal intersections has
+$O(n^{1/6}(3/2^{2/3})^n)$ members, so $m(n,3)=O(n^{1/6}(3/2^{2/3})^n)$.
+Naslund and Sawin's explicit bound $3(n+1)\sum_{k\le n/3}\binom nk$ is of
+order $n^{1/2}(3/2^{2/3})^n$, so for large $n$ the claimed bound is smaller by
+a factor of order $n^{1/3}$, with the same base; the claim page sets the two
+statements side by side. The proof replaces Naslund and Sawin's split of the
+family into layers of sets of equal size by a single tensor that is
+triangular rather than diagonal for an order by size, with a slice-rank lemma
+for such tensors. The claim is pending and partial: it concerns $k=3$ only
+and gives no asymptotic formula.
 
 Matija Bucić, Fankang He and Hyunwoo Lee's preprint of 19 October 2026
 ([[problems/set_systems/E0857/claims/2026_10_19_bucic_he_lee|claim page]])
@@ -143,6 +171,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/tang_2025_harmonic_lcm_patterns_sunflower_free_capacity/theorem_1_4|tang_2025_harmonic_lcm_patterns_sunflower_free_capacity / theorem_1_4]]
 - [[../library/number_theory/guy_1991_western_number_theory_problems/_index|guy_1991_western_number_theory_problems]]
 - [[../library/number_theory/guy_1991_western_number_theory_problems/problem_91_01|guy_1991_western_number_theory_problems / problem_91_01]]
+- [[../library/set_systems/ahmadi_norouzi_2026_polynomial_improvement_naslund_sawin_bound_sunflower_free_families/_index|ahmadi_norouzi_2026_polynomial_improvement_naslund_sawin_bound_sunflower_free_families]]
+- [[../library/set_systems/ahmadi_norouzi_2026_polynomial_improvement_naslund_sawin_bound_sunflower_free_families/theorem_1_4|ahmadi_norouzi_2026_polynomial_improvement_naslund_sawin_bound_sunflower_free_families / theorem_1_4]]
 - [[../library/set_systems/alon_2013_sunflowers_matrix_multiplication/_index|alon_2013_sunflowers_matrix_multiplication]]
 - [[../library/set_systems/alon_2013_sunflowers_matrix_multiplication/theorem_2_3|alon_2013_sunflowers_matrix_multiplication / theorem_2_3]]
 - [[../library/set_systems/alon_2013_sunflowers_matrix_multiplication/theorem_2_7|alon_2013_sunflowers_matrix_multiplication / theorem_2_7]]

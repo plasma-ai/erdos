@@ -5,7 +5,7 @@ desc: |
   topological and large-scale variants after fifty years.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T16:43:12Z
+updated: 2026-12-05T23:48:24Z
 ---
 
 # analysis/jung_2024_fifty_years_erdos_similarity_conjecture
@@ -89,6 +89,15 @@ records that the conjecture remains open both for exponentially decaying
 sequences and for Cantor sets of zero Newhouse thickness and zero Hausdorff
 dimension, and p. 2 names the sequence 2^{-n} as the main open case; this is
 the conjecture of Problem 120.
+
+This record does not read literally the survey's sentence "The first
+uncountable set that is not measure universal was discovered in [GLW23]"
+(p. 4), since the survey notes on p. 2 that "no unbounded set can be measure
+universal", unbounded uncountable sets among them; it reads it with the
+sentence after it, on Cantor sets that are not "full measure universal"
+(p. 4), and with the question for Cantor sets that opens Section 3 (p. 9), as
+concerning Cantor sets and that stronger property. The reading is this
+record's, not the survey's.
 
 Source: <https://arxiv.org/abs/2412.11062v2>.
 

@@ -3,7 +3,7 @@ name: analysis
 title: "Analysis"
 desc: "Sources filed under Analysis, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-12-05T23:48:24Z
 ---
 
 # Analysis
@@ -262,6 +262,17 @@ essentially-continuous-difference shift subgroups as the finite subgroups.
 
 [[analysis/kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/_index|kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/]]: Proves the sharp complex signed-sum bound through symmetric chains
 and two-color Sperner, while preserving the later geometric proof limits.
+
+[[analysis/kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure/_index|kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure/]]: Proves that every infinite set of reals is avoided in almost every affine
+copy by a set of measure close to 1 (Theorems 1 and 2), and that a set
+containing, for arbitrarily large n, points a_1 > ... > a_n > 0 whose
+smallest gap divided by a_1 is e^{-o(n)} is not universal in measure
+(Theorem 3).
+
+[[analysis/kolountzakis_2023_sets_full_measure_avoiding_cantor_sets/_index|kolountzakis_2023_sets_full_measure_avoiding_cantor_sets/]]: Shows that a symmetric Cantor set whose n-th stage intervals have length l_n
+with -log l_n = o(2^{n^{1-epsilon}}) for some epsilon > 0 is avoided by a
+set of full measure in [0,1] (Theorem 1.3), and records that Bourgain's
+three-sum theorem makes every symmetric Cantor set not universal in measure.
 
 [[analysis/konyagin_1981_littlewood_problem/_index|konyagin_1981_littlewood_problem/]]: Proves the Littlewood conjecture that the L1 norm of a sum of M
 exponentials with integer frequencies, not necessarily distinct, is at

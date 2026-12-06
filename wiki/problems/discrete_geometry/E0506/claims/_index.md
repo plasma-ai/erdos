@@ -1,10 +1,10 @@
 ---
 name: problems/discrete_geometry/E0506/claims
-desc: The 4 claim pages of Problem 506, one per claimant's result; the problem's standing derives from them.
+desc: The 5 claim pages of Problem 506, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-05T22:05:36Z
 ---
 
 # problems/discrete_geometry/E0506/claims
@@ -28,5 +28,11 @@ so only finitely many $n$ remain.
 points that are neither all collinear nor all concyclic, for every $n\ge4$.
 The claim comes with a Lean development by the claimant, is AI-assisted, and
 is unreviewed.
+
+[[problems/discrete_geometry/E0506/claims/2026_10_12_cambie_paliy_wrona|2026_10_12_cambie_paliy_wrona]]: Cambie, Paliy and Wrona claim short proofs that eight points, not all on one
+circle or one line, determine at least $17$ circles, sharply, and that the
+corrected Elliott formula is the minimum for every $n\ge15$. By the
+preprint's own account it is not the first proof, and it cites other
+sources for the remaining values.
 
 ***

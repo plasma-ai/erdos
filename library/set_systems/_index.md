@@ -3,7 +3,7 @@ name: set_systems
 title: "Set Systems, Designs and Hypergraphs"
 desc: "Sources filed under Set Systems, Designs and Hypergraphs, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T06:53:35Z
+updated: 2026-12-05T23:10:14Z
 ---
 
 # Set Systems, Designs and Hypergraphs
@@ -26,6 +26,11 @@ in terms of fractional width for systems of disjoint representatives.
 n-set for all n, k and t, proving Frankl's general conjecture and, as the
 case n equal to 4m, k equal to 2m, t equal to 2, the 4m-conjecture of Erdős,
 Ko and Rado.
+
+[[set_systems/ahmadi_norouzi_2026_polynomial_improvement_naslund_sawin_bound_sunflower_free_families/_index|ahmadi_norouzi_2026_polynomial_improvement_naslund_sawin_bound_sunflower_free_families/]]: A 12-page unrefereed preprint claiming, by a slice-rank lemma for triangular
+tensors, that a family of subsets of {1,...,n} with no three distinct
+members of pairwise equal intersections has O(n^{1/6} (3/2^{2/3})^n)
+members, where Naslund and Sawin's bound is of order n^{1/2} (3/2^{2/3})^n.
 
 [[set_systems/alon_2013_sunflowers_matrix_multiplication/_index|alon_2013_sunflowers_matrix_multiplication/]]: Relates variants of the Erdos-Rado sunflower conjecture to each other and
 shows they obstruct known approaches to fast matrix multiplication.

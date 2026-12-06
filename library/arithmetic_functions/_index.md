@@ -3,7 +3,7 @@ name: arithmetic_functions
 title: "Arithmetic Functions"
 desc: "Sources filed under Arithmetic Functions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-05T22:05:47Z
 ---
 
 # Arithmetic Functions
@@ -303,6 +303,11 @@ x/log x times exp of (C + o(1)) times (log log log x)^2.
 
 [[arithmetic_functions/mangerel_2022_additive_functions_short_intervals_gaps_conjecture/_index|mangerel_2022_additive_functions_short_intervals_gaps_conjecture/]]: Proves short-interval averaging theorems for additive functions and partial
 cases of Erdos's conjecture that almost monotone ones are logarithms.
+
+[[arithmetic_functions/mian_2026_kernel_checked_frontier_certificates_erdos_problem_414/_index|mian_2026_kernel_checked_frontier_certificates_erdos_problem_414/]]: A six-page preprint stating Lean 4 proofs, by certificates evaluated in the
+kernel, that any two positive integers below 10^8 have a common iterate
+under n + tau(n), with Lean proofs of elementary facts from Li's
+reformulation of Problem 414.
 
 [[arithmetic_functions/ono_2000_distribution_partition_function_modulo_m/_index|ono_2000_distribution_partition_function_modulo_m/]]: Proves that for every prime m at least 5 a positive proportion of primes l
 give congruences for the partition function along the progressions

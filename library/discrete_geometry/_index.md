@@ -3,7 +3,7 @@ name: discrete_geometry
 title: "Discrete and Convex Geometry"
 desc: "Sources filed under Discrete and Convex Geometry, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-25T07:57:58Z
+updated: 2026-12-05T22:05:47Z
 ---
 
 # Discrete and Convex Geometry
@@ -106,6 +106,12 @@ and combinatorial upper bounds for the maximum number of 3-point lines.
 
 [[discrete_geometry/cambie_kalviainen_2026_small_step_walk/_index|cambie_kalviainen_2026_small_step_walk/]]: Constructs an infinite integer walk in three dimensions with at most sixteen
 allowed steps and no collinear triple, disproving Problem 193.
+
+[[discrete_geometry/cambie_paliy_wrona_2026_short_proofs_minimum_number_determined_circles/_index|cambie_paliy_wrona_2026_short_proofs_minimum_number_determined_circles/]]: A six-page unrefereed preprint claiming short proofs that eight points of the
+plane, not all on one line or one circle, determine at least 17 circles, and
+that n >= 15 such points determine at least 1 + C(n-1,2) - floor((n-1)/2),
+both sharp; by its own account it streamlines parallel work of 2026 and
+cites other sources for the remaining values.
 
 [[discrete_geometry/chevyrev_2013_facets_comparative_probability_orders/_index|chevyrev_2013_facets_comparative_probability_orders/]]: Fibonacci growth of flippable pairs in strict positive-weight orders,
 with the inspected source interface for the divisor-order application.

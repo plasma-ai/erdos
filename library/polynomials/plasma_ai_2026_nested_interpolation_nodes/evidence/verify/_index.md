@@ -1,10 +1,11 @@
 ---
 name: polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify
 desc: |
-  Kernel replay and statement-fidelity records for the Problem 1132 target,
-  with the Palomar registry's run, reported and not counted.
+  Kernel replay and statement-fidelity records for the two Problem 1132
+  theorems, with the Palomar registry's run of the first, reported and not
+  counted.
 created: 2026-12-02T23:06:00Z
-updated: 2026-12-05T10:40:20Z
+updated: 2026-12-07T22:41:48Z
 ---
 
 # polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify
@@ -23,7 +24,13 @@ Comparator runs are reported, not counted.
 kernel replay of the Problem 1132 target, and the compile of the
 second-question theorem.
 
+[[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/replay_receipt_2|replay_receipt_2]]: Successful pinned build, Comparator check against the corpus's own statement
+file, axiom check and empty-environment kernel replay of the second-question
+theorem, with a repeat of the first theorem's checks.
+
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity/_index|statement_fidelity/]]: Independent statement-fidelity review and grading for the Problem 1132 target.
+
+[[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity_2/_index|statement_fidelity_2/]]: Independent statement-fidelity review and grading for the Problem 1132 second-question theorem.
 
 ***
 
@@ -32,6 +39,11 @@ The records here check the formalization held in the
 replay receipt records its rebuild, Comparator's check of the target against
 `Challenge.lean`, its kernel replay from an empty environment and the compile
 of the second-question theorem. The statement-fidelity review compares the
-target with Problem 1132's Statement and Formulation and the claim page's
-Claim and Covers paragraphs. The registry record gives the Palomar registry's
-verification run of the same commit, reported and not counted.
+target with Problem 1132's Statement and Formulation and the Claim and Covers
+paragraphs of Plasma AI's claim page. The registry record gives the Palomar
+registry's verification run of the same commit, reported and not counted; that
+run compared only the first theorem. The second receipt and the second
+statement-fidelity record check the second-question theorem against the
+corpus's own statement file: the receipt records its Comparator check and kernel
+replay, and the review compares it with the problem's second question and part
+(ii) of Gu's claim.

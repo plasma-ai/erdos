@@ -12,7 +12,7 @@ parts:
 - asymptotic_formula
 - order_statistics
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T07:53:26Z
+updated: 2026-12-07T21:56:24Z
 ---
 
 # Problem 1162
@@ -154,5 +154,6 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|plasma_ai_2026_law_uniform_subgroup_orders]]
 - [[../library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/uniform_subgroup_order_laws|plasma_ai_2026_law_uniform_subgroup_orders / uniform_subgroup_order_laws]]
 - [[../library/group_theory/roneydougal_2025_subgroups_symmetric_groups_enumeration_asymptotic_properties/_index|roneydougal_2025_subgroups_symmetric_groups_enumeration_asymptotic_properties]]
+- [[../library/number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
 
 <!-- END problem library links -->

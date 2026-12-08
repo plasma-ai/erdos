@@ -5,7 +5,7 @@ desc: |
   Preserves the conference booklet, its local interpolation question, and its original random-walk questions.
 license: unstated
 created: 2026-09-05T06:59:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-07T21:56:35Z
 ---
 
 # Some of Paul's favorite problems (1999)
@@ -170,6 +170,25 @@ is on
 Read status: claims checked for item 1.22 (PDF pp. 3--4), read clause by
 clause on the page images; a 1999 statement that proves nothing.
 
+PDF p. 7, right leaf (read on the page image; the right leaf of PDF p. 7 is
+printed p. 11), Section 5 "Algebra", prints item 5.73, "(Erdős, Turán)
+Determine the number of all subgroups of $S_n$ at least asymptotically. Is
+there a statistical theorem on their order?" (the word "least" is cut at the
+scan's right edge after "leas"), the booklet's form of
+[[../wiki/problems/group_theory/E1162/_index|Problem 1162]] (erdosproblems.com
+asks to "Give an asymptotic formula for the number of subgroups of $S_n$"; its
+second sentence is the booklet's), and, directly below it, item 5.74,
+"(Erdős, Turán) Describe (by statistical means) the arithmetic structure of
+the orders of subgroups of $S_n$" (the word "structure" is divided at the
+scan's right edge after "struc"), the booklet's form of
+[[../wiki/problems/group_theory/E1163/_index|Problem 1163]], which
+erdosproblems.com gives in the same words. Item 5.72, directly above them and
+also credited to Erdős and Turán, asks for which $k$ the number of elements of
+$S_n$ of order $k$ is largest. Both are historical statements read clause by
+clause on the page image; no result page was made for them. Read status:
+claims checked for items 5.73 and 5.74 (PDF p. 7, right leaf), read on the
+page image.
+
 The remaining entries have not been systematically mapped to the modern
 problem numbers or checked against later literature. No complete extraction
 of the booklet is claimed.
@@ -216,7 +235,14 @@ p. 13, except item 7.94 on PDF p. 9, left leaf, printed p. 14),
 [[../wiki/problems/set_theory/E1169/_index|#1169]] (item 7.85),
 [[../wiki/problems/set_theory/E1174/_index|#1174]] (item 7.91),
 [[../wiki/problems/set_theory/E1176/_index|#1176]] (item 7.93) and
-[[../wiki/problems/set_theory/E1177/_index|#1177]] (item 7.94).
+[[../wiki/problems/set_theory/E1177/_index|#1177]] (item 7.94); and, from Section 5
+"Algebra" (PDF p. 7, right leaf),
+[[../wiki/problems/group_theory/E1162/_index|#1162]] (item 5.73: the number of all
+subgroups of $S_n$, and whether there is a statistical theorem on their
+order) and
+[[../wiki/problems/group_theory/E1163/_index|#1163]] (item 5.74: a description by
+statistical means of the arithmetic structure of the orders of subgroups of
+$S_n$).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

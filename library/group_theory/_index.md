@@ -3,7 +3,7 @@ name: group_theory
 title: "Group Theory"
 desc: "Sources filed under Group Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T10:40:20Z
+updated: 2026-12-07T22:30:40Z
 ---
 
 # Group Theory
@@ -88,8 +88,7 @@ replayed build and a graded statement review.
 
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|plasma_ai_2026_law_uniform_subgroup_orders/]]: Plasma AI's separate Lean development proving the order law of a uniformly
 random subgroup of the symmetric group and bounds on the number of distinct
-subgroup orders; accepted here on its replayed build and a graded statement
-review.
+subgroup orders; accepted here on its replayed build and two graded reviews.
 
 [[group_theory/pyber_1987_number_pairwise_non_commuting_elements_index/_index|pyber_1987_number_pairwise_non_commuting_elements_index/]]: Proves that a group with at most n pairwise non-commuting elements has
 centre of index at most c^n, answering questions of B. H. Neumann and
@@ -114,5 +113,8 @@ Explicit links to this subject's problems support these cross-references.
 
 - [[extremal_graph_theory/erdos_1997_some_unsolved_problems/_index|erdos_1997_some_unsolved_problems]]
   - [[../wiki/problems/group_theory/E0117/_index|E0117]]
+- [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
+  - [[../wiki/problems/group_theory/E1162/_index|E1162]]
+  - [[../wiki/problems/group_theory/E1163/_index|E1163]]
 
 <!-- END library subjects -->

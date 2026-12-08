@@ -2,9 +2,10 @@
 name: group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity
 desc: |
   Graded statement-fidelity review of the seven Problem 1163 targets, with a
-  second grade: verdict refutation-failed, the claim partial.
+  second grade: verdict refutation-failed, the claim found partial against a
+  Statement of which the problem page then adopted no reading.
 created: 2026-12-05T06:41:47Z
-updated: 2026-12-05T13:01:48Z
+updated: 2026-12-07T22:30:40Z
 ---
 
 # group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity
@@ -329,7 +330,20 @@ the problem page's account of the claim, and the source card's and result
 pages' sentences on review and replay say that this record and the card's
 replay receipt are filed; the source card and the claim page name the held
 commit, and they and the page of the distinct-order bounds report the credits
-that its files give. No other reviewed paragraph has changed.
+that its files give.
+
+Two reviewed paragraphs have since been rewritten, because the problem page now
+gives the Statement with a Formulation that reads the question as the first of
+the three readings, limit laws for the order of a uniformly random subgroup.
+The paragraph "Readings of Problem 1163" of the source card says so. The
+Covers paragraph of the claim page is written for that reading and records the
+claim as full; it keeps, word for word, the sentence on the orders $1$ and $3$
+and the clause on the seven Lean targets, as the grade of record gave them,
+and the sentence on item 5. This record examined neither
+paragraph as it now stands, and its finding that the claim is partial is a
+finding against the Statement as the problem page gave it at the freeze. The
+[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/full_scope/_index|full-scope record]]
+examines both as they now stand. No other reviewed paragraph has changed.
 
 ## What the record does not cover
 

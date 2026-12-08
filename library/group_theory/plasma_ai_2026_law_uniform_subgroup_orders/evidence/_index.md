@@ -5,15 +5,16 @@ desc: |
   repository's tree at the pinned commit, with statement-review inputs and
   this corpus's verification records.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T13:04:29Z
+updated: 2026-12-07T22:30:40Z
 ---
 
 # group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence
 
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|..]]
 
-[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/_index|verify/]]: Kernel replay and statement-fidelity records for the seven Problem 1163
-targets, with the Palomar registry's run, reported and not counted.
+[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/_index|verify/]]: Kernel replay, statement-fidelity and full-scope records for the seven
+Problem 1163 targets, with the Palomar registry's run, reported and not
+counted.
 
 ***
 
@@ -35,7 +36,16 @@ the problem page, this card, its result pages and the claim page, and the
 reviewer's assignment. The independent review and its two grades are filed
 under
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/statement_fidelity/_index|statement fidelity]]:
-the verdict is refutation-failed, and the claim is partial. The
+the verdict is refutation-failed, and the claim was found partial against a
+Statement of which the problem page then adopted no reading.
+`assets/full_scope/` holds the inputs of a second-cycle review of the claim as
+a full answer: `Challenge.lean`, `mathematical_subject.md`, cut from the
+problem page and the claim page as they stood once the problem page read the
+question by its Formulation, and the reviewer's assignment. That review and
+its grade are filed under
+[[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/full_scope/_index|full scope]]:
+the verdict is refutation-failed, and the four order laws are found to answer
+the question as the Formulation reads it. The
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/replay_receipt|build and replay receipt]]
 of 2026-12-05 is filed under `verify/` as well. The
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/verify/registry_record|registry record]]

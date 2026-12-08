@@ -8,7 +8,7 @@ desc: |
   order tends in total variation to an explicit finite law; stated and proved
   in the separate Lean formalization.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T10:40:20Z
+updated: 2026-12-07T21:56:35Z
 ---
 
 ***
@@ -137,9 +137,10 @@ no check here.
 
 **Bears on.**
 
-- [[../wiki/problems/group_theory/E1163/_index|Problem 1163]]: the first of the
-  readings that the problem page lists, the order of a uniformly random
-  subgroup; the page adopts no reading of the problem.
+- [[../wiki/problems/group_theory/E1163/_index|Problem 1163]]: the question as
+  the problem page's Formulation reads it, limit laws for the factorization of
+  the order of a uniformly random subgroup; the claim page records the four
+  items as a full answer in that reading.
 - [[../wiki/problems/group_theory/E1162/_index|Problem 1162]]: statements on
   the law of the order of a uniformly random subgroup, the object of the
   second question as that page reads it; whether they answer it is not

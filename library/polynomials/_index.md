@@ -3,7 +3,7 @@ name: polynomials
 title: "Polynomials"
 desc: "Sources filed under Polynomials, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-07T21:25:11Z
 ---
 
 # Polynomials
@@ -199,8 +199,9 @@ the circle and discrepancy rounding; bears on Problems 1150, 228 and 230.
 
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|plasma_ai_2026_nested_interpolation_nodes/]]: Plasma AI's separate Lean development proving that, for the prefixes of
 every sequence of distinct nodes in [-1, 1], the excess of the Lebesgue
-function over (2/pi) log n is unbounded on a comeager set; accepted here on
-its replayed build and a graded statement review.
+function over (2/pi) log n is unbounded on a comeager set, and, from a
+vendored array theorem, the almost-everywhere limsup bound; both checked here
+by kernel replay and graded statement reviews.
 
 [[polynomials/plasma_ai_2026_sum_squared_norms_lagrange_basis/_index|plasma_ai_2026_sum_squared_norms_lagrange_basis/]]: Plasma AI's separate Lean development for the sharp first-order asymptotic
 of the least interpolation integral of Problem 1131, a limit first proved on

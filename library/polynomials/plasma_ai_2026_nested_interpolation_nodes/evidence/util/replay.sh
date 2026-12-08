@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Rebuild Plasma AI's Problem 1132 formalization at its own pinned toolchain, check its
-# theorem with Comparator, and replay it in the Lean kernel from an empty environment: the
-# procedure the receipt in ../verify/ records.
+# theorem and its second-question theorem with Comparator, and replay both in the Lean kernel
+# from an empty environment: the procedure the receipts in ../verify/ record.
 #
 # usage: replay.sh WORKDIR [fetch|check]
 #   WORKDIR  a scratch folder outside the repository. It receives the extracted tree and its build,
@@ -15,8 +15,12 @@
 #            only to WORKDIR, the temporary folders and lake's and elan's caches. Build Comparator
 #            and lean4export; run Comparator with the tree's comparator.json before anything else
 #            builds Solution, as Comparator requires; run the Conjectures.io card's Replay.lean on
-#            the theorem; print its axioms and those of the second-question theorem, which
-#            the default build compiles; run the tree's own scripts/StatementCheck.lean.
+#            the theorem. Then copy ../assets/comparator/SecondQuestionChallenge.lean into
+#            the tree as Erdos1132/SecondQuestionChallenge.lean, run Comparator with
+#            ../assets/comparator/comparator.json before anything else builds
+#            Erdos1132.SecondQuestion, and replay the second-question theorem against that file.
+#            Build the default targets; print both theorems' axioms; run the tree's own
+#            scripts/StatementCheck.lean.
 #            Comparator's sandbox, landrun, runs only on Linux; elsewhere its own
 #            scripts/fake-landrun.sh stands in, and the run relies on build.sb.
 #   With neither, fetch and then check.
@@ -25,12 +29,13 @@ set -euo pipefail
 
 here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 assets=$here/../assets
+second=$assets/comparator
 repo=$(git -C "$here" rev-parse --show-toplevel)
 replay=$repo/library/number_theory/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/Replay.lean
 # the commit the archive was made from
 commit=62bb47d2a37462e6416a67465f900bfda8cbbb60
 targets=(Erdos1132.nested_unbounded_excess)
-# built by the default targets and outside the Comparator selection: its axioms are printed
+# outside the tree's Comparator selection: checked against the card's own statement file
 extra=Erdos1132.nested_sharp_limsup
 [ $# -ge 1 ] && [ $# -le 2 ] || {
     echo "usage: replay.sh WORKDIR [fetch|check]" >&2
@@ -105,7 +110,15 @@ check() {
         echo "== $(stamp) kernel replay of $target"
         (cd "$src" && run lake env lean --run "$replay" Solution Challenge "$target")
     done
-    echo "== $(stamp) build the default targets, which include the second-question theorem"
+    echo "== $(stamp) Comparator on $extra, against the card's statement file"
+    cp "$second/SecondQuestionChallenge.lean" "$src/Erdos1132/SecondQuestionChallenge.lean"
+    (cd "$src" && run env COMPARATOR_LANDRUN="$landrun" \
+        COMPARATOR_LEAN4EXPORT="$tools/lean4export/.lake/build/bin/lean4export" \
+        lake env "$tools/comparator/.lake/build/bin/comparator" "$second/comparator.json")
+    echo "== $(stamp) kernel replay of $extra"
+    (cd "$src" && run lake env lean --run "$replay" \
+        Erdos1132.SecondQuestion Erdos1132.SecondQuestionChallenge "$extra")
+    echo "== $(stamp) build the default targets"
     (cd "$src" && run lake build)
     {
         echo 'import Solution'

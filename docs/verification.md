@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-08T01:42:35Z
-updated: 2026-12-05T02:48:50Z
+updated: 2026-12-07T23:33:33Z
 ---
 
 # verification
@@ -814,6 +814,19 @@ everything the route needs.
    challenge statement, and a statement review of that declaration is filed
    beside it. The other problem's claim page rests on those two records and on
    the receipt, and says what the Lean theorem gives and what it does not.
+7. **A theorem the tree does not state.** Where the tree proves a theorem that
+   its own challenge does not state, or the tree has no challenge, the card's
+   `evidence/assets/comparator/` holds the corpus's own statement file for it,
+   which imports none of the tree's modules, and a Comparator configuration that
+   selects the theorem against that file. For that theorem, the file takes the
+   place of `Challenge.lean` in items 2 to 5, and the configuration the place of
+   the tree's own `comparator.json`: the script copies the file into the tree
+   and runs Comparator with the configuration before anything else builds the
+   solution module it names, and the replay compares the target with the file.
+   The file's author is neither the reviewer nor the grader. Where the card
+   already holds a receipt and a statement review, they stay as they are, and
+   the theorem's records take the next ordinals (`replay_receipt_2.md`,
+   `statement_fidelity_2/`; [[anatomy]] "Naming").
 
 A claim page that reports someone else's kernel check names the Lean toolchain
 of the checked artifact. A kernel accepts what its own version accepts, so a

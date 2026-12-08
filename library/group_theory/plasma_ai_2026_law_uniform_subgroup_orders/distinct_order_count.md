@@ -6,7 +6,7 @@ desc: |
   is eventually at least ((log 2)^2/4) sqrt(n/log n) and at most
   125 sqrt(n/log n); stated and proved in the separate Lean formalization.
 created: 2026-12-05T05:46:45Z
-updated: 2026-12-05T10:40:20Z
+updated: 2026-12-07T21:56:35Z
 ---
 
 ***
@@ -97,7 +97,7 @@ source cites them and were not read here.
 
 **Bears on.**
 
-- [[../wiki/problems/group_theory/E1163/_index|Problem 1163]]: the second of
-  the readings that the problem page lists, the set of subgroup orders; the
-  bounds give the order of magnitude of $\log|D_n|$ and nothing on which
-  divisors of $n!$ are orders. The page adopts no reading of the problem.
+- [[../wiki/problems/group_theory/E1163/_index|Problem 1163]]: the set of
+  subgroup orders, a reading proposed in the erdosproblems.com discussion and
+  not the one the problem page adopts; the bounds give the order of magnitude
+  of $\log|D_n|$ and nothing on which divisors of $n!$ are orders.

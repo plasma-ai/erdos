@@ -4,11 +4,12 @@ title: Nested interpolation nodes
 desc: |
   Plasma AI's separate Lean development proving that, for the prefixes of
   every sequence of distinct nodes in [-1, 1], the excess of the Lebesgue
-  function over (2/pi) log n is unbounded on a comeager set; accepted here on
-  its replayed build and a graded statement review.
+  function over (2/pi) log n is unbounded on a comeager set, and, from a
+  vendored array theorem, the almost-everywhere limsup bound; both checked here
+  by kernel replay and graded statement reviews.
 license: Apache-2.0
 created: 2026-12-02T23:06:00Z
-updated: 2026-12-05T10:40:20Z
+updated: 2026-12-07T22:41:48Z
 ---
 
 # Nested interpolation nodes
@@ -22,7 +23,7 @@ this corpus's verification records.
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/nested_sharp_limsup|nested_sharp_limsup]]: For the prefixes of every sequence of distinct nodes in [-1, 1], the limsup
 of L_n(x)/log n is at least 2/pi for almost every x in (-1, 1); compiled in
 the separate Lean formalization as a specialization of an earlier array
-theorem, outside its Comparator selection.
+theorem, and checked here against a statement file of the corpus's own.
 
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/nested_unbounded_excess|nested_unbounded_excess]]: For the prefixes of every sequence of distinct nodes in [-1, 1], the excess
 of the Lebesgue function over (2/pi) log n is unbounded above at every point
@@ -83,7 +84,9 @@ The default build also compiles `Erdos1132.nested_sharp_limsup`, in
 $\limsup_n L_n(x)/\log n\ge2/\pi$ for Lebesgue-almost every $x\in(-1,1)$. It
 specializes to the prefixes of a sequence the array theorem
 `Anonymous1132.ae_lebesgue_limsup` of the vendored archive. It is outside the
-Comparator selection.
+tree's Comparator selection, so this corpus checks it against a statement file
+of its own, written from Mathlib alone and held as
+`evidence/assets/comparator/SecondQuestionChallenge.lean`.
 
 Both statements concern the first $n$ terms of one sequence. Neither addresses
 triangular arrays whose rows are chosen independently, the setting of Erdős's
@@ -145,12 +148,19 @@ records its own successful pinned build, Comparator and empty-environment kernel
 replay of the compared target, and that the second theorem compiled with the
 same three axioms. The
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity/grade|graded fresh-context statement review]]
-found the compared target faithful to the claim. These records support
-acceptance of the first theorem, without a numerical tier. They accept nothing
-for the second theorem, which no statement review covers. The Palomar registry
-also rebuilt this commit in its sandbox and ran Comparator against
-`Challenge.lean`; the Lean and nanoda kernels accepted the compared target with
-the three standard axioms (entry PALOMAR-2026-12-03-000010, version 1). The
+found the compared target faithful to the claim. The
+[[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/replay_receipt_2|second receipt]]
+records Comparator's check of the second theorem against the corpus's own
+statement file and its empty-environment kernel replay, and a
+[[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity_2/grade|second graded review]]
+found it faithful to the second question for the prefixes of a sequence and to
+part (ii) of Gu's claim read for such rows. These records support acceptance of
+the first theorem as Plasma AI's claim and of the second as Gu's, without a
+numerical tier. The Palomar registry also rebuilt this commit in its sandbox and
+ran Comparator against `Challenge.lean`; the Lean and nanoda kernels accepted
+the compared target with the three standard axioms (entry
+PALOMAR-2026-12-03-000010, version 1). That run did not compare the second
+theorem. The
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/registry_record|registry record]]
 states what that run checked; it and the source metadata's own Comparator runs
 are reported there, not counted.
@@ -170,4 +180,5 @@ independent statement review and the mechanical verification linked above.
 - [[../wiki/problems/polynomials/E1132/_index|Problem 1132]]: the first
   question, read with one absolute constant for every sequence, is answered
   yes with the constant $0$; the second question's bound for the prefixes of a
-  sequence is compiled from the earlier array theorem.
+  sequence is proved from the earlier array theorem, the evidence on which
+  Gu's claim is accepted.

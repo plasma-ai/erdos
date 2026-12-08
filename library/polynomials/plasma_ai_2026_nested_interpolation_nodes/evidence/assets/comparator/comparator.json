@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Erdos1132.SecondQuestionChallenge",
+  "solution_module": "Erdos1132.SecondQuestion",
+  "theorem_names": ["Erdos1132.nested_sharp_limsup"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

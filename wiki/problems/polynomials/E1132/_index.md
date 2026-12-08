@@ -9,10 +9,11 @@ desc: |
 tags:
 - Analysis
 - Polynomials
-status: open
-claim: none
+status: solved
+claim: proved
+parts: [uniform_constant, almost_everywhere]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-08T03:57:42Z
 ---
 
 # Problem 1132
@@ -67,30 +68,34 @@ question for an arbitrary triangular array, of which the Statement's single
 sequence is a special case; for non-nested arrays Gu's companion note claims
 the answer no.
 
-**Status.** Bloom's catalog labeled the problem OPEN (page last edited 01 April
-2026). The derived standing in the frontmatter is open. The tab carried one
-proof claim, submitted as full, by Qiyuan Gu (using GPT-6 Astra, GPT-5.6 Sol,
-Claude Opus 5, as the tab writes it). It was posted 2026-09-05 with a Zenodo
-write-up. It claims the almost-everywhere $\limsup$ bound as asked. It also
-claims the first question with a constant that may depend on the point $x$. A
-companion note by the same claimant states that for a non-nested triangular
-array no constant uniform in the array can serve. For a single sequence, as the
-Statement is posed, Gu's documents do not settle the uniform reading. A comment
-on the claim objects that only the weaker, point-dependent variant is answered.
-The Statement does not fix the dependence of the $O(1)$ term, a point Tao
-[Ta26b] had already raised. In the reading of the Formulation the claim would
-settle only the second question. It is recorded, unadopted, as a partial claim
-on [[problems/polynomials/E1132/claims/2026_09_05_gu|its claim page]]. Tao
-[Ta26b] proves, for every $\omega(n)\to\infty$, a dense set of $x$ with
-$L_n(x)\ge\frac2\pi\log n-\omega(n)$ for infinitely many $n$. This falls short
-of the constant the question asks for. A second partial claim,
+**Status.** Solved, with the first question read as the Formulation reads it:
+both answers are yes. For the first question,
 [[problems/polynomials/E1132/claims/2026_12_01_plasma_ai|Plasma AI's Lean-checked theorem]],
-public since 2026-12-01, claims that constant for a single sequence: the excess
-$L_n(x)-\frac2\pi\log n$ is unbounded above on a comeager subset of $(-1,1)$, so
-the first question, in the reading of the Formulation, has the answer yes with
-the constant $0$. That claim is accepted: this corpus built its Lean proof and
-replayed it in the kernel on 2026-12-02, and a graded statement review found
-that the Lean statement says what the claim says.
+public since 2026-12-01, shows that for every sequence of distinct nodes the
+excess $L_n(x)-\frac2\pi\log n$ is unbounded above on a comeager subset of
+$(-1,1)$, so that the constant $0$ serves. For the second, the
+almost-everywhere $\limsup$ bound is Qiyuan Gu's, from a Zenodo write-up
+posted on the erdosproblems.com proof-claims tab on 2026-09-05 (using GPT-6
+Astra, GPT-5.6 Sol, Claude Opus 5, as the tab writes it); it is accepted for
+the prefixes of a sequence, which is the question as asked, on a Lean proof
+checked here that applies the array theorem of the claimant's Lean archive
+([[problems/polynomials/E1132/claims/2026_09_05_gu|its claim page]]). Each
+claim is accepted on this corpus's build and kernel replay of its Lean proof
+and a graded statement review, as its claim page states. The parts are
+`uniform_constant`, the first question in the reading of the Formulation, and
+`almost_everywhere`, the second. Gu's claim was submitted as full. It also
+claims the first question with a constant that may depend on the point $x$,
+and a companion note by the same claimant states that for a non-nested
+triangular array no constant uniform in the array can serve. For a single
+sequence, as the Statement is posed, Gu's documents do not settle the uniform
+reading: a comment on the claim objects that only the weaker, point-dependent
+variant is answered, and the Statement does not fix the dependence of the
+$O(1)$ term, a point Tao [Ta26b] had already raised. So in the reading of the
+Formulation the claim settles only the second question. Tao [Ta26b] proves,
+for every $\omega(n)\to\infty$, a dense set of $x$ with
+$L_n(x)\ge\frac2\pi\log n-\omega(n)$ for infinitely many $n$, which falls
+short of the constant the first question asks for. Bloom's catalog labeled the
+problem OPEN (page last edited 01 April 2026), before either claim.
 
 **Source.** [erdosproblems.com/1132](https://www.erdosproblems.com/1132),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1132,
@@ -114,15 +119,16 @@ https://www.erdosproblems.com/1132.
 **Formalization.** On 2026-10-07 no formal-conjectures statement file existed
 for the problem, and the erdosproblems.com page reported no formalized
 statement. The claimant's Zenodo record carries a Lean 4 archive said to
-formalize the claimed theorems, linked from the claim page; as a whole it is
-not built or audited in this repository. Plasma AI's separate Lean development
+formalize the claimed theorems, linked from the claim page; as a whole it is not
+built or audited in this repository. Plasma AI's separate Lean development
 ([[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|card]])
-states the unbounded-excess theorem from Mathlib alone and proves it. It
-vendors 88 modules of that archive, ported to its toolchain, and its build
-compiles the almost-everywhere bound for the prefixes of a sequence from the
-archive's array theorem. Its documentation says that its definition of the
-Lebesgue function follows a formal-conjectures statement file for the problem;
-that file was not opened here.
+states the unbounded-excess theorem from Mathlib alone and proves it. It vendors
+88 modules of that archive, ported to its toolchain, and proves the
+almost-everywhere bound for the prefixes of a sequence from the archive's array
+theorem. Its own statement file does not state that bound; this corpus checks it
+against a statement file of its own, held on the card. Its documentation says
+that its definition of the Lebesgue function follows a formal-conjectures
+statement file for the problem; that file was not opened here.
 
 ## Current assessment
 
@@ -130,11 +136,11 @@ that file was not opened here.
 2026).** For one infinite sequence of nodes in $[-1,1]$, with $L_n$ the Lebesgue
 function of its first $n$ terms: must some $x\in(-1,1)$ have
 $L_n(x)>\frac2\pi\log n-O(1)$ for infinitely many $n$, and is
-$\limsup L_n(x)/\log n\ge2/\pi$ for almost every $x$? OPEN. The first
-question is read, as the Formulation records, with one absolute constant.
-The rows of $L_n$ are nested, so the Statement is a special case of Erdős's
-question for an arbitrary triangular array in [Er67], and results for arrays
-transfer to it while counterexamples built from non-nested arrays do not.
+$\limsup L_n(x)/\log n\ge2/\pi$ for almost every $x$? Bloom's catalog labeled it
+OPEN. The first question is read, as the Formulation records, with one absolute
+constant. The rows of $L_n$ are nested, so the Statement is a special case of
+Erdős's question for an arbitrary triangular array in [Er67], and results for
+arrays transfer to it while counterexamples built from non-nested arrays do not.
 
 **Known results.** The erdosproblems.com commentary records that a result of
 Bernstein [Be31] implies that the set of $x$ with
@@ -146,7 +152,7 @@ proved, for every $\omega(n)\to\infty$, a dense set of $x$ with
 $L_n(x)\ge\frac2\pi\log n-\omega(n)$ for infinitely many $n$, which falls
 short of a constant loss.
 
-**Claims.** Two partial claims, the first pending and the second accepted. The
+**Claims.** Two partial claims, both accepted, one for each question. The
 first is [[problems/polynomials/E1132/claims/2026_09_05_gu|Gu 2026]], a Zenodo
 write-up submitted to the erdosproblems.com proof-claims tab on 2026-09-05,
 produced with GPT-6 Astra, GPT-5.6 Sol and Claude Opus 5 as the tab discloses.
@@ -156,9 +162,19 @@ a point-dependent constant; a companion note states that for non-nested arrays
 no constant independent of the array can serve. It claims the second question.
 Whether one absolute constant serves for a single sequence, the first question
 as the Formulation reads it, is settled by neither document, and a comment on
-the claim objects that only the point-dependent variant is answered. The claim
-is neither reviewed nor refereed; the claimant's Lean 4 archive as a whole is
-not built or audited in this repository.
+the claim objects that only the point-dependent variant is answered. The
+write-up is not refereed, and no outside review of it is known. Its
+almost-everywhere bound is accepted here for the prefixes of a sequence, the
+second question as asked, on the Lean proof of the development described
+below, which applies the array theorem of the claimant's Lean archive. This
+corpus checked that proof against a statement file of its own and replayed it
+from an empty kernel environment on 2026-12-07
+([[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/replay_receipt_2|receipt]]),
+and a
+[[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity_2/grade|graded statement review]]
+of the same day found that the Lean statement says what the second question
+asks. Part (i), the bound for non-nested arrays and the companion note are not
+covered, and the rest of the claimant's archive is not built or audited here.
 
 The second is
 [[problems/polynomials/E1132/claims/2026_12_01_plasma_ai|Plasma AI 2026]], a
@@ -177,15 +193,14 @@ kernel environment on 2026-12-02
 a
 [[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/evidence/verify/statement_fidelity/grade|graded statement review]]
 of the same day found that its Lean statement says what the claim says, and the
-claim is accepted on that basis. The same build compiles the almost-everywhere
-bound of the second question for the prefixes of a sequence, as a specialization
-of the array theorem in the vendored modules; that is evidence for Gu's claim,
-whose standing is unchanged here.
+claim is accepted on that basis. The same development proves the
+almost-everywhere bound of the second question for the prefixes of a sequence,
+as a specialization of the array theorem in the vendored modules; that theorem
+is the evidence for Gu's claim.
 
-The second claim is accepted and the first is not, and both are partial, so the
-derived standing is `open`. The two claims cover one question each. Were both
-accepted, and the Statement's two questions listed as the parts of the problem,
-the standing would derive `solved`; neither step is taken here.
+The problem lists its two questions as parts, and each accepted claim settles
+one of them, so the derived standing is `solved`. Bloom's catalog labeled the
+problem OPEN on a page last edited before either claim.
 
 **Search scope.** The erdosproblems.com problem page and its proof-claims
 tab with its one claim and one comment; the community database at
@@ -194,7 +209,8 @@ formal-conjectures tree; the Zenodo record's version 9 and its companion
 note; Tao's arXiv preprint through its card. On 2026-12-02 Plasma AI's Lean
 development was read as its
 [[../library/polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|card]]
-records; no search was made that day.
+records; no search was made that day, nor on 2026-12-07, when its second
+theorem was checked.
 
 ## Category, measure, and nested nodes
 

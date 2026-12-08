@@ -3,7 +3,7 @@ name: research/methods/subgroup_counting_interfaces
 title: Counting scale and conditioning for random subgroups
 desc: Exact consequences and limitations of the Roney-Dougal–Tracey statements for subgroup counts and order statistics.
 created: 2026-10-14T12:38:34Z
-updated: 2026-10-14T12:38:34Z
+updated: 2026-12-07T21:56:24Z
 ---
 
 ***
@@ -65,8 +65,10 @@ to one. Under the unrestricted wording “a statistical theorem” this is
 a response to the second question of Problem 1162, at the source's
 standing. It gives no limit law for the entire order, the narrower
 formulation chosen on that problem page.
+The wording of
 [[problems/group_theory/E1163/_index|Problem 1163]] leaves the meaning of
-a complete statistical description unspecified; the sampling measure and
-statistic here are explicit. Understanding the odd part of $|H|$ remains
-a separate question, with no unconditional 2-group reduction from these
-statements.
+a complete statistical description unspecified, and its page reads it as
+asking for limit laws for the factorization of $|H|$ under the same
+sampling measure; the sampling measure and statistic here are explicit.
+Understanding the odd part of $|H|$ remains a separate question, with no
+unconditional 2-group reduction from these statements.

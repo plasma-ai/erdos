@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-09T01:37:36Z
 ---
 
 # Problem 274
 
 [[problems/covering_systems/_index|..]]
 
-[[problems/covering_systems/E0274/claims/_index|claims/]]: The 6 claim pages of Problem 274, one per claimant's result; the problem's standing derives from them.
+[[problems/covering_systems/E0274/claims/_index|claims/]]: The 7 claim pages of Problem 274, one per claimant's result; the problem's standing derives from them.
 
 ***
 

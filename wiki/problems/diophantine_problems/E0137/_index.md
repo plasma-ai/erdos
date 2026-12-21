@@ -7,15 +7,17 @@ desc: |
 tags:
 - Number theory
 - Powerful numbers
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 137
 
 [[problems/diophantine_problems/_index|..]]
+
+[[problems/diophantine_problems/E0137/claims/_index|claims/]]: The 1 claim page of Problem 137. The problem's standing derives from it.
 
 ***
 
@@ -23,7 +25,9 @@ updated: 2026-10-08T14:17:37Z
 $p^2\mid N$. Let $k\geq 3$. Can the product of any $k$ consecutive positive
 integers ever be powerful?
 
-**Status.** Open.
+**Status.** Claimed.
+[[problems/diophantine_problems/E0137/claims/2026_12_15_an|Xiru An]]
+claims a negative answer for all $k\ge3$.
 
 **Source.** [erdosproblems.com/137](https://www.erdosproblems.com/137), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #137,
@@ -43,14 +47,34 @@ https://www.erdosproblems.com/137.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/137.lean).
+An's
+[[../library/diophantine_problems/an_2026_powerful_products_consecutive_integers/erdos_137|Lean theorem]]
+claims to exclude a powerful block on $(n,n+k]$ for natural
+$n$ and $k\ge3$. The start $n+1$ ranges over all positive integers.
 
-## Progress
+## Current assessment
 
-Not yet compiled.
+A prime occurring once in one term can divide another, so excluding blocks
+of individually powerful terms would not suffice. An's
+[[../library/diophantine_problems/an_2026_powerful_products_consecutive_integers/theorem_1|Theorem 1]]
+claims a prime occurring exactly once in the entire product. This would
+be sharp in length, since $8\cdot9=2^3 3^2$ is powerful.
+
+The papers and Lean entry statements examined on 2026-12-20 use spectral
+height estimates and finite computations. The proofs and their imported
+results have not been independently verified here.
 
 ## Known Results
 
-Not yet compiled.
+[[../library/diophantine_problems/erdos_1975_product_consecutive_integers_is_never_power/theorem_1|Erdős and Selfridge]]
+exclude perfect powers for every length at least two. A powerful number
+need not be a perfect power, as $8\cdot9$ illustrates. An's
+[[../library/diophantine_problems/an_2026_powerful_products_consecutive_integers/theorem_2|triple classification]]
+claims that only the centers $2,3,49$ yield triples with no prime greater
+than three occurring exactly once. The paper uses this for lengths through
+$12$, a separate search through $17$ and a comparison on the whole block
+for lengths at least $18$. The Lean argument starts the latter comparison
+at $13$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -58,6 +82,7 @@ Not yet compiled.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/diophantine_problems/an_2026_powerful_products_consecutive_integers/_index|an_2026_powerful_products_consecutive_integers]]
 - [[../library/diophantine_problems/erdos_1975_product_consecutive_integers_is_never_power/_index|erdos_1975_product_consecutive_integers_is_never_power]]
 - [[../library/diophantine_problems/erdos_1975_product_consecutive_integers_is_never_power/conjecture_p292|erdos_1975_product_consecutive_integers_is_never_power / conjecture_p292]]
 - [[../library/diophantine_problems/erdos_1975_product_consecutive_integers_is_never_power/theorem_2|erdos_1975_product_consecutive_integers_is_never_power / theorem_2]]

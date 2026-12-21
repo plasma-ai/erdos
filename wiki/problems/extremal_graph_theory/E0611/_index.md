@@ -2,21 +2,23 @@
 name: problems/extremal_graph_theory/E0611
 title: Problem 611
 desc: |
-  Asks whether cliques of at least $cn$ vertices force a sublinear clique
-  transversal $\tau$, and which clique size $k_c(n)$ forces $\tau<(1-c)n$. Open;
-  by 1992, $k_c(n)\ge n^{c'/\log\log n}$ for infinitely many $n$, and
-  $\tau\le n-\sqrt{kn}$ with small exceptions if cliques exceed $k$ vertices.
+  Asks whether large maximal cliques force small transversals. Cinna Davis
+  claims linear counterexamples for every fixed $0<c<1$ and a linear
+  threshold $k_c(n)$ for every such $c$.
 tags:
 - Graph theory
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T21:56:47Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 611
 
 [[problems/extremal_graph_theory/_index|..]]
+
+[[problems/extremal_graph_theory/E0611/claims/_index|claims/]]: The 1 claim page of Problem 611, one per claimant's result. The
+problem's standing derives from it.
 
 ***
 
@@ -45,40 +47,14 @@ once $n$ is large in terms of $c$ and $\varepsilon$); the second asks for the
 least $k$ such that cliques of at least $k$ vertices force $\tau(G)<(1-c)n$, the
 $n-cn$ clause, as a function of $n$ for fixed $c$. The graphs problem collection
 page erdosproblems.com links states the first question in the same words with
-Erdős's 1994 collection as its source. The page-level status describes both
-questions; neither is answered.
+Erdős's 1994 collection as its source.
 
-**Status.** Open, the erdosproblems.com label. No source answering either
-question for arbitrary graphs was found in the search whose scope the Current
-assessment records. This is a bounded negative finding, not a certificate of
-openness. Erdős, Gallai and Tuza (Discrete Math. 108 (1992), refereed) give the
-following. For the second question, $k_c(n)\ge n^{c'/\log\log n}$ for some
-$c'>0$ and infinitely many $n$. This is their Theorem 5, an infinite sequence of
-graphs whose cliques all have at least $n^{c/\log\log n}$ vertices with
-$\tau(G)\ge n-o(n)$. Their Theorem 2 gives $\tau(G)\le n-\sqrt{kn}$ when every
-clique has more than $k$ vertices and $n\ge k+2$, the $5$-cycle excepted. Its
-elementary consequence $k_c(n)\le\lfloor c^2n\rfloor+2$ for large $n$ is written
-out below. So $k_c(n)$ lies between a slowly growing power of $n$, along an
-infinite sequence of $n$, and a linear function. The paper itself says (p. 280)
-that "no upper bounds on $k(n)$ are known as sufficient conditions insuring a
-small clique-transversal number". For the first question, the same theorem gives
-only a linear saving, $\tau(G)\le(1-\sqrt c+o(1))n$ when every clique has at
-least $cn$ vertices. Nothing found gives $o(n)$ for arbitrary graphs.
-
-Four further sources answer the first question, or give a constant-fraction
-bound, inside restricted graph classes only, as the Current assessment records.
-Tuza (1990) treats strongly chordal graphs, where $\tau(G)\le n/r(G)$ with
-$r(G)$ the least order of a maximal clique, so cliques of at least $cn$ vertices
-give $\tau(G)\le1/c$. Bacsó, Gravier, Gyárfás, Preissmann and Sebő (2004) work
-through clique colorings. Bacsó and Tuza (2009) treat subcubic and claw-free
-graphs of maximum degree at most four. Cooper, Grzesik and Král' (2018) treat
-chordal graphs. None of them bears on arbitrary graphs. erdosproblems.com's
-third statement is that $\tau(G)=1$ once every clique has at least
-$n+3-2\sqrt n$ vertices, which erdosproblems.com and the paper call best
-possible. It is attested by the paper's Note added in proof (p. 288: proved
-"with B. Bollobás in Oberwolfach, 1990", the threshold printed as
-$n+3-\lceil2\sqrt n\rceil$), and no published proof was located. Small graphs
-written out below witness its sharpness for $4\le n\le7$.
+**Status.**
+[[problems/extremal_graph_theory/E0611/claims/2026_12_11_davis|Cinna Davis]]
+claims a negative answer. For each $0<c<1$ and every sufficiently large
+$n$, the claimed examples have all maximal cliques of size at least $cn$
+and $\tau(G)\ge\delta_c n$ for a constant $\delta_c>0$. Davis also claims
+$k_c(n)=\Theta_c(n)$, leaving the sharp constant open.
 
 **Source.** [erdosproblems.com/611](https://www.erdosproblems.com/611),
 accessed 2026-09-19: the problem page (OPEN,
@@ -147,16 +123,34 @@ Erdős Problem #611, https://www.erdosproblems.com/611, accessed 2026-09-19.
   Proposition 9, as numbered in the arXiv version. Library home:
   [[../library/extremal_graph_theory/cooper_et_al_2016_optimal_size_clique_transversals_chordal_graphs/_index|cooper_et_al_2016_optimal_size_clique_transversals_chordal_graphs]].
 
-**Formalization.** None. The formal-conjectures repository has no file
-`ErdosProblems/611.lean` (main, 2026-09-19); the erdosproblems.com page records
-no formalized statement; the community database (teorth/erdosproblems,
-`data/problems.yaml`) records the problem open (last update 31 August 2025),
-unformalized, with no formalized statement and no OEIS entry.
+**Formalization.**
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/611.lean)
+states both questions. The Lean project maintained by Hong Haomiao claims
+both answers in
+[[../library/extremal_graph_theory/hong_2026_erdos_611_lean/erdos_611_all_targets|JSP496.erdos_611_all_targets]].
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-19).** The statement
-above; OPEN. The commentary attributes the problem to Erdős, Gallai and Tuza
+Davis's
+[[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_611_linear_transversals|construction]]
+works in the complement. An independent set maximal under inclusion
+corresponds to a maximal clique on exactly the same vertices. The aim is
+to keep all these sets large while ensuring that every small proposed
+transversal misses one. Davis places many graphs on the same grid of
+vertices and uses random permutations to handle all proposed transversals
+simultaneously.
+
+The
+[[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_611_threshold|second argument]]
+uses a feature of the first construction at $c=1/2$. The complement of the
+clique example has a bounded number of independent parts. Davis arranges
+copies on a fixed hypergraph to obtain other examples with all maximal
+cliques of size at least $\epsilon_c n$ but $\tau(G)>(1-c)n$. This would
+rule out every sublinear threshold. The linear upper bound follows already
+from Erdős, Gallai and Tuza.
+
+**The question (erdosproblems.com formulation of 2026-09-19).** The
+commentary attributes the problem to Erdős, Gallai and Tuza
 [EGT92] and credits them, for the second question, with
 $k_c(n)\ge n^{c'/\log\log n}$ for some $c'>0$ and with
 $\tau(G)\le n-(kn)^{1/2}$ when every clique has at least $k$ vertices; it
@@ -277,9 +271,10 @@ equals $\tau(G)$ whenever every maximal clique has at least two vertices.
   Proposition 9; for chordal $G$ with $r(G)\ge cn\ge4$ this is below $(1-c)n$
   when $c\le5/7$, a constant fraction and no sublinear bound.
 
-**Search scope.** None of the routes below found an answer
-to either question for arbitrary graphs, an improvement of the bounds above,
-or a proof claim.
+**Search scope.** The two statements and proof outlines in Davis's
+collection, the announcement in issue 830 and the Lean targets and final
+declarations were read on 2026-12-20. Neither proof was verified here.
+The earlier search covered the following sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab,
   accessed 2026-09-19; the formal-conjectures repository (main, 2026-09-19; no
@@ -303,21 +298,16 @@ or a proof claim.
 Not searched: MathSciNet, zbMATH, Google Scholar, Semantic Scholar, X. Not
 held: [Er94], [Er99], any publication of the Note's theorem.
 
-**Remaining gaps.** (1) The first question is untouched: no sublinear bound
-for cliques of linear size in arbitrary graphs (the class-restricted results
-above do not reach them), and no construction refuting it; reopening
-condition: either. (2) $k_c(n)$ lies between $n^{c'/\log\log n}$, for
-infinitely many $n$, and $\lfloor c^2n\rfloor+2$; the paper's own suggestion,
-the case $k(n)=n^\alpha$, has no result in the sources read. (3) The
-$\tau=1$ threshold has no published proof located; erdosproblems.com's two keys
-[Er94] and [Er99], which may carry it or restate the problem, are not held (no
-open copy identified). (4) Proof coverage: Theorems 2 and 5 at claims checked
-with proofs read for structure; the two consequences above are elementary and
-unreviewed; the Note's threshold has sharpness witnesses for $n\le7$ and no
-located proof. (5) There is no Lean statement of the problem.
+**Remaining gaps.** Davis gives no sharp constant for $k_c(n)$. The
+earlier search located no published proof of the $\tau=1$ threshold.
+The two consequences of Theorem 2 above are elementary and unreviewed.
 
 ## Known results
 
+- [[problems/extremal_graph_theory/E0611/claims/2026_12_11_davis|Davis (2026)]]
+  claims that graphs with all maximal cliques of size at least $cn$ can
+  require a linear transversal and that $k_c(n)=\Theta_c(n)$ for each
+  fixed $0<c<1$.
 - [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/problem_2|Erdős--Gallai--Tuza 1992, Problem 2]]:
   the question in the paper's words, with its remark (p. 280) that "no upper
   bounds on $k(n)$ are known as sufficient conditions insuring a small
@@ -355,6 +345,9 @@ located proof. (5) There is no Lean statement of the problem.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_611_linear_transversals|davis_2026_solved_conjectures / erdos_611_linear_transversals]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_611_threshold|davis_2026_solved_conjectures / erdos_611_threshold]]
 - [[../library/extremal_graph_theory/bacso_et_al_2004_coloring_maximal_cliques_graphs/_index|bacso_et_al_2004_coloring_maximal_cliques_graphs]]
 - [[../library/extremal_graph_theory/bacso_et_al_2004_coloring_maximal_cliques_graphs/corollary_5|bacso_et_al_2004_coloring_maximal_cliques_graphs / corollary_5]]
 - [[../library/extremal_graph_theory/bacso_et_al_2004_coloring_maximal_cliques_graphs/corollary_6|bacso_et_al_2004_coloring_maximal_cliques_graphs / corollary_6]]
@@ -372,6 +365,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/problem_2|erdos_1992_covering_cliques_graph_vertices / problem_2]]
 - [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/theorem_2|erdos_1992_covering_cliques_graph_vertices / theorem_2]]
 - [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/theorem_5|erdos_1992_covering_cliques_graph_vertices / theorem_5]]
+- [[../library/extremal_graph_theory/hong_2026_erdos_611_lean/_index|hong_2026_erdos_611_lean]]
+- [[../library/extremal_graph_theory/hong_2026_erdos_611_lean/erdos_611_all_targets|hong_2026_erdos_611_lean / erdos_611_all_targets]]
 - [[../library/extremal_graph_theory/joret_2021_tight_bounds_clique_chromatic_number/_index|joret_2021_tight_bounds_clique_chromatic_number]]
 - [[../library/extremal_graph_theory/tuza_1990_covering_all_cliques_graph/_index|tuza_1990_covering_all_cliques_graph]]
 - [[../library/extremal_graph_theory/tuza_1990_covering_all_cliques_graph/proposition_10|tuza_1990_covering_all_cliques_graph / proposition_10]]

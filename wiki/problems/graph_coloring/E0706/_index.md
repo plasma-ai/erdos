@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 706
@@ -88,11 +88,13 @@ two distinct points whose distance lies in $A$, of chromatic number at most
 $r^C$. Its docstring reads $L(r)\le r^{O(1)}$ that way and notes that small
 $r$ must be excluded, since $L(1)\ge5$. It is tagged as an open research
 question, its proof is `sorry`, and "Estimate $L(r)$" is not formalized. A
-proof of its negation answers the question no. The claim pages record two
-such proofs in Lean, neither built here: Howe, Huffman, Kohlmeyer and
-Kruer's `Erdos706.Audit.original_problem_negative`, on Galán's claim page,
-and Bass's `OAI.Soifer.erdos706_original_negative`. The erdosproblems.com
-page, as cached on 5 September 2026, showed no formalized statement.
+proof of its negation answers the question no. Four Lean developments
+state that negation. Howe, Huffman, Kohlmeyer and Kruer, Mira Leung and
+the account KirAnRumyantsev1 are credited on
+[[problems/graph_coloring/E0706/claims/2026_11_04_galan|Galán's claim page]].
+Bass states it as `OAI.Soifer.erdos706_original_negative`. None was built
+here. The erdosproblems.com page, as cached on 5 September 2026, showed
+no formalized statement.
 
 ## Current assessment
 
@@ -183,6 +185,10 @@ Hexagon beyond those queries, X, erdosproblems.com after the cache, the
 Justin Sun Prize catalog beyond that pull request, Conjectures.io, the Palomar
 registry beyond those lists and searches, or GitHub's code search, and it
 does not show that no other claim exists.
+
+The statements in Leung's Palomar submission and in the Left to Solve
+submission were read on 20 December 2026. Both concern the polynomial
+question. Neither states Galán's quantitative lower bound.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -193,6 +199,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/discrete_geometry/erdos_1981_applications_graph_theory_combinatorial_methods_number/_index|erdos_1981_applications_graph_theory_combinatorial_methods_number]]
 - [[../library/discrete_geometry/erdos_1981_applications_graph_theory_combinatorial_methods_number/unit_distance_graphs_p142|erdos_1981_applications_graph_theory_combinatorial_methods_number / unit_distance_graphs_p142]]
 - [[../library/discrete_geometry/openai_2026_euclidean_plane_not_five_colorable/_index|openai_2026_euclidean_plane_not_five_colorable]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_706|leung_2026_formal_conjectures_proofs / erdos_706]]
 - [[../library/graph_coloring/akhiiarov_2025_lower_bounds_independence_numbers_distance_graphs/_index|akhiiarov_2025_lower_bounds_independence_numbers_distance_graphs]]
 - [[../library/graph_coloring/akhiiarov_2025_lower_bounds_independence_numbers_distance_graphs/theorem_5|akhiiarov_2025_lower_bounds_independence_numbers_distance_graphs / theorem_5]]
 - [[../library/graph_coloring/akhiiarov_2025_lower_bounds_independence_numbers_distance_graphs/theorem_6|akhiiarov_2025_lower_bounds_independence_numbers_distance_graphs / theorem_6]]
@@ -217,6 +224,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/graph_coloring/goncalves_2025_sphere_packings_euclidean_space_forbidden_distances/_index|goncalves_2025_sphere_packings_euclidean_space_forbidden_distances]]
 - [[../library/graph_coloring/gorskaya_2009_estimating_chromatic_numbers_euclidean_space_convex/_index|gorskaya_2009_estimating_chromatic_numbers_euclidean_space_convex]]
 - [[../library/graph_coloring/gorskaya_2009_estimating_chromatic_numbers_euclidean_space_convex/table_p797|gorskaya_2009_estimating_chromatic_numbers_euclidean_space_convex / table_p797]]
+- [[../library/graph_coloring/kiranrumyantsev1_2026_erdos_706/_index|kiranrumyantsev1_2026_erdos_706]]
+- [[../library/graph_coloring/kiranrumyantsev1_2026_erdos_706/oma_disproof|kiranrumyantsev1_2026_erdos_706 / oma_disproof]]
 - [[../library/graph_coloring/naslund_2023_chromatic_number_r_n_multiple_forbidden/_index|naslund_2023_chromatic_number_r_n_multiple_forbidden]]
 - [[../library/graph_coloring/naslund_2023_chromatic_number_r_n_multiple_forbidden/problem_4|naslund_2023_chromatic_number_r_n_multiple_forbidden / problem_4]]
 - [[../library/graph_coloring/naslund_2023_chromatic_number_r_n_multiple_forbidden/theorem_1|naslund_2023_chromatic_number_r_n_multiple_forbidden / theorem_1]]

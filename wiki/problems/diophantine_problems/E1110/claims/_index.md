@@ -1,20 +1,21 @@
 ---
 name: problems/diophantine_problems/E1110/claims
-desc: The 3 claim pages of Problem 1110, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 5 claim pages of Problem 1110, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # problems/diophantine_problems/E1110/claims
 
 [[problems/diophantine_problems/E1110/_index|..]]
 
-[[problems/diophantine_problems/E1110/claims/2026_08_05_apiros3|2026_08_05_apiros3]]: The forum user Apiros3 claims, with a Lean development, that each of the three
-pairs Yu and Chen left open has an infinite pairwise-coprime sequence of
-non-representable numbers prime to $pq$. Together with the Yu-Chen range, this
-answers the second question.
+[[problems/diophantine_problems/E1110/claims/2026_08_05_apiros3|2026_08_05_apiros3]]: Tadayoshi Kamegai (Apiros3) claims an infinite pairwise coprime sequence
+of positive non-representable integers prime to $pq$ for each of the
+three pairs left by Yu and Chen, completing the second question.
 
 [[problems/diophantine_problems/E1110/claims/2026_08_24_ding_li_liu_zhang|2026_08_24_ding_li_liu_zhang]]: Ding, Li, Liu and Zhang claim that for the pair $(5,2)$ the integers that are
 sums of numbers $2^a5^b$, no summand dividing another, have positive lower
@@ -24,5 +25,12 @@ density. The proof uses an injection from a class of admissible words.
 antichains of numbers $2^a7^b$ have positive lower density, and a same-day
 draft claims the same for $4^a3^b$. The proofs use C-checked certificates and
 a Lean reduction.
+
+[[problems/diophantine_problems/E1110/claims/2026_12_03_takeyama|2026_12_03_takeyama]]: Keito Takeyama claims an infinite pairwise coprime set of positive
+non-representable integers for each coprime $p>q\ge2$ other than $(3,2)$.
+
+[[problems/diophantine_problems/E1110/claims/2026_12_12_cresswell|2026_12_12_cresswell]]: Ben Cresswell claims exact natural densities for all pairs of bases and
+infinitely many pairwise coprime positive exceptions that pass every
+congruence test for each pair except $\{2,3\}$.
 
 ***

@@ -1,10 +1,10 @@
 ---
 name: problems/divisors/E0885/claims
-desc: The 4 claim pages of Problem 885, one per claimant's result; the problem's standing derives from them.
+desc: The 6 claim pages of Problem 885, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/divisors/E0885/claims
@@ -24,5 +24,12 @@ factor difference sets share four values, which settles $k=4$.
 [[problems/divisors/E0885/claims/2026_09_23_sanexxxx777|2026_09_23_sanexxxx777]]: A Lean proof merged into formal-conjectures, from a pull request by the GitHub
 user Sanexxxx777, proves the $k=4$ case with four integers whose factor
 difference sets share four values. This corpus has not built it.
+
+[[problems/divisors/E0885/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims a negative answer by bounding the common differences
+of three integers. His Lean development takes a different route through
+rectangles of square sums.
+
+[[problems/divisors/E0885/claims/2026_12_13_guillabert|2026_12_13_guillabert]]: Max Guillabert claims that a polynomial constraint on rational grids
+bounds the size of a set of integers with as many common differences.
 
 ***

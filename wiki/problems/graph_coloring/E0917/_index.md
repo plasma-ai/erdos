@@ -12,14 +12,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 917
 
 [[problems/graph_coloring/_index|..]]
 
-[[problems/graph_coloring/E0917/claims/_index|claims/]]: The 2 claim pages of Problem 917, one per claimant's result; the problem's standing derives from them.
+[[problems/graph_coloring/E0917/claims/_index|claims/]]: The 5 claim pages of Problem 917, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -63,20 +63,12 @@ $$
 Luo–Ma–Yang's exact-size upper bounds must be maximized over $m\leq n$ rather
 than copied with the page's $n$ unchanged.
 
-**Status.** Open. The erdosproblems.com label was OPEN (accessed 2026-10-06).
-The three questions stand differently, and the frontmatter's standing is derived
-from the claim pages. Toft's constructions answer the first question yes. They
-also refute the third question's universal formula for $k\not\equiv0\pmod3$.
-This is an accepted partial claim
-([[problems/graph_coloring/E0917/claims/1970_01_01_toft|claim page]]).
-erdosproblems.com credits the constructions for $k\ge6$ to Stiebitz, while Luo,
-Ma and Yang credit them to Toft. That claim page records the conflict. Qiyuan
-Gu's preprint of September 2026 claims a refutation at $k=12$, a multiple of
-$3$. The proof-claim entry says GPT 6 Astra generated its proofs. It is a
-pending partial claim
-([[problems/graph_coloring/E0917/claims/2026_09_05_gu|claim page]]). The second
-question, $f_6(n)\sim n^2/4$, is open, and so is the formula's restriction to
-the other multiples of $3$. So the problem has no full claim.
+**Status.** Toft's constructions prove the quadratic lower bound and
+refute the third question's asymptotic for $3\nmid k$. Gu claims a
+refutation at every multiple of three from twelve on. Zagaynov gives a
+separate claim at eighteen. Davis claims a lower bound that also refutes
+the prediction at nine, and Nistal claims the matching leading term for
+every $k\ge9$. The six-color asymptotic remains open.
 
 **Source.** [erdosproblems.com/917](https://www.erdosproblems.com/917), snapshot
 accessed 2026-09-07. Cite as: T. F. Bloom, Erdős Problem #917,
@@ -106,14 +98,25 @@ https://www.erdosproblems.com/917, accessed 2026-09-07.
 - [To70] Toft, B., On the maximal number of edges of critical $k$-chromatic
   graphs. Studia Sci. Math. Hungar. **5** (1970), 461–470.
 - [Gu26] Gu, Qiyuan,
-  [[../library/graph_coloring/gu_2026_twelve_critical_graphs/_index|Twelve-critical graphs with $(2/5+o(1))n^2$ edges]].
-  Zenodo record 22569201, version 7 (2026); unreviewed preprint lead.
+  [[../library/graph_coloring/gu_2026_twelve_critical_graphs/_index|Dense critical graphs and Erdős Problem 917]].
+  Hexagon 2612.00037v1 (2026).
+- [Da26] Davis, Cinna,
+  [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_917|Dense critical graphs from two selected grids]].
+- [Ni26] Nistal, Jaime,
+  [[../library/graph_coloring/nistal_2026_maximum_number_edges_critical_graphs_chromatic_number_least_nine/_index|The maximum number of edges in critical graphs of chromatic number at least nine]].
+  aiXiv 2612.05555v1 (2026).
 
-**Formalization.** None recorded. Gu's version 7 deposit includes a static
-Lean archive and build claims; the GitHub repository it names,
-github.com/FireflySentinel/erdos-917, returned 404 on 2026-10-07, and this
-corpus has not built the archive or checked its statements, so it gives no
-`formalized` evidence.
+**Formalization.** Palomar records
+[Wentao Li's odd-cycle joins](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000059&version=1)
+and
+[Skyler Niedzielski's critical graph results](https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000001&version=1),
+including
+[[problems/graph_coloring/E0917/claims/1970_01_01_toft|Toft's bounds]]
+and
+[[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_917_variants_stiebitz_upper|Stiebitz's upper bound]].
+Both use vertex and edge criticality. Gu, Zagaynov and Davis give Lean
+developments of their respective lower constructions. No local rebuild
+or replay of these proofs is recorded.
 
 ## Current assessment
 
@@ -126,29 +129,27 @@ corpus has not built the archive or checked its statements, so it gives no
    catalog labeled the problem OPEN (accessed 2026-10-06).
 3. The Toft constants reported by Luo–Ma–Yang exceed the proposed coefficient
    for each nonzero residue class modulo $3$ along infinitely many $n$. Thus
-   the universal third assertion is false. Its multiples-of-$3$ restriction
-   remains unresolved on the accepted evidence.
+   the universal third assertion is false. At multiples of three,
+   [[problems/graph_coloring/E0917/claims/2026_09_05_gu|Gu]]
+   claims a refutation for $k\ge12$ and
+   [[problems/graph_coloring/E0917/claims/2026_11_29_zagaynov|Zagaynov]]
+   one at $k=18$ using a different pattern of missing edges.
+   [[problems/graph_coloring/E0917/claims/2026_12_11_davis|Davis]]
+   claims a lower bound starting at $k=7$ that gives $2/5$ at nine
+   colors, above the predicted $1/3$.
+   [[problems/graph_coloring/E0917/claims/2026_12_16_nistal|Nistal]]
+   claims a matching upper bound for every $k\ge9$.
 
 **Evidence and search scope.** Search scope: the erdosproblems.com problem page,
 discussion thread and proof-claims tab (the tab also as it stood on
 2026-10-06), Erdős's complete 1969 survey, and arXiv:2301.01656v1 of
 Luo–Ma–Yang. The attribution of the constructions follows Luo–Ma–Yang;
 erdosproblems.com's competing credit to Stiebitz is recorded on Toft's claim
-page. On 2026-09-07 Zenodo listed record 22569201, version 7, as the latest Gu
-deposit. No wider literature search is recorded.
-
-**Proof and review coverage.** The Luo–Ma–Yang proofs and Gu's manuscript are
-not reviewed in this corpus; no complete-proof, review or formalization credit
-is claimed.
-
-**Remaining gaps.** The $k=6$ asymptotic and the accepted multiples-of-$3$
-variant remain unresolved. The erdosproblems.com credit of the constructions to
-Stiebitz conflicts with Luo–Ma–Yang's credit to Toft. Luo–Ma–Yang's upper bounds
-require the core-size transfer described above before being quoted as exact
-bounds for erdosproblems.com's edge-critical function. Gu's version 7
-mathematical claim requires independent proof assessment before it can affect
-the $k=12$ status. Its separate Lean claims would need verification only for
-formalization credit, not as a prerequisite for mathematical acceptance.
+page. The reading of 20 December 2026 covered Gu's revised Zenodo and
+Hexagon papers, Zagaynov's submission, Davis's proof and Lean statements,
+Nistal's aiXiv paper and the two Palomar records above. The new claims
+were read at statement level with selected proof steps. No independent
+proof review or verification of Nistal's computations is recorded here.
 
 **Proof claims on erdosproblems.com.** On 2026-10-06 the erdosproblems.com
 proof-claims tab carried one entry: Qiyuan Gu's partial claim of 5 September
@@ -219,17 +220,19 @@ and that $g_4(n)<0.164n^2$. These are upper-bound progress, not solutions to
 the $k=6$ or multiples-of-$3$ asymptotics. For the erdosproblems.com convention
 they must be applied to the non-isolated core and then maximized over its size.
 
-Gu's AI-assisted version 7 preprint claims twelve-critical graphs with
+Gu's revised Theorem 1 claims sequences with density tending to
+$(k-4)/(2(k-2))$ for even $k\ge8$ and $(k-5)/(2(k-3))$ for odd $k\ge9$.
+At $k=12$ this gives $2/5>3/8$, but at $k=9$ it gives exactly $1/3$.
+
+Davis uses $k-4$ grids and claims that every edge joining different grids
+survives in a critical subgraph. For $k\ge7$ this would give
 
 $$
-\frac{e(G)}{|V(G)|^2}\longrightarrow\frac25.
+f_k(n)\ge\frac{k-5}{2(k-4)}n^2-O_k(n^{3/2}).
 $$
 
-If correct, this would exceed the conjectured $3/8$ coefficient at $k=12$ and
-would also refute the multiples-of-$3$ variant there. The claim has no recorded
-peer review or named community acceptance and has not received an independent
-line-by-line proof review. The manuscript and its Lean archive are therefore
-a pending claim and do not change the derived standing.
+Nistal claims that for every fixed $k\ge9$ the deficit from this quadratic
+term has order $n^{3/2}$ for both $g_k$ and $f_k$.
 
 ## Known Results
 
@@ -239,9 +242,19 @@ a pending claim and do not change the derived standing.
 - [[../library/graph_coloring/luo_2023_maximum_number_edges_critical_graphs/_index|Luo–Ma–Yang]]:
   Toft's reported all-$k$ quadratic lower bound, the exact residue-class
   constants, and Theorems 1.1–1.2 on p. 3.
-- [[../library/graph_coloring/gu_2026_twelve_critical_graphs/_index|Gu version 7]]:
-  an AI-assisted, unreviewed $k=12$ claim and static Lean archive, a pending
-  partial claim with no proof or formalization credit.
+- [[../library/graph_coloring/gu_2026_twelve_critical_graphs/corollary_2_revised|Gu, Corollary 2]]
+  claims strict improvement over Toft for $k\ge8$ except nine.
+- [[../library/graph_coloring/zagaynov_2026_erdos_917_variants_three_dvd/not_three_dvd|Zagaynov]]
+  claims $f_{18}(n)>1.001(5/12)n^2$ for arbitrarily large $n$.
+- Yi Yu's [first](https://doi.org/10.5281/zenodo.24739374) and
+  [second](https://doi.org/10.5281/zenodo.24802080) abstracts describe
+  bounds on the smallest of three parts of a six-critical graph given
+  bounds on missing neighbors in other parts and on the exceptional set.
+  These conditional estimates leave the six-color asymptotic open.
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_917|Davis]]
+  claims the lower coefficient $(k-5)/(2(k-4))$ for $k\ge7$.
+  [[../library/graph_coloring/nistal_2026_maximum_number_edges_critical_graphs_chromatic_number_least_nine/theorem_1|Nistal]]
+  claims this is the leading coefficient for $k\ge9$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -249,6 +262,7 @@ a pending claim and do not change the derived standing.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_917|davis_2026_solved_conjectures / erdos_917]]
 - [[../library/extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory]]
 - [[../library/graph_coloring/erdos_1969_problems_results_chromatic_graph_theory/_index|erdos_1969_problems_results_chromatic_graph_theory]]
 - [[../library/graph_coloring/erdos_1988_some_aspects_my_work_gabriel_dirac/_index|erdos_1988_some_aspects_my_work_gabriel_dirac]]
@@ -258,6 +272,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/graph_coloring/gao_ma_2022_tight_bounds_towards_conjecture_gallai/lemma_5|gao_ma_2022_tight_bounds_towards_conjecture_gallai / lemma_5]]
 - [[../library/graph_coloring/gao_ma_2022_tight_bounds_towards_conjecture_gallai/theorem_2|gao_ma_2022_tight_bounds_towards_conjecture_gallai / theorem_2]]
 - [[../library/graph_coloring/gu_2026_twelve_critical_graphs/_index|gu_2026_twelve_critical_graphs]]
+- [[../library/graph_coloring/gu_2026_twelve_critical_graphs/corollary_2_revised|gu_2026_twelve_critical_graphs / corollary_2_revised]]
 - [[../library/graph_coloring/gu_2026_twelve_critical_graphs/proposition_3|gu_2026_twelve_critical_graphs / proposition_3]]
 - [[../library/graph_coloring/gu_2026_twelve_critical_graphs/remark_p6|gu_2026_twelve_critical_graphs / remark_p6]]
 - [[../library/graph_coloring/gu_2026_twelve_critical_graphs/theorem_1|gu_2026_twelve_critical_graphs / theorem_1]]
@@ -276,9 +291,17 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/graph_coloring/nastase_et_al_2010_note_robust_critical_graphs_large_odd_girth/lemma_4|nastase_et_al_2010_note_robust_critical_graphs_large_odd_girth / lemma_4]]
 - [[../library/graph_coloring/nastase_et_al_2010_note_robust_critical_graphs_large_odd_girth/lemma_7|nastase_et_al_2010_note_robust_critical_graphs_large_odd_girth / lemma_7]]
 - [[../library/graph_coloring/nastase_et_al_2010_note_robust_critical_graphs_large_odd_girth/theorem_1|nastase_et_al_2010_note_robust_critical_graphs_large_odd_girth / theorem_1]]
+- [[../library/graph_coloring/nistal_2026_maximum_number_edges_critical_graphs_chromatic_number_least_nine/_index|nistal_2026_maximum_number_edges_critical_graphs_chromatic_number_least_nine]]
 - [[../library/graph_coloring/pegden_2011_critical_graphs_without_triangles_optimum_density_construction/_index|pegden_2011_critical_graphs_without_triangles_optimum_density_construction]]
 - [[../library/graph_coloring/pegden_2011_critical_graphs_without_triangles_optimum_density_construction/lemma_2_5|pegden_2011_critical_graphs_without_triangles_optimum_density_construction / lemma_2_5]]
 - [[../library/graph_coloring/pegden_2011_critical_graphs_without_triangles_optimum_density_construction/theorem_1_3|pegden_2011_critical_graphs_without_triangles_optimum_density_construction / theorem_1_3]]
 - [[../library/graph_coloring/pegden_2011_critical_graphs_without_triangles_optimum_density_construction/theorem_1_4|pegden_2011_critical_graphs_without_triangles_optimum_density_construction / theorem_1_4]]
+- [[../library/graph_coloring/zagaynov_2026_erdos_917_variants_three_dvd/_index|zagaynov_2026_erdos_917_variants_three_dvd]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_917_parts_i|niedzielski_2026_formal_conjectures_proofs / erdos_917_parts_i]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_917_parts_iii|niedzielski_2026_formal_conjectures_proofs / erdos_917_parts_iii]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_917_variants_lower_construction|niedzielski_2026_formal_conjectures_proofs / erdos_917_variants_lower_construction]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_917_variants_not_asymptotic|niedzielski_2026_formal_conjectures_proofs / erdos_917_variants_not_asymptotic]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_917_variants_stiebitz_upper|niedzielski_2026_formal_conjectures_proofs / erdos_917_variants_stiebitz_upper]]
 
 <!-- END problem library links -->

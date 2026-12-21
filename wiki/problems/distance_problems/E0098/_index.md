@@ -8,15 +8,17 @@ desc: |
 tags:
 - Geometry
 - Distances
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 98
 
 [[problems/distance_problems/_index|..]]
+
+[[problems/distance_problems/E0098/claims/_index|claims/]]: The 1 claim page of Problem 98. The problem's standing derives from it.
 
 ***
 
@@ -24,9 +26,8 @@ updated: 2026-10-15T01:58:15Z
 three on a line and no four on a circle, determine at least $h(n)$ distinct
 distances. Does $h(n)/n\to \infty$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (snapshot of 5
-September 2026). No result about the problem has been claimed, so it has no
-claim page and the frontmatter standing is open.
+**Status.** [[problems/distance_problems/E0098/claims/2026_12_15_thverg|ThVerg]]
+claims that $h(n)/n\to\infty$.
 
 **Source.** [erdosproblems.com/98](https://www.erdosproblems.com/98), snapshot
 accessed 2026-09-05. Cite as: T. F. Bloom, Erdős Problem #98,
@@ -60,6 +61,10 @@ https://www.erdosproblems.com/98.
 
 **Formalization.** The statement is recorded in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/98.lean).
+ThVerg claims a Lean proof of
+[[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_98|the main statement]].
+[nyapicom's Palomar entry of 19 December 2026](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000230&version=1)
+concerns only the upper bound of [EFPR93].
 
 ## Current assessment
 
@@ -68,9 +73,10 @@ statement above: whether the fewest distinct distances $h(n)$ determined by $n$
 points in the plane with no three on a line and no four on a circle satisfies
 $h(n)/n\to\infty$. erdosproblems.com reports that Erdős could not prove
 $h(n)\geq n$ and records the upper constructions of Pach and of Erdős, Füredi,
-Pach and Ruzsa [EFPR93]. Bloom's catalog labeled the problem OPEN, its
-proof-claims tab carries no claim, and no forum claim, release manuscript or
-lead names the problem, so it has no claim page.
+Pach and Ruzsa [EFPR93]. ThVerg claims to rule out $Cn$ or fewer distances
+for each fixed $C$ and all sufficiently large $n$. The formal argument
+passes from that uniform lower bound to the minimum using the existence
+of sets in general position of every size.
 
 **Known results.** The best upper bound known here is that of Erdős, Füredi,
 Pach and Ruzsa [EFPR93], $h(n)<n\exp(c\sqrt{\log n})$ for some $c>0$, as the
@@ -95,11 +101,19 @@ holds for every planar set but is weaker here. Neither bound decides whether
 $h(n)/n\to\infty$, and an upper construction does not by itself certify that
 the problem is open.
 
-**Search scope.** The erdosproblems.com problem page (snapshot of 2026-09-05)
-and the library cards of [Du08], [Ta24], [GGK25], [GuKa15] and [Sh14]; no
-literature search beyond the erdosproblems.com references and those cards was
-made. The compiled results are statement and transfer records: no source proof
-was checked in full, and no acceptance review or formal verification is claimed.
+[Adam McKenna](https://doi.org/10.5281/zenodo.23706854) claims
+$h(n)>(1/3+1/40)n$ for $n\ge10^4$ under both exclusions.
+[Péter Ágoston and Krishnendu Bhowmick](https://arxiv.org/abs/2611.25148)
+claim at least $\lfloor n/3\rfloor+1$ distances for $n\ge4$ with just the
+collinearity exclusion. This adds one to Szemerédi's bound when
+$n\equiv0,1\pmod 3$ and agrees with it otherwise. Neither improvement
+would give divergence.
+
+**Search scope.** In addition to the catalog and the library sources above,
+the search of 20 December 2026 covered the cited preprints, the Lean
+postings, Palomar and the erdosproblems.ai discussion. The preprint bounds
+are from the abstracts. ThVerg's statement and final reduction were read.
+No proof was independently checked or replayed here.
 
 ## Progress
 
@@ -158,6 +172,8 @@ points, so every length has at most 3n/2 unordered pairs and D >= ceil((n-1)/3).
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/_index|thverg_2026_erdos_101_102_104_588_655_lean]]
+- [[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_98|thverg_2026_erdos_101_102_104_588_655_lean / erdos_98]]
 - [[../library/distance_problems/chojecki_2026_erdos_problem_655_natural_repairs_exact/_index|chojecki_2026_erdos_problem_655_natural_repairs_exact]]
 - [[../library/distance_problems/chojecki_2026_erdos_problem_655_natural_repairs_exact/lemma_2_1|chojecki_2026_erdos_problem_655_natural_repairs_exact / lemma_2_1]]
 - [[../library/distance_problems/dumitrescu_2008_distinct_distances_points_general_position/_index|dumitrescu_2008_distinct_distances_points_general_position]]

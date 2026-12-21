@@ -1,0 +1,53 @@
+---
+name: diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_i
+title: "Erdos935.erdos_935.parts.i: a polynomial construction"
+desc: |
+  Kearney claims the eventual $n^{2+\varepsilon}$ bound using polynomials
+  with prescribed roots and an abc estimate for a fixed difference.
+created: 2026-12-20T02:40:57Z
+updated: 2026-12-20T02:40:57Z
+---
+
+***
+
+## Statement
+
+Steven Kearney, with OpenAI Codex,
+[[diophantine_problems/kearney_2026_open_math_agents/_index|Erdős 935 in Lean]],
+[version 1.0.0](https://github.com/steven-khimba/open-math-agents/releases/tag/erdos935-v1.0.0),
+12 December 2026, `research/Erdos935/All935.lean`, and the
+[Palomar package](https://github.com/steven-khimba/palomar935/blob/8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25/Solution.lean#L1535-L1543),
+`Solution.lean`, `Erdos935.erdos_935.parts.i`. The registry records
+Apache-2.0 for the package.
+
+For every real $\varepsilon>0$ and integer $\ell\ge1$, Kearney states that
+$Q_2(M)<n^{2+\varepsilon}$ for all sufficiently large integers $n$, where
+$M=n(n+1)\cdots(n+\ell)$ and $Q_2$ retains each full prime power of
+exponent at least two.
+
+## Proof pointer
+
+`E935.covering` and `extract_certificate` give integer polynomials $P,T$
+of degrees $D,t$ with $t+\ell\le D$, the leading coefficient of $P$
+positive, and integers $k\ne0$ and $m\ge0$ such that
+
+$$
+P(P-k)\mid\left(T\prod_{i=0}^{\ell}(X+i)\right)^m.
+$$
+
+`E935.shift` uses
+[[diophantine_problems/openai_2026_abc_conjecture_lean/abc|OpenAI's uniform-constant abc theorem]]
+at the fixed difference $k$. Applying this at $P(n)$, `transfer` obtains
+$n^D\ll(\operatorname{rad}(M)n^t)^{1+\delta}$ for every $\delta>0$.
+Here the radical is the product of the distinct prime factors. `finish`
+uses $Q_2(M)\operatorname{rad}(M)^2\le M^2$ and takes $\delta$ small
+enough for the desired exponent.
+
+**Read status.** Claims checked. Both statements, the definition of
+`Erdos367.B`, the release outline and the cited steps in `Solution.lean`
+were read on 2026-12-20. The proofs and imports were not verified here.
+
+## Bears on
+
+- [[../wiki/problems/diophantine_problems/E0935/_index|Problem 935]] asks for
+  this eventual strict inequality in part (i).

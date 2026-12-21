@@ -5,7 +5,8 @@ desc: |
   A manuscript and Lean 4 development in the N0zoM1z0/erdos-81 repository assert
   that for all large $n$ the largest clique partition number of an $n$-vertex
   chordal graph is $\lfloor n(n+1)/6\rfloor$, so $n^2/6+O(n)$. The Lean
-  development assumes three theorems.
+  development assumes three theorems. A separate Lean formalization by
+  yeqkalx claims the result without these hypotheses.
 authors:
 - Yang Luo
 - Yinzhen Huang
@@ -25,6 +26,12 @@ links:
 - url: https://www.erdosproblems.com/forum/thread/81/proof-claims#proof-claim-285
   kind: discussion
   date: 2026-09-08
+- url: https://github.com/yeqkalx/jsp-000098-lean/tree/95c2c8767bd04938adb3dbd8855e9e76aa8760e6
+  kind: formalization
+  date: 2026-12-16
+- url: https://github.com/TheJustinSunPrize/awards/pull/5842
+  kind: record
+  date: 2026-12-16
 created: 2026-10-07T06:34:54Z
 updated: 2026-10-08T03:53:47Z
 ---
@@ -90,8 +97,13 @@ Yang Luo, Yinzhen Huang, Grace Lee (account morluto) on 8 September 2026, giving
 > strategy. Our hope that preserving this history makes the mathematical
 > discovery process easier to inspect and evaluate.
 
-**Depends on.** Nothing in this wiki; the outside inputs are the three
-published theorems named above.
+**Depends on.** The September formalization uses the three published
+theorems named above. The separate formalization of the same claims is
+recorded at
+[[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/erdos_81_upper|erdos_81_upper]]
+and
+[[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/erdos_81_eventual_exact|erdos_81_eventual_exact]],
+read for their statements and final steps.
 
 **Formalization.** The Lean 4 project `lean/` at the pinned commit states
 `Erdos81Statement` as: there is $C$ with $6\,|P|\le n^2+Cn$ for a clique
@@ -102,12 +114,25 @@ absence of an induced cycle of length at least $4$. Its principal theorems,
 hypothesis: Vizing's theorem, the Häggkvist–Janssen theorem, and the uniform
 packing transfer bundled with attained primal and dual witnesses of the
 finite linear program. The complete-split lower bound and the eventual
-equality are proved inside Lean without those inputs. The repository's
-`check.sh` is described as failing on any axiom outside `propext`,
-`Classical.choice` and `Quot.sound`. The formal proof is therefore a
-conditional reduction to three literature theorems, as the repository's own
-ledger states; this corpus has not built or audited it, so it is no
-`formalized` evidence.
+equality are presented separately in that repository. Its `check.sh` is
+described as failing on any axiom outside `propext`, `Classical.choice`
+and `Quot.sound`. The September upper bound is conditional on the three
+literature inputs.
+
+The
+[project by yeqkalx](https://github.com/yeqkalx/jsp-000098-lean/tree/95c2c8767bd04938adb3dbd8855e9e76aa8760e6)
+claims an unconditional Lean proof of both conclusions. In
+`JSP000098/Main.lean` the upper bound takes only chordality as a graph
+hypothesis. The accompanying verification report of 16 December 2026
+reports a clean build and kernel replays. Its axiom log lists only the
+three standard axioms above. The three `leanchecker` logs are empty.
+Neither project was built or replayed here.
+
+**Dating.** The manuscript and the proof claim date from 8 September
+2026. The
+[prize submission](https://github.com/TheJustinSunPrize/awards/pull/5842)
+of 16 December 2026 links the separate formalization. The proposed
+catalog change was open on 2026-12-20.
 
 **Standing.** Claimed: an unrefereed manuscript with a pseudonymous author
 line, generated with GPT-5.6 and GPT-6 Astra, with four comments on

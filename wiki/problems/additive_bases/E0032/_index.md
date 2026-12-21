@@ -11,7 +11,7 @@ status: open
 claim: none
 parts: [existence, log, liminf]
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T07:33:24Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 32
@@ -37,36 +37,14 @@ $$
 \liminf \frac{\lvert A\cap\{1,\ldots,N\}\rvert}{\log N}> 1?
 $$
 
-**Status.** Open, the erdosproblems.com label (OPEN; page last edited 23 January
-2026), which attaches to the three questions together. The first question is
-open, the second has a pending negative answer and the third is answered yes.
-The part `existence` is unsettled, so the problem stays open.
-
-Erdős [Er54] constructed a set $A$ with
-$\lvert A\cap\{1,\ldots,N\}\rvert\ll(\log N)^2$ such that every large integer is
-$p+a$, improving Lorentz's $(\log N)^3$ [Lo54]. No source reaches
-$o((\log N)^2)$. For the almost-all variant, in which $p+a$ need cover only a
-set of density one, the $O(\log N)$ question is open. For that variant Wolke
-[Wo96] reached $(\log N)^{1+o(1)}$, Kolountzakis
-[Ko96] $(\log N)\log\log N$ and Ruzsa [Ru98c] $O(\omega(N)\log N)$ for any
-$\omega\to\infty$. The bound $O(\log N)$ is known only when the sumset need have
-lower density at least $1-\varepsilon$ (Ruzsa, Theorem 1).
-
-Theorem 2 of Ruzsa [Ru98c] answers the third question yes. It gives
-$\liminf\lvert A\cap\{1,\ldots,N\}\rvert/\log N\ge e^{\gamma}\approx1.781$ for
-every such $A$. This is recorded as the accepted partial claim on
-[[problems/additive_bases/E0032/claims/1998_01_01_ruzsa|Ruzsa's claim page]],
-which settles the part `liminf` on the refereed publication. Erdős offered a
-prize for the second question, as Guy [Gu04] reports it.
-
-Radomskii's arXiv preprint of 9 October 2026 claims a negative answer to the
-second question: every such $A$ has
-$\lvert A\cap\{1,\ldots,N\}\rvert\gg\log N\log\log N$ for all large $N$, so
-the bound $O(\log N)$ cannot be achieved. It is recorded as the pending
-partial claim on
-[[problems/additive_bases/E0032/claims/2026_10_09_radomskii|Radomskii's claim page]],
-which settles the part `log`; a lower bound of this size does not decide the
-part `existence`.
+**Status.** It is open whether one can improve Erdős's $O((\log N)^2)$ to
+$o((\log N)^2)$. Writing $A(N)=\lvert A\cap[1,N]\rvert$,
+[[problems/additive_bases/E0032/claims/2026_10_09_radomskii|Radomskii]]
+claims $A(N)\gg\log N\log\log N$ for every additive complement of the primes,
+which would rule out $O(\log N)$.
+[[problems/additive_bases/E0032/claims/1998_01_01_ruzsa|Ruzsa's Theorem 2]]
+answers the third question yes by giving
+$\liminf A(N)/\log N\ge e^\gamma\approx1.781$.
 
 **Source.** [erdosproblems.com/32](https://www.erdosproblems.com/32), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #32,
@@ -92,10 +70,17 @@ https://www.erdosproblems.com/32.
 - [Wo96] Wolke, Dieter, On a problem of Erdős in additive number theory. J.
   Number Theory (1996), 209-213.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/32.lean).
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/32.lean)
+cites Mira Leung's Lean disproof of the logarithmic bound. The Lean proofs
+by ovolee37 and Leung are described on
+[[problems/additive_bases/E0032/claims/2026_10_09_radomskii|Radomskii's claim page]].
 
 ## Current assessment
+
+Radomskii's proposed lower bound would still allow, for example,
+$A(N)\asymp(\log N)^{3/2}$. The difficulty at that size is to cover every
+sufficiently large integer.
 
 In
 [[../library/additive_bases/ruzsa_1998_additive_completion_primes/_index|Ruzsa's
@@ -104,14 +89,24 @@ set $B$ with $B(x)=O((\log x)^{3/2})$ and density-one coverage by primes plus
 $B$. This has the requested small size but still allows infinitely many missing
 integers. Repairing each missing integer $e$ separately by adding $e-2$ may
 cost $o(x)$ new shifts, far more than $o((\log x)^2)$. Theorem 2 is a lower
-bound and does not repair these exceptions. The statements and construction
-setup were inspected, not the whole probabilistic proof. A usable completion
-must cover the exceptional set with the much smaller number of additional
-shifts while preserving the bound at every cutoff.
+bound and does not repair these exceptions.
+
+The comparison covers Ruzsa's statements and construction setup, Radomskii's
+preprint and the statements and final steps of the two Lean proofs. Neither
+Lean proof was built or replayed here.
 
 ## Known Results
 
-Not yet compiled.
+[[../library/additive_bases/erdos_1954_results_additive_number_theory/theorem_1|Erdős's Theorem 1]]
+improved Lorentz's $O((\log N)^3)$ [Lo54] to $O((\log N)^2)$ by choosing
+blocks of shifts that cover successive intervals. Guy [Gu04] reports a prize
+from Erdős for the question about $O(\log N)$.
+
+For a sumset of density one, Wolke [Wo96] obtained $(\log N)^{1+o(1)}$,
+Kolountzakis [Ko96] obtained $O((\log N)\log\log N)$ and Ruzsa [Ru98c]
+obtained $O(\omega(N)\log N)$ for any $\omega(N)\to\infty$. Ruzsa's
+Theorem 1(a) gives $O(\log N)$ if lower density greater than
+$1-\varepsilon$ suffices for a fixed $\varepsilon>0$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -128,9 +123,13 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/kolountzakis_1996_additive_complements_primes_sets_similar_growth/theorem_2|kolountzakis_1996_additive_complements_primes_sets_similar_growth / theorem_2]]
 - [[../library/additive_bases/lorentz_1954_problem_additive_number_theory/_index|lorentz_1954_problem_additive_number_theory]]
 - [[../library/additive_bases/lorentz_1954_problem_additive_number_theory/theorem_1|lorentz_1954_problem_additive_number_theory / theorem_1]]
+- [[../library/additive_bases/ovolee37_2026_disproof_log_bound_additive_complements_primes/_index|ovolee37_2026_disproof_log_bound_additive_complements_primes]]
+- [[../library/additive_bases/ovolee37_2026_disproof_log_bound_additive_complements_primes/oma_disproof|ovolee37_2026_disproof_log_bound_additive_complements_primes / oma_disproof]]
 - [[../library/additive_bases/ruzsa_1998_additive_completion_primes/_index|ruzsa_1998_additive_completion_primes]]
 - [[../library/additive_combinatorics/erdos_1956_problems_results_additive_number_theory/_index|erdos_1956_problems_results_additive_number_theory]]
 - [[../library/additive_combinatorics/erdos_1956_problems_results_additive_number_theory/problem_p133|erdos_1956_problems_results_additive_number_theory / problem_p133]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_32_log_bound|leung_2026_formal_conjectures_proofs / erdos_32_log_bound]]
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
 
 <!-- END problem library links -->

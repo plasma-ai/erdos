@@ -22,6 +22,11 @@ links:
 - url: https://www.erdosproblems.com/forum/thread/338#post-9251
   kind: discussion
   date: 2026-10-01
+- url: https://github.com/veljjanoski/erdos338-palomar/tree/a699263d0f7cdce0e5b3026bce86eab30973d0f8
+  kind: formalization
+- url: https://palomar-registry.org/entry?id=PALOMAR-2026-11-03-000016&version=1
+  kind: record
+  date: 2026-11-03
 created: 2026-10-07T08:06:51Z
 updated: 2026-10-08T02:31:50Z
 ---
@@ -99,6 +104,23 @@ Posted to the erdosproblems.com forum by Daniel Veljjanoski on 1 October 2026:
 >
 > AI-usage disclosure: Claude (Anthropic) was used as assistant.
 
+The Palomar registry lists Daniel Veljjanoski's entry
+PALOMAR-2026-11-03-000016, version 1, published 3 November 2026, with
+source repository `veljjanoski/erdos338-palomar`. Its abstract reads as
+follows.
+
+> If A \ F is a basis for every finite set F and A has positive lower
+> density, then A has a restricted order: every sufficiently large integer is
+> a sum of a bounded number of distinct elements of A. This is a partial
+> result on Erdős Problem 338 (Erdős and Graham ask whether every such A,
+> without the density condition, has a restricted order). The proof counts
+> pairs to show that, for every R, the numbers with at least R
+> representations as a sum of two distinct elements of A have positive lower
+> density, uniformly in R; uses Kneser's theorem for finite abelian groups to
+> write all large numbers of one residue class as sums of a bounded number of
+> such numbers; fixes the residue class with distinct elements of A; and
+> chooses the representations greedily so that all summands are distinct.
+
 **Covers.** The positive-lower-density case of the question in the
 erdosproblems.com remarks on
 [[problems/additive_bases/E0338/_index|Problem 338]]: if $A\setminus F$ is a
@@ -121,10 +143,14 @@ eventually periodic sets Theorem 1 recovers, with a weaker bound, the
 existence part of White's classification, recorded at
 [[problems/additive_bases/E0338/claims/2026_07_28_white|White 2026]].
 
-**Standing.** Claimed. The proof-claim entry of 2026-10-01 has no comments
-and the erdosproblems.com label was OPEN (page last edited 2025-09-14); no named
-mathematician has examined the write-up, there is no refereed publication and
-no Lean development. The author reports not having
+**Formalization.** In `Solution.lean` the theorem
+`Erdos338.erdos_338.variants.lowerDensity_pos` states existence of a finite
+restricted order under the same hypotheses. Its conclusion gives no explicit
+bound in terms of $\delta$. The theorem was read without a rebuild or replay.
+
+**Standing.** Claimed. The proof-claim entry of 2026-10-01 had no comments
+and the erdosproblems.com label was OPEN (page last edited 2025-09-14).
+No refereed publication was found. The author reports not having
 found the theorem in the literature, while noting that three recent papers on
 restricted order were read only through their abstracts and reviews. On
 2026-10-06 nothing in the thread recorded an examination of the proof by

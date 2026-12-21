@@ -1,10 +1,10 @@
 ---
 name: problems/covering_systems/E1189/claims
-desc: The 5 claim pages of Problem 1189, one per claimant's result; the problem's standing derives from them.
+desc: The 6 claim pages of Problem 1189, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/covering_systems/E1189/claims
@@ -31,5 +31,8 @@ the count under two hypotheses.
 renamed Paratelligent), claims the count of irreducible covering sets of size
 $k$, the least and greatest largest modulus, and the largest reciprocal sum.
 It also restates Sun's divisor family and has had no review.
+
+[[problems/covering_systems/E1189/claims/2026_12_06_leung|2026_12_06_leung]]: Mira Leung's Lean development claims that the largest reciprocal sum of an
+irreducible covering set of size $k$ has order $\log k$.
 
 ***

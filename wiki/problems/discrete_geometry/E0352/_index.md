@@ -4,33 +4,31 @@ title: Problem 352
 desc: |
   Asks whether some $c>0$ makes every measurable set $A\subseteq\mathbb{R}^2$ of
   measure at least $c$ contain the vertices of a triangle of area $1$. The
-  GitHub account humanfia claims a Lean proof that the answer is yes, which
-  has not been checked here.
+  accounts humanfia and yxchen-leo claim affirmative answers, the latter
+  with $c=74$.
 tags:
 - Geometry
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:07:56Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 352
 
 [[problems/discrete_geometry/_index|..]]
 
-[[problems/discrete_geometry/E0352/claims/_index|claims/]]: The 4 claim pages of Problem 352, one per claimant's result; the problem's standing derives from them.
+[[problems/discrete_geometry/E0352/claims/_index|claims/]]: The 5 claim pages of Problem 352, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
 **Statement.** Is there some $c>0$ such that every measurable $A\subseteq
 \mathbb{R}^2$ of measure $\geq c$ contains the vertices of a triangle of area 1?
 
-**Status.** Claimed. The GitHub account `humanfia` claims a Lean 4 proof that
-the answer is yes, with a constant that is not computed; nothing of it has
-been built or reviewed here, and the
-[[problems/discrete_geometry/E0352/claims/2026_12_03_humanfia|claim page]]
-records it. Apart from that claim the question is open, and the claimed partial results
-below settle special cases only.
+**Status.** The GitHub accounts `humanfia` and `yxchen-leo` claim
+affirmative answers. The first gives an unspecified constant and the
+second claims $c=74$. Neither determines the sharp threshold.
 
 **Source.** [erdosproblems.com/352](https://www.erdosproblems.com/352), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #352,
@@ -60,7 +58,10 @@ repeats the Formal Conjectures statement of that day up to the names of bound
 variables and of the area function, whose definition is the same. Its proof has
 not been built or replayed here; the
 [[problems/discrete_geometry/E0352/claims/2026_12_03_humanfia|claim page]]
-links it.
+links it. The
+[[problems/discrete_geometry/E0352/claims/2026_12_16_yxchen_leo|submission by yxchen-leo]]
+also targets `Erdos352.erdos_352`. Its companion Lean file states a
+strict threshold with unsigned area in product coordinates.
 
 ## Current assessment
 
@@ -72,38 +73,59 @@ his Scottish Book problems, erdosproblems.com's [Er81b]) and at Oberwolfach in
 1983 ([Er83d], p. 323), speculating that $C=4\pi/\sqrt{27}$ might be the right
 constant: the open disk of radius $2\cdot3^{-3/4}$ has that area and contains
 no triangle of area $1$, since the largest triangle inscribed in a circle is
-equilateral. Bloom's catalog labeled the problem OPEN. The standing is claimed
-with claim proved, from the unverified Lean proof claim described under
-Formalization; the claimed partial results below settle special cases only.
+equilateral. Thus $4\pi/\sqrt{27}$ itself cannot serve as $c$ with the
+non-strict inequality in the question.
 
-Three special cases are recorded as claimed partial results, none accepted,
-since Erdős left the proof of his case to the reader, the other two sources
-are Bolyai Society chapters with no refereeing evidence, and the curator's
-commentary on an OPEN problem is not acceptance. For convex sets the answer is
-yes with any $c>4\pi/\sqrt{27}$, by Freiling and Mauldin's outer-measure
-theorem of 2002
-([[problems/discrete_geometry/E0352/claims/2002_01_01_freiling_mauldin|Freiling and Mauldin 2002]]),
-and already by Sas's theorem of 1939 on the largest triangle inscribed in a
-convex body, which the erdosproblems.com thread cites; that page records both.
-The same threshold is sharp for unions of the interiors of at most three compact
-convex sets, by the argument Mauldin writes out in a 2013 survey
-([[problems/discrete_geometry/E0352/claims/2013_01_01_freiling_mauldin|Freiling and Mauldin 2013]]).
-Sets of infinite measure contain a triangle of every area, by Erdős's
-density-theorem argument left to the reader, and unbounded sets of positive
-measure contain one of area $1$ by a statement of Mauldin's and
-erdosproblems.com's
-([[problems/discrete_geometry/E0352/claims/1978_01_01_erdos|Erdős 1978]]).
-Mauldin's chapters also record two reductions: the question is equivalent to
-its restriction to unions of the interiors of finitely many compact convex
-sets, and, by Besicovitch's covering theorem, a positive answer for finite
-unions of disjoint disks of one radius would give a positive answer in
-general, though not the best constant.
+The two full claims use different ways of counting possible triangles.
+On 3 December 2026
+[[problems/discrete_geometry/E0352/claims/2026_12_03_humanfia|humanfia]]
+claimed that avoiding area $a>0$ forces $|A|\le Ca$ for an absolute
+constant $C$. The proof studies pairs of separated vertical strips. On
+16 December
+[[problems/discrete_geometry/E0352/claims/2026_12_16_yxchen_leo|yxchen-leo]]
+claimed that avoiding area $1$ forces $|A|\le220/3$. A chord of length
+$d>0$ would form a unit-area triangle with any point on either of two
+parallel lines at distance $2/d$. The argument estimates how often
+these lines miss the set, using autocorrelations along the chord lines.
 
-The best general bound is a density estimate that settles no instance of the
-question and so has no claim page. Bulj and Kovač, On hyperbolic corners and
+The two submissions and the reconstruction below were examined through
+their statements and main steps by 2026-12-20. No proof was independently
+verified here.
+
+## Known results
+
+The [18 December 2026 posting](https://github.com/Foundation-0/math0/pull/181)
+by Ahraz Arifuddin credits humanfia with the solution. Its
+[[../library/discrete_geometry/arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets/theorem_1|paper reconstruction]]
+claims $C=2400\cdot2^{600}$, so $c=2^{614}$ would suffice. The
+[[../library/discrete_geometry/arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets/literal352|Lean transfer]]
+gives an unspecified constant for completed Lebesgue measure. It does
+not certify the numerical bound.
+
+For convex sets the
+[[problems/discrete_geometry/E0352/claims/2002_01_01_freiling_mauldin|outer-measure bound reported by Mauldin in 2002]]
+would give an affirmative answer with any $c>4\pi/\sqrt{27}$. This also
+follows from Sas's theorem of 1939 on the largest triangle inscribed in
+a convex body, which the erdosproblems.com thread cites. In
+[[problems/discrete_geometry/E0352/claims/2013_01_01_freiling_mauldin|his 2013 survey]]
+Mauldin argues for the same sharp threshold for unions of the interiors
+of at most three compact convex sets.
+
+[[problems/discrete_geometry/E0352/claims/1978_01_01_erdos|Erdős in 1978]]
+states that sets of infinite measure contain a triangle of every positive
+area and leaves the density-theorem argument to the reader. Mauldin and
+erdosproblems.com also report that unbounded sets of positive measure
+contain one of area $1$. Mauldin's chapters record two reductions.
+The question is equivalent to its restriction to unions of the interiors
+of finitely many compact convex sets. By Besicovitch's covering theorem,
+a positive answer for finite unions of disjoint disks of one radius
+would give a positive answer in general, possibly with a worse constant.
+
+An earlier density estimate depends on the size of a containing square.
+Bulj and Kovač, On hyperbolic corners and
 unit-area triangles in planar sets of large measure, arXiv:2605.30033
 (posted 2026-05-28; Kovač linked it in the erdosproblems.com thread on
-2026-05-29), prove in their Theorem 2 that a measurable $A\subseteq[0,R]^2$
+2026-05-29), state in their Theorem 2 that a measurable $A\subseteq[0,R]^2$
 containing no three points spanning a triangle of area $1$ has
 $\lvert A\rvert\ll R^2(\log\log R/\log R)^{1/2}$ for $R\ge10$; their
 Appendix B reconstructs a remark of Graham to derive the weaker $o(R^2)$. The
@@ -115,13 +137,15 @@ mathematics and the writing being their own. The thread also holds a
 discrete reformulation on grid points and computed extremal sets for small
 sizes, which are explorations and not results about the question.
 
-Status search: the erdosproblems.com problem page and its thread, the
+## Status search
+
+The erdosproblems.com problem page and its thread, the
 formal-conjectures statement file (a research-open theorem with no proof and no
 variants at the commit linked under Formalization), the cited survey and
-chapters and the arXiv listing; on 2026-10-07 the Bulj–Kovač preprint was the
-only paper in them that states the problem and bears on the general case. The
-Lean proof claim appeared later, on 2026-12-03. A search on 2026-12-04 found
-no full solution earlier than that claim: the erdosproblems.com page and
+chapters and the arXiv listing were searched on 2026-10-07. The
+Bulj–Kovač preprint was the only paper in them that states the problem
+and bears on the general case. A search on 2026-12-04 found no full
+solution earlier than humanfia's. The erdosproblems.com page and
 [thread](https://www.erdosproblems.com/forum/thread/352), as read that day,
 showed no proof claim, and none of the thread's 17 comments, from 23 December
 2025 to 3 June 2026, claims one; the community database
@@ -131,8 +155,9 @@ LeftToSolve project, steps merged from 28 November to 2 December 2026 left
 parts of its reduction open
 ([reduction](https://github.com/lefttosolve2/open-math-agents/blob/5d7db8f2ac7ff53d065aa9299ec91a2018dfa8f0/reductions/Erdos352.erdos_352.R1.lean)).
 That search did not cover journals, preprint servers or announcements
-elsewhere. No formalization has been checked and no independent proof review
-is recorded here.
+elsewhere. The 2026-12-20 reading covered the two Left to Solve
+submissions, the associated board notes and review, and the Foundation-0
+reconstruction and transfer.
 
 ## Route analysis
 
@@ -148,10 +173,16 @@ just up to three.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/discrete_geometry/arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets/_index|arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets]]
+- [[../library/discrete_geometry/arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets/literal352|arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets / literal352]]
+- [[../library/discrete_geometry/arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets/theorem_1|arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets / theorem_1]]
 - [[../library/discrete_geometry/erdos_1978_set_theoretic/_index|erdos_1978_set_theoretic]]
 - [[../library/discrete_geometry/erdos_1978_set_theoretic/assertion_p122|erdos_1978_set_theoretic / assertion_p122]]
 - [[../library/discrete_geometry/erdos_1978_set_theoretic/question_p122|erdos_1978_set_theoretic / question_p122]]
 - [[../library/discrete_geometry/mauldin_2013_some_problems_ideas_erdos_analysis_geometry/_index|mauldin_2013_some_problems_ideas_erdos_analysis_geometry]]
 - [[../library/discrete_geometry/mauldin_2013_some_problems_ideas_erdos_analysis_geometry/section_5|mauldin_2013_some_problems_ideas_erdos_analysis_geometry / section_5]]
+- [[../library/discrete_geometry/yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/_index|yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74]]
+- [[../library/discrete_geometry/yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/erdos_352|yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74 / erdos_352]]
+- [[../library/discrete_geometry/yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/mo_218508|yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74 / mo_218508]]
 
 <!-- END problem library links -->

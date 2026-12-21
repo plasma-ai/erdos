@@ -1,10 +1,12 @@
 ---
 name: problems/polynomials/E0521/claims
-desc: The 6 claim pages of Problem 521, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 7 claim pages of Problem 521, one per claimant's result; the problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # problems/polynomials/E0521/claims
@@ -40,5 +42,9 @@ erdosproblems.com tab.
 author, proves for random signs that the number $R_n$ of distinct real roots
 has $\liminf R_n/\log n=1/\pi$ almost surely. It is accepted on the basis of
 Lean built here.
+
+[[problems/polynomials/E0521/claims/2026_11_12_chen_et_al|2026_11_12_chen_et_al]]: For random signs, the authors claim that almost surely the subsequential
+limits of $R_n/\log n$ fill $[1/\pi,1/\pi+C_*]$ with $C_*>1/\pi$, whether
+or not roots are counted with multiplicity.
 
 ***

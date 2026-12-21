@@ -1,10 +1,12 @@
 ---
 name: problems/extremal_graph_theory/E0617/claims
-desc: The 10 claim pages of Problem 617, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 11 claim pages of Problem 617, one per claimant's result. The
+  problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-10-12T23:28:38Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/extremal_graph_theory/E0617/claims
@@ -57,5 +59,8 @@ minority-color lemma. The proof's SAT certificates rest on native_decide.
 [[problems/extremal_graph_theory/E0617/claims/2026_08_11_terpstra|2026_08_11_terpstra]]: A preprint draft and artifact, written by OpenAI Codex under the direction of
 Adam Lee Terpstra, who released them on 11 August 2026, claim the fixed cases
 $r=10$ and $r=11$ of Problem 617. They give no certificate and are unrefereed.
+
+[[problems/extremal_graph_theory/E0617/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|2026_12_17_howe_huffman_kohlmeyer_kruer]]: The authors claim a proof for every $r\ge3$ of the balanced coloring
+conjecture of Erdős and Gyárfás, with a Lean formalization.
 
 ***

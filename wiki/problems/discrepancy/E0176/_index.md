@@ -14,14 +14,15 @@ status: claimed
 claim: answered
 parts: [ell_ck, ell_two, ell_sqrt_k]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 176
 
 [[problems/discrepancy/_index|..]]
 
-[[problems/discrepancy/E0176/claims/_index|claims/]]: The 3 claim pages of Problem 176, one per claimant's result; the problem's standing derives from them.
+[[problems/discrepancy/E0176/claims/_index|claims/]]: The 6 claim pages of Problem 176, one per claimant's result.
+The problem's standing derives from them.
 
 [[problems/discrepancy/E0176/evidence/_index|evidence/]]: Exact proof examination and finite evidence for the two polynomial bounds and their stated consequences; no Lean execution is certified.
 
@@ -90,34 +91,12 @@ it out; the beliefs about $W(n)$ in both texts concern the answer, not the
 question, and a later theorem about $c=1$ does not license a change. The last three questions are the parts `ell_ck`, `ell_two` and `ell_sqrt_k`, in order. The first asks for good upper bounds with no target rather than a
 definite question, so it is open-ended: it is not a part, and it never blocks the standing.
 
-**Status.** Claimed: pending partial claims would settle `ell_ck` no and `ell_two` and `ell_sqrt_k` yes, so the
-answers differ across parts and the claim is `answered`; the open-ended request for good upper bounds
-does not block the standing. The
-erdosproblems.com label, as accessed 2026-09-04, was OPEN. No full claim
-exists, and the standing derives from the claim pages.
-
-The OpenAI release of 6 October 2026 gives the superexponential lower bound
-$W(k)>k^{k/100000}$ for all large $k$. It is recorded as a pending partial claim on the claim page
-[[problems/discrepancy/E0176/claims/2026_10_06_openai|OpenAI 2026]]. Through the
-identity above, it makes $N(k,k)\le C^k$ fail for every $C$, and since the first
-displayed question asks for every $c>0$, a failure at $c=1$ answers that
-question, as stated, no. The bound itself is accepted, formalized, on Problem
-138. The only step beyond it is the identity $N(k,k)=W(k)$, which follows from
-the definition; Plasma AI checked it. The claim stays claimed until Plasma AI
-signs off, and once accepted it answers the first displayed question no. Erdős
-and Graham's strict form [ErGr79], which leaves out $c=1$ (Formulation), is a
-separate variant, open for $0<c<1$.
-
-Lean developments posted in the erdosproblems.com thread in June 2026 claim yes
-answers, with polynomial bounds, to the questions $N(k,2)\le C^k$ and
-$N(k,\sqrt k)\le C^k$. Their exact polynomial statements, required bases and exponential
-consequences have a [whole-proof examination and distinct passing grade](evidence/verify/kitamura/_index.md).
-They remain pending partial catalog claims on
-[[problems/discrepancy/E0176/claims/2026_06_21_kitamura|Kitamura, 21 June 2026]]
-and
-[[problems/discrepancy/E0176/claims/2026_06_23_kitamura|Kitamura, 23 June 2026]].
-For even $k$ the first of these answers already follows from Spencer's formula
-for $N(k,1)$, since $N(k,2)=N(k,1)$ by parity.
+**Status.** OpenAI's superexponential bound for $W(k)$ rules out the
+proportional bound at $c=1$. OpenAI Codex claims failure for every
+fixed $0<c<1$. Kenta Kitamura claims polynomial upper bounds at $2$
+and $\sqrt k$. AItoBit claims another cubic bound at $2$, and Bo
+Cowgill claims a quintic bound at $\sqrt k$ using AItoBit's estimate
+for smaller multiples of $\sqrt k$.
 
 **Source.** [erdosproblems.com/176](https://www.erdosproblems.com/176), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #176,
@@ -132,13 +111,17 @@ https://www.erdosproblems.com/176.
   topics. Enseign. Math. (2) 25 (1979), 325--344; printed p. 331.
 - [Sp73] J. Spencer, Problems 185. Bull. Canad. Math. Soc. (1973), 185.
 
-**Formalization.** None recorded.
+**Formalization.** Kitamura's two Lean developments address the two
+smaller thresholds. AItoBit's
+[Lean package](https://github.com/AItoBit/erdos176-palomar)
+states bounds at $2$ and $c\sqrt k$ for $0\le c<1$. Cowgill's deduction
+is in prose. The formalization of OpenAI's bound is for $W(k)$.
 
 ## Current assessment
 
 **The question (erdosproblems.com formulation, page last edited 4 April 2026).**
-The statement above; OPEN. The commentary, in this page's words: for $\ell=k$
-the quantity is the van der Waerden number $W(k)$ of Problem 138; Spencer
+The page carried the label OPEN on 2026-09-04. The commentary identifies
+$N(k,k)$ with the van der Waerden number $W(k)$ of Problem 138. Spencer
 [Sp73] proved that $N(k,1)=2^t(k-1)+1$ when $k=2^tm$ with $m$ odd; Erdős and
 Graham wrote that no decent bound was known even for $N(k,2)$; Erdős [Er63d]
 proved that for every $c>0$, $N(k,ck)>(1+\alpha_c)^k$ with $\alpha_c\to0$ as
@@ -148,18 +131,29 @@ $N(k,ck)\gg2^k/\bigl(k^{O(1)}\sum_{i>(1+c)k/2}\binom ki\bigr)$, so that
 $N(k,ck)\ge(2-o(1))^k$ for large $k$ as $c\to1$. The thread held thirteen
 comments on 2026-10-06 and the proof-claim tab was empty.
 
-**Claims.** The three claim pages named under Status: the OpenAI release's
-bound for $W(k)$, which rules out the case $c=1$ of the first displayed
-question through $N(k,k)=W(k)$ and so answers that question, as stated, no
-(checked by Plasma AI, partial, pending the sign-off of Plasma AI), and
-Kitamura's two Lean developments of June 2026, which answer the displayed
-questions for $N(k,2)$ and $N(k,\sqrt k)$ with polynomial bounds (pending
-partial catalog claims; their supplied mathematical arguments have a whole-proof
-examination and distinct passing grade, without Lean execution or a formal axiom
-audit). The thread also records, on 21 June 2026, a screening check of the first
-development by another commenter and the remark that its argument generalizes to
-the bound $N(k,c\sqrt k)=O(k^3)$ that Zach Hunter announced in the thread on 1
-April 2026; Hunter's announcement has no manuscript or note and gets no page.
+**Proportional thresholds.** For $c=1$, the identity $N(k,k)=W(k)$
+transfers [[problems/discrepancy/E0176/claims/2026_10_06_openai|OpenAI's bound]]
+$W(k)>k^{k/100000}$ for all sufficiently large $k$. This one value of
+$c$ suffices to refute the proposed bound as stated.
+For each fixed $0<c<1$,
+[[problems/discrepancy/E0176/claims/2026_12_12_openai_codex|OpenAI Codex]]
+claims a signing avoiding absolute discrepancy $ck$ up to length
+$\lfloor\exp(b_c k^{3/2}/\sqrt{\log k})\rfloor$ for some $b_c>0$ and all
+large $k$. This would also avoid the strict excess in [ErGr79].
+
+**Smaller thresholds.** Kitamura claims
+[[problems/discrepancy/E0176/claims/2026_06_21_kitamura|a cubic bound at two]]
+and
+[[problems/discrepancy/E0176/claims/2026_06_23_kitamura|a quintic bound at the square root]].
+Zach Hunter announced $N(k,c\sqrt k)=O_c(k^3)$ in the thread on 1 April
+2026. A comment of 21 June relates this to Kitamura's first argument.
+[[problems/discrepancy/E0176/claims/2026_09_30_aitobit|AItoBit]] claims
+$N(k,2)\le50k^3$ for $k\ge2$ and
+$N(k,c\sqrt k)\le4\lceil2/(1-c^2)\rceil^2k^3$ for $k\ge1$ and
+$0\le c<1$.
+[[problems/discrepancy/E0176/claims/2026_12_12_cowgill|Cowgill]]
+takes $c=\sqrt{1-1/(2k)}$ and rounds the squared discrepancy up to obtain
+$N(k,\sqrt k)\le64k^5$.
 
 **Results without a claim page.** Spencer's exact value
 $N(k,1)=2^t(k-1)+1$ for $k=2^tm$, $m$ odd, settles the case $\ell=1$ of the
@@ -183,18 +177,20 @@ settle no displayed question, so they get no page. For $c>1$ no $N(k,ck)$
 exists, so those values lie outside the first displayed question, as the
 Formulation notes, and no page carries them.
 
-**Remaining gaps.** Erdős and Graham's strict form [ErGr79], a separate
-variant that leaves out $c=1$, is open for $0<c<1$, and no upper bound for it
-is recorded here. The no to the first displayed question as stated rests on its
-case $c=1$, which rests on the release's bound for $W(k)$, accepted on Problem
-138, through the identity $N(k,k)=W(k)$, which follows from the definition and
-which Plasma AI checked; the claim stays claimed until Plasma AI signs off; the
-two polynomial bounds have the exact independently graded proof examination
-linked above, including all finite bases and both exponential consequences.
-Their catalog acceptance remains pending, and the nine-conclusion examination
-does not cover the separate linear-target formulation or certify any Lean
-execution. The erdosproblems.com commentary records none of these three claims
-in the historical search recorded here.
+T. Alexander Lystad's deposits of
+[1 August](https://doi.org/10.5281/zenodo.21739847) and
+[2 August 2026](https://doi.org/10.5281/zenodo.21761884) report values
+of $N(k,2)$ for $2\le k\le13$ and $k=15$, including $N(13,2)=158$ and
+$N(15,2)=225$. [Keven Crick](https://doi.org/10.5281/zenodo.25389578)
+reports $N(6,4)=42$, $N(8,4)=66$, $N(10,4)=102$ and $N(7,5)=176$.
+
+**Scope.** The question of good upper bounds in general remains.
+The [proof examination](evidence/verify/kitamura/_index.md) covers
+Kitamura's two polynomial estimates and their exponential consequences,
+without Lean execution. The search of erdosproblems.com was supplemented
+on 2026-12-20 by the Lean statements, Cowgill's review, the Codex
+argument and Zenodo descriptions. No further proofs or certificates were
+verified here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -202,7 +198,12 @@ in the historical search recorded here.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_176|davis_2026_solved_conjectures / erdos_176]]
 - [[../library/additive_combinatorics/erdos_1979_old_new_problems_results_combinatorial_number/_index|erdos_1979_old_new_problems_results_combinatorial_number]]
+- [[../library/discrepancy/aitobit_2026_erdos_problem_176_two_cubic_finite_forcing_bounds/_index|aitobit_2026_erdos_problem_176_two_cubic_finite_forcing_bounds]]
+- [[../library/discrepancy/aitobit_2026_erdos_problem_176_two_cubic_finite_forcing_bounds/ap_prop_sqrt|aitobit_2026_erdos_problem_176_two_cubic_finite_forcing_bounds / ap_prop_sqrt]]
+- [[../library/discrepancy/aitobit_2026_erdos_problem_176_two_cubic_finite_forcing_bounds/ap_prop_two|aitobit_2026_erdos_problem_176_two_cubic_finite_forcing_bounds / ap_prop_two]]
 - [[../library/discrepancy/erdos_1963_ramsey_es_van_der_waerden_tetelevel/_index|erdos_1963_ramsey_es_van_der_waerden_tetelevel]]
 - [[../library/discrepancy/erdos_1963_ramsey_es_van_der_waerden_tetelevel/theorem_iii|erdos_1963_ramsey_es_van_der_waerden_tetelevel / theorem_iii]]
 

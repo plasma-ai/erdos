@@ -9,15 +9,17 @@ tags:
 - Graph theory
 - Ramsey theory
 - Hypergraphs
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-17T22:11:11Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 564
 
 [[problems/ramsey_theory/_index|..]]
+
+[[problems/ramsey_theory/E0564/claims/_index|claims/]]: The 1 claim page of Problem 564, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -45,12 +47,11 @@ states its bounds for $2\le r\le b$), which agrees with the eventual reading up
 to the value of $c$; for $n=1,2$ the inequality fails for every $c>0$, since
 $R_3(1)=1$ and $R_3(2)=2$.
 
-**Status.** Open. The search whose scope the Current assessment records found no
-proof, disproof, preprint or proof claim for the exact statement. The bounds in
-hand are $2^{cn^2}\le R_3(n)\le2^{2^{4n-10}}$, both stated in [EHR65] with the
-proofs omitted. The double-exponential lower bound is known with four colors. A
-2025 paper published in 2026 calls closing the two-color gap "a major open
-problem". This is a bounded negative finding, not a certificate of openness.
+**Status.**
+[[problems/ramsey_theory/E0564/claims/2026_12_16_alweiss|Ryan Alweiss's preprint]]
+claims a negative answer. Its bound $\log\log R_3(n)=O((\log n)^3)$
+would exclude even a double exponential lower bound with $n^\epsilon$
+in the top exponent for any fixed $\epsilon>0$.
 
 **Source.** [erdosproblems.com/564](https://www.erdosproblems.com/564), accessed
 2026-09-17: the problem page (labeled OPEN, with the erdosproblems.com note that
@@ -97,7 +98,7 @@ as: T. F. Bloom, Erdős Problem #564, https://www.erdosproblems.com/564, accesse
   [[../library/ramsey_theory/erdos_1997_some_my_favorite_problems_results/_index|erdos_1997_some_my_favorite_problems_results]];
   paged at [[../library/ramsey_theory/erdos_1997_some_my_favorite_problems_results/display_4_3|display_4_3]].
 
-**Formalization.** Statement only. The file
+**Formalization.** The Alweiss preprint gives no formal proof. The file
 [`ErdosProblems/564.lean`](https://github.com/google-deepmind/formal-conjectures/blob/cbee53b0ccb3bacf2d9e9b2bf2eea493a373b22c/FormalConjectures/ErdosProblems/564.lean)
 of formal-conjectures (main, fetched 2026-09-17) declares
 `erdos_564 : answer(sorry) ↔ ∃ c > (0 :
@@ -111,6 +112,18 @@ fetched 2026-09-17) records the statement as formalized since 7 January 2026 and
 no formal proof. The corpus has not built or checked the file.
 
 ## Current assessment
+
+**The claimed upper bound.**
+[[../library/ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/theorem_1_1|Theorem 1.1]]
+of the December 2026 preprint submitted by Alweiss concerns the same
+red-blue coloring of all triples. The argument by Codex refines classes
+of pairs, halving the size of the red cliques sought at each step.
+Taking natural logarithms twice in the proposed lower bound gives
+$cn\log 2+\log\log 2$, which eventually exceeds every fixed multiple
+of $(\log n)^3$. Thus the claim would also disprove the universal
+statement of [[problems/ramsey_theory/E0562/_index|Problem 562]].
+The theorem statement was read on 2026-12-20. Its proof, in particular
+the splitting lemma underlying the refinement, has not been verified here.
 
 **The question (erdosproblems.com formulation of 2026-09-17).** The statement
 above; status OPEN; prize offered; last edited 18 January 2026. The commentary
@@ -193,8 +206,8 @@ and two-color lower bounds $\mathrm{tw}_{k-1}(c_k\Delta\log\log\Delta)\,n$
 for bounded-degree hypergraphs (arXiv:2603.24627), a tower of height $k-1$,
 consistent with the two-color gap. None concerns $R_3(n)$.
 
-**Search scope.** The status rests on these routes;
-none found a proof, disproof or proof claim.
+**Search scope.** In addition to the Alweiss preprint and draft, the
+following sources were searched for the problem.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   community database record; the formal-conjectures file at the pinned commit.
@@ -228,8 +241,7 @@ double-exponential bound rests on [EHMR84], which is not held, and on the 1997
 sentence of [Er97c] attributing it to Hajnal, printed without proof. (2) The
 range of Lemma 6 is printed "for $r>4$"; the deduction that follows uses it
 from $r=4$ on, so the printed range looks like a misprint for $r\ge4$; this is
-recorded, not corrected. (3) No resolving proof is supplied or independently
-reviewed. (4) The Lean file is a statement, not a proof.
+recorded, not corrected. (3) The Lean file formalizes the statement only.
 
 **Research.** The lead
 [[research/leads/two_colour_triples_stepping_up/_index|two-colour stepping-up for triples]]
@@ -249,6 +261,15 @@ words for $M\ge8$. The lead retains exact sufficient interfaces, their
 failure within these families, and the conditional two-colour transfer from
 a triple solution to Problem 562. These obstructions are not upper bounds
 on the Ramsey number and do not cover every two-colour construction.
+
+## Known Results
+
+The bounds in [EHR65] give $2^{cn^2}\le R_3(n)\le 2^{2^{4n-10}}$ for
+some $c>0$ and $n\ge3$. The
+[[../library/ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/draft_theorem_1_1|earlier Alweiss draft]]
+claims $\log\log R_3(n)=O((\log n)^4)$, and the
+[[../library/ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/theorem_1_1|Hexagon preprint]]
+claims exponent three. Either would answer the question negatively.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -256,6 +277,7 @@ on the Ramsey number and do not cover every two-colour construction.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/_index|alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples]]
 - [[../library/ramsey_theory/bai_2026_new_tower_type_lower_bounds_hypergraph/_index|bai_2026_new_tower_type_lower_bounds_hypergraph]]
 - [[../library/ramsey_theory/bradac_2025_lower_bounds_ramsey_numbers_bounded_degree/_index|bradac_2025_lower_bounds_ramsey_numbers_bounded_degree]]
 - [[../library/ramsey_theory/bradac_2025_lower_bounds_ramsey_numbers_bounded_degree/remark_p1|bradac_2025_lower_bounds_ramsey_numbers_bounded_degree / remark_p1]]

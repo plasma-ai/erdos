@@ -4,23 +4,24 @@ title: Problem 18
 desc: |
   Asks how small $h(m)$ can be, the number of distinct divisors of a practical
   number $m$ that always suffice to write each smaller integer as a sum,
-  especially for $m=n!$. The bound $h(n!)<n^{o(1)}$ is proved (Conjectures.io,
-  2026), the $(\log\log m)^{O(1)}$ part is claimed (van Doorn and GPT-6 Astra Pro, 2026, graded sound by Plasma AI's internal review, its sign-off pending), and the rest is open.
+  especially for $m=n!$. JenW1N proved $h(n!)<n^{o(1)}$. Three November
+  2026 submissions claim polylogarithmic bounds on $h(n!)$.
 tags:
 - Number theory
 - Divisors
 - Factorials
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 18
 
 [[problems/divisors/_index|..]]
 
-[[problems/divisors/E0018/claims/_index|claims/]]: The 3 claim pages of Problem 18, one per claimant's result; the problem's standing derives from them.
+[[problems/divisors/E0018/claims/_index|claims/]]: The 6 claim pages of Problem 18, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -36,20 +37,14 @@ $$
 
 Is it true that $h(n!)<n^{o(1)}$? Or perhaps even $h(n!)<(\log n)^{O(1)}$?
 
-**Status.** Labeled OPEN on erdosproblems.com (page last edited 11 April 2026),
-with the prize attached to the first question. The frontmatter standing `open`
-derives from the claim pages. The accepted partial claim
-[[problems/divisors/E0018/claims/2026_09_16_jenw1n|JenW1N's Lean proof]] settles
-the second question, $h(n!)<n^{o(1)}$. The first question carries the pending
-partial claim
-[[problems/divisors/E0018/claims/2026_09_16_van_doorn|van Doorn and GPT-6 Astra Pro's]],
-graded sound by Plasma AI's internal review with the sign-off of Plasma AI
-pending, and the pending partial claim
-[[problems/divisors/E0018/claims/2026_07_24_price|Price's]]. The third question,
-$h(n!)<(\log n)^{O(1)}$, has no claim. The claim pages and the assessment below
-carry the evidence for each part. The erdosproblems.com wording attaching the
-prize to the first question was settled on 11 April 2026 after wavering. The
-assessment gives the history.
+**Status.** [[problems/divisors/E0018/claims/2026_09_16_jenw1n|JenW1N]]
+proved $h(n!)<n^{o(1)}$. Price and, separately, van Doorn and GPT-6
+Astra Pro claim $h(m)\ll(\log\log m)^2$ for infinitely many practical
+$m$. Howe, Huffman, Kohlmeyer and Kruer claim $h(n!)\ll(\log n)^9$.
+The accounts vinnor and DarkWingMcQuack claim stronger bounds, the
+sharpest being vinnor's $h(n!)\ll(\log n)^3\log\log(n+16)$.
+Each factorial bound of polylogarithmic order would answer all three
+questions affirmatively.
 
 **Source.** [erdosproblems.com/18](https://www.erdosproblems.com/18), accessed
 2026-09-27 (OPEN; last edited 11 April 2026; Comments (7); Proof claims (3): the
@@ -84,8 +79,11 @@ Erdős Problem #18, https://www.erdosproblems.com/18, accessed 2026-09-27.
 - [Yo95] Yokota, H., On a knapsack problem involving divisors of $n!$. Res.
   Bull. Hiroshima Inst. Tech. 29 (1995), 25--28 (cited from Hughes 2026).
 - [Hu26] Hughes, S. D., Sums of distinct divisors of factorials.
-  arXiv:2609.10902 (v1, 9 September 2026); card
-  [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|hughes_2026_sums_distinct_divisors_factorials]].
+  Integers 26 (2026), A140, as listed in the
+  [arXiv record](https://arxiv.org/abs/2609.10902v2) of 9 December 2026.
+  The
+  [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|library card]]
+  covers version 1 of 9 September 2026.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/18.lean)
@@ -105,19 +103,23 @@ run); details on
 Part (a) has an author-side Lean formalization,
 `SDS.infinitely_many_divisor_representable` (van Doorn, formalized by Aristotle,
 `import Mathlib`, Lean v4.28.0), whose statement implies the right side of
-`erdos_18a` with $C=3$ by two elementary unformalized steps; this corpus has not
-built it. Neither file is part of this repository's Lean closure.
+`erdos_18a` with $C=3$. An
+[outside build record](https://isitsolved.com/lean/receipts/5b50ade54562)
+of 29 November 2026 reports a Lean deduction with copied definitions.
+Howe and coauthors give Lean statements for all three parts, also with
+copied definitions. The development by vinnor states a bound directly
+for each target sum. DarkWingMcQuack's Lean submission imports
+formal-conjectures and addresses `erdos_18c`.
 
 ## Current assessment
 
 **The question.** The erdosproblems.com formulation (accessed 2026-09-27; last
 edited 11 April 2026) defines $h(m)$ for practical $m$ and asks three things:
 (a) are there infinitely many practical $m$ with $h(m)<(\log\log m)^{O(1)}$; (b)
-is $h(n!)<n^{o(1)}$; (c) is even $h(n!)<(\log n)^{O(1)}$. The frontmatter status
-concerns the three questions together, so it stays `open` while (b) is proved,
-(a) is proved and (c) is open. Two erdosproblems.com clarifications fix the
-reading. The discussion of 3 February 2026 (a comment of 11:51 answered at
-12:16) settles that a fresh set of divisors may be chosen for each target $m$,
+is $h(n!)<n^{o(1)}$? (c) is even $h(n!)<(\log n)^{O(1)}$?
+Two erdosproblems.com clarifications fix the reading. The discussion of
+3 February 2026 (a comment of 11:51 answered at 12:16) settles that a
+fresh set of divisors may be chosen for each target $m$,
 which is how the formal definition reads; erdosproblems.com's range $1\le n<m$
 differs from the formal $1\le m\le n$ only by the one-divisor representation of
 $m$ itself. The prize remark wavered: the discussion of 30 and 31 October 2025
@@ -168,8 +170,7 @@ for Problems 14, 96, 653 and 859, and a graded fresh-context review of
 publication exists, and the erdosproblems.com curator's post of 27 September
 2026 on the erdosproblems.com proof-claims tab is explicitly not a verification.
 The result is recorded as an accepted partial claim on
-[[problems/divisors/E0018/claims/2026_09_16_jenw1n|its claim page]]; the
-page-level standing stays open because the third question is not settled.
+[[problems/divisors/E0018/claims/2026_09_16_jenw1n|its claim page]].
 
 **Part (a): the van Doorn claim.** Two proof claims, both answering
 only the first question (erdosproblems.com headed both as proof claims); the van
@@ -206,12 +207,25 @@ stays claimed until Plasma AI signs off, as does
 [[problems/divisors/E0018/claims/2026_07_24_price|Price's claim page]]; both are
 partial claims covering the first question only.
 
-**Part (c): open.** No proof or claim of $h(n!)<(\log n)^{O(1)}$ was found.
+**Part (c).** The earliest claim of a polylogarithmic bound on $h(n!)$ is
+[[problems/divisors/E0018/claims/2026_11_01_howe_et_al|Howe and coauthors' ninth-power estimate]]
+of 1 November 2026. They use harmonic shifts to combine short sums of
+divisors modulo powers of two. On 26 November
+[[problems/divisors/E0018/claims/2026_11_26_vinnor|vinnor]]
+claimed a fifth-power bound and on 27 November a sharper one by working
+in a product of prime fields. Also on 27 November
+[[problems/divisors/E0018/claims/2026_11_27_darkwingmcquack|DarkWingMcQuack]]
+claimed a fifth-power estimate using shifted families of binary digits.
+Each would imply (b), since every fixed power of $\log n$ grows more
+slowly than $n^\varepsilon$ for every $\varepsilon>0$. Each would imply
+(a) along $m=n!$, since factorials are practical and
+$\log\log(n!)\sim\log n$.
+
 Upper bounds: $h(n!)<n$ (the erdosproblems.com remark, attributed by Hughes to
 [ErGr80], pp. 37--38), $h(n!)\ll_\eta n/(\log n)^{1/2-\eta}$ ([TeYo90], Lemma 4;
 [Yo95]) and $h(n!)\le(2\log2+o(1))\,n/\log n$
 ([[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/theorem_1|Hughes, Theorem 1]],
-9 September 2026, unrefereed), all superseded as bounds by the $n^{o(1)}$ of
+version 1, 9 September 2026), all superseded as bounds by the $n^{o(1)}$ of
 part (b), accepted by Conjectures.io; the lower bound $h(n!)\gg(\log n)^2$
 ([[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/remark_6|Hughes, Remark 6]])
 shows that any answer to (c) has exponent at least $2$.
@@ -237,7 +251,8 @@ gives a bilinear alternative to the source's exponential Fourier conversion,
 conditional on a collision estimate modulo powers of two for
 products of a few odd divisors of a factorial, which is unproved and does
 not follow from nonconcentration alone. These tier-0 results do not settle
-part (c).
+part (c). Howe and coauthors discuss L63, L64 and L66 in Section 1.
+Their proposed additive argument lets the entropy rate tend to zero.
 
 **Search scope, 2026-09-27 to 2026-09-28.** erdosproblems.com: the problem page,
 its history page, the discussion (7 comments), the proof-claims tab (3 claims)
@@ -262,9 +277,11 @@ unverified repost of the Conjectures.io result), none with a claim comment after
 certified and paid; formal-conjectures held `erdos_18a`, `erdos_18b` and
 `erdos_18c` as `research open`; the community database recorded the problem
 open; no Palomar entry and no conjectures.io task existed for parts (a) or (c).
-Parts (a) and (c) therefore stand as recorded: (a) claimed by the van Doorn
-claim, graded sound by Plasma AI's internal review with its sign-off pending,
-and (c) open.
+
+**November submissions.** The comparison on 2026-12-20 covered the
+Justin Sun Prize and LeftToSolve submissions, the two GitHub projects,
+the Hexagon abstracts and the outside build record for part (a). None
+of the November Lean arguments was built or verified here.
 
 **Proof coverage.** Author-recorded reconstructions of Hughes's Theorem 1 and
 Remark 6 and of the van Doorn note's chain from Lemma 3.1 to Theorem 1.1 (the
@@ -326,12 +343,20 @@ whose hypothesis no result proves and no claim settles.
   ([[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/theorem_1_3|Theorem 1.3]],
   Problem 293); the erdosproblems.com proof-claims tabs of 304 and 293 were
   empty on 2026-09-27.
-- Part (c), open; upper bounds on $h(n!)$: $h(n!)<n$ (erdosproblems.com remark;
+- Part (c), claimed. On 1 November 2026
+  [[../library/divisors/howe_et_al_2026_harmonic_dyadic_shifts_short_sums_factorial_divisors/theorem_1|Howe and coauthors]]
+  claimed $h(n!)\ll(\log n)^9$. The account
+  [[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/theorem_1_1|vinnor]]
+  claimed $h(n!)\ll(\log n)^5$ on 26 November and
+  $h(n!)\ll(\log n)^3\log\log(n+16)$ on 27 November.
+  [[../library/divisors/darkwingmcquack_2026_short_sums_distinct_divisors_factorial/factorial_fifth|DarkWingMcQuack]]
+  also claimed $h(n!)\ll(\log n)^5$ on 27 November.
+- Earlier bounds on $h(n!)$ include $h(n!)<n$ (erdosproblems.com remark;
   [ErGr80], pp. 37--38, per Hughes 2026); $h(n!)\ll_\eta n/(\log n)^{1/2-\eta}$
   ([TeYo90], Lemma 4; [Yo95]; both cited from Hughes);
   $h(n!)\le(2\log2+o(1))\,n/\log n$
   ([[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/theorem_1|Hughes, Theorem 1]],
-  arXiv:2609.10902, 9 September 2026, unrefereed); all superseded as bounds
+  arXiv:2609.10902v1, 9 September 2026), all superseded as bounds
   by part (b). Lower bound: $h(n!)\gg(\log n)^2$
   ([[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/remark_6|Hughes, Remark 6]]).
 - Vose: infinitely many practical $m$ with $h(m)\ll(\log m)^{1/2}$
@@ -355,11 +380,14 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/additive_bases/erdos_1981_problems_results_additive_multiplicative_number_theory/_index|erdos_1981_problems_results_additive_multiplicative_number_theory]]
 - [[../library/additive_bases/erdos_1981_problems_results_additive_multiplicative_number_theory/display_1_3|erdos_1981_problems_results_additive_multiplicative_number_theory / display_1_3]]
+- [[../library/divisors/darkwingmcquack_2026_short_sums_distinct_divisors_factorial/_index|darkwingmcquack_2026_short_sums_distinct_divisors_factorial]]
 - [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/_index|doorn_2026_practical_numbers_egyptian_fractions]]
 - [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/proposition_4_1|doorn_2026_practical_numbers_egyptian_fractions / proposition_4_1]]
 - [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/theorem_1_1|doorn_2026_practical_numbers_egyptian_fractions / theorem_1_1]]
 - [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/theorem_1_2|doorn_2026_practical_numbers_egyptian_fractions / theorem_1_2]]
 - [[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/theorem_1_3|doorn_2026_practical_numbers_egyptian_fractions / theorem_1_3]]
+- [[../library/divisors/howe_et_al_2026_harmonic_dyadic_shifts_short_sums_factorial_divisors/_index|howe_et_al_2026_harmonic_dyadic_shifts_short_sums_factorial_divisors]]
+- [[../library/divisors/howe_et_al_2026_harmonic_dyadic_shifts_short_sums_factorial_divisors/theorem_1|howe_et_al_2026_harmonic_dyadic_shifts_short_sums_factorial_divisors / theorem_1]]
 - [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/_index|hughes_2026_sums_distinct_divisors_factorials]]
 - [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/lemma_4|hughes_2026_sums_distinct_divisors_factorials / lemma_4]]
 - [[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/remark_6|hughes_2026_sums_distinct_divisors_factorials / remark_6]]
@@ -368,5 +396,6 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/divisors/jenw1n_2026_lean_proof_erdos_problem_18b/_index|jenw1n_2026_lean_proof_erdos_problem_18b]]
 - [[../library/divisors/jenw1n_2026_lean_proof_erdos_problem_18b/target|jenw1n_2026_lean_proof_erdos_problem_18b / target]]
 - [[../library/divisors/price_2026_sparse_divisor_sums/_index|price_2026_sparse_divisor_sums]]
+- [[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/_index|vinnor_2026_elementary_carry_free_proof_erdos_18]]
 
 <!-- END problem library links -->

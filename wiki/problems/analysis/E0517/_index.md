@@ -6,17 +6,18 @@ desc: |
   must take every complex value infinitely often.
 tags:
 - Analysis
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 517
 
 [[problems/analysis/_index|..]]
 
-[[problems/analysis/E0517/claims/_index|claims/]]: The 3 claim pages of Problem 517, one per claimant's result; the problem's standing derives from them.
+[[problems/analysis/E0517/claims/_index|claims/]]: The 4 claim pages of Problem 517, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -24,16 +25,13 @@ updated: 2026-10-15T01:58:15Z
 (with $a_k\neq 0$ for all $k\geq 1$). Is it true that if $n_k/k\to \infty$ then
 $f(z)$ assumes every value infinitely often?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 29
-December 2025) and notes that it cannot be resolved by a finite computation. The
-frontmatter standing derives from the claim pages and stays open, since no claim
-settles the whole question. Three partial claims settle subclasses of the
-question. [[problems/analysis/E0517/claims/1929_12_01_polya|Pólya 1929]]
-(accepted, refereed) settles every function of finite order.
-[[problems/analysis/E0517/claims/1927_01_01_biernacki|Biernacki 1927]] (pending)
-and [[problems/analysis/E0517/claims/1983_01_01_murai|Murai 1983]] (accepted,
-refereed) settle every function with $\sum1/n_k<\infty$. The question is open
-only for functions of infinite order with $\sum1/n_k=\infty$.
+**Status.** [[problems/analysis/E0517/claims/2026_12_07_jordan|Jordan]]
+claims an affirmative answer without a growth restriction.
+[[problems/analysis/E0517/claims/1929_12_01_polya|Pólya]] proved it for
+functions of finite order.
+[[problems/analysis/E0517/claims/1927_01_01_biernacki|Biernacki]] and
+[[problems/analysis/E0517/claims/1983_01_01_murai|Murai]] treated the case
+$\sum1/n_k<\infty$ for arbitrary order.
 
 **Source.** [erdosproblems.com/517](https://www.erdosproblems.com/517), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #517,
@@ -50,23 +48,20 @@ https://www.erdosproblems.com/517.
 - [Po29] Pólya, G., Untersuchungen über Lücken und Singularitäten von
   Potenzreihen. Math. Z. (1929), 549-640.
 
-**Formalization.** Statement in the file
-[`ErdosProblems/517.lean`](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/517.lean)
-of formal-conjectures, pinned at the file's last change of 2026-09-18:
-`erdos_517`, the question with its answer left open, tagged
-`research open`, whose hypothesis `HasFabryGaps n` is the condition
-$n_k/k\to\infty$; and `erdos_517.variants.fejer`, Biernacki's theorem under
-`HasFejerGaps n`, the condition $\sum1/n_k<\infty$, tagged `research
-solved` and credited to [Bi28], with its proof left open. The community
-database records the statement formalized since 29 December 2025 and no
-formal proof. Neither theorem has a Lean proof recorded here.
+**Formalization.** In
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/517.lean)
+(read 2026-12-20), `erdos_517` states the question and
+`erdos_517.variants.fejer` states the special case with $\sum1/n_k<\infty$.
+Both have proof placeholders. Jordan's
+[[../library/analysis/conjectures_io_2026_erdos_517_lean_fabry_gaps/target|Conjectures.io file]]
+targets the first statement with answer `True`.
 
 ## Current assessment
 
 The question, which erdosproblems.com records as a conjecture of Fejér and
 Pólya, asks whether an entire gap series $\sum a_kz^{n_k}$ with $a_k\ne0$ and
 $n_k/k\to\infty$ takes every complex value infinitely often. It is settled
-on two overlapping subclasses and open on the rest. For $f$ of finite
+on two overlapping subclasses. For $f$ of finite
 order the answer is yes by Pólya's theorem [Po29]: the question's
 hypothesis forces $\limsup(n_{k+1}-n_k)=\infty$, since bounded gaps would
 keep $n_k/k$ bounded, and under that gap condition Pólya proves that a
@@ -86,17 +81,21 @@ instance of the question and has no claim page. Murai's example of an
 entire function with Fabry gaps, $k/n_k\to0$, whose deficiency at $0$ is
 $1$ shows that the 1983 theorem's gap hypothesis is sharp, but a deficient value
 may still be taken infinitely often, so the example answers nothing here.
-What remains open is the class of functions of infinite order with
-$n_k/k\to\infty$ and $\sum1/n_k=\infty$, which Murai's introduction
-singles out as the difficult regime. No proof claim for that class was
-found, and no claim settles the whole question, so the standing is open.
-The theorem statements follow the erdosproblems.com commentary and Murai's paper
+
+The case outside both subclasses has infinite order and divergent
+$\sum1/n_k$. Jordan's proof claims to cover it by factoring $f-w$ under
+the assumption of finitely many zeros and using the sparse coefficients
+to force a contradiction by descent.
+
+The earlier results follow the erdosproblems.com commentary and Murai's paper
 ([[../library/analysis/murai_1983_deficiency_entire_functions_fejer_gaps/_index|library card]]);
 the papers of Fejér, Biernacki and Pólya are not held and their proofs are
 not reconstructed here. Search scope: the erdosproblems.com problem page, its
 discussion thread (on 2026-10-07 one comment, of 2026-03-26, citing Murai) and
 its empty proof-claims tab, the community database entry and the
-formal-conjectures file; no literature search beyond Murai's bibliography.
+formal-conjectures file, Murai's bibliography and the Conjectures.io record
+and proof file (read 2026-12-20). The Lean statement and selected steps
+were read without rebuilding or independently checking the proof.
 
 ## Known Results
 
@@ -115,10 +114,15 @@ formal-conjectures file; no literature search beyond Murai's bibliography.
   implies Biernacki's theorem; and there is an entire function with
   $k/n_k\to0$ whose deficiency at $0$ is $1$
   ([[problems/analysis/E0517/claims/1983_01_01_murai|Murai 1983]]).
+- [[problems/analysis/E0517/claims/2026_12_07_jordan|Jordan]] claims that
+  $n_k/k\to\infty$ alone suffices under the stated coefficient and
+  convergence hypotheses.
 
 **A deduction and its scope.**
-[[research/erdos_517/fabry_nonfejer_boundary|An infinite-order Fabry series outside the Fejér class]] gives the author-recorded
-argument and source boundaries: explicit exponents and coefficients produce an entire function of infinite order with Fabry gaps and divergent reciprocal sum; its value distribution remains unresolved.
+[[research/erdos_517/fabry_nonfejer_boundary|An infinite-order Fabry series outside the Fejér class]]
+gives explicit exponents and coefficients for an entire function of infinite
+order with Fabry gaps and divergent reciprocal sum. Jordan's claimed theorem
+would cover this example.
 
 <!-- BEGIN problem library links -->
 
@@ -127,6 +131,8 @@ argument and source boundaries: explicit exponents and coefficients produce an e
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/analysis/conjectures_io_2026_erdos_517_lean_fabry_gaps/_index|conjectures_io_2026_erdos_517_lean_fabry_gaps]]
+- [[../library/analysis/conjectures_io_2026_erdos_517_lean_fabry_gaps/target|conjectures_io_2026_erdos_517_lean_fabry_gaps / target]]
 - [[../library/analysis/murai_1983_deficiency_entire_functions_fejer_gaps/_index|murai_1983_deficiency_entire_functions_fejer_gaps]]
 - [[../library/analysis/murai_1983_deficiency_entire_functions_fejer_gaps/assertion_p56|murai_1983_deficiency_entire_functions_fejer_gaps / assertion_p56]]
 - [[../library/analysis/murai_1983_deficiency_entire_functions_fejer_gaps/construction_p52|murai_1983_deficiency_entire_functions_fejer_gaps / construction_p52]]

@@ -12,14 +12,15 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T19:40:10Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 700
 
 [[problems/factorials_binomials/_index|..]]
 
-[[problems/factorials_binomials/E0700/claims/_index|claims/]]: The 1 claim page of Problem 700, one per claimant's result; the problem's standing derives from them.
+[[problems/factorials_binomials/E0700/claims/_index|claims/]]: The 4 claim pages of Problem 700, one per claimant's result; the problem's
+standing derives from them.
 
 ***
 
@@ -51,13 +52,15 @@ but not $12/3$, and under erdosproblems.com's reading every prime square is an
 equality case, since $f(p^2)=p$. This page's standing targets the
 erdosproblems.com wording; the first question is open under both readings.
 
-**Status.** Open, the erdosproblems.com label. The standing in the frontmatter
-derives from the claim pages. erdosproblems.com credits GPT 5.6 Sol Pro,
-prompted by Price, with a positive answer to the second question (page edited 28
-August 2026). The answer gives infinitely many products of three primes with
-$f(n)\sim n^{2/3}$. See the
-[[problems/factorials_binomials/E0700/claims/2026_07_27_price|Price claim page]],
-an accepted partial claim.
+**Status.** The classification and the general upper bound remain open.
+[[problems/factorials_binomials/E0700/claims/2026_07_24_white|White and Claude]]
+claimed a positive answer to the second question on 24 July 2026. The
+[[problems/factorials_binomials/E0700/claims/2026_07_27_price|argument submitted by Price]]
+three days later gives infinitely many products of three primes with
+$f(n)\sim n^{2/3}$. It is credited by erdosproblems.com to GPT 5.6 Sol Pro
+prompted by Price.
+[[problems/factorials_binomials/E0700/claims/2026_11_21_tresmontant|Tresmontant]]
+claims an elementary proof.
 
 **Source.** [erdosproblems.com/700](https://www.erdosproblems.com/700), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #700,
@@ -70,18 +73,39 @@ https://www.erdosproblems.com/700.
   home:
   [[../library/factorials_binomials/erdos_1978_number_theoretic_problems_binomial_coefficients/_index|erdos_1978_number_theoretic_problems_binomial_coefficients]].
 
-**Formalization.** The formal-conjectures file
-[`FormalConjectures/ErdosProblems/700.lean`](https://github.com/google-deepmind/formal-conjectures/blob/21e455694e9714005955b4cc4b68dec7e86cafa9/FormalConjectures/ErdosProblems/700.lean),
-linked at its commit of 2026-09-19, states the three questions with `sorry`
-and defines $P(n)$ as the largest prime factor; it records no formal proof.
+**Formalization.**
+[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/700.lean)
+states all three questions and the prime-power variant. Its 9 December
+2026 version marks the second question solved and links the
+[[problems/factorials_binomials/E0700/claims/2026_12_04_ukniusanqian_alt|Lean development by ukniusanqian-alt]].
+The statement file itself uses `sorry` (read 2026-12-20).
 
-## Progress
+## Current assessment
 
-Not yet compiled.
+Let $p<q<r$ be primes with $q-p<r-q$ and $2(r-p)^2<p$. The key step in
+the argument submitted by Price is that $f(pqr)=pq$. Since $r<pq$, this
+exceeds $\sqrt{pqr}$. The construction gives infinitely many equality
+cases for $f(n)=n/P(n)$, without characterizing them all. The growth
+$n^{2/3}$ along this family is compatible with the proposed upper bound
+for every fixed $A$.
+
+The reading covered the erdosproblems.com record, the July and November
+reports on *Erdős Problem a Day*, the Palomar entry and the Lean statements.
+The outside Lean development was not replayed here.
 
 ## Known Results
 
-Not yet compiled.
+The
+[[../library/factorials_binomials/white_claude_2026_how_small_can_gcd_get/prime_triples|July report]]
+claims a dichotomy for $p>10(r-p)^2$. Increasing gaps give $pq$ and the
+other triples give $p$. Both that report and Price's argument use
+Maynard's theorem to produce increasing gaps.
+
+[[../library/factorials_binomials/tresmontant_2026_independent_proof_part_b_problem_700/theorem|Tresmontant's proof]]
+instead uses Chebyshev's bound to find many primes in a short interval.
+Comparing distances to the last prime then gives increasing gaps. The
+[[../library/factorials_binomials/ukniusanqian_alt_2026_erdos_problem_700_part_b/erdos_700_parts_ii|Lean adaptation]]
+uses the lower bound $f(pqr)\ge pq$, sufficient for the second question.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -94,5 +118,11 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/factorials_binomials/erdos_1978_number_theoretic_problems_binomial_coefficients/inequality_7|erdos_1978_number_theoretic_problems_binomial_coefficients / inequality_7]]
 - [[../library/factorials_binomials/erdos_1978_number_theoretic_problems_binomial_coefficients/inequality_8|erdos_1978_number_theoretic_problems_binomial_coefficients / inequality_8]]
 - [[../library/factorials_binomials/erdos_1978_number_theoretic_problems_binomial_coefficients/inequality_9|erdos_1978_number_theoretic_problems_binomial_coefficients / inequality_9]]
+- [[../library/factorials_binomials/tresmontant_2026_independent_proof_part_b_problem_700/_index|tresmontant_2026_independent_proof_part_b_problem_700]]
+- [[../library/factorials_binomials/tresmontant_2026_independent_proof_part_b_problem_700/theorem|tresmontant_2026_independent_proof_part_b_problem_700 / theorem]]
+- [[../library/factorials_binomials/ukniusanqian_alt_2026_erdos_problem_700_part_b/_index|ukniusanqian_alt_2026_erdos_problem_700_part_b]]
+- [[../library/factorials_binomials/ukniusanqian_alt_2026_erdos_problem_700_part_b/erdos_700_parts_ii|ukniusanqian_alt_2026_erdos_problem_700_part_b / erdos_700_parts_ii]]
+- [[../library/factorials_binomials/white_claude_2026_how_small_can_gcd_get/_index|white_claude_2026_how_small_can_gcd_get]]
+- [[../library/factorials_binomials/white_claude_2026_how_small_can_gcd_get/prime_triples|white_claude_2026_how_small_can_gcd_get / prime_triples]]
 
 <!-- END problem library links -->

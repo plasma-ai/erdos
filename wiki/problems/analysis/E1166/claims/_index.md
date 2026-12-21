@@ -1,10 +1,12 @@
 ---
 name: problems/analysis/E1166/claims
-desc: The 2 claim pages of Problem 1166, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 3 claim pages of Problem 1166, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # problems/analysis/E1166/claims
@@ -21,5 +23,9 @@ stays claimed until Plasma AI signs off.
 almost surely $O((\log n)^2)$ sites are ever favorite by time $n$, building on
 the repository's formalization of Problem 1165. It has not been built or
 reviewed here.
+
+[[problems/analysis/E1166/claims/2026_11_27_bessa|2026_11_27_bessa]]: Pedro Bessa claims an eventual almost-sure bound of $(\log n)^5$ on
+the number of sites ever favorite by time $n$ for planar simple random
+walk, without the eventual bound of three simultaneous favorites.
 
 ***

@@ -6,23 +6,23 @@ desc: |
   graph on $n$ vertices with more than $n^2/4$ edges, and whether
   $h(n)\ge(2(\sqrt3-1)-o(1))n$, about $1.464n$. A reviewed rational
   butterfly construction refutes that proposed constant and gives
-  $h(n)<183n/125$ for $n\ge10^{13}$. Unverified forum claims would narrow the
-  asymptotic constant to about 1.4525–1.463877; the optimum remains
-  undetermined.
+  $h(n)<183n/125$ for $n\ge10^{13}$. Davis and White each claim
+  $h(n)=y_0n+O(1)$ with $y_0\approx1.463877226961$.
 tags:
 - Graph theory
-status: open
-claim: none
+status: claimed
+claim: answered
 parts: [asymptotic_constant, conjectured_bound]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 1033
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E1033/claims/_index|claims/]]: The 5 claim pages of Problem 1033, one per claimant's result; the problem's standing derives from them.
+[[problems/extremal_graph_theory/E1033/claims/_index|claims/]]: The 8 claim pages of Problem 1033, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -50,9 +50,8 @@ question is yes or no, and its constant $2(\sqrt3-1)\approx1.4641$ is the
 value of the construction below, so it asks whether that construction is
 asymptotically best; it is the part `conjectured_bound`. The independently
 reviewed [[theory/combinatorics/L113_butterfly_triangle_degree_sum/_index|L113]]
-answers that question negatively; refuting the proposed constant leaves the
-main question unresolved. The thread's sharper constant remains a separate
-unreviewed claim, recorded below and on its claim page. An authored argument,
+answers that question negatively. The counterexample alone does not
+determine the optimal constant. An authored argument,
 not reviewed, shows that the limit exists: for any fixed $m\ge3$, take a graph
 attaining $h(m)$, replace each vertex by an independent set of
 $\lfloor n/m\rfloor$ vertices, replace each edge by the complete bipartite
@@ -63,61 +62,13 @@ $h(m)\lfloor n/m\rfloor$. Hence
 $\limsup_{n\to\infty}h(n)/n\le h(m)/m$ for every $m\ge3$, so the limit
 equals $\inf_{m\ge3}h(m)/m$.
 
-**Status.** Open: the asymptotic constant is undetermined. The counterexample
-claims answer only the "in particular" question, and the reported lower-bound
-improvements narrow the constant without determining it. Their acceptance
-would not solve the problem. The
-[[problems/extremal_graph_theory/E1033/claims/2026_06_27_cipollini|original counterexample was reported by Ricky Cipollini]],
-with the construction credited to GPT-5.5 Pro. The
-[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|refinement by Wouter CvB]]
-optimizes its parameters and supplies a write-up, which credits the template
-to rickyc and ChatGPT. The separate
-[[problems/extremal_graph_theory/E1033/claims/2026_10_19_plasma_ai|Plasma AI claim]]
-records an exact rational realization and all-order padding, which verify a
-weaker bound from that construction. Acceptance of Wouter CvB's sharper bound
-remains pending.
-The explicit proposed asymptotic lower bound is refuted by the
-independently reviewed
-[[theory/combinatorics/L113_butterfly_triangle_degree_sum/_index|rational butterfly construction]].
-The bounds recorded here are $\frac{21}{16}n<h(n)<183n/125$ for
-$n\ge10^{13}$, with $21/16=1.3125$ and $183/125=1.464$. The optimum and
-a complete asymptotic evaluation are not established.
-
-The account RealBelgian's reported flag-algebra lower bounds of about
-[[problems/extremal_graph_theory/E1033/claims/2026_08_01_realbelgian|1.45016]]
-and then
-[[problems/extremal_graph_theory/E1033/claims/2026_08_07_realbelgian|1.4525]]
-are pending partial claims. Together with Wouter CvB's claimed upper bound,
-they would narrow the constant to approximately
-$1.4525\le c\le1.463877226961$. Neither the flag-algebra computations nor
-the sharper upper bound have been verified here.
-
-The lower bound is Fan's Theorem 1 with its Corollary 1.1 (J. Graph Theory 12
-(1988), refereed). Every graph with $n$ vertices and $e>n^2/4$ edges has a
-triangle with degree sum $>21e/4n$, so $f(n,\lfloor n^2/4\rfloor+1)>21n/16$, as
-printed on p. 251
-([[../library/extremal_graph_theory/fan_1988_degree_sum_triangle_graph/theorem_1|theorem_1]]).
-The earlier lower bound $h(n)\ge(1+\eta)n$, for a fixed $\eta>0$ and large $n$,
-is Theorem 2 of the Erdős--Laskar note
-([[../library/extremal_graph_theory/erdos_1985_note_size_chordal_subgraph/theorem_2|theorem_2]]).
-
-The older upper bound $2(\sqrt3-1)n+O(1)$ is erdosproblems.com's
-construction, recomputed below as an
-authored check. erdosproblems.com attributes it to Erdős and Laskar and says the
-bound is not explicit in their 1985 note. The note's six pages indeed contain no
-such construction. Fan's § 2 (pp. 251--252) prints the construction in full,
-with the bound $f(n,e)<4\sqrt{3e}-2n+5$ for $n^2/4<e<n^2/3$
-([[../library/extremal_graph_theory/fan_1988_degree_sum_triangle_graph/upper_bound_p251|upper_bound_p251]]).
-Fan credits it to "the construction described in [4]", the paper's reference [4]
-being that same 1985 note.
-
-The optimum of $h(n)/n$ is not established. L113's exact finite realization
-and all-order padding give a fixed gap below the proposed constant. The
-June--July 2026 butterfly template keeps its original credit; the sharper
-$1.463878$ claim remains unreviewed and is not certified by L113. Erdős's
-1982 report that the inequality $3n/2$ was proved by Edwards is recorded
-beside these bounds. The report is inconsistent with them and is not resolved
-here.
+**Status.** Cinna Davis's project and Stephen White each claim
+$h(n)=y_0n+O(1)$ with $y_0\approx1.463877226961$, the optimized butterfly
+constant of Wouter CvB. The proposed larger constant $2(\sqrt3-1)$ is
+refuted by the butterfly construction reported by Ricky Cipollini and
+realized with rational parameters in
+[[theory/combinatorics/L113_butterfly_triangle_degree_sum/_index|L113]].
+Fan's lower bound and L113 give $21n/16<h(n)<183n/125$ for $n\ge10^{13}$.
 
 **Source.** [erdosproblems.com/1033](https://www.erdosproblems.com/1033),
 accessed 2026-09-18T15:02Z: the problem page
@@ -193,16 +144,72 @@ https://www.erdosproblems.com/1033, accessed 2026-09-18.
   home:
   [[../library/extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory]].
 
-**Formalization.** None. No file `ErdosProblems/1033.lean` existed in
-formal-conjectures at main on 2026-09-18 (the directory
-`FormalConjectures/ErdosProblems/`, 673 entries, and the recursive tree, 1,742
-entries, were listed in full), and none existed on 2026-10-07; the page of
-2026-09-18 shows "Formalised statement? No (create one)"; the community database
-(teorth/erdosproblems, `data/problems.yaml`, fetched 2026-10-06) records the
-problem as open (last update 12 December 2025), unformalized, with no formalized
-statement and an OEIS entry marked "possible".
+**Formalization.** The
+[[problems/extremal_graph_theory/E1033/claims/2026_11_03_ukniusanqian_alt|Lean butterfly counterexample]]
+uses the negation of the proposed bound. Its submission cites the
+statement in
+[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/feacabbcf6ed2e7b622663c3e1c0f61038183392/FormalConjectures/ErdosProblems/1033.lean).
+[[problems/extremal_graph_theory/E1033/claims/2026_12_15_white|White's Lean development]]
+addresses the asymptotic estimate as well, using its own definitions of
+graphs and real numbers.
 
 ## Current assessment
+
+**The proposed optimum.** The
+[[problems/extremal_graph_theory/E1033/claims/2026_12_12_davis|Davis argument]]
+and
+[[problems/extremal_graph_theory/E1033/claims/2026_12_15_white|White's Theorem 1.1]]
+claim the matching lower bound for Wouter CvB's optimized example.
+Both optimize a finite weighted graph subject to constraints on the
+degree sums of triangles. Both use finite computations to exclude a
+denser graph below the proposed optimum. For the upper bound they give
+rounding arguments with different additive errors.
+
+The comparison of these December results covers the statements, the
+proof outlines and White's entry declarations. The finite exclusions and
+the Lean development have not been independently checked here.
+
+**Background.** The
+[[problems/extremal_graph_theory/E1033/claims/2026_06_27_cipollini|original counterexample was reported by Ricky Cipollini]],
+with the construction credited to GPT-5.5 Pro. The
+[[problems/extremal_graph_theory/E1033/claims/2026_07_27_wouter_cvb|refinement by Wouter CvB]]
+optimizes its parameters and supplies a write-up, which credits the template
+to rickyc and ChatGPT. The separate
+[[problems/extremal_graph_theory/E1033/claims/2026_10_19_plasma_ai|Plasma AI claim]]
+records an exact rational realization and all-order padding, which verify a
+weaker bound from that construction.
+
+The account RealBelgian's reported flag-algebra lower bounds of about
+[[problems/extremal_graph_theory/E1033/claims/2026_08_01_realbelgian|1.45016]]
+and then
+[[problems/extremal_graph_theory/E1033/claims/2026_08_07_realbelgian|1.4525]]
+would improve Fan's bound. Together with Wouter CvB's claimed upper
+bound, these forum reports would place $c$ between about $1.4525$ and
+$y_0$. The flag-algebra computations and the sharper upper bound have
+not been verified here.
+
+The lower bound $21n/16$ is Fan's Theorem 1 with its Corollary 1.1
+(J. Graph Theory 12 (1988), refereed). Every graph with $n$ vertices and
+$e>n^2/4$ edges has a triangle with degree sum greater than $21e/(4n)$,
+so $f(n,\lfloor n^2/4\rfloor+1)>21n/16$, as printed on p. 251
+([[../library/extremal_graph_theory/fan_1988_degree_sum_triangle_graph/theorem_1|theorem_1]]).
+The earlier lower bound $h(n)\ge(1+\eta)n$, for a fixed $\eta>0$ and large $n$,
+is Theorem 2 of the Erdős--Laskar note
+([[../library/extremal_graph_theory/erdos_1985_note_size_chordal_subgraph/theorem_2|theorem_2]]).
+
+The older upper bound $2(\sqrt3-1)n+O(1)$ comes from the construction
+recomputed below. The erdosproblems.com commentary attributes it to Erdős
+and Laskar and says the bound is not explicit in their 1985 note. The
+note's six pages contain no such construction. Fan's § 2 (pp. 251--252)
+prints the construction in full,
+with the bound $f(n,e)<4\sqrt{3e}-2n+5$ for $n^2/4<e<n^2/3$
+([[../library/extremal_graph_theory/fan_1988_degree_sum_triangle_graph/upper_bound_p251|upper_bound_p251]]).
+Fan credits it to "the construction described in [4]", the paper's reference [4]
+being that same 1985 note.
+
+L113 gives a fixed gap below the proposed constant without certifying
+the sharper $1.463878$ claim. Erdős's 1982 report that Edwards proved the
+$3n/2$ lower bound is inconsistent with these upper bounds.
 
 **The question (erdosproblems.com formulation of 2026-09-18T15:02Z).** The
 statement above; OPEN; last edited 3 April 2026. The erdosproblems.com
@@ -221,9 +228,7 @@ function $\Delta_r(n,m)$, Erdős's bound $\Delta_r(n,m)\le(1-\epsilon)2rm/n$
 for $t_{r-1}(n)<m<t_r(n)-\delta n^2$, referred to [Fa92], and Bollobás and
 Nikiforov's $\Delta_r(n,m)\ge(1-\epsilon)2rm/n$ for
 $m>t_r(n)-\delta n^2$. The thread's
-nine comments are recorded below, the claimed refutation as a pending
-partial claim with its own page and the rest as leads; the proof-claim tab
-is empty; the community database record says open.
+nine comments are recorded below. The proof-claim tab was empty on that date.
 
 **The lower bounds.**
 
@@ -388,8 +393,8 @@ claims hold, $h(n)/n$ would lie between about $1.4525$ and $1.463877$; those
 constants are not verified here. The original forum claim, Wouter CvB's
 write-up, and the two flag-algebra improvements have partial claim pages.
 The restricted-class optimality report remains a lead: it bounds $h(n)$ in
-neither direction and settles no part. None determines the asymptotic constant,
-so the problem remains open.
+neither direction and settles no part. The December arguments address the
+unrestricted estimate.
 The AI systems are named as the posts name them; no chat transcript is cited.
 
 **Search scope.** None of the routes below found a
@@ -449,15 +454,13 @@ erdosproblems.com attributions and the guess that the upper bound is the true
 value, without a construction. (6) Proof coverage: [ErLa85]'s two theorems and
 [BoNi05]'s Theorem 3 at claims checked; [Fa88]'s Theorem 1 at proof followed
 from Lemma 2, its lemmas and Theorem 2 at structure; erdosproblems.com's
-construction is recomputed here and followed in [Fa88] § 2. (7) There is no Lean
-statement of the problem.
+construction is recomputed here and followed in [Fa88] § 2.
 
 ## Known results
 
 - [[../library/extremal_graph_theory/fan_1988_degree_sum_triangle_graph/theorem_1|Fan 1988, Theorem 1]]
   (refereed): $h(n)>21n/16$, from $\tau(G)>21e/4n$ for every
-  graph with $n$ vertices and $e>n^2/4$ edges; the best lower bound in the
-  sources read.
+  graph with $n$ vertices and $e>n^2/4$ edges.
 - [[../library/extremal_graph_theory/erdos_1985_note_size_chordal_subgraph/theorem_2|Erdős--Laskar 1985, Theorem 2]]:
   $h(n)\ge(1+\eta)n$ for a fixed $\eta>0$ and large $n$; with
   [[../library/extremal_graph_theory/erdos_1985_note_size_chordal_subgraph/theorem_1|Theorem 1]]
@@ -477,7 +480,16 @@ statement of the problem.
 - [Er93], pp. 343--344: the bounds
   $2(\sqrt3-1)n\ge h(n)>21n/16$ as stated in 1993, credited to Erdős--Laskar
   and Fan, with the guess that the upper bound is the true value.
-
+- The
+  [[../library/distance_problems/ukniusanqian_alt_2026_erdos654_lean/erdos_1033|Lean butterfly construction]]
+  claims $h(668t)\le978t$ for every positive integer $t$, sufficient to
+  refute the proposed constant.
+- The
+  [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_1033|Davis manuscript]]
+  claims $h(n)>y_0n$ for $n\ge3$ and $h(n)\le y_0n+300$ for all large $n$.
+- [[../library/extremal_graph_theory/white_2026_butterfly_constant_triangle_degree_sums/theorem_1_1|White's Theorem 1.1]]
+  claims a triangle degree sum at least $4e(G)y_0/n$ above the edge
+  threshold and $h(n)<y_0n+5$ for $n\ge100$.
 
 The [[theory/combinatorics/L113_butterfly_triangle_degree_sum/_index|reviewed rational butterfly certificate]]
 gives, for every $n\ge10^{13}$, a graph with more than $n^2/4$ edges and every
@@ -494,7 +506,11 @@ $h(n)$ or certify the original claim's sharper value.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_1033|davis_2026_solved_conjectures / erdos_1033]]
 - [[../library/discrete_geometry/erdos_1982_my_favourite_problems_which_recently_have/_index|erdos_1982_my_favourite_problems_which_recently_have]]
+- [[../library/distance_problems/ukniusanqian_alt_2026_erdos654_lean/_index|ukniusanqian_alt_2026_erdos654_lean]]
+- [[../library/distance_problems/ukniusanqian_alt_2026_erdos654_lean/erdos_1033|ukniusanqian_alt_2026_erdos654_lean / erdos_1033]]
 - [[../library/extremal_graph_theory/bollobas_2005_sum_degrees_cliques/_index|bollobas_2005_sum_degrees_cliques]]
 - [[../library/extremal_graph_theory/bollobas_2005_sum_degrees_cliques/theorem_3|bollobas_2005_sum_degrees_cliques / theorem_3]]
 - [[../library/extremal_graph_theory/erdos_1985_note_size_chordal_subgraph/_index|erdos_1985_note_size_chordal_subgraph]]
@@ -507,5 +523,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/fan_1988_degree_sum_triangle_graph/theorem_2|fan_1988_degree_sum_triangle_graph / theorem_2]]
 - [[../library/extremal_graph_theory/fan_1988_degree_sum_triangle_graph/theorem_3|fan_1988_degree_sum_triangle_graph / theorem_3]]
 - [[../library/extremal_graph_theory/fan_1988_degree_sum_triangle_graph/upper_bound_p251|fan_1988_degree_sum_triangle_graph / upper_bound_p251]]
+- [[../library/extremal_graph_theory/white_2026_butterfly_constant_triangle_degree_sums/_index|white_2026_butterfly_constant_triangle_degree_sums]]
+- [[../library/extremal_graph_theory/white_2026_butterfly_constant_triangle_degree_sums/theorem_1_1|white_2026_butterfly_constant_triangle_degree_sums / theorem_1_1]]
 
 <!-- END problem library links -->

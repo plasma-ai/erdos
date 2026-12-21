@@ -6,12 +6,15 @@ desc: |
   Problem 996 and the example question of Problem 995 in the negative.
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-16T07:28:38Z
+updated: 2026-12-20T02:36:57Z
 ---
 
 # analysis/ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike
 
 [[analysis/_index|..]]
+
+[[analysis/ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike/corollary_1_4|corollary_1_4]]: Ho gives a mean-zero function with a small Fourier tail whose averages
+along a lacunary sequence have infinite limit superior almost everywhere.
 
 ***
 

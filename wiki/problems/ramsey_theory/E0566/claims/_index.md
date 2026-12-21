@@ -1,10 +1,10 @@
 ---
 name: problems/ramsey_theory/E0566/claims
-desc: The 3 claim pages of Problem 566, one per claimant's result; the problem's standing derives from them.
+desc: The 4 claim pages of Problem 566, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/ramsey_theory/E0566/claims
@@ -25,5 +25,9 @@ has answer yes for them.
 minor is Ramsey size linear, with $R(G,H)\le624\,v(G)\,e(H)$, which covers
 every $2$-tree. This is an unreviewed partial result on the corrected
 question.
+
+[[problems/ramsey_theory/E0566/claims/2026_11_11_howe_et_al|2026_11_11_howe_et_al]]: Howe, Huffman, Kohlmeyer and Kruer claim a fixed bipartite graph
+satisfying the local edge condition for which clique targets give
+an unbounded ratio of the Ramsey number to the target edge count.
 
 ***

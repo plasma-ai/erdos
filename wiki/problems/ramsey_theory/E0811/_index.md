@@ -11,14 +11,15 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 811
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0811/claims/_index|claims/]]: The 4 claim pages of Problem 811, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0811/claims/_index|claims/]]: The 17 claim pages of Problem 811, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -31,10 +32,12 @@ For which graphs $G$ is it true that, if $m=e(G)$, for all large $n\equiv
 rainbow copy of $G$? (That is, a subgraph isomorphic to $G$ where each edge
 receives a different colour.)
 
-**Formulation.** The erdosproblems.com wording (page last edited 14 October
-2025); "of each colors" is the erdosproblems.com text. Since $n\equiv1\pmod m$,
-$\lfloor n/m\rfloor=(n-1)/m$, so a balanced coloring gives every vertex
-exactly $(n-1)/m$ edges of each of the $m$ colors: the "completely balanced"
+**Formulation.** The wording is that of erdosproblems.com (page last edited
+14 October 2025). For $m=1$ the floor in the Statement would require $n$
+edges at each vertex, so the assertion is vacuous. With the usual degree
+$n-1$ it holds trivially for one edge. For $m\ge2$ and $n\equiv1\pmod m$,
+$\lfloor n/m\rfloor=(n-1)/m$. A balanced coloring gives every vertex
+exactly $(n-1)/m$ edges of each color. These are the "completely balanced"
 $(m,(n-1)/m)$-colorings of Axenovich and Clemen and the "$d$-regular colorings
 when $n=de+1$" of Erdős and Tuza's abstract (their $(e,d)$-coloring gives
 every vertex at least $d$ edges of each of $e$ colors, and equality is forced
@@ -49,43 +52,17 @@ where it turns to the challenge of its two sources); recorded, not repaired. The
 Erdős--Tuza variant with one more color than $G$ has edges (their Problem 5,
 p. 82) is a different question and is kept apart below.
 
-**Status.** Open: Bloom's catalog labeled the problem OPEN (last edited 14
-October 2025), and the classification is not known. Refereed sources exclude
-several graphs from the answer set.
-[[problems/ramsey_theory/E0811/claims/2022_09_28_axenovich_clemen|Axenovich and Clemen 2022]]
-(J. Graph Theory 106 (2024)) exclude every clique $K_q$ with $q\ge10$ and
-$q\equiv2,3\pmod4$ (their Theorem 1.4). They also exclude every graph with an
-odd number $\ell$ of edges containing a clique on $\lfloor\sqrt\ell+7/2\rfloor$
-vertices (their Theorem 3.3). They further exclude all but $(1+o(1))N/\log N$ of
-the clique sizes $q\le N$ (their Theorem 1.2, through their Lemma 4.1: no
-perfect difference set of size $q$ in $\mathbb Z_{q^2-q+1}$ excludes $K_q$).
-[[problems/ramsey_theory/E0811/claims/2023_03_26_clemen_wagner|Clemen and Wagner 2023]]
-(Electron. J. Combin. 30 (2023), Theorem 1.2) exclude $K_4$. Two further
-exclusions are inferences taken on this page. The first is $K_7$, since a
-perfect difference set of size $7$ would be a projective plane of order $6$,
-which does not exist (Lemma 4.1 with the Bruck--Ryser theorem). The second is
-every $K_q$ with $q\le2\cdot10^9$ and $q-1$ not a prime power (Lemma 4.1 with
-the computational verification of the prime power conjecture that the paper
-cites and this corpus has not read). The case $K_6$ is announced without proof.
-So, of the cliques on at most twelve vertices, $K_5$, $K_6$, $K_8$, $K_9$ and
-$K_{12}$ are not excluded in the sources found. Conjecture 1.3 of Axenovich and
-Clemen predicts every $K_q$ with $q\ge4$. On the other side,
-[[problems/ramsey_theory/E0811/claims/1993_01_01_erdos_tuza|Erdős and Tuza 1993]]
-place the forests, $K_3$ and $C_4$ in the answer set. Their Theorem 2 (p. 82)
-gives $d(n,K_3)=2\lfloor(n-2)/8\rfloor+1$ exactly. Their Theorem 3 (p. 83) gives
-$\lfloor n/6\rfloor\le d(n,C_4)\le(1/4-c)n$ for the quantitative version. Their
-Proposition 1 (p. 83) gives $d(n,F)\le2e-2$ for a forest with $e$ edges ($e-1$
-for a tree), below $(n-1)/e$ for large $n$. The paper's own summary (p. 81)
-names only the trees, $K_3$ and $C_4$ as "the only graphs for which we can prove
-that they satisfy the requirements of Problems 1 and 2". The cycle $C_6$ that
-Erdős singled out is open in the sources found. A forum comment of 15 September
-2026 claims a Lean-verified proof of Conjecture 1.3. It is recorded as the
-unreviewed partial claim
-[[problems/ramsey_theory/E0811/claims/2026_09_15_kitamura|Kitamura 2026]]. That
-claim would exclude every clique on at least four vertices and leave the
-classification open. The search, whose scope the Current assessment records,
-found nothing else. This is a bounded negative finding, not a certificate of
-openness.
+**Status.** Open. Erdős and Tuza place forests, $K_3$ and $C_4$ in the
+answer set. Clemen and Wagner exclude $K_4$, and Axenovich and Clemen
+exclude almost all clique sizes. Kitamura and Zhang et al. each claim
+the exclusion of every $K_q$ with $q\ge4$. For the other two six-edge
+candidates of Erdős and Tuza,
+[[problems/ramsey_theory/E0811/claims/2026_12_08_fraser_i|Fraser]] claims that
+every sufficiently large balanced six-coloring contains a rainbow $C_6$.
+[[problems/ramsey_theory/E0811/claims/2026_12_12_openai_codex_davis|OpenAI Codex and Davis]]
+claim the same for $2K_3$. The author `6l5uar` claims positive answers
+for all graphs with one to five edges. No source here gives the full
+classification.
 
 **Source.** [erdosproblems.com/811](https://www.erdosproblems.com/811),
 accessed 2026-09-18: the problem page (OPEN, marked by erdosproblems.com as not
@@ -153,16 +130,16 @@ resolvable by a finite computation; last edited 14 October 2025; source keys
   (2013), no. 19, 2007--2013. Repeats both Erdős--Tuza questions ([AxCl24],
   p. 2); not held.
 
-**Formalization.** None. No file `ErdosProblems/811.lean` existed in
-formal-conjectures on 2026-09-18
-([directory listing](https://github.com/google-deepmind/formal-conjectures/tree/62fbe629b211d6b14ce65c56df0ec92866d2af42/FormalConjectures/ErdosProblems));
-the erdosproblems.com page shows "Formalised statement? No", and the community
-database (teorth/erdosproblems, on 2026-09-18) recorded the problem open, not
-formalized, with no formal proof (record last updated 31 August 2025). A
-forum comment of 15 September 2026 reports a submission of a statement and a
-proof to formal-conjectures through its issue for this problem, an issue
-opened 11 October 2025 and open with one comment on 2026-09-18 (GitHub API);
-nothing was merged in the repository on that date.
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/88b9259ee6c9a0d263566e6a30f3b75953ff794e/FormalConjectures/ErdosProblems/811.lean)
+of 17 December 2026 marks the classification and the all-cliques
+conjecture open. It states the Clemen--Wagner and Axenovich--Clemen
+results with proof placeholders. Gonzalo Olivares Velázquez's
+[Palomar entry of 19 December](https://data.palomar-registry.org/entries/PALOMAR-2026-12-19-000293-v1.json)
+reports a Lean formalization of the Clemen--Wagner construction on
+$13^k$ vertices and the exclusion of $K_4$. The registry records checks
+by `con-ron` and `nanoda` that day. Kitamura, `6l5uar` and Fraser also
+report Lean proofs for families and individual graphs.
 
 ## Current assessment
 
@@ -222,12 +199,13 @@ The paper (p. 7) cites the computational verification of the prime power
 conjecture (its Conjecture 4.2) for $q\le2\cdot10^9$ by Baumert and Gordon,
 which with the lemma excludes every $K_q$ with $q\le2\cdot10^9$ and $q-1$
 not a prime power, for instance $q=13,16,21$, outside Theorem 1.4's residue
-classes; that verification is cited, not read by this corpus. Of the cliques
-on at most twelve vertices, $K_5$, $K_6$, $K_8$, $K_9$ and $K_{12}$ are
-excluded by nothing found, $K_6$ being the announced case.
+classes; that verification is cited, not read by this corpus. These
+arguments leave $K_5$, $K_6$, $K_8$, $K_9$ and $K_{12}$ among cliques on
+four to twelve vertices, with $K_6$ announced in [AxCl24].
 [[../library/ramsey_theory/axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs/conjecture_1_3|Conjecture 1.3]]
-predicts $S(N)=\{q\ge4\}$. Their Theorem 1.6 (colorings with $\ell+1$
-colors for $q\equiv0,1\pmod4$) answers the Erdős--Tuza variant Question 1.5
+predicts exclusion of every $K_q$ with $q\ge4$. Their Theorem 1.6
+(colorings with $\ell+1$ colors for $q\equiv0,1\pmod4$) answers the
+Erdős--Tuza variant Question 1.5
 and is not a counterexample for this problem; their Corollary 4.3 is
 recorded on the theorem_1_2 page as printed and not used here. Clemen and
 Wagner's
@@ -264,8 +242,8 @@ classes of their Theorem 5 (p. 83: graphs with all degrees even and
 $e\equiv2\pmod4$, and graphs whose every edge lies in a triangle, for even
 $e$ and, under a coloring hypothesis, odd $e$), a residue other than the
 problem's. Their summary (p. 81) names the trees, $K_3$ and $C_4$ as the
-only graphs they can show to satisfy Problems 1 and 2 (quoted in the Status
-above), calls $K_4$, $C_6$ and $2K_3$ "The simplest candidates for
+only graphs they can show to satisfy Problems 1 and 2, calls $K_4$,
+$C_6$ and $2K_3$ "The simplest candidates for
 counterexamples to Problem 1", and records that they could not decide
 whether every $t$-regular $6$-coloring of $K_{6t+1}$, $t$ even, has a rainbow
 copy of each of the three.
@@ -287,10 +265,9 @@ summary (p. 81) names only the trees. Theorem 4 (p. 83): a
 graph that is not a forest needs at least the triangle's threshold for
 every number of colors. Read depth: the statements named were checked
 clause by clause; the proofs (pp. 83--87) were read for structure only,
-and no value of $c$ is given. No source found settles $C_6$, the other
-graph of Erdős's challenge,
-or $2K_3$, the third of the paper's candidates; $K_4$, the first, is
-excluded by [ClWa23]. Erdős's own challenge is first-hand: [Er96], item 6
+and no value of $c$ is given. For the paper's three candidates [ClWa23]
+excludes $K_4$, while the results claimed below for $C_6$ and $2K_3$
+are positive. Erdős's own challenge is first-hand: [Er96], item 6
 (printed p. 9;
 [[../library/ramsey_theory/erdos_1996_some_my_favourite_problems_cycles_colourings/_index|erdos_1996_some_my_favourite_problems_cycles_colourings]]),
 poses the general question ("Color the edges of $K(n)$ by $e$ colours so
@@ -324,12 +301,71 @@ multicolored $K_4$; the survey states no general question and no result.
   holds, it settles the clique cases but not the classification for other
   graphs.
 
-**Search scope.** None of the routes below found a
-classification, a resolution of $C_6$, or a refereed source beyond
-[AxCl24] and [ClWa23].
+## Known results
+
+**Cliques.** After Kitamura's 15 September 2026 claim,
+[[problems/ramsey_theory/E0811/claims/2026_10_02_zhang_et_al|Zhang et al.]]
+reported a construction by Ansatz for every $q\ge4$. It pairs cyclic
+distance classes for $q\ge12$ and uses explicit smaller bases. Both
+claims would cover the five small orders left by the arguments above.
+[[problems/ramsey_theory/E0811/claims/2026_12_08_fraser_iii|Fraser]] also claims
+exclusions of $K_5$ and $K_6$ using powers of colorings of orders 21
+and 16.
+
+**Small graphs and families.** The 2-core is what remains after deleting
+vertices of degree at most one until none remain. The 27 July 2026
+[[problems/ramsey_theory/E0811/claims/2026_07_27_white|report by White and Claude]]
+claims that color degree at least $v(G)-1$ suffices for a forest or a
+graph with core $K_3$. Its
+[[../library/ramsey_theory/white_2026_erdos_problem_811_wave_6m_report/lemma_d|Lemma D]]
+also states that the lexicographic square of a balanced coloring with
+at least six colors contains a rainbow $C_6$.
+
+The [[problems/ramsey_theory/E0811/claims/2026_12_06_6l5uar_i|paper by 6l5uar]]
+claims all 45 types with one to five edges and 63 of the 68 six-edge
+types, ignoring isolated vertices. Its positive core families include
+$C_4$, $K_4$ minus an edge, $C_5$ and the house. Its
+[[problems/ramsey_theory/E0811/claims/2026_12_06_6l5uar_ii|negative families]]
+include seven types with seven edges containing two disjoint triangles
+or the bowtie (two triangles sharing a vertex), and $K_{a,a,a}$ for
+$a\ge7$.
+[[problems/ramsey_theory/E0811/claims/2026_12_07_omar|Omar]] also claims the
+$C_4$ family and gives just one exception to forcing $C_4$ in at least four
+colors, the four-color case on nine vertices.
+[[problems/ramsey_theory/E0811/claims/2026_12_08_fraser_ii|Fraser]] claims the
+pentagon and an extension criterion that covers $K_4$ with ten leaves
+at one vertex. Thus even a graph containing $K_4$ could be forced when
+its extra edges increase the number of colors.
+
+**Six edges.** Fraser's
+[[../library/ramsey_theory/fraser_2026_rainbow_hexagons/theorem_1_1|Theorem 1.1]]
+claims the full large-order case by a stability argument. For sufficiently
+large even $d$, $n=6d+1$, his
+[[../library/ramsey_theory/fraser_2026_rainbow_hexagons/corollary_1_2|Corollary 1.2]]
+states $d_{C_6}(n)=d$. OpenAI Codex and Davis claim a rainbow $2K_3$
+for $d\ge104$ using a restriction on triangle color triples and a
+six-point certificate. Together with the
+[[problems/ramsey_theory/E0811/claims/2026_12_07_6l5uar|supplement's claim]]
+for $K_{2,3}$ at $d\ge1048$, these would leave just the bowtie undecided
+at six edges.
+
+**Larger cycle cores.** The same supplement claims $K_3\sqcup C_4$ and
+graphs with core $C_6$ and at least eight edges. It gives an
+[[problems/ramsey_theory/E0811/claims/2026_12_12_6l5uar|eleven-edge case]]
+for core $C_7$, then
+[[problems/ramsey_theory/E0811/claims/2026_12_13_6l5uar_i|further positive cases]]
+including the seven-edge graphs with core $C_6$ and every graph with
+core $C_k$, $k\ge7$, and at least $2k-6$ edges. Its separate
+[[problems/ramsey_theory/E0811/claims/2026_12_13_6l5uar_ii|eight-color claim]]
+would place $C_8$ itself in the answer set.
+
+**Search scope.** The searches below did not find a classification.
+The additional sources read on 20 December 2026 include Erdős Problem a
+Day, arXiv:2610.02945, Zenodo, the linked repositories, the Davis proof,
+formal-conjectures and the Palomar record.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab;
-  formal-conjectures (no file 811); the community database;
+  formal-conjectures (no file 811 on 18 September 2026); the community database;
   the GitHub API for the formal-conjectures issue named in the thread and
   for the head commit of the repository it links (metadata only).
 - arXiv: the API records of 2209.13867 (v1 28 September 2022, v2 28
@@ -361,7 +397,9 @@ Baumert--Gordon verification behind the exclusion of the $q$ with $q-1$ not a
 prime power; the $K_{13}$ coloring was not rechecked; Corollary 4.3's printed
 hypothesis is recorded, not resolved. (5) The claim of 15 September 2026
 (Kitamura 2026) has no review known to this corpus, which has not read it.
-(6) Proof coverage is statements only; nothing is independently reviewed.
+(6) For the later results the reading covers the statements and selected
+proof steps, with the Palomar entry read at record level only.
+No Lean proof or computational certificate was replayed here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -369,7 +407,24 @@ hypothesis is recorded, not resolved. (5) The claim of 15 September 2026
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_811|davis_2026_solved_conjectures / erdos_811]]
 - [[../library/extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/_index|6l5uar_2026_erdos_811]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/c6_m7|6l5uar_2026_erdos_811 / c6_m7]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/c6_m8_plus|6l5uar_2026_erdos_811 / c6_m8_plus]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/c8_m8|6l5uar_2026_erdos_811 / c8_m8]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/ck_uniform|6l5uar_2026_erdos_811 / ck_uniform]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/core6_222233a|6l5uar_2026_erdos_811 / core6_222233a]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/has_rainbow_c7_m11|6l5uar_2026_erdos_811 / has_rainbow_c7_m11]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/k23_m6|6l5uar_2026_erdos_811 / k23_m6]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/k3c4_m7|6l5uar_2026_erdos_811 / k3c4_m7]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/lemma_2_2|6l5uar_2026_erdos_811 / lemma_2_2]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/proposition_2_6|6l5uar_2026_erdos_811 / proposition_2_6]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/theorem_1_2|6l5uar_2026_erdos_811 / theorem_1_2]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/theorem_1_3|6l5uar_2026_erdos_811 / theorem_1_3]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/theorem_1_6_ii|6l5uar_2026_erdos_811 / theorem_1_6_ii]]
+- [[../library/ramsey_theory/6l5uar_2026_erdos_811/theorem_1_7|6l5uar_2026_erdos_811 / theorem_1_7]]
 - [[../library/ramsey_theory/axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs/_index|axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs]]
 - [[../library/ramsey_theory/axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs/conjecture_1_3|axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs / conjecture_1_3]]
 - [[../library/ramsey_theory/axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs/theorem_1_2|axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs / theorem_1_2]]
@@ -387,5 +442,25 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/erdos_tuza_1993_rainbow_subgraphs_edge_colorings_complete_graphs/theorem_3|erdos_tuza_1993_rainbow_subgraphs_edge_colorings_complete_graphs / theorem_3]]
 - [[../library/ramsey_theory/erdos_tuza_1993_rainbow_subgraphs_edge_colorings_complete_graphs/theorem_4|erdos_tuza_1993_rainbow_subgraphs_edge_colorings_complete_graphs / theorem_4]]
 - [[../library/ramsey_theory/erdos_tuza_1993_rainbow_subgraphs_edge_colorings_complete_graphs/theorem_5|erdos_tuza_1993_rainbow_subgraphs_edge_colorings_complete_graphs / theorem_5]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/_index|fraser_2026_rainbow_hexagons]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/answer_set_not_subgraph_closed|fraser_2026_rainbow_hexagons / answer_set_not_subgraph_closed]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/corollary_1_2|fraser_2026_rainbow_hexagons / corollary_1_2]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/has_rainbow_c5|fraser_2026_rainbow_hexagons / has_rainbow_c5]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/in_answer_set_of_is_acyclic|fraser_2026_rainbow_hexagons / in_answer_set_of_is_acyclic]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/in_answer_set_of_peels_to_of_choose_two_lt|fraser_2026_rainbow_hexagons / in_answer_set_of_peels_to_of_choose_two_lt]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/in_answer_set_of_peels_to_triangle_graph|fraser_2026_rainbow_hexagons / in_answer_set_of_peels_to_triangle_graph]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/not_in_answer_set_k5|fraser_2026_rainbow_hexagons / not_in_answer_set_k5]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/not_in_answer_set_k6|fraser_2026_rainbow_hexagons / not_in_answer_set_k6]]
+- [[../library/ramsey_theory/fraser_2026_rainbow_hexagons/theorem_1_1|fraser_2026_rainbow_hexagons / theorem_1_1]]
+- [[../library/ramsey_theory/omar_2026_balanced_rainbow_c4/_index|omar_2026_balanced_rainbow_c4]]
+- [[../library/ramsey_theory/omar_2026_balanced_rainbow_c4/corollary_3_1|omar_2026_balanced_rainbow_c4 / corollary_3_1]]
+- [[../library/ramsey_theory/omar_2026_balanced_rainbow_c4/theorem_2|omar_2026_balanced_rainbow_c4 / theorem_2]]
+- [[../library/ramsey_theory/omar_2026_balanced_rainbow_c4/theorem_3|omar_2026_balanced_rainbow_c4 / theorem_3]]
+- [[../library/ramsey_theory/white_2026_erdos_problem_811_wave_6m_report/_index|white_2026_erdos_problem_811_wave_6m_report]]
+- [[../library/ramsey_theory/white_2026_erdos_problem_811_wave_6m_report/lemma_d|white_2026_erdos_problem_811_wave_6m_report / lemma_d]]
+- [[../library/ramsey_theory/white_2026_erdos_problem_811_wave_6m_report/theorem_a|white_2026_erdos_problem_811_wave_6m_report / theorem_a]]
+- [[../library/ramsey_theory/white_2026_erdos_problem_811_wave_6m_report/theorem_c|white_2026_erdos_problem_811_wave_6m_report / theorem_c]]
+- [[../library/ramsey_theory/zhang_et_al_2026_balanced_edge_colourings_no_rainbow_clique/_index|zhang_et_al_2026_balanced_edge_colourings_no_rainbow_clique]]
+- [[../library/ramsey_theory/zhang_et_al_2026_balanced_edge_colourings_no_rainbow_clique/theorem_1_1|zhang_et_al_2026_balanced_edge_colourings_no_rainbow_clique / theorem_1_1]]
 
 <!-- END problem library links -->

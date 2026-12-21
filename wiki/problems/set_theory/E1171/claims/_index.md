@@ -1,10 +1,12 @@
 ---
 name: problems/set_theory/E1171/claims
-desc: The 4 claim pages of Problem 1171, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 5 claim pages of Problem 1171, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/set_theory/E1171/claims
@@ -28,5 +30,8 @@ model of ZFC.
 every finite $k$ from Martin's axiom for $\aleph_1$ dense sets, by a
 color-reduction lemma. It was filed on erdosproblems.com as a partial claim,
 then withdrawn by its author.
+
+[[problems/set_theory/E1171/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|2026_11_18_howe_huffman_kohlmeyer_kruer]]: The authors claim the partition relation for every finite $k$ in ZFC.
+Chan Tin Ping gives a Lean development using a direct argument.
 
 ***

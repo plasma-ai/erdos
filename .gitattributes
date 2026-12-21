@@ -63,4 +63,7 @@ library/arithmetic_functions/plasma_ai_2026_density_criterion_growing_interval_w
 library/integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/evidence/assets/erdos_535_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
 library/ramsey_theory/leshner_2026_size_ramsey_numbers_star_forests/evidence/assets/erdos_561_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
 library/group_theory/plasma_ai_2026_counts_orders_subgroups_symmetric_group/evidence/assets/erdos_1162_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
+library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/evidence/assets/erdos_1160_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
 library/group_theory/plasma_ai_2026_law_uniform_subgroup_orders/evidence/assets/erdos_1163_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
+library/integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/assets/erdos_361_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text
+library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/evidence/assets/erdos_393_formalization.tar.gz filter=lfs diff=lfs merge=lfs -text

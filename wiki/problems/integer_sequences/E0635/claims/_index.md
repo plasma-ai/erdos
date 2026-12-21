@@ -1,10 +1,10 @@
 ---
 name: problems/integer_sequences/E0635/claims
-desc: The 2 claim pages of Problem 635, one per claimant's result; the problem's standing derives from them.
+desc: The 3 claim pages of Problem 635, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/integer_sequences/E0635/claims
@@ -20,5 +20,9 @@ $t$ dividing the larger element has at most $(1/2+o_t(1))N$ elements.
 bound $N/2+3N/\sqrt{\log\log N}$ for such sets, which would answer the second
 question yes. The paper calls the result already known; it is unrefereed and
 pending.
+
+[[problems/integer_sequences/E0635/claims/2026_12_04_arun|2026_12_04_arun]]: Rohan Arun claims an upper bound of $\lceil N/2\rceil$ plus
+$O_t(N\exp(-0.57\sqrt{\log N}))$ and reports exact maxima for $t=2$ up
+to $N=10\,000$ and at three larger values.
 
 ***

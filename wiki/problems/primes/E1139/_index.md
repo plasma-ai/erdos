@@ -10,14 +10,14 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 1139
 
 [[problems/primes/_index|..]]
 
-[[problems/primes/E1139/claims/_index|claims/]]: The 2 claim pages of Problem 1139, one per claimant's result; the problem's standing derives from them.
+[[problems/primes/E1139/claims/_index|claims/]]: The 3 claim pages of Problem 1139, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -36,19 +36,13 @@ statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24c
 ($\Omega(n)\le2$) read the wording, and the claimed construction uses it,
 counting a forced square factor $p^2$ as two prime factors.
 
-**Status.** Claimed: two pending full claims assert the answer yes. One is the
-only entry on the erdosproblems.com proof-claims tab: a full claim by Liam
-Price, made with GPT Pro, as the tab gives it. The claim was first posted in the
-erdosproblems.com thread on 2026-06-19 and filed on the tab on 2026-07-15.
-erdosproblems.com did not accept it, and it is recorded as pending on
-[[problems/primes/E1139/claims/2026_06_19_price|Price's claim page]]. The other
-is a Lean development by Linmiao Xu, registered in the Palomar registry on 6
-October 2026, which claims the statement from the Green--Tao asymptotic for
-linear forms in primes, a published theorem it takes as a hypothesis; it is
-recorded as pending on
-[[problems/primes/E1139/claims/2026_10_05_xu|Xu's claim page]]. Bloom's catalog
-labeled the problem OPEN (page last edited 23 January 2026), with the
-explanation that the question cannot be settled by a finite computation.
+**Status.** [[problems/primes/E1139/claims/2026_06_19_price|Liam Price]]
+(with GPT Pro) and
+[[problems/primes/E1139/claims/2026_10_05_xu|Linmiao Xu]] claim an
+affirmative answer using the Green--Tao theorem on linear forms in primes.
+[[problems/primes/E1139/claims/2026_11_24_lee|Bruce Lee]] claims the same
+result using elementary sieve estimates. Bloom's catalog labeled the problem
+OPEN (page last edited 23 January 2026).
 
 **Source.** [erdosproblems.com/1139](https://www.erdosproblems.com/1139),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1139,
@@ -56,6 +50,8 @@ https://www.erdosproblems.com/1139.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1139.lean).
+Xu's Lean theorem takes the linear-forms estimate as a hypothesis.
+Lee's development imports only Mathlib.
 
 ## Current assessment
 
@@ -72,7 +68,7 @@ erdosproblems.com did not accept it.
 
 Linmiao Xu's Lean development, registered in the Palomar registry on 6
 October 2026 and recorded on
-[[problems/primes/E1139/claims/2026_10_05_xu|Xu's claim page]], proves the
+[[problems/primes/E1139/claims/2026_10_05_xu|Xu's claim page]], claims the
 statement by a route of the same shape. The modulus uses $p^2$ for the
 primes $p\le z$ and $p$ for $z<p\le y/z$; the offsets still short of two
 forced prime factors, which are $1$, the primes, certain semiprimes and
@@ -86,11 +82,18 @@ resting on a published theorem. The match of the hypothesis to that theorem
 was checked here by reading the definitions for the one-pattern systems and
 by comparing the paired ones with Green and Tao's statement, with the Jacobian
 factor of the shared-target field checked by hand; these readings are the
-corpus's own, not a review. Without the hypothesis the development proves that
+corpus's own, not a review. Without the hypothesis Xu claims that
 the limsup is at least some $A>1$, by extending the double covering of
 [[problems/integer_sequences/E0689/_index|Problem 689]]. The registry's
-challenge comparison and axiom check cover only these unconditional theorems,
-not the full statement, and no review of the development exists.
+comparison for Xu covers only the unconditional theorems.
+
+Lee's
+[[../library/primes/lee_2026_erdos_problem_1139_unbounded_gaps/erdos_1139|construction]]
+also uses the Chinese remainder theorem. It chooses small-prime residues
+by averaging, treats groups of larger primes by a second moment estimate
+and assigns a prime square to each remaining offset. The aim is to give
+each integer in the interval a proper divisor with two prime factors.
+Palomar's challenge for Lee includes the infinite limsup.
 
 The thread also holds proposals that are not claims and have no claim page.
 A comment of 2026-01-24 reports that a literature search found no nontrivial
@@ -108,5 +111,17 @@ the open technical point and claims no proof.
 
 **Search scope.** The erdosproblems.com problem page, its thread and its
 proof-claims tab, and the formal-conjectures statement file at the pinned
-commit; no literature survey of known results beyond them. Xu's Palomar registry
-entry and the development's repository at its pinned commit were also read.
+commit. The two Palomar entries and the corresponding Lean developments
+were also consulted, Lee's on 20 December 2026. Neither Lean proof was
+replayed here. There was no wider literature survey.
+<!-- BEGIN problem library links -->
+
+## Linked library material
+
+These entries are derived from explicit links on library pages. They are
+navigation only and do not by themselves record mathematical progress.
+
+- [[../library/primes/lee_2026_erdos_problem_1139_unbounded_gaps/_index|lee_2026_erdos_problem_1139_unbounded_gaps]]
+- [[../library/primes/lee_2026_erdos_problem_1139_unbounded_gaps/erdos_1139|lee_2026_erdos_problem_1139_unbounded_gaps / erdos_1139]]
+
+<!-- END problem library links -->

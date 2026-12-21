@@ -2,12 +2,10 @@
 name: problems/ramsey_theory/E1183
 title: Problem 1183
 desc: |
-  Asks to estimate the size of the largest monochromatic family closed under
-  unions and intersections that every two-coloring of the subsets of
-  $\{1,\ldots,n\}$ must contain. The exact orders remain open. A graded examination supports the
-  claimed superpolynomial union-family lower bound and the subexponential
-  upper argument with its explicit Sauer–Shelah premise; catalog acceptance
-  remains pending.
+  Asks how large a monochromatic sublattice or union-closed family each
+  two-coloring of the Boolean lattice must contain. Three works claim
+  both proposed growth rates for the union-closed case. The exact
+  orders remain open.
 tags:
 - Combinatorics
 - Ramsey theory
@@ -15,14 +13,14 @@ status: claimed
 claim: proved
 parts: [superpolynomial, subexponential]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-16T07:25:46Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 1183
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E1183/claims/_index|claims/]]: The 2 claim pages of Problem 1183, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E1183/claims/_index|claims/]]: The 4 claim pages of Problem 1183, one per claimant's result; the problem's standing derives from them.
 
 [[problems/ramsey_theory/E1183/evidence/_index|evidence/]]: Whole-proof examination and distinct passing grade for eight union-closed-family conclusions, with the upper bounds explicitly relative to Sauer–Shelah.
 
@@ -50,27 +48,12 @@ another notation (a remark made here). The two "in particular" questions ask
 whether $F(n)$ is superpolynomial and whether it is subexponential;
 $f(n)\le F(n)\le2^n$ trivially. The two "in particular" questions are the parts `superpolynomial` and `subexponential`, in order. The two estimates ask for no target rather than definite questions, so they are open-ended: they are not parts, and they never block the standing.
 
-**Status.** Claimed: pending partial claims would settle both definite parts, the two
-"in particular" questions, and the open-ended estimates of $f(n)$ and $F(n)$ do
-not block the standing. Bloom's catalog labeled the problem OPEN. No proof,
-disproof, preprint or proof claim for the exact statement was found in the
-search whose scope the Current assessment records, beyond a forum-posted
-AI-assisted manuscript and a posted chat record of
-March 2026. This is a bounded negative finding, not a certificate of openness. A
-partial proof claim of 30 September 2026, with the authors' own Lean
-development, was listed on the erdosproblems.com tab on 5 October 2026.
-Chojecki's manuscript and that claim have claim pages below. The March chat
-record is described in the Current assessment without a claim page, since a
-thread post without a dated manuscript gets none. All three report partial
-results on the two "in particular" questions: Chojecki's claim answers the
-subexponential question yes, and the claim of 30 September 2026 answers both
-yes. The [graded union-family examination](evidence/verify/union_closed/_index.md)
-supports the exact arXiv v1 lower arguments and the upper arguments with their
-explicit Sauer–Shelah premise; catalog acceptance remains pending. Two other
-bounds come from the origin. One is the trivial
-$f(n)\ge(n+1)/2$. The other is the origin's Theorem 2, which bounds the number
-of generators with distinct monochromatic unions by $(1+o(1))\log_2n$, and not
-$F(n)$ itself.
+**Status.** Chojecki claims the subexponential upper bound for $F(n)$.
+[[problems/ramsey_theory/E1183/claims/2026_07_15_snyder|Snyder]],
+[[problems/ramsey_theory/E1183/claims/2026_09_30_bhattacharjee_mandal_bhattacharya|Bhattacharjee, Mandal and Bhattacharya]]
+and [[problems/ramsey_theory/E1183/claims/2026_12_06_leung|Leung]]
+each claim both superpolynomial and subexponential growth. The exact
+orders of $F(n)$ and $f(n)$ remain open.
 
 **Source.** [erdosproblems.com/1183](https://www.erdosproblems.com/1183),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -98,16 +81,11 @@ accessed 2026-09-18.
   bytes). No arXiv identifier, journal or review record was found. Recorded on
   its claim page below; not held in the library.
 
-**Formalization.** None found. No file for this problem exists in
-google-deepmind/formal-conjectures (main, fetched 2026-09-18T10:41:20Z; the
-directory [`FormalConjectures/ErdosProblems/`](https://github.com/google-deepmind/formal-conjectures/tree/62fbe629b211d6b14ce65c56df0ec92866d2af42/FormalConjectures/ErdosProblems),
-673 entries, was listed in full), and the community database
-([teorth/erdosproblems](https://github.com/teorth/erdosproblems/blob/5466d4a29b4971ce39df3a41e3b618d853d3ec3a/data/problems.yaml))
-records the problem open (last updated 7 March 2026), not formalized, with no
-formal proof. erdosproblems.com's "Formalised statement?" indicator reads "No".
-The authors of the partial claim of 30 September 2026 publish their own Lean 4
-development, linked on its claim page below; it was not built or audited here
-and is no `formalized` evidence.
+**Formalization.** The
+[Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/7e4ae77636e471c0c39cebd299132bf239b6eb98/FormalConjectures/ErdosProblems/1183.lean)
+links Leung's Palomar registration for part (iii), the two definite
+questions about $F(n)$. Star Fleet Math and Bhattacharjee, Mandal and
+Bhattacharya also supply Lean developments. None was built here.
 
 ## Current assessment
 
@@ -214,7 +192,24 @@ accepted by erdosproblems.com or by a named mathematician:
   unread. The lattice claims and Lean execution are outside this examination,
   and catalog acceptance remains pending.
 
-**Search scope.** None of the routes below found a
+**Other proofs claimed for both questions.** The Star Fleet Math bundle,
+public by 15 July 2026, gives the
+[[../library/ramsey_theory/snyder_2026_erdos_problem_1183/union_ramsey_quantitative_lower|lower estimate]]
+$F(n)\ge n^k$ for $n\ge2^{2^{2^{k+16}}}$ and the
+[[../library/ramsey_theory/snyder_2026_erdos_problem_1183/union_ramsey_number_le_sqrt_power|upper estimate]]
+$F(n)\le n^{\lfloor\sqrt n\rfloor+1}$ for $n\ge121$. The first would
+beat each fixed power eventually. The second has logarithm $o(n)$.
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1183|Leung's December formalization]]
+claims both conclusions using monochromatic cubes for the lower bound and
+a periodic coloring by set size for the upper bound. Both developments
+were read at statement depth with selected proof steps.
+
+**Lattice estimates.** Bhattacharjee, Mandal and Bhattacharya claim
+$f(n)\ge11n/20$ for $n\ge1$ in
+[[../library/ramsey_theory/bhattacharjee_mandal_bhattacharya_2026_monochromatic_union_closed_families/theorem_7_6|Theorem 7.6 of Zenodo v5]].
+The twenty-level calculation lies outside the graded examination above.
+
+**Search scope (18 September 2026).** None of the routes below found a
 refereed result on either function, a disproof, or a proof claim on the
 erdosproblems.com tab.
 
@@ -254,6 +249,12 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/extremal_graph_theory/erdos_1978_problems_results_combinatorial_analysis_combinatorial_number/_index|erdos_1978_problems_results_combinatorial_analysis_combinatorial_number]]
 - [[../library/extremal_graph_theory/erdos_1978_problems_results_combinatorial_analysis_combinatorial_number/theorem_2|erdos_1978_problems_results_combinatorial_analysis_combinatorial_number / theorem_2]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1183|leung_2026_formal_conjectures_proofs / erdos_1183]]
 - [[../library/ramsey_theory/bhattacharjee_mandal_bhattacharya_2026_monochromatic_union_closed_families/_index|bhattacharjee_mandal_bhattacharya_2026_monochromatic_union_closed_families]]
+- [[../library/ramsey_theory/bhattacharjee_mandal_bhattacharya_2026_monochromatic_union_closed_families/theorem_7_6|bhattacharjee_mandal_bhattacharya_2026_monochromatic_union_closed_families / theorem_7_6]]
+- [[../library/ramsey_theory/snyder_2026_erdos_problem_1183/_index|snyder_2026_erdos_problem_1183]]
+- [[../library/ramsey_theory/snyder_2026_erdos_problem_1183/lattice_ramsey_estimate|snyder_2026_erdos_problem_1183 / lattice_ramsey_estimate]]
+- [[../library/ramsey_theory/snyder_2026_erdos_problem_1183/union_ramsey_number_le_sqrt_power|snyder_2026_erdos_problem_1183 / union_ramsey_number_le_sqrt_power]]
+- [[../library/ramsey_theory/snyder_2026_erdos_problem_1183/union_ramsey_quantitative_lower|snyder_2026_erdos_problem_1183 / union_ramsey_quantitative_lower]]
 
 <!-- END problem library links -->

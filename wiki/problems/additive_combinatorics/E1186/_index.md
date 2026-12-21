@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-07T20:33:08Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 1186
 
 [[problems/additive_combinatorics/_index|..]]
 
-[[problems/additive_combinatorics/E1186/claims/_index|claims/]]: The 2 claim pages of Problem 1186, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_combinatorics/E1186/claims/_index|claims/]]: The 3 claim pages of Problem 1186, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -26,17 +26,12 @@ $\{1,\ldots,n\}$ there exist at least $(\delta_k+o(1))n^2$ many monochromatic
 $k$-term arithmetic progressions. Give reasonable bounds (or even an asymptotic
 formula) for $\delta_k$.
 
-**Status.** Open. The label is erdosproblems.com's (OPEN, page last edited 8
-April 2026). Its commentary records the bounds
-$1675/32768\le\delta_3\le117/2192$ of Parrilo, Robertson and Saracino, an
-accepted partial claim on
-[[problems/additive_combinatorics/E1186/claims/2006_09_19_parrilo_robertson_saracino|its claim page]].
-The erdosproblems.com proof-claims tab carries a partial proof claim by Carlos
-Toledo, submitted 2026-10-05, that $\delta_3=117/2192$, so that the upper bound
-of Parrilo, Robertson and Saracino is exact. The claim was produced with Claude
-(Anthropic), the system the claim names. Its proof is computer-assisted and
-closed with exact rational certificates. It is recorded as claimed on
-[[problems/additive_combinatorics/E1186/claims/2026_10_05_toledo|its claim page]].
+**Status.** Open. OpenAI Codex claims a limit for each fixed $k\ge2$
+and an upper bound $\exp(-c k^{3/2}/\sqrt{\log k})/(2(k-1))$ for large
+$k$, with $c>0$ absolute. The dependence on $k$ remains undetermined.
+For $k=3$, Parrilo, Robertson and Saracino proved
+$1675/32768\le\delta_3\le117/2192$. Carlos Toledo claims equality at
+the upper end.
 
 **Source.** [erdosproblems.com/1186](https://www.erdosproblems.com/1186),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1186,
@@ -58,25 +53,42 @@ https://www.erdosproblems.com/1186.
 - [Wo10] Wolf, J., The minimum number of monochromatic 4-term progressions in
   $\Bbb Z_p$. J. Comb. (2010), 53-68.
 
-**Formalization.** None recorded.
+**Formalization.** The collection lists no Lean proof for the general
+limit or the large-$k$ bound.
 
 ## Current assessment
 
-**Open; $\delta_3$ is bounded, and its claimed exact value is pending.** For
-$k=3$ the refereed bounds $1675/32768\le\delta_3\le117/2192$ of Parrilo,
-Robertson and Saracino are an accepted partial claim on
-[[problems/additive_combinatorics/E1186/claims/2006_09_19_parrilo_robertson_saracino|its claim page]],
-and Toledo's computer-assisted claim that the upper bound is exact is
-pending on
-[[problems/additive_combinatorics/E1186/claims/2026_10_05_toledo|its claim page]].
-The results of Cameron, Cilleruelo and Serra [CCS07], Wolf [Wo10] and Lu and
-Peng [LuPe12] that the commentary records get no claim page, since they bound
-the analogue $\tilde\delta_k$ for colorings of $\mathbb{Z}/p\mathbb{Z}$,
-not $\delta_k$. Lu and Peng also carry their construction over to
-$\{1,\ldots,n\}$, giving a coloring with a third fewer monochromatic
-$4$-term progressions than a random one, so $\delta_4\le1/72$; erdosproblems.com
-does not credit that bound, and it is recorded here without a claim page. No
-release item or lead names the problem.
+Let $A(n,k)$ be the minimum count of monochromatic progressions of
+positive step in a two-coloring of $[1,n]$. The largest admissible
+constant is $\delta_k=\liminf_{n\to\infty}A(n,k)/n^2$. The
+[[problems/additive_combinatorics/E1186/claims/2026_12_12_openai_codex|claim in Cinna Davis's collection]]
+has two parts.
+
+- For fixed $k\ge2$, the
+  [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_1186_fixed_length|limit formula]]
+  would replace the liminf by a limit. It takes an infimum over
+  colorings specified by a finite partition of the interval and residues
+  modulo an integer.
+- For large $k$, the
+  [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_1186_counting_consequences|periodic coloring]]
+  would force every monochromatic progression to have step divisible by
+  a large prime. This would improve the bound $1/((k-1)2^k)$ obtained
+  by coloring independently, since each progression has probability
+  $2^{1-k}$ of being monochromatic and there are
+  $n^2/(2(k-1))+O_k(n)$ progressions.
+
+For $k=3$ the
+[[problems/additive_combinatorics/E1186/claims/2006_09_19_parrilo_robertson_saracino|bounds of Parrilo, Robertson and Saracino]]
+leave a gap that
+[[problems/additive_combinatorics/E1186/claims/2026_10_05_toledo|Toledo's certificate argument]]
+would close. The cyclic results of Cameron, Cilleruelo and Serra [CCS07],
+Wolf [Wo10] and Lu and Peng [LuPe12] concern a different minimum over
+colorings of $\mathbb Z/p\mathbb Z$. Lu and Peng also obtain
+$\delta_4\le1/72$ on the interval.
+
+The general results were compared with the collection's note and overview
+on 20 December 2026. The proofs have not been checked here. The comparison
+did not review the literature for each individual length.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -84,6 +96,9 @@ release item or lead names the problem.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_1186_counting_consequences|davis_2026_solved_conjectures / erdos_1186_counting_consequences]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_1186_fixed_length|davis_2026_solved_conjectures / erdos_1186_fixed_length]]
 - [[../library/additive_combinatorics/lu_2012_monochromatic_4_term_arithmetic_progressions_2/_index|lu_2012_monochromatic_4_term_arithmetic_progressions_2]]
 - [[../library/additive_combinatorics/lu_2012_monochromatic_4_term_arithmetic_progressions_2/conjecture_1|lu_2012_monochromatic_4_term_arithmetic_progressions_2 / conjecture_1]]
 - [[../library/additive_combinatorics/lu_2012_monochromatic_4_term_arithmetic_progressions_2/conjecture_2|lu_2012_monochromatic_4_term_arithmetic_progressions_2 / conjecture_2]]

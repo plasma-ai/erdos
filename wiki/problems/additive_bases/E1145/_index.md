@@ -8,15 +8,18 @@ desc: |
 tags:
 - Additive combinatorics
 - Additive bases
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 1145
 
 [[problems/additive_bases/_index|..]]
+
+[[problems/additive_bases/E1145/claims/_index|claims/]]: The 1 claim page of Problem 1145, one per claimant's result. The problem's
+standing derives from it.
 
 ***
 
@@ -33,7 +36,10 @@ sufficiently large positive integer has such a representation, the
 representation count is unbounded; this reading is made here, not on
 erdosproblems.com.
 
-**Status.** Open.
+**Status.**
+[[problems/additive_bases/E1145/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+claim a counterexample with at most $47005$ ordered representations of each
+integer and at least one for every integer from $16384$ onward.
 
 **Source.** [erdosproblems.com/1145](https://www.erdosproblems.com/1145),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1145,
@@ -42,16 +48,29 @@ https://www.erdosproblems.com/1145.
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1145.lean).
 
+The authors' [Lean proof](https://github.com/Ghuffy1/erdos-1145)
+states the counterexample in `Erdos1145.full_counterexample`.
+
 ## Current assessment
 
-No current assessment is recorded. The status above is imported from the dated
-erdosproblems.com record. This page records no current literature search or
-independent assessment of proof coverage.
+The claimed construction gives $|a_i-b_i|\le5\sqrt{b_i}$, so the relative
+difference tends to zero. It controls sums between blocks at different
+scales by bounding how often earlier points occupy certain residue classes.
+This addresses the cross-terms left over in the argument below.
+
+The assessment covers the authors' manuscript and Lean statements, without
+independent proof review, replay or a comprehensive literature search.
+
+## Known Results
+
+[[../library/additive_bases/howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/theorem_1_1|Theorem 1.1]]
+states the bounds for positive integers. The count includes every ordered
+pair, even when both summands belong to both sets.
 
 ## Research
 
 [[research/erdos_1145/_index|Research guide for Problem 1145]]
-records the current arguments, their scope, and the remaining gap.
+records the arguments developed here and the gap in those arguments.
 
 ## Limits of the available transfer
 
@@ -70,9 +89,7 @@ classification in
 and collaborators]] concerns unique representations. The existing research
 already separates constant and periodic representation functions from bounded,
 persistently varying ones. These source statements do not bridge the latter
-case. A new theorem must address that case under the balance hypothesis, or
-uniformly control all cross-terms in the existing shell construction. This
-comparison supplies no such theorem.
+case. The proposed construction in Theorem 1.1 addresses it directly.
 
 <!-- BEGIN problem library links -->
 
@@ -91,6 +108,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/grekos_et_al_2003_erdos_turan_conjecture/lemma_5_4|grekos_et_al_2003_erdos_turan_conjecture / lemma_5_4]]
 - [[../library/additive_bases/grekos_et_al_2003_erdos_turan_conjecture/theorem_2_1|grekos_et_al_2003_erdos_turan_conjecture / theorem_2_1]]
 - [[../library/additive_bases/grekos_et_al_2003_erdos_turan_conjecture/theorem_6_9|grekos_et_al_2003_erdos_turan_conjecture / theorem_6_9]]
+- [[../library/additive_bases/howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/_index|howe_et_al_2026_balanced_additive_complements_bounded_representation_functions]]
+- [[../library/additive_bases/howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/theorem_1_1|howe_et_al_2026_balanced_additive_complements_bounded_representation_functions / theorem_1_1]]
 - [[../library/additive_bases/konstantoulas_2013_lower_bounds_conjecture_erdos_turan/_index|konstantoulas_2013_lower_bounds_conjecture_erdos_turan]]
 - [[../library/additive_bases/ma_2022_note_additive_complements/_index|ma_2022_note_additive_complements]]
 - [[../library/additive_bases/narkiewicz_1960_remarks_conjecture_hanani_additive_number_theory/_index|narkiewicz_1960_remarks_conjecture_hanani_additive_number_theory]]

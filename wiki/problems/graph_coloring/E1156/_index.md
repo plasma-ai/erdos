@@ -9,17 +9,17 @@ desc: |
 tags:
 - Graph theory
 - Chromatic number
-status: open
-claim: none
+status: claimed
+claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 1156
 
 [[problems/graph_coloring/_index|..]]
 
-[[problems/graph_coloring/E1156/claims/_index|claims/]]: The 2 claim pages of Problem 1156, one per claimant's result; the problem's standing derives from them.
+[[problems/graph_coloring/E1156/claims/_index|claims/]]: The 3 claim pages of Problem 1156, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -38,19 +38,16 @@ $$
 
 if $n$ is sufficiently large?
 
-**Formulation.** The standing answers the erdosproblems.com wording as accessed
-2026-09-04, the only Statement shown. Its first question asks for concentration
-on at most $C$ values, not necessarily consecutive. So worded it is open: the
-erdosproblems.com discussion thread (26 January 2026) records that concentration
-of $\chi(G)$ on two far-apart values has not been excluded. Erdős's question in
-the appendix to Alon and Spencer's *The Probabilistic Method* (1992), as Heckel
-[He21] quotes it, asks instead whether $\chi(G)$ can be shown not to be
-concentrated on a series of intervals of constant length, that is, on $C$
-consecutive values. That version has the answer no, as the Current assessment
-records. The second question asks for non-concentration at every large $n$ and
-is open under either reading.
+**Formulation.** The first question allows any $C$ values, including widely
+separated ones. The formulation in the 1992 appendix to Alon and Spencer's
+*The Probabilistic Method*, as quoted by Heckel [He21], concerns intervals
+of bounded length. The second question requires the strict probability
+bound at every sufficiently large $n$.
 
-**Status.** Open.
+**Status.** Heckel and then Heckel and Riordan ruled out concentration on
+boundedly many consecutive values. Howe, Huffman, Kohlmeyer and Kruer claim
+that even a bounded number of arbitrary values captures vanishing mass and
+that the second question has a positive answer.
 
 **Source.** [erdosproblems.com/1156](https://www.erdosproblems.com/1156),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1156,
@@ -75,9 +72,7 @@ https://www.erdosproblems.com/1156.
 
 ## Current assessment
 
-The standing judges the erdosproblems.com formulation, accessed 2026-09-04 and
-read as the Formulation states. Both of its questions are open. The known upper
-bounds are these. Bollobás [Bo88] proved that $\chi(G)\sim n/(2\log_2 n)$ with
+Bollobás [Bo88] proved that $\chi(G)\sim n/(2\log_2 n)$ with
 high probability. Shamir and Spencer [ShSp87] proved that $\chi(G)$ lies with
 high probability in an interval of length $\omega(n)\sqrt n$ about some $f(n)$,
 for any $\omega(n)\to\infty$. Alon improved the length to
@@ -94,16 +89,21 @@ the accepted partial claim on
 Heckel and Riordan [HeRi23] raised the exponent to every $c<1/2$, for every
 fixed edge probability $p\in(0,1)$, the accepted partial claim on
 [[problems/graph_coloring/E1156/claims/2021_03_25_heckel_riordan|its claim page]].
-In particular $\chi(G)$ is not concentrated on one value. Neither result
-settles a question as Bloom's catalog words it. Concentration on two far-apart
-values is not excluded, and since both results give long intervals only for
-infinitely many $n$, concentration on one value for almost all $n$ is not
-excluded either, so the second question stays open.
+In particular $\chi(G)$ is not concentrated on one value. These results
+allow separated values and give long intervals only for infinitely many $n$.
+
+[[problems/graph_coloring/E1156/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+claim that for any fixed $0<d<1/4$ even the most probable interval of radius
+$n^d$ has probability tending to zero along the full sequence of orders.
+A set of $C$ values lies in the union of $C$ such intervals, and the second
+question's intervals fit inside one for $\omega(n)\le n^d$.
 
 Search scope: the erdosproblems.com problem page (last edited 27 January 2026),
 its discussion thread, the community database (no formalized statement),
 formal-conjectures (no file for Problem 1156) and arXiv, accessed 2026-10-07,
-and the erdosproblems.com proof-claims tab (no proof claim).
+and the erdosproblems.com proof-claims tab (no proof claim). The reading of
+20 December 2026 covered the Hexagon theorem and its application to the
+two questions, without a review of the proof.
 
 ## Scoped deduction
 
@@ -131,6 +131,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/graph_coloring/heckel_2023_how_does_chromatic_number_random_graph/theorem_5|heckel_2023_how_does_chromatic_number_random_graph / theorem_5]]
 - [[../library/graph_coloring/heckel_2023_how_does_chromatic_number_random_graph/theorem_6|heckel_2023_how_does_chromatic_number_random_graph / theorem_6]]
 - [[../library/graph_coloring/heckel_2023_how_does_chromatic_number_random_graph/theorem_8|heckel_2023_how_does_chromatic_number_random_graph / theorem_8]]
+- [[../library/graph_coloring/howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph/_index|howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph]]
 - [[../library/graph_coloring/scott_2008_concentration_chromatic_number_random_graphs/_index|scott_2008_concentration_chromatic_number_random_graphs]]
 - [[../library/graph_coloring/scott_2008_concentration_chromatic_number_random_graphs/lemma_2|scott_2008_concentration_chromatic_number_random_graphs / lemma_2]]
 - [[../library/graph_coloring/scott_2008_concentration_chromatic_number_random_graphs/theorem_1|scott_2008_concentration_chromatic_number_random_graphs / theorem_1]]

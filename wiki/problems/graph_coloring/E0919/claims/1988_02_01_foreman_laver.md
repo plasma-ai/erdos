@@ -47,14 +47,11 @@ theorem is the order-type count above. The same theorem settles the not
 provable side of the first question of
 [[problems/graph_coloring/E0918/_index|Problem 918]].
 
-**Covers.** The first question of Problem 919 (the part `q1`), on its not
-provable side, as a consistency statement relative to a huge cardinal. That
-side alone leaves the question open. The models that answer the first
-question of Problem 918 positively, Baumgartner's among them, do not answer
-this one, because they make countably chromatic only the subgraphs on
-$\aleph_1$ vertices, while a vertex set of smaller type than $\omega_2^2$,
-such as $\omega_2\cdot\alpha$ for $1\le\alpha<\omega_2$, can have $\aleph_2$
-elements. It does not cover the second question.
+**Covers.** The not provable side of `q1` relative to a huge cardinal.
+The theorem does not address `q2`. The converse consistency direction for
+`q1` is the subject of
+[[problems/graph_coloring/E0919/claims/2026_10_13_gupta|Gupta's reduction]]
+from the first question of Problem 918.
 
 **Depends on.** No other wiki page; the claim rests on the paper above and on
 the step from its theorem stated in the Claim.

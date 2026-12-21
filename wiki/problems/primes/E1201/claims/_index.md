@@ -1,10 +1,10 @@
 ---
 name: problems/primes/E1201/claims
-desc: The 2 claim pages of Problem 1201, one per claimant's result; the problem's standing derives from them.
+desc: The 4 claim pages of Problem 1201, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-13T17:25:54Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/primes/E1201/claims
@@ -21,5 +21,11 @@ $\rho(1/\alpha)^h$ for the $n$ with no large prime factor in $[n,n+h)$. This
 gives the natural-density variant only for $\varepsilon<1/2$, and through it
 the modified Statement only in that range; as a conditional claim it derives
 nothing for the problem's standing.
+
+[[problems/primes/E1201/claims/2026_12_01_yu|2026_12_01_yu]]: Yi Yu claims that the exceptional starts have upper density bounded by
+a negative power of the block length for each positive epsilon.
+
+[[problems/primes/E1201/claims/2026_12_06_leung|2026_12_06_leung]]: Mira Leung claims the full lower-density result in Lean via
+short-interval variance estimates.
 
 ***

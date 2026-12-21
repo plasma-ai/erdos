@@ -7,29 +7,27 @@ desc: |
 tags:
 - Graph theory
 - Set theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 595
 
 [[problems/set_theory/_index|..]]
 
-[[problems/set_theory/E0595/claims/_index|claims/]]: The 1 claim page of Problem 595, one per claimant's result; the problem's standing derives from them.
+[[problems/set_theory/E0595/claims/_index|claims/]]: The 3 claim pages of Problem 595, one per claimant's result; the problem's standing derives from them.
 
 ***
 
 **Statement.** Is there an infinite graph $G$ which contains no $K_4$ and is not
 the union of countably many triangle-free graphs?
 
-**Status.** Open. Bloom's catalog labeled Problem 595 OPEN. The one claim
-recorded here is imported from erdosproblems.com's ruling on the identical first
-question of [[problems/set_theory/E1174/_index|Problem 1174]]. Bloom's catalog
-labeled that problem NOT DISPROVABLE, crediting Shelah. The claim page
-[[problems/set_theory/E0595/claims/1989_01_01_shelah|Shelah 1989]] records that
-result. It is one side of an independence result, so the problem is open on it.
+**Status.** Claimed. Epoch AI and toktatop report constructions. Bloom's
+catalog labeled Problem 595 OPEN and the identical first question of
+[[problems/set_theory/E1174/_index|Problem 1174]] NOT DISPROVABLE, crediting
+Shelah's consistency theorem.
 
 **Source.** [erdosproblems.com/595](https://www.erdosproblems.com/595), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #595,
@@ -44,6 +42,11 @@ https://www.erdosproblems.com/595.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/595.lean).
+Both [[problems/set_theory/E0595/claims/2026_12_10_gpt_6_2_astra|GPT-6.2 Astra]]
+and [[problems/set_theory/E0595/claims/2026_12_14_toktatop|toktatop]] have
+Lean developments for the full statement. The
+[Palomar entry of 15 December](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000040&version=1)
+by znhjsnb concerns only the finite variant here.
 
 ## Current assessment
 
@@ -61,18 +64,35 @@ gives the reason), that such a graph can exist, so if ZFC is consistent it
 cannot refute a positive answer; this is the accepted partial claim on
 [[problems/set_theory/E0595/claims/1989_01_01_shelah|Shelah 1989]], with the
 value `not_disprovable` that erdosproblems.com gives the identical first
-question of Problem 1174. It is one side of an independence result, so the
-problem stays open. Komjáth's survey (Bull. Symbolic Logic 31 (2025),
-Problem 53) records Shelah's consistency proof and records that existence in ZFC
-is open, which is the open part of the problem: a ZFC construction would answer
-the question outright, and a ZFC proof that no such graph exists would
-contradict Shelah's result and so would show ZFC inconsistent. Any such graph
-has more than $2^{\aleph_0}$ vertices, as the Known Results explain. No formal
-proof is recorded: the formal-conjectures statement file, read 2026-10-07, marks
-only the finite analog research solved, and the community database lists the
-problem as open.
+question of Problem 1174. Komjáth's 2025 survey (Problem 53) lists
+existence in ZFC as open.
+
+Two constructions claim to force a monochromatic triangle under every
+countable edge coloring. A triangle-free cover would contradict this by
+coloring each edge with the first index covering it. In
+[[../library/discrete_geometry/epoch_ai_2026_lean_open_problems_results/erdos_595|Epoch AI's Lean proof]],
+each vertex has a triangle-free neighborhood in earlier layers. In
+[[../library/set_theory/toktatop_2026_candidate_solution_erdos_problem_595/theorem_1|toktatop's draft]],
+the first difference of binary sequences restricts which edges can
+cross a split. Both rules exclude a four-clique. The latter paper also
+claims a proof in ZFC.
+
+The sources checked on 2026-12-20 include the two repositories, Epoch
+AI's report, Erdős Problem a Day and Palomar. Erdős Problem a Day reports
+rebuilding both developments on 15 December. Neither proof was built
+or independently reviewed here.
 
 ## Known Results
+
+Any witness must have more than $\mathfrak c=2^{\aleph_0}$ vertices.
+Otherwise assign distinct binary sequences to the vertices and color each
+edge by the first coordinate where the sequences differ. Each color gives
+a bipartite graph.
+[Jared Wilder's repository](https://github.com/jaredwilder/erdos595-barrier-tower)
+reports a formalization. The abstracts of Yi Yu's
+[first](https://doi.org/10.5281/zenodo.24732895) and
+[second](https://doi.org/10.5281/zenodo.24765530) notes describe further
+necessary conditions on complete tripartite subgraphs of a witness.
 
 The question is the first question of [[problems/set_theory/E1174/_index|Problem 1174]]
 in other words. [[research/erdos_1171/connections|The Problem 1171 connections page]]
@@ -85,6 +105,8 @@ partition relations here; it is not a claim.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/discrete_geometry/epoch_ai_2026_lean_open_problems_results/_index|epoch_ai_2026_lean_open_problems_results]]
+- [[../library/discrete_geometry/epoch_ai_2026_lean_open_problems_results/erdos_595|epoch_ai_2026_lean_open_problems_results / erdos_595]]
 - [[../library/set_theory/erdos_1967_decomposition_graphs/_index|erdos_1967_decomposition_graphs]]
 - [[../library/set_theory/erdos_1967_decomposition_graphs/definitions|erdos_1967_decomposition_graphs / definitions]]
 - [[../library/set_theory/erdos_1967_decomposition_graphs/item_2_7|erdos_1967_decomposition_graphs / item_2_7]]
@@ -100,5 +122,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/set_theory/shelah_1989_consistency_positive_partition_theorems_graphs_models/conclusion_1_6|shelah_1989_consistency_positive_partition_theorems_graphs_models / conclusion_1_6]]
 - [[../library/set_theory/shelah_1989_consistency_positive_partition_theorems_graphs_models/conclusion_4_2|shelah_1989_consistency_positive_partition_theorems_graphs_models / conclusion_4_2]]
 - [[../library/set_theory/shelah_1989_consistency_positive_partition_theorems_graphs_models/lemma_5_1|shelah_1989_consistency_positive_partition_theorems_graphs_models / lemma_5_1]]
+- [[../library/set_theory/toktatop_2026_candidate_solution_erdos_problem_595/_index|toktatop_2026_candidate_solution_erdos_problem_595]]
+- [[../library/set_theory/toktatop_2026_candidate_solution_erdos_problem_595/theorem_1|toktatop_2026_candidate_solution_erdos_problem_595 / theorem_1]]
 
 <!-- END problem library links -->

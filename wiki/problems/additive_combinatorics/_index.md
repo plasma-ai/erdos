@@ -7,7 +7,7 @@ desc: |
   that force them (van der Waerden numbers), difference bases and perfect
   rulers, and sets with distinct subset sums.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T23:01:39Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Sumsets and Arithmetic Progressions
@@ -154,9 +154,8 @@ $n$ and avoids three-term arithmetic progressions.
 
 [[problems/additive_combinatorics/E0272/_index|E0272/]]: Asks for the largest
 number of subsets of $\{1,\ldots,N\}$ whose pairwise intersections are all
-non-empty arithmetic progressions. The exact value is open, while Szabó's
-linear-error question, whether it is $N^2/2+O(N)$, has a Lean proof that
-Conjectures.io accepted.
+non-empty arithmetic progressions. Jain and O’Keefe claim the exact value for
+every positive $N$.
 
 [[problems/additive_combinatorics/E0328/_index|E0328/]]: Asks whether a set in
 which each $n$ is a sum of two distinct elements at most $C$ times splits into
@@ -242,8 +241,8 @@ sums of elements can occur only between equally many terms.
 
 [[problems/additive_combinatorics/E0790/_index|E0790/]]: Estimates $l(n)$, the
 size of the largest subset guaranteed inside any $n$ integers in which no
-element equals the sum of two or more other distinct elements. Known bounds are
-$(n\log n/\log\log n)^{1/2}\ll l(n)\ll n/\log n$.
+element equals the sum of two or more other distinct elements. Korsky claims
+$l(n)\gg n/(\log n)^2$, which would exclude every fixed power saving.
 
 [[problems/additive_combinatorics/E0791/_index|E0791/]]: Estimates $g(n)$, the
 fewest elements of $\{0,\ldots,n\}$ whose pairwise sums cover $\{0,\ldots,n\}$
@@ -253,9 +252,8 @@ Mrose).
 
 [[problems/additive_combinatorics/E0792/_index|E0792/]]: Estimates $f(n)$, the
 size of the largest sum-free subset (no solution to $a+b=c$) guaranteed inside
-any set of $n$ integers. The main term $n/3$ is settled and the second-order
-term is $o(n)$; an unrefereed 2025 preprint claims that it is at least
-$c\log\log n$.
+any set of $n$ integers. The main term $n/3$ is settled. Bedert and Zhang claim
+lower and upper bounds, respectively, on the second-order term.
 
 [[problems/additive_combinatorics/E0806/_index|E0806/]]: Asks whether every set
 of at most $\sqrt n$ integers in $\{1,\ldots,n\}$ lies in $B+B$ for some $B$ of
@@ -276,11 +274,9 @@ question.
 set $A$ of integers with $|A+A|\ll|A|$ must satisfy $|AA|\gg|A|^2/(\log|A|)^C$
 for some constant $C>0$.
 
-[[problems/additive_combinatorics/E0819/_index|E0819/]]: Estimates $f(N)$, the
-largest size of $(A+A)\cap[1,N]$ for $A\subseteq\{1,\ldots,N\}$ with $\lfloor
-N^{1/2}\rfloor$ elements; open. Erdős and Freud (1991) bounded $f(N)/N$
-asymptotically by $3/8$ and $1/2$, and an unreviewed 2026 note claims the lower
-constant $0.469$.
+[[problems/additive_combinatorics/E0819/_index|E0819/]]: Estimates the maximum
+number of distinct sums in $[1,N]$ from $\lfloor\sqrt N\rfloor$ elements of that
+interval. Three claims give the leading term $N/2$.
 
 [[problems/additive_combinatorics/E0847/_index|E0847/]]: Asks whether an
 infinite set of naturals must be a finite union of sets with no three-term

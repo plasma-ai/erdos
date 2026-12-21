@@ -13,14 +13,15 @@ parts:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 1038
 
 [[problems/analysis/_index|..]]
 
-[[problems/analysis/E1038/claims/_index|claims/]]: The 5 claim pages of Problem 1038, one per claimant's result; the problem's standing derives from them.
+[[problems/analysis/E1038/claims/_index|claims/]]: The 7 claim pages of Problem 1038, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -33,20 +34,11 @@ $$
 as $f\in \mathbb{R}[x]$ ranges over all non-constant monic polynomials, all of
 whose roots are real and in the interval $[-1,1]$.
 
-**Status.** Claimed: three pending full claims, described below, claim the same
-value of the infimum, and Elbert proved that the supremum is $2\sqrt2$. The
-erdosproblems.com label was unchanged (OPEN; page last edited 11 January 2026).
-The erdosproblems.com proof-claims tab carries three full proof claims, each
-with AI systems named on the tab. They are by Shouqiao Wang (14 July 2026), by
-Tamás Darvas, Binghui Peng and Runzhou Tao (15 July 2026), and by Cristian
-Budala (24 August 2026). All three give the same infimum. The pending claims are
-[[problems/analysis/E1038/claims/2026_07_14_wang|Wang's page]],
-[[problems/analysis/E1038/claims/2026_07_15_darvas_peng_tao|the page of Darvas,
-Peng and Tao]] and [[problems/analysis/E1038/claims/2026_08_24_budala|Budala's
-page]]. The supremum alone is the subject of the accepted partial claim on
-[[problems/analysis/E1038/claims/1966_01_01_elbert|Elbert's page]] and of the
-pending partial claim on [[problems/analysis/E1038/claims/2025_12_21_tao|Tao's
-page]].
+**Status.** Claimed. Elbert proved that the supremum is $2\sqrt2$.
+Shouqiao Wang, Tamás Darvas with Binghui Peng and Runzhou Tao, and
+Cristian Budala claim the same infimum $1.834430475762661\ldots$.
+Carlos Toledo claims a conditional lower bound of $1.828$ and Nakamoto
+Umaru claims a lower bound of $1.832$ without that condition.
 
 **Source.** [erdosproblems.com/1038](https://www.erdosproblems.com/1038),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1038,
@@ -65,6 +57,10 @@ https://www.erdosproblems.com/1038.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1038.lean).
+[[problems/analysis/E1038/claims/2026_07_14_wang|Wang's development]]
+claims both extremal values. The
+[[problems/analysis/E1038/claims/2026_12_05_umaru|development by Umaru]]
+claims the lower bound $229/125$.
 
 ## Current assessment
 
@@ -96,18 +92,35 @@ pending full claims on
 [[problems/analysis/E1038/claims/2026_07_14_wang|Wang's page]],
 [[problems/analysis/E1038/claims/2026_07_15_darvas_peng_tao|the page of Darvas,
 Peng and Tao]] and [[problems/analysis/E1038/claims/2026_08_24_budala|Budala's
-page]]; they agree on the value, so the frontmatter derives one pending outcome,
-`answered`, for this determine-the-values question, whose two parts, the infimum
-and the supremum, the page lists. None is refereed, erdosproblems.com has
-credited none, and the corpus has neither built the Lean project nor checked the
-proofs; the objection raised in the comments on Wang's claim to the citations of
-its first version, and the claimant's response, are recorded on Wang's page.
+page]]. None of the three manuscripts is refereed.
+
+Two later lower bounds do not require the exact value. In September 2026
+[[problems/analysis/E1038/claims/2026_09_03_toledo|Toledo]] claimed
+$1.828$ using moving point masses, assuming a normalization of the measure
+and a selection rule for logarithmic potentials. His example for an upper
+bound of $1.8344304971959906$ concerns general probability measures. The
+paper does not transfer that example to polynomials. In December 2026
+[[problems/analysis/E1038/claims/2026_12_05_umaru|Umaru]] claimed
+$229/125=1.832$ for every polynomial in the question, by reflection and
+two stages of numerical estimates formalized in Lean.
 
 Pommerenke's theorem [Po61] concerns the variant with roots in $[-2,2]$, where
 the infimum is $0$, and does not bear on the standing. The search scope is the
 erdosproblems.com page, its proof-claims tab and the comments on the three
 claims, the three manuscripts at their pinned revisions, Wang's library card and
-Tao's three notes; no wider literature search is recorded.
+Tao's three notes. On 2026-12-20 the additional sources read were Toledo's
+forum post and paper, the port of Wang's theorem in plby/lean-proofs, and
+Umaru's source and registration. No Lean development was built here.
+No independent verification of the proposed infimum is recorded.
+
+## Known Results
+
+- [[../library/polynomials/erdos_1958_metric_properties_polynomials/theorem_1|Erdős, Herzog and Piranian, Theorem 1]]
+  gives a lower bound of $\sqrt2$ by reflecting the roots if necessary
+  to make their centroid nonnegative.
+- [[problems/analysis/E1038/claims/1966_01_01_elbert|Elbert]] proved the
+  supremum $2\sqrt2$, attained by $(x^2-1)^m$ for integers $m\ge1$.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -117,6 +130,12 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/analysis/pommerenke_1961_metric_properties_complex_polynomials/_index|pommerenke_1961_metric_properties_complex_polynomials]]
 - [[../library/analysis/pommerenke_1961_metric_properties_complex_polynomials/theorem_10|pommerenke_1961_metric_properties_complex_polynomials / theorem_10]]
+- [[../library/analysis/toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument/_index|toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument]]
+- [[../library/analysis/toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument/theorem_1|toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument / theorem_1]]
+- [[../library/analysis/toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument/theorem_4|toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument / theorem_4]]
+- [[../library/analysis/umaru_2026_certified_lower_bound_erdos_problem_1038/_index|umaru_2026_certified_lower_bound_erdos_problem_1038]]
+- [[../library/analysis/umaru_2026_certified_lower_bound_erdos_problem_1038/inf_lower_bound|umaru_2026_certified_lower_bound_erdos_problem_1038 / inf_lower_bound]]
+- [[../library/analysis/umaru_2026_certified_lower_bound_erdos_problem_1038/sublevel_measure_lower_bound|umaru_2026_certified_lower_bound_erdos_problem_1038 / sublevel_measure_lower_bound]]
 - [[../library/polynomials/erdos_1958_metric_properties_polynomials/_index|erdos_1958_metric_properties_polynomials]]
 - [[../library/polynomials/erdos_1958_metric_properties_polynomials/problem_1|erdos_1958_metric_properties_polynomials / problem_1]]
 - [[../library/polynomials/erdos_1958_metric_properties_polynomials/theorem_1|erdos_1958_metric_properties_polynomials / theorem_1]]

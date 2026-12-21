@@ -3,7 +3,7 @@ name: graph_coloring
 title: "Graph Coloring"
 desc: "Sources filed under Graph Coloring, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-11-29T21:56:51Z
+updated: 2026-12-20T02:39:18Z
 ---
 
 # Graph Coloring
@@ -56,6 +56,10 @@ to clique number, the first such gain since 1967.
 [[graph_coloring/araujopardo_2016_note_erdos_faber_lovasz/_index|araujopardo_2016_note_erdos_faber_lovasz/]]: Verifies the Erdos-Faber-Lovasz conjecture for a new infinite family of
 hypergraphs using an arithmetic edge coloring of the complete graph.
 
+[[graph_coloring/avart_luczak_rodl_2014_generalized_shift_graphs/_index|avart_luczak_rodl_2014_generalized_shift_graphs/]]: Avart, Łuczak and Rödl give type graphs of every infinite cardinality with
+the same chromatic number. For triples the finite coloring bound gives
+independent sets of order at least $n/\log n$.
+
 [[graph_coloring/berdnikov_2014_chromatic_number_euclidean_space_two_forbidden/_index|berdnikov_2014_chromatic_number_euclidean_space_two_forbidden/]]: Gives a pairing method that turns lower bounds for 2k-distance graphs into
 asymptotic lower bounds for the chromatic number with two forbidden
 distances.
@@ -78,6 +82,9 @@ k-colorable, and applies this to independent sets in relations.
 
 [[graph_coloring/bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs/_index|bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs/]]: Bucić, Glock, and Sudakov lower-bound the number of distinct intersection
 sizes, with the exact arXiv artifact distinguished from the publication.
+
+[[graph_coloring/chen_2026_formalized_disproof_erdos_problem_740_lean_4/_index|chen_2026_formalized_disproof_erdos_problem_740_lean_4/]]: Ying Chen formalizes Land's counterexample using a graph of injective
+sequences ordered by extension.
 
 [[graph_coloring/cherkashin_2020_regular_behavior_maximal_hypergraph_chromatic_number/_index|cherkashin_2020_regular_behavior_maximal_hypergraph_chromatic_number/]]: Proves Alon's conjecture that m(n,r)/r^n converges for each fixed n, where
 m(n,r) is the least edge count of a non-r-colorable n-uniform hypergraph.
@@ -146,6 +153,9 @@ bound along orders congruent to 2 mod 4.
 graphs and triple systems of infinite or uncountable chromatic number and on
 colorings of the reals, some with prizes attached.
 
+[[graph_coloring/eriksson_2026_short_odd_cycles_infinite_chromatic_number/_index|eriksson_2026_short_odd_cycles_infinite_chromatic_number/]]: Eriksson claims a graph on relations that is uncountably chromatic
+although each of its triangle-free subgraphs is countably colorable.
+
 [[graph_coloring/exoo_2019_6_chromatic_two_distance_graph_plane/_index|exoo_2019_6_chromatic_two_distance_graph_plane/]]: Constructs a finite plane graph with forbidden distances 1 and 2 that cannot
 be 5-colored, so the two-distance chromatic number is at least 6.
 
@@ -194,8 +204,17 @@ the other lower bounds, Corollary 4 adding three points per unit of
 independence number, and Proposition 9, the upper bound R(x,y) at most
 B y^{x-1} log log y / log y for x at least 3.
 
-[[graph_coloring/gu_2026_twelve_critical_graphs/_index|gu_2026_twelve_critical_graphs/]]: Records two distinct Zenodo versions of Gu's unreviewed E917 preprint and
-separates its mathematical and Lean claims from verified credit.
+[[graph_coloring/gu_2026_twelve_critical_graphs/_index|gu_2026_twelve_critical_graphs/]]: Gu claims critical graphs exceeding the proposed edge density at every
+multiple of three from twelve on. The texts labeled Zenodo v7 differ in
+the scope of their main theorems.
+
+[[graph_coloring/gupta_2026_erdos_problem_836_intersecting_hypergraphs/_index|gupta_2026_erdos_problem_836_intersecting_hypergraphs/]]: Gupta claims an improved upper bound on the uniformity of finite
+intersecting hypergraphs with no proper two-coloring and pairwise
+intersection sizes at most $t\ge2$.
+
+[[graph_coloring/gupta_2026_reductions_erdos_problem_919/_index|gupta_2026_reductions_erdos_problem_919/]]: Gupta claims two reductions from order type to cardinality, a transfer
+between the two questions and a positive answer to the second under the
+continuum hypothesis.
 
 [[graph_coloring/gutner_1996_complexity_planar_graph_choosability/_index|gutner_1996_complexity_planar_graph_choosability/]]: Shows deciding 4-choosability of planar graphs and 3-choosability of
 triangle-free planar graphs is NP-hard, with small non-choosable examples.
@@ -227,6 +246,20 @@ Gimbel.
 families whose large sets span boundedly many points, verifying it up to ten
 such points.
 
+[[graph_coloring/hodor_et_al_2026_proof_gyarfas_sumner_conjecture/_index|hodor_et_al_2026_proof_gyarfas_sumner_conjecture/]]: Hodor, Illingworth, Micek and Steiner claim a uniform chromatic bound
+for finite graphs of bounded clique number excluding a fixed induced tree.
+
+[[graph_coloring/hong_2026_erdos_problem_738_de_bruijn_erdos_compactness_bridge/_index|hong_2026_erdos_problem_738_de_bruijn_erdos_compactness_bridge/]]: Hong's development applies the finite Gyárfás–Sumner claim and coloring
+compactness to triangle-free graphs of infinite chromatic number.
+
+[[graph_coloring/howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph/_index|howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph/]]: Howe, Huffman, Kohlmeyer and Kruer claim vanishing interval probabilities
+for the ordinary chromatic number of $G(n,1/2)$ on every scale $n^d$ with
+$0<d<1/4$.
+
+[[graph_coloring/howe_et_al_2026_zfc_counterexample_taylor_conjecture_finite_subgraphs/_index|howe_et_al_2026_zfc_counterexample_taylor_conjecture_finite_subgraphs/]]: Howe, Huffman, Kohlmeyer and Kruer claim a graph of chromatic number
+$\aleph_1$ such that every graph whose finite subgraphs occur in it
+has chromatic number at most the continuum.
+
 [[graph_coloring/janzer_2025_chromatic_number_regular_subgraphs/_index|janzer_2025_chromatic_number_regular_subgraphs/]]: Builds graphs of unbounded fractional chromatic number with no 4-regular
 subgraph, refuting the 1992 Erdos-Hajnal edge-disjoint-cycles problem.
 
@@ -245,6 +278,13 @@ chromatic index at most that number, with stability versions.
 [[graph_coloring/kang_2024_solution_problem_erdos_chromatic_index_hypergraphs/_index|kang_2024_solution_problem_erdos_chromatic_index_hypergraphs/]]: Proves every n-vertex hypergraph with degree at most (1-o(1))tn and codegree
 at most t has chromatic index at most tn, answering a 1977 Erdos question
 for t >= 2.
+
+[[graph_coloring/kiranrumyantsev1_2026_erdos_706/_index|kiranrumyantsev1_2026_erdos_706/]]: The Lean file posted by KirAnRumyantsev1 to Left to Solve states the
+negation of the proposed polynomial bound for plane distance graphs.
+
+[[graph_coloring/koch_2026_edge_intersections_least_half_uniformity/_index|koch_2026_edge_intersections_least_half_uniformity/]]: Koch claims a pair of edges meeting in at least $\lceil r/2\rceil$
+vertices in every intersecting $r$-uniform family without a proper
+two-coloring, for $r\ge4$, including infinite families.
 
 [[graph_coloring/lambiehanson_2020_growth_rate_chromatic_numbers_finite_subgraphs/_index|lambiehanson_2020_growth_rate_chromatic_numbers_finite_subgraphs/]]: Proves in ZFC that for every function f there is an uncountably chromatic
 graph whose small subgraphs all have small chromatic number.
@@ -279,6 +319,9 @@ n-dimensional Euclidean space, with an explicit constant near 0.79983.
 quadratically many edge deletions to drop two colors, giving E917 a quadratic
 lower bound along a sequence of orders.
 
+[[graph_coloring/nistal_2026_maximum_number_edges_critical_graphs_chromatic_number_least_nine/_index|nistal_2026_maximum_number_edges_critical_graphs_chromatic_number_least_nine/]]: Nistal claims matching upper and lower bounds to order $n^{3/2}$ below
+the leading term in the maximum edge count for each fixed $k\ge9$.
+
 [[graph_coloring/openai_2026_correspondence_coloring_graphs_forbidden_clique/_index|openai_2026_correspondence_coloring_graphs_forbidden_clique/]]: A 29-page manuscript of the OpenAI mathematics release claiming that for
 each fixed r at least 4, every K_r-free graph of sufficiently large maximum
 degree Delta has correspondence chromatic number O_r(Delta/log Delta), so
@@ -298,6 +341,9 @@ k=6,7,8.
 
 [[graph_coloring/petkov_2026_full_sequence_chromatic_cochromatic_gap/_index|petkov_2026_full_sequence_chromatic_cochromatic_gap/]]: Proves an explicit n/(log n)^3 lower bound for the gap along all integers,
 with public kernel verification reported for the uniform theorem.
+
+[[graph_coloring/phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/_index|phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/]]: Phal and Gemini claim finite graphs of arbitrarily large chromatic number
+in which the vertices of every cycle induce a $3$-colorable graph.
 
 [[graph_coloring/radhakrishnan_2000_improved_bounds_algorithms_hypergraph_coloring/_index|radhakrishnan_2000_improved_bounds_algorithms_hypergraph_coloring/]]: Proves that for large n every n-uniform hypergraph with at most
 0.7 sqrt(n/ln n) 2^n edges is two-colorable, with fast algorithms finding
@@ -340,6 +386,9 @@ grows at least like n^(1/3) there and at most like n/(log n)^c for k >= 4.
 cochromatic number and gives partial evidence for their random-graph
 question.
 
+[[graph_coloring/zagaynov_2026_erdos_917_variants_three_dvd/_index|zagaynov_2026_erdos_917_variants_three_dvd/]]: A Lean file claims a refutation at eighteen colors by an explicit
+modification of the construction in Gu's revised note.
+
 ***
 
 <!-- BEGIN library subjects -->
@@ -351,6 +400,9 @@ This folder holds sources whose primary subject is
 
 Explicit links to this subject's problems support these cross-references.
 
+- [[additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+  - [[../wiki/problems/graph_coloring/E0075/_index|E0075]]
+  - [[../wiki/problems/graph_coloring/E0917/_index|E0917]]
 - [[discrete_geometry/alexeev_2026_short_proofs_combinatorics_probability_number_theory/_index|alexeev_2026_short_proofs_combinatorics_probability_number_theory]]
   - [[../wiki/problems/graph_coloring/E1091/_index|E1091]]
 - [[discrete_geometry/erdos_1981_applications_graph_theory_combinatorial_methods_number/_index|erdos_1981_applications_graph_theory_combinatorial_methods_number]]
@@ -369,12 +421,16 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/graph_coloring/E1032/_index|E1032]]
 - [[extremal_graph_theory/gyarfas_2023_problems_close_my_heart/_index|gyarfas_2023_problems_close_my_heart]]
   - [[../wiki/problems/graph_coloring/E0922/_index|E0922]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/graph_coloring/E0706/_index|E0706]]
 - [[integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics/_index|erdos_1997_some_old_new_problems_various_branches_combinatorics]]
   - [[../wiki/problems/graph_coloring/E0057/_index|E0057]]
   - [[../wiki/problems/graph_coloring/E0063/_index|E0063]]
   - [[../wiki/problems/graph_coloring/E0074/_index|E0074]]
 - [[number_theory/erdos_1995_my_favourite_problems_number_theory_combinatorics/_index|erdos_1995_my_favourite_problems_number_theory_combinatorics]]
   - [[../wiki/problems/graph_coloring/E0074/_index|E0074]]
+- [[number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/graph_coloring/E0917/_index|E0917]]
 - [[ramsey_theory/bradac_2026_off_diagonal_ramsey_numbers/_index|bradac_2026_off_diagonal_ramsey_numbers]]
   - [[../wiki/problems/graph_coloring/E0920/_index|E0920]]
 - [[ramsey_theory/erdos_1975_problems_results_finite_infinite_graphs/_index|erdos_1975_problems_results_finite_infinite_graphs]]

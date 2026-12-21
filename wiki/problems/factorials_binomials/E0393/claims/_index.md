@@ -1,10 +1,10 @@
 ---
 name: problems/factorials_binomials/E0393/claims
-desc: The 4 claim pages of Problem 393, one per claimant's result; the problem's standing derives from them.
+desc: The 8 claim pages of Problem 393, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-21T03:10:41Z
 ---
 
 # problems/factorials_binomials/E0393/claims
@@ -29,5 +29,27 @@ $F_m(N)=O_m(N^{33/34})$, a refereed partial result.
 $n-O(\log n)\le f(n)\le n-2$ for all large $n$. It was built from Tao's thread
 sketches by an audit-and-revise scaffold querying ChatGPT-5.5-Pro, and it is
 conditional and unreviewed.
+
+[[problems/factorials_binomials/E0393/claims/2026_12_12_kearney|2026_12_12_kearney]]: Steven Kearney claims $f(n)\sim n$ from OpenAI's abc theorem. The Lean
+submission covers divergence and finiteness at width one.
+
+[[problems/factorials_binomials/E0393/claims/2026_12_12_prizmic|2026_12_12_prizmic]]: Mark Vladimir Prizmic's Lean repository of 12 December 2026 states, with no
+hypothesis, that $f(n)\to\infty$ and that $f(n)=1$ only finitely often, by
+applying D. Veljjanoski's Lean proof of Luca's abc implication to the Lean
+proof of the abc conjecture in OpenAI's repository. It gives no rate and is
+unrefereed. The Palomar registry lists it and records a check; it was not
+built here.
+
+[[problems/factorials_binomials/E0393/claims/2026_12_14_kosters|2026_12_14_kosters]]: Michiel Kosters's Lean repository of 14 December 2026 proves $f(n)\to\infty$
+under an explicit abc bound, the statement of a theorem of OpenAI's Lean
+development, and a bridge file states it with no hypothesis. The bridge
+takes the bound from OpenAI's statement-only challenge file, so with the
+imports as written it does not rest on OpenAI's proof. Unrefereed, not built
+here.
+
+[[problems/factorials_binomials/E0393/claims/2026_12_18_hartley|2026_12_18_hartley]]: Jonathan S. Hartley's Lean proof gives $f(n)/n\to1$ without assuming abc.
+Plasma AI accepted this answer to the question about the leading asymptotic.
+The gap $n-f(n)$ is unbounded and eventually at most $(2+\delta)\log_2 n$
+for each $\delta>0$. The paper gives a sharper upper bound.
 
 ***

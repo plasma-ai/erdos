@@ -8,17 +8,17 @@ desc: |
 tags:
 - Graph theory
 - Ramsey theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 556
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0556/claims/_index|claims/]]: The 4 claim pages of Problem 556, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0556/claims/_index|claims/]]: The 6 claim pages of Problem 556, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -84,24 +84,11 @@ For odd $n$ the bound is sharp (the lower bound $R_3(C_n)\ge4n-3$ holds for
 every odd $n$ by two explicit colorings of $K_{4n-4}$, [KSS05] Claim 2); for
 even $n$ it is far from sharp, the value being $2n$ for all large even $n$.
 
-**Status.** Decidable, in the erdosproblems.com label (page last edited 8
-February 2026), which erdosproblems.com defines as resolved up to a finite
-check. The label describes the modified Statement, which excludes $n=3$. The
-frontmatter standing, derived from the claim pages, judges the modified
-Statement and is open. The partial claim pages
-[[problems/ramsey_theory/E0556/claims/2005_06_01_kohayakawa_simonovits_skokan|Kohayakawa, Simonovits and Skokan 2005]]
-and
-[[problems/ramsey_theory/E0556/claims/2016_08_19_jenssen_skokan|Jenssen and Skokan 2016]]
-cover all large odd $n$, and
-[[problems/ramsey_theory/E0556/claims/2008_09_21_benevides_skokan|Benevides and Skokan 2008]]
-covers all large even $n$. The $n$ from $9$ up to the two unnamed thresholds
-remain open. The Benevides--Skokan and Jenssen--Skokan pages are accepted on
-their refereed journal publications. The Kohayakawa--Simonovits--Skokan page is
-claimed, since its full proof is an unrefereed research report and its
-proceedings abstract is not shown to have been refereed. The curator's credit to
-Kohayakawa, Simonovits and Skokan and to Benevides and Skokan is recorded on
-their pages. It is not acceptance evidence, because the erdosproblems.com label
-DECIDABLE does not mark the problem settled.
+**Status.** Jenssen and Skokan establish equality for all sufficiently
+large odd $n$, and Benevides and Skokan establish $R_3(C_n)=2n$ for all
+sufficiently large even $n$. The account `vinnor` and Alexander J. D.
+Russell each claim the upper bound for every $n\ge4$, including the
+finite range left by these theorems.
 
 **Source.** [erdosproblems.com/556](https://www.erdosproblems.com/556), accessed
 2026-09-17: the problem page (DECIDABLE, the erdosproblems.com label for a
@@ -162,11 +149,12 @@ https://www.erdosproblems.com/556, accessed 2026-09-17.
   stated as "$a(n)\le4n-3$ for $n\ge4$" and Radziszowski's survey among
   its links.
 
-**Formalization.** None. formal-conjectures had no file `ErdosProblems/556.lean`
-on its main branch on 2026-10-07; the erdosproblems.com page records no
-formalized statement, and the community database (teorth/erdosproblems, read
-2026-10-06) records the problem as decidable and unformalized, with no
-formal-proof URL and OEIS A389335.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/556.lean)
+uses $n\ge4$ and links
+[Skyler Niedzielski's formalization](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000055&version=1)
+for the odd lower bound. Both full claims include Lean developments of
+the upper bound. Russell's also states the odd equality.
 
 ## Current assessment
 
@@ -256,12 +244,26 @@ $n=3$ and holds for $4\le n\le8$, with equality at $n=5$ and $n=7$ as the odd
 case predicts. The thresholds are not made explicit: [KSS05], [BeSk09] and
 Jenssen and Skokan all use the regularity method and name no $n_0$, and
 Jenssen and Skokan add that their compactness argument gives no effective
-bound. The uncovered range is therefore $9\le n\le\max\{n_0,n_1\}$ with both
-thresholds unknown, and no source found closes any $n$ in it. So the modified
-Statement is true for $4\le n\le8$ and for all $n$ beyond the thresholds and
-unchecked in between, which is the finite check the erdosproblems.com label
-refers to; the erdosproblems.com wording also fails at $n=3$, where the modified
-Statement makes no claim (Notes above).
+bound. The resulting finite range beginning at $n=9$ is covered by two
+claims.
+
+[[problems/ramsey_theory/E0556/claims/2026_12_14_vinnor|The account vinnor]]
+claims a proof by weighted paths and cycle extension for even lengths
+and bipartite subgraphs for odd lengths. The argument includes the small
+orders, with a separate certificate at $n=5$.
+[[problems/ramsey_theory/E0556/claims/2026_12_16_russell|Russell]]
+claims that for even $n$ a single color class with at least one third of
+the edges suffices. For odd lengths he uses two-color stability and a
+separate argument for $n=2k+1$ with $k\ge14$.
+
+**Restricted cases.** For $n=2k+1$, $k\ge3$,
+[Yi Yu](https://doi.org/10.5281/zenodo.24764921) gives sufficient
+conditions involving a common deletion that makes two color graphs
+bipartite. [Kawane](https://doi.org/10.5281/zenodo.25142767) treats
+restrictions at length nine, and
+[Kapre](https://doi.org/10.5281/zenodo.25268396) reports a Toeplitz
+threshold, where the color depends only on the difference of the vertex
+indices. These are restricted results, read from the abstracts.
 
 **Adjacent results (not status).** For $k\ge4$ colors and odd $n$, [LSS12]
 (abstract) gives $R_k(C_n)\le k2^kn+o(n)$, and for even $n$,
@@ -271,11 +273,13 @@ concerns the opposite regime, $n$ fixed and $k\to\infty$, where the
 formula fails by a result of Day and Johnson quoted on p. 2 of [JeSk21]).
 The multicolor even-cycle question is [[problems/ramsey_theory/E0555/_index|Problem 555]].
 
-**Search scope.** None of the routes below found a source closing the residue,
-an effective threshold, a disproof beyond $n=3$ or a proof claim.
+**Search scope.** The 20 December 2026 reading included the GitHub
+manuscripts, top-level Lean results, Hexagon record, DataCite abstracts,
+Palomar listing and formal-conjectures file. The earlier search covered
+the following sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
-  community database record; the formal-conjectures directory (no file 556).
+  community database record and the formal-conjectures directory.
 - The primary sources as stated: [KSS05] report pp. 2--5 and [BeSk09]
   report pp. 2--3; [BoEr73] p. 53 and [Er81c] pp. 12--13; [JeSk21]
   pp. 1--3.
@@ -299,18 +303,10 @@ Not searched: MathSciNet, Google Scholar, X; zbMATH only for the review of
 values (Radziszowski's survey); [Er81c] beyond pp. 12--13; the journal texts of
 [BeSk09] and [JeSk21]; the GRACO2005 abstract.
 
-**Remaining gaps.** (1) The residue $9\le n\le\max\{n_0,n_1\}$ of the
-modified Statement is open in the sources found and the thresholds are not
-made explicit; reopening condition: an explicit $n_0$ or $n_1$, or a source
-treating the small odd or even $n$. (2) The erdosproblems.com wording is false
-at $n=3$; the page judges the modified Statement for $n>3$, which the
-erdosproblems.com label DECIDABLE describes. (3) Proof coverage is statements
-only: Theorem 1 of [KSS05], Theorem 1 of [BeSk09] and Theorem 1.2 of [JeSk21]
-are recorded at claims checked; the full proof of the odd case is a research
-report and a 46-page journal paper, neither read beyond its statements; nothing
-is independently reviewed in this corpus. (4) The values for $n\le8$ rest on
-OEIS and were not traced to their sources. The navigation block below is derived
-from the library links and is not progress.
+**Proof coverage.** The main statements of [KSS05], [BeSk09] and
+[JeSk21] were checked. The two full claims were compared with the
+modified Statement. Neither proof was reviewed or replayed here.
+The exact small values quoted from OEIS were not traced individually.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -329,6 +325,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/kohayakawa_2005_3_colored_ramsey_number_odd_cycles/claim_2|kohayakawa_2005_3_colored_ramsey_number_odd_cycles / claim_2]]
 - [[../library/ramsey_theory/kohayakawa_2005_3_colored_ramsey_number_odd_cycles/theorem_1|kohayakawa_2005_3_colored_ramsey_number_odd_cycles / theorem_1]]
 - [[../library/ramsey_theory/kohayakawa_2005_3_colored_ramsey_number_odd_cycles/theorem_3|kohayakawa_2005_3_colored_ramsey_number_odd_cycles / theorem_3]]
+- [[../library/ramsey_theory/russell_2026_regularity_free_resolution_bondy_erdos_three_color_cycle_ramsey_conjecture/_index|russell_2026_regularity_free_resolution_bondy_erdos_three_color_cycle_ramsey_conjecture]]
+- [[../library/ramsey_theory/vinnor_2026_bondy_erdos_bound_three_colour_ramsey_numbers_cycles/_index|vinnor_2026_bondy_erdos_bound_three_colour_ramsey_numbers_cycles]]
 - [[../library/set_systems/erdos_1981_combinatorial_problems_which_i_would_most/_index|erdos_1981_combinatorial_problems_which_i_would_most]]
 
 <!-- END problem library links -->

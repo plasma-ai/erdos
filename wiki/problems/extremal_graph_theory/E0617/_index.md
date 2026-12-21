@@ -6,17 +6,18 @@ desc: |
   $r+1$ vertices whose induced $K_{r+1}$ misses a color.
 tags:
 - Graph theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:25Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 617
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E0617/claims/_index|claims/]]: The 10 claim pages of Problem 617, one per claimant's result; the problem's standing derives from them.
+[[problems/extremal_graph_theory/E0617/claims/_index|claims/]]: The 11 claim pages of Problem 617, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -24,19 +25,10 @@ updated: 2026-10-14T01:26:25Z
 there exist $r+1$ vertices with at least one colour missing on the edges of the
 induced $K_{r+1}$.
 
-**Status.** Falsifiable, the erdosproblems.com label. A counterexample would be
-a finite coloring for one value of $r$ and could be checked by a finite
-computation, while a proof for every $r\ge3$ could not. The problem is open, and
-partial claims derive nothing for the standing. The cases $r=3,4$ are refereed.
-They are due to Erdős and Gyárfás 1999, on the accepted partial claim page
-[[problems/extremal_graph_theory/E0617/claims/1999_04_01_erdos_gyarfas|1999_04_01_erdos_gyarfas]],
-and, for $r=3$, earlier to Chung and Liu 1978
-([[problems/extremal_graph_theory/E0617/claims/1978_01_01_chung_liu|1978_01_01_chung_liu]]).
-The fixed cases $r=5,\ldots,11$ are claimed in 2026 preprints, write-ups and
-Lean developments recorded on the claim pages below. None of these is refereed,
-and none has a review that counts as acceptance. No proof for all $r\ge3$ and no
-counterexample is known (erdosproblems.com accessed 2026-09-04; discussion
-thread accessed 2026-10-07; proof-claim thread with its comments).
+**Status.**
+[[problems/extremal_graph_theory/E0617/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+claim the result for every $r\ge3$. Chung and Liu proved the case $r=3$
+in 1978. Erdős and Gyárfás proved the cases $r=3,4$ in 1999.
 
 **Source.** [erdosproblems.com/617](https://www.erdosproblems.com/617), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #617,
@@ -51,10 +43,27 @@ https://www.erdosproblems.com/617.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/617.lean).
+The authors' Lean development states the full result as
+[[../library/extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/theorem_1|Erdos617.erdos_617]].
 
 ## Current assessment
 
-erdosproblems.com's falsifiable label is explained under **Status.** above.
+In a counterexample every color graph would have independence number at
+most $r$. Howe, Huffman, Kohlmeyer and Kruer claim in
+[[../library/extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/theorem_1|Theorem 1]]
+that the sparsest color graph cannot satisfy this restriction together
+with the bounds imposed by the other colors. For $r\le18$ the manuscript
+uses counting and packing arguments. For $r\ge19$ it tracks the change in
+a quadratic bound during a sequence of weighted graph reductions. The
+paper and its Lean proof cover the same range with different subdivisions.
+
+The earlier search covered erdosproblems.com (2026-09-04), its discussion
+(2026-10-07), proof claims and fixed cases. On 2026-12-20 the reading
+covered the December manuscript's statement, outline and conclusion, the
+main Lean declaration and the external check reports. The argument and
+computations were not verified here.
+
+## Known Results
 
 The 1999 Erdős--Gyárfás paper [ErGy99] (refereed) proves the conjecture for
 $r=3$ (Lemma 1, pp. 84--85: every three-coloring of $K_{10}$) and $r=4$
@@ -123,21 +132,9 @@ its own audit or replay report; none is independently checked in this corpus:
   evidence”); its repository reports two clean-room audits of its own, one of
   them as a retained r=10 audit manuscript.
 
-In sum, the $r=3,4$ cases are refereed (Erdős--Gyárfás 1999; $r=3$ first by
-Chung--Liu 1978); the $r=5,\ldots,11$ cases rest on unrefereed 2026
-preprints, write-ups and artifacts, each recorded as a claimed partial result
-on its claim page, with AI-assisted forum reviews and reproductions that
-limit or disclaim their verdicts and no review that counts as acceptance.
-These parameter-specific results do not settle the quantified assertion for
-all $r\geq3$, so the full problem is open. Search scope: the erdosproblems.com
-record (accessed 2026-09-04), its proof-claim thread with the comments on the
-claims, its discussion thread (accessed 2026-10-07), and the dated sources
-listed above; arXiv, citation indexes, author pages and X were not searched, so
-the date is not evidence that no further result exists. Another isolated
-positive case would extend the table but would not supply a route to the full
-problem; a uniform proof for infinitely many $r$ would be meaningful partial
-progress, while the target remains a proof for every $r$ or a rigorously
-verified counterexample.
+The 17 December 2026
+[[problems/extremal_graph_theory/E0617/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|preprint and Lean development]]
+claim all the fixed cases above as part of a proof for every $r\ge3$.
 
 **Proof claims on erdosproblems.com.** The erdosproblems.com proof-claim
 tab carried seven claims, all partial and all for fixed values of $r$, posted
@@ -156,8 +153,7 @@ self-declared Lean formalizations of Sneiderman's proofs (Kara's of $r=5$,
 Winter's of $r=6$), and one announces an unposted independent proof of $r=5$.
 They are recorded on the claim pages and give no acceptance evidence. The
 discussion thread, accessed 2026-10-07, held two comments: a typo report and the
-15 July 2026 priority report on Chung and Liu recorded above. The page's
-standing is derived from the claim pages, on which every claim is partial.
+15 July 2026 priority report on Chung and Liu recorded above.
 
 ## Research
 
@@ -204,6 +200,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/gyarfas_et_al_2002_finite_basis_characterization_split_colorings/_index|gyarfas_et_al_2002_finite_basis_characterization_split_colorings]]
 - [[../library/extremal_graph_theory/gyarfas_et_al_2002_finite_basis_characterization_split_colorings/construction_p421|gyarfas_et_al_2002_finite_basis_characterization_split_colorings / construction_p421]]
 - [[../library/extremal_graph_theory/gyarfas_et_al_2002_finite_basis_characterization_split_colorings/theorem_2|gyarfas_et_al_2002_finite_basis_characterization_split_colorings / theorem_2]]
+- [[../library/extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/_index|howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas]]
+- [[../library/extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/theorem_1|howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas / theorem_1]]
 - [[../library/extremal_graph_theory/kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite/_index|kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite]]
 - [[../library/extremal_graph_theory/kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite/lemma_5|kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite / lemma_5]]
 - [[../library/extremal_graph_theory/kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite/theorem_1|kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite / theorem_1]]

@@ -3,22 +3,22 @@ name: problems/ramsey_theory/E0566
 title: Problem 566
 desc: |
   Asks whether every graph whose subgraphs on $k\ge2$ vertices have at most
-  $2k-3$ edges is Ramsey size linear; open. This corrects the erdosproblems.com
-  wording, which no graph meets, since a one-vertex subgraph exceeds the bound.
+  $2k-3$ edges is Ramsey size linear. Howe, Huffman, Kohlmeyer and Kruer
+  claim a bipartite counterexample to this corrected question.
 tags:
 - Graph theory
 - Ramsey theory
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:51:25Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 566
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0566/claims/_index|claims/]]: The 3 claim pages of Problem 566, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0566/claims/_index|claims/]]: The 4 claim pages of Problem 566, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -77,26 +77,13 @@ every graph on $n$ vertices having at most $n+1$ edges; [EFRS93] Theorem 4
 states this for connected $G$, and connectedness is needed ($K_4\cup2K_2$ has
 $8$ vertices and $8$ edges and contains $K_4$, which is not Ramsey size linear).
 
-**Status.** Bloom's catalog labeled the problem OPEN, and the modified Statement
-is open. No full claim exists, so the problem is open with no claim. The search
-whose scope the Current assessment records found no proof or disproof.
-Families satisfying the hypothesis and the conclusion are known from two
-refereed papers, both recorded as accepted partial claims. The first, [EFRS93],
-covers connected graphs with at most one more edge than vertices (Theorem 4),
-the graphs $K_1+T_{p-1}$ with exactly $2p-3$ edges (Corollary 2) and the graphs
-with Turán number $O(n^{3/2})$ (Theorem 5). It is recorded on
-[[problems/ramsey_theory/E0566/claims/1993_12_01_erdos_faudree_rousseau_schelp|its claim page]].
-The second, [BGS24], covers the subdivisions of $K_4$ on at least six vertices
-(Theorem 4). It is recorded on
-[[problems/ramsey_theory/E0566/claims/2022_02_21_bradac_gishboliner_sudakov|its claim page]].
-A September 2026 preprint claims every graph without a $K_4$ minor, including
-all $2$-trees, which meet the hypothesis with equality. It is a partial claim,
-recorded unreviewed on
-[[problems/ramsey_theory/E0566/claims/2026_09_28_barria|its claim page]]. The
-minimal undecided instances named in 1993 are $K_{3,3}$, $K_5-(K_{1,2}\cup K_2)$
-and $Q_3$ (Question 2, erdosproblems.com's Problem 567). They remain undecided
-in the sources found. This is a bounded negative finding, not a certificate of
-openness.
+**Status.**
+[[problems/ramsey_theory/E0566/claims/2026_11_11_howe_et_al|Howe, Huffman, Kohlmeyer and Kruer]]
+claim a negative answer to the modified Statement. Their fixed bipartite
+graph satisfies the local sparsity condition, but the ratio $R(G,H)/e(H)$
+would be unbounded even for complete graphs $H$. Positive cases include
+the sparse connected graphs of [EFRS93, Theorem 4] and subdivisions of
+$K_4$ on at least six vertices [BGS24, Theorem 4].
 
 **Source.** [erdosproblems.com/566](https://www.erdosproblems.com/566), accessed
 2026-09-17: the problem page (OPEN, with the erdosproblems.com note that no
@@ -131,26 +118,25 @@ as: T. F. Bloom, Erdős Problem #566, https://www.erdosproblems.com/566, accesse
   (1977), 93. Its formula $r(T_m,K_n)=(m-1)(n-1)+1$ is used by [EFRS93]
   Theorem 3 and quoted by [Wi24] p. 1.
 
-**Formalization.** Statement only. The file
-[`ErdosProblems/566.lean`](https://github.com/google-deepmind/formal-conjectures/blob/cbee53b0ccb3bacf2d9e9b2bf2eea493a373b22c/FormalConjectures/ErdosProblems/566.lean)
-of formal-conjectures (main, fetched 2026-09-17T15:40Z) declares
-`erdos_566 : answer(sorry) ↔ ∀ (p : ℕ) (G : SimpleGraph (Fin p)), (∀ S : Finset (Fin p), 2 ≤ S.card → (G.induce S).edgeSet.ncard ≤ 2 * S.card - 3) → G.IsRamseySizeLinear`
-under `category research open`, with proof `sorry`. It restricts the density
-condition to vertex sets of at least two elements, so it states the modified
-Statement and the degeneracy at $k=1$ does not arise (for two vertices the
-natural-number subtraction gives the bound $1$, which is automatic), and it
-counts the edges of induced subgraphs, which is equivalent to the statement's
-"any subgraph" since a subgraph on a vertex set has at most as many edges as the
-induced one. Until 9 September 2026 (formal-conjectures pull request #5352,
-"fix: Ramsey size linear") the file's conclusion bounded the size Ramsey number
-`sizeRamsey G H` by $c\cdot e(H)$, and its docstring wrote $\hat r(G,H)\ll m$;
-the database's formalized date of 8 January 2026 refers to that statement, and
-the statement described above is the one that pull request put in its place. The
-community database (fetched 2026-09-17) records the statement as formalized
-since 8 January 2026 and no formal proof; the erdosproblems.com
-formalized-statement indicator reads yes.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/566.lean)
+negates the modified Statement. It tests induced subgraphs on at least
+two vertices, which suffices since they maximize the number of edges on
+each vertex set. It uses the ordinary Ramsey number. The file points to
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_566|Mira Leung's port]]
+of the authors' Lean proof.
 
 ## Current assessment
+
+**The proposed counterexample.**
+[[../library/ramsey_theory/howe_et_al_2026_locally_sparse_graph_superlinear_ramsey_growth/theorem_1_1|Theorem 1.1]]
+claims a fixed $2$-degenerate graph $G$ with a layered construction.
+Each vertex after the first layer has two parents. The authors sample a
+Hamming cube to obtain a red graph avoiding $G$ with small independence
+number. For $H=K_{2^{570m}}$ they claim $R(G,H)>2^{1144m-1}$ for all
+large $m$, so $R(G,H)/e(H)>2^{4m}$. This example would leave the
+individual graphs of [[problems/ramsey_theory/E0567/_index|Problem 567]]
+undecided.
 
 **The question (erdosproblems.com formulation of 2026-09-17T15:40Z).** The
 statement above; status OPEN (the erdosproblems.com label, which describes the
@@ -244,9 +230,8 @@ Problem 79), by a non-constructive argument from Lemma 3 (Corollary 1 of
 Open problem 5 asks for an explicit example other than $K_4$. It contains no
 statement about the $2k-3$ condition, as its card records.
 
-**Search scope.** The status rests on these routes;
-none found a proof, disproof, preprint or claim on the density question or
-on the Question 2 graphs.
+**Search scope.** Besides the November 2026 paper and the associated
+Lean proofs, the following sources were consulted.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab from
   the refresh; the community database record; the formal-conjectures file at the
@@ -275,16 +260,22 @@ Not searched: MathSciNet, Google Scholar, X. Unread: the journal text of
 [Wi24], the 2026 preprints beyond their abstracts, [Ch77], and an earlier paper
 of Balister, Schelp and Simonovits that [BGS24] extends (not identified here).
 
-**Remaining gaps.** (1) Question 1 is open, and its minimal test cases
-$K_{3,3}$, $K_5-(K_{1,2}\cup K_2)$ and $Q_3$ (Problem 567) are undecided in the
-sources found; reopening condition: a proof for one of them, a counterexample to
-the density question, or a general proof. (2) The erdosproblems.com wording is
-met by no graph; the modified Statement excludes only the sizes $k\le1$, and no
-source gives a different restriction; the two accepted claims and the one
-pending claim are partial, so the problem is open. (3) Proof coverage:
-statements checked; the proofs of Theorems 3, 4 and 5 were read for structure;
-nothing is independently reviewed and there is no resolving proof to compile.
-(4) The Lean file is a statement, not a proof.
+**Proof coverage.** Theorem 1.1 and the Lean targets were read on
+2026-12-20. The disproof has not been independently verified here.
+The proofs of [EFRS93], Theorems 3, 4 and 5, were read for structure.
+
+## Known Results
+
+The
+[[problems/ramsey_theory/E0566/claims/1993_12_01_erdos_faudree_rousseau_schelp|1993 results]]
+and the
+[[problems/ramsey_theory/E0566/claims/2022_02_21_bradac_gishboliner_sudakov|subdivision theorem]]
+give positive cases as described above.
+[[problems/ramsey_theory/E0566/claims/2026_09_28_barria|Barría]]
+claims the same conclusion for graphs without a $K_4$ minor, including
+all $2$-trees. The
+[[problems/ramsey_theory/E0566/claims/2026_11_11_howe_et_al|claimed counterexample]]
+concerns the full class in the modified Statement.
 
 ## Research
 
@@ -298,6 +289,8 @@ records the current arguments, their scope, and the remaining gap.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_566|leung_2026_formal_conjectures_proofs / erdos_566]]
 - [[../library/ramsey_theory/erdos_1993_ramsey_size_linear_graphs/_index|erdos_1993_ramsey_size_linear_graphs]]
 - [[../library/ramsey_theory/erdos_1993_ramsey_size_linear_graphs/corollary_1|erdos_1993_ramsey_size_linear_graphs / corollary_1]]
 - [[../library/ramsey_theory/erdos_1993_ramsey_size_linear_graphs/corollary_2|erdos_1993_ramsey_size_linear_graphs / corollary_2]]
@@ -305,6 +298,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/erdos_1993_ramsey_size_linear_graphs/question_2|erdos_1993_ramsey_size_linear_graphs / question_2]]
 - [[../library/ramsey_theory/erdos_1993_ramsey_size_linear_graphs/theorem_4|erdos_1993_ramsey_size_linear_graphs / theorem_4]]
 - [[../library/ramsey_theory/erdos_1993_ramsey_size_linear_graphs/theorem_5|erdos_1993_ramsey_size_linear_graphs / theorem_5]]
+- [[../library/ramsey_theory/howe_et_al_2026_locally_sparse_graph_superlinear_ramsey_growth/_index|howe_et_al_2026_locally_sparse_graph_superlinear_ramsey_growth]]
 - [[../library/ramsey_theory/wigderson_2024_infinitely_many_minimally_non_ramsey_size/_index|wigderson_2024_infinitely_many_minimally_non_ramsey_size]]
 - [[../library/ramsey_theory/wigderson_2024_infinitely_many_minimally_non_ramsey_size/theorem_1|wigderson_2024_infinitely_many_minimally_non_ramsey_size / theorem_1]]
 

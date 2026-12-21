@@ -1,10 +1,11 @@
 ---
 name: problems/diophantine_problems/E0124/claims
-desc: The 4 claim pages of Problem 124, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 6 claim pages of Problem 124. The problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-10-13T12:59:13Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # problems/diophantine_problems/E0124/claims
@@ -29,5 +30,13 @@ every nonnegative integer is a sum of one number with base-$d_i$ digits 0 and
 that the powers of bases split into two parts with reciprocal sums at least 1
 and one part with gcd 1, no two bases powers of one integer, are strongly
 complete. This answers the second question at tuples containing such bases.
+
+[[problems/diophantine_problems/E0124/claims/2026_12_12_elias|2026_12_12_elias]]: The Lean submission credited to Elias claims that distinct powers with
+exponents at least $k$ represent every sufficiently large integer for
+each $k\ge1$ under the reciprocal sum and gcd conditions.
+
+[[problems/diophantine_problems/E0124/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|2026_12_12_howe_huffman_kohlmeyer_kruer]]: The authors claim that for bases with gcd one the corrected reciprocal
+sum condition suffices at every positive cutoff. This would answer the
+second question.
 
 ***

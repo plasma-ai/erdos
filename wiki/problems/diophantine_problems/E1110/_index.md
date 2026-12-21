@@ -8,17 +8,18 @@ desc: |
 tags:
 - Number theory
 status: claimed
-claim: proved
+claim: answered
 parts: [coprime]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # Problem 1110
 
 [[problems/diophantine_problems/_index|..]]
 
-[[problems/diophantine_problems/E1110/claims/_index|claims/]]: The 3 claim pages of Problem 1110, one per claimant's result; the problem's standing derives from them.
+[[problems/diophantine_problems/E1110/claims/_index|claims/]]: The 5 claim pages of Problem 1110, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -36,26 +37,16 @@ coprime. The phrase reads either as infinitely many non-representable numbers
 coprime to $pq$ or as an infinite pairwise coprime family of non-representable
 numbers. The pairwise reading implies the other, since each prime factor of $pq$
 divides at most one member of a pairwise coprime family. The formal-conjectures
-statement takes the pairwise reading. The page's standing targets the
-erdosproblems.com wording, and each claim page that bears on the second question
-says which reading it covers. The second question is the part `coprime`. The first asks what can be said about the density rather
-than a definite question, so it is open-ended: it is not a part, and it never blocks the standing.
+statement takes the pairwise reading. Each claim page that bears on the
+second question says which reading it covers. The second question is
+the part `coprime`. The first asks what can be said about the density.
+It is open-ended and does not count as a part for the standing.
 
-**Status.** Claimed: a pending partial claim would settle the definite second part,
-and the open-ended first question does not block the standing. Bloom's catalog
-labeled the problem open (page last edited 1 April 2026; proof-claims thread
-accessed 2026-10-06). The erdosproblems.com proof-claims tab carries three
-partial proof claims. Each is recorded on its own claim page, and none is
-adopted here. In a claim of 2026-08-05, the forum user
-Apiros3 claims that each of the three pairs Yu and Chen left open has an
-infinite pairwise-coprime sequence of non-representable numbers prime to $pq$
-([[problems/diophantine_problems/E1110/claims/2026_08_05_apiros3|claim page]]).
-In a claim of 2026-08-24, Ding, Li, Liu and Zhang claim that the representable
-integers for $(5,2)$ have positive lower density
-([[problems/diophantine_problems/E1110/claims/2026_08_24_ding_li_liu_zhang|claim page]]).
-In a claim of 2026-09-29, Bécart claims the same for $(7,2)$, with a repository
-draft of the same date for $(4,3)$
-([[problems/diophantine_problems/E1110/claims/2026_09_29_becart|claim page]]).
+**Status.** Claimed.
+[[problems/diophantine_problems/E1110/claims/2026_12_12_cresswell|Cresswell]]
+claims exact densities and infinitely many pairwise coprime positive
+exceptions for every pair in the question. Four earlier claims cover
+parts of the problem. None of the five has been accepted here.
 
 **Source.** [erdosproblems.com/1110](https://www.erdosproblems.com/1110),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1110,
@@ -75,21 +66,37 @@ https://www.erdosproblems.com/1110.
 - [YuCh22] Yu, Wang-Xing and Chen, Yong-Gao, On a conjecture of Erdős and Lewin.
   J. Number Theory 238 (2022), 763-778.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/83397bad317ac2cf180ffd418f791b8613d1a78f/FormalConjectures/ErdosProblems/1110.lean),
-which reads the second question as an infinite pairwise coprime family of
-non-representable integers, in the category `research open` with no formal
-proof named.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/83397bad317ac2cf180ffd418f791b8613d1a78f/FormalConjectures/ErdosProblems/1110.lean)
+takes the pairwise reading and lists `research open` at that revision.
+[[problems/diophantine_problems/E1110/claims/2026_08_05_apiros3|Kamegai]]
+and
+[[../library/diophantine_problems/takeyama_2026_erdos_problem_1110_lean_4/erdos_1110|Takeyama]]
+give Lean statements covering coprimality. Palomar reports checking
+Cresswell's
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/densities|density statement]]
+on 12 December 2026. Its check does not include the
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/full_problem|combined theorem]]
+in `Companion.lean`. No Lean development was replayed here.
 
 ## Current assessment
 
-The erdosproblems.com formulation (accessed 2026-09-04) poses two questions for
-coprime $p>q\geq 2$ with $\{p,q\}\neq\{2,3\}$: what can be said about the
-density of the non-representable numbers, and whether there are infinitely many
-coprime non-representable numbers. Both questions are the ones Erdős and Lewin
-put on p. 840 of
+Cresswell's
+[[../library/diophantine_problems/cresswell_2026_density_sums_divisibility_antichains/theorem|density theorem]]
+would give non-representable density $0$ for $(5,2)$ and $(5,3)$,
+$1/2$ for $(7,2)$, $1/4$ for $(9,2)$, $2/3$ for $(4,3)$ and $1$
+for all other pairs in the question. Even at density zero the
+[[../library/diophantine_problems/cresswell_2026_local_global_representation_divisibility_antichains/theorem_2|companion theorem]]
+claims an infinite pairwise coprime family of positive exceptions
+prime to $pq$, each representable modulo every positive integer.
+These statements cover the whole problem. Neither proof has had an
+independent review here.
+
+## Known results
+
+Erdős and Lewin asked both questions on p. 840 of
 [[../library/diophantine_problems/erdos_1996_d_complete_sequences_integers/_index|Erdős and Lewin 1996]],
-after their Theorem 1 and its Corollary showed that every integer is
+after their Theorem 1 and its Corollary showed that every positive integer is
 representable only for $\{p,q\}=\{2,3\}$ and that the non-representable
 numbers are closed under multiplication by $p$ and $q$. The erdosproblems.com
 remarks record that Erdős [Er92b] had conjectured the $\{2,3\}$ case and that it
@@ -111,26 +118,26 @@ $f(n)\sim\tfrac{1}{2}(\log 2)(\log 3)\,n/\log n$.
 bases, the $\{2,3\}$ density question and the problem without the
 non-divisibility condition.
 
-Three pending partial claims, all unreviewed, bear on the two questions.
-[[problems/diophantine_problems/E1110/claims/2026_08_05_apiros3|Apiros3 2026]]
-claims that each of the three pairs $(5,2)$, $(9,2)$ and $(5,3)$ has an
-infinite pairwise-coprime sequence of non-representable numbers prime to
-$pq$, the second question in its stronger reading, and its Lean development
-also proves Yu and Chen's range, so the development asserts the second
-question for every coprime pair other than $\{2,3\}$.
-[[problems/diophantine_problems/E1110/claims/2026_08_24_ding_li_liu_zhang|Ding, Li, Liu and Zhang 2026]]
-and [[problems/diophantine_problems/E1110/claims/2026_09_29_becart|Bécart 2026]]
-claim that the representable integers have positive lower density for
-$(5,2)$ and $(7,2)$, two pairs outside Yu and Chen's density-zero range, and
-Bécart's repository adds a draft of the same for $(4,3)$, a third such pair,
-so that the first question's answer differs between pairs. Apiros3's claim
-settles the part `coprime`, the definite part, so the derived standing is
-claimed; the open-ended question does not block the standing, and none
-of the three claims is accepted. The search behind this account covered the
-erdosproblems.com page, its proof-claims thread, the claimants' postings and
-the formal-conjectures statement file; the statements attributed above to Yu
-and Chen [YuCh22] and to Yang and Zhao [YaZh25] follow the erdosproblems.com
-remarks, not the papers.
+[[problems/diophantine_problems/E1110/claims/2026_08_05_apiros3|Kamegai]]
+claims an infinite pairwise coprime sequence of positive exceptions
+prime to $pq$ for each of $(5,2),(9,2),(5,3)$, the three pairs left by
+Yu and Chen. His October preprint gives the combined conclusion in
+[[../library/diophantine_problems/kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases/corollary_2|Corollary 2]].
+[[problems/diophantine_problems/E1110/claims/2026_12_03_takeyama|Takeyama]]
+also claims the pairwise conclusion for the entire range, using
+different initial exceptions in the three remaining cases.
+
+[[problems/diophantine_problems/E1110/claims/2026_08_24_ding_li_liu_zhang|Ding, Li, Liu and Zhang]]
+claim positive lower density of the representable integers for $(5,2)$.
+[[problems/diophantine_problems/E1110/claims/2026_09_29_becart|Bécart]]
+claims the same for $(7,2)$ and in a repository draft for $(4,3)$.
+For $(7,2)$ Bécart reports about $22\%$ represented up to $2^{27}$.
+That finite count leaves room for Cresswell's claimed limit of $1/2$.
+
+The sources checked include the erdosproblems.com page and proof claims,
+the formal-conjectures statement, the claimants' preprints and Lean
+statements and the Palomar entry. The earlier results of Yu and Chen
+and of Yang and Zhao are given here from the erdosproblems.com remarks.
 
 ## Route analysis
 
@@ -138,10 +145,12 @@ The
 [[research/diophantine_representation_interfaces/nondividing_sums|nondividing
 smooth sums and density implications]] account records the following scope.
 Density zero of representables would imply an infinite pairwise-coprime family
-of exceptions prime to $pq$. The note distinguishes the unrestricted
-rectangle sentence from the two size conditions of the claimed embedding.
-The primary lemma and recursion remain uninspected here; the development's
-standing remains claimed.
+of positive exceptions prime to $pq$. The note distinguishes the
+unrestricted rectangle assertion in Kamegai's submission sketch from
+the two size conditions in the embedding. The printed
+[[../library/diophantine_problems/kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases/lemma_3|Lemma 3]]
+requires $p^r<q^s$. This rules out the counterexample to the
+unrestricted assertion given on the claim page.
 
 <!-- BEGIN problem library links -->
 
@@ -150,7 +159,21 @@ standing remains claimed.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/diophantine_problems/cresswell_2026_density_sums_divisibility_antichains/_index|cresswell_2026_density_sums_divisibility_antichains]]
+- [[../library/diophantine_problems/cresswell_2026_density_sums_divisibility_antichains/theorem|cresswell_2026_density_sums_divisibility_antichains / theorem]]
+- [[../library/diophantine_problems/cresswell_2026_local_global_representation_divisibility_antichains/_index|cresswell_2026_local_global_representation_divisibility_antichains]]
+- [[../library/diophantine_problems/cresswell_2026_local_global_representation_divisibility_antichains/theorem_1|cresswell_2026_local_global_representation_divisibility_antichains / theorem_1]]
+- [[../library/diophantine_problems/cresswell_2026_local_global_representation_divisibility_antichains/theorem_2|cresswell_2026_local_global_representation_divisibility_antichains / theorem_2]]
+- [[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/_index|cresswell_2026_natural_densities_sums_divisibility_antichains]]
+- [[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/densities|cresswell_2026_natural_densities_sums_divisibility_antichains / densities]]
+- [[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/full_problem|cresswell_2026_natural_densities_sums_divisibility_antichains / full_problem]]
 - [[../library/diophantine_problems/erdos_1996_d_complete_sequences_integers/_index|erdos_1996_d_complete_sequences_integers]]
+- [[../library/diophantine_problems/kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases/_index|kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases]]
+- [[../library/diophantine_problems/kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases/corollary_2|kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases / corollary_2]]
+- [[../library/diophantine_problems/kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases/lemma_3|kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases / lemma_3]]
+- [[../library/diophantine_problems/kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases/theorem_1|kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases / theorem_1]]
+- [[../library/diophantine_problems/takeyama_2026_erdos_problem_1110_lean_4/_index|takeyama_2026_erdos_problem_1110_lean_4]]
+- [[../library/diophantine_problems/takeyama_2026_erdos_problem_1110_lean_4/erdos_1110|takeyama_2026_erdos_problem_1110_lean_4 / erdos_1110]]
 - [[../library/extremal_graph_theory/erdos_1992_my_favourite_problems_various_branches_combinatorics/_index|erdos_1992_my_favourite_problems_various_branches_combinatorics]]
 
 <!-- END problem library links -->

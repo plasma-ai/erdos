@@ -9,17 +9,20 @@ tags:
 - Number theory
 - Base representations
 - Complete sequences
-status: open
-claim: none
+status: claimed
+claim: proved
+parts:
+- zero_cutoff
+- positive_cutoff
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # Problem 124
 
 [[problems/diophantine_problems/_index|..]]
 
-[[problems/diophantine_problems/E0124/claims/_index|claims/]]: The 4 claim pages of Problem 124, one per claimant's result; the problem's standing derives from them.
+[[problems/diophantine_problems/E0124/claims/_index|claims/]]: The 6 claim pages of Problem 124. The problem's standing derives from them.
 
 ***
 
@@ -63,11 +66,11 @@ after Aristotle's proof of the earlier statement (thread posts of 29 and 30
 November 2025). The erdosproblems.com commentary, [BEGL96] and the
 formal-conjectures statement all read the condition as $\sum_i1/(d_i-1)\ge1$,
 and a thread post of 13 May 2026 points out the misprint. The change replaces
-$d_r$ by $d_i$ in the summand. The first question has a claimed affirmative
-answer; the second is open apart from the instances the claim pages settle.
+$d_r$ by $d_i$ in the summand.
 
-**Status.** Open. The erdosproblems.com label was OPEN (page last edited 1
-December 2025). The claim pages are named under Current assessment.
+**Status.** Claimed. Alexeev posted a claimed affirmative answer at cutoff
+zero. Elias and, separately, Howe, Huffman, Kohlmeyer and Kruer claim an
+affirmative answer for every positive cutoff with the gcd condition.
 
 **Source.** [erdosproblems.com/124](https://www.erdosproblems.com/124), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #124,
@@ -86,21 +89,38 @@ https://www.erdosproblems.com/124.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/124.lean).
+The Lean submission credited to
+[Elias](https://conjectures.io/results/1d135701-6935-4607-853d-8f4d1301e859)
+targets `erdos124.ne_zero`. The statement file also points to
+[Gupta's power-block variants](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000019&version=1),
+including the case of a set containing $3$ with gcd one and reciprocal sum
+greater than $3/2$.
 
 ## Current assessment
 
-The erdosproblems.com label was OPEN, and the standing derived from the claim
-pages is open: no claim settles both questions, and the modified Statement above
-fixes the misprinted condition. Four results have claim pages. The first
-question has a claimed affirmative answer,
-[[problems/diophantine_problems/E0124/claims/2025_11_29_alexeev|Alexeev 2025]]:
-a Lean proof found by Aristotle from Harmonic and posted by Boris Alexeev on
-the erdosproblems.com thread, which gives every integer, not only the large
-ones, as a sum of one number with base-$d_i$ digits $0$ and $1$ for each $i$
-whenever $\sum_i1/(d_i-1)\ge1$; the erdosproblems.com commentary credits it, but
-erdosproblems.com kept the problem OPEN and the Lean file has not been built in
-this corpus. The second question is settled only at instances. Burr, Erdős,
-Graham and Li
+The modified Statement uses the reciprocal sum over the individual bases.
+For cutoff zero,
+[[problems/diophantine_problems/E0124/claims/2025_11_29_alexeev|Alexeev]]
+posted a Lean proof found by Aristotle from Harmonic. It claims that every
+nonnegative integer can be represented without a gcd assumption.
+
+For each positive cutoff, both
+[[problems/diophantine_problems/E0124/claims/2026_12_12_elias|Elias]]
+and
+[[problems/diophantine_problems/E0124/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+claim eventual coverage with gcd one, even when the reciprocal sum is
+exactly one. The latter argument seeks a long interval of subset sums
+after deleting the low powers. Its translates by successive larger powers
+would then cover every sufficiently large integer.
+
+The records examined on 2026-12-20 include the formal-conjectures file,
+the Conjectures.io target, review and proof preview, and the authors'
+source for the written theorem. The general proofs have not been
+independently reviewed or replayed here.
+
+## Known Results
+
+Burr, Erdős, Graham and Li
 ([[problems/diophantine_problems/E0124/claims/1996_01_01_burr_erdos_graham_li|claim page]],
 accepted, refereed) give the largest integer that is not a sum of distinct
 powers with positive exponent from $\{3,4,7\}$, $\{3,5,7,13\}$,
@@ -116,13 +136,12 @@ containing such sets; Fan's Theorem 1.5
 claimed, an arXiv preprint) does the same with two parts beside the gcd part,
 for sets of bases no two of which are powers of one integer. A post on the
 erdosproblems.com thread of 23 September 2026 cites these two results as
-settling the second question when the reciprocal sum exceeds $2$ or $3$. On
-accepted results the second question is open at every tuple that contains no
-four sets of Bergelson and Simmons's kind, among them every tuple whose
-reciprocal sum is at most $3$, apart from the case $k=1$ at the four tuples of
-[BEGL96]. Fan's pending claim would also settle the tuples that contain a set of
-bases, no two of them powers of one integer, admitting his split into three
-parts.
+settling the second question when the reciprocal sum exceeds $2$ or $3$.
+The partition hypotheses matter. The
+[[../library/diophantine_problems/elias_2026_erdos_problem_124_ne_zero/erdos124_ne_zero|Lean target]]
+and
+[[../library/diophantine_problems/howe_et_al_2026_sums_distinct_powers_after_finite_deletion/theorem_1|Theorem 1 of the written manuscript]]
+impose no such partition.
 
 The formal-conjectures statement file, at its
 [commit of 2026-09-18](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/124.lean),
@@ -172,9 +191,8 @@ this induction.
 [[../library/diophantine_problems/burr_1996_complete_sequences_sets_integer_powers/_index|Burr
 and collaborators' Theorem 1]] starts from an infinite positive-density base
 set and selects a complete finite subset, not every prescribed tuple. The
-additional partition hypotheses in the other recorded claims cannot be omitted;
-their full proofs remain uninspected here. The surviving gap is strong
-completeness for the exact finite tuple.
+partition results above require extra hypotheses. The two December claims
+address the prescribed tuple directly.
 
 <!-- BEGIN problem library links -->
 
@@ -184,6 +202,8 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/diophantine_problems/burr_1996_complete_sequences_sets_integer_powers/_index|burr_1996_complete_sequences_sets_integer_powers]]
+- [[../library/diophantine_problems/elias_2026_erdos_problem_124_ne_zero/_index|elias_2026_erdos_problem_124_ne_zero]]
+- [[../library/diophantine_problems/howe_et_al_2026_sums_distinct_powers_after_finite_deletion/_index|howe_et_al_2026_sums_distinct_powers_after_finite_deletion]]
 - [[../library/diophantine_problems/melfi_2004_certain_positive_integer_sequences/_index|melfi_2004_certain_positive_integer_sequences]]
 - [[../library/diophantine_problems/melfi_2004_certain_positive_integer_sequences/proposition_1|melfi_2004_certain_positive_integer_sequences / proposition_1]]
 

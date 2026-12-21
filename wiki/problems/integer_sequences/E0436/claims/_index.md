@@ -1,10 +1,10 @@
 ---
 name: problems/integer_sequences/E0436/claims
-desc: The 3 claim pages of Problem 436, one per claimant's result; the problem's standing derives from them.
+desc: The 4 claim pages of Problem 436, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-17T06:07:56Z
 ---
 
 # problems/integer_sequences/E0436/claims
@@ -24,5 +24,10 @@ answer yes.
 [[problems/integer_sequences/E0436/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Assuming the three-function case of the logarithmically averaged Elliott
 conjecture, $\Lambda(k,3)$ is finite for every odd $k$; author-recorded at
 tier 0, conditional on that open conjecture, acceptance here pending.
+
+[[problems/integer_sequences/E0436/claims/2026_12_16_lavi|2026_12_16_lavi]]: Yair Lavi's December 2026 preprint claims that $\Lambda(5,3)$ is finite, the
+case $k=5$ of the second question of Problem 436, with no explicit bound. It
+derives this from a positive-density theorem for triples of ones of
+completely multiplicative functions into the third or fifth roots of unity.
 
 ***

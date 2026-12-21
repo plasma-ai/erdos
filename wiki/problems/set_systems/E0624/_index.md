@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 624
@@ -35,10 +35,10 @@ $$
 H(n)-\log_2 n \to \infty.
 $$
 
-**Status.** Claimed: a pending Lean disproof by Howe, Huffman, Kohlmeyer and
-Kruer
-([[problems/set_systems/E0624/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|its claim page]])
-claims that $H(n)-\log_2n$ does not tend to infinity.
+**Status.**
+[[problems/set_systems/E0624/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+claim that $H(n)\le\log_2 n+1317$ for all sufficiently large $n$, which
+would disprove the proposed divergence.
 
 **Source.** [erdosproblems.com/624](https://www.erdosproblems.com/624), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #624,
@@ -51,6 +51,8 @@ https://www.erdosproblems.com/624.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/624.lean).
+The four authors give Lean developments for both conventions below.
+Ying Chen gives a separate formalization of the unrestricted disproof.
 
 ## Current assessment
 
@@ -58,21 +60,27 @@ The [[research/methods/finite_set_thresholds|cube-counting argument]] proves
 $H(2^h)\ge h+1$ for $h\ge2$, and hence $H(n)>\log_2n$ for $n\ge3$.
 It uses the unrestricted map in the Statement. The argument is
 author-recorded, supplies only a unit gap on powers of two, and does not
-prove the gap diverges. The source's outside-the-input map convention is
-not silently identified with this one. No wider standing search is supplied.
+prove the gap diverges. The
+[[problems/set_systems/E0624/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|constant-gap construction]]
+of Howe, Huffman, Kohlmeyer and Kruer claims $H(2^{100k})\le100k+1217$
+for every $k\ge2000$. Restricting to $n$ points from the next such
+power of two and mapping the palette onto those points gives the
+claimed bound for all large $n$.
 
-Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer's Lean proof, which,
-as Conjectures.io's record states, its kernel verified on Lean `v4.35.0-rc2` and
-Conjectures.io certified, claims $H(2^{100k})\le100k+1217$ for every $k\ge2000$,
-so $H(n)-\log_2n$ stays at most $1217$ along an unbounded sequence and does not
-tend to infinity. It is a pending full claim that the Statement is false, on
-[[problems/set_systems/E0624/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|its claim page]],
-and the problem's standing is claimed. Like the Statement, the proof lets $f(A)$
-be any element of $X$. Requiring $f(A)\in X\setminus A$, as the source does,
-changes $H(n)$ by at most $1$ (an observation of this page: a map that works for
-every set of size $m$, changed only where $f(A)\in A$, works under the
-convention for every set of size $m+1$), so the claim, if true, also refutes the
-conjecture as Erdős and Hajnal state it.
+Their paper calls this unrestricted threshold $H_0(n)$. The Erdős–Hajnal
+convention requires $f(A)\in X\setminus A$ for proper subsets of $X$.
+The authors'
+[[../library/set_systems/howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem/lemma_2_1|Lemma 2.1]]
+bounds the cost of the restriction by one. To preserve a witness for
+color $c$ in a set of size at least $H_0(n)+1$, first look for it after
+deleting $c$. Changing the forbidden images leaves this witness intact.
+The paper therefore claims a gap of at most $1318$ for that convention.
+
+Chen's adaptation claims $H(2^{8k})\le8k+31$ for $k\ge30$ in the
+notation of the Statement. The sources examined include the prize
+submission, Conjectures.io, both Lean repositories, the manuscript and
+Palomar. No outside proof was independently reviewed or replayed here.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -80,9 +88,15 @@ conjecture as Erdős and Hajnal state it.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/_index|chen_2026_formalized_disproof_erdos_problem_624_lean_4]]
+- [[../library/set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/erdos_624|chen_2026_formalized_disproof_erdos_problem_624_lean_4 / erdos_624]]
 - [[../library/set_systems/erdos_1968_egy_kombinatorikus_problemarol/_index|erdos_1968_egy_kombinatorikus_problemarol]]
 - [[../library/set_systems/erdos_1968_egy_kombinatorikus_problemarol/conjecture_p346|erdos_1968_egy_kombinatorikus_problemarol / conjecture_p346]]
 - [[../library/set_systems/erdos_1968_egy_kombinatorikus_problemarol/theorem_p345|erdos_1968_egy_kombinatorikus_problemarol / theorem_p345]]
+- [[../library/set_systems/howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem/_index|howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem]]
+- [[../library/set_systems/howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem/lemma_2_1|howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem / lemma_2_1]]
+- [[../library/set_systems/howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem/theorem_1_1|howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem / theorem_1_1]]
+- [[../library/set_systems/howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem/theorem_1_2|howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem / theorem_1_2]]
 - [[../library/set_systems/kunen_2013_impact_paul_erdos_set_theory/_index|kunen_2013_impact_paul_erdos_set_theory]]
 - [[../library/set_systems/kunen_2013_impact_paul_erdos_set_theory/theorem_p359_free_set_lemma|kunen_2013_impact_paul_erdos_set_theory / theorem_p359_free_set_lemma]]
 - [[../library/set_systems/kunen_2013_impact_paul_erdos_set_theory/theorem_p359_nowhere_dense|kunen_2013_impact_paul_erdos_set_theory / theorem_p359_nowhere_dense]]

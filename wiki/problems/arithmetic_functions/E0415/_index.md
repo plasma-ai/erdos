@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:38:19Z
 ---
 
 # Problem 415
@@ -53,17 +53,11 @@ with weak orderings, and "most likely" is read as the largest asymptotic
 density, following the remark on the same page of [ErGr80] that every
 permutation has a density.
 
-**Status.** Claimed: the pending full claim on
-[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|the Chojecki page]]
-consists of Chojecki's manuscripts of April and July 2026, and the July
-manuscript claims the answer no to all three questions. Bloom's catalog labeled
-the problem OPEN (page last edited 28 May 2026). The erdosproblems.com
-commentary records that the asymptotic of Pollack, Pomerance and Treviño
-[PPT13] for monotone runs answers the first question in the negative. This
-result is the accepted partial claim on
-[[problems/arithmetic_functions/E0415/claims/2012_09_19_pollack_pomerance_trevino|the Pollack–Pomerance–Treviño page]].
-The commentary also records that Chojecki and GPT-5.4 sketched the same
-asymptotic for an arbitrary strict pattern.
+**Status.** Pollack, Pomerance and Treviño's bound for decreasing blocks
+rules out every $c>0$.
+[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|Chojecki]]
+claims the sharp asymptotic for all strict patterns and negative answers to
+both remaining questions.
 
 **Source.** [erdosproblems.com/415](https://www.erdosproblems.com/415), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #415,
@@ -79,7 +73,9 @@ https://www.erdosproblems.com/415.
 - [PPT13] Pollack, Paul and Pomerance, Carl and Treviño, Enrique, Sets of
   monotonicity for Euler's totient function. Ramanujan J. (2013), 379-398.
 
-**Formalization.** None recorded.
+**Formalization.** Midhat Nashar's
+[[../library/arithmetic_functions/nashar_2026_erdos_problem_415_complete_lean_4_formalization/erdos_415_complete|combined Lean theorem]]
+states all three answers, using weak orders for the last.
 
 ## Current assessment
 
@@ -100,9 +96,9 @@ every $c>0$: the accepted partial claim on
 refereed in the Ramanujan Journal. The erdosproblems.com credit is commentary on
 a problem it labeled OPEN, so it is not `reviewed` evidence.
 
-**The pending full claim.** Chojecki's manuscript of 13 July 2026, posted on
+**The three answers.** Chojecki's manuscript of 13 July 2026, posted on
 the discussion thread as the full solution after a circulation draft of 18
-April 2026, claims all three answers no for strict patterns: the exact
+April 2026, claims three negative answers: the exact
 asymptotic $\log_3x/\log_6x+(\alpha-\gamma+o(1))\log_3x/(\log_6x)^2$ for the
 strict threshold, the counterexample $F_{\mathrm{str}}(826)=3$ with the
 decreasing pattern of length four present below $826$ and nine of the
@@ -110,14 +106,11 @@ twenty-four patterns absent, and density $0$ for the tied natural ordering
 of length two against $1/2$ for each strict ordering. Both notes were
 written with OpenAI models, named on
 [[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|the Chojecki page]].
-The manuscripts are unrefereed and the erdosproblems.com commentary credits only
-the April sketch, so the claim is `claimed`; the derived standing is claimed,
-disproved.
 
-**Search scope.** The erdosproblems.com page, its discussion thread and its
-empty proof-claims tab, the two manuscripts linked from the thread, the author
-manuscript of [PPT13], and p. 82 of [ErGr80]; no other literature search was
-made, and no proof was independently assessed.
+**Search scope.** The erdosproblems.com page, forum and proof-claims tab,
+both notes, the author manuscript of [PPT13], p. 82 of [ErGr80] and
+Nashar's Lean statement and prize submission were consulted. The Lean
+development was not built here and no proof was independently assessed.
 
 ## Known Results
 
@@ -145,6 +138,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/arithmetic_functions/erdos_1936_problem_chowla_related_problems/_index|erdos_1936_problem_chowla_related_problems]]
 - [[../library/arithmetic_functions/erdos_1936_problem_chowla_related_problems/theorem_p530|erdos_1936_problem_chowla_related_problems / theorem_p530]]
 - [[../library/arithmetic_functions/erdos_1936_problem_chowla_related_problems/theorem_p534|erdos_1936_problem_chowla_related_problems / theorem_p534]]
+- [[../library/arithmetic_functions/nashar_2026_erdos_problem_415_complete_lean_4_formalization/_index|nashar_2026_erdos_problem_415_complete_lean_4_formalization]]
+- [[../library/arithmetic_functions/nashar_2026_erdos_problem_415_complete_lean_4_formalization/erdos_415_complete|nashar_2026_erdos_problem_415_complete_lean_4_formalization / erdos_415_complete]]
 - [[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|pollack_et_al_2013_sets_monotonicity_euler_totient_function]]
 
 <!-- END problem library links -->

@@ -6,7 +6,7 @@ desc: |
   theory, cardinal arithmetic, and problems whose answers are independent of
   the usual axioms of set theory.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Set Theory and Infinite Combinatorics
@@ -64,8 +64,8 @@ no pair exists, which $C_4$ and $C_6$ refute.
 
 [[problems/set_theory/E0597/_index|E0597/]]: Asks whether
 $\omega_1^2\to(\omega_1\omega,G)^2$ holds for every graph $G$ on at most
-$\aleph_1$ vertices with no $K_4$ and no $K_{\aleph_0,\aleph_0}$. Erdős first
-asked it for every $K_4$-free graph, which a relation of Baumgartner refutes.
+$\aleph_1$ vertices with no $K_4$ and no $K_{\aleph_0,\aleph_0}$. It also asks
+whether the relation holds for every finite $K_4$-free graph.
 
 [[problems/set_theory/E0598/_index|E0598/]]: Asks whether the countable subsets
 of an infinite cardinal $m$ can be colored with $\kappa=(2^{\aleph_0})^+$ colors

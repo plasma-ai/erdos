@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 1133, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # problems/polynomials/E1133/claims
@@ -17,7 +17,7 @@ obstruction, derived from Beurling's theorem for the Bernstein space, on short
 blocks.
 
 [[problems/polynomials/E1133/claims/2026_09_13_yang|2026_09_13_yang]]: A manuscript of September 2026 claims Problem 1133 with sign data and any
-pointwise tolerance. Its obstruction parameter is of exponential order in $C$,
-and the manuscript shows that this order is optimal.
+pointwise tolerance below $1$. The manuscript claims an obstruction
+parameter of optimal exponential order in $C$ for each fixed tolerance.
 
 ***

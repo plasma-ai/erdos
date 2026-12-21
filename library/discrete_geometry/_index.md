@@ -3,7 +3,7 @@ name: discrete_geometry
 title: "Discrete and Convex Geometry"
 desc: "Sources filed under Discrete and Convex Geometry, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T22:05:47Z
+updated: 2026-12-20T02:34:53Z
 ---
 
 # Discrete and Convex Geometry
@@ -50,6 +50,10 @@ distances has density below 1/4, with the explicit bound 0.2470.
 [[discrete_geometry/anon_2026_integral_points_norm_one_tori_unit_distance_exponent/_index|anon_2026_integral_points_norm_one_tori_unit_distance_exponent/]]: A 13-page manuscript with no author line stating, with a proof via an
 unramified class field tower, u(n) >= n^(1 + c0 log log log n / log log n)
 along a sequence.
+
+[[discrete_geometry/arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets/_index|arifuddin_2026_prescribed_triangle_areas_measurable_planar_sets/]]: A reconstruction of humanfia's argument claims the explicit threshold
+$2^{614}$ for a unit-area triangle. A separate Lean proof transfers
+humanfia's existence theorem to completed Lebesgue measure.
 
 [[discrete_geometry/arman_2017_equally_spaced_collinear_points_euclidean_ramsey/_index|arman_2017_equally_spaced_collinear_points_euclidean_ramsey/]]: Shows that for every k at least four, any red-blue coloring of
 k-dimensional Euclidean space yields a red unit pair or k+3 equally spaced
@@ -194,6 +198,11 @@ with Sawin's prime set T, reporting delta = 0.0152616... and u(n) > n^1.0152.
 maximally dense planar unit-distance graphs and runs the search up to 100
 vertices.
 
+[[discrete_geometry/epoch_ai_2026_lean_open_problems_results/_index|epoch_ai_2026_lean_open_problems_results/]]: Epoch AI collects Lean submissions for FrontierMath Erdős and OEIS Open.
+Its December experiments report proofs on logarithmic representation
+counts, lines, unit circles and infinite graphs, and disproofs on extremal
+numbers and Sidon subsets of squares.
+
 [[discrete_geometry/erdos_1935_combinatorial_problem_geometry/_index|erdos_1935_combinatorial_problem_geometry/]]: Proves that any sufficiently large planar point set in general position
 contains n points in convex position, with two quantitative proofs.
 
@@ -316,6 +325,9 @@ purely exponential growth, mean-square displacement linear in the number
 of steps, and a Brownian scaling limit, with the proofs deferred to the
 companion papers.
 
+[[discrete_geometry/heugh_2026_quantitative_bound_three_rich_unit_circles/_index|heugh_2026_quantitative_bound_three_rich_unit_circles/]]: Aydin Heugh claims a Lean proof giving a rate of decay for the ratio of
+the maximum count of three-rich unit circles to $n^2$.
+
 [[discrete_geometry/heule_2018_computing_small_unit_distance_graphs_chromatic/_index|heule_2018_computing_small_unit_distance_graphs_chromatic/]]: Uses clausal proof minimization to shrink unit-distance graphs of chromatic
 number 5 down to 553 vertices, far below the previous 1581.
 
@@ -330,6 +342,10 @@ its error term to 2^{n+O(sqrt(n log n))}.
 
 [[discrete_geometry/horton_1983_sets_no_empty_convex_7_gons/_index|horton_1983_sets_no_empty_convex_7_gons/]]: Constructs arbitrarily large planar point sets containing no empty convex
 heptagon, so Erdos's function g(n) does not exist for n at least 7.
+
+[[discrete_geometry/howe_et_al_2026_minimum_number_convex_subsets_planar_point_set/_index|howe_et_al_2026_minimum_number_convex_subsets_planar_point_set/]]: Howe, Huffman, Kohlmeyer and Kruer claim a positive leading constant
+for the logarithm of the minimum number of convex subsets of a planar
+point set in general position.
 
 [[discrete_geometry/hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/_index|hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/]]: Minimizes Weyl-invariant trigonometric polynomials via generalized Chebyshev
 bases and computes spectral chromatic bounds for symmetric set avoiding
@@ -358,6 +374,13 @@ triangle.
 
 [[discrete_geometry/jenrich_brouwer_2014_borsuk_counterexample/_index|jenrich_brouwer_2014_borsuk_counterexample/]]: Published construction of a 352-point two-distance set in dimension 64
 requiring at least 71 parts of smaller diameter.
+
+[[discrete_geometry/jenw1n_2026_erdos_problem_104/_index|jenw1n_2026_erdos_problem_104/]]: Conjectures.io reports a Lean proof that the maximum count of unit
+circles through three or more points of an $n$-point set is $o(n^2)$.
+
+[[discrete_geometry/jenw1n_2026_lean_proof_erdos_problem_102/_index|jenw1n_2026_lean_proof_erdos_problem_102/]]: Conjectures.io reports a Lean proof that a positive quadratic number of
+lines containing at least four points forces arbitrarily large collinear
+subsets as the number of points grows.
 
 [[discrete_geometry/ji_2026_borsuk_dimension_63_claim/_index|ji_2026_borsuk_dimension_63_claim/]]: Retained arXiv v1 claiming a dimension-63 counterexample generated with
 GPT-5.6 Sol; current v2 was withdrawn after earlier postings were found.
@@ -593,6 +616,12 @@ no trichromatic vertex of degree above 3.
 [[discrete_geometry/solymosi_2013_many_collinear_k_tuples/_index|solymosi_2013_many_collinear_k_tuples/]]: Constructs n-point planar sets with no k+1 collinear points yet nearly n^2
 collinear k-tuples, for every k at least 4.
 
+[[discrete_geometry/soyo174_2026_erdos_problem_101_four_point_lines/_index|soyo174_2026_erdos_problem_101_four_point_lines/]]: The Lean archive submitted by soyo174-aku claims a subquadratic bound
+on the maximum number of four-point lines with no five points collinear.
+
+[[discrete_geometry/soyo174_aku_2026_unit_circles_through_at_least_three_points/_index|soyo174_aku_2026_unit_circles_through_at_least_three_points/]]: The account soyo174-aku claims a Lean proof of the uniform subquadratic
+bound for unit circles through at least three points.
+
 [[discrete_geometry/suk_2017_erdos_szekeres_convex_polygon_problem/_index|suk_2017_erdos_szekeres_convex_polygon_problem/]]: Proves ES(n) = 2^{n+o(n)}, nearly settling the Erdos-Szekeres convex polygon
 conjecture.
 
@@ -605,6 +634,17 @@ thirds for n points and t lines in the plane, and derives from it the
 bound n squared over k cubed on k-rich lines, a point on linearly many of
 the determined lines, and an exp of order root n count of line-size
 sequences.
+
+[[discrete_geometry/thrubwell_2026_collinear_triples_cubic_curves_visibility_ramsey/_index|thrubwell_2026_collinear_triples_cubic_curves_visibility_ramsey/]]: Nempnett Thrubwell claims that a positive quadratic number of selected
+collinear triples forces one irreducible cubic to carry a positive
+quadratic number of them when the number of points on a line is bounded.
+
+[[discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/_index|thverg_2026_erdos_101_102_104_588_655_lean/]]: A Lean 4 collection claiming results on distinct distances, lines through
+four or more points, and unit circles through at least three points.
+
+[[discrete_geometry/tokengrinder_2026_erdos_588/_index|tokengrinder_2026_erdos_588/]]: For each fixed $k\ge4$, Tokengrinder claims that $n$ points in the real
+plane with no $k+1$ collinear determine $o(n^2)$ lines with exactly $k$
+points, extending Epoch AI's Lean proof for $k=4$.
 
 [[discrete_geometry/tolmachev_2025_lower_bounds_density_planar_periodic_sets/_index|tolmachev_2025_lower_bounds_density_planar_periodic_sets/]]: Recasts the maximal density of planar unit-distance-avoiding sets as
 independent-set search on flat-torus graphs, finding no improvement on
@@ -638,9 +678,16 @@ extraction argument for the E0774 Boolean-moment construction.
 unit-distance graph of girth 5, answering Erdos's question negatively when
 cycles of length 3 and 4 are excluded.
 
+[[discrete_geometry/yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/_index|yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/]]: The Left to Solve contributor yxchen-leo claims that every measurable
+planar set of area greater than $220/3$ contains the vertices of a
+unit-area triangle. The formal Erdős statement takes $74$ as threshold.
+
 [[discrete_geometry/zhang_2025_tiling_triangles_angles/_index|zhang_2025_tiling_triangles_angles/]]: Constructs infinite families of tilings of triangles by congruent triangles
 having a 2 pi/3 angle, and conjectures that their tile counts are the only
 possible ones.
+
+[[discrete_geometry/zhao_2026_jsp_000694_formalization/_index|zhao_2026_jsp_000694_formalization/]]: Qin Zhao's Lean development states the existence of the limit for convex
+subset counts and gives positive lower and finite upper bounds on it.
 
 [[discrete_geometry/zhao_ge_2026_monochromatic_unit_equilateral_triangle_low_dimensional_spheres/_index|zhao_ge_2026_monochromatic_unit_equilateral_triangle_low_dimensional_spheres/]]: Determines the least sphere dimension in which every red–blue coloring of the
 sphere of radius 1/sqrt 2 contains a monochromatic unit equilateral triangle:

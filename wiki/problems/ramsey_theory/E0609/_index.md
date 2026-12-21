@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 609
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0609/claims/_index|claims/]]: The 4 claim pages of Problem 609, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0609/claims/_index|claims/]]: The 5 claim pages of Problem 609, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -25,19 +25,11 @@ updated: 2026-10-15T01:58:15Z
 $K_{2^n+1}$ are coloured with $n$ colours then there must be a monochromatic odd
 cycle of length at most $m$. Estimate $f(n)$.
 
-**Status.** Open (the erdosproblems.com label, which adds that the problem
-cannot be resolved by a finite computation). The sources below give separated
-lower and upper bounds at the exact host threshold $K_{2^n+1}$, but they do not
-determine the growth order. The search recorded under Current assessment found
-nothing further, and that negative result is not proof of openness. Two refereed
-bounds are accepted partial claims. These are
-[[problems/ramsey_theory/E0609/claims/2016_02_24_day_johnson|Day and Johnson's]]
-lower bound, which answers Chung's question whether $f(n)\to\infty$, and
-[[problems/ramsey_theory/E0609/claims/2025_06_17_janzer_yip|Janzer and Yip's]]
-upper bound. Two partial claims are pending. These are
-[[problems/ramsey_theory/E0609/claims/2024_12_10_girao_hunter|Girão and Hunter's]]
-earlier upper bound, a preprint, and the value $f(3)=5$, recorded on
-[[problems/ramsey_theory/E0609/claims/2026_09_25_cai|its claim page]].
+**Status.** Open. Day and Johnson proved that $f(n)\to\infty$, with
+$f(n)\ge 2^{\sqrt{2\log_2 n}-O(1)}$. Janzer and Yip's upper bound is
+$O(n^{3/2}2^{n/2})$. The growth order remains undetermined. Cai claims
+$f(3)=5$. Radoff claims a Lean proof of $f(4)=7$ and credits ipezygj
+with the earlier computation.
 
 **Source.** [erdosproblems.com/609](https://www.erdosproblems.com/609), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #609,
@@ -56,7 +48,7 @@ https://www.erdosproblems.com/609.
   Proc. Cambridge Philos. Soc. 181 (2026), no. 1, 781--788,
   doi:10.1017/S0305004125101801; arXiv:2506.14910 (2025).
 
-**Formalization.** A statement only. The file
+**Formalization.** The file
 [`ErdosProblems/609.lean`](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/609.lean)
 of formal-conjectures, linked at the `main` commit of 18 September 2026, defines
 $f(n)$ as the least $m$ such that every $n$-coloring of the edges of $K_{2^n+1}$
@@ -67,6 +59,8 @@ no `formal_proof` attribute, so it records no formal proof. The file was added
 on 9 September 2026; on 2026-10-06 the erdosproblems.com indicator read
 "Formalised statement? Yes", and the community database listed the statement as
 formalized since 9 September 2026 with formal status unformalized.
+[[../library/ramsey_theory/radoff_2026_erdos_problem_609_four_colours/f_four_eq_seven|Radoff's separate Lean theorem]]
+concerns only four colors.
 
 ## Current assessment
 
@@ -114,6 +108,12 @@ untouched. It is recorded, with its provenance, on
 [[problems/ramsey_theory/E0609/claims/2026_09_25_cai|its claim page]]; the
 erdosproblems.com label was OPEN, and the claim is not accepted.
 
+**Four colors.** Radoff credits ipezygj with the claim of 13 November
+2026 that $f(4)=7$ and gives a separate Lean argument. It combines an
+explicit coloring with a reduction of the upper bound to six finite
+assertions. The theorem and proof outline were read. Neither the
+development nor the computation was checked here.
+
 ## Progress
 
 [[../library/ramsey_theory/day_2017_multicolour_ramsey_numbers_odd_cycles/_index|Day--Johnson]]
@@ -143,6 +143,12 @@ $N=2^n+1$; it is not an additional sharper exact-threshold estimate.
 | Day--Johnson, Corollary 6 | $f(n)\geq2^{\sqrt{2\log_2 n}-O(1)}$ | [[../library/ramsey_theory/day_2017_multicolour_ramsey_numbers_odd_cycles/_index|arXiv v2 source]], exact host |
 | Girão--Hunter, Theorem 1.2 | $f(n)\leq(2^n+1)/n^{1-\varepsilon}$ for fixed $\varepsilon>0$ and large $n$ | [[../library/ramsey_theory/girao_2024_monochromatic_odd_cycles_edge_coloured_complete/theorem_1_2|Exact result page]], exact host |
 | Janzer--Yip, Theorem 1.4 | $f(n)=O(n^{3/2}2^{n/2})$ | [[../library/ramsey_theory/janzer_2025_short_monochromatic_odd_cycles/theorem_1_4|Exact result page]], exact host |
+
+For small numbers of colors,
+[[problems/ramsey_theory/E0609/claims/2026_09_25_cai|Cai]]
+claims that five suffices and is sharp on $K_9$ with three colors.
+[[problems/ramsey_theory/E0609/claims/2026_12_01_radoff|Radoff]]
+claims the corresponding sharp length seven on $K_{17}$ with four colors.
 
 Several nearby results do not improve these exact-threshold bounds.
 [[../library/ramsey_theory/axenovich_2025_improved_upper_bound_multicolour_ramsey_number/theorem_1_2|Axenovich et al. Theorem 1.2]]
@@ -212,5 +218,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/janzer_2025_short_monochromatic_odd_cycles/theorem_1_4|janzer_2025_short_monochromatic_odd_cycles / theorem_1_4]]
 - [[../library/ramsey_theory/janzer_2025_short_monochromatic_odd_cycles/theorem_1_5|janzer_2025_short_monochromatic_odd_cycles / theorem_1_5]]
 - [[../library/ramsey_theory/janzer_2025_short_monochromatic_odd_cycles/theorem_2_9|janzer_2025_short_monochromatic_odd_cycles / theorem_2_9]]
+- [[../library/ramsey_theory/radoff_2026_erdos_problem_609_four_colours/_index|radoff_2026_erdos_problem_609_four_colours]]
+- [[../library/ramsey_theory/radoff_2026_erdos_problem_609_four_colours/f_four_eq_seven|radoff_2026_erdos_problem_609_four_colours / f_four_eq_seven]]
 
 <!-- END problem library links -->

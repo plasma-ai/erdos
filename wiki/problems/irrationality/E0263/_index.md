@@ -11,14 +11,14 @@ status: open
 claim: none
 parts: [two_tower_sequence, growth_necessary]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 263
 
 [[problems/irrationality/_index|..]]
 
-[[problems/irrationality/E0263/claims/_index|claims/]]: The 5 claim pages of Problem 263, one per claimant's result; the problem's standing derives from them.
+[[problems/irrationality/E0263/claims/_index|claims/]]: The 6 claim pages of Problem 263, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -32,13 +32,12 @@ $$
 is irrational. Is $a_n=2^{2^n}$ such a sequence? Must such a sequence satisfy
 $a_n^{1/n}\to \infty$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited
-2026-04-02). The problem asks two questions, which are its two parts. The first,
-whether $a_n=2^{2^n}$ is such a sequence, has no claim. The second asks whether
-an irrationality sequence of this kind must satisfy $a_n^{1/n}\to\infty$. It has
-one pending partial claim,
-[[problems/irrationality/E0263/claims/2026_05_09_price|a disproof of the growth
-question posted in 2026]], which asserts a counterexample.
+**Status.** Open. No claim settles whether $2^{2^n}$ has the required
+property.
+[[problems/irrationality/E0263/claims/2026_05_09_price|Liam Price]] and
+[[problems/irrationality/E0263/claims/2026_12_06_niedzielski|Skyler Niedzielski]]
+claim strictly increasing counterexamples to the proposed growth condition
+$a_n^{1/n}\to\infty$.
 
 **Source.** [erdosproblems.com/263](https://www.erdosproblems.com/263), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #263,
@@ -53,14 +52,14 @@ https://www.erdosproblems.com/263.
 - [KoTa24] Kovač, V. and Tao, T., On several irrationality problems for Ahmes
   series. arXiv:2406.17593 (2024); Acta Math. Hungar. 175 (2025), 572–608.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/263.lean)
-(pinned at the repository's commit of 2026-09-18).
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/2a02c2641361c2cc0bd5e6c60f6c7606ddde261b/FormalConjectures/ErdosProblems/263.lean)
+marks the first question open and the second solved. For the second it
+links Niedzielski's Lean proof.
 
 ## Current assessment
 
-erdosproblems.com records Problem 263 as OPEN (page last edited 2026-04-02). On
-that date erdosproblems.com added the hypothesis that the sequence be
+On 2 April 2026 erdosproblems.com added the hypothesis that the sequence be
 increasing, which Erdős's formulation carries: a DeepMind prover agent had
 posted on 2026-02-27
 ([post](https://www.erdosproblems.com/forum/thread/263#post-4521)) a Lean
@@ -72,15 +71,12 @@ it answers a variant and settles no instance of the current problem;
 records it as rejected. The erdosproblems.com remarks credit it, and
 the formal-conjectures catalog preserves its formal proof at
 [the commit before the correction](https://github.com/google-deepmind/formal-conjectures/blob/c8cf651906abe91051cf835d4232ad5648412113/FormalConjectures/ErdosProblems/263.lean#L298).
-For the corrected statement, the one pending claim is a claimed disproof of
-the second question recorded on
-[[problems/irrationality/E0263/claims/2026_05_09_price|the Price claim page]],
-an increasing sequence that GPT-5.5 Pro is said to have found as a
-counterexample; the first question has no claim, and the formal-conjectures file
-at its commit of 2026-09-18 tags both questions research open. The Progress note
-below records Koizumi's theorem and Kovač and Tao's theorem and why neither
-settles a question; the corpus records no check of their proofs and no
-literature search beyond the cited sources and the erdosproblems.com threads.
+Price and Niedzielski both claim counterexamples with blocks of consecutive
+integers. Price reports a lower limit of one for the roots. Niedzielski
+needs only a bounded subsequence. Neither argument addresses the first
+question. The search covered the cited sources, including the Lean files and
+registry entries, and the erdosproblems.com threads. No independent proof
+review is recorded.
 
 ## Progress
 
@@ -111,6 +107,13 @@ standard check found no issues and that the Lean matched the paper; that is a
 forum remark, not acceptance, and the erdosproblems.com label was OPEN. The
 claim page
 [[problems/irrationality/E0263/claims/2026_05_09_price|records the posting]].
+
+In
+[[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_263_parts_ii|Niedzielski's construction]],
+a block starts at $2^E$ and contains $E+2$ consecutive integers. This
+keeps the root at the end of the block at most $2$. The next block starts
+high enough, the argument claims, to make the tail incompatible with a
+rational total even after perturbations with $b_n/a_n\to1$.
 
 Three forum proof claims by T. Alexander Lystad, posted on
 [2026-08-01](https://www.erdosproblems.com/forum/thread/263/proof-claims#proof-claim-176)
@@ -166,6 +169,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/irrationality/badea_1987_irrationality_certain_infinite_series/_index|badea_1987_irrationality_certain_infinite_series]]
 - [[../library/irrationality/badea_1987_irrationality_certain_infinite_series/theorem|badea_1987_irrationality_certain_infinite_series / theorem]]
 - [[../library/irrationality/kovac_2024_several_irrationality_problems_ahmes_series/_index|kovac_2024_several_irrationality_problems_ahmes_series]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_263_parts_ii|niedzielski_2026_formal_conjectures_proofs / erdos_263_parts_ii]]
 - [[../library/unit_fractions/koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/_index|koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences]]
 - [[../library/unit_fractions/koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/remark_22|koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences / remark_22]]
 - [[../library/unit_fractions/koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/theorem_1|koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences / theorem_1]]

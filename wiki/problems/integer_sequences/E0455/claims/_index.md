@@ -1,10 +1,12 @@
 ---
 name: problems/integer_sequences/E0455/claims
-desc: The 3 claim pages of Problem 455, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 4 claim pages of Problem 455, one per claimant's result. The
+  problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/integer_sequences/E0455/claims
@@ -24,5 +26,8 @@ question stays open.
 claims $\liminf q_n/n^2\ge0.9200$ by a computer-certified residue argument,
 with constraints on a counterexample. It leaves the limit question itself
 open.
+
+[[problems/integer_sequences/E0455/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|2026_12_17_howe_huffman_kohlmeyer_kruer]]: Claims that every increasing prime sequence with nondecreasing gaps
+grows superquadratically, with a uniform finite bound.
 
 ***

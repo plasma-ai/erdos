@@ -4,7 +4,7 @@ title: Schipperus decides beta = omega^gamma by the summands of gamma
 desc: |
   Schipperus (Ann. Pure Appl. Logic 161, 2010, refereed) proves the relation for
   $\beta=\omega^\gamma$ with $\gamma$ the sum of one or two indecomposables, and
-  refutes it for four or more. The case of three summands stays open.
+  refutes it for four or more. His theorems leave three summands undecided.
 authors:
 - Rene Schipperus
 status: accepted
@@ -57,7 +57,7 @@ or two indecomposable ordinals (the property holds; $\gamma=1$ is
 $\beta=\omega$) and with $\gamma$ the sum of four or more (it fails). Not
 covered: $\gamma$ the sum of exactly three indecomposable ordinals, where
 Theorem 29 gives only $\omega^{\omega^\gamma}\not\to(\omega^{\omega^\gamma},4)^2$
-and the relation with $3$ is undecided.
+and does not decide the relation with $3$.
 
 **Depends on.** No page of this wiki.
 

@@ -1,10 +1,10 @@
 ---
 name: problems/set_theory/E0597/claims
-desc: The 4 claim pages of Problem 597, one per claimant's result; the problem's standing derives from them.
+desc: The 6 claim pages of Problem 597, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/set_theory/E0597/claims
@@ -22,10 +22,16 @@ graph.
 
 [[problems/set_theory/E0597/claims/2026_07_27_white|2026_07_27_white]]: White and Claude claim, in ZFC, the relation for every finite $K_4$-free block
 graph, and a reduction of the finite question to the $2$-connected $K_4$-free
-graphs. Among these, $C_4$ and $K_4-e$ are the first cases left open.
+graphs. The reduction leaves $C_4$ and $K_4-e$ undecided.
 
 [[problems/set_theory/E0597/claims/2026_09_09_li|2026_09_09_li]]: Granted Baumgartner's relation, Li claims a negative answer to the first
 question: a bipartite target on $\aleph_1$ vertices with no
 $K_{\aleph_0,\aleph_0}$ subgraph for which the relation fails.
+
+[[problems/set_theory/E0597/claims/2026_11_12_howe_huffman_kohlmeyer_kruer|2026_11_12_howe_huffman_kohlmeyer_kruer]]: Howe, Huffman, Kohlmeyer and Kruer claim a ZFC disproof for uncountable
+targets and independence from ZFC for the finite question.
+
+[[problems/set_theory/E0597/claims/2026_12_03_yu|2026_12_03_yu]]: Yu claims that a coloring omits two targets of rank omega-one, including
+a tree, while avoiding a red set of the required order type.
 
 ***

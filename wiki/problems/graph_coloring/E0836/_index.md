@@ -15,14 +15,14 @@ parts:
 - vertex_count
 - linear_intersection
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 836
 
 [[problems/graph_coloring/_index|..]]
 
-[[problems/graph_coloring/E0836/claims/_index|claims/]]: The 3 claim pages of Problem 836, one per claimant's result; the problem's standing derives from them.
+[[problems/graph_coloring/E0836/claims/_index|claims/]]: The 5 claim pages of Problem 836, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -55,15 +55,10 @@ $2$-colouring" and the convention that every vertex lies in an edge; if isolated
 vertices were allowed, adjoining isolates would trivially falsify the first
 question even under the exact chromatic-number hypothesis.
 
-**Status.** Claimed: Linmiao Xu's pending full claim, a Lean development,
-asserts the answers no for the quadratic vertex bound and yes for the linear
-intersection bound. The same two answers have claimed arguments that Plasma AI's
-internal review graded sound, Erdős and Lovász's construction for the first
-and Liam Price's note for the second; each of these claims awaits the sign-off
-of Plasma AI. Bloom's catalog labeled the problem OPEN. erdosproblems.com
-credits a counterexample to the first question to Alon. The same construction
-gives the lower bound of Erdős and Lovász's Theorem 8, recorded on
-[[problems/graph_coloring/E0836/claims/1975_01_01_erdos_lovasz|their claim page]].
+**Status.** Erdős and Lovász give a construction with exponentially many
+incident vertices. Price claims a linear intersection bound. Xu claims both
+answers in Lean. Gupta and Koch claim sharper intersection bounds for odd
+$r\ge5$. Koch treats infinite families directly.
 
 **Source.** [erdosproblems.com/836](https://www.erdosproblems.com/836), accessed
 2026-09-07. Cite as: T. F. Bloom, Erdős Problem #836,
@@ -85,6 +80,10 @@ read on 14 October 2026, marks both parts research solved and links
 Linmiao Xu's external Lean development. Its statements, registry report and
 pending local verification are recorded on
 [[problems/graph_coloring/E0836/claims/2026_10_14_xu|the formalization claim page]].
+Gupta's
+[submission](https://github.com/google-deepmind/formal-conjectures/pull/8265)
+and Koch's [supplement](https://doi.org/10.5281/zenodo.24667051) also
+give Lean statements of their respective bounds.
 
 ## Current assessment
 
@@ -98,17 +97,14 @@ below, which it credits to Shelah and the authors jointly. For the requested
 linear bound, a note that Liam Price posted in the erdosproblems.com thread on
 27 April 2026, produced with GPT-5.5 Pro, claims the answer yes: for exact
 $\chi(G)=3$ some two edges meet in at least $\lfloor r/2\rfloor$ vertices.
-The recorded intersection argument has a reconstruction reviewed internally by
-Plasma AI with a separate passing grade; its partial claim stays claimed on
-[[problems/graph_coloring/E0836/claims/2026_04_27_price|its claim page]] until
-Plasma AI signs off. An external Lean development by Linmiao Xu claims both
-answers and includes the finite bound $r\le2t+1$ when all distinct edges meet in
-at most $t$ vertices. Its
-[[problems/graph_coloring/E0836/claims/2026_10_14_xu|full claim]] retains
-claimed standing pending local formal verification. The two prose claims cover
-both named parts but are pending, so the problem's derived status is claimed,
-with claim answered. Neither the external registry report nor the
-formal-conjectures label supplies the acceptance warrant.
+[[problems/graph_coloring/E0836/claims/2026_10_14_xu|Xu]] claims both
+answers and the finite bound $r\le2t+1$ for intersection cap $t$.
+[[problems/graph_coloring/E0836/claims/2026_11_24_gupta|Gupta]] claims
+$r\le2t$ for $t\ge2$ in the finite case. For $r\ge5$ this forces an
+intersection of size at least $\lceil r/2\rceil$ by taking the larger of
+$2$ and the maximum intersection size as $t$.
+[[problems/graph_coloring/E0836/claims/2026_11_30_koch|Koch]] claims this
+last conclusion starting at $r=4$ and for arbitrary families.
 
 **Evidence and search window.** The source assessment covers the
 erdosproblems.com problem, discussion and proof-claim pages, the
@@ -145,11 +141,11 @@ disclosed limits: an incomplete historical native read trace and two
 unavailable private helper bodies. It supplies no external-source fidelity
 or upper-bound certification.
 
-**Formalization and source limits.** The external Lean development has not
-been rebuilt and kernel-replayed by this repository. Its formal targets
-are finite; the claim page separates the compactness implication for
-arbitrary hypergraphs from that formal coverage. The two prose arguments, pending that sign-off, address the modified questions independently of that external formalization. Historical attribution, proceedings refereeing and the
-source's upper bound receive no additional warrant from these reviews.
+**Formalization and source limits.** Xu and Gupta state finite results.
+The extensions by compactness are separate. Koch uses finite witnesses
+inside a possibly infinite family. The reading of 20 December 2026 covered
+Gupta's and Koch's statements and counting arguments. None of the three
+Lean proofs has been rebuilt or replayed here.
 erdosproblems.com credits the vertex construction to Alon; Erdős and Lovász
 published the matching construction in 1975 as their construction (b),
 giving the lower bound of their Theorem 8.
@@ -229,6 +225,11 @@ question on this page.
 - [[../library/graph_coloring/bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs/theorem_2|Bucić–Glock–Sudakov, Theorem 2]]:
   an adjacent lower bound on the number of distinct intersection sizes, not a
   resolution of the requested maximum-intersection bound.
+- [[../library/graph_coloring/gupta_2026_erdos_problem_836_intersecting_hypergraphs/r_le_two_mul_of_inter_le|Gupta's bound]]
+  and
+  [[../library/graph_coloring/koch_2026_edge_intersections_least_half_uniformity/theorem_1|Koch's Theorem 1]]
+  both claim to exclude equality in $r\le2s+1$ for maximum intersection
+  $s\ge2$ by showing that equality forces $s+1$ to divide $2$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -239,6 +240,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/graph_coloring/bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs/_index|bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs]]
 - [[../library/graph_coloring/bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs/theorem_2|bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs / theorem_2]]
 - [[../library/graph_coloring/erdos_1975_problems_results_3_chromatic_hypergraphs_related/_index|erdos_1975_problems_results_3_chromatic_hypergraphs_related]]
+- [[../library/graph_coloring/gupta_2026_erdos_problem_836_intersecting_hypergraphs/_index|gupta_2026_erdos_problem_836_intersecting_hypergraphs]]
+- [[../library/graph_coloring/koch_2026_edge_intersections_least_half_uniformity/_index|koch_2026_edge_intersections_least_half_uniformity]]
 - [[../library/set_systems/lovasz_1973_coverings_colorings_hypergraphs/_index|lovasz_1973_coverings_colorings_hypergraphs]]
 - [[../library/set_systems/lovasz_1973_coverings_colorings_hypergraphs/theorem_8|lovasz_1973_coverings_colorings_hypergraphs / theorem_8]]
 

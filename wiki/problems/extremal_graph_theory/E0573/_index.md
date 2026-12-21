@@ -4,19 +4,22 @@ title: Problem 573
 desc: |
   Asks whether $\mathrm{ex}(n;\{C_3,C_4\})$, the most edges of a graph on $n$
   vertices with no triangle and no four-cycle, is asymptotic to $(n/2)^{3/2}$.
-  The ratio is known only to lie between $1$ and $\sqrt2$.
+  Two constructions claim a fixed proportional excess over this estimate.
 tags:
 - Graph theory
 - Turán numbers
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 573
 
 [[problems/extremal_graph_theory/_index|..]]
+
+[[problems/extremal_graph_theory/E0573/claims/_index|claims/]]: The 2 claim pages of Problem 573, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -46,22 +49,13 @@ with no odd cycle is bipartite, so in the total order $N=2n$ this is
 $z(N,C_4)\sim(N/2)^{3/2}$; the paper does not state it in the erdosproblems.com
 form.
 
-**Status.** Open. The lower bound is the bipartite one,
-$\mathrm{ex}(n;\{C_3,C_4\})\ge z(n,C_4)\ge(n/2)^{3/2}-cn^{4/3}$. Ma and Yang
-(2025, Theorem 1.3, refereed) improve it by $cn^{5/4}$ for every $n\ge7$. At the
-orders $n=2(q^2+q+1)$, $q$ a prime power, and for almost all $n$, they show
-$\mathrm{ex}(n;\{C_3,C_4\})=(n/2)^{3/2}+\Omega(n^{5/4})$ (their Corollary 1.4).
-So the second-order term is not $O(n)$, but the leading term is untouched. The
-upper bound is the trivial
-$\mathrm{ex}(n;\{C_3,C_4\})\le\mathrm{ex}(n;C_4)=\tfrac12n^{3/2}+O(n)$, which Ma
-and Yang (p. 2) call the best known. So in the limit the ratio
-$\mathrm{ex}(n;\{C_3,C_4\})/(n/2)^{3/2}$ is confined to $[1,\sqrt2]$, and
-nothing more is proved. The variant with the five-cycle in place of the triangle
-is settled: $\mathrm{ex}(n;\{C_4,C_5\})=(n/2)^{3/2}+O(n)$ (Erdős and Simonovits
-1982, Theorem 2). Ma and Yang attribute an opposite conjecture, that the ratio's
-lower limit exceeds $1$, to Allen, Keevash, Sudakov and Verstraëte (2014). The
-search whose scope the Current assessment records found no proof or disproof.
-This is a bounded negative finding, not a certificate of openness.
+**Status.** Two preprints claim a negative answer.
+[[problems/extremal_graph_theory/E0573/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+claim graphs whose edge count exceeds $(n/2)^{3/2}$ by a fixed proportion
+along an unbounded sequence of orders.
+[[problems/extremal_graph_theory/E0573/claims/2026_12_16_nagy|Nagy]]
+claims this for every sufficiently large order, with a lower limit of at
+least $1.000784$ for the ratio. The optimal leading constant is unknown.
 
 **Source.** [erdosproblems.com/573](https://www.erdosproblems.com/573),
 accessed 2026-09-18: the problem page (labeled OPEN; last edited 18 January
@@ -126,17 +120,18 @@ https://www.erdosproblems.com/573, accessed 2026-09-18.
   <https://oeis.org/A006856>, accessed 2026-09-18: terms $a(1)$ to $a(53)$, with
   $a(50)=175$ (the Hoffman--Singleton graph, unique) and $a(53)=181$.
 
-**Formalization.** None. No file `ErdosProblems/573.lean` exists in
-formal-conjectures (main, fetched 2026-09-18; none on main on 2026-10-07); the
-erdosproblems.com page shows the statement as not formalized, and the community
-database (teorth/erdosproblems, `data/problems.yaml` fetched 2026-09-18) records
-the problem as open (last update 31 August 2025), not formalized, no formal
-proof, and lists OEIS A006856.
+**Formalization.**
+[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/573.lean)
+states the negation and links
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_573|Mira Leung's formalization]]
+of the counterexample of Howe, Huffman, Kohlmeyer and Kruer. The authors'
+[[../library/extremal_graph_theory/howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/erdos_573_disproved|own Lean theorem]]
+also states this negation.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation).** The statement above; OPEN,
-last edited 18 January 2026, no proof claims. The discussion thread holds one
+**The question (erdosproblems.com formulation).** The statement above was
+labeled OPEN on 18 September 2026. The discussion thread holds one
 comment (23 September 2026, by one of the authors of [GJJV25]) pointing to the
 arXiv and journal versions of that paper for lower bounds at small $n$; it is
 not a claim. The erdosproblems.com commentary attributes the problem to Erdős
@@ -144,8 +139,21 @@ and Simonovits, who proved $\mathrm{ex}(n;\{C_4,C_5\})=(n/2)^{3/2}+O(n)$;
 records the Kővári--Sós--Turán theorem [KST54] in the form that forbidding $C_4$
 together with every odd cycle gives an extremal number $\sim(n/2)^{3/2}$; and
 reads the problem as asking whether the threshold stays the same when only the
-odd cycle of length $3$ is forbidden. The community database record says open;
-OEIS A006856 is listed.
+odd cycle of length $3$ is forbidden.
+
+**Claimed counterexamples.** Write
+$R(n)=\mathrm{ex}(n;\{C_3,C_4\})/(n/2)^{3/2}$.
+[[../library/extremal_graph_theory/howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/theorem_1_1|Howe, Huffman, Kohlmeyer and Kruer]]
+claim $\limsup R(n)\ge1.0000452143\ldots$ by combining 47 affine
+constructions with a common vertex class. Their orders are
+$n=(1307/659)q^2-q$ for $q=659^h$ with $h\ge1$. The gaps between these
+orders leave open whether $R(n)$ stays above one by a fixed amount.
+
+[[../library/extremal_graph_theory/nagy_2026_dense_graphs_girth_five/theorem_1_3|Nagy]]
+claims $\liminf R(n)\ge(164/175)(70/67)^{3/2}>1.000784$. He modifies an
+affine incidence graph at primes $q\equiv1\pmod{35}$ and adds isolated
+vertices. The primes are close enough in relative terms that this step
+costs only $o(n^{3/2})$ in the edge estimate.
 
 **The bipartite benchmark.**
 [[../library/extremal_graph_theory/kovari_1954_problem_k/inequality_1_5|Inequality (1.5)]]
@@ -196,8 +204,8 @@ ratio is $\sqrt2$. [MaYa25] (p. 2) records the opposite conjecture of Allen,
 Keevash, Sudakov and Verstraëte (J. Combin. Theory Ser. B 106 (2014), their
 Conjecture 1.7; not held) that
 $\liminf\mathrm{ex}(n,\{C_3,C_4\})/z(n,C_4)>1$, under which the
-erdosproblems.com question would have a negative answer. Nothing in the
-literature read decides between the two.
+erdosproblems.com question would have a negative answer. Nagy's claimed
+lower limit would give precisely this strict inequality.
 
 **The five-cycle variant, settled.**
 [[../library/extremal_graph_theory/erdos_1982_compactness_results_extremal_graph_theory/theorem_2|Theorem 2]]
@@ -246,13 +254,15 @@ as open except for the $\{C_4,C_5\}$ case he proved with Simonovits (his
 is erdosproblems.com's $(n/2)^{3/2}$; the survey states results without proof
 and reports the state at its November 1991 submission.
 
-**Search scope.** None of the routes below found a proof or
-disproof of the asymptotic, a better upper bound than the trivial one, or a
-proof claim.
+**Search scope.** The search found the two claimed disproofs above and
+no improvement over the upper bound from forbidding $C_4$ alone.
 
-- erdosproblems.com: problem page, discussion thread and proof-claim tab; the
-  community database record; the formal-conjectures directory listing on main
-  (no file 573).
+- The erdosproblems.com page, discussion thread and proof-claim tab, and
+  the community database record.
+- The authors' manuscript and Lean file, Hexagon, the prize submission,
+  Formal Conjectures, the Palomar listings and Leung's development, the
+  Zenodo record of Marshall, Nagy's arXiv v1 and the reports of Erdős
+  Problem a Day (20 December 2026).
 - The primary sources, at the pages stated: [KST54] pp. 50--52, [MaYa25]
   pp. 1--3 (pp. 3--7 for structure), [ErSi82] p. 278, [GJJV25] pp. 1--2 and
   4, [Er71] p. 103, [Er75] p. 7.
@@ -273,17 +283,11 @@ Garnick--Kwong--Lazebnik 1993, Füredi 1996, Keevash--Sudakov--Verstraëte 2013,
 Allen--Keevash--Sudakov--Verstraëte 2014, the Chung--Graham book. [Er93] is
 outside that search's scope and is checked at statement depth.
 
-**Remaining gaps.** (1) The upper bound is the trivial one; no known result
-separates $(n/2)^{3/2}$ from $\tfrac12n^{3/2}$, and the two published
-conjectures point in opposite directions. (2) [Er93], erdosproblems.com's third
-source, is checked at statement depth only; it states the question without proof
-and adds nothing to the bounds. (3) Proof coverage is statements only: Theorem
-1.3 and Corollary 1.4 of [MaYa25], Theorem 2 of [ErSi82] and (1.3)--(1.5) of
-[KST54] are claims checked, their proofs read for structure at most. (4)
-[GJJV25]'s table is finite data. (5) There is no Lean statement of the problem.
-(6) No result settles the problem or any part of it, so the problem has no claim
-pages: Ma and Yang's theorem changes only the second-order term, and the finite
-values decide nothing asymptotic.
+**Remaining gaps.** Even Nagy's claim leaves a gap to the upper bound
+$\limsup R(n)\le\sqrt2$. Neither claim determines whether $R(n)$ converges.
+The accounts of both preprints, Theorem 1.3 and Corollary 1.4 of [MaYa25],
+Theorem 2 of [ErSi82] and (1.3)--(1.5) of [KST54] rest on statements checked
+and proofs read for structure at most. Neither Lean proof was replayed here.
 
 ## Known results
 
@@ -295,11 +299,23 @@ values decide nothing asymptotic.
   every $n\ge7$;
   [[../library/extremal_graph_theory/ma_2025_extremal_numbers_triangle_plus_four_cycle/corollary_1_4|Corollary 1.4]]:
   $(n/2)^{3/2}+\Omega(n^{5/4})$ at the projective-plane orders.
+- [[problems/extremal_graph_theory/E0573/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+  claim a fixed excess in the upper limit.
+  [Lee Marshall](https://doi.org/10.5281/zenodo.24990980)
+  claims $\limsup R(n)\ge\sqrt{183530844025/183495305743}$ by replacing
+  their trace set $\{1,\ldots,10\}$ with $\{1,\ldots,11\}$ (Zenodo
+  description of 9 December 2026).
+- [[problems/extremal_graph_theory/E0573/claims/2026_12_16_nagy|Nagy]]
+  claims the stronger lower-limit bound through
+  [[../library/extremal_graph_theory/nagy_2026_dense_graphs_girth_five/theorem_1_4|Theorem 1.4]]
+  with $t=7$.
 - The trivial upper bound $\mathrm{ex}(n;\{C_3,C_4\})\le\mathrm{ex}(n;C_4)=\tfrac12n^{3/2}+O(n)$
   ([[problems/extremal_graph_theory/E0765/_index|Problem 765]]); nothing better is
   known.
 - [[../library/extremal_graph_theory/erdos_1982_compactness_results_extremal_graph_theory/theorem_2|Erdős--Simonovits, Theorem 2]]
   (1982): $\mathrm{ex}(n,\{C^4,C^5\})=(n/2)^{3/2}+O(n)$, the five-cycle variant.
+  [Alp Albayrak's Lean development](https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000003&version=1)
+  states the upper bound with error $2n$ for all $n$ in this variant.
 - [GJJV25], Table 1 (Experimental Mathematics, 2026): computational lower
   bounds for $50\le n\le198$; OEIS A006856: exact values for $n\le53$.
 <!-- BEGIN problem library links -->
@@ -318,9 +334,16 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory]]
 - [[../library/extremal_graph_theory/goedgebeur_2025_improved_lower_bounds_maximum_size_graphs/_index|goedgebeur_2025_improved_lower_bounds_maximum_size_graphs]]
 - [[../library/extremal_graph_theory/goedgebeur_2025_improved_lower_bounds_maximum_size_graphs/table_1|goedgebeur_2025_improved_lower_bounds_maximum_size_graphs / table_1]]
+- [[../library/extremal_graph_theory/howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/_index|howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic]]
+- [[../library/extremal_graph_theory/howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/erdos_573_disproved|howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic / erdos_573_disproved]]
+- [[../library/extremal_graph_theory/howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/theorem_1_1|howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic / theorem_1_1]]
 - [[../library/extremal_graph_theory/kovari_1954_problem_k/_index|kovari_1954_problem_k]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_573|leung_2026_formal_conjectures_proofs / erdos_573]]
 - [[../library/extremal_graph_theory/ma_2025_extremal_numbers_triangle_plus_four_cycle/_index|ma_2025_extremal_numbers_triangle_plus_four_cycle]]
 - [[../library/extremal_graph_theory/ma_2025_extremal_numbers_triangle_plus_four_cycle/corollary_1_4|ma_2025_extremal_numbers_triangle_plus_four_cycle / corollary_1_4]]
 - [[../library/extremal_graph_theory/ma_2025_extremal_numbers_triangle_plus_four_cycle/theorem_1_3|ma_2025_extremal_numbers_triangle_plus_four_cycle / theorem_1_3]]
+- [[../library/extremal_graph_theory/nagy_2026_dense_graphs_girth_five/_index|nagy_2026_dense_graphs_girth_five]]
+- [[../library/extremal_graph_theory/nagy_2026_dense_graphs_girth_five/theorem_1_3|nagy_2026_dense_graphs_girth_five / theorem_1_3]]
+- [[../library/extremal_graph_theory/nagy_2026_dense_graphs_girth_five/theorem_1_4|nagy_2026_dense_graphs_girth_five / theorem_1_4]]
 
 <!-- END problem library links -->

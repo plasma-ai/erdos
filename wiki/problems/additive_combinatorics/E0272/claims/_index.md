@@ -1,10 +1,10 @@
 ---
 name: problems/additive_combinatorics/E0272/claims
-desc: The 4 claim pages of Problem 272, one per claimant's result; the problem's standing derives from them.
+desc: The 6 claim pages of Problem 272, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/additive_combinatorics/E0272/claims
@@ -28,5 +28,11 @@ common element. This corpus has not rerun its computations.
 shows that the largest family with pairwise nonempty progression intersections
 has $N^2/2+O(N)$ members. This answers Szabó's linear-error question but does
 not give the exact value.
+
+[[problems/additive_combinatorics/E0272/claims/2026_12_14_jain|2026_12_14_jain]]: Jain claims that Szabó's construction is optimal for every $N\ge1$,
+using Lean at the ends of the range and separate computations in between.
+
+[[problems/additive_combinatorics/E0272/claims/2026_12_14_okeefe|2026_12_14_okeefe]]: O’Keefe claims $t(N)=1+\binom N2+\lfloor(N-1)/4\rfloor$ for all
+$N\ge1$ by a computer-assisted argument.
 
 ***

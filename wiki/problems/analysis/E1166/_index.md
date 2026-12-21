@@ -10,14 +10,15 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 1166
 
 [[problems/analysis/_index|..]]
 
-[[problems/analysis/E1166/claims/_index|claims/]]: The 2 claim pages of Problem 1166, one per claimant's result; the problem's standing derives from them.
+[[problems/analysis/E1166/claims/_index|claims/]]: The 3 claim pages of Problem 1166, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -46,9 +47,14 @@ of Paul's favorite problems* (1999), Problem 6.78, printed p. 12, takes the
 walk from the setup on printed p. 11, which says only "a random walk on
 $\mathbb{Z}^2$".
 
-**Status.** Claimed: a pending full claim, described below, asserts that almost
-surely the union has size $O((\log n)^2)$. The erdosproblems.com label was
-PROVED. The cited estimates give the more precise upper limit
+**Status.** [[problems/analysis/E1166/claims/2026_01_23_bloom|Bloom]]
+claims an almost-sure $O((\log n)^2)$ bound from the eventual bound of
+three favorites of Hao, Li, Okada and Zheng and the Erdős–Taylor estimate.
+[[problems/analysis/E1166/claims/2026_08_23_alexeev|Boris Alexeev's Lean proof]]
+claims the same upper bound.
+[[problems/analysis/E1166/claims/2026_11_27_bessa|Pedro Bessa]] claims
+an eventual bound of $(\log n)^5$ without the three-site theorem.
+Bloom's two inputs give the more precise upper limit
 
 $$
 \limsup_{n\to\infty}
@@ -56,17 +62,9 @@ $$
 \le\frac3\pi.
 $$
 
-The constant is a consequence of those estimates, not a claim of a sharp
-asymptotic for the union. The claim is
-[[problems/analysis/E1166/claims/2026_01_23_bloom|the erdosproblems.com curator's deduction from the favorite-count bound of Hao, Li, Okada and Zheng and the Erdős–Taylor estimate]],
-which combines two refereed theorems. The erdosproblems.com page states that
-combination itself, so the curator who labeled the problem proved is the
-deduction's claimant, and his label is not independent acceptance. The page
-credits the eventual bound, through Problem 1165, to Tóth. That is a
-misattribution, since Hao–Li–Okada–Zheng Theorem 1.1 supplies it. Plasma AI
-checked the deduction in full; the claim stays claimed until Plasma AI signs
-off. An independent Lean proof of the deduction is a separate pending claim, on
-[[problems/analysis/E1166/claims/2026_08_23_alexeev|its own claim page]].
+This is an upper bound only. The attribution to Tóth on erdosproblems.com
+through Problem 1165 concerns the wrong walk. Hao–Li–Okada–Zheng,
+Theorem 1.1, supplies the three-site bound in the plane.
 
 **Source.** [erdosproblems.com/1166](https://www.erdosproblems.com/1166),
 accessed 2026-09-05. Cite as: T. F. Bloom, Erdős Problem #1166,
@@ -84,26 +82,35 @@ https://www.erdosproblems.com/1166.
   (12 November 2025), Theorem 1.1; *Probability Theory and Related
   Fields* 195 (2026), 1765–1822.
 
-**Formalization.** No statement file for the problem exists in
-formal-conjectures (none on `main` on 2026-10-07; the erdosproblems.com page
-lists no formalized statement and the community database records the problem
-unformalized). A
-[Lean proof](https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1166.lean)
-of the deduction in Boris Alexeev's lean-proofs repository, which names no
-author and imports that repository's formalization of Problem 1165, is recorded
-on [[problems/analysis/E1166/claims/2026_08_23_alexeev|its own claim page]]; it
-was not built or audited here.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1166.lean)
+takes one exponent for almost every walk. The file links
+[Ming-Chih Kao's formalization](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000040&version=1)
+for the Erdős–Taylor variant about maximum local time.
+[Alexeev's file](https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1166.lean)
+and the
+[[../library/analysis/wentainx_2026_jsp_000971_erdos_1166/erdos_1166|wentAInx formalization]]
+address the union via the three-site theorem. Bessa's
+[[../library/analysis/bessa_2026_erdos_1166_favorite_sites/oma_solution|Lean theorem]]
+targets `Erdos1166.erdos_1166` directly.
 
 ## Current assessment
 
-The recorded favorite-union deduction combines the eventual favorite-count bound
-from Hao–Li–Okada–Zheng with the Erdős–Taylor maximum-local-time upper bound.
-The corollary and essential Hao chain are written in full. That writing is
-Plasma AI's check of the deduction, which is coverage; no outside review has
-examined the deduction, and the sign-off of Plasma AI is pending. On 2026-09-05
-the erdosproblems.com discussion and proof-claims pages carried no comments or
-proof claims. The stronger printed display (4.35) remains uncertified and is not
-assumed by the recorded proof.
+Favorite sets grow by inclusion while the maximum visit count stays
+fixed. Bloom uses an eventual bound of three sites per level. Bessa's
+argument allows the number of favorites to grow linearly with the level
+and still gives a fixed power of $\log n$ after summing. It uses both
+sides of the Erdős–Taylor estimate, where Bloom needs only the upper
+bound.
+
+The corollary and essential Hao argument are written in full below and
+in the linked library pages. The deduction does not use the stronger
+printed display (4.35), which remains uncertified. The erdosproblems.com
+discussion and proof-claims pages carried no comments or proof claims on
+2026-09-05. The additional sources read on 2026-12-20 were the
+formal-conjectures statements, Kao's registry entry and the wentAInx
+and Bessa submissions. Their Lean files were not rebuilt or independently
+reviewed here.
 
 ## Progress
 
@@ -141,6 +148,13 @@ are written in full. The latter uses the proved parity-specific,
 favorite-location-weighted screening estimate; it does not assume the
 stronger printed conditional display (4.35), which remains uncertified
 as explained in the linked source results.
+
+[[problems/analysis/E1166/claims/2026_11_27_bessa|Bessa]] claims that
+almost surely, for all sufficiently large $m$, every time
+$t\le\lfloor\exp(6\sqrt m)\rfloor$ with $T_t=m$ has $|F(t)|<68m+2$.
+The lower estimate on $T_t$ puts every sufficiently late time in that
+range for its level. Summing would give $O(T_n^2)=O((\log n)^4)$, hence
+the eventual bound $(\log n)^5$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -148,6 +162,8 @@ as explained in the linked source results.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/analysis/bessa_2026_erdos_1166_favorite_sites/_index|bessa_2026_erdos_1166_favorite_sites]]
+- [[../library/analysis/bessa_2026_erdos_1166_favorite_sites/oma_solution|bessa_2026_erdos_1166_favorite_sites / oma_solution]]
 - [[../library/analysis/dembo_2007_how_large_disc_covered_random_walk/theorem_1_2|dembo_2007_how_large_disc_covered_random_walk / theorem_1_2]]
 - [[../library/analysis/erdos_1960_problems_concerning_structure_random_walk_paths/_index|erdos_1960_problems_concerning_structure_random_walk_paths]]
 - [[../library/analysis/erdos_1960_problems_concerning_structure_random_walk_paths/equation_2_5|erdos_1960_problems_concerning_structure_random_walk_paths / equation_2_5]]
@@ -183,6 +199,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/analysis/hao_2024_favorite_sites_simple_random_walk_two/proposition_a_7|hao_2024_favorite_sites_simple_random_walk_two / proposition_a_7]]
 - [[../library/analysis/hao_2024_favorite_sites_simple_random_walk_two/record_levels|hao_2024_favorite_sites_simple_random_walk_two / record_levels]]
 - [[../library/analysis/hao_2024_favorite_sites_simple_random_walk_two/theorem_1_1|hao_2024_favorite_sites_simple_random_walk_two / theorem_1_1]]
+- [[../library/analysis/wentainx_2026_jsp_000971_erdos_1166/_index|wentainx_2026_jsp_000971_erdos_1166]]
+- [[../library/analysis/wentainx_2026_jsp_000971_erdos_1166/erdos_1166|wentainx_2026_jsp_000971_erdos_1166 / erdos_1166]]
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/problem_6_78|various_1999_some_pauls_favorite_problems / problem_6_78]]
 

@@ -1,10 +1,10 @@
 ---
 name: problems/graph_coloring/E0836/claims
-desc: The 3 claim pages of Problem 836, one per claimant's result; the problem's standing derives from them.
+desc: The 5 claim pages of Problem 836, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/graph_coloring/E0836/claims
@@ -28,5 +28,12 @@ claimed until Plasma AI signs off.
 3-chromatic uniform hypergraphs and the intersection bound r <= 2t + 1.
 Palomar reports verification of both answers; local rebuild and kernel
 replay are not recorded, so the claim remains pending.
+
+[[problems/graph_coloring/E0836/claims/2026_11_24_gupta|2026_11_24_gupta]]: Gupta claims $r\le2t$ for finite intersecting $r$-uniform hypergraphs
+without a proper two-coloring when distinct edges meet in at most
+$t\ge2$ vertices.
+
+[[problems/graph_coloring/E0836/claims/2026_11_30_koch|2026_11_30_koch]]: Koch claims that some pair of edges meets in at least $\lceil r/2\rceil$
+vertices for every $r\ge4$, even for infinite families.
 
 ***

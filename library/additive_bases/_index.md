@@ -3,7 +3,7 @@ name: additive_bases
 title: "Additive Bases and Sidon Sets"
 desc: "Sources filed under Additive Bases and Sidon Sets, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T23:10:14Z
+updated: 2026-12-20T02:33:19Z
 ---
 
 # Additive Bases and Sidon Sets
@@ -16,6 +16,9 @@ finite perfect difference set, with Lean-verified counterexamples.
 [[additive_bases/alon_1985_application_graph_theory_additive_number_theory/_index|alon_1985_application_graph_theory_additive_number_theory/]]: Shows every B_2^{(k)} sequence of n terms splits into at most c(k) n^{1/3}
 Sidon sets and contains a Sidon subset of at least c(k) n^{2/3} terms, and
 formulates Pisier's finite-union question for dissociated sets.
+
+[[additive_bases/an_2026_sharp_sidon_proportion_erdos_problem_757/_index|an_2026_sharp_sidon_proportion_erdos_problem_757/]]: An claims a sharp Sidon proportion of $5/9$ for real $(4,5)$-sets, with
+a Lean proof and a treatment of the disconnected case in Liu's argument.
 
 [[additive_bases/balasubramanian_2001_additive_complements_squares/_index|balasubramanian_2001_additive_complements_squares/]]: Improves the lower bound 4/pi on liminf b(N)/sqrt(N), b(N) the size of a
 minimal additive complement of the squares up to N, assuming that for a
@@ -62,6 +65,11 @@ representations, and that its n-th term falls below (pi^2/16)n^2 by more
 than 0.57 n^(1/2) log n infinitely often.
 
 [[additive_bases/chen_2026_explicit_second_order_bound_sidon_sets/_index|chen_2026_explicit_second_order_bound_sidon_sets/]]: Reports an explicit Sidon bound with coefficient 2 sqrt(2)/3 and a limitation for a specified scalar fixed-kernel method.
+
+[[additive_bases/chen_yang_zhao_2026_problem_erdos_graham_related_restricted_order/_index|chen_yang_zhao_2026_problem_erdos_graham_related_restricted_order/]]: Chen, Yang and Zhao claim that an asymptotic basis has finite restricted
+order precisely when its finite subset sums cover every residue class
+modulo every positive integer. In particular they claim existence when
+every finite deletion leaves a basis.
 
 [[additive_bases/chojecki_2026_counterexample_literal_formulation_erdos_problem_326/_index|chojecki_2026_counterexample_literal_formulation_erdos_problem_326/]]: Shows that the positive integers with ternary digits 0 and 1 form a basis of
 order 2 every sub-basis of which has b_k/k^2 tending to 0, answering no the
@@ -250,6 +258,10 @@ that the sharp threshold two would imply Hegyvári's conjecture on the
 floors of the doubling multiples of two reals (Problem 354); context
 only for Problem 354.
 
+[[additive_bases/fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/_index|fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/]]: Chengyi Fang's manuscript and Lean development claim an asymptotic
+$c\log n$ for the ordered two-sum count through all integers, for any
+prescribed positive real $c$.
+
 [[additive_bases/fang_sandor_2022_function_sx_additive_complements/_index|fang_sandor_2022_function_sx_additive_complements/]]: Bounds the Erdős–Freud quantity SX(A,B) for additive complements: an exponent
 bound near the critical product ratio, the unconditional bound SX >=
 sqrt(1+C_0), and an exact formula for perfect complements.
@@ -314,6 +326,13 @@ and number theory, with commentary and updates on those since solved.
 quantity rho(x), the least possible maximal representation count of a basis of
 [0,x], and computes its first values.
 
+[[additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/_index|guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/]]: Guillabert and Camelo claim an order-17 basis for which every infinite
+deletion prevents coverage even by sums of at most 18 terms.
+
+[[additive_bases/gus_2026_sidon_subset_asymptotic/_index|gus_2026_sidon_subset_asymptotic/]]: The solver gus claims a sequence of finite real sets in which the largest
+Sidon subset falls a fixed proportion short of the square root of the
+cardinality.
+
 [[additive_bases/habsieger_1995_additive_completion_polynomial_sets/_index|habsieger_1995_additive_completion_polynomial_sets/]]: Improves the lower bound for additive complements of polynomial value sets,
 giving the constant (1-1/k)^{-1} sin(pi/k)/(pi/k), and 4/pi for squares.
 
@@ -334,15 +353,35 @@ h >= 3.
 [[additive_bases/hercher_2024_sum_squarefree_integers_power_two/_index|hercher_2024_sum_squarefree_integers_power_two/]]: Verifies computationally that every odd integer below 2^50 is a squarefree
 number plus a power of two, using at most 2^13.
 
+[[additive_bases/holland_2026_fixed_power_saving_sidon_subsets_squares/_index|holland_2026_fixed_power_saving_sidon_subsets_squares/]]: Holland claims a fixed power saving in the size of a Sidon subset of the
+first N squares, even when only sums of distinct elements are counted.
+
 [[additive_bases/hou_2026_improved_upper_bound_finite_sidon_sets/_index|hou_2026_improved_upper_bound_finite_sidon_sets/]]: Reports a vector-valued smoothing bound for finite Sidon sets with coefficient below 0.9435 at the fourth-root scale.
 
 [[additive_bases/howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/_index|howe_2026_small_maximal_integer_sidon_sets_finite_phase_colorings/]]: Constructs, for every large N, a maximal Sidon set in {1,...,N} with
 O(N^{1/3}) elements, by a quadratic Sidon seed with periodically labeled
 anchors, and checks the bound with a Lean proof.
 
+[[additive_bases/howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/_index|howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/]]: Howe, Huffman, Kohlmeyer and Kruer claim a construction of two additive
+complements whose increasing enumerations have ratio tending to one and
+whose ordered representation counts are bounded by 47005.
+
+[[additive_bases/howe_et_al_2026_elementary_proof_sharp_bound_quasi_sidon_sets/_index|howe_et_al_2026_elementary_proof_sharp_bound_quasi_sidon_sets/]]: Howe, Huffman, Kohlmeyer and Kruer claim the sharp asymptotic size of
+quasi-Sidon subsets of intervals in terms of the infimum of normalized
+convolution peaks over finite rational probability vectors.
+
+[[additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/_index|howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/]]: Howe, Huffman, Kohlmeyer and Kruer claim infinitely many strict decreases
+in the least threshold for sums of distinct positive powers as the degree
+increases by one. Their Lean argument uses a weaker estimate on primes
+than their written proof.
+
 [[additive_bases/huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144/_index|huber_2026_saturated_sidon_sets_consecutive_intervals_eight_mark_threshold_144/]]: Proves 144 is the largest interval length with a maximal Sidon set of exactly
 eight elements, by an explicit ruler and a computer-assisted exclusion, giving
 E156 an exact eight-element data point.
+
+[[additive_bases/iqbal_2026_uniform_bounds_restricted_order_asymptotic_additive_bases/_index|iqbal_2026_uniform_bounds_restricted_order_asymptotic_additive_bases/]]: Rahim Iqbal claims a bound on finite restricted order depending only on
+ordinary order, an exact number of distinct summands giving bounded gaps
+and examples forcing lower bounds at orders three and four.
 
 [[additive_bases/jain_2024_explicit_economical_additive_basis/_index|jain_2024_explicit_economical_additive_basis/]]: Gives an explicit additive basis of order two whose representation counts
 grow slower than any power, answering a question of Erdos.
@@ -353,6 +392,10 @@ large integer is a sum of floors of their doubling multiples with each index
 used at most once, the first question of Problem 354 in erdosproblems.com's
 exact reading; Conjectures.io's solution file is not held, was read as text
 and was replayed in the kernel here, and no refereed publication exists.
+
+[[additive_bases/jenw1n_2026_erdos_problem_66/_index|jenw1n_2026_erdos_problem_66/]]: The Conjectures.io record reports a Lean proof that an ordered
+representation count divided by the natural logarithm can tend to a
+nonzero limit.
 
 [[additive_bases/jin_2014_density_versions_plunnecke_inequality/_index|jin_2014_density_versions_plunnecke_inequality/]]: Gives Jin's simplified proof of Plünnecke's Schnirelmann density bound and
 epsilon-delta variants for lower asymptotic and Banach densities.
@@ -369,9 +412,16 @@ complete for every positive coefficient, so the pair and the irrational
 ratio play no role; a variant of the erdosproblems.com question, disputed as a
 misformalization.
 
+[[additive_bases/koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/_index|koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/]]: Koch claims bases of each order at least three with polynomially many
+representations whose subbases are exactly the cofinite subsets.
+
 [[additive_bases/kohayakawa_2015_number_sidon_sets_sparse_random_set_integers/_index|kohayakawa_2015_number_sidon_sets_sparse_random_set_integers/]]: Bounds the number of Sidon subsets of an interval exponentially in its
 largest Sidon set and determines the size of the largest Sidon subset of a
 sparse random set of integers up to a factor n^{o(1)}.
+
+[[additive_bases/kohlmeyer_2026_mathematical_scope_proof_erdos_354/_index|kohlmeyer_2026_mathematical_scope_proof_erdos_354/]]: Jensen Kohlmeyer claims a recurrence giving an irrational base between
+one and two at which both sequences can consist entirely of even numbers
+despite an irrational ratio of the two coefficients.
 
 [[additive_bases/kolountzakis_1996_additive_complements_primes_sets_similar_growth/_index|kolountzakis_1996_additive_complements_primes_sets_similar_growth/]]: Builds an almost additive complement of the primes of size about log x log
 log x and shows prime-like sets can need complements of size log squared x.
@@ -480,6 +530,10 @@ than n^(1/2) + 0.99703 n^(1/4) elements for large n.
 [[additive_bases/obryant_2026_thickness_infinite_generalized_sidon_sets_ii/_index|obryant_2026_thickness_infinite_generalized_sidon_sets_ii/]]: Gives an explicit constant in the liminf upper bound for the counting
 function of an infinite B_h set when h is even.
 
+[[additive_bases/ovolee37_2026_disproof_log_bound_additive_complements_primes/_index|ovolee37_2026_disproof_log_bound_additive_complements_primes/]]: Two versions of a Lean formalization by ovolee37 of Radomskii's negative
+answer to the second question of Problem 32. Both claim that a complement
+of the primes cannot have counting function $O(\log N)$.
+
 [[additive_bases/pan_2011_integers_not_form/_index|pan_2011_integers_not_form/]]: Proves unconditionally that the odd integers up to x not of the form
 p+2^a+2^b number at least x^(1-epsilon) for every epsilon.
 
@@ -579,8 +633,20 @@ minimal subbasis.
 [[additive_bases/white_2024_optimal_l2_autoconvolution_inequality/_index|white_2024_optimal_l2_autoconvolution_inequality/]]: Pins the minimal squared L2 norm of an autoconvolution to within four
 millionths and improves upper bounds for several B_h[g] sets.
 
+[[additive_bases/yan_2026_infinite_deletions_asymptotic_bases/_index|yan_2026_infinite_deletions_asymptotic_bases/]]: Yan claims positive integer bases of every order at least three for which
+each infinite subset contains three elements whose deletion prevents
+coverage at the next order.
+
 [[additive_bases/yu_2008_note_b_2_g_sets/_index|yu_2008_note_b_2_g_sets/]]: Improves the upper bound for the largest B_2[g] set in an interval to
 roughly the square root of 1.74217(2g-1)N for every g at least two.
+
+[[additive_bases/yu_2026_completeness_finite_deletions_consecutive_summand_counts/_index|yu_2026_completeness_finite_deletions_consecutive_summand_counts/]]: Yi Yu claims that one sequence suffices at the square root of the golden
+ratio, even after finite deletions and with a prescribed length of the
+interval of attainable summand counts.
+
+[[additive_bases/yu_2026_consecutive_summand_counts_family_single_geometric_sequences/_index|yu_2026_consecutive_summand_counts_family_single_geometric_sequences/]]: Yi Yu claims that for a family of bases a single sequence suffices
+after finite deletions, with a threshold singly exponential in the
+desired length of an interval of summand counts.
 
 [[additive_bases/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/_index|yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/]]: An unrefereed manuscript of 13 September 2026 with its own Lean
 formalization claiming that for two positive reals with irrational ratio
@@ -604,6 +670,9 @@ This folder holds sources whose primary subject is
 
 Explicit links to this subject's problems support these cross-references.
 
+- [[additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+  - [[../wiki/problems/additive_bases/E0066/_index|E0066]]
+  - [[../wiki/problems/additive_bases/E0840/_index|E0840]]
 - [[additive_combinatorics/erdos_1956_problems_results_additive_number_theory/_index|erdos_1956_problems_results_additive_number_theory]]
   - [[../wiki/problems/additive_bases/E0028/_index|E0028]]
   - [[../wiki/problems/additive_bases/E0029/_index|E0029]]
@@ -620,12 +689,17 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_bases/E0530/_index|E0530]]
 - [[additive_combinatorics/tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/_index|tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search]]
   - [[../wiki/problems/additive_bases/E0152/_index|E0152]]
+- [[discrete_geometry/epoch_ai_2026_lean_open_problems_results/_index|epoch_ai_2026_lean_open_problems_results]]
+  - [[../wiki/problems/additive_bases/E0066/_index|E0066]]
+  - [[../wiki/problems/additive_bases/E0773/_index|E0773]]
 - [[discrete_geometry/erdos_1981_applications_graph_theory_combinatorial_methods_number/_index|erdos_1981_applications_graph_theory_combinatorial_methods_number]]
   - [[../wiki/problems/additive_bases/E0028/_index|E0028]]
 - [[distance_problems/dumitrescu_2008_distinct_distances_points_general_position/_index|dumitrescu_2008_distinct_distances_points_general_position]]
   - [[../wiki/problems/additive_bases/E0530/_index|E0530]]
 - [[distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/_index|feng_2026_semi_autonomous_mathematics_discovery_gemini_case]]
   - [[../wiki/problems/additive_bases/E0333/_index|E0333]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/additive_bases/E0032/_index|E0032]]
 - [[integer_sequences/erdos_1938_sequences_integers_no_one_which_divides/_index|erdos_1938_sequences_integers_no_one_which_divides]]
   - [[../wiki/problems/additive_bases/E0425/_index|E0425]]
 - [[integer_sequences/erdos_1969_applications_graph_theory_number_theory/_index|erdos_1969_applications_graph_theory_number_theory]]
@@ -665,6 +739,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_bases/E0530/_index|E0530]]
   - [[../wiki/problems/additive_bases/E0707/_index|E0707]]
   - [[../wiki/problems/additive_bases/E0861/_index|E0861]]
+- [[number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+  - [[../wiki/problems/additive_bases/E0757/_index|E0757]]
 - [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
   - [[../wiki/problems/additive_bases/E0010/_index|E0010]]
   - [[../wiki/problems/additive_bases/E0030/_index|E0030]]

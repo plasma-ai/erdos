@@ -3,7 +3,7 @@ name: integer_sequences
 title: "Sequences and Densities of Integers"
 desc: "Sources filed under Sequences and Densities of Integers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-07T23:58:46Z
+updated: 2026-12-20T02:38:22Z
 ---
 
 # Sequences and Densities of Integers
@@ -37,6 +37,10 @@ subsets of {1,...,n} with no r-th power among their subset sums.
 [[integer_sequences/alon_1996_sure_monochromatic_subset_sums/_index|alon_1996_sure_monochromatic_subset_sums/]]: Determines up to logarithmic factors the least number of colors needed to
 color 1..n-1 with no monochromatic subset summing to n.
 
+[[integer_sequences/an_2026_erdos_problem_145_lean_4/_index|an_2026_erdos_problem_145_lean_4/]]: An Xiru's Lean formalization claims all nonnegative real moments of
+squarefree gaps converge by a uniform bound on the tails of the integer
+moments.
+
 [[integer_sequences/anon_2026_primes_logarithmic_block_product/_index|anon_2026_primes_logarithmic_block_product/]]: A four-page anonymous note, linked from erdosproblems.com's Problem 457
 thread, constructing infinitely many n for which every prime up to 2.1 log n
 divides the product of the next floor(log n) integers; the first written
@@ -48,6 +52,9 @@ in (0,1) a uniform density increment under one shift, as Erdős Problem 38
 asks.
 
 [[integer_sequences/araujo_2026_sarnaks_program_erdos_sieves_part_ii_measure_systems_applications/_index|araujo_2026_sarnaks_program_erdos_sieves_part_ii_measure_systems_applications/]]: Source record and research digest.
+
+[[integer_sequences/arun_2026_elementary_subexponential_quantitative_upper_bound_erdos_problem_635/_index|arun_2026_elementary_subexponential_quantitative_upper_bound_erdos_problem_635/]]: Arun claims a subexponential saving in the error term for the half-density
+bound in Problem 635 and reports exact values for the case t = 2.
 
 [[integer_sequences/baier_2004_6/_index|baier_2004_6/]]: Improves the counting bound for coprime P-sets, giving a count below N of at
 most (3+eps)N^(2/3)/log N infinitely often.
@@ -74,6 +81,9 @@ successively divisible.
 [[integer_sequences/bedert_2023_problem_erdos_sarkozy_about_sequences_no/_index|bedert_2023_problem_erdos_sarkozy_about_sequences_no/]]: Proves that a subset of 1..n in which no term divides the sum of two larger
 terms has at most n/3 + O(1) elements, and at most the ceiling of n/3 for
 large n, matching the extremal example.
+
+[[integer_sequences/begcdn_2026_asymptotic_upper_bound_erdos_suranyi_function/_index|begcdn_2026_asymptotic_upper_bound_erdos_suranyi_function/]]: An anonymous Lean development claims that a budget of $(2+o(1))n$
+suffices in Problem 708, uniformly in the maximum input and the shift.
 
 [[integer_sequences/beker_2023_problem_erdos_graham_about_consecutive_sums/_index|beker_2023_problem_erdos_graham_about_consecutive_sums/]]: Shows increasing sequences in 1..n exist whose consecutive-block sums take
 at least cn^2 distinct values, answering a question of Erdős and Graham.
@@ -171,6 +181,10 @@ the preceding k integers in (k,2k) grows superpolynomially in k.
 
 [[integer_sequences/doorn_2026_length_interval_distinct_multiples/_index|doorn_2026_length_interval_distinct_multiples/]]: Confirms a conjecture of Erdos and Pomerance by exhibiting intervals of
 length about cn log n / log log n with no distinct multiples of 1 through n.
+
+[[integer_sequences/dumbjack_2026_erdos_145_lean/_index|dumbjack_2026_erdos_145_lean/]]: The Lean repository posted by dumbjack states convergence of every
+nonnegative squarefree gap moment by combining Granville's implication
+with OpenAI's Lean abc theorem.
 
 [[integer_sequences/elliott_nd_problem_erdos_concerning_power_residue_sums/_index|elliott_nd_problem_erdos_concerning_power_residue_sums/]]: Proves that sums over primes of the a-th powers of the least kth power
 non-residue, for a < 4e^(1-1/k), are asymptotic to a constant times x over
@@ -292,6 +306,9 @@ fifth root of x times log x always contains a squarefree number.
 [[integer_sequences/filaseta_2007_sieving_large_integers_covering_systems_congruences/_index|filaseta_2007_sieving_large_integers_covering_systems_congruences/]]: Proves the Erdős-Selfridge and Erdős-Graham conjectures on covering systems
 with large moduli, bounding reciprocal sums and uncovered density.
 
+[[integer_sequences/flanagan_2026_proposed_proof_erdos_708/_index|flanagan_2026_proposed_proof_erdos_708/]]: Maxwell Flanagan claims $g(n)\le2n$ for every positive n and gives
+separate arguments for a sharp second term and an eventual exact value.
+
 [[integer_sequences/ford_2010_prime_chains_pratt_trees/_index|ford_2010_prime_chains_pratt_trees/]]: Gives new upper and lower bounds for counts and heights of prime chains and
 Pratt trees, and settles a 1990 conjecture of Erdos, Granville, Pomerance
 and Spiro.
@@ -344,6 +361,13 @@ the same length has at most two distinct terms, with a list of the forms
 such sequences take; for cyclic groups of prime order the proof needs only
 the Cauchy-Davenport theorem and the pigeonhole principle.
 
+[[integer_sequences/guillabert_2026_crx_erdos_145/_index|guillabert_2026_crx_erdos_145/]]: Max Guillabert's Lean formalization claims existence of the limit in
+Problem 145 for every nonnegative real exponent, using OpenAI's joint
+radical bound in Granville's argument.
+
+[[integer_sequences/guillabert_2026_crx_erdos_208/_index|guillabert_2026_crx_erdos_208/]]: Max Guillabert's Lean proof of Problem 208 (i) claims a subpower bound
+on squarefree gaps using a joint radical estimate from OpenAI.
+
 [[integer_sequences/gyory_2020_additive_multiplicative_decompositions_sets_integers_restricted/_index|gyory_2020_additive_multiplicative_decompositions_sets_integers_restricted/]]: Extends and sharpens the Elsholtz-Harper theorem on additive
 indecomposability of smooth numbers using S-unit equation methods.
 
@@ -374,12 +398,25 @@ which no element divides the sum of two distinct larger elements, by sieve
 bounds for prime fibers under inherited congruence guards and a random
 prime-factor prefix model, and checks it with a Lean proof.
 
+[[integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/_index|howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/]]: Claims that the nth term of an increasing prime sequence with
+nondecreasing gaps grows faster than its index squared, with a uniform
+finite estimate and Lean proofs.
+
 [[integer_sequences/iwaniec_1978_problem_jacobsthal/_index|iwaniec_1978_problem_jacobsthal/]]: Iwaniec's 1978 upper bound for Jacobsthal's problem over arbitrary primes:
 every interval of length a constant times r^2 log r times the product of
 (1 - 1/q_i)^{-1} contains at least r^2 integers coprime to the r primes
 q_1, ..., q_r, hence the maximal run C(r) of consecutive integers each
 divisible by one of r arbitrary primes is O(r^2 log^2 r); the primorial
 case, Y(x) = O(x^2), follows at r = pi(x).
+
+[[integer_sequences/jenw1n_2026_erdos_145_lean_proof/_index|jenw1n_2026_erdos_145_lean_proof/]]: Conjectures.io credits JenW1N with a Lean proof of the limit in Problem
+145 and reports a Lean kernel check on 15 December 2026.
+
+[[integer_sequences/kahlio_2026_erdos_problem_873/_index|kahlio_2026_erdos_problem_873/]]: Records a claimed Lean proof for all positive exponents in Problem 873.
+The result page gives the statement and the site's verification report.
+
+[[integer_sequences/keerthan_2026_blueprint_explicit_rates_erdos_708/_index|keerthan_2026_blueprint_explicit_rates_erdos_708/]]: Keerthan gives a guide to begcdn's argument and claims two explicit
+rates in the asymptotic upper bound of Problem 708.
 
 [[integer_sequences/khalfalah_2002_tight_bound_density_sum_no_two_perfect_square/_index|khalfalah_2002_tight_bound_density_sum_no_two_perfect_square/]]: Proves that a subset of the first N integers in which no two distinct
 elements sum to a perfect square has at most (11/32 plus o(1)) N elements,
@@ -409,6 +446,12 @@ numbers up to N has length of order log squared N.
 
 [[integer_sequences/konyagin_2022_construction_schinzel_many_numbers_short_interval_without_small_prime_factors/_index|konyagin_2022_construction_schinzel_many_numbers_short_interval_without_small_prime_factors/]]: Source record and research digest.
 
+[[integer_sequences/kruer_kohlmeyer_2026_erdos_problem_774/_index|kruer_kohlmeyer_2026_erdos_problem_774/]]: Claims a uniform bound on the number of dissociated classes needed to
+color a set of natural numbers with a fixed extraction fraction.
+
+[[integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/_index|kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/]]: States in Lean that every good sequence eventually exceeds every fixed
+power of its index, a negative answer to Problem 1101, part one.
+
 [[integer_sequences/lagarias_1983_density_sequences_integers_sum_no_two/_index|lagarias_1983_density_sequences_integers_sum_no_two/]]: Proves by the circle method that for all N >= N_0 a subset of [1,N] in
 which no sum of two distinct elements is a perfect square has at most
 .475N elements, so such an infinite sequence has upper density at most
@@ -416,6 +459,12 @@ which no sum of two distinct elements is a perfect square has at most
 
 [[integer_sequences/laishram_2006_grimm_s_conjecture_consecutive_integers/_index|laishram_2006_grimm_s_conjecture_consecutive_integers/]]: Verifies Grimm's conjecture on distinct prime divisors of consecutive
 composite integers for all n up to 1.9 times 10 to the tenth.
+
+[[integer_sequences/lavi_2026_three_consecutive_fifth_power_residues_density_multiplicative_triples/_index|lavi_2026_three_consecutive_fifth_power_residues_density_multiplicative_triples/]]: States that every completely multiplicative function into the third or
+fifth roots of unity equals 1 at three consecutive integers for a set of
+starting points of positive lower density, and deduces that Lambda(5,3) is
+finite: every large prime has three consecutive fifth-power residues
+starting at or below an absolute constant, for which no value is given.
 
 [[integer_sequences/lehmer_1963_pairs_consecutive_power_residues/_index|lehmer_1963_pairs_consecutive_power_residues/]]: Gives the largest possible least pair of consecutive kth power residues
 modulo a prime for every k up to six, proving the cases k = 5 and 6.
@@ -475,6 +524,13 @@ that for every fixed finite set of distinct primes at least c x/(log x)^2
 primes in (x,2x), for all large x, have every member as a primitive root;
 it names no Erdős problem and touches Problem 985 as background.
 
+[[integer_sequences/paliy_2026_erdos_problem_708/_index|paliy_2026_erdos_problem_708/]]: Denis Paliy claims that at most $2n-1$ selections always suffice and that
+the saving from $2n$ has order $\sqrt n$.
+
+[[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/_index|plasma_ai_2026_exact_values_for_forbidden_subset_sums/]]: Plasma AI's eventual exact count for forbidden subset sums at every
+fixed positive real cutoff, with the leading term and its square-root
+correction.
+
 [[integer_sequences/plasma_ai_2026_sets_without_equal_pairwise_gcds/_index|plasma_ai_2026_sets_without_equal_pairwise_gcds/]]: Plasma AI's separate Lean development for Problem 535: the conjectured
 upper bound, the limit of the normalized logarithm of f_r(N) as the
 logarithm of the sunflower constant, and three statements on Erdős's
@@ -515,8 +571,15 @@ coprimality thresholds in Problem 820; the full elementary chain is recorded.
 [[integer_sequences/raghavan_2025_sharp_bounds_sets_distinct_subset_products/_index|raghavan_2025_sharp_bounds_sets_distinct_subset_products/]]: Proves the largest subset of 1..N with all subset products distinct has size
 pi(N) + pi(sqrt N) + O(N^(5/12)), answering an Erdos question.
 
+[[integer_sequences/rian_t_2026_erdos_708/_index|rian_t_2026_erdos_708/]]: Rian-T claims a uniform bound of two selections per input for the
+Erdős–Surányi product problem, using a signed divisor sum and matching.
+
 [[integer_sequences/richter_1976_uber_die_monotonie_von_differenzenfolgen/_index|richter_1976_uber_die_monotonie_von_differenzenfolgen/]]: Shows that any prime sequence with non-decreasing consecutive gaps satisfies
 liminf q_n over n squared at least 1 over 2.84010.
+
+[[integer_sequences/romman_2026_proof_erdos_problem_708/_index|romman_2026_proof_erdos_problem_708/]]: Ali Romman claims the uniform bound of two selections per input in
+Problem 708, for signed intervals. His Lean development also gives the
+earlier asymptotic bound.
 
 [[integer_sequences/ruzsa_1977_general_multiplicative_functions/_index|ruzsa_1977_general_multiplicative_functions/]]: Develops G-multiplicative arithmetic functions and proves local limit
 theorems giving asymptotic densities for their level sets.
@@ -576,6 +639,13 @@ conjecture of a critical exponent: blocks of relative length j to the
 minus alpha, with consecutive ratios between two constants greater than
 one, are Behrend when alpha is below log 2 and not when it is above.
 
+[[integer_sequences/tripodo_2026_two_sites_per_input/_index|tripodo_2026_two_sites_per_input/]]: John Tripodo claims an unrestricted bound of two positions per input
+for the Erdős–Surányi product problem, with a Lean proof for signed
+intervals.
+
+[[integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/_index|umaru_2026_elementary_proof_erdos_problem_1101_part_2/]]: Claims an elementary construction of a good sieve with subexponential
+moduli in Lean, answering the second question of Problem 1101.
+
 [[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/_index|wang_2026_proposed_complete_solution_erdos_problem_536/]]: Claims that sets avoiding three integers with equal pairwise least common
 multiples have size o(N), via the cap-set theorem.
 
@@ -589,6 +659,18 @@ and applies them to divisor paths, reciprocal sums, and a small sieve.
 [[integer_sequences/weisenberg_2024_sparse_admissible_sets_problem_erdos_graham/_index|weisenberg_2024_sparse_admissible_sets_problem_erdos_graham/]]: Disproves the Erdős–Graham conjecture by building arbitrarily sparse
 infinite admissible sets that cannot be translated into the primes; the
 resolving paper of Problem 429.
+
+[[integer_sequences/wijaya_2026_pairwise_equal_least_common_multiples_dense_sets/_index|wijaya_2026_pairwise_equal_least_common_multiples_dense_sets/]]: Claims a Lean proof that a positive-density subset of an initial interval
+of integers contains three distinct elements with equal pairwise least
+common multiples.
+
+[[integer_sequences/yu_2026_proportionately_dissociated_sets/_index|yu_2026_proportionately_dissociated_sets/]]: Claims a partition into finitely many dissociated sets in every abelian
+group and a bound linear in the inverse extraction fraction over the
+integers.
+
+[[integer_sequences/yu_2026_translation_property_erdos_problem_675_ii/_index|yu_2026_translation_property_erdos_problem_675_ii/]]: Claims a partition of the primes into two sets of relative density one
+half such that the integers generated by one part have the translation
+property.
 
 [[integer_sequences/zeng_2026_collective_coprimality_threshold/_index|zeng_2026_collective_coprimality_threshold/]]: A July 2026 public proof claim giving a square-root upper bound for the
 collective gcd threshold whenever it exceeds P(n), and an exact
@@ -900,10 +982,19 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/integer_sequences/E1134/_index|E1134]]
 - [[number_theory/lagarias_2016_erdos_klarner_3x1_problem/_index|lagarias_2016_erdos_klarner_3x1_problem]]
   - [[../wiki/problems/integer_sequences/E1134/_index|E1134]]
+- [[number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+  - [[../wiki/problems/integer_sequences/E0145/_index|E0145]]
+  - [[../wiki/problems/integer_sequences/E0208/_index|E0208]]
+  - [[../wiki/problems/integer_sequences/E0873/_index|E0873]]
+- [[number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/integer_sequences/E0455/_index|E0455]]
 - [[number_theory/openai_2026_deterministic_polynomial_factorization_over_prime_fields/_index|openai_2026_deterministic_polynomial_factorization_over_prime_fields]]
   - [[../wiki/problems/integer_sequences/E0980/_index|E0980]]
 - [[number_theory/steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial/_index|steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial]]
   - [[../wiki/problems/integer_sequences/E0774/_index|E0774]]
+- [[number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+  - [[../wiki/problems/integer_sequences/E0145/_index|E0145]]
+  - [[../wiki/problems/integer_sequences/E0208/_index|E0208]]
 - [[number_theory/tan_zhang_2026_sharp_diameter_bounds_nonnegative_cyclotomic_multiples/_index|tan_zhang_2026_sharp_diameter_bounds_nonnegative_cyclotomic_multiples]]
   - [[../wiki/problems/integer_sequences/E0774/_index|E0774]]
 - [[number_theory/tao_2014_254a_notes_1_elementary_multiplicative_number_theory/_index|tao_2014_254a_notes_1_elementary_multiplicative_number_theory]]

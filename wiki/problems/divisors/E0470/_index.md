@@ -8,17 +8,21 @@ desc: |
 tags:
 - Number theory
 - Divisors
+parts:
+- i
+- ii
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 470
 
 [[problems/divisors/_index|..]]
 
-[[problems/divisors/E0470/claims/_index|claims/]]: The 1 claim page of Problem 470, one per claimant's result; the problem's standing derives from them.
+[[problems/divisors/E0470/claims/_index|claims/]]: The 2 claim pages of Problem 470, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -51,10 +55,12 @@ statement also uses proper divisors.
 **Formulation.** The formal-conjectures statement uses strict abundance. Since
 perfect numbers are pseudoperfect, $\ge$ and $>$ give the same weird numbers.
 
-**Status.** Open. Under an unproved prime-gap hypothesis, Melfi proves that
-there are infinitely many primitive weird numbers
-([[problems/divisors/E0470/claims/2014_09_16_melfi|claim page]], conditional).
-The first question, on odd weird numbers, stays open.
+**Status.** A preprint under the name
+[[problems/divisors/E0470/claims/2026_02_07_ziko|ziko]]
+claims there are no odd weird numbers. Its full text is under embargo.
+[[problems/divisors/E0470/claims/2014_09_16_melfi|Melfi]]
+proves that there are infinitely many primitive weird numbers under an
+unproved prime-gap hypothesis. The unconditional question remains open.
 
 **Source.** [erdosproblems.com/470](https://www.erdosproblems.com/470), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #470,
@@ -101,9 +107,25 @@ without a full proof audit. The finite ranges reported by
 were not replayed. Neither a larger finite search nor an even construction
 settles the odd question.
 
+An [[research/erdos_470/_index|author-recorded subset-sum criterion]] excludes a
+family of odd abundant multiples of $35{,}336{,}848{,}261$ from the first
+question, with a reproducible count of primitive abundant examples.
+
+The
+[[../library/divisors/ziko_2026_non_existence_odd_weird_numbers/abstract|abstract of ziko's preprint]]
+claims to represent the excess for all odd abundant numbers. It leaves the
+divisor set undefined, but the excess calculation suggests that it uses
+proper divisors. The comparison on 2026-12-20 covered the Zenodo record
+and abstract only. The case arguments could not be checked.
+
 ## Known Results
 
-Not yet compiled.
+Melfi (2015) proves the infinitude of primitive weird numbers if successive
+primes satisfy $p_{j+1}-p_j<\sqrt{p_j}/10$ for all sufficiently large $j$.
+
+ziko (2026) claims that every odd $n$ with $\sigma(n)>2n$ is pseudoperfect,
+using Richert's theorem when $3\mid n$ and a division into cases by the
+number of distinct prime factors otherwise.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -116,6 +138,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/divisors/fang_2022_searching_boundary_abundance_odd_weird_numbers/theorem_1_2|fang_2022_searching_boundary_abundance_odd_weird_numbers / theorem_1_2]]
 - [[../library/divisors/melfi_2015_conditional_infiniteness_primitive_weird_numbers/_index|melfi_2015_conditional_infiniteness_primitive_weird_numbers]]
 - [[../library/divisors/melfi_2015_conditional_infiniteness_primitive_weird_numbers/theorem_1|melfi_2015_conditional_infiniteness_primitive_weird_numbers / theorem_1]]
+- [[../library/divisors/ziko_2026_non_existence_odd_weird_numbers/_index|ziko_2026_non_existence_odd_weird_numbers]]
+- [[../library/divisors/ziko_2026_non_existence_odd_weird_numbers/abstract|ziko_2026_non_existence_odd_weird_numbers / abstract]]
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
 
 <!-- END problem library links -->

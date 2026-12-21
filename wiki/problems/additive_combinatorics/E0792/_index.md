@@ -4,21 +4,21 @@ title: Problem 792
 desc: |
   Estimates $f(n)$, the size of the largest sum-free subset (no solution to
   $a+b=c$) guaranteed inside any set of $n$ integers. The main term $n/3$ is
-  settled and the second-order term is $o(n)$; an unrefereed 2025 preprint
-  claims that it is at least $c\log\log n$.
+  settled. Bedert and Zhang claim lower and upper bounds, respectively,
+  on the second-order term.
 tags:
 - Additive combinatorics
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 792
 
 [[problems/additive_combinatorics/_index|..]]
 
-[[problems/additive_combinatorics/E0792/claims/_index|claims/]]: The 6 claim pages of Problem 792, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_combinatorics/E0792/claims/_index|claims/]]: The 7 claim pages of Problem 792, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -52,40 +52,11 @@ constructions below hold in either formulation, while the exact bounds $(n+1)/3$
 and $(n+2)/3$ are stated in their sources for integers. The erdosproblems.com
 source keys are [Er65], [Er73], [Er92c] and [Va99, 1.22].
 
-**Status.** Open. The erdosproblems.com label was OPEN on 2026-09-18, and none
-of the claim pages is a full claim. "Estimate $f(n)$" is a request with no truth
-value. Read on this page, the label concerns an estimate whose main term is
-settled and whose second-order term is the open question. This is the reading
-erdosproblems.com's own commentary takes.
-
-The main term is determined. Erdős's Theorem 2 of 1965 gives $f(n)\ge n/3$
-($n-1$ in place of $n$ when $0\in A$). It appeared in a proceedings volume with
-no refereeing evidence, so it is a pending partial claim on
-[[problems/additive_combinatorics/E0792/claims/1965_01_01_erdos|its claim page]].
-Proposition 1.3 of Bourgain (Israel J. Math. 97 (1997), refereed; not held)
-gives the bound $(n+2)/3$ for sets of $n\ge3$ positive integers. It is stated
-for any set of positive integers and proved for $n\ge3$. It is an accepted
-partial claim on
-[[problems/additive_combinatorics/E0792/claims/1997_12_01_bourgain|its claim page]].
-Theorem 1.1 of Eberhard, Green and Manners (Ann. of Math. (2) 180 (2014),
-refereed) gives $f(n)\le n/3+o(n)$. It is an accepted partial claim on
-[[problems/additive_combinatorics/E0792/claims/2013_01_19_eberhard_green_manners|its claim page]].
-
-The second-order term is open. The best lower bound is
-$f(n)\ge n/3+c\log\log n$, Theorem 1.2 of Bedert's 2025 preprint
-(arXiv:2502.08624v1). The erdosproblems.com commentary adopts it, and it is a
-pending partial claim on
-[[problems/additive_combinatorics/E0792/claims/2025_02_12_bedert|its claim page]].
-It came after Bourgain's $(n+2)/3$ on sets of positive integers and the
-$(n+1)/3$ of Alon and Kleitman on sets of nonzero integers. Alon and Kleitman's
-result appeared in 1990 as a chapter in a tribute volume with no refereeing
-evidence, so it is a pending partial claim on
-[[problems/additive_combinatorics/E0792/claims/1990_01_01_alon_kleitman|its claim page]].
-No upper bound sharper than $o(n)$ is in hand. A proof claim on the
-erdosproblems.com tab (9 September 2026), to which erdosproblems.com gives no
-kind, is by Bedert, worked out with GPT 6 Astra as the tab names it. It asserts
-$n/3+(\log n)^{1/3-o(1)}$ and is recorded as a pending partial claim on
-[[problems/additive_combinatorics/E0792/claims/2026_09_09_bedert|its claim page]].
+**Status.** Open. Eberhard, Green and Manners proved
+$f(n)\le n/3+o(n)$, matching Erdős's leading term. The order of the
+excess remains open. Bedert claims a lower bound of $c\log\log n$ in
+[Be25b] and a stronger $(\log n)^{1/3-o(1)}$ in a September 2026 post.
+Zhang claims an upper bound of $O(n/\log n)$.
 
 **Source.** [erdosproblems.com/792](https://www.erdosproblems.com/792),
 accessed 2026-09-18T15:09Z: the problem page (OPEN, with the erdosproblems.com
@@ -159,14 +130,15 @@ https://www.erdosproblems.com/792, accessed 2026-09-18.
 - [FGY26] Franchi, L., Gowers, W. T. and Yip, F., Product-free subsets of
   $(0,1)$. arXiv:2607.06073v1 (7 July 2026; 53 pages). The continuous
   analog named in the thread, known here from its abstract; not held.
+- [Zh26] X. Zhang,
+  [[../library/additive_combinatorics/zhang_2026_logarithmic_saving_sum_free_subset_problem/_index|A logarithmic saving in the sum-free subset problem]].
+  arXiv:2611.31828v1, 24 November 2026.
 
-**Formalization.** None in formal-conjectures: no file
-`ErdosProblems/792.lean` exists in google-deepmind/formal-conjectures (main,
-on 2026-09-18 and on 2026-10-07), and the page's indicator read
-"Formalised statement? No (create one)" on 2026-09-18. The community
-database (teorth/erdosproblems, 2026-09-18T15:04Z; its copy of 2026-10-06
-agrees) records the problem open (last update 31 August 2025), the statement
-not formalized and an OEIS entry marked "possible".
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/792.lean)
+asks for the order of $f(n)-n/3$. The
+[Lean proof by Skyler Niedzielski](https://github.com/ChironTheCentaur/formal-conjectures-proofs/blob/8dea1e852162b6d88a8c9b4338f775433a88cba4/FormalConjecturesProofs/Erdos792FC.lean)
+concerns the Alon–Kleitman bound only for $n\ge3$ positive integers.
 
 ## Current assessment
 
@@ -323,7 +295,16 @@ compared with the journal text. Before it, the constants $\sigma\le7/15$
 $11/28-\varepsilon$ (Alon) are listed on [EGM14], p. 2, and [Be25b], p. 2,
 with the trivial $f(n)\le\frac12(n+1)$.
 
-**The 2026 claim.** The proof-claim tab carries one proof claim, to which
+**A quantitative upper bound.** In
+[[problems/additive_combinatorics/E0792/claims/2026_11_24_zhang|Zhang's preprint]],
+Theorem 1.1 claims that for all large $n$ some $n$-element subset of
+$[1,n^2]\cap\mathbb Z$ has no sum-free subset larger than
+$n/3+O(n/\log n)$. The weighting argument uses a bound for
+small multiples in sets with few Schur triples. The theorem uses the
+convention of the Statement, so it does not assert the sharper error
+for the distinct-summand variant of [EGM14].
+
+**Bedert's 2026 claim.** The proof-claim tab carries one proof claim, to which
 erdosproblems.com gives no kind, submitted 2026-09-09 15:03:14 by Benjamin
 Bedert, the author of [Be25b], declaring the use of the model GPT 6 Astra,
 recorded on
@@ -342,9 +323,10 @@ an open subset of $(0,1)$ with no $x,y,z$ with $xy=z$ has measure at most $1/3$,
 Green's Problem 3; it is the multiplicative analog of the real version of this
 problem and not the problem.
 
-**Search scope.** None of the routes below found an upper
-bound sharper than $o(n)$, a refereed version of [Be25b], or a review or
-dispute of it.
+**Search scope.** The September search below found no refereed version
+of [Be25b] or review or dispute of it. On 2026-12-20 the statement and
+outline of [Zh26] and the Lean statements linked above were read. No
+Lean proof was replayed here.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab as read
   on 2026-09-18; the formal-conjectures directory listing (no file) and the
@@ -368,10 +350,10 @@ dispute of it.
 
 Not searched: MathSciNet, zbMATH, Google Scholar, X.
 
-**Remaining gaps.** (1) The second-order term is open between $c\log\log n$
-and $o(n)$; the lower bound rests on an unrefereed preprint, whose journal
-version or independent review is the reopening condition for the
-qualification. (2) [Bo97] is not held; the proof of its Proposition 1.3 is
+**Remaining gaps.** (1) The claimed lower bounds and Zhang's claimed
+$O(n/\log n)$ upper bound leave the order of the excess undetermined.
+The lower bound in [Be25b] has no refereed version here.
+(2) [Bo97] is not held. The proof of its Proposition 1.3 is
 checked for structure only, and the numerical case bounds (3.9)--(3.23) are
 not recomputed. (3) The tab's proof claim is not examined in this corpus and
 has no independent review; its claim page records it. (4) Proof coverage is
@@ -379,6 +361,14 @@ claims checked throughout; no proof is reviewed, and the journal text of
 [EGM14] is not compared with the 2026 arXiv revision v3. (5) The determined
 main term does not close the estimate, whose second-order term is the open
 question.
+
+## Known Results
+
+The established upper error is $o(n)$ by [EGM14]. For the convention
+allowing equal summands, [Zh26] claims the sharper
+[[../library/additive_combinatorics/zhang_2026_logarithmic_saving_sum_free_subset_problem/theorem_1_1|logarithmic saving]].
+The lower estimates and their domains are detailed above.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -405,6 +395,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/erdos_1965_extremal_problems_number_theory/theorem_2|erdos_1965_extremal_problems_number_theory / theorem_2]]
 - [[../library/additive_combinatorics/erdos_1973_problems_results_combinatorial_number_theory/_index|erdos_1973_problems_results_combinatorial_number_theory]]
 - [[../library/additive_combinatorics/erdos_1973_problems_results_combinatorial_number_theory/section_9|erdos_1973_problems_results_combinatorial_number_theory / section_9]]
+- [[../library/additive_combinatorics/zhang_2026_logarithmic_saving_sum_free_subset_problem/_index|zhang_2026_logarithmic_saving_sum_free_subset_problem]]
+- [[../library/additive_combinatorics/zhang_2026_logarithmic_saving_sum_free_subset_problem/theorem_1_1|zhang_2026_logarithmic_saving_sum_free_subset_problem / theorem_1_1]]
 - [[../library/integer_sequences/erdos_1992_my_forgotten_problems_number_theory/_index|erdos_1992_my_forgotten_problems_number_theory]]
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/problem_1_22|various_1999_some_pauls_favorite_problems / problem_1_22]]

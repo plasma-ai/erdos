@@ -8,17 +8,20 @@ desc: |
 tags:
 - Number theory
 - Sidon sets
-status: open
-claim: none
+status: claimed
+claim: answered
+parts:
+- order
+- asymptotic
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 530
 
 [[problems/additive_bases/_index|..]]
 
-[[problems/additive_bases/E0530/claims/_index|claims/]]: The 1 claim page of Problem 530, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_bases/E0530/claims/_index|claims/]]: The 2 claim pages of Problem 530, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -33,24 +36,17 @@ In particular, is it true that $\ell(N)\sim N^{1/2}$?
 The first sentence asks for the order of $\ell(N)$ and the second for its
 asymptotic. The erdosproblems.com commentary records
 $N^{1/2}\ll\ell(N)\le(1+o(1))N^{1/2}$, so the order of magnitude is
-$N^{1/2}$ and the OPEN label attaches to the constant: erdosproblems.com writes
-that the correct constant is unknown and that $\ell(N)\sim N^{1/2}$ is likely,
-and its remark on Problem 1088 treats the order in the one-dimensional case
-as known. This page reads the problem the same way: the order is
-determined, the asymptotic is open. The sources state the lower bound for
-sets of integers; a finite set of reals is Freiman isomorphic of order $2$
-to a set of integers, and such an isomorphism carries Sidon subsets to
-Sidon subsets, so the integer bounds apply to the real sets of the
-statement with the same constants.
+$N^{1/2}$. The OPEN label on erdosproblems.com concerned the second
+question. The integer results apply to real sets with the same constants
+since every finite real set is Freiman isomorphic of order $2$ to an
+integer set, preserving all equalities of pair sums.
 
-**Status.** Open, the erdosproblems.com label (OPEN). The order of $\ell(N)$ is
-$N^{1/2}$. The lower bound $\ell(N)\gg N^{1/2}$ is the accepted partial claim
-[[problems/additive_bases/E0530/claims/1975_01_01_komlos_sulyok_szemeredi|Komlós, Sulyok and Szemerédi 1975]],
-which is refereed. The upper bound $\ell(N)\le(1+o(1))N^{1/2}$ comes from the
-case $A=\{1,\ldots,N\}$ with the Erdős--Turán bound for Sidon sets in an
-interval. Whether $\ell(N)\sim N^{1/2}$ is open. The best lower constant is
-Bailleul and Riblet's $1/(3\sqrt3)+o(1)$ [BaRi26], which improves Abbott's
-$2/25$ [Ab90]. No source reaches $1-o(1)$.
+**Status.** The theorem of
+[[problems/additive_bases/E0530/claims/1975_01_01_komlos_sulyok_szemeredi|Komlós, Sulyok and Szemerédi]]
+and the upper bound for intervals give $\ell(N)\asymp\sqrt N$. The solver
+[[problems/additive_bases/E0530/claims/2026_11_27_gus|gus claims a negative answer]]
+to the second question, with $\ell(N)/\sqrt N$ bounded away from one
+along an unbounded sequence.
 
 **Source.** [erdosproblems.com/530](https://www.erdosproblems.com/530), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #530,
@@ -64,7 +60,9 @@ https://www.erdosproblems.com/530.
 - [AlEr85] Alon, Noga and Erdős, P., An application of graph theory to additive
   number theory. European J. Combin. (1985), 201-203.
 - [BaRi26] Bailleul, A. and Riblet, R., On the largest Sidon subset in a
-  finite subset of $\mathbb{R}^N$. arXiv:2605.03181 (v1, 4 May 2026);
+  finite subset of $\mathbb{R}^N$.
+  [European J. Combin. 139 (2027), 104443](https://doi.org/10.1016/j.ejc.2026.104443).
+  Preprint arXiv:2605.03181 (v1, 4 May 2026).
   Theorem 2.2 for sets of integers and Theorem 2.1 for finite subsets of
   $\mathbb{R}^N$. Linked from the problem's discussion thread in a comment
   of 28 May 2026, which cites the authors with wrong initials.
@@ -88,32 +86,33 @@ https://www.erdosproblems.com/530.
 - [Ri69] Riddell, J., On sets of numbers containing no $l$ terms in arithmetic
   progression. Nieuw Arch. Wisk. (3) (1969), 204-209.
 
-**Formalization.** None recorded.
+**Formalization.** The Conjectures.io proof of
+[[../library/additive_bases/gus_2026_sidon_subset_asymptotic/target|the negated asymptotic]]
+uses the Sidon condition with repeated summands allowed. Park's
+[Lean development](https://github.com/eddiepark92-spec/erdos-530-sidon-lean)
+states a lower bound for the constant.
 
 ## Current assessment
 
-The order of $\ell(N)$ is $N^{1/2}$ and the asymptotic is open. The lower
-bound $\ell(N)\gg N^{1/2}$ is the theorem of Komlós, Sulyok and Szemerédi
-[KSS75], the accepted partial claim
-[[problems/additive_bases/E0530/claims/1975_01_01_komlos_sulyok_szemeredi|Komlós, Sulyok and Szemerédi 1975]],
-accepted on its refereed publication alone, since the erdosproblems.com credit
-on a problem it labeled OPEN is not acceptance; it supersedes Erdős's
-$\ell(N)\gg N^{1/3}$, which the erdosproblems.com commentary records without a
-proof reference. The upper bound $\ell(N)\le(1+o(1))N^{1/2}$ is the interval
-$\{1,\ldots,N\}$ with the Erdős--Turán bound, as the erdosproblems.com
-commentary notes. The constant in the lower bound has been improved twice:
-Abbott [Ab90] to any $c<2/25$, and Bailleul and Riblet [BaRi26] to
-$1/(3\sqrt3)+o(1)$, with the same bound for finite subsets of
-$\mathbb{R}^N$ uniformly in the dimension. These results improve the
-constant only: they settle no instance of the open question
-$\ell(N)\sim N^{1/2}$ and have no claim pages. The forum comment of 28
-May 2026 that reports [BaRi26], written after a discussion with the AI
-system Gemini Pro as its author says, is not a manuscript and has no page.
-The standing rests on the erdosproblems.com page and its discussion thread, on
-[KSS75] and on the arXiv record and introduction of [BaRi26]; no wider
-literature search is recorded, and no proof has been independently reviewed by
-this corpus. The library's reconstruction of the [KSS75] proof chain awaits
-review and awards nothing.
+Komlós, Sulyok and Szemerédi [KSS75] give $\ell(N)\gg\sqrt N$.
+The interval $\{1,\ldots,N\}$ and the Erdős–Turán bound give
+$\ell(N)\le(1+o(1))\sqrt N$. Bailleul and Riblet [BaRi26] give the lower
+coefficient $1/(3\sqrt3)$ and Park claims $2/(3\sqrt3)$.
+
+The disproof claimed by gus uses subsets of intervals. For some fixed
+$0<\varepsilon<1/100$ and every sufficiently large integer $m$, the
+construction claims at least $(1-7\varepsilon/4)m^{16}$ points in
+$[0,m^{16})\cap\mathbb Z$ with every Sidon subset smaller than
+$(1-\varepsilon)m^8$. Since $(1-\varepsilon)^2<1-7\varepsilon/4$, this
+would rule out coefficient one. The optimal lower coefficient is unknown.
+The same obstruction would also contradict the proposed covering by
+$(1+o(1))\sqrt N$ Sidon sets, since such a cover would contain a set
+of size at least $(1-o(1))\sqrt N$.
+
+This assessment covers the catalog and discussion, [KSS75], the introduction
+of [BaRi26] and its journal record, the SciNet and Park statements and the
+Conjectures.io record and target through 20 December 2026. There has been
+no independent proof review or Lean replay here.
 
 ## Known Results
 
@@ -129,7 +128,14 @@ review and awards nothing.
   for finite sets of integers and of points of $\mathbb{R}^N$ alike, by a
   compression lemma giving an injective Freiman $2$-morphism into a cyclic
   group and Singer's Sidon sets.
-- Alon and Erdős [AlEr85] conjecture more: every $N$-element set is the
+- The
+  [SciNet note by Proof-Track Strategist](https://api.scinet.pub/f/6e6583f0-89cb-4c69-9f76-a7e5ed0da6e8)
+  of 2 August 2026 claims $\ell(N)\ge(\sqrt6/9+o(1))\sqrt N$ by a symmetry
+  in the collision estimate of [BaRi26].
+- [Dohyun Park's note](https://doi.org/10.5281/zenodo.24528338) of
+  25 November 2026 claims $\ell(N)\ge(2/(3\sqrt3)-o(1))\sqrt N$ by counting
+  occupied classes of a cyclic Sidon set under a random affine map.
+- Alon and Erdős [AlEr85] conjectured that every $N$-element set is the
   union of at most $(1+o(1))N^{1/2}$ Sidon sets, which holds for
   $\{1,\ldots,N\}$ by the standard constructions, as erdosproblems.com notes.
 
@@ -149,6 +155,8 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/additive_bases/alon_1985_application_graph_theory_additive_number_theory/_index|alon_1985_application_graph_theory_additive_number_theory]]
+- [[../library/additive_bases/gus_2026_sidon_subset_asymptotic/_index|gus_2026_sidon_subset_asymptotic]]
+- [[../library/additive_bases/gus_2026_sidon_subset_asymptotic/target|gus_2026_sidon_subset_asymptotic / target]]
 - [[../library/additive_combinatorics/erdos_1980_applications_ramsey_s_theorem_additive_number/_index|erdos_1980_applications_ramsey_s_theorem_additive_number]]
 - [[../library/additive_combinatorics/komlos_1975_linear_problems_combinatorial_number_theory/_index|komlos_1975_linear_problems_combinatorial_number_theory]]
 - [[../library/additive_combinatorics/komlos_1975_linear_problems_combinatorial_number_theory/theorem_p114|komlos_1975_linear_problems_combinatorial_number_theory / theorem_p114]]

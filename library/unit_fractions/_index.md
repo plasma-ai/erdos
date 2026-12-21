@@ -3,7 +3,7 @@ name: unit_fractions
 title: "Unit Fractions"
 desc: "Sources filed under Unit Fractions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-08T17:41:31Z
+updated: 2026-12-21T04:32:33Z
 ---
 
 # Unit Fractions
@@ -12,6 +12,10 @@ updated: 2026-10-08T17:41:31Z
 
 [[unit_fractions/alekseyev_2019_partitions_into_squares_distinct_integers_whose/_index|alekseyev_2019_partitions_into_squares_distinct_integers_whose/]]: Proves Graham's conjecture with the exact threshold: every integer above 8542
 is a sum of squares of distinct integers whose reciprocals sum to 1.
+
+[[unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/_index|astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/]]: Astra claims that the negative logarithm of the minimum nonzero error in
+approximating one by a subset sum of $1,1/2,\ldots,1/N$, divided by $N$, has
+no finite positive limit.
 
 [[unit_fractions/bettin_2025_lower_bound_number_egyptian_fractions/_index|bettin_2025_lower_bound_number_egyptian_fractions/]]: Improves the lower bound for how many distinct rationals are sums of
 distinct unit fractions with denominators up to N.
@@ -382,6 +386,8 @@ Explicit links to this subject's problems support these cross-references.
 - [[number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
   - [[../wiki/problems/unit_fractions/E0045/_index|E0045]]
   - [[../wiki/problems/unit_fractions/E0282/_index|E0282]]
+- [[number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+  - [[../wiki/problems/unit_fractions/E0311/_index|E0311]]
 - [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
   - [[../wiki/problems/unit_fractions/E0242/_index|E0242]]
   - [[../wiki/problems/unit_fractions/E0287/_index|E0287]]

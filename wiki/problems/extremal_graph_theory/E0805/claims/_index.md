@@ -1,10 +1,12 @@
 ---
 name: problems/extremal_graph_theory/E0805/claims
-desc: The 2 claim pages of Problem 805, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 3 claim pages of Problem 805, one per claimant's result. The
+  problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/extremal_graph_theory/E0805/claims
@@ -20,5 +22,9 @@ is a refereed partial result.
 graphs in which every $2^{2^{(\log\log n)^{1/2+o(1)}}}$ vertices contain a
 clique and an independent set of size $\log n$. This is a refereed partial
 result.
+
+[[problems/extremal_graph_theory/E0805/claims/2026_11_26_balogh_bucic_luo_methuku|2026_11_26_balogh_bucic_luo_methuku]]: The authors claim that the cubic logarithm does not suffice. They give
+upper and lower bounds for the threshold, with a December strengthening
+that would exclude every fixed power of the logarithm.
 
 ***

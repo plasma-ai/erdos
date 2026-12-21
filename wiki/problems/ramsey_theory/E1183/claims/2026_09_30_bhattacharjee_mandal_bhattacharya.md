@@ -34,6 +34,9 @@ links:
 - url: https://www.erdosproblems.com/forum/thread/1183/proof-claims#proof-claim-391
   kind: discussion
   date: 2026-10-05
+- url: https://doi.org/10.5281/zenodo.23374973
+  kind: preprint
+  date: 2026-10-14
 - url: https://www.erdosproblems.com/1183
   kind: discussion
 created: 2026-10-07T05:19:29Z
@@ -103,9 +106,15 @@ the claim holds, for two and for each fixed number of colors. The estimates of
 $F(n)$ and $f(n)$ remain open by the authors' own account: the README puts
 $\log F(n)/\log n$ between $(1-o(1))\log_2\log_2n$ and $(1+o(1))\log_2n$
 and $f(n)$ between $13n/24$ and $(2+o(1))n\log_2n$, and names both orders
-as open.
+as open. Zenodo v5 claims the stronger lower bound $11n/20$ for $f(n)$.
 
-**Depends on.** Nothing in this wiki.
+**Depends on.** The union bounds are examined below. The v5 lattice
+bound is
+[[../library/ramsey_theory/bhattacharjee_mandal_bhattacharya_2026_monochromatic_union_closed_families/theorem_7_6|Theorem 7.6]].
+Its finite calculation is outside the reported Lean proof.
+
+**Dating.** The 30 September posting gives the date for the two union
+bounds. The $11n/20$ bound appears in Zenodo v5 of 14 October 2026.
 
 **Standing.** Acceptance here is pending, with independently reviewed
 mathematical evidence for the exact arXiv v1 $F/F_k$ argument. The

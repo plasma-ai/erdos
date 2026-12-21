@@ -4,8 +4,7 @@ title: Granville's squarefree gap bound under the abc conjecture
 desc: |
   Granville proves that the abc conjecture implies
   $s_{n+1}-s_n\ll_\epsilon s_n^\epsilon$ for every $\epsilon>0$. The result is
-  refereed but conditional, so it answers the first question only under an
-  unproved hypothesis.
+  refereed and answers the first question conditionally.
 authors:
 - Andrew Granville
 status: accepted
@@ -42,7 +41,7 @@ the publisher's record.
 constant $K_\epsilon$ such that every triple of coprime positive integers
 with $a+b=c$ satisfies $c\le K_\epsilon\,\mathrm{rad}(abc)^{1+\epsilon}$,
 where $\mathrm{rad}(m)$ is the product of the distinct primes dividing $m$.
-It is unproved, and the claim gives no unconditional answer.
+Granville takes this as a hypothesis.
 
 **Scope.** The claim is conditional and settles no standing of the problem
 by itself. It concerns the first question only; the second question, the
@@ -52,6 +51,10 @@ $\epsilon>1/5$
 ([[problems/integer_sequences/E0208/claims/1992_04_01_filaseta_trifonov|Filaseta and Trifonov]])
 and claimed for every $\epsilon>1/5-\eta$
 ([[problems/integer_sequences/E0208/claims/2024_01_25_pandey|Pandey]]).
+[[problems/integer_sequences/E0208/claims/2026_12_12_liu|Liu]],
+[[problems/integer_sequences/E0208/claims/2026_12_12_guillabert|Guillabert]]
+and [[problems/integer_sequences/E0208/claims/2026_12_16_sutherland|Sutherland]]
+claim all $\epsilon>0$ using unrefereed results.
 
 **Depends on.** Nothing in this wiki; the hypothesis is stated above.
 

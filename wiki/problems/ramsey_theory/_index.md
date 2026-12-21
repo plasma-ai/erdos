@@ -7,7 +7,7 @@ desc: |
   of Schur and Rado type; Euclidean Ramsey problems and colorings of the
   plane are filed with discrete geometry.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:57:38Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Ramsey Theory
@@ -70,9 +70,9 @@ known when $n=1$ or $m\le2$, when $n=2$ and $m\le6$, and when $m=3$ and $n\le5$.
 
 [[problems/ramsey_theory/E0129/_index|E0129/]]: Asks for a constant $C=C(r)>1$
 with $R(n;3,r)<C^{\sqrt n}$, where $R(n;3,r)$ is the least $N$ such that every
-$r$-coloring of $K_N$ has $n$ vertices with no triangle in some color. A random
-coloring refutes the erdosproblems.com wording, and no source gives another
-intended form.
+$r$-coloring of $K_N$ has $n$ vertices with no triangle in some color. Girão
+claims a disproof at two colors and Zhu claims an exponential lower bound for
+each fixed $r\ge2$.
 
 [[problems/ramsey_theory/E0159/_index|E0159/]]: Asks whether $R(C_4,K_n)\ll
 n^{2-c}$ for some constant $c>0$.
@@ -235,9 +235,9 @@ the fewest vertices of a graph in which every two-coloring of the edges gives an
 induced monochromatic copy of $G$.
 
 [[problems/ramsey_theory/E0566/_index|E0566/]]: Asks whether every graph whose
-subgraphs on $k\ge2$ vertices have at most $2k-3$ edges is Ramsey size linear;
-open. This corrects the erdosproblems.com wording, which no graph meets, since a
-one-vertex subgraph exceeds the bound.
+subgraphs on $k\ge2$ vertices have at most $2k-3$ edges is Ramsey size linear.
+Howe, Huffman, Kohlmeyer and Kruer claim a bipartite counterexample to this
+corrected question.
 
 [[problems/ramsey_theory/E0567/_index|E0567/]]: Asks whether each of the cube
 $Q_3$, the graph $K_{3,3}$ and the graph $H_5$ ($K_4$ with one edge subdivided)
@@ -347,8 +347,8 @@ order $\epsilon^{-1}\log(1/\epsilon)$ colors is the best known.
 
 [[problems/ramsey_theory/E0911/_index|E0911/]]: Asks whether the size Ramsey
 number of every graph with $n$ vertices and $e\ge Cn$ edges exceeds $f(C)e$ for
-some $f$ growing faster than linearly. Open, with no result found beyond Erdős's
-1982 statement.
+some $f$ growing faster than linearly. Howe, Huffman, Kohlmeyer and Kruer claim
+an affirmative answer.
 
 [[problems/ramsey_theory/E0924/_index|E0924/]]: Asks whether, for $k\ge2$ and
 $l\ge3$, some $K_{l+1}$-free graph has a monochromatic $K_l$ in every
@@ -368,8 +368,8 @@ review.
 
 [[problems/ramsey_theory/E0949/_index|E0949/]]: Asks whether the complement of
 every sum-free set $S\subseteq\mathbb R$ contains a set $A$ of size continuum
-with $A+A$ also outside $S$. Open, with AlphaProof's Lean proof of the Sidon
-case pending as a claim and a thread comment arguing the Baire case.
+with $A+A$ also outside $S$. Ziyu Neroli claims independence from ZFC, assuming
+its consistency.
 
 [[problems/ramsey_theory/E0965/_index|E0965/]]: Asks whether every 2-coloring of
 $\mathbb R$ admits a set of size $\aleph_1$ whose sums of two distinct elements
@@ -408,17 +408,15 @@ of cycles and paths, the most colors on the edges of $K_n$ without a rainbow
 copy. It proposes an asymptotic formula for cycles and an exact formula for
 paths.
 
-[[problems/ramsey_theory/E1182/_index|E1182/]]: Asks to estimate the largest
-edge counts of connected graphs $G$ on $n$ vertices with $R(K_3,G)=2n-1$. A 1996
-preprint claims a linear threshold for all such graphs, a negative answer to the
-closing question.
+[[problems/ramsey_theory/E1182/_index|E1182/]]: Asks how many edges some or
+every connected graph on $n$ vertices can have while retaining Ramsey number
+$2n-1$ against a triangle. The universal threshold is linear. Two claims would
+give the order of the largest example.
 
-[[problems/ramsey_theory/E1183/_index|E1183/]]: Asks to estimate the size of the
-largest monochromatic family closed under unions and intersections that every
-two-coloring of the subsets of $\{1,\ldots,n\}$ must contain. The exact orders
-remain open. A graded examination supports the claimed superpolynomial
-union-family lower bound and the subexponential upper argument with its explicit
-Sauer–Shelah premise; catalog acceptance remains pending.
+[[problems/ramsey_theory/E1183/_index|E1183/]]: Asks how large a monochromatic
+sublattice or union-closed family each two-coloring of the Boolean lattice must
+contain. Three works claim both proposed growth rates for the union-closed case.
+The exact orders remain open.
 
 [[problems/ramsey_theory/E1198/_index|E1198/]]: Asks whether every two-coloring
 of $\mathbb{N}$ admits an infinite set all of whose sums of products of distinct

@@ -3,12 +3,16 @@ name: ramsey_theory
 title: "Ramsey Theory"
 desc: "Sources filed under Ramsey Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T06:53:35Z
+updated: 2026-12-20T02:39:18Z
 ---
 
 # Ramsey Theory
 
 [[_index|..]]
+
+[[ramsey_theory/6l5uar_2026_erdos_811/_index|6l5uar_2026_erdos_811/]]: The author posting as 6l5uar claims a classification through five edges,
+many six- and seven-edge cases, families with specified 2-cores and
+counterexamples from lexicographic products and cyclic colorings.
 
 [[ramsey_theory/ageron_2021_new_lower_bounds_schur_weak_schur/_index|ageron_2021_new_lower_bounds_schur_weak_schur/]]: Gives improved lower bounds for Schur and weak Schur numbers by generalizing
 Rowley's template constructions.
@@ -33,8 +37,16 @@ proving r(K3,K3,Km) is m^3 polylog m and settling an Erdos-Sos conjecture.
 [[ramsey_theory/alweiss_2023_monochromatic_sums_products_over/_index|alweiss_2023_monochromatic_sums_products_over/]]: Proves that for every n the subset sums and subset products of n rationals
 can be forced monochromatic in any finite coloring of the rationals.
 
+[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/_index|alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/]]: Claims an upper bound of order $(\log n)^3$ for the double logarithm of
+the diagonal two-color Ramsey number of triples. This would rule out
+every fixed positive power of $n$ in the top exponent of a double
+exponential lower bound.
+
 [[ramsey_theory/aragao_2025_exponential_upper_bound_induced_ramsey_numbers/_index|aragao_2025_exponential_upper_bound_induced_ramsey_numbers/]]: Proves the induced Ramsey number of any k-vertex graph is at most 2^{Ck},
 settling a 1975 conjecture of Erdos.
+
+[[ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/_index|arun_2026_size_ramsey_numbers_star_forests/]]: Rohan Arun claims the diagonal formula for several classes of pairs of
+star forests, including two forests with four stars each.
 
 [[ramsey_theory/axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs/_index|axenovich_2024_rainbow_subgraphs_edge_colored_complete_graphs/]]: Answers two Erdos-Tuza questions negatively by building completely balanced
 colorings of complete graphs with no rainbow clique.
@@ -245,6 +257,10 @@ Piguet and Rozhon for dense host graphs.
 [[ramsey_theory/day_2017_multicolour_ramsey_numbers_odd_cycles/_index|day_2017_multicolour_ramsey_numbers_odd_cycles/]]: Constructs colorings of complete graphs whose shortest monochromatic odd
 cycle is arbitrarily long, disproving the Bondy-Erdos conjecture.
 
+[[ramsey_theory/dominik_o22_2026_erdos_949_regular_continuum/_index|dominik_o22_2026_erdos_949_regular_continuum/]]: Claims that every sum-free set of reals admits a continuum-sized
+avoiding set when the continuum is regular. The Lean proof includes
+the case of the continuum hypothesis.
+
 [[ramsey_theory/draganic_2022_size_ramsey_numbers_graphs_maximum_degree/_index|draganic_2022_size_ramsey_numbers_graphs_maximum_degree/]]: Improves the upper bound on the size-Ramsey number of cubic graphs on n
 vertices to n to the power three halves plus little o of one.
 
@@ -420,6 +436,11 @@ constructions for upper bounds on induced Ramsey numbers.
 number of triangles in triangle-covered graphs of every fixed density below
 one quarter, by an explicit construction.
 
+[[ramsey_theory/fraser_2026_rainbow_hexagons/_index|fraser_2026_rainbow_hexagons/]]: Fraser claims a rainbow hexagon in every sufficiently large balanced
+six-coloring and an exact minimum color degree threshold. His Lean
+repository also addresses pentagons, clique exclusions and families
+formed by attaching trees.
+
 [[ramsey_theory/fredricksen_2000_symmetric_sum_free_partitions_lower_bounds/_index|fredricksen_2000_symmetric_sum_free_partitions_lower_bounds/]]: Gives new lower bounds S(6) >= 536 and S(7) >= 1680 for Schur numbers, hence
 R_6(3) >= 538 and R_7(3) >= 1682.
 
@@ -473,6 +494,9 @@ for trees.
 about n squared over twelve edge-disjoint monochromatic triangles, with a
 stability companion; read in the arXiv preprint, no journal version found.
 
+[[ramsey_theory/gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges/_index|gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges/]]: Qiyuan Gu claims a sharp order for the minimum Ramsey number against
+the triangle over graphs of a given size and applies it to Problem 1182.
+
 [[ramsey_theory/gupta_2024_optimizing_cgms_upper_bound_ramsey_numbers/_index|gupta_2024_optimizing_cgms_upper_bound_ramsey_numbers/]]: Simplifies and optimizes the Campos-Griffiths-Morris-Sahasrabudhe argument
 to give the bound 3.8 to the k for diagonal Ramsey numbers.
 
@@ -490,6 +514,10 @@ reports the known interval 21 <= F_e(3,3;4) <= 786 as prior work.
 
 [[ramsey_theory/haxell_1995_induced_size_ramsey_number_cycles/_index|haxell_1995_induced_size_ramsey_number_cycles/]]: Shows the induced r-size-Ramsey number of the cycle of length l is at most
 c_r times l, so it grows only linearly in the cycle length.
+
+[[ramsey_theory/he_2026_erdos_lean/_index|he_2026_erdos_lean/]]: HongJin HE's Lean formalizations include claims about paths of
+transcendental entire functions, large sum-free sets, averages along
+lacunary sequences and monochromatic sumsets.
 
 [[ramsey_theory/heath_2026_generalized_ramsey_numbers_hypercube/_index|heath_2026_generalized_ramsey_numbers_hypercube/]]: Gives new upper bounds on the number of colors needed to color hypercube
 edges so that every k-cycle receives at least q colors.
@@ -540,6 +568,14 @@ prescribed vertices and edges, retained as qualified context for the
 odd-cycle constant problem, and polynomial bounds in the edge count for a
 clique, and for a multicolor triangle, against a graph without isolated
 vertices.
+
+[[ramsey_theory/howe_et_al_2026_locally_sparse_graph_superlinear_ramsey_growth/_index|howe_et_al_2026_locally_sparse_graph_superlinear_ramsey_growth/]]: Claims a fixed bipartite graph in which any $k\ge2$ vertices span at
+most $2k-3$ edges and for which $R(G,H)/e(H)$ is unbounded even when
+$H$ ranges only over cliques.
+
+[[ramsey_theory/howe_et_al_2026_size_ramsey_numbers_high_average_degree/_index|howe_et_al_2026_size_ramsey_numbers_high_average_degree/]]: Claims that the ratio of the two-color size Ramsey number to the edge
+count grows faster than linearly in the density, uniformly over finite
+graphs of positive order.
 
 [[ramsey_theory/huang_2026_affirmative_answer_owings_sumset_question/_index|huang_2026_affirmative_answer_owings_sumset_question/]]: An unrefereed 2026 preprint claiming that every two-coloring of the
 natural numbers has an infinite set B with B+B monochromatic, answering
@@ -663,6 +699,13 @@ n^(k-1)/(log n)^(k-2) for every fixed k, from an independence bound
 degree at most a, generalizing Shearer's triangle-free bound; the constant
 1 + o(1) on the Ajtai–Komlós–Szemerédi upper bound of Problems 166 and 986.
 
+[[ramsey_theory/liesegang_2026_erdos_problem_1182_lean/_index|liesegang_2026_erdos_problem_1182_lean/]]: Liesegang claims a Lean proof of both orders of magnitude for the
+extremal edge counts of connected graphs with triangle Ramsey number
+$2n-1$.
+
+[[ramsey_theory/lorddaviddev_2026_erdos_problem_129/_index|lorddaviddev_2026_erdos_problem_129/]]: The Left to Solve entry for Problem 129 claims a Lean disproof at
+two colors by counting colorings with no red triangle.
+
 [[ramsey_theory/lu_2007_explicit_construction_small_folkman_graphs/_index|lu_2007_explicit_construction_small_folkman_graphs/]]: Constructs a K4-free graph on 9697 vertices every 2-coloring of whose edges
 yields a monochromatic triangle, claiming an Erdos prize.
 
@@ -673,6 +716,10 @@ cubed divided by the fourth power of log t, settling a conjecture of Erdos.
 and improves the lower bounds for directed Ramsey numbers, including
 R(8) at least 57 for the least order forcing a transitive subtournament
 on eight vertices.
+
+[[ramsey_theory/mills_2026_multicolour_ratio_vanishes/_index|mills_2026_multicolour_ratio_vanishes/]]: Mills claims geometric decay of the odd-cycle to triangle Ramsey ratio.
+The upper bound used for the numerator conflicts with Day and Johnson's
+lower bound.
 
 [[ramsey_theory/montellano_ballesteros_neumann_lara_2005_anti_ramsey_theorem_cycles/_index|montellano_ballesteros_neumann_lara_2005_anti_ramsey_theorem_cycles/]]: Montellano-Ballesteros and Neumann-Lara's 2005 determination of h(n,p), the
 least number of colors that forces a heterochromatic p-cycle in an
@@ -701,6 +748,10 @@ the least order forcing a transitive subtournament on seven vertices,
 lies between 34 and 47, after classifying the tournaments on 23, 24 and 25
 vertices with no transitive subtournament on six vertices.
 
+[[ramsey_theory/neroli_2026_sum_free_sets_size_continuum/_index|neroli_2026_sum_free_sets_size_continuum/]]: Ziyu Neroli claims that the existence of continuum-sized sets avoiding
+a sum-free set of reals together with their pairwise sums is independent
+of ZFC, assuming ZFC is consistent.
+
 [[ramsey_theory/nesetril_rodl_1978_structure_critical_ramsey_graphs/_index|nesetril_rodl_1978_structure_critical_ramsey_graphs/]]: Nešetřil and Rödl's 1978 paper on critical Ramsey graphs, the Ramsey graphs
 for G minimal under subgraph inclusion: a graph of chromatic number at
 least 3 (Theorem 1) or a 2.5-connected graph (Theorem 2) has infinitely
@@ -713,9 +764,15 @@ edges of a Ramsey graph.
 every cycle length p at least 4r+2, extending the Bondy–Erdős range
 p at least r²−2, and conjectures a polynomially lower threshold.
 
+[[ramsey_theory/nikiforov_rousseau_2009_ramsey_goodness_beyond/_index|nikiforov_rousseau_2009_ramsey_goodness_beyond/]]: Nikiforov and Rousseau show that almost all connected 100-regular
+graphs of large order fail to be 3-good.
+
 [[ramsey_theory/norin_2016_asymptotics_ramsey_numbers_double_stars/_index|norin_2016_asymptotics_ramsey_numbers_double_stars/]]: Disproves the Grossman-Harary-Klawe conjecture on double-star Ramsey numbers
 and answers negatively a 1982 question of Erdős, Faudree, Rousseau and
 Schelp.
+
+[[ramsey_theory/omar_2026_balanced_rainbow_c4/_index|omar_2026_balanced_rainbow_c4/]]: Omar claims a unique exceptional order and palette size for rainbow
+four-cycles, and thresholds for every graph with four-cycle core.
 
 [[ramsey_theory/openai_2026_cycle_clique_ramsey_numbers/_index|openai_2026_cycle_clique_ramsey_numbers/]]: Claims R(C_m,K_n) = (m-1)(n-1)+1 for all m ≥ n ≥ 3 except (3,3), the
 whole Erdős–Faudree–Rousseau–Schelp conjecture of Problem 551, by
@@ -783,12 +840,19 @@ with no journal version found.
 the Erdős-Rado canonization theorem, a three-type canonical finite union
 theorem and a canonical Schur theorem as corollaries.
 
+[[ramsey_theory/puerto_2026_iterating_gupta_ndiaye_norin_wei_method/_index|puerto_2026_iterating_gupta_ndiaye_norin_wei_method/]]: Ella Agnes Puerto claims a diagonal Ramsey upper bound with base 3.76973
+by optimizing a parameter separately at each ratio of the two clique
+sizes and iterating eight times.
+
 [[ramsey_theory/pyber_1986_clique_covering_graphs/_index|pyber_1986_clique_covering_graphs/]]: Pyber's 1986 proof of Erdős's conjecture on clique coverings of
 complementary graphs: for n larger than a threshold, the largest value of
 cc(G) + cc(complement of G) over graphs G on n vertices is [n²/4] + 2,
 that is, at most [n²/4] + 2 monochromatic cliques cover the edges of any
 2-edge-colored complete graph on n vertices, with the extremal colorings
 described; Theorem 1, with the proof's threshold 2^1500.
+
+[[ramsey_theory/radoff_2026_erdos_problem_609_four_colours/_index|radoff_2026_erdos_problem_609_four_colours/]]: Jon Radoff gives a Lean development for the value $f(4)=7$, crediting
+ipezygj with the earlier claim and Day and Johnson with the construction.
 
 [[ramsey_theory/radziszowski_2007_most_wanted_folkman_graph/_index|radziszowski_2007_most_wanted_folkman_graph/]]: Raises the lower bound for the edge Folkman number Fe(3,3;4) to 19 and
 gives evidence that the true value is at most 127.
@@ -808,6 +872,10 @@ bounded maximum degree have linear size Ramsey numbers: Theorem 1, a graph
 on n vertices with maximum degree three and size Ramsey number at least
 cn (log_2 n)^α, proved for large n with c = 1/10 and α = 1/60, and the concluding
 conjecture n^(1+ε) ≤ r̂(n,Δ) ≤ n^(2-ε) for every Δ ≥ 3.
+
+[[ramsey_theory/russell_2026_regularity_free_resolution_bondy_erdos_three_color_cycle_ramsey_conjecture/_index|russell_2026_regularity_free_resolution_bondy_erdos_three_color_cycle_ramsey_conjecture/]]: Russell claims the three-color cycle bound for every length from four
+on, with equality for odd lengths and a stronger one-color extremal
+bound for even lengths.
 
 [[ramsey_theory/sanders_2020_monochromatic_solutions_x_minus_y_z_squared/_index|sanders_2020_monochromatic_solutions_x_minus_y_z_squared/]]: Bounds the largest N admitting a k-coloring of {1, ..., N} with no
 monochromatic solution of x − y = z² by a triple exponential in O(k); its
@@ -849,6 +917,13 @@ blocks of a sequence: for each m they are partition regular (Theorem 2.4,
 Corollary 2.5), and for distinct m_1, ..., m_r the positive integers split
 into r cells with SP_{m_i}-systems only in the i-th cell (Theorem 3.17),
 which answers Problem 1198 no.
+
+[[ramsey_theory/snyder_2026_erdos_problem_1183/_index|snyder_2026_erdos_problem_1183/]]: Star Fleet Math claims quantitative bounds implying both growth
+conjectures for monochromatic union-closed families and a quadratic
+upper bound for monochromatic sublattices.
+
+[[ramsey_theory/snyder_2026_global_exponential_threshold_sandwich/_index|snyder_2026_global_exponential_threshold_sandwich/]]: Star Fleet Math claims a Lean disproof of the proposed upper bound for
+two colors and exponential bounds for every test size at least 120.
 
 [[ramsey_theory/soukup_2015_sums_anti_ramsey_colourings_reals/_index|soukup_2015_sums_anti_ramsey_colourings_reals/]]: An unpublished five-page manuscript proving in ZFC that the reals have a
 two-coloring under which, for every uncountable set and every N at least
@@ -900,6 +975,9 @@ size-Ramsey number is at least cn exp(c sqrt(log n)).
 [[ramsey_theory/tikhomirov_2024_remark_ramsey_number_hypercube/_index|tikhomirov_2024_remark_ramsey_number_hypercube/]]: Improves the Ramsey number of the hypercube to r(Q_n) = O(2^{2n-cn}) for a
 universal positive constant c.
 
+[[ramsey_theory/vinnor_2026_bondy_erdos_bound_three_colour_ramsey_numbers_cycles/_index|vinnor_2026_bondy_erdos_bound_three_colour_ramsey_numbers_cycles/]]: The account vinnor claims a proof in Lean of the three-color cycle
+Ramsey upper bound for every cycle of length at least four.
+
 [[ramsey_theory/voigt_1985_canonizing_partition_theorems_diversification_products_iterated_versions/_index|voigt_1985_canonizing_partition_theorems_diversification_products_iterated_versions/]]: A focused E0774 digest of Voigt's 1985 canonizing partition theorems.
 
 [[ramsey_theory/wan_1997_upper_bounds_ramsey_numbers_r_3_3_3_schur_numbers/_index|wan_1997_upper_bounds_ramsey_numbers_r_3_3_3_schur_numbers/]]: Wan's 1997 parity refinement of the Greenwood–Gleason recursion: for n at
@@ -909,6 +987,9 @@ even n at least 6 the least N such that every n-coloring of {1,...,N} has a
 monochromatic solution of x + y = z is less than n!(e - 1/e + 3)/2 - n + 2;
 the intermediate upper bound between Whitehead's e - 1/24 and Xu, Xie and
 Chen's e - 1/6.
+
+[[ramsey_theory/white_2026_erdos_problem_811_wave_6m_report/_index|white_2026_erdos_problem_811_wave_6m_report/]]: An Erdős Problem a Day report claims a common rainbow embedding threshold
+for forests and graphs whose only cycle is a triangle.
 
 [[ramsey_theory/wigderson_2024_infinitely_many_minimally_non_ramsey_size/_index|wigderson_2024_infinitely_many_minimally_non_ramsey_size/]]: Proves infinitely many graphs are not Ramsey size-linear although every
 proper subgraph is, answering Erdős Problem 79.
@@ -935,6 +1016,12 @@ and t = 1, 0, -2; Theorem 7, R(C_4, K_{1,q(q-1)-t}) = q^2 - t for odd prime
 powers q at least 5 and even t up to 2 ceil(q/4); and the question whether
 R(C_4, K_{1,n}) is always n + floor(sqrt(n-1)) + 1 or + 2.
 
+[[ramsey_theory/zhang_et_al_2026_balanced_edge_colourings_no_rainbow_clique/_index|zhang_et_al_2026_balanced_edge_colourings_no_rainbow_clique/]]: The Ansatz report claims balanced colorings avoiding a rainbow clique of
+each order at least four, using a finite construction and its powers.
+
+[[ramsey_theory/zhu_2026_disproof_erdos_129th_problem/_index|zhu_2026_disproof_erdos_129th_problem/]]: Zhu claims exponential lower and upper bounds for the order that forces an
+n-set missing a triangle in some color, for every fixed number of colors.
+
 ***
 
 <!-- BEGIN library subjects -->
@@ -952,6 +1039,9 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/ramsey_theory/E0187/_index|E0187]]
 - [[additive_combinatorics/bloom_2023_improvement_kelley_meka_bounds_three_term/_index|bloom_2023_improvement_kelley_meka_bounds_three_term]]
   - [[../wiki/problems/ramsey_theory/E0721/_index|E0721]]
+- [[additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+  - [[../wiki/problems/ramsey_theory/E0811/_index|E0811]]
+  - [[../wiki/problems/ramsey_theory/E0949/_index|E0949]]
 - [[additive_combinatorics/erdos_1965_extremal_problems_number_theory/_index|erdos_1965_extremal_problems_number_theory]]
   - [[../wiki/problems/ramsey_theory/E0483/_index|E0483]]
 - [[additive_combinatorics/erdos_1973_problems_results_combinatorial_number_theory/_index|erdos_1973_problems_results_combinatorial_number_theory]]
@@ -972,6 +1062,8 @@ Explicit links to this subject's problems support these cross-references.
 - [[additive_combinatorics/miyazaki_2026_improved_ramsey_bounds_generalized_schur_equations/_index|miyazaki_2026_improved_ramsey_bounds_generalized_schur_equations]]
   - [[../wiki/problems/ramsey_theory/E0554/_index|E0554]]
   - [[../wiki/problems/ramsey_theory/E0609/_index|E0609]]
+- [[analysis/plby_2026_lean_proofs/_index|plby_2026_lean_proofs]]
+  - [[../wiki/problems/ramsey_theory/E0569/_index|E0569]]
 - [[discrete_geometry/erdos_1935_combinatorial_problem_geometry/_index|erdos_1935_combinatorial_problem_geometry]]
   - [[../wiki/problems/ramsey_theory/E0077/_index|E0077]]
   - [[../wiki/problems/ramsey_theory/E0986/_index|E0986]]
@@ -1061,6 +1153,12 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/ramsey_theory/E0518/_index|E0518]]
 - [[extremal_graph_theory/khadzhiivanov_1988_maximal_number_triangles_common_edge/_index|khadzhiivanov_1988_maximal_number_triangles_common_edge]]
   - [[../wiki/problems/ramsey_theory/E0080/_index|E0080]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/ramsey_theory/E0566/_index|E0566]]
+  - [[../wiki/problems/ramsey_theory/E0569/_index|E0569]]
+  - [[../wiki/problems/ramsey_theory/E0911/_index|E0911]]
+  - [[../wiki/problems/ramsey_theory/E1183/_index|E1183]]
+  - [[../wiki/problems/ramsey_theory/E1199/_index|E1199]]
 - [[extremal_graph_theory/ma_2025_erdos_problem_1034/_index|ma_2025_erdos_problem_1034]]
   - [[../wiki/problems/ramsey_theory/E0080/_index|E0080]]
 - [[extremal_graph_theory/reed_stein_2026_erdos_sos_conjecture_dense_graphs/_index|reed_stein_2026_erdos_sos_conjecture_dense_graphs]]

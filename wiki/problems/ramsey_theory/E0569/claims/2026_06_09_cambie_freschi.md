@@ -29,6 +29,28 @@ links:
   date: 2026-07-27
 - url: https://www.erdosproblems.com/569
   kind: discussion
+- url: https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos569.lean
+  kind: formalization
+- url: https://github.com/TheJustinSunPrize/awards/pull/4268
+  kind: discussion
+  date: 2026-09-23
+- url: https://github.com/TheJustinSunPrize/awards/pull/5173
+  kind: discussion
+  date: 2026-10-27
+- url: https://github.com/jackanderson123456/jsp000459-lean/blob/26713d59321b0c79c8ff9716e66dcc61a3d9f45a/Prize.lean
+  kind: formalization
+  date: 2026-11-22
+- url: https://github.com/TheJustinSunPrize/awards/pull/5633
+  kind: discussion
+  date: 2026-11-22
+- url: https://github.com/miraleung/formal-conjectures-proofs/tree/7cf6c8a74b007417e4252bd9a7b4db1e8b0da5ee/erdos-569
+  kind: formalization
+- url: https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000002&version=1
+  kind: record
+  date: 2026-12-08
+- url: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/569.lean
+  kind: formalization
+  date: 2026-12-09
 created: 2026-10-07T06:20:48Z
 updated: 2026-10-08T02:31:50Z
 ---
@@ -79,6 +101,17 @@ Posted to the erdosproblems.com forum by Stijn Cambie on 10 June 2026:
 
 > The solution of this problem is now available at [CF26].
 
+Palomar registered Mira Leung's formalization on 8 December 2026
+(PALOMAR-2026-12-08-000002 v1). Its abstract reads:
+
+> Formal Lean 4 proof of Erdős Problem 569 (`Erdos569.erdos_569` in
+> google-deepmind/formal-conjectures). Determines the exact optimal constant c_k
+> = 2k + 1 such that R(C_{2k+1}, H) <= c_k * m for every k >= 1 and every finite
+> graph H on m edges without isolated vertices, proving both the sharp lower
+> bound (via stars and blowups) and the matching upper bound by induction on m
+> using Häggkvist's path-bipartite theorem, Cambie-Freschi structural
+> reductions, and second-neighborhood analysis.
+
 **Scope.** Full. The theorem covers every odd cycle length and every
 positive $m$, so together with the $K_2$ endpoint it answers the
 problem's question for every $k$; it does not assert that the bound
@@ -86,6 +119,8 @@ $(\ell-1)m+1$ is attained for each individual $H$, which the problem
 does not ask.
 
 **Depends on.**
+[[../library/ramsey_theory/cambie_2026_general_bound_r_c_k_h/theorem_3|Theorem 3]]
+is the upper bound. Its proof uses
 [[problems/ramsey_theory/E0570/claims/1994_02_01_goddard_kleitman|Goddard and Kleitman 1994]]
 and [[problems/ramsey_theory/E0570/claims/1993_07_01_sidorenko|Sidorenko 1993]]
 ($R(C_3,H)\leq2m+1$, the preprint's Theorem 1), which the proof of Theorem 3
@@ -100,6 +135,28 @@ least four vertices (printed as an equality; the lemma uses the upper
 bound); the thesis is not held in this corpus, and its page records the
 result second-hand. The one-line endpoint deduction is made on the problem
 page and on the library's result page.
+
+**Formalization.** The
+[[../library/analysis/plby_2026_lean_proofs/erdos_569|Lean proof in Boris Alexeev's repository]]
+claims the least coefficient via the full additive estimate for every
+cycle length. The account jackanderson123456 credits OpenAI Codex with
+the adaptation of the neighborhood argument in JSP-000459. In
+[Prize.lean](https://github.com/jackanderson123456/jsp000459-lean/blob/26713d59321b0c79c8ff9716e66dcc61a3d9f45a/Prize.lean),
+`Erdos569.erdos_569` combines `ramsey_upper` with `ramsey_single_edge`.
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_569|Leung's Lean proof]]
+also takes the infimum over all positive coefficients and uses $K_2$.
+Her
+[project description](https://github.com/miraleung/formal-conjectures-proofs/blob/main/erdos-569/formalization.yaml)
+credits Theorem 3. The Palomar record lists nanoda and con-ron for its
+check of 3 December 2026. The targets and final steps were read on
+2026-12-20. No development was built or replayed here. These arguments
+do not resolve the textual objections to the preprint.
+
+**Dating.** arXiv dates v1 to 9 June 2026. The file in Alexeev's
+repository dates from 26 August UTC and was public by 23 September
+(Justin Sun Prize pull request #4268). Pull request #5633 links the
+second formalization on 22 November. Leung's registration is dated
+8 December. All three concern the answer already claimed in June.
 
 **Standing.** Claimed. The first author announced the preprint in the
 erdosproblems.com thread on 10 June 2026 as the problem's solution, and the

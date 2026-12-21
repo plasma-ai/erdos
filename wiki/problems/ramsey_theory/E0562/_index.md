@@ -9,15 +9,17 @@ tags:
 - Graph theory
 - Ramsey theory
 - Hypergraphs
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 562
 
 [[problems/ramsey_theory/_index|..]]
+
+[[problems/ramsey_theory/E0562/claims/_index|claims/]]: The 1 claim page of Problem 562, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -58,21 +60,11 @@ of exponentiations above the top term, as erdosproblems.com's picture does;
 $\mathrm{twr}_i$ with $\mathrm{twr}_1(x)=x$, so that the problem asks for
 $R_r(n)\ge\mathrm{twr}_r(c_rn)$.
 
-**Status.** Open. The search whose scope the Current assessment records found no
-proof, disproof, preprint or proof claim for the exact statement. For every
-$r\ge3$ the bounds in hand are $\log_{r-1}R_r(n)\le k_rn$ (Erdős and Rado,
-stated as 16.3 of [EHR65]) and $\log_{r-1}R_r(n)\ge\log_2(c'n^2)$. The lower
-bound comes from the stepping-up lower bound
-$R_r(n)\ge\mathrm{twr}_{r-1}(c'n^2)$, a tower one exponentiation short, which
-2025--2026 sources restate second-hand. [EHR65] states $2^{cb^2}$ for $r=3$ and,
-with proofs omitted, $\mathrm{twr}_{r-1}(\tfrac12c^{r-3}b)$ for general $r$. So
-the lower side is known only at order $\log n$, against the conjectured order
-$n$. With four colors the matching lower bound is known ([BHS25] p. 1, crediting
-the Erdős--Hajnal stepping-up construction via Graham, Rothschild and Spencer).
-erdosproblems.com's Problem 564 commentary credits the 3-uniform case to Erdős,
-Hajnal, Máté and Rado 1984 (not held). A 2025 paper published in 2026 calls
-closing the two-color gap "a major open problem". This is a bounded negative
-finding, not a certificate of openness.
+**Status.**
+[[problems/ramsey_theory/E0562/claims/2026_12_16_alweiss|Ryan Alweiss's preprint]]
+claims $\log\log R_3(n)=O((\log n)^3)$. This would refute the proposed
+order of growth at $r=3$ and hence the universal assertion.
+The preprint gives no bound for higher uniformities.
 
 **Source.** [erdosproblems.com/562](https://www.erdosproblems.com/562),
 accessed 2026-09-17: the problem page (labeled OPEN, with the erdosproblems.com
@@ -129,7 +121,7 @@ https://www.erdosproblems.com/562, accessed 2026-09-17.
   vertex online Ramsey game with applications to hypergraph Ramsey numbers.
   arXiv:2605.16607v1 (15 May 2026). Preprint; abstract only.
 
-**Formalization.** Statement only. The file
+**Formalization.** The Alweiss preprint gives no formal proof. The file
 [`ErdosProblems/562.lean`](https://github.com/google-deepmind/formal-conjectures/blob/cbee53b0ccb3bacf2d9e9b2bf2eea493a373b22c/FormalConjectures/ErdosProblems/562.lean)
 of formal-conjectures declares `erdos_562 : answer(sorry) ↔ ∀ r ≥ 3, (fun n ↦
 log^[r - 1] (hypergraphRamsey r n)) =Θ[atTop] (fun n ↦ (n : ℝ))` under `category
@@ -141,6 +133,17 @@ formalized since 30 December 2025 and no formal proof. Nothing was built or
 checked here.
 
 ## Current assessment
+
+**The claimed upper bound.**
+[[../library/ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/theorem_1_1|Theorem 1.1]]
+of the December 2026 preprint submitted by Alweiss concerns the same
+red-blue coloring of all triples. The argument by Codex refines classes
+of pairs, halving the size of the red cliques sought at each step.
+The claimed bound would give $\log_2 R_3(n)=o(n)$, where the subscript
+counts iterations. In particular the lower bound required for
+[[problems/ramsey_theory/E0564/_index|Problem 564]] would fail.
+The theorem statement was read on 2026-12-20. Its proof, in particular
+the splitting lemma underlying the refinement, has not been verified here.
 
 **The question (erdosproblems.com formulation of 2026-09-17).** The statement
 above; status OPEN; last edited 18 January 2026. The commentary attributes
@@ -232,8 +235,8 @@ preprints on the off-diagonal numbers $r_4(5,n)$ (arXiv:2604.23986, 2605.04105;
 titles only), which the Problem 564 page records. None concerns the two-color
 diagonal tower height.
 
-**Search scope.** The status rests on these routes;
-none found a proof, disproof or proof claim.
+**Search scope.** In addition to the Alweiss preprint and draft, the
+following sources were searched for the problem.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   community database record; the formal-conjectures file.
@@ -262,9 +265,15 @@ p. 1, which credits the Erdős--Hajnal stepping-up construction via Graham,
 Rothschild and Spencer (a textbook not held), and, for the 3-uniform case,
 through erdosproblems.com's Problem 564 commentary crediting [EHMR84], not held.
 (2) The range of Lemma 6 is printed "for $r>4$" while the deduction uses
-it from $r=4$ on; recorded, not corrected. (3) There is no resolving proof
-to compile; no argument here is rewritten or independently reviewed. (4)
-The Lean file is a statement, not a proof.
+it from $r=4$ on. (3) The Lean file formalizes the statement only.
+
+## Known Results
+
+The
+[[../library/ramsey_theory/erdos_1965_partition_relations_cardinal_numbers/statement_16_3|Erdős–Rado upper bound]]
+gives $\log_{r-1}R_r(n)=O_r(n)$. The claimed improvement of
+[[problems/ramsey_theory/E0562/claims/2026_12_16_alweiss|Alweiss]]
+would replace the linear bound at $r=3$ by $O((\log n)^3)$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -272,6 +281,7 @@ The Lean file is a statement, not a proof.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/_index|alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples]]
 - [[../library/ramsey_theory/bai_2026_new_tower_type_lower_bounds_hypergraph/_index|bai_2026_new_tower_type_lower_bounds_hypergraph]]
 - [[../library/ramsey_theory/bai_2026_new_tower_type_lower_bounds_hypergraph/theorem_1_2|bai_2026_new_tower_type_lower_bounds_hypergraph / theorem_1_2]]
 - [[../library/ramsey_theory/bai_2026_new_tower_type_lower_bounds_hypergraph/theorem_1_3|bai_2026_new_tower_type_lower_bounds_hypergraph / theorem_1_3]]

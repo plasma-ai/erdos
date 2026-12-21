@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 1133
@@ -34,21 +34,13 @@ $$
 \max_{x\in [-1,1]}\lvert P(x)\rvert >C.
 $$
 
-**Status.** Claimed: two manuscripts, described below, claim the assertion in
-full, and neither is reviewed or refereed. Bloom's catalog labeled the problem
-OPEN (page last edited 31 December 2025; proof-claims tab accessed 2026-10-06).
-
-The first is a note posted in the erdosproblems.com thread by Przemek Chojecki
-on 29 April 2026. It was produced with GPT-5.5 Pro, as Chojecki wrote there, and
-is hosted at ulam.ai. It derives a finite obstruction from Beurling's
-interpolation-density theorem for the Bernstein space and plants it on short
-blocks of nodes ([[problems/polynomials/E1133/claims/2026_04_29_chojecki|claim
-page]]). The second is the manuscript of Jia-Qi Yang, submitted to the
-erdosproblems.com proof-claims tab on 2026-09-13 (using GPT-6, as the tab writes
-it). It claims to prove the obstruction for sign data at any pointwise
-tolerance, with $\epsilon$ of optimal exponential order in $C$. It also claims
-the sharp coefficient $\pi/2$ on Chebyshev–Lobatto grids
-([[problems/polynomials/E1133/claims/2026_09_13_yang|claim page]]).
+**Status.** The note posted by
+[[problems/polynomials/E1133/claims/2026_04_29_chojecki|Chojecki]]
+claims the assertion by a finite obstruction to interpolation in Bernstein
+space. [[problems/polynomials/E1133/claims/2026_09_13_yang|Yang]]
+claims an exponential bound on $\epsilon$ even with sign data and a
+positive error tolerance below $1$. Two Lean developments claim the full
+qualitative assertion.
 
 The erdosproblems.com commentary credits Erdős with a weaker statement. He gives
 it as Theorem 4 of [Er67, p. 72] and says he had stated it without proof in an
@@ -68,15 +60,13 @@ https://www.erdosproblems.com/1133.
   properties of the Lagrange interpolation polynomials and some extremal
   problems. Mathematica (Cluj) 10 (33) (1968), 65-73.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1133.lean);
-the file states the problem and a weaker variant without proofs and names no
-formal proof. Its
-[commit of 8 October 2026](https://github.com/google-deepmind/formal-conjectures/blob/121d72ce6ac513360240a84cd49af59684e3f6fc/FormalConjectures/ErdosProblems/1133.lean)
-relabels the statement research solved with `answer(True)`, citing Yang's
-arXiv preprint, a formal-conjectures label change and not acceptance (Current
-assessment). The community database at teorth/erdosproblems lists the statement
-as formalized since 2026-06-08 and the problem as unformalized otherwise.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/3c015386985e74819d9e30929dda3ed181f2d08e/FormalConjectures/ErdosProblems/1133.lean)
+cites Yang's Theorem 2.1 at $\rho=0$. Both
+[[../library/polynomials/peilinliu66_dev_2026_robust_polynomial_interpolation_obstruction/erdos_1133|peilinliu66-dev]]
+and
+[[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_1133|Skyler Niedzielski]]
+claim Lean proofs of that statement in separate repositories.
 
 ## Current assessment
 
@@ -84,7 +74,7 @@ as formalized since 2026-06-08 and the problem as unformalized otherwise.
 2025).** For every $C>0$ there is $\epsilon>0$ such that, for all large $n$ and
 every $n$ nodes in $[-1,1]$, some labels in $[-1,1]$ force every polynomial of
 degree below $(1+\epsilon)n$ that matches at least $(1-\epsilon)n$ of them to
-exceed $C$ in absolute value somewhere on $[-1,1]$. OPEN. The erdosproblems.com
+exceed $C$ in absolute value somewhere on $[-1,1]$. The erdosproblems.com
 commentary credits Erdős with the weaker statement, Theorem 4 of [Er67, p.
 72], which he says he had stated without proof in an earlier paper, with
 $m=\lfloor(1+\epsilon)n\rfloor$ nodes and a polynomial of degree $n$ bounded
@@ -92,41 +82,44 @@ by $1$ at every node, and his remark in [Er67] that he could not prove the
 assertion even for $m=n$. The statement fixes no dependence of $\epsilon$ on
 $C$.
 
-**Pending claims.** Two full claims, neither reviewed nor refereed, and
-neither adopted.
-[[problems/polynomials/E1133/claims/2026_04_29_chojecki|Chojecki 2026]]: a
-note posted in the erdosproblems.com thread on 29 April 2026, produced with
-GPT-5.5 Pro as the poster wrote, which derives from Beurling's
-interpolation-density theorem for the Bernstein space a finite forbidden label
-pattern on short blocks of nodes and plants it on more than $\epsilon n$ blocks
-after the substitution $x=\cos\theta$; it gives no rate for $\epsilon$ in $C$,
-and a same-day reply reporting a tool-assisted check is not a review.
-[[problems/polynomials/E1133/claims/2026_09_13_yang|Yang 2026]]: a
-manuscript submitted to the proof-claims tab on 2026-09-13, using GPT-6 as
-the tab discloses, and posted the same day as arXiv:2609.14769, which claims
-the obstruction for sign data at any pointwise tolerance $\rho$ with
-$\epsilon$ of exponential order in $C/(1-\rho)$, shows that order optimal
-through interpolation at
-Chebyshev–Lobatto nodes, and identifies the sharp coefficient $\pi/2$ on the
-full Chebyshev–Lobatto grids, the sharp coefficient for arbitrary nodes
-being left open; it credits the earlier note for the angular reduction and
-grouping and takes its quantitative input from Olevskii and Ulanovskii. The
-derived standing is `claimed` with the claim value `proved`. Neither proof
-is compiled or reviewed in this wiki.
+**Manuscripts.**
+[[problems/polynomials/E1133/claims/2026_04_29_chojecki|Chojecki]]
+posted a note produced with GPT-5.5 Pro in the erdosproblems.com thread on
+29 April 2026. It uses Beurling's interpolation-density theorem for the
+Bernstein space to obtain a forbidden label pattern on short blocks of
+nodes. After the substitution $x=\cos\theta$ the argument places the
+pattern on more than $\epsilon n$ blocks. The note gives no rate for
+$\epsilon$ in $C$.
 
-**Formalization.** The formal-conjectures file linked above states the problem
-and a weaker variant without proofs and names no formal proof. The
-formal-conjectures commit of 8 October 2026 changes the statement's category
-from research open to research solved and its answer from `sorry` to `True`,
-citing Theorem 2.1 of Yang's arXiv preprint; this is a formal-conjectures label
-change, not a formal proof, a review or an acceptance, and Yang's claim stays
-`claimed`. No Lean development of either claim is known.
+[[problems/polynomials/E1133/claims/2026_09_13_yang|Yang]]
+submitted a manuscript to the proof-claims tab on 13 September 2026,
+disclosing use of GPT-6, and posted it the same day as arXiv:2609.14769.
+Yang claims the obstruction for sign data at any pointwise tolerance
+$0\le\rho<1$, with $\epsilon$ of optimal exponential order in $C/(1-\rho)$.
+For full Chebyshev–Lobatto grids Yang claims the sharp coefficient $\pi/2$.
+The corresponding coefficient for arbitrary nodes is left open. Yang
+credits the earlier note for the angular reduction and grouping and uses
+a quantitative estimate of Olevskii and Ulanovskii.
+
+**Lean proofs.** The September development by peilinliu66-dev follows the
+two manuscripts in passing from a finite obstruction to groups of points in
+angular coordinates. Niedzielski's December proof uses a spectral argument
+for a Chebyshev evaluation matrix. Both state the qualitative conclusion for
+real polynomials, with repeated nodes allowed. This suffices for complex
+polynomials as well. Taking the real part preserves every exact match to a
+real label and cannot increase the degree or the norm. Neither statement
+asserts Yang's quantitative results.
 
 **Search scope.** The erdosproblems.com problem page, its thread (three posts by
 2026-10-07, of 29 April and 13 September 2026), and its proof-claims tab with
 Yang's claim; the community database at teorth/erdosproblems; the
 formal-conjectures file at the pinned commit; the note at ulam.ai through
-its card and Yang's manuscript at its pinned commit.
+its card and Yang's manuscript at its pinned commit. On 20 December 2026
+the two Lean statements and selected proof steps, Justin Sun Prize
+submission 4589 and the Palomar record for Niedzielski's development were
+also read. Neither Lean proof was built or replayed here and neither
+manuscript's proof was independently verified here.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -134,6 +127,8 @@ its card and Yang's manuscript at its pinned commit.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_1133|niedzielski_2026_formal_conjectures_proofs / erdos_1133]]
 - [[../library/polynomials/anon_2026_bernstein_density_proof_erdos_s_robust/_index|anon_2026_bernstein_density_proof_erdos_s_robust]]
 - [[../library/polynomials/anon_2026_bernstein_density_proof_erdos_s_robust/lemma_3_2|anon_2026_bernstein_density_proof_erdos_s_robust / lemma_3_2]]
 - [[../library/polynomials/anon_2026_bernstein_density_proof_erdos_s_robust/lemma_4_1|anon_2026_bernstein_density_proof_erdos_s_robust / lemma_4_1]]
@@ -143,5 +138,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/polynomials/erdos_1967_problems_results_convergence_divergence_properties_lagrange/conjecture_p72|erdos_1967_problems_results_convergence_divergence_properties_lagrange / conjecture_p72]]
 - [[../library/polynomials/erdos_1967_problems_results_convergence_divergence_properties_lagrange/theorem_3|erdos_1967_problems_results_convergence_divergence_properties_lagrange / theorem_3]]
 - [[../library/polynomials/erdos_1967_problems_results_convergence_divergence_properties_lagrange/theorem_4|erdos_1967_problems_results_convergence_divergence_properties_lagrange / theorem_4]]
+- [[../library/polynomials/peilinliu66_dev_2026_robust_polynomial_interpolation_obstruction/_index|peilinliu66_dev_2026_robust_polynomial_interpolation_obstruction]]
+- [[../library/polynomials/peilinliu66_dev_2026_robust_polynomial_interpolation_obstruction/erdos_1133|peilinliu66_dev_2026_robust_polynomial_interpolation_obstruction / erdos_1133]]
 
 <!-- END problem library links -->

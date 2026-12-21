@@ -1,10 +1,10 @@
 ---
 name: problems/additive_combinatorics/E0335/claims
-desc: The 1 claim page of Problem 335, one per claimant's result; the problem's standing derives from them.
+desc: The 2 claim pages of Problem 335, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/additive_combinatorics/E0335/claims
@@ -15,5 +15,8 @@ updated: 2026-10-11T22:24:14Z
 of the pairs with $d(A+B)=d(A)+d(B)$, among those with $d(A)>0$, $d(A)+d(B)<1$
 and $B$ meeting every residue class: lifts of parallel Bohr intervals, or a
 degenerate case.
+
+[[problems/additive_combinatorics/E0335/claims/2026_11_12_howe_huffman_kohlmeyer_kruer|2026_11_12_howe_huffman_kohlmeyer_kruer]]: Claims an unrestricted criterion using a modular infimum and three
+alternatives, two of which test densities of exceptional sums.
 
 ***

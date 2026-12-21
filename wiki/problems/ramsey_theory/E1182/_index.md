@@ -2,23 +2,24 @@
 name: problems/ramsey_theory/E1182
 title: Problem 1182
 desc: |
-  Asks to estimate the largest edge counts of connected graphs $G$ on $n$
-  vertices with $R(K_3,G)=2n-1$. A 1996 preprint claims a linear threshold for
-  all such graphs, a negative answer to the closing question.
+  Asks how many edges some or every connected graph on $n$ vertices
+  can have while retaining Ramsey number $2n-1$ against a triangle.
+  The universal threshold is linear. Two claims would give the order
+  of the largest example.
 tags:
 - Graph theory
 - Ramsey theory
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 1182
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E1182/claims/_index|claims/]]: The 5 claim pages of Problem 1182, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E1182/claims/_index|claims/]]: The 7 claim pages of Problem 1182, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -55,48 +56,25 @@ held). Chvátal's bound has no claim page: the 1980 bound $(17n+1)/15$ supersede
 it for every $n\ge4$, and for $n\le3$ the 1980 table gives the exact values, so
 it settles nothing the 1980 page does not.
 
-**Status.** Claimed: Qiyuan Gu's pending full claim, described below, asserts
-that $f(n)$ has order $n^{3/2}(\log n)^{1/2}$. The erdosproblems.com label was
-OPEN, a label that attaches to the estimation problem. Subject to Brandt's
-pending bound, $F(n)$ is known to within a constant factor, between $17n/15$ and
-$84n$ for large $n$, but not asymptotically. $f(n)$ is not known to within a
-constant factor. Its bounds are $n^{3/2}(\log n)^{1/2}$ and $n^{3/2}\log n$ up
-to constants, a factor $(\log n)^{1/2}$ apart. Two proof claims of September
-2026 on the erdosproblems.com tab are recorded on their claim pages. One is a
-full claim by Qiyuan Gu asserting the order of $f(n)$
-([[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Gu 2026]]). The other is a
-partial claim by Pravar Kataria tightening the constants for $F(n)$
-([[problems/ramsey_theory/E1182/claims/2026_09_28_kataria|Kataria 2026]]). Both
-are unreviewed. The closing question has the answer no if a 1996 preprint of
-Brandt is right that $F(n)<84n$ for all large $n$, since then $F(n)/n$ is
-bounded. The source is a preprint (Freie Universität Berlin, Preprint A 96-24),
-read in a converted copy that the library does not hold. The erdosproblems.com
-commentary says that it answers the final question in the negative, but it does
-so under the label OPEN, which is not acceptance. So the bound is a pending
-partial claim, and the pending negative answer to the closing question is
-recorded here. The bounds the sources state are
+**Status.** The answer to the closing question is no.
+[[problems/ramsey_theory/E1182/claims/2007_03_21_nikiforov_rousseau|Nikiforov and Rousseau]]
+give counterexamples with $50n$ edges for all sufficiently large $n$.
+Together with the lower bounds of
+[[problems/ramsey_theory/E1182/claims/1980_01_01_burr_erdos_faudree_rousseau_schelp|Burr, Erdős, Faudree, Rousseau and Schelp]]
+and the consequence of
+[[problems/ramsey_theory/E1182/claims/2007_06_27_sudakov|Sudakov's theorem]]
+for $f$, the published bounds give
 
 $$
-\frac{17n+1}{15}\le F(n)<84n,\qquad
-An^{3/2}(\log n)^{1/2}<f(n)<Bn^{5/3}(\log n)^{2/3},
+\frac{17n+1}{15}\le F(n)<50n,\qquad
+An^{3/2}\sqrt{\log n}<f(n)\le Bn^{3/2}\log n
 $$
 
-with the lower bound on $F$ for all $n\ge4$ and the other three for large $n$.
-The sources are Burr, Erdős, Faudree, Rousseau and Schelp 1980 (Ars Combin.,
-refereed), an accepted partial claim on
-[[problems/ramsey_theory/E1182/claims/1980_01_01_burr_erdos_faudree_rousseau_schelp|its claim page]],
-and Brandt 1996, a preprint. Brandt's bound and the erdosproblems.com note on it
-are recorded on
-[[problems/ramsey_theory/E1182/claims/1996_12_01_brandt|its claim page]]. The
-upper bound on $f(n)$ is superseded by Sudakov's theorem of 2007 (SIAM J.
-Discrete Math., refereed). That paper is not held, and its statement is used as
-its arXiv abstract gives it. For $s\ge3$, every graph $G$ with $m$ edges has
-$R(K_s,G)\ge c(m/\log m)^{(s+1)/(s+3)}$. Take $s=3$ and a connected $n$-vertex
-graph $G$ with $f(n)$ edges and $R(K_3,G)=2n-1$. Then
-$c(f(n)/\log f(n))^{2/3}\le2n-1$, whence $f(n)=O(n^{3/2}\log n)$. The exponents
-meet, and the gap is the factor $(\log n)^{1/2}$. The bound is recorded as an
-accepted partial claim on
-[[problems/ramsey_theory/E1182/claims/2007_06_27_sudakov|its claim page]].
+for some $A,B>0$ and all sufficiently large $n$. Thus $F(n)=\Theta(n)$.
+[[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Gu]]
+and [[problems/ramsey_theory/E1182/claims/2026_11_28_liesegang|Liesegang]]
+each claim $f(n)=\Theta(n^{3/2}\sqrt{\log n})$, which would close the
+remaining factor of $\sqrt{\log n}$.
 
 **Source.** [erdosproblems.com/1182](https://www.erdosproblems.com/1182),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -157,20 +135,22 @@ accessed 2026-09-18.
   $R(K_s,G)\ge c(m/\log m)^{(s+1)/(s+3)}$ for every graph $G$ with $m$ edges,
   $s\ge3$, as the abstract states it; the paper is not held and its proof is not
   checked.
+- [NR09] Nikiforov, V. and Rousseau, C. C., Ramsey goodness and beyond.
+  Combinatorica 29 (2009), 227–262, DOI 10.1007/s00493-009-2409-2.
+  [[../library/ramsey_theory/nikiforov_rousseau_2009_ramsey_goodness_beyond/_index|Library card]].
 - [BBH98] Brandt, S., Brinkmann, G. and Harmuth, T., All Ramsey numbers
   $r(K_3,G)$ for connected graphs of order 9. Electron. J. Combin. 5 (1998),
   R7. Not held; a lead cited in the thread comment of 28 September 2026 for
   the exact values of both functions through $n=12$.
 
-**Formalization.** None found. No file for this problem exists in
-google-deepmind/formal-conjectures (main, fetched 2026-09-18T10:41:20Z;
-[the directory `FormalConjectures/ErdosProblems/`](https://github.com/google-deepmind/formal-conjectures/tree/62fbe629b211d6b14ce65c56df0ec92866d2af42/FormalConjectures/ErdosProblems),
-673 entries, was listed in full), and the community database
-([teorth/erdosproblems](https://github.com/teorth/erdosproblems/blob/5466d4a29b4971ce39df3a41e3b618d853d3ec3a/data/problems.yaml))
-records the problem open (last updated 7 March 2026), not formalized, with no
-formal proof. erdosproblems.com's "Formalised statement?" indicator reads "No".
-The proof claim below says a Lean formalization was generated; its Zenodo record
-carries it, Gu's claim page links it, and it has not been built here.
+**Formalization.** The
+[Formal Conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1182.lean)
+(read 2026-12-20) links parts (i)–(iii) to
+[Liesegang's Lean development](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000021&version=1).
+The tree theorem and $F(n)\ge n-1$ link to
+[Skyler Niedzielski's registration](https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000011&version=1).
+Gu's own formalization assumes the concentration estimates specified on
+p. 10 of the Hexagon version. No Lean development was built here.
 
 ## Current assessment
 
@@ -204,7 +184,7 @@ holds, and on p. 34: "Clearly $f(n)\ge F(n)$. It seems certain that
 $f(n)/F(n)\to\infty$, $F(n)/n\to\infty$. We have no idea of the true order of
 magnitude of $F(n)$ and $f(n)$." This is the erdosproblems.com key [Er78, p.
 33]; the closing question of erdosproblems.com is the second of Erdős's 1978
-expectations, which Brandt's pending bound would refute. The 1978 lower bound
+expectations, refuted for connected graphs by [NR09]. The 1978 lower bound
 $cn\log n/\log\log n$ for $f(n)$ carries no reference and was superseded
 in 1980. The 1980 paper then defines the connected versions, tabulates the small
 values and proves the bounds below, and singles out the same question in its
@@ -223,28 +203,23 @@ large, $F(n)<(27/4+\varepsilon)n(\log n)^2$, from a $K_l$ with a path attached
 and Spencer's lower bound $r(K_3,K_t)\ge(1/27-o(1))(t/\ln t)^2$
 ([[../library/ramsey_theory/spencer_1977_asymptotic_lower_bounds_ramsey_functions/theorem_2_1|Theorem 2.1]]
 of [Sp77], printed p. 72; the paper credits the order to Erdős and the constant
-is its own). erdosproblems.com's $(27/4+o(1))$ is the same statement. Brandt's
+is its own). The site's $(27/4+o(1))$ is the same upper bound.
+
+[[../library/ramsey_theory/nikiforov_rousseau_2009_ramsey_goodness_beyond/theorem_5_1|Theorem 5.1]]
+of [NR09] implies the linear bound. Almost all connected 100-regular
+graphs $G$ of order $n$ have $R(K_3,G)>2n-1$. Each has $50n$ edges, so
+$F(n)\le50n-1$ for all large $n$. The paper proves non-goodness using
+the expansion of random regular graphs and a balanced blow-up of $C_5$.
+The inequality for $F$ is a deduction here.
+
+[[problems/ramsey_theory/E1182/claims/1996_12_01_brandt|Brandt's earlier preprint]]
+claims a similar
 [[../library/ramsey_theory/brandt_1996_expanding_graphs_ramsey_numbers/bound_p7|bound]]
-(preprint pp. 4 and 7--8): $F(n)<84n$ for all sufficiently large $n$, because
-for almost every $d$-regular graph $H$ of order $n$ with $d\ge168$ one has
-$r(K_3,H)>2n$, and such graphs are connected with $84n$ edges. The argument (a
-lexicographic product $C_5[\overline{K_r}]$ whose complement cannot contain a
-well-expanding graph) is recorded for structure only and not checked; its input
-on the expansion of random regular graphs is the preprint's Theorem 3. So, if
-Brandt's bound holds, $17/15\le\liminf F(n)/n$ and $\limsup F(n)/n\le84$: the
-answer to "is it true that $F(n)/n\to\infty$?" is no. Brandt adds, without
-proof, that a refined analysis "not presented here" gives $F(n)/n<11.75$, that
-the author expects $2<F(n)/n<6$ for large $n$, and that computer experiments
-suggest $F(n)/n>3/2$ for larger $n$; these are the author's remarks and not
-results. The erdosproblems.com label OPEN belongs to the estimation problem, and
-the pending negative answer to the closing question is recorded in the Status
-paragraph above. Brandt's bound has no acceptance evidence: the
-erdosproblems.com commentary (updated April 2026) notes it under the label OPEN,
-which is not acceptance, and no refereed version, citation with a proof check or
-independent review was found, so the preprint qualification applies to this half
-of the account; the claim page
-[[problems/ramsey_theory/E1182/claims/1996_12_01_brandt|Brandt 1996]] records
-the bound as a pending partial claim.
+on pp. 4 and 7–8. Taking $d=168$ in the regular graph construction gives
+$F(n)<84n$ for large $n$. The paper also mentions a refinement to
+$F(n)/n<11.75$ without proof and suggests $2<F(n)/n<6$ eventually.
+The preprint's expansion argument remains unchecked here. The negative
+answer follows independently from [NR09].
 
 **The threshold for some graph, $f(n)$.**
 [[../library/ramsey_theory/burr_1980_extremal_problem_generalized_ramsey_theory/theorem_2|Theorem 2]]
@@ -302,25 +277,25 @@ fails for almost every $d$-regular graph once $d$ is large enough in terms
 of $G$) refute three goodness conjectures of Burr and of Burr and Erdős and are the
 context of the paper's bound, not this problem.
 
-**Unreviewed full claim (September 2026).** The erdosproblems.com proof-claim
-tab carries a full claim by Qiyuan Gu, submitted 10 September 2026, which
-erdosproblems.com has not examined. Its manuscript, a Zenodo record, asserts
-that the least $R(K_3,G)$ over graphs $G$ with $m$ edges has order
-$m^{2/3}/(\log m)^{1/3}$, which the claimant attributes to Sudakov as a
-conjecture, by the early triangle-free process with a martingale estimate and a
-passage to subgraphs, and deduces $f(n)=\Theta(n^{3/2}(\log n)^{1/2})$ for this
-problem, which with $F(n)=\Theta(n)$ the claimant counts as determining both
-orders. Its notes say that GPT-6 Astra proposed the proofs and generated a Lean
-formalization, which the Zenodo record carries and the claim page links. The
-manuscript is not compiled here; the claim has no comments, and the
-erdosproblems.com label and commentary are unchanged. It is recorded on
-[[problems/ramsey_theory/E1182/claims/2026_09_10_gu|its claim page]], whose
-pending full claim gives the frontmatter its `claimed` standing; it is not
-accepted by erdosproblems.com or by a named mathematician, and nothing here
-depends on it. If correct it would close the factor $(\log n)^{1/2}$ that
-Sudakov's upper bound leaves above the 1980 lower bound, showing that lower
-bound to be of the right order; the Zenodo record's related identifiers cite
-[Su07].
+**Claims for both orders.** On 10 September 2026
+[[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Qiyuan Gu]]
+submitted a proof claim to erdosproblems.com. The Hexagon version of
+7 December gives the claimed estimate for $f$ in
+[[../library/ramsey_theory/gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges/corollary_6|Corollary 6]].
+The argument takes the order of $F$ from the literature. For $f$ it uses
+a lower bound on the least $R(K_3,G)$ over graphs $G$ with $m$ edges,
+of order $m^{2/3}/(\log m)^{1/3}$.
+
+[[problems/ramsey_theory/E1182/claims/2026_11_28_liesegang|Liesegang's November claim]]
+also uses the triangle-free process to bound
+[[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_i|the maximum]].
+The README credits the September argument and reports formal proofs of
+the concentration estimates. The registration also covers
+[[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_ii|the universal threshold]]
+and
+[[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_iii|the negative answer]].
+Palomar records a mechanical check on 28 November. The README reports
+that the mathematics had no human review.
 
 **Unreviewed partial claim (September 2026).** The tab also carries a
 partial claim by Pravar Kataria, submitted 29 September 2026 with a note
@@ -337,9 +312,8 @@ is recorded, with its provenance, on
 the erdosproblems.com label was unchanged (OPEN; page last edited 11 April
 2026), and nothing here adopts the claim.
 
-**Search scope.** None of the routes below found a bound
-on $F(n)$ or $f(n)$ improving those above in a refereed source, a journal
-version of Brandt's preprint, or a dispute of its bound.
+**Search scope (September 2026).** The searches below found no journal
+version of Brandt's preprint or dispute of its bound.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   full directory listing of formal-conjectures (no file for this problem); the
@@ -368,15 +342,12 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X, Semantic Scholar. Not held:
 [Cl77], [FRS], Chvátal's tree theorem, [Su07], [BBH98], the Zenodo manuscript of
 the proof claim.
 
-**Remaining gaps.** (1) The orders of magnitude of both functions are open:
-$F(n)$ between $17n/15$ and $84n$, $f(n)$ between $n^{3/2}(\log n)^{1/2}$ and
-$n^{3/2}\log n$ up to constants, the upper bound from a refereed paper not held
-and known from its abstract. (2) Brandt's bound, the source of the negative
-answer, is a pending claim, a preprint with no refereed version; its expansion
-input (the preprint's Theorem 3) is unchecked. (3) Theorem 3 of [BEFRS80] is
-unproved in the paper, and the small values for $n=5,6$ rest on papers not held.
-(4) The two 2026 proof claims are unreviewed. (5) Proof coverage: claims checked
-only; no proof here is rewritten or independently reviewed.
+**Remaining gaps.** The leading constant for $F(n)$ is unknown.
+The published estimates here leave a factor $\sqrt{\log n}$ for $f(n)$.
+Neither claimed resolution of this gap has been independently verified
+here. Sudakov's bound was read in the abstract, and the statement of
+[NR09] in both arXiv versions. Theorem 3 of [BEFRS80] has no proof in
+that paper. The small values for $n=5,6$ rest on papers not held.
 
 <!-- BEGIN problem library links -->
 
@@ -399,6 +370,15 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/burr_1980_extremal_problem_generalized_ramsey_theory/theorem_1|burr_1980_extremal_problem_generalized_ramsey_theory / theorem_1]]
 - [[../library/ramsey_theory/burr_1980_extremal_problem_generalized_ramsey_theory/theorem_2|burr_1980_extremal_problem_generalized_ramsey_theory / theorem_2]]
 - [[../library/ramsey_theory/burr_1980_extremal_problem_generalized_ramsey_theory/theorem_3|burr_1980_extremal_problem_generalized_ramsey_theory / theorem_3]]
+- [[../library/ramsey_theory/gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges/_index|gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges]]
+- [[../library/ramsey_theory/gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges/corollary_6|gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges / corollary_6]]
+- [[../library/ramsey_theory/gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges/theorem_1|gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges / theorem_1]]
+- [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/_index|liesegang_2026_erdos_problem_1182_lean]]
+- [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_i|liesegang_2026_erdos_problem_1182_lean / part_i]]
+- [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_ii|liesegang_2026_erdos_problem_1182_lean / part_ii]]
+- [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_iii|liesegang_2026_erdos_problem_1182_lean / part_iii]]
+- [[../library/ramsey_theory/nikiforov_rousseau_2009_ramsey_goodness_beyond/_index|nikiforov_rousseau_2009_ramsey_goodness_beyond]]
+- [[../library/ramsey_theory/nikiforov_rousseau_2009_ramsey_goodness_beyond/theorem_5_1|nikiforov_rousseau_2009_ramsey_goodness_beyond / theorem_5_1]]
 - [[../library/ramsey_theory/spencer_1977_asymptotic_lower_bounds_ramsey_functions/_index|spencer_1977_asymptotic_lower_bounds_ramsey_functions]]
 - [[../library/ramsey_theory/spencer_1977_asymptotic_lower_bounds_ramsey_functions/theorem_1_1|spencer_1977_asymptotic_lower_bounds_ramsey_functions / theorem_1_1]]
 - [[../library/ramsey_theory/spencer_1977_asymptotic_lower_bounds_ramsey_functions/theorem_2_1|spencer_1977_asymptotic_lower_bounds_ramsey_functions / theorem_2_1]]

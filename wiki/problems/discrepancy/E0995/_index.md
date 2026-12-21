@@ -13,14 +13,15 @@ claim: disproved
 parts:
 - example
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 995
 
 [[problems/discrepancy/_index|..]]
 
-[[problems/discrepancy/E0995/claims/_index|claims/]]: The 1 claim page of Problem 995, one per claimant's result; the problem's standing derives from them.
+[[problems/discrepancy/E0995/claims/_index|claims/]]: The 4 claim pages of Problem 995, one per claimant's result.
+The problem's standing derives from them.
 
 ***
 
@@ -37,17 +38,14 @@ $$
 \sum_{1\leq k\leq N}f(\{ \alpha n_k\})=o(N\sqrt{\log\log N})?
 $$
 
-**Formulation.** The second question is the part `example`. The first asks for an estimate of the growth with no target rather than
-a definite question, so it is open-ended: it is not a part, and it never blocks the standing. The
-second, the example the statement names, asks yes or no, so it is definite.
+**Formulation.** The estimate of growth has no prescribed target. The
+example is the sole definite question, labeled `example`.
 
-**Status.** Claimed. The definite little-o question is answered negatively by
-[[problems/discrepancy/E0995/claims/2026_04_20_ho|Ho's claimed $p=2$ result]],
-whose project acceptance is pending.
-Its whole proof and the exact catalog consequence have an independent
-examination and a separate passing grade. This is the statement's sole
-definite part; the request to estimate growth without a specified target
-remains in the discussion below. Credit for the counterexample is Ho's.
+**Status.** Applying the divergence theorem in Quas and Wierdl's 2004
+preprint to the doubling map gives a negative answer. Their results give
+the universal bound $o(N\sqrt{\log N})$ and counterexamples to every
+prescribed smaller scale. Ho gives a separate explicit construction.
+Mira Leung and Sigurd Høystad claim Lean disproofs.
 
 **Source.** [erdosproblems.com/995](https://www.erdosproblems.com/995), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #995,
@@ -60,35 +58,46 @@ https://www.erdosproblems.com/995.
 - [Er64b] Erdős, P., Problems and results on diophantine approximations.
   Compositio Math. (1964), 52-65.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/995.lean).
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/995.lean)
+uses a mean-zero function. The account peilinliu66-dev claims
+[[../library/analysis/peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization/full_resolution|a formalization of Ho's example]].
+[[problems/discrepancy/E0995/claims/2026_12_05_leung|Leung]] claims
+the negation of the universal estimate.
+[[problems/discrepancy/E0995/claims/2026_12_08_hoystad|Høystad]] also
+claims the sharp upper and lower estimates. Skyler Niedzielski's
+[Palomar abstract](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000008&version=1)
+of 15 December 2026 lists a formalization of Erdős's 1949 lower estimate.
 
 ## Current assessment
 
-Ho's Theorem 1.6 at $p=2$ supplies a single real mean-zero $L^2$ function,
-a factor-two lacunary integer sequence and a common full-measure set on which
-the positive limsup after division by $N(\log N)^{1/2-\varepsilon}$ is
-infinite for every $\varepsilon>0$. The choice $\varepsilon=1/4$ refutes the
-displayed $o(N\sqrt{\log\log N})$ question for the same pair.
-The [whole-proof review](claims/evidence/verify/ho_theorem_1_6/report.md)
-and its [independent PASS grade](claims/evidence/verify/ho_theorem_1_6/grading.md)
-cover both conclusions. The exact frozen extracts and print witness are
-retained with their qualifications on the claim page.
+[[problems/discrepancy/E0995/claims/2004_08_31_quas_wierdl|Quas and Wierdl's Theorem B(2)]]
+allows any aperiodic measure-preserving map at times $2^j$. For the
+doubling map, those iterates give the lacunary dilates $2^{2^j}$.
+For every positive $M_N=o(N\sqrt{\log N})$ the theorem supplies an
+$f\in L^2$ whose sums divided by $M_N$ have infinite positive limsup
+almost everywhere. In particular $M_N=N\sqrt{\log\log N}$ for large
+$N$ gives a counterexample, even after subtracting the mean of $f$.
 
-The reviewed scope is the $p=2$ construction and this definite consequence;
-project acceptance remains pending.
-The all-$p$ theorem, Remark 7.1's upper bound and the wider growth
-interpretation remain source-reported. In particular, the request to estimate
-growth is not assigned an extra definite target. Comparing the source's
-lower bounds with Erdős's reported upper bound motivates the scale
-$N(\log N)^{1/2+o(1)}$ in the worst case, but that broader comparison has
-no independent whole-proof acceptance here.
+For the universal upper bound apply their
+[[../library/analysis/quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages/theorem_2_3|Theorem 2.3]]
+to $|f|$ and the first $2^t$ positive integer dilates with weight
+$t^{-1/2}$. The sum of the absolute values is $o(2^t\sqrt t)$ almost
+everywhere. For $2^{t-1}<N\le2^t$ this gives $o(N\sqrt{\log N})$
+by monotonicity. The lower example can depend on the smaller scale.
 
-The grade discloses the internal processing of boundary-page text and rules
-it immaterial because no neighboring mathematical content reached the
-reviewer's displayed inputs or supplied an attack direction. It also retains
-the nonconsumed (3.8) transcription discrepancy. These qualifications are part
-of the filed examination and grade.
+[[problems/discrepancy/E0995/claims/2026_04_20_ho|Ho's construction]]
+uses a single mean-zero function and a sequence with successive ratios
+at least two. Almost everywhere, the positive limsup after division by
+$N(\log N)^{1/2-\varepsilon}$ is infinite for every $\varepsilon>0$.
+Taking $\varepsilon=1/4$ suffices for the displayed question.
+
+The [independent examination](claims/evidence/verify/ho_theorem_1_6/report.md)
+and [passing grade](claims/evidence/verify/ho_theorem_1_6/grading.md)
+cover Ho's $p=2$ construction and this consequence. The reading on
+2026-12-20 covered the Quas--Wierdl preprint statements, Koch's Theorem 1,
+the Lean statements above and Niedzielski's abstract. It included no
+journal comparison or Lean replay.
 
 ## Known Results
 
@@ -99,20 +108,28 @@ infinitely often, and proved that for every lacunary sequence and every
 $f\in L^2$ the sums are $o(N(\log N)^{1/2+\epsilon})$ for almost all
 $\alpha$; in [Er64b] he thought the lower bound closer to the truth.
 
-Ho (arXiv:2604.18535, Theorem 1.6 and Remark 7.1 of v2) states, for each
-$2\le p<\infty$, a mean-zero $f\in L^p$ and a lacunary sequence with
-$n_{j+1}/n_j\ge2$ whose partial sums exceed $N(\log N)^{1/p-\varepsilon}$
-infinitely often almost everywhere, against the elementary upper bound
-$O(N(\log N)^{1/p+\varepsilon})$ valid for every increasing sequence; at
-$p=2$ this refutes the $o(N\sqrt{\log\log N})$ example and shows Erdős's
-upper bound sharp up to the $\varepsilon$ gap as a source-reported comparison.
-Only the $p=2$ lower construction and little-o refutation have the filed
-independent examination and passing grade; project acceptance is pending. See
-[[problems/discrepancy/E0995/claims/2026_04_20_ho|the claim page]] and the
-[[../library/analysis/ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike/_index|library card]].
+Quas and Wierdl's
+[[../library/analysis/quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages/_index|preprint]]
+of 31 August 2004 gives the sharp scale by the specialization above.
+The journal article appeared online in 2009.
 
+Ho's
+[[../library/analysis/ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike/_index|preprint]],
+arXiv:2604.18535v2, Theorem 1.6, states the lower construction for all
+$2\le p<\infty$ with exponent $1/p-\varepsilon$. Remark 7.1 states the
+upper bound $O(N(\log N)^{1/p+\varepsilon})$ for increasing sequences.
+The
+[[research/graph_ramsey_interfaces/probability_and_growth_interfaces|growth comparison]]
+details the consequence for the example at $p=2$.
 
-The [[research/graph_ramsey_interfaces/probability_and_growth_interfaces|growth-comparison account]] writes out the $\varepsilon=1/4$ implication, including centering and lacunarity. The claim page holds the independent whole-proof review and passing grade for the source specialization and this consequence; project acceptance is pending.
+Bennet Luis Koch's
+[[../library/analysis/koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995/theorem_1|Theorem 1]]
+of 30 November 2026 claims a refinement. Even with every ratio
+$n_{j+1}/n_j$ confined to any prescribed interval
+$[\lambda,\Lambda]$ with $1<\lambda<\Lambda<\infty$, each positive
+$M_N=o(N\sqrt{\log N})$ admits a centered $L^2$ example whose sums
+divided by $M_N$ have limsup $+\infty$ and liminf $-\infty$ almost
+everywhere.
 
 <!-- BEGIN problem library links -->
 
@@ -125,6 +142,19 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/analysis/erdos_1949_strong_law_large_numbers/remark_p52|erdos_1949_strong_law_large_numbers / remark_p52]]
 - [[../library/analysis/erdos_1949_strong_law_large_numbers/theorem_1|erdos_1949_strong_law_large_numbers / theorem_1]]
 - [[../library/analysis/ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike/_index|ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike]]
+- [[../library/analysis/hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale/_index|hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale]]
+- [[../library/analysis/hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale/erdos995_disproof|hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale / erdos995_disproof]]
+- [[../library/analysis/hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale/erdos995_erdos_lower_bound|hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale / erdos995_erdos_lower_bound]]
+- [[../library/analysis/hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale/erdos995_general_lower|hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale / erdos995_general_lower]]
+- [[../library/analysis/hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale/erdos995_sharp_upper|hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale / erdos995_sharp_upper]]
+- [[../library/analysis/koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995/_index|koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995]]
+- [[../library/analysis/koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995/theorem_1|koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995 / theorem_1]]
+- [[../library/analysis/peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization/_index|peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization]]
+- [[../library/analysis/peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization/full_resolution|peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization / full_resolution]]
+- [[../library/analysis/quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages/_index|quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages]]
+- [[../library/analysis/quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages/theorem_2_3|quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages / theorem_2_3]]
+- [[../library/analysis/quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages/theorem_b|quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages / theorem_b]]
 - [[../library/discrepancy/erdos_1964_problems_results_diophantine_approximations/_index|erdos_1964_problems_results_diophantine_approximations]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_995|leung_2026_formal_conjectures_proofs / erdos_995]]
 
 <!-- END problem library links -->

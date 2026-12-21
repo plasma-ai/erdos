@@ -10,14 +10,15 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 117
 
 [[problems/group_theory/_index|..]]
 
-[[problems/group_theory/E0117/claims/_index|claims/]]: The 1 claim page of Problem 117, one per claimant's result; the problem's standing derives from them.
+[[problems/group_theory/E0117/claims/_index|claims/]]: The 3 claim pages of Problem 117, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -27,12 +28,11 @@ be covered by at most $h(n)$ many Abelian subgroups.
 
 Estimate $h(n)$ as well as possible.
 
-**Status.** Claimed: the erdosproblems.com proof-claims tab carries one full
-proof claim, submitted 18 August 2026 by Guillaume Lecomte. It claims that
-$\log_2 h(n)=n/2+o(n)$, so $h(n)^{1/n}\to\sqrt{2}$. It is recorded as a pending
-claim on
-[[problems/group_theory/E0117/claims/2026_08_18_lecomte|its claim page]]. The
-erdosproblems.com label was OPEN (page last edited 23 January 2026).
+**Status.** Claimed. Guillaume Lecomte claims
+[[problems/group_theory/E0117/claims/2026_11_11_lecomte|the exact value]]
+for every positive integer. It is $1$ for $n=1,2$, $n$ for $3\le n\le6$,
+$10$ for $n=7,8$, and $1+2^{\lfloor(n-1)/2\rfloor}$ for $n\ge9$ in
+his formula.
 
 **Source.** [erdosproblems.com/117](https://www.erdosproblems.com/117), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #117,
@@ -46,33 +46,54 @@ https://www.erdosproblems.com/117.
 - [Py87] Pyber, L., The number of pairwise noncommuting elements and the index
   of the centre in a finite group. J. London Math. Soc. (2) (1987), 287-295.
 
-**Formalization.** None recorded.
+**Formalization.** The Lean developments by
+[[../library/analysis/plby_2026_lean_proofs/erdos_117|Boris Alexeev]]
+and
+[[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/_index|haoruilee]]
+address Lecomte's asymptotic estimate. Neither gives the general exact
+formula.
 
 ## Current assessment
 
-The erdosproblems.com formulation asks to estimate $h(n)$, the least number such
-that every group in which any $n+1$ elements include two distinct commuting ones
-is a union of at most $h(n)$ Abelian subgroups. The known bounds are
-exponential: Pyber [Py87] proved $c_1^n<h(n)<c_2^n$ for absolute constants
-$c_2>c_1>1$, the upper bound through the theorem that a finite group with at
-most $n$ pairwise non-commuting elements has center of index at most $c^n$, and
-the lower bound, which Erdős [Er97f] attributes to Isaacs, from extraspecial
-$2$-groups; the library card is
-[[../library/group_theory/pyber_1987_number_pairwise_non_commuting_elements_index/_index|Pyber 1987]].
-The base of the exponential was left open there.
+Write $\omega(G)$ for the greatest size of a pairwise noncommuting set.
+Lecomte first claimed
+[[problems/group_theory/E0117/claims/2026_08_18_lecomte|the sharp growth rate]]
+$h(n)^{1/n}\to\sqrt2$, then
+[[problems/group_theory/E0117/claims/2026_10_12_lecomte|the exact value from 63 onward]].
+His
+[[../library/group_theory/lecomte_2026_abelian_covers_index_centre_group/theorem_1_1|November theorem]]
+claims the full formula above. For $n\ge9$ he identifies the extremizers
+up to isoclinism with extraspecial $2$-groups of order
+$2^{1+2\lfloor(n-1)/2\rfloor}$. The upper bound compares covers and
+noncommuting sets in fibers of a quotient. Passing to finite isoclinic
+representatives includes infinite groups.
 
-One pending full claim,
-[[problems/group_theory/E0117/claims/2026_08_18_lecomte|Lecomte 2026]], asserts
-the sharp rate $\log_2 h(n)=n/2+O(\sqrt{n}(\log(n+2))^3)$, with the lower bound
-from extraspecial $2$-groups and the upper bound from a $p$-group analysis
-through alternating forms, Sylow decomposition and a reduction to the
-centralizer of the derived subgroup. It is unreviewed and unpublished, so the
-derived standing is claimed, with claim value answered since the problem asks
-for an estimate. Should the claim be accepted, the question would be answered at
-the level of the exponential rate; the error term would remain a further
-estimate. The search behind this account covered the erdosproblems.com page, its
-discussion thread, Zenodo and arXiv on 2026-10-07, and the erdosproblems.com
-proof-claims thread.
+For $n\ge3$ Lecomte also claims $h(n)=1+\sqrt{\zeta(n)}$, where
+$\zeta(n)$ is the maximum of $[G:Z(G)]$ under $\omega(G)\le n$. Only
+the comparison with $\zeta$ uses his
+[[../library/group_theory/lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity/_index|central-index preprint]].
+
+The October 2026 search covered the catalog, its discussion, Zenodo
+and arXiv. The arXiv statements, two Lean developments and the outside
+report cited on the claim pages were examined on 20 December 2026.
+No proof was independently verified or replayed here.
+
+## Known Results
+
+Pyber [Py87] proved exponential bounds $c_1^n<h(n)<c_2^n$ for absolute
+constants $c_2>c_1>1$ and sufficiently large $n$. The upper bound uses
+his estimate for the index of the center of a finite group with bounded
+$\omega(G)$. The lower bound comes from extraspecial $2$-groups, an
+example Erdős [Er97f] attributes to Isaacs. See
+[[../library/group_theory/pyber_1987_number_pairwise_non_commuting_elements_index/_index|Pyber 1987]].
+
+Lecomte's
+[[../library/group_theory/lecomte_2026_eventual_exactness_rigidity_abelian_covers_groups/theorem_1_1|October theorem]]
+claims that equality for $n\ge63$ holds precisely for groups with derived
+subgroup of order two and elementary Abelian central quotient of rank
+$2\lfloor(n-1)/2\rfloor$. His November paper claims this characterization
+down to $n=9$.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -80,7 +101,19 @@ proof-claims thread.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/analysis/plby_2026_lean_proofs/erdos_117|plby_2026_lean_proofs / erdos_117]]
 - [[../library/extremal_graph_theory/erdos_1997_some_unsolved_problems/_index|erdos_1997_some_unsolved_problems]]
+- [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/_index|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization]]
+- [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/erdos_117_root_limit|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization / erdos_117_root_limit]]
+- [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/erdos_117_sharp_asymptotic|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization / erdos_117_sharp_asymptotic]]
+- [[../library/group_theory/lecomte_2026_abelian_covers_index_centre_group/_index|lecomte_2026_abelian_covers_index_centre_group]]
+- [[../library/group_theory/lecomte_2026_abelian_covers_index_centre_group/theorem_1_1|lecomte_2026_abelian_covers_index_centre_group / theorem_1_1]]
+- [[../library/group_theory/lecomte_2026_eventual_exactness_rigidity_abelian_covers_groups/_index|lecomte_2026_eventual_exactness_rigidity_abelian_covers_groups]]
+- [[../library/group_theory/lecomte_2026_eventual_exactness_rigidity_abelian_covers_groups/theorem_1_1|lecomte_2026_eventual_exactness_rigidity_abelian_covers_groups / theorem_1_1]]
+- [[../library/group_theory/lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity/_index|lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity]]
+- [[../library/group_theory/lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity/corollary_1_4|lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity / corollary_1_4]]
+- [[../library/group_theory/lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity/theorem_1_1|lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity / theorem_1_1]]
+- [[../library/group_theory/lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity/theorem_1_2_v|lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity / theorem_1_2_v]]
 - [[../library/group_theory/pyber_1987_number_pairwise_non_commuting_elements_index/_index|pyber_1987_number_pairwise_non_commuting_elements_index]]
 - [[../library/group_theory/pyber_1987_number_pairwise_non_commuting_elements_index/corollary_p287|pyber_1987_number_pairwise_non_commuting_elements_index / corollary_p287]]
 - [[../library/group_theory/pyber_1987_number_pairwise_non_commuting_elements_index/example_p288|pyber_1987_number_pairwise_non_commuting_elements_index / example_p288]]

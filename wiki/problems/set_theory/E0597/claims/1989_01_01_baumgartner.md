@@ -11,6 +11,8 @@ authors:
 status: claimed
 claim: not_disprovable
 scope: partial
+settles:
+- finite
 published: 1989
 submitted: null
 links:
@@ -56,8 +58,8 @@ refute a positive answer. It says nothing about the first question, the
 infinite targets, since the theorem is stated for finite $n$ only, and
 nothing about the finite question in ZFC, where the triangle case is the
 theorem of
-[[problems/set_theory/E0597/claims/1971_09_01_erdos_hajnal|Erdős and Hajnal]]
-and every larger case is open. The hypothesis cannot simply be dropped:
+[[problems/set_theory/E0597/claims/1971_09_01_erdos_hajnal|Erdős and Hajnal]].
+The hypothesis cannot simply be dropped:
 the continuum hypothesis gives $\omega_1\omega\not\to(\omega_1\omega,3)^2$
 (Erdős and Hajnal, as the chapter's review records), although
 $\omega_1^2\to(\omega_1\omega,3)^2$ is a theorem of ZFC, so a negative

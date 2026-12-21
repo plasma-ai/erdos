@@ -6,18 +6,19 @@ desc: |
   reciprocal sum can have $u_n<n^{O(1)}$, or at least $u_n\le e^{o(n)}$.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: answered
 parts: [polynomial, subexponential]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 1101
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E1101/claims/_index|claims/]]: The 1 claim page of Problem 1101, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E1101/claims/_index|claims/]]: The 3 claim pages of Problem 1101, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -40,14 +41,10 @@ $$
 Is there a good sequence such that $u_n< n^{O(1)}$? Is there a good sequence
 such that $u_n\leq e^{o(n)}$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 19
-October 2025). Its two questions are the problem's two parts. Erdős expected the
-first to have a negative answer and the second a positive one. The second asks
-whether some good sequence has $u_n\leq e^{o(n)}$. It has one pending partial
-claim,
-[[problems/integer_sequences/E1101/claims/2026_04_27_li|Li's subexponential good sequence of 2026]],
-which constructs a good sequence of primes with $u_n=\exp((1+o(1))\sqrt n)$. The
-first asks whether some good sequence has $u_n<n^{O(1)}$. It has no claim.
+**Status.** Li and, independently, Umaru claim good sequences of
+subexponential growth. Kruer and Kohlmeyer claim that every good sequence
+eventually exceeds each fixed power of its index. Together these would give
+the answers Erdős expected, no to the first question and yes to the second.
 
 **Source.** [erdosproblems.com/1101](https://www.erdosproblems.com/1101),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1101,
@@ -61,12 +58,19 @@ https://www.erdosproblems.com/1101.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1101.lean).
+Lean proofs are claimed for
+[[problems/integer_sequences/E1101/claims/2026_12_04_umaru|subexponential existence]]
+and
+[[problems/integer_sequences/E1101/claims/2026_12_13_kruer_kohlmeyer|the polynomial obstruction]].
 
 ## Current assessment
 
-These deductions leave the full question unresolved. They have author-recorded
-standing; this assessment is limited to the arguments and source interfaces
-stated below. No comprehensive search for recent proof claims is recorded here.
+[[problems/integer_sequences/E1101/claims/2026_04_27_li|Li]]
+claims a good sequence of primes with $\log u_n=\sqrt n+O(n^{-1/2})$.
+This growth is subexponential and exceeds every fixed power of $n$.
+Umaru's claimed construction uses conditional expectations to keep long
+blocks of excluded integers from occurring. In the other direction, Kruer
+and Kohlmeyer claim to force such blocks if $u_n\le n^k$ infinitely often.
 
 In the nondegenerate setting $u_i>1$, pairwise coprime, $\sum1/u_i<\infty$, put
 $\delta=\prod_i(1-1/u_i)>0$, $Q_t=\prod_{i\le t}u_i$, and
@@ -88,21 +92,17 @@ $$
 Its leading constant 1 is below $\delta^{-1}$. This neither
 disproves polynomial goodness nor certifies any construction.
 
-The Li claim card describes a 2026 construction with $\log u_n=\sqrt
-n+O(n^{-1/2})$ and a probabilistic exclusion argument. The [primary
-manuscript](https://drive.google.com/file/d/1rRfKzo0JMjUYlzgJ0kGvj_HUVXiit9-M/view)
-was not inspected as proof. Its excluding-certificates lemma and uniform-in-$x$
-conclusion are the relevant uninspected proof sites. The Erdős display (3.5)
-account was also read; its original formulation ambiguity is not substituted for
-the exact erdosproblems.com quantifiers.
+Kruer and Kohlmeyer's
+[[../library/integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/superpolynomial|block argument]]
+uses Fourier estimates to place the start of a longer block before a
+prefix product, with length at least $(1+\epsilon)t/\delta$ for some
+fixed $\epsilon>0$ and arbitrarily large $t$. This would contradict
+goodness.
 
-The unresolved obligation is, for the pending part, to validate the
-probability/covering estimate uniformly in x. For polynomial growth: beat the
-allowed delta^(-1) factor, not just obtain a CRT gap of order t_x. A useful test
-is to inspect, if the primary proof becomes available, Li's exact certificate
-count and Borel-Cantelli quantifiers; for a polynomial obstruction, first prove
-a gap larger than (1+epsilon)delta^(-1)t_x. Stop at a claim-page summary, a gap
-at only the t_x scale, or nonuniform-in-x estimates.
+The assessment covers Li's manuscript as described in the
+[[../library/integer_sequences/li_2026_subexponential_good_sequence/_index|library]],
+the two new Lean statements and their public records through 20 December
+2026. The new proofs have not been independently checked or replayed here.
 
 Source interfaces:
 [[../library/additive_bases/erdos_1981_problems_results_additive_multiplicative_number_theory/display_3_5|Displays
@@ -117,8 +117,12 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/additive_bases/erdos_1981_problems_results_additive_multiplicative_number_theory/_index|erdos_1981_problems_results_additive_multiplicative_number_theory]]
 - [[../library/additive_bases/erdos_1981_problems_results_additive_multiplicative_number_theory/display_3_5|erdos_1981_problems_results_additive_multiplicative_number_theory / display_3_5]]
+- [[../library/integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/_index|kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth]]
+- [[../library/integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/superpolynomial|kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth / superpolynomial]]
 - [[../library/integer_sequences/li_2026_subexponential_good_sequence/_index|li_2026_subexponential_good_sequence]]
 - [[../library/integer_sequences/li_2026_subexponential_good_sequence/lemma_1|li_2026_subexponential_good_sequence / lemma_1]]
 - [[../library/integer_sequences/li_2026_subexponential_good_sequence/theorem_1|li_2026_subexponential_good_sequence / theorem_1]]
+- [[../library/integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/_index|umaru_2026_elementary_proof_erdos_problem_1101_part_2]]
+- [[../library/integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/erdos_1101_parts_ii|umaru_2026_elementary_proof_erdos_problem_1101_part_2 / erdos_1101_parts_ii]]
 
 <!-- END problem library links -->

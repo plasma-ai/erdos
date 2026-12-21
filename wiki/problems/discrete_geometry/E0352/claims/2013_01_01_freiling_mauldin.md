@@ -4,7 +4,7 @@ title: "Freiling and Mauldin: unions of at most three convex interiors"
 desc: |
   Mauldin's 2013 survey reports that Erdős's constant $4\pi/\sqrt{27}$ is the
   sharp threshold when the set is the union of the interiors of at most three
-  compact convex sets. The general case is open.
+  compact convex sets. This leaves unrestricted finite unions aside.
 authors:
 - R. Daniel Mauldin
 status: claimed

@@ -7,15 +7,17 @@ desc: |
   factors.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:25Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # Problem 931
 
 [[problems/diophantine_problems/_index|..]]
+
+[[problems/diophantine_problems/E0931/claims/_index|claims/]]: The 2 claim pages of Problem 931. The problem's standing derives from them.
 
 ***
 
@@ -28,16 +30,21 @@ $$
 
 have the same prime factors?
 
-**Formulation.** The question is read, as Erdős's display (10) of 1976 reads
-it ("only finitely often", p. 29), and as the
-[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/931.lean)
-states it, as asking whether, for fixed $k_1\ge k_2\ge3$, only finitely many
-pairs $(n_1,n_2)$ with $n_2\ge n_1+k_1$ occur. For a fixed $n_1$ finiteness is
-immediate: every term of the second block is composed of the primes dividing
-the first product, and Størmer's theorem leaves only finitely many pairs of
-consecutive such integers. The standing concerns the pairs reading.
+**Formulation.** Following the
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/931.lean),
+we ask for finiteness of the pairs $(n_1,n_2)$ of nonnegative integers for
+each fixed $k_1\ge k_2\ge3$. For fixed $n_1$ the second block uses only
+primes dividing the first product, so Størmer's theorem leaves only
+finitely many possibilities for its first two terms. Display (10) on
+p. 29 of
+[[../library/diophantine_problems/erdos_1976_problems_results_number_theoretic_properties_consecutive/_index|Erdős's 1976 paper]]
+assumes only $\min(k_1,k_2)\ge3$ and permits the shorter block first.
 
-**Status.** Open.
+**Status.** Claimed.
+[[problems/diophantine_problems/E0931/claims/2026_12_12_liu|Peilin Liu]]
+and
+[[problems/diophantine_problems/E0931/claims/2026_12_15_an|Xiru An]]
+claim finiteness for every fixed pair of lengths in the stated order.
 
 **Source.** [erdosproblems.com/931](https://www.erdosproblems.com/931), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #931,
@@ -63,15 +70,44 @@ https://www.erdosproblems.com/931.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/931.lean).
+An's
+[[../library/diophantine_problems/an_2026_erdos_problem_931_reduction_marked_fibres_differential_criteria/erdos_931|Lean theorem]]
+states the affirmative answer, including $n_1=0$ and $n_2=n_1+k_1$.
 
 ## Current assessment
 
-No current assessment is recorded. The status above is imported from the dated
-erdosproblems.com record. The notes below record author-recorded transfers from
-research folders and are not independently reviewed. This page records no
-current literature search or independent assessment of proof coverage.
+The length order is essential. Venkat claims infinitely many pairs with
+lengths $3,4$ in that order. For $k_1\ge k_2\ge3$, Liu and An claim to
+reduce any infinite family to two rational functions with prescribed
+preimages of the two sets of shifts. They use differential identities to
+exclude the resulting configurations. An credits Liu with the strategy
+and finite data and gives a different reduction to the functions.
+
+The sources examined on 2026-12-20 include Erdős's display, Venkat's
+preprint, Liu's notes, An's manuscript source and the Lean entry theorem.
+The general proofs and their unrefereed inputs have not been independently
+verified here.
 
 ## Known Results
+
+Venkat's
+[[../library/diophantine_problems/venkat_2026_equal_prime_divisors_disjoint_blocks_consecutive_integers/theorem_1_1|Pell construction]]
+begins with $34,35,36$ and $48,49,50,51$. It addresses the unordered
+1976 question. His
+[[../library/diophantine_problems/venkat_2026_equal_prime_divisors_disjoint_blocks_consecutive_integers/theorem_2_1|counting theorem]]
+claims $O_{k_1,k_2,\varepsilon}(X^{2/3+\varepsilon})$ pairs with first
+terms at most $X$, for every $\varepsilon>0$, in either length order.
+Such a bound allows an infinite sparse family.
+
+Liu's
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_931_power_separation|separation note]]
+claims $n_2>n_1^{1+\delta}$ for some $\delta>0$ depending on the lengths,
+apart from finitely many pairs. His
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_931|finiteness argument]]
+uses Theorem A of OpenAI's Vojta preprint and Siegel's theorem. An's
+[[../library/diophantine_problems/an_2026_erdos_problem_931_reduction_marked_fibres_differential_criteria/theorem_d_5_1|Theorem D.5.1]]
+uses radical estimates on a surface and on curves from OpenAI's Lean
+development.
 
 The $S$-unit count of Lemma 3.2 of Pollack, Pomerance and Treviño
 ([[research/erdos_49/lemma_3_2_reconstruction|reconstruction]]) concerns pairs
@@ -85,6 +121,12 @@ failed transfer.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/diophantine_problems/an_2026_erdos_problem_931_reduction_marked_fibres_differential_criteria/_index|an_2026_erdos_problem_931_reduction_marked_fibres_differential_criteria]]
+- [[../library/diophantine_problems/venkat_2026_equal_prime_divisors_disjoint_blocks_consecutive_integers/_index|venkat_2026_equal_prime_divisors_disjoint_blocks_consecutive_integers]]
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
+- [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_931|liu_2026_number_theory_notes / erdos_931]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_931_power_separation|liu_2026_number_theory_notes / erdos_931_power_separation]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_931_proposition|liu_2026_number_theory_notes / erdos_931_proposition]]
 
 <!-- END problem library links -->

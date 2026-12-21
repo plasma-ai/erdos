@@ -1,10 +1,12 @@
 ---
 name: problems/analysis/E0906/claims
-desc: The 4 claim pages of Problem 906, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 7 claim pages of Problem 906, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # problems/analysis/E0906/claims
@@ -30,5 +32,15 @@ The manuscript is unreviewed.
 large $n$, the $n$th derivative of an explicit sparse Fock series has a zero
 within $Cn^{-1/6}$ of every point of a fixed annulus, answering the question
 yes. The manuscript is unreviewed.
+
+[[problems/analysis/E0906/claims/2026_10_04_kohlmeyer_kruer|2026_10_04_kohlmeyer_kruer]]: Jensen Kohlmeyer and Liam Kruer claim an affirmative answer with a
+transcendental entire function of order one and infinite exponential type.
+
+[[problems/analysis/E0906/claims/2026_12_12_johnson|2026_12_12_johnson]]: Jamar Johnson claims an explicit solution with quadratic phase and a
+necessary and sufficient condition on bounds for the maximum modulus.
+
+[[problems/analysis/E0906/claims/2026_12_12_rking00|2026_12_12_rking00]]: An unsigned draft posted by Rking00 claims a transcendental entire
+function of order three whose high derivatives have zeros in every
+fixed open disk.
 
 ***

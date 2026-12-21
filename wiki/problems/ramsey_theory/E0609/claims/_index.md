@@ -1,10 +1,10 @@
 ---
 name: problems/ramsey_theory/E0609/claims
-desc: The 4 claim pages of Problem 609, one per claimant's result; the problem's standing derives from them.
+desc: The 5 claim pages of Problem 609, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/ramsey_theory/E0609/claims
@@ -27,5 +27,9 @@ $O(n^{3/2}2^{n/2})$.
 tab on 25 September 2026, states that $f(3)=5$. The value $R(3,3,3)=17$ gives
 a 3-coloring of $K_9$ with no monochromatic triangle, and a structural
 argument with a finite enumeration and a SAT check gives the upper bound.
+
+[[problems/ramsey_theory/E0609/claims/2026_12_01_radoff|2026_12_01_radoff]]: Jon Radoff claims a Lean proof of $f(4)=7$, a value he credits to ipezygj.
+The lower bound uses a coloring of the edges of $K_{17}$ and the upper
+bound reduces to six finite assertions.
 
 ***

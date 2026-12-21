@@ -7,7 +7,7 @@ desc: |
   powerful and squarefree numbers, sums of k-th powers, products of
   consecutive integers, and base and digit representations.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-12T00:09:36Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Diophantine Problems and Powers
@@ -211,8 +211,8 @@ the square of each of their prime factors) are equally spaced.
 [[problems/diophantine_problems/E0939/_index|E0939/]]: Asks whether, for $r\geq
 4$, a sum of $r-2$ coprime $r$-powerful numbers can be $r$-powerful and if so
 only finitely often, and whether $a+b=c$ has infinitely many coprime 3-powerful
-solutions. The last is answered yes (Nitaj 1995), every $r\geq 6$ has infinitely
-many solutions, and $r=4$ is open.
+solutions. Nitaj answered the last question. OpenAI claims no solution at $r=4$,
+and An claims existence exactly for $r\ge5$. Finiteness at $r=5$ remains open.
 
 [[problems/diophantine_problems/E0940/_index|E0940/]]: Asks, for $r\geq 3$,
 whether infinitely many integers are not a sum of at most $r$ numbers divisible

@@ -1,10 +1,12 @@
 ---
 name: problems/divisors/E0486/claims
-desc: The 2 claim pages of Problem 486, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 3 claim pages of Problem 486, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/divisors/E0486/claims
@@ -20,5 +22,9 @@ elementary methods (1951).
 moduli and residue sets whose survivor set has no logarithmic density. It was
 posted to the erdosproblems.com proof-claims tab with a Lean development and
 is unreviewed.
+
+[[problems/divisors/E0486/claims/2026_12_14_openai_codex|2026_12_14_openai_codex]]: OpenAI Codex claims a deterministic construction with lower logarithmic
+density zero and upper logarithmic density at least 99/100 for both
+conventions on when to start excluding residues.
 
 ***

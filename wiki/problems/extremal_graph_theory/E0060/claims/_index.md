@@ -1,10 +1,12 @@
 ---
 name: problems/extremal_graph_theory/E0060/claims
-desc: The 1 claim page of Problem 60, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 2 claim pages of Problem 60, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/extremal_graph_theory/E0060/claims
@@ -15,5 +17,9 @@ updated: 2026-10-11T22:24:14Z
 every graph on $q^2+q+1$ vertices with $q(q+1)^2/2+1$ edges has at least $q-1$
 four-cycles. This gives the conjecture at those orders when $q$ is a power of
 two.
+
+[[problems/extremal_graph_theory/E0060/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|2026_11_13_howe_huffman_kohlmeyer_kruer]]: For an increasing sequence of powers of four $q$, Howe, Huffman, Kohlmeyer
+and Kruer claim graphs on $n=q^2+q+2$ vertices with
+$\mathrm{ex}(n;C_4)+1$ edges and $o(\sqrt n)$ four-cycles.
 
 ***

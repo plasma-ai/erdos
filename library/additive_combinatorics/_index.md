@@ -3,7 +3,7 @@ name: additive_combinatorics
 title: "Sumsets and Arithmetic Progressions"
 desc: "Sources filed under Sumsets and Arithmetic Progressions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-20T02:33:19Z
 ---
 
 # Sumsets and Arithmetic Progressions
@@ -228,6 +228,10 @@ combinatorial interpretation of the arithmetic Tutte polynomial.
 [[additive_combinatorics/dash_et_al_2016_continuous_knapsack_set/_index|dash_et_al_2016_continuous_knapsack_set/]]: Bounds distinct coefficients in mixed-integer knapsack facets using empty
 projected lattice polytopes and develops the low-integer-variable cases.
 
+[[additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures/]]: OpenAI Codex and Cinna Davis collect unrefereed proofs, counterexamples
+and partial results, including a common construction for two Erdős–Freud
+sumset problems and colorings for two questions on arithmetic progressions.
+
 [[additive_combinatorics/davis_nd_permutations_containing_no_long_arithmetic_progressions/_index|davis_nd_permutations_containing_no_long_arithmetic_progressions/]]: Bounds the number of permutations of one to n with no monotone three-term
 arithmetic progression and treats singly and doubly infinite permutations.
 
@@ -246,6 +250,9 @@ field of characteristic p number at least min(p, m|A| - m^2 + 1) (Theorem
 derivative of a linear operator on the mth Grassmann space; also lowers
 Olson's subset-sum threshold in Z_p to [sqrt(4p - 7)] + 1 (Theorem 4.2), or
 [sqrt(4p - 7)] for sets avoiding zero (Corollary 4.3).
+
+[[additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/_index|discovery_lab_2026_asymptotic_solution_erdos_problem_819/]]: Discovery Lab claims the sharp leading term $N/2$ for the truncated
+sumset problem by covering almost all of a cyclic group with sums.
 
 [[additive_combinatorics/doorn_2026_cardinality_set_containing_pairwise_sums_fixed/_index|doorn_2026_cardinality_set_containing_pairwise_sums_fixed/]]: Determines the Choi-Erdos-Szemeredi thresholds exactly for three and four
 integers and bounds the five-integer one by a constant.
@@ -402,6 +409,16 @@ n-2 being Bode and Harborth's).
 [[additive_combinatorics/hosten_maclagan_2000_vertex_ideal_lattice/_index|hosten_maclagan_2000_vertex_ideal_lattice/]]: Encodes vertices of integer lattice fibers in a monomial ideal and bounds
 associated-prime codimension in terms of lattice rank.
 
+[[additive_combinatorics/howe_et_al_2026_periodic_summand_characterization_erdos_problem_335/_index|howe_et_al_2026_periodic_summand_characterization_erdos_problem_335/]]: Claims an unrestricted criterion for two positive-density sets to have
+sumset density equal to the sum of their densities.
+
+[[additive_combinatorics/howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud/_index|howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud/]]: Howe, Huffman, Kohlmeyer and Kruer claim two proofs of the sharp
+asymptotic $N/2$ for Problem 819, one by arithmetic progressions and
+one by constructing large quasi-Sidon sets.
+
+[[additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/_index|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/]]: Claims sharp joint bounds for the growth and gaps of infinite admissible
+sequences, including the least gap exponent $(5+\sqrt{17})/2$.
+
 [[additive_combinatorics/huang_2026_autonomous_disproofs_sum_product_real/_index|huang_2026_autonomous_disproofs_sum_product_real/]]: Reports a GPT-5.5 Pro agent that reproved the known real-number disproof of
 the sum-product conjecture in seven of eight trials; holds the Zenodo
 deposit, not the arXiv edition, with explicit verification limits.
@@ -410,12 +427,21 @@ deposit, not the arXiv edition, with explicit verification limits.
 Waerden numbers with at least five colors via a randomized blow-up
 construction.
 
+[[additive_combinatorics/jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences/_index|jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences/]]: A Lean formalization of the integral test claimed by Korsky for
+Problem 876 and the unbounded gap ratio claimed by Price.
+
+[[additive_combinatorics/jain_2026_families_arithmetic_progression_intersections/_index|jain_2026_families_arithmetic_progression_intersections/]]: Claims the exact maximum for families whose distinct members intersect
+in nonempty arithmetic progressions, for every positive ground-set size.
+
 [[additive_combinatorics/jenw1n_2026_erdos_problem_272_szabo_strong/_index|jenw1n_2026_erdos_problem_272_szabo_strong/]]: Lean proof, accepted by the bounty site Conjectures.io in September 2026,
 that the largest family of subsets of the first N integers with pairwise
 nonempty arithmetic progression intersections has N squared over 2 plus O(N)
 members, Szabó's linear-error asymptotic and not the exact value, with no
 refereed publication; the file was rebuilt and its target replayed in the
 kernel here.
+
+[[additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/_index|jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/]]: Claims the integer sum-product bound with exponent $2-\epsilon$
+using finite entropy estimates and arithmetic bounds.
 
 [[additive_combinatorics/kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem/_index|kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem/]]: Proves that the union of the dyadic blocks (2^(k-1), 2^k] with k even has no
 enumeration free of monotone 3-term arithmetic progressions, so the dyadic
@@ -446,6 +472,9 @@ alpha to the sixth for translation-invariant relations.
 
 [[additive_combinatorics/korsky_2026_arithmetic_progression_free_subset_sum_sets/_index|korsky_2026_arithmetic_progression_free_subset_sum_sets/]]: Improves lower bounds for the least N whose n-element subsets have
 progression-free subset-sum sets, for three terms and general k.
+
+[[additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/_index|korsky_2026_integral_criterion_gaps_sum_free_sequences/]]: Samuel Korsky claims a test for eventual gap bounds of the form $O(nF(n))$
+and a sharp exponent for the case of infinitely many bounded gaps.
 
 [[additive_combinatorics/kozik_2016_improved_algorithms_colorings_simple_hypergraphs_applications/_index|kozik_2016_improved_algorithms_colorings_simple_hypergraphs_applications/]]: Shows simple n-uniform hypergraphs of maximum edge degree at most
 c n r^(n-1), for an absolute constant c > 0, are r-colorable, and deduces a
@@ -527,6 +556,9 @@ several old problems on transversals and orderings in large finite groups.
 when k is 3^m or twice 3^m, and gives a table and a probabilistic
 heuristic suggesting growth of order n squared over log n for the other,
 irregular k.
+
+[[additive_combinatorics/okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/_index|okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/]]: Claims an exact formula for the largest family with arithmetic progression
+intersections for every size of ground set.
 
 [[additive_combinatorics/onn_2007_convex_discrete_optimization/_index|onn_2007_convex_discrete_optimization/]]: Onn's monograph on maximizing convex functions of linear forms over discrete
 sets, through edge-directions, Graver bases and n-fold integer programming,
@@ -650,6 +682,9 @@ Frankl–Rödl theorem on 3-uniform hypergraphs, with a tower-type bound.
 [[additive_combinatorics/solymosi_2009_bounding_multiplicative_energy_sumset/_index|solymosi_2009_bounding_multiplicative_energy_sumset/]]: Proves |AA||A+A|^2 is at least |A|^4 up to a log factor, giving the
 sum-product bound max(|A+A|,|AA|) above |A|^{4/3-o(1)}.
 
+[[additive_combinatorics/ssmele_2026_lean_refutation_erdos_problem_876_i/_index|ssmele_2026_lean_refutation_erdos_problem_876_i/]]: A Lean development by the account ssmele claims the impossibility of
+eventual gaps below the index, following Korsky's linear case.
+
 [[additive_combinatorics/steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/_index|steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/]]: Characterizes separated subset sums by a Fourier integral, derives a
 near-Gaussian signed-sum mechanism, and bounds dissociated subsets of an
 initial interval without controlling arbitrary ambient sets in Problem 963.
@@ -695,6 +730,9 @@ scores certify no bound for Problem 36.
 function certifying the upper bound 0.380876 for the constant of Erdős's
 minimum overlap problem, below AlphaEvolve's 0.380924 and Haugland's
 0.380927; the certificate itself is not in the PDF.
+
+[[additive_combinatorics/zhang_2026_logarithmic_saving_sum_free_subset_problem/_index|zhang_2026_logarithmic_saving_sum_free_subset_problem/]]: Claims that some set of $n$ integers in $[1,n^2]$ has no sum-free subset
+larger than $n/3+O(n/\log n)$, for each sufficiently large $n$.
 
 [[additive_combinatorics/zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/_index|zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/]]: Uses an adaptive coordinate-query form of polynomial Freiman--Ruzsa on
 prime-valuation vectors to prove near-maximal additive growth for integer
@@ -753,6 +791,8 @@ Explicit links to this subject's problems support these cross-references.
 - [[divisors/benkoski_1974_weird_pseudoperfect_numbers/_index|benkoski_1974_weird_pseudoperfect_numbers]]
   - [[../wiki/problems/additive_combinatorics/E0350/_index|E0350]]
   - [[../wiki/problems/additive_combinatorics/E0876/_index|E0876]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/additive_combinatorics/E0876/_index|E0876]]
 - [[graph_coloring/erdos_1995_problems_combinatorial_set_theory/_index|erdos_1995_problems_combinatorial_set_theory]]
   - [[../wiki/problems/additive_combinatorics/E0895/_index|E0895]]
 - [[group_theory/erdos_1965_probabilistic_methods_group_theory/_index|erdos_1965_probabilistic_methods_group_theory]]
@@ -810,6 +850,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_combinatorics/E0219/_index|E0219]]
   - [[../wiki/problems/additive_combinatorics/E0476/_index|E0476]]
   - [[../wiki/problems/additive_combinatorics/E0494/_index|E0494]]
+- [[number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+  - [[../wiki/problems/additive_combinatorics/E0052/_index|E0052]]
 - [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
   - [[../wiki/problems/additive_combinatorics/E0787/_index|E0787]]
   - [[../wiki/problems/additive_combinatorics/E0790/_index|E0790]]
@@ -829,6 +871,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_combinatorics/E0142/_index|E0142]]
 - [[ramsey_theory/green_2022_new_lower_bounds_van_der_waerden/_index|green_2022_new_lower_bounds_van_der_waerden]]
   - [[../wiki/problems/additive_combinatorics/E0138/_index|E0138]]
+- [[ramsey_theory/he_2026_erdos_lean/_index|he_2026_erdos_lean]]
+  - [[../wiki/problems/additive_combinatorics/E0790/_index|E0790]]
 - [[ramsey_theory/hunter_2022_improved_lower_bounds_van_der_waerden/_index|hunter_2022_improved_lower_bounds_van_der_waerden]]
   - [[../wiki/problems/additive_combinatorics/E0138/_index|E0138]]
 - [[ramsey_theory/schoen_2021_subexponential_upper_bound_van_der_waerden/_index|schoen_2021_subexponential_upper_bound_van_der_waerden]]

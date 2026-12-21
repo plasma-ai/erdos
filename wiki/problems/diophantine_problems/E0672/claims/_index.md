@@ -1,10 +1,11 @@
 ---
 name: problems/diophantine_problems/E0672/claims
-desc: The 8 claim pages of Problem 672, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 9 claim pages of Problem 672. The problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # problems/diophantine_problems/E0672/claims
@@ -42,5 +43,9 @@ equal to an $\ell$th power with $\ell$ prime and $\ell>\exp(10^k)$.
 [[problems/diophantine_problems/E0672/claims/2026_09_10_piscitelli|2026_09_10_piscitelli]]: D. Michael Piscitelli's Lean development, made with Claude Code, proves the
 case $(k,\ell)=(4,2)$: the product of four terms of a coprime positive
 arithmetic progression is never a square. This corpus has not built it.
+
+[[problems/diophantine_problems/E0672/claims/2026_12_15_an|2026_12_15_an]]: An Xiru claims that a product of at least four terms of a primitive
+positive arithmetic progression is never a perfect power, in a preprint
+and a second proof in Lean.
 
 ***

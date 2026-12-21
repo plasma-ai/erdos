@@ -1,10 +1,12 @@
 ---
 name: problems/analysis/E0513/claims
-desc: The 4 claim pages of Problem 513, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 6 claim pages of Problem 513, one per claimant's result; the problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # problems/analysis/E0513/claims
@@ -29,5 +31,13 @@ unreviewed.
 $B\ge0.5850788196$ by interval arithmetic for an explicit function of the
 He–Tang family. It also re-verifies the stronger bound $0.585078819653$ and is
 unreviewed.
+
+[[problems/analysis/E0513/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|2026_11_18_howe_huffman_kohlmeyer_kruer]]: Howe, Huffman, Kohlmeyer and Kruer claim an exact value for $B$, about
+$0.58507882$, attained in the He–Tang family. Chaudhary identifies a
+residue classification in §9.2 for which he gives a correction.
+
+[[problems/analysis/E0513/claims/2026_11_26_chaudhary|2026_11_26_chaudhary]]: Sahil Chaudhary claims a corrected proof and Lean formalization of the
+exact maximum-term constant and its attainment. He credits Howe, Huffman,
+Kohlmeyer and Kruer with the theorem and proof strategy.
 
 ***

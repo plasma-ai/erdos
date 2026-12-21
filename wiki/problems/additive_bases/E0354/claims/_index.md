@@ -1,10 +1,10 @@
 ---
 name: problems/additive_bases/E0354/claims
-desc: The 6 claim pages of Problem 354, one per claimant's result; the problem's standing derives from them.
+desc: The 8 claim pages of Problem 354, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:51:25Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/additive_bases/E0354/claims
@@ -38,9 +38,16 @@ floors are all even, so the sequence is not complete. This answers the
 every-base reading of the second question no. Plasma AI's internal review graded
 it sound; it stays claimed until Plasma AI signs off.
 
+[[problems/additive_bases/E0354/claims/2026_10_11_kohlmeyer|2026_10_11_kohlmeyer]]: Jensen Kohlmeyer claims an explicit base between one and two at which
+an irrational ratio of the coefficients allows two all-even sequences.
+
 [[problems/additive_bases/E0354/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI's deduction from the accepted indexed dyadic theorem proves
 strong completeness of every positive-coefficient single ray at a base
 2^(1/m), m at least two, and answers the existential reading of the
 second question at sqrt(2). Reviewed and graded internally, with an outside sign-off pending.
+
+[[problems/additive_bases/E0354/claims/2026_12_01_yu|2026_12_01_yu]]: Yi Yu claims that a single sequence at the square root of the golden
+ratio remains complete after every finite deletion. This would give a
+common base for all pairs of positive scales.
 
 ***

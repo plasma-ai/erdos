@@ -5,12 +5,15 @@ desc: |
   Erdos-Hajnal problem list, recording which remain open.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-12-04T02:13:42Z
+updated: 2026-12-20T02:33:19Z
 ---
 
 # set_theory/komjath_2025_erdos_hajnal_problem_list
 
 [[set_theory/_index|..]]
+
+[[set_theory/komjath_2025_erdos_hajnal_problem_list/problem_33|problem_33]]: Komjáth credits Koepke with the equiconsistency of the positive
+set-mapping relation at $\omega_\omega$ and a measurable cardinal.
 
 ***
 
@@ -77,6 +80,7 @@ remaining case of lambda -> (kappa)^2_2, and records Hajnal's conjecture lambda
 Source: <https://doi.org/10.1017/bsl.2025.1>.
 
 **Bears on.** [[../wiki/problems/set_theory/E0595/_index|#595]],
+[[../wiki/problems/set_theory/E0623/_index|#623]],
 [[../wiki/problems/set_systems/E0624/_index|#624]],
 [[../wiki/problems/graph_coloring/E0737/_index|#737]],
 [[../wiki/problems/graph_coloring/E0740/_index|#740]],
@@ -122,6 +126,9 @@ Source: <https://doi.org/10.1017/bsl.2025.1>.
   and compactness yields a finite K_4-free graph whose every two-edge-coloring
   has a monochromatic triangle; whether omega_1^2 -> (omega_1 omega, 3, 3, 3)^2
   holds is unknown.
+- [[set_theory/komjath_2025_erdos_hajnal_problem_list/problem_33|Problem 33 commentary]]
+  credits Koepke with the equiconsistency of the positive set-mapping
+  relation at $\omega_\omega$ and a measurable cardinal.
 - Problem 35: Under GCH, for f: omega_{omega+1} -> [omega_{omega+1}]^{<=
   aleph_omega} with |f(alpha) cap f(beta)| < aleph_omega, is there a free set of
   size aleph_{omega+1}? No answer is recorded. The only commentary, printed

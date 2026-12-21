@@ -8,17 +8,17 @@ desc: |
 tags:
 - Number theory
 - Divisors
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 885
 
 [[problems/divisors/_index|..]]
 
-[[problems/divisors/E0885/claims/_index|claims/]]: The 4 claim pages of Problem 885, one per claimant's result; the problem's standing derives from them.
+[[problems/divisors/E0885/claims/_index|claims/]]: The 6 claim pages of Problem 885, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -36,15 +36,11 @@ $$
 \lvert \cap_i D(N_i)\rvert \geq k?
 $$
 
-**Status.** Bloom's catalog labeled the problem OPEN, and the general question
-is open. The instances $k=2$ and $k=3$ are settled by
-[[problems/divisors/E0885/claims/1997_01_01_erdos_rosenfeld|Erdős and Rosenfeld's two shared values and Guiduli's triples]]
-and
-[[problems/divisors/E0885/claims/1999_09_01_jimenez_urroz|Jiménez-Urroz's three shared values]].
-The instance $k=4$ is settled by
-[[problems/divisors/E0885/claims/2019_05_28_bremner|Bremner's four integers]].
-There is also a pending page,
-[[problems/divisors/E0885/claims/2026_09_23_sanexxxx777|a Lean proof of the case k = 4]].
+**Status.** [[problems/divisors/E0885/claims/2026_12_12_liu|Peilin Liu]]
+and [[problems/divisors/E0885/claims/2026_12_13_guillabert|Max Guillabert]]
+claim that the answer is no for all sufficiently large $k$. Liu claims an
+absolute bound on the number of common differences of any three distinct
+positive integers. The answer is yes for $k\le4$.
 
 **Source.** [erdosproblems.com/885](https://www.erdosproblems.com/885), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #885,
@@ -63,14 +59,35 @@ https://www.erdosproblems.com/885.
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/70b0d55f6bf429102b019349fcfb6c4e3aafe197/FormalConjectures/ErdosProblems/885.lean).
 The file proves `erdos_885.variants.k_eq_4` by an explicit witness, while
 `erdos_885`, `erdos_885.variants.k_eq_2` and `erdos_885.variants.k_eq_3` are
-stated with proof `sorry`.
+stated with proof `sorry`. The separate Lean developments of Liu and
+Guillabert both state the negation of `erdos_885`.
 
 ## Current assessment
 
-Bloom's catalog labeled the problem OPEN: the answer is yes for $k\le4$ and
-unknown for every $k\ge5$. Erdős and Rosenfeld show that any number of integers
-can share two factor differences, and their paper prints two triples, found by
-Barry Guiduli, that share four values, which settles $k=2$ and $k=3$
+For each common difference $d$ the numbers $d^2+4N_i$ are all squares.
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_885_theorem_1|Liu's bound for triples]]
+uses the genus-two curve $Y^2=\prod_{i=1}^3(T^2+4N_i)$. Each common
+difference gives a rational point with $T=d$. Liu invokes OpenAI's
+unrefereed strong Bombieri–Lang theorem and the uniformity theorem of
+Caporaso, Harris and Mazur to claim an absolute bound $M$ on the number of
+common differences. This would rule out every $k>\max(2,M)$.
+
+[[../library/divisors/guillabert_2026_crx_erdos_885/not_erdos_885|Guillabert's argument]]
+uses a polynomial constraint on five-by-five grids of rational square
+differences.
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_885|Liu's Lean argument]]
+treats rectangles of square sums. Both use estimates from OpenAI's
+unrefereed Vojta development. These arguments leave $k=5$ unresolved.
+
+The review of the December claims covered Liu's note, the Lean statements
+and their main reductions, and Guillabert's Palomar record. No proof was
+independently verified and no Lean development was built here.
+
+## Known results
+
+Erdős and Rosenfeld show that any number of integers can share two factor
+differences. Their paper prints two triples found by Barry Guiduli that
+share four values. This settles $k=2$ and $k=3$
 ([[problems/divisors/E0885/claims/1997_01_01_erdos_rosenfeld|claim page]]).
 Jiménez-Urroz raises the two shared values to three for every $k$
 ([[problems/divisors/E0885/claims/1999_09_01_jimenez_urroz|claim page]]), and
@@ -112,8 +129,9 @@ Thus a fixed pair of seed differences gives a complete finite search, while
 every additional common difference imposes another square condition. This
 author reduction was compared with the inspected constructions in
 [[../library/divisors/erdos_1997_factor_difference_set_integers/_index|Erdős–Rosenfeld]].
-No bound on the seed pair is proved for the unrestricted problem, and no
-numerical search was run. Increasing the number of integers sharing only two
+The reduction gives no bound on the seed pair and no numerical search was
+run. The claimed absolute bounds concern the number of common differences,
+not their sizes. Increasing the number of integers sharing only two
 differences does not produce a five-by-five array.
 
 <!-- BEGIN problem library links -->
@@ -124,5 +142,11 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/divisors/erdos_1997_factor_difference_set_integers/_index|erdos_1997_factor_difference_set_integers]]
+- [[../library/divisors/guillabert_2026_crx_erdos_885/_index|guillabert_2026_crx_erdos_885]]
+- [[../library/divisors/guillabert_2026_crx_erdos_885/not_erdos_885|guillabert_2026_crx_erdos_885 / not_erdos_885]]
+- [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_885|liu_2026_number_theory_notes / erdos_885]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_885_corollary_2|liu_2026_number_theory_notes / erdos_885_corollary_2]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_885_theorem_1|liu_2026_number_theory_notes / erdos_885_theorem_1]]
 
 <!-- END problem library links -->

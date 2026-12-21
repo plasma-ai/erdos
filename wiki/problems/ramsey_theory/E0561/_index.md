@@ -14,14 +14,14 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:57:38Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 561
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0561/claims/_index|claims/]]: The 7 claim pages of Problem 561, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0561/claims/_index|claims/]]: The 8 claim pages of Problem 561, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -106,7 +106,8 @@ forests [FLN26]. It is recorded as a withdrawn claim on
 [[problems/ramsey_theory/E0561/claims/2026_06_03_fu_luo_ni|its claim page]]. Two
 partial proof claims on erdosproblems.com's claim tab (August and
 September 2026) both declare AI assistance. Each is recorded on a claim page
-below, and neither has acceptance evidence.
+below, and neither has acceptance evidence. Arun also claims a number of
+special cases, including $s=t=3$ and $s=t=4$.
 
 **Source.** [erdosproblems.com/561](https://www.erdosproblems.com/561),
 accessed 2026-09-17: the problem page (labeled OPEN, with the erdosproblems.com
@@ -164,6 +165,9 @@ google-deepmind/formal-conjectures, the community database
 (teorth/erdosproblems) recorded the problem as open and not formalized, and
 erdosproblems.com's "Formalised statement?" indicator read "No".
 [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/561.lean#L58)
+
+Arun reports auxiliary Lean results for his special cases. His Lean
+development was not checked here.
 
 ## Current assessment
 
@@ -313,6 +317,16 @@ erdosproblems.com's claim tab carries its standing notice that a listing there
 is no guarantee of correctness and that nobody associated with erdosproblems.com
 has examined the proof. Neither claim is carried as a bound here.
 
+**Arun's special cases.** In a submission to erdosproblems.ai dated
+4 December 2026,
+[[problems/ramsey_theory/E0561/claims/2026_12_04_arun|Rohan Arun]]
+claims the formula for two even lists, for star sizes in $\{1,2\}$,
+for $s=t=3$ or $s=t=4$, and whenever $n_s+m_t\ge2(s+t)$. For an odd list
+against an even list he gives further sufficient conditions. The
+[[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/_index|paper]]
+uses matching deletion and bounds on degree constraints. These cases
+fall within Leshner's general result.
+
 **Search scope (2026-09-17 UTC).** These searches preceded Leshner's claim.
 None found a proof of the formula for all star forests, a counterexample or
 an accepted claim.
@@ -355,8 +369,9 @@ refereed publication of the full formula is known. (2) The refereed theorems
 leave out, for example, $s=2$ with $n_1>n_2$, forests of three or more
 distinct even star sizes, and the single-edge-star cases excluded by the
 hypothesis $m_t\ge2$ when some $n_i$ is even: those cases rest on the Lean
-proof alone. (3) The two AI-assisted partial claims are unreviewed leads. (4) Proof
-coverage: claims checked; the proofs of [DJKR25] were read for structure and
+proof for their acceptance here. (3) The three AI-assisted partial claims
+are unreviewed. (4) The claims were checked. The proofs of [DJKR25]
+were read for structure and
 [BEFRS78] Theorem 1's proof was not read; the proof of [GySc02] Theorem 2
 was followed and the proof of its Theorem 1 read for structure only;
 none of those written proofs is independently reviewed here.
@@ -367,6 +382,15 @@ none of those written proofs is independently reviewed here.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/_index|arun_2026_size_ramsey_numbers_star_forests]]
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/theorem_1|arun_2026_size_ramsey_numbers_star_forests / theorem_1]]
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/theorem_11|arun_2026_size_ramsey_numbers_star_forests / theorem_11]]
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/theorem_2|arun_2026_size_ramsey_numbers_star_forests / theorem_2]]
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/theorem_5|arun_2026_size_ramsey_numbers_star_forests / theorem_5]]
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/theorem_6|arun_2026_size_ramsey_numbers_star_forests / theorem_6]]
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/theorem_7|arun_2026_size_ramsey_numbers_star_forests / theorem_7]]
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/theorem_8|arun_2026_size_ramsey_numbers_star_forests / theorem_8]]
+- [[../library/ramsey_theory/arun_2026_size_ramsey_numbers_star_forests/theorem_9|arun_2026_size_ramsey_numbers_star_forests / theorem_9]]
 - [[../library/ramsey_theory/burr_1978_ramsey_minimal_graphs_multiple_copies/_index|burr_1978_ramsey_minimal_graphs_multiple_copies]]
 - [[../library/ramsey_theory/burr_1978_ramsey_minimal_graphs_multiple_copies/conjecture_p194|burr_1978_ramsey_minimal_graphs_multiple_copies / conjecture_p194]]
 - [[../library/ramsey_theory/burr_1978_ramsey_minimal_graphs_multiple_copies/theorem_1|burr_1978_ramsey_minimal_graphs_multiple_copies / theorem_1]]

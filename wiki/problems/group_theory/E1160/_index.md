@@ -6,28 +6,29 @@ desc: |
   $g(n)\leq g(2^m)$ whenever $n\leq 2^m$.
 tags:
 - Group theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 1160
 
 [[problems/group_theory/_index|..]]
 
-[[problems/group_theory/E1160/claims/_index|claims/]]: The 1 claim page of Problem 1160, one per claimant's result; the problem's standing derives from them.
+[[problems/group_theory/E1160/claims/_index|claims/]]: The 5 claim pages of Problem 1160, one per claimant's result; the problem's standing derives from them.
 
 ***
 
 **Statement.** Let $g(n)$ denote the number of groups of order $n$. If $n\leq
 2^m$ then $g(n)\leq g(2^m)$.
 
-**Status.** Open. The erdosproblems.com commentary credits Pantelidakis [Pa03]
-with the case of odd $n$ and $m\ge3619$. This is recorded as a pending partial
-claim on
-[[problems/group_theory/E1160/claims/2003_01_01_pantelidakis|its claim page]],
-and it does not change the standing.
+**Status.** Claimed. After the partial result attributed to
+[[problems/group_theory/E1160/claims/2003_01_01_pantelidakis|Pantelidakis]] for odd orders,
+[[problems/group_theory/E1160/claims/2026_12_05_guillabert_camelo|Guillabert and Camelo]],
+[[problems/group_theory/E1160/claims/2026_12_06_heugh|Heugh]],
+[[problems/group_theory/E1160/claims/2026_12_16_meng|Meng]] and
+[[problems/group_theory/E1160/claims/2026_12_17_plasma_ai|Plasma AI]] each claim a proof for all exponents.
 
 **Source.** [erdosproblems.com/1160](https://www.erdosproblems.com/1160),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1160,
@@ -40,14 +41,34 @@ https://www.erdosproblems.com/1160.
 - [Pa03] I. Pantelidakis, On the Number of Non-isomorphic Groups of the Same
   Order. DPhil Thesis, University of Oxford (2003).
 
-**Formalization.** None recorded.
+**Formalization.** Plasma AI's
+[[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/_index|separate Lean development]] includes
+the comparison through exponent 15, other families of orders and
+conditional results. No complete formal proof of the Statement is
+claimed.
 
 ## Current assessment
 
-The standing judges the erdosproblems.com formulation, accessed 2026-09-04, and
-it is open. Blackburn, Neumann and Venkataraman [BNV07] list the statement as an
-open problem (Question 22.16), a natural conjecture whose origin they could not
-trace, attributed at various times to Erdős and to Graham Higman, among others.
+The earliest full claim located is Guillabert and Camelo's posting of
+5 December 2026. It includes strict inequality for $m\ge2$ and
+$1\le n<2^m$. Heugh's first public release on 6 December claims the
+weak inequality. On 16 December Meng claimed the stronger strict sum
+bound from $m=7$ and deduced the pointwise comparison at all exponents.
+Meng also gives a correction to the converse in Guillabert and Camelo's
+Lemma 3.3. These arguments have not been independently checked here.
+
+Plasma AI's [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/written_proof|paper]]
+of 17 December gives a separate computer-assisted argument for the
+pointwise inequality, strict in the same range as Guillabert and
+Camelo's. It uses the classification of finite simple groups and
+presentation estimates from version 3 of Li and Qiao's unrefereed
+preprint. The Lean comparison for all orders from $m=35740$ assumes
+two facts about simple groups. The all-exponent theorem assumes four
+inputs.
+
+Blackburn, Neumann and Venkataraman [BNV07, Question 22.16] ask for the
+strict inequality $g(n)<g(2^m)$ for $1<n<2^m$. They could not trace
+the origin of the conjecture and mention both Erdős and Graham Higman.
 Their Question 22.18 proposes the stronger inequality
 $\sum_{n<2^m}g(n)\le g(2^m)$ for all sufficiently large $m$, perhaps from $m=7$
 on.
@@ -63,7 +84,33 @@ the erdosproblems.com discussion thread (3 September 2026), using published
 tables of $g(n)$ (OEIS A000001), checks the inequality for all $n\le2048$; it is
 a thread post and has no claim page.
 
-Search scope: the erdosproblems.com problem page (last edited 26 January 2026),
-its discussion thread, the community database (no formalized statement) and the
-Mathematics Genealogy Project, accessed 2026-10-07, and the erdosproblems.com
-proof-claims tab (no proof claim).
+**Search.** The search of 7 October 2026 covered the erdosproblems.com
+page, discussion and proof claims, the community database and the
+Mathematics Genealogy Project. The proof-claims tab then had no entry.
+
+On 18 December 2026 the search covered the group theory library, the
+problem's references, literature and repository searches for Problem
+1160 and counts of groups below powers of two, the
+[community database](https://github.com/teorth/erdosproblems/blob/main/data/problems.yaml),
+[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1160.lean),
+the [erdosproblems.ai discussion](https://erdosproblems.ai/api/v1/problems/1160/discussion),
+the GitHub papers and Heugh's Zenodo records. The erdosproblems.com
+discussion was available through earlier notes and cited posts only.
+The search does not cover private or deleted material. The dates on
+the claim pages refer to public postings located in these sources.
+
+<!-- BEGIN problem library links -->
+
+## Linked library material
+
+These entries are derived from explicit links on library pages. They are
+navigation only and do not by themselves record mathematical progress.
+
+- [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/_index|plasma_ai_2026_group_counts_below_powers_of_two]]
+- [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/finite_comparisons|plasma_ai_2026_group_counts_below_powers_of_two / finite_comparisons]]
+- [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/growth|plasma_ai_2026_group_counts_below_powers_of_two / growth]]
+- [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/large_exponents|plasma_ai_2026_group_counts_below_powers_of_two / large_exponents]]
+- [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/restricted_orders|plasma_ai_2026_group_counts_below_powers_of_two / restricted_orders]]
+- [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/written_proof|plasma_ai_2026_group_counts_below_powers_of_two / written_proof]]
+
+<!-- END problem library links -->

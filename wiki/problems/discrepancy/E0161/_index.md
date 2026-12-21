@@ -14,14 +14,15 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 161
 
 [[problems/discrepancy/_index|..]]
 
-[[problems/discrepancy/E0161/claims/_index|claims/]]: The 1 claim page of Problem 161, one per claimant's result; the problem's standing derives from them.
+[[problems/discrepancy/E0161/claims/_index|claims/]]: The 2 claim pages of Problem 161, one per claimant's result.
+The problem's standing derives from them.
 
 ***
 
@@ -49,13 +50,10 @@ changes as $\alpha$ runs through $[0,1/2)$; for a single $n$ the function is
 integer-valued and nondecreasing in $\alpha$, so it cannot change continuously,
 and the fixed-$n$ reading is degenerate.
 
-**Status.** Open, the erdosproblems.com label (page last edited 16 January
-2026). The one claim is Conlon, Fox and Sudakov's accepted partial claim [CFS11]
-([[problems/discrepancy/E0161/claims/2009_01_25_conlon_fox_sudakov|claim
-page]]). Its result is that for $t=3$ the order of growth of $F^{(3)}(n,\alpha)$
-is $\sqrt{\log n}$ for every fixed $\alpha\in(0,1/2)$. So no jump occurs inside
-$(0,1/2)$. Whether a jump occurs at $0$ for $t=3$ is open, and so is the whole
-question for $t\ge4$. So the problem stays open.
+**Status.** For triples, Conlon, Fox and Sudakov proved that the order is
+$\sqrt{\log n}$ throughout $0<\alpha<1/2$. Whether it drops at $\alpha=0$
+is open. Mubayi claims the order $(\log n)^{1/(t-1)}$ throughout the same
+interval for every $t\ge2$, with just one jump, at zero, for $t\ge4$.
 
 **Source.** [erdosproblems.com/161](https://www.erdosproblems.com/161), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #161,
@@ -78,21 +76,26 @@ https://www.erdosproblems.com/161.
   pp. 21--22, displays (31)--(32) and the jump question. Library home:
   [[../library/ramsey_theory/erdos_1990_problems_results_graphs_hypergraphs_similarities_differences/_index|erdos_1990_problems_results_graphs_hypergraphs_similarities_differences]].
 
-**Formalization.** Statement only. The formal-conjectures file
-[`ErdosProblems/161.lean`](https://github.com/google-deepmind/formal-conjectures/blob/83397bad317ac2cf180ffd418f791b8613d1a78f/FormalConjectures/ErdosProblems/161.lean),
-added on 2026-10-07, states the question in two parts under `category
-research open`, both with proof `sorry`: for fixed $t$, which densities
-$\alpha$ give threshold functions of the same order of growth as
-$n\to\infty$, and, for fixed $t\ge3$, whether every $\alpha\in(0,1/2)$ gives
-the same order. It compares growth up to constant factors and requires each
-color to occur at $\alpha=0$, the reading the Formulation records. No formal
-proof exists.
+**Formalization.** The formal-conjectures
+[file for Problem 161](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/161.lean)
+cites Mubayi for part (ii), the interior question for $t\ge3$. Both main
+statements have `sorry`. Ronan Youyi Ren's
+[Lean development](https://github.com/imperialsailren-netizen/erdos-161-lean)
+([Zenodo](https://doi.org/10.5281/zenodo.24771800), 3 December 2026)
+claims the interior comparison for triples, for $t=4$ on $(343/838,1/2)$
+and for every $t\ge4$ on an explicit interval below $1/2$. In
+`Solution.lean`, `of_hypergraph_nikiforov` assumes the general clique
+blow-up bound. The threshold $G$ in `Erdos161/Spec.lean` requires positive
+counts at least $\alpha\binom{|X|}{t}$ in each color. For
+$0<\alpha<\beta<1/2$, $G(n,t,\alpha)\le F^{(t)}(n,\alpha)\le G(n,t,\beta)$,
+so comparisons throughout an open interval pass to the strict convention.
 
 ## Current assessment
 
 **The question (erdosproblems.com formulation of 2026-09-04).** The statement
-above, read as the Formulation says; OPEN, with a prize; page last edited 16
-January 2026. The erdosproblems.com commentary says that $\alpha=0$ gives the
+above, read as the Formulation says. The page carried a prize and the label
+OPEN when accessed and gave its last edit as 16 January 2026. The
+erdosproblems.com commentary says that $\alpha=0$ gives the
 usual Ramsey function, that the Erdős--Hajnal--Rado conjecture would give
 $F^{(t)}(n,0)\asymp\log_{t-1}n$, credits Erdős and Spencer with a bound of
 order $(\log n)^{1/(t-1)}$ for $\alpha>0$, and credits [CFS11] with the case
@@ -116,27 +119,32 @@ the random coloring gives the matching $\ll_\alpha\sqrt{\log n}$, so the
 order of growth is the same on all of $(0,1/2)$ and no jump occurs inside
 $(0,1/2)$; that is the accepted partial claim on
 [[problems/discrepancy/E0161/claims/2009_01_25_conlon_fox_sudakov|the
-Conlon--Fox--Sudakov page]]. Whether $F^{(3)}(n,0)$ is of smaller order is
-open: it inverts the two-color $3$-uniform Ramsey function, known only
-between $2^{ck^2}$ and $2^{2^{ck}}$ (display (15) of [Er90b]), so it lies
-between order $\log\log n$ and order $\sqrt{\log n}$, and erdosproblems.com's
-"only one jump" for $t=3$ claims more than the sources prove. For general $t$,
-Theorem 6.2 of [CFS10] gives $F^{(t)}(n,\alpha)>c(\log n)^{\epsilon}$ for
-every fixed $\alpha>0$, with $\epsilon=\epsilon(t,\alpha)>0$ (p. 17 of the
-preprint; erdosproblems.com's unkeyed remark). That paper states the bound, not
-the jump, so it has no claim page. An observation made here: the stepping-up
-lower bound $r_t(k)>\exp_{t-2}(ck)$ (display (16) of [Er90b]) gives
-$F^{(t)}(n,0)\ll\log_{t-2}n$, which for every $t\ge4$ is of smaller order
-than $(\log n)^{\epsilon}$, so for $t\ge4$ the order of growth jumps between
-$\alpha=0$ and every $\alpha>0$; neither source draws this consequence, and
-it is not recorded as a claim. Whether further jumps occur inside $(0,1/2)$
-for $t\ge4$ is open: there the order is known only between
-$(\log n)^{\epsilon}$ and, for $\alpha$ near $1/2$, $(\log n)^{1/(t-1)}$.
+Conlon--Fox--Sudakov page]]. Whether $F^{(3)}(n,0)$ is of smaller order
+is open. It inverts the two-color $3$-uniform Ramsey number, so the jump
+would mean $\log r_3(k;2)/k^2\to\infty$ (Mubayi, p. 3). The commentary's
+"only one jump" for triples goes beyond [CFS11].
 
-**Scope.** The search covered the erdosproblems.com page and thread, Erdős's
-chapter [Er90b] and the two Conlon--Fox--Sudakov papers; a later result on the
-jump at $0$ for $t=3$ or on the range $(0,1/2)$ for $t\ge4$ may exist
-unrecorded.
+For $t\ge4$, Theorem 6.2 of [CFS10] gives
+$F^{(t)}(n,\alpha)>c(\log n)^{\epsilon}$ for fixed $0<\alpha<1/2$ and
+some $\epsilon=\epsilon(t,\alpha)>0$. The stepping-up bound (display (16)
+of [Er90b]) gives $F^{(t)}(n,0)\ll\log_{t-2}n$. These bounds already give
+the jump at zero, as Mubayi observes on p. 2.
+[[problems/discrepancy/E0161/claims/2026_11_24_mubayi|Mubayi's claim]]
+would rule out all further jumps. His proof uses a large monochromatic
+complete multipartite hypergraph with enough classes that almost all
+$t$-sets in their union meet $t$ different classes.
+
+For the literal fixed-$n$ reading, the
+[report of Patrick White and Claude (Anthropic)](https://erdosproblemaday.com/report/161)
+of 26 July 2026 claims two jumps for $n=6$, $t=4$. With the non-strict
+inequality and $m>n$ allowed, it gives $5$, $6$ and $7$ on $(0,2/5]$,
+$(2/5,7/15]$ and $(7/15,1/2)$ respectively. This concerns a different
+question from the asymptotic one.
+
+**Scope.** The search covered erdosproblems.com and its thread, [Er90b],
+[CFS10], [CFS11] and, on 2026-12-20, the report, Mubayi's preprint and
+the Lean statements above. The preprint's main proof was not verified and
+the Lean proofs were not replayed here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -147,6 +155,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/discrepancy/conlon_2011_large_almost_monochromatic_subsets_hypergraphs/_index|conlon_2011_large_almost_monochromatic_subsets_hypergraphs]]
 - [[../library/discrepancy/conlon_2011_large_almost_monochromatic_subsets_hypergraphs/theorem_1|conlon_2011_large_almost_monochromatic_subsets_hypergraphs / theorem_1]]
 - [[../library/discrepancy/conlon_2011_large_almost_monochromatic_subsets_hypergraphs/theorem_2|conlon_2011_large_almost_monochromatic_subsets_hypergraphs / theorem_2]]
+- [[../library/discrepancy/mubayi_2026_large_blow_ups_uniform_hypergraphs/_index|mubayi_2026_large_blow_ups_uniform_hypergraphs]]
+- [[../library/discrepancy/mubayi_2026_large_blow_ups_uniform_hypergraphs/corollary_3|mubayi_2026_large_blow_ups_uniform_hypergraphs / corollary_3]]
+- [[../library/discrepancy/mubayi_2026_large_blow_ups_uniform_hypergraphs/theorem_1|mubayi_2026_large_blow_ups_uniform_hypergraphs / theorem_1]]
 - [[../library/ramsey_theory/conlon_2008_hypergraph_ramsey_numbers/_index|conlon_2008_hypergraph_ramsey_numbers]]
 - [[../library/ramsey_theory/conlon_2008_hypergraph_ramsey_numbers/theorem_6_2|conlon_2008_hypergraph_ramsey_numbers / theorem_6_2]]
 - [[../library/ramsey_theory/erdos_1990_problems_results_graphs_hypergraphs_similarities_differences/_index|erdos_1990_problems_results_graphs_hypergraphs_similarities_differences]]

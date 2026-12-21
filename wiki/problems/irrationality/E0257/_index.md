@@ -9,14 +9,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-16T12:32:50Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 257
 
 [[problems/irrationality/_index|..]]
 
-[[problems/irrationality/E0257/claims/_index|claims/]]: The 6 claim pages of Problem 257, one per claimant's result; the problem's standing derives from them.
+[[problems/irrationality/E0257/claims/_index|claims/]]: The 7 claim pages of Problem 257, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -28,10 +28,9 @@ $$
 
 irrational?
 
-**Status.** Open, the erdosproblems.com label (OPEN; page last edited
-2026-04-15). No claim settles the question for every infinite support, so the
-frontmatter standing, `open`/`none`, follows. Accepted partial claim pages
-record the classes of supports that are settled.
+**Status.** Open. The general argument proposed by
+[[problems/irrationality/E0257/claims/2026_01_15_ruiz_camacho|Daniel E. Ruiz Camacho]]
+leaves a gap for supports involving infinitely many primes.
 [[problems/irrationality/E0257/claims/1948_07_08_erdos|Erdős's 1948 theorem]]
 covers $A=\mathbb N$ and its sets of multiples.
 [[problems/irrationality/E0257/claims/1965_12_13_erdos|Erdős's 1968 theorem]]
@@ -72,11 +71,9 @@ https://www.erdosproblems.com/257.
 
 ## Current assessment
 
-The question for arbitrary infinite supports is open: Bloom's catalog labeled
-Problem 257 OPEN (page last edited 2026-04-15), and no result or claim settles
-it. The settled classes of supports, each with its claim page or its recorded
-reason, are these. $A=\mathbb N$ and its sets of multiples $d\mathbb N$: Erdős's
-1948 theorem at the bases $2$ and $2^d$, the accepted partial claim on
+The general case remains open. Ruiz Camacho expressly limits the scope
+of his argument in version 4. For $A=\mathbb N$ and $d\mathbb N$ one has
+Erdős's 1948 theorem at the bases $2$ and $2^d$, as recorded on
 [[problems/irrationality/E0257/claims/1948_07_08_erdos|its claim page]].
 Every pairwise coprime $A$ with $\sum_{a\in A}1/a<\infty$, at every integer
 base: Erdős's 1968 theorem, accepted on
@@ -89,10 +86,16 @@ Corollary 1.2 of 2019, accepted on
 The primes: Theorem 1.3 of Tao and Teräväinen's preprint, which the
 erdosproblems.com curator accepts through Problem 69 and which is accepted on
 [[problems/irrationality/E0257/claims/2025_12_01_tao_teravainen|its claim page]];
-the paper only sketches the prime powers. Every $A$ with
-$\sum_{a\in A}1/a<\infty$, at every integer base: Theorem 1.1 of Cook's note
-of 2026, drafted with AI agents and without independent review, the pending
-partial claim on
+the paper only sketches the prime powers.
+
+[[../library/irrationality/ruiz_camacho_2026_diophantine_stability_adelic_obstructions_reciprocal_sums_arbitrary_subsets/theorem_16_2|Ruiz Camacho's Theorem 16.2]]
+states the full conclusion, but version 4 identifies a gap. The proposed
+contradiction to periodicity requires that carries preserve certain digits
+at infinitely many stages. The author leaves this condition unresolved
+when the elements of $A$ have infinitely many distinct prime factors.
+
+Cook claims the conclusion at every integer base for every $A$ with
+$\sum_{a\in A}1/a<\infty$ in Theorem 1.1 of his 2026 note, recorded on
 [[problems/irrationality/E0257/claims/2026_09_11_cook|its claim page]]. Cook's
 [[problems/irrationality/E0257/claims/2026_09_25_cook|weighted-support claim]]
 extends the sufficient condition to a finite-prime weighted sum. The selected
@@ -125,8 +128,9 @@ thread comment of 2025-10-30 sketches a choice with $1\le t_n\le6$ over
 $A=\{n\ge100\}$ for which the sum is rational. Search scope: the
 erdosproblems.com page and remarks (2026-09-04), its discussion thread (posts
 through 2026-09-11), the arXiv record of Tao and Teräväinen's preprint
-(2026-09-06) and the formal-conjectures file at its commit of 2026-09-23; no
-wider literature search is recorded, and no proof is checked here.
+(2026-09-06), the formal-conjectures file at its commit of 2026-09-23
+and Ruiz Camacho's Zenodo records (2026-12-20). No wider literature
+search or independent proof review is recorded.
 
 ## Scope of the irrationality criterion
 
@@ -202,5 +206,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/irrationality/postelmans_2007_irrationality_zeta_q_1_zeta_q_2/_index|postelmans_2007_irrationality_zeta_q_1_zeta_q_2]]
 - [[../library/irrationality/postelmans_2007_irrationality_zeta_q_1_zeta_q_2/theorem_1_1|postelmans_2007_irrationality_zeta_q_1_zeta_q_2 / theorem_1_1]]
 - [[../library/irrationality/postelmans_2007_irrationality_zeta_q_1_zeta_q_2/theorem_1_3|postelmans_2007_irrationality_zeta_q_1_zeta_q_2 / theorem_1_3]]
+- [[../library/irrationality/ruiz_camacho_2026_diophantine_stability_adelic_obstructions_reciprocal_sums_arbitrary_subsets/_index|ruiz_camacho_2026_diophantine_stability_adelic_obstructions_reciprocal_sums_arbitrary_subsets]]
+- [[../library/irrationality/ruiz_camacho_2026_diophantine_stability_adelic_obstructions_reciprocal_sums_arbitrary_subsets/theorem_16_2|ruiz_camacho_2026_diophantine_stability_adelic_obstructions_reciprocal_sums_arbitrary_subsets / theorem_16_2]]
 
 <!-- END problem library links -->

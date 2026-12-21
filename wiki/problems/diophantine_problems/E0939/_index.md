@@ -4,8 +4,9 @@ title: Problem 939
 desc: |
   Asks whether, for $r\geq 4$, a sum of $r-2$ coprime $r$-powerful numbers can
   be $r$-powerful and if so only finitely often, and whether $a+b=c$ has
-  infinitely many coprime 3-powerful solutions. The last is answered yes (Nitaj
-  1995), every $r\geq 6$ has infinitely many solutions, and $r=4$ is open.
+  infinitely many coprime 3-powerful solutions. Nitaj answered the last
+  question. OpenAI claims no solution at $r=4$, and An claims existence
+  exactly for $r\ge5$. Finiteness at $r=5$ remains open.
 tags:
 - Number theory
 - Powerful numbers
@@ -13,14 +14,15 @@ status: open
 claim: none
 parts: [ever, finitely_many, triples]
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T07:04:13Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # Problem 939
 
 [[problems/diophantine_problems/_index|..]]
 
-[[problems/diophantine_problems/E0939/claims/_index|claims/]]: The 4 claim pages of Problem 939, one per claimant's result; the problem's standing derives from them.
+[[problems/diophantine_problems/E0939/claims/_index|claims/]]: The 6 claim pages of Problem 939, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -46,15 +48,13 @@ jointly but not pairwise coprime, and formal-conjectures uses joint coprimality
 examples and the $r\geq6$ construction would not count. Under a "for some $r$"
 reading, the first question would already be answered yes at $r=5$.
 
-**Status.** Open. The erdosproblems.com label was OPEN. The page was last edited
-on 2026-05-28, and its proof-claims thread was empty on 2026-09-27. The
-erdosproblems.com remarks answer the third question yes through Nitaj [Ni95],
-with further constructions by Cohn [Co98] and Walsh [Wa24]. They record
-solutions of the first question at $r=5$ (Cambie; Kitamura) and at $r=7$ and
-$r=8$ (Cambie). They also record a construction (GPT-5.5 Pro, prompted by Price,
-24 May 2026) that gives infinitely many solutions for every $r\geq 6$, so the
-answer to the second question is no for those $r$. Neither of the first two
-questions is answered at $r=4$.
+**Status.** Finiteness for $r=5$ remains open. OpenAI
+[[problems/diophantine_problems/E0939/claims/2026_12_15_openai|claims nonexistence at $r=4$]].
+Xiru An
+[[problems/diophantine_problems/E0939/claims/2026_12_15_an|claims existence exactly for $r\ge5$]],
+using Cambie's example at $r=5$ and extending the binomial construction
+shared by Price for infinitely many sums at every $r\ge6$.
+Nitaj [Ni95] and Cohn [Co98] answered the last question affirmatively.
 
 **Source.** [erdosproblems.com/939](https://www.erdosproblems.com/939), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #939,
@@ -79,16 +79,23 @@ https://www.erdosproblems.com/939.
   Akad. Znan. Umjet. Mat. Znan. 29 (2024), 83–87. DOI: 10.21857/y7v64t4jky.
   arXiv:2404.03970.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/939.lean)
-`FormalConjectures/ErdosProblems/939.lean` (linked at the commit of 2026-09-18,
-current on 2026-09-27): `erdos_939` (research open) states the first question as
-`answer(sorry) ↔ ∀ r ≥ 4, (Erdos939Sums r).Nonempty`; since 2026-09-09
-`Erdos939Sums` requires positive, distinct, jointly coprime summands;
-`erdos_939.variants.finite` is marked `answer(False)` and
-`erdos_939.variants.infinite_of_six_le` (`∀ r ≥ 6, (Erdos939Sums r).Infinite`)
-is marked research solved with proof `sorry` (since 2026-09-11);
-`erdos_939.variants.triples` is `answer(True)`. Conjectures.io record
+**Formalization.** In
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/c0f6fdc879dd6ec0262d868877b2ce17591d22aa/FormalConjectures/ErdosProblems/939.lean),
+read 20 December 2026, `erdos_939` asks for nonemptiness for **all**
+$r\ge4$, with positive, distinct, jointly coprime summands. Both
+[[../library/diophantine_problems/an_2026_weighted_exclusion_primitive_fourth_full_sums/theorem_1|An]]
+and
+[[../library/diophantine_problems/hong_2026_erdos_939_lean/jsp000780_all_four_targets|Hong Haomiao]]
+state its negation in Lean. Only An gives a classification for each $r$.
+The file links
+[Palomar entry PALOMAR-2026-12-12-000038](https://palomar-registry.org/entry?id=PALOMAR-2026-12-12-000038&version=1)
+for the variants `infinite_of_six_le`, `finite`, `seven`, `eight` and
+`triples`. Skyler Niedzielski's development states
+[[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_939_variants_infinite_of_six_le|infinitude for $r\ge6$]]
+and
+[[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_939_variants_triples|the result for triples]].
+
+Conjectures.io record
 `91915fc3-9040-4a31-8da5-b49d4e2cc2fb` (certified 6 Aug 2026, partial award for
 a formalization defect): its Lean proof establishes the pre-positivity statement
 by taking $\{0,1\}$ at $r=4$; Conjectures.io's review states it does not settle
@@ -98,10 +105,23 @@ proof of the $r\geq 6$ infinitude with positive summands. See the
 
 ## Current assessment
 
-erdosproblems.com formulation as accessed 2026-09-27 (last edited 28 May 2026);
-three parts as quoted in the Statement, read as the Formulation records. The
-page-level status is open because $r=4$ is undecided for both of the first two
-parts.
+The erdosproblems.com questions (read 27 September 2026) ask about
+existence and finiteness separately for each $r\ge4$. The negative
+answer claimed for $r=4$ would settle both at this exponent. For
+coprime $a,b$ the triple $a,b,-a-b$ is pairwise coprime. OpenAI's
+[[../library/diophantine_problems/openai_2026_beals_conjecture_primes_order_three/corollary_7_3|Corollary 7.3]]
+would exclude such a triple with all terms 4-powerful. Its argument
+uses a height estimate and a finite search.
+
+For $r=5$ Cambie and Kitamura give examples, but the number of
+solutions is unknown. For $r\ge6$, the
+[[problems/diophantine_problems/E0939/claims/2026_05_24_price|construction shared by Price]]
+claims infinitely many sums. In
+[[../library/diophantine_problems/an_2026_powerful_sums_erdos_problem_939/theorem_1|Theorem 1]],
+An combines these cases with OpenAI's height estimate and a separate
+calculation at $r=4$. Although An requires distinct summands, repeats
+would not change the existence classification. At $r=4$ equal coprime
+summands would force $1+1=2$.
 
 Part 3 is resolved (yes) by the refereed sources
 [[../library/diophantine_problems/nitaj_1995_conjecture_erdos_3_powerful_numbers/_index|Nitaj 1995]]
@@ -127,52 +147,14 @@ Theorem 1.1, so for those primes
 Walsh's construction gives infinitely many pairwise coprime solutions of
 $x^3+y^3=\ell^4z^3$, hence coprime $3$-powerful triples; the Walsh card
 records Logan's Selmer computation pointing to rank one in exactly these
-classes. The release names no Erdős problem and claims nothing about this
-one; the observation bears only on part 3, which the refereed sources settle,
-and not on the open cases $r=4$ and $r=5$ or on the lead below. It is
-recorded as context at the level of the release's own statement, with no
-verification recorded; the release has no Lean for it and claims nothing
-about this problem, so no claim page is written for it.
-
-Part 1 (can it ever happen for $r\geq 4$): instances exist at $r=5$ (Cambie;
-Kitamura), at $r=7$ and $r=8$ (Cambie, asserted in the erdosproblems.com text
-with the numbers not displayed), and for every $r\geq 6$ (the construction
-below); none is known at $r=4$, where the only evidence is a forum-reported
-exhaustive search bound $\max(a,b)>10^{14}$.
-
-Part 2 (at most finitely many?): false for every $r\geq 6$ (infinitely many
-solutions); open at $r=4$ and $r=5$.
-
-Acceptance evidence. Part 3 rests on two refereed journal papers (Nitaj, Cohn);
-Walsh's refereed construction is conditional on a positive-rank hypothesis. The
-$r\geq 6$ construction is a forum post adopted into the erdosproblems.com text
-and formalized in Lean
-([[../library/diophantine_problems/price_2026_infinite_r_powerful_sums/_index|Price 2026]]);
-the Lean text was kernel-checked as part of the Conjectures.io submission
-`91915fc3`, whose accepted target was a defective formal statement (no
-positivity) and whose review explicitly declines to treat it as a resolution; no
-refereed publication of the $r\geq 6$ result was found. The $r=4$ case has no
-source of any kind.
-
-Claim pages. Nitaj's and Cohn's answers to part 3 are accepted partial claims,
-refereed, on
-[[problems/diophantine_problems/E0939/claims/1995_07_01_nitaj|Nitaj's claim page]]
-and
-[[problems/diophantine_problems/E0939/claims/1998_01_01_cohn|Cohn's claim page]].
-Walsh's Theorem 1.1 is an accepted conditional claim on
-[[problems/diophantine_problems/E0939/claims/2024_04_05_walsh|its claim page]]:
-it applies to each odd prime $p$ at which $Y^2=X^3-432p^2$ has positive rank,
-and no refereed source cited here exhibits such a prime (the release manuscript
-above states rank one for $p\equiv4,7,8\pmod 9$, with no verification
-recorded). The $r\geq 6$ construction is a pending partial claim on
-[[problems/diophantine_problems/E0939/claims/2026_05_24_price|Price's claim page]];
-it settles neither of the first two parts, both of which stay open at $r=4$
-and $r=5$. CrowdMath's Theorem 2.1 (abc implies only finitely many coprime
-$4$-powerful $a+b=c$) has no claim page: it rests on the unproved abc
-conjecture, reaches only $r=4$ and says nothing at $r=5$, so it settles no
-part even conditionally. Cambie's and Kitamura's examples and Cambie's $r=4$
-search have no claim pages: they come from the erdosproblems.com thread and
-remarks, with no manuscript.
+classes. This application bears only on part 3. The rank assertion has
+not been verified here. Walsh's result and the two unconditional
+constructions are recorded on the claim pages for
+[[problems/diophantine_problems/E0939/claims/1995_07_01_nitaj|Nitaj]],
+[[problems/diophantine_problems/E0939/claims/1998_01_01_cohn|Cohn]]
+and [[problems/diophantine_problems/E0939/claims/2024_04_05_walsh|Walsh]].
+The separate OpenAI preprint on Beal's conjecture addresses $r=4$
+on pp. 2 and 35–36.
 
 Search scope, with the changing sources as they stood on 2026-09-27:
 erdosproblems.com (problem page, revision history, forum thread 939 with 9
@@ -182,7 +164,11 @@ solution, problem page, public verification-report API, and the validator
 repository's review-decision document); formal-conjectures (main and the
 commit history of `939.lean`); arXiv (2404.03970 abstract; API search for
 "powerful numbers" with Erdős, four hits, none on this problem); Crossref
-(the three DOIs). X not searched.
+(the three DOIs). X not searched. The December 2026 sources examined
+on 20 December include the OpenAI and An papers, the Lean statements
+of An, Hong and Niedzielski, formal-conjectures and the Palomar listing.
+No independent proof review, finite search or Lean replay was made here
+for these works.
 
 Local checks: the four displayed identities (Cambie $r=5$, Kitamura $r=5$,
 Nitaj, Lander–Parkin) were recomputed, including powerfulness and gcds; the
@@ -231,13 +217,14 @@ Theorem 2.1, statement transcribed at claims level).
   <https://github.com/KitaKen1/erdos-939>); both identities were recomputed,
   and Cambie's is checked in Lean in formal-conjectures
   `erdos_939.variants.examples` and in the Conjectures.io file's `leg_five`.
-  Yes for every $r\geq 6$ by the construction below. Open at $r=4$: no
-  example is known; Cambie reports
+  For every $r\ge6$ see the construction below. At $r=4$ the exclusions
+  claimed by OpenAI and An extend beyond the range of Cambie's search.
+  Cambie reports
   ([forum post 6654](https://www.erdosproblems.com/forum/thread/939#post-6654),
   26 May 2026, no code linked, unverified) an exhaustive search
   showing that any coprime $4$-powerful $a+b=c$ has $\max(a,b)>10^{14}$.
-- Second question (at most finitely many such solutions?): no for every
-  $r\geq 6$. The
+- Second question (at most finitely many such solutions?): at $r=4$,
+  OpenAI claims there are none. At $r=5$ finiteness is open. For $r\ge6$ the
   [[../library/diophantine_problems/price_2026_infinite_r_powerful_sums/theorem|construction]]
   (GPT-5.5 Pro prompted by Price,
   [forum post 6640](https://www.erdosproblems.com/forum/thread/939#post-6640),
@@ -252,12 +239,13 @@ Theorem 2.1, statement transcribed at claims level).
   `infinite_rpowerful_sums` (positive, $r$-powerful, distinct, jointly
   coprime summands; infinitely many $r$-powerful sums) inside the
   Conjectures.io-verified file, whose lines 1–676 coincide with the
-  autoformalization linked from the forum post; formal-conjectures records
-  it as `erdos_939.variants.infinite_of_six_le` (research solved, proof
-  `sorry`) and marks `erdos_939.variants.finite` `answer(False)`. Finiteness
-  remains open at $r=4$ (no example) and $r=5$ (two examples known; Cambie's
-  search, forum post 6654, finds no further solution with $d<10^{16}$ except
-  possibly ones with all pairwise gcds $>1$).
+  autoformalization linked from the forum post. The
+  [[../library/diophantine_problems/an_2026_powerful_sums_erdos_problem_939/theorem_2|quantitative version in An's Theorem 2]]
+  claims $\gg_{r,\varepsilon}H^{2/r^2-\varepsilon}$ distinct sum values
+  up to $H$ for every fixed $r\ge6$ and $\varepsilon>0$. Its construction
+  needs at least $\lceil r/2\rceil+1$ summands, one too many for $r=5$.
+  In that case Cambie's search (forum post 6654) finds no further solution
+  with $d<10^{16}$ except possibly ones with all pairwise gcds $>1$.
 - Conjectures.io record
   [[../library/diophantine_problems/conjectures_io_2026_erdos_939_lean_r_powerful_sums/_index|91915fc3]]
   (6 Aug 2026): a Lean proof of the formal-conjectures statement
@@ -280,17 +268,30 @@ Theorem 2.1, statement transcribed at claims level).
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/diophantine_problems/an_2026_powerful_sums_erdos_problem_939/_index|an_2026_powerful_sums_erdos_problem_939]]
+- [[../library/diophantine_problems/an_2026_powerful_sums_erdos_problem_939/theorem_1|an_2026_powerful_sums_erdos_problem_939 / theorem_1]]
+- [[../library/diophantine_problems/an_2026_powerful_sums_erdos_problem_939/theorem_2|an_2026_powerful_sums_erdos_problem_939 / theorem_2]]
+- [[../library/diophantine_problems/an_2026_weighted_exclusion_primitive_fourth_full_sums/_index|an_2026_weighted_exclusion_primitive_fourth_full_sums]]
+- [[../library/diophantine_problems/an_2026_weighted_exclusion_primitive_fourth_full_sums/theorem_1|an_2026_weighted_exclusion_primitive_fourth_full_sums / theorem_1]]
 - [[../library/diophantine_problems/cohn_1998_conjecture_erdos_3_powerful_numbers/_index|cohn_1998_conjecture_erdos_3_powerful_numbers]]
 - [[../library/diophantine_problems/conjectures_io_2026_erdos_939_lean_r_powerful_sums/_index|conjectures_io_2026_erdos_939_lean_r_powerful_sums]]
 - [[../library/diophantine_problems/conjectures_io_2026_erdos_939_lean_r_powerful_sums/conjectures_io_2026_erdos_939_lean_r_powerful_sums|conjectures_io_2026_erdos_939_lean_r_powerful_sums / conjectures_io_2026_erdos_939_lean_r_powerful_sums]]
 - [[../library/diophantine_problems/corvaja_zannier_2011_abcd_function_fields/_index|corvaja_zannier_2011_abcd_function_fields]]
 - [[../library/diophantine_problems/corvaja_zannier_2011_abcd_function_fields/recalled_abc_abcd_bounds|corvaja_zannier_2011_abcd_function_fields / recalled_abc_abcd_bounds]]
+- [[../library/diophantine_problems/hong_2026_erdos_939_lean/_index|hong_2026_erdos_939_lean]]
+- [[../library/diophantine_problems/hong_2026_erdos_939_lean/jsp000780_all_four_targets|hong_2026_erdos_939_lean / jsp000780_all_four_targets]]
 - [[../library/diophantine_problems/nitaj_1995_conjecture_erdos_3_powerful_numbers/_index|nitaj_1995_conjecture_erdos_3_powerful_numbers]]
+- [[../library/diophantine_problems/openai_2026_beals_conjecture_primes_order_three/_index|openai_2026_beals_conjecture_primes_order_three]]
+- [[../library/diophantine_problems/openai_2026_beals_conjecture_primes_order_three/corollary_7_3|openai_2026_beals_conjecture_primes_order_three / corollary_7_3]]
+- [[../library/diophantine_problems/openai_2026_beals_conjecture_primes_order_three/theorem_1_2|openai_2026_beals_conjecture_primes_order_three / theorem_1_2]]
 - [[../library/diophantine_problems/openai_2026_selmer_converse_elliptic_curves_at_prime/_index|openai_2026_selmer_converse_elliptic_curves_at_prime]]
 - [[../library/diophantine_problems/openai_2026_selmer_converse_elliptic_curves_at_prime/corollary_10_1|openai_2026_selmer_converse_elliptic_curves_at_prime / corollary_10_1]]
 - [[../library/diophantine_problems/openai_2026_selmer_converse_elliptic_curves_at_prime/theorem_1_1|openai_2026_selmer_converse_elliptic_curves_at_prime / theorem_1_1]]
 - [[../library/diophantine_problems/price_2026_infinite_r_powerful_sums/_index|price_2026_infinite_r_powerful_sums]]
 - [[../library/diophantine_problems/price_2026_infinite_r_powerful_sums/theorem|price_2026_infinite_r_powerful_sums / theorem]]
 - [[../library/diophantine_problems/walsh_2024_question_erdos_powerful_numbers_elliptic_curve/_index|walsh_2024_question_erdos_powerful_numbers_elliptic_curve]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_939_variants_infinite_of_six_le|niedzielski_2026_formal_conjectures_proofs / erdos_939_variants_infinite_of_six_le]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_939_variants_triples|niedzielski_2026_formal_conjectures_proofs / erdos_939_variants_triples]]
 
 <!-- END problem library links -->

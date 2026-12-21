@@ -12,7 +12,7 @@ parts: [path, length, growth]
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 514
@@ -48,21 +48,12 @@ $\lvert f\rvert\to\infty$ along the path of the first question and any
 slower function of $M(r)$ then works. The standing targets this reading,
 with the power $M(r)^\epsilon$ as its special case.
 
-**Status.** Claimed: Lewis, Rossi and Weitsman's theorem of 1984 answers the
-first two questions yes, and Oriike's pending claim asserts that the third has
-the answer no. Bloom's catalog labeled the problem OPEN (page last edited 18
-January 2026) and credits Boas, unpublished, with the first question.
-erdosproblems.com has adopted none of the claims below. Three partial claims
-answer the three parts. The accepted claim
-[[problems/analysis/E0514/claims/1984_12_01_lewis_rossi_weitsman|Lewis, Rossi
-and Weitsman 1984]] answers the first and second questions yes, on its refereed
-publication, the second by a one-line deduction from its integral condition.
-The pending claim [[problems/analysis/E0514/claims/2026_04_20_chojecki|Chojecki
-2026]], a note of 20 April 2026 produced with GPT-5.4 Pro, answers the first and
-second yes and writes that deduction out. The pending claim
-[[problems/analysis/E0514/claims/2026_04_28_oriike|Oriike 2026]], a note of 28
-April 2026 produced with GPT-5.5 Pro, answers the third no and comes with a Lean
-file.
+**Status.** Lewis, Rossi and Weitsman's theorem gives a path as in the
+first question and bounds its total length inside the disk by
+$O(M(r)^\epsilon)$ for every $\epsilon>0$. Oriike claims that for each
+fixed divergent comparison some transcendental entire function fails to
+outgrow it on every path to infinity. Benson claims a Lean proof of
+this negative answer to the third question.
 
 **Source.** [erdosproblems.com/514](https://www.erdosproblems.com/514), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #514,
@@ -91,12 +82,16 @@ https://www.erdosproblems.com/514.
 - [Wu85] Wu, Jang-Mei, Length of paths for subharmonic functions. J. London
   Math. Soc. (2) 32 (1985), 497-505.
 
-**Formalization.** No statement file exists in formal-conjectures, and the
-community database records no formalized statement. A Lean file
-accompanying Oriike's note declares itself a formalization of that note's
-theorem; it is linked from
-[[problems/analysis/E0514/claims/2026_04_28_oriike|the claim page]] and
-has not been built or audited in this repository.
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/514.lean)
+states all three questions. The path and length statements are `parts.i`
+and `variants.length_bound`. The fixed comparison in the Formulation
+above is `variants.fixed_comparison`. The declaration `parts.iii` concerns
+the power example, allowing the exponent to depend on $f$. The
+[[problems/analysis/E0514/claims/1984_12_01_lewis_rossi_weitsman|path and length page]]
+records the developments by HongJin HE and Sven Hardy Benson.
+[[problems/analysis/E0514/claims/2026_04_28_oriike|Oriike's page]]
+records his Lean file and Benson's formalization for the third question.
 
 ## Current assessment
 
@@ -133,18 +128,19 @@ $\lvert f\rvert\le M(R)$ on $\lvert z\rvert\le R$, the part of the path inside
 $\lvert z\rvert<R$ has length at most
 $M(R)^\epsilon\int e^{-\epsilon u}\lvert\mathrm{d}z\rvert=O(M(R)^\epsilon)$
 for every $\epsilon>0$, a deduction the accepted claim page writes out. The
-paper states no length bound; Theorem 1 of Chojecki's note [Ch26] writes the
-deduction out, from the theorem as Wu restates it ([Wu85], Theorem B):
-the pending claim
-[[problems/analysis/E0514/claims/2026_04_20_chojecki|Chojecki 2026]], which also
-answers the first question. The third question is answered no by Theorem 1 of
-Oriike's note [Or26]: for every nondecreasing $\Phi\to\infty$ there is a
-transcendental entire $f$ with $\liminf\lvert f\rvert/\Phi(M_f)=0$ along every
-path to infinity; the revised note derives this from Hayman's theorem [Ha60]
+paper states no length bound. Theorem 1 of
+[[problems/analysis/E0514/claims/2026_04_20_chojecki|Chojecki's note]]
+[Ch26] writes out the deduction for the initial segment from Wu's
+restatement ([Wu85], Theorem B).
+
+For the third question, Theorem 1 of Oriike's note [Or26] claims that
+for every nondecreasing $\Phi\to\infty$ there is a transcendental
+entire $f$ with $\liminf\lvert f\rvert/\Phi(M_f)=0$ along every path to
+infinity. The revised note derives this from Hayman's theorem [Ha60]
 (Theorem 2) on growth along asymptotic paths through a selection lemma, keeping
-its direct construction as a second proof; this is the pending claim
+its direct construction as a second proof. See
 [[problems/analysis/E0514/claims/2026_04_28_oriike|Oriike 2026]]. Chojecki's
-Theorem 2 refutes the power example $M(r)^\epsilon$ independently, from
+Theorem 2 claims to refute the power example $M(r)^\epsilon$ independently, from
 Langley's theorem [La22], but by its own Remark 7 not the fixed-function
 reading. Hayman's paper has no claim page: erdosproblems.com does not credit it,
 its theorem refutes the power example directly only as the two notes read it,
@@ -159,13 +155,26 @@ Chojecki and Oriike announced in the thread on 5 June 2026 is not recorded as a
 preprint. Sothanaphan's thread checks of the two notes (20 April, 29 April and
 10 May 2026), and Sothanaphan's streamlined derivation of Chojecki's result
 produced with GPT-5.5 Thinking, are recorded on the two claim pages as thread
-posts, not as review evidence. The proof-claims tab is empty. No proof is
-reconstructed in this repository and no independent review is recorded.
+posts, not as review evidence. The proof-claims tab is empty.
+
+**Lean statements.** HE's
+[[../library/ramsey_theory/he_2026_erdos_lean/erdos_514|path argument]]
+uses Taylor shifts. Benson's
+[[../library/analysis/benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path/length_variant|length estimate]]
+counts every visit to the disk. Its little-o form follows from the
+simultaneous big-O bounds by using $\epsilon/2$ in place of $\epsilon$.
+His
+[[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/variants_fixed_comparison|fixed-comparison statement]]
+matches Oriike's Corollary 1, without a monotonicity requirement.
+Palomar reports verification of Benson's path and comparison development
+on 8 December 2026 and of the length development on 10 December.
 
 **Search scope.** The erdosproblems.com problem page, its discussion thread and
 the community database (2026-10-07), and its proof-claims tab; the two notes and
 Oriike's Lean file at the revisions the claim pages link; arXiv for the
-announced joint paper (2026-10-07, none found).
+announced joint paper (2026-10-07, none found). The formal-conjectures
+file, HE's development and Benson's registered statements were consulted
+on 2026-12-20. The Lean proofs have not been rebuilt or replayed here.
 
 ## Known results
 
@@ -183,14 +192,17 @@ announced joint paper (2026-10-07, none found).
   estimates for paths of subharmonic functions of finite lower order
   (recorded on the
   [[../library/analysis/wu_1985_length_paths_subharmonic_functions/_index|library card]]).
-- Chojecki [Ch26] answers the first two questions yes, with the length
-  bound $O(M(R,f)^\epsilon)$ for every $\epsilon>0$, and refutes the power
-  example of the third: the pending partial claim
-  [[problems/analysis/E0514/claims/2026_04_20_chojecki|Chojecki 2026]].
-- Oriike [Or26] answers the third question no for every fixed comparison
-  function, from Hayman [Ha60] and by a direct construction: the pending
-  partial claim
-  [[problems/analysis/E0514/claims/2026_04_28_oriike|Oriike 2026]].
+- [[problems/analysis/E0514/claims/2026_04_20_chojecki|Chojecki]]
+  [Ch26] claims the first two answers with the bound
+  $O(M(R,f)^\epsilon)$ for every $\epsilon>0$ up to first exit and a
+  negative answer for the power example of the third.
+- [[problems/analysis/E0514/claims/2026_04_28_oriike|Oriike]]
+  [Or26] claims a negative answer for every fixed comparison function,
+  from Hayman [Ha60] and by a direct construction.
+- Benson claims that the
+  [[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/variants_cardinal_threshold|least size of a family of divergent comparisons]]
+  from which one can choose a comparison for each $f$ is the dominating
+  number $\mathfrak d$. This extends the third question.
 - Gol'dberg and Eremenko [GoEr80] and Eremenko [Er80] study the length of
   asymptotic curves and the growth along them for entire functions of
   finite order; named in the thread, not assessed here.
@@ -201,6 +213,14 @@ announced joint paper (2026-10-07, none found).
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/_index|benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons]]
+- [[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/parts_i|benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons / parts_i]]
+- [[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/parts_iii|benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons / parts_iii]]
+- [[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/variants_cardinal_threshold|benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons / variants_cardinal_threshold]]
+- [[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/variants_fixed_comparison|benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons / variants_fixed_comparison]]
+- [[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/variants_hayman|benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons / variants_hayman]]
+- [[../library/analysis/benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path/_index|benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path]]
+- [[../library/analysis/benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path/length_variant|benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path / length_variant]]
 - [[../library/analysis/chojecki_2026_note_erdos_path_problem_transcendental_entire/_index|chojecki_2026_note_erdos_path_problem_transcendental_entire]]
 - [[../library/analysis/chojecki_2026_note_erdos_path_problem_transcendental_entire/theorem_1|chojecki_2026_note_erdos_path_problem_transcendental_entire / theorem_1]]
 - [[../library/analysis/chojecki_2026_note_erdos_path_problem_transcendental_entire/theorem_2|chojecki_2026_note_erdos_path_problem_transcendental_entire / theorem_2]]
@@ -210,5 +230,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/analysis/wu_1985_length_paths_subharmonic_functions/_index|wu_1985_length_paths_subharmonic_functions]]
 - [[../library/analysis/wu_1985_length_paths_subharmonic_functions/theorem_2|wu_1985_length_paths_subharmonic_functions / theorem_2]]
 - [[../library/analysis/wu_1985_length_paths_subharmonic_functions/theorem_b|wu_1985_length_paths_subharmonic_functions / theorem_b]]
+- [[../library/ramsey_theory/he_2026_erdos_lean/_index|he_2026_erdos_lean]]
+- [[../library/ramsey_theory/he_2026_erdos_lean/erdos_514|he_2026_erdos_lean / erdos_514]]
 
 <!-- END problem library links -->

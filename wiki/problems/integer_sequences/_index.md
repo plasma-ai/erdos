@@ -7,7 +7,7 @@ desc: |
   asking for their density, counting function, gaps or growth, including
   covering-congruence and sieve questions.
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T05:11:12Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Sequences and Densities of Integers
@@ -339,8 +339,8 @@ and whether such a sequence exists with $p_k\le\exp(k(\log k)^{1+o(1)})$.
 
 [[problems/integer_sequences/E0708/_index|E0708/]]: Asks for bounds on the
 fewest integers from a run of $\max(A)$ consecutive integers whose product is
-divisible by $\prod_{a\in A}a$, for any set $A$ of $n$ integers. The corrected
-at-most statement is open, with a partial bound of $12n$ pending.
+divisible by $\prod_{a\in A}a$, for any set $A$ of $n$ integers. Ali Romman and
+others claim the uniform upper bound $2n$ in the at-most formulation.
 
 [[problems/integer_sequences/E0709/_index|E0709/]]: Asks for good bounds on, or
 an asymptotic formula for, the least $f(n)$ such that any $f(n)\max(A)$

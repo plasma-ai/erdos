@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:30:28Z
 ---
 
 # Problem 569
@@ -29,35 +29,30 @@ $$
 
 for any graph $H$ on $m$ edges without isolated vertices?
 
-**Status.** Claimed: Cambie and Freschi's pending claim asserts the exact
-answer $c_k=2k+1$ for every $k\geq1$, by
-[[../library/ramsey_theory/cambie_2026_general_bound_r_c_k_h/theorem_3|Cambie--Freschi Theorem 3]]
-and the one-edge endpoint described below. The preprint claims the needed upper
-bound, but specific unverified proof concerns remain unresolved, and acceptance
-has not been established. The claim is recorded on
-[[problems/ramsey_theory/E0569/claims/2026_06_09_cambie_freschi|its claim page]].
-Bloom's catalog labeled the problem OPEN. The triangle case $c_1=3$ follows
-classically from Goddard and Kleitman's theorem and the same endpoint. It is
-recorded as an accepted partial claim on
-[[problems/ramsey_theory/E0569/claims/1994_02_01_goddard_kleitman|Goddard and Kleitman 1994]]
-and on
-[[problems/ramsey_theory/E0569/claims/1993_07_01_sidorenko|Sidorenko 1993]], who
-proved the same theorem independently.
+**Status.**
+[[problems/ramsey_theory/E0569/claims/2026_06_09_cambie_freschi|Cambie and Freschi]]
+claim $c_k=2k+1$ for every $k\ge1$. Three Lean developments claim
+the same coefficient. The objections below concern the written proof.
+The triangle case $c_1=3$ follows from $R(C_3,K_2)=3$ and the bound
+$R(C_3,H)\le 2m+1$ proved independently by
+[[problems/ramsey_theory/E0569/claims/1993_07_01_sidorenko|Sidorenko]]
+and
+[[problems/ramsey_theory/E0569/claims/1994_02_01_goddard_kleitman|Goddard and Kleitman]].
 
 **Source.** [erdosproblems.com/569](https://www.erdosproblems.com/569), accessed
 2026-09-09; the displayed formulation was unchanged from the 2026-09-04
 import. Cite as: T. F. Bloom, Erdős Problem #569,
 https://www.erdosproblems.com/569.
 
-**Formalization.** Statement only. The file
-[`ErdosProblems/569.lean`](https://github.com/google-deepmind/formal-conjectures/blob/96119ca3cc8c0955d9ad81e313e973162909a86e/FormalConjectures/ErdosProblems/569.lean)
-of formal-conjectures declares `erdos_569` under `category research open`: for
-every $k\geq1$, the infimum of the positive reals $C$ such that `graphRamsey
-(cycleGraph (2 * k + 1)) H` is at most $Cm$ for every $m$ and every finite graph
-$H$ with $m$ edges and no vertex of degree zero equals `answer(sorry)` at $k$,
-with proof `sorry` and no `formal_proof` attribute. The community database (read
-2026-10-07) records the statement as formalized since 9 September 2026 and the
-formal status as unformalized. Nothing was built.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/569.lean)
+sets the infimum of the positive admissible coefficients equal to $2k+1$
+and links
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_569|Mira Leung's proof]].
+The
+[[../library/analysis/plby_2026_lean_proofs/erdos_569|development in Boris Alexeev's repository]]
+states a least element. The account jackanderson123456 supplies another
+[infimum proof](https://github.com/jackanderson123456/jsp000459-lean/blob/26713d59321b0c79c8ff9716e66dcc61a3d9f45a/Prize.lean).
 
 ## Current assessment
 
@@ -119,22 +114,21 @@ are recorded on
 [[problems/ramsey_theory/E0569/claims/2026_06_09_cambie_freschi|the claim page]]. The community database's
 [entry](https://github.com/teorth/erdosproblems/blob/5308c57c700559416b9f205df274b136784203e7/data/problems.yaml#L9320-L9334),
 on the same day, likewise carried the label open.
-The standing here is derived as `claimed` from the pending full claim on the
-claim page, which the unresolved dispute and unestablished acceptance
-described below leave unaccepted. This does not give either imported label
-precedence over primary literature or require journal publication as a
-condition for every resolution.
+
+The three Lean developments address the same coefficient.
+In particular the
+[[../library/analysis/plby_2026_lean_proofs/erdos_569_cycle_bound|additive bound in Alexeev's repository]]
+uses its own four-cycle and longer-cycle results, including the five-cycle
+case for which the preprint cites Jayawardene's thesis.
 
 [A 27 July 2026 comment on proof claim 139](https://www.erdosproblems.com/forum/thread/proof-claim:85e3a202633f4f7b8aaf1dd06d006ef4#post-8151)
 links an automated audit, by the AI model the commenter names as GPT-5.6
 Sol, alleging five repairable defects in the v1 proof,
 including an auxiliary-graph mismatch in the second-neighborhood step and
 induction applied to a subgraph that may contain isolated vertices. The
-commenter expressly had not checked the allegations manually. The suggested
-repairs have not been independently validated here or incorporated into a later
-arXiv version. This is an outstanding unverified concern, not evidence of either
-acceptance or refutation of the theorem. No response or repair had appeared
-by 7 October 2026.
+commenter had not checked the allegations manually. The checks of the
+arXiv record through 7 October 2026 found only v1. The Lean developments
+do not determine whether the printed argument has these defects.
 
 The searches covered the erdosproblems.com problem, discussion and
 proof-claim pages, the arXiv record and v1 PDF, and the community database's
@@ -144,10 +138,8 @@ publication record, and arXiv supplied no journal reference. This bounded
 search does not establish that no publication or additional review exists.
 The theorem, endpoint and start of its proof were checked on pp. 1--2; the
 classical triangle theorem, historical question and two contextual results
-below were checked at their cited pages. The full
-proof was not reconstructed or independently reviewed. No journal acceptance,
-community whole-proof acceptance, formal verification, or native verification
-tier is claimed.
+below were checked at their cited pages. The Lean targets and final steps
+were read on 2026-12-20. No proof was checked in full or replayed here.
 
 ## Progress
 
@@ -170,16 +162,17 @@ eventual bound for fixed odd cycle lengths at least seven. Hng, Ji, and
 Lamaison bounded a fixed odd cycle against a graph in terms of both its edge
 and vertex counts. Cambie and Freschi's June preprint then supplied the
 claimed all-length, all-positive-$m$ theorem that would determine the universal
-coefficient.
+coefficient. The three formalizations also cover the one-edge endpoint.
 
 ## Known Results
 
 - [[../library/ramsey_theory/cambie_2026_general_bound_r_c_k_h/theorem_3|Cambie--Freschi Theorem 3]], p. 1 of
-  arXiv:2606.11174v1, gives
+  arXiv:2606.11174v1, claims
   $R(C_\ell,H)\leq(\ell-1)m+1\leq\ell m$ for every $\ell\geq3$ and every
   positive $m$, with no size restriction relating $\ell$ and $m$. Together
-  with $H=K_2$, it would give the exact answer above. Its disputed proof has
-  not been independently accepted here.
+  with $H=K_2$, it would give the exact answer above. The
+  [[problems/ramsey_theory/E0569/claims/2026_06_09_cambie_freschi|three Lean developments]]
+  all claim this answer for every $k\ge1$.
 
 - [[../library/ramsey_theory/cambie_2026_ramsey_number_cycle_versus_graph_given/theorem_3|Cambie--Freschi--Morawski--Petrova--Pokrovskiy Theorem 3]],
   p. 2 of arXiv:2601.10238v1, proves that for every fixed odd
@@ -210,6 +203,10 @@ coefficient.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/analysis/plby_2026_lean_proofs/_index|plby_2026_lean_proofs]]
+- [[../library/analysis/plby_2026_lean_proofs/erdos_569|plby_2026_lean_proofs / erdos_569]]
+- [[../library/analysis/plby_2026_lean_proofs/erdos_569_cycle_bound|plby_2026_lean_proofs / erdos_569_cycle_bound]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_569|leung_2026_formal_conjectures_proofs / erdos_569]]
 - [[../library/ramsey_theory/cambie_2026_general_bound_r_c_k_h/_index|cambie_2026_general_bound_r_c_k_h]]
 - [[../library/ramsey_theory/cambie_2026_general_bound_r_c_k_h/theorem_3|cambie_2026_general_bound_r_c_k_h / theorem_3]]
 - [[../library/ramsey_theory/cambie_2026_ramsey_number_cycle_versus_graph_given/_index|cambie_2026_ramsey_number_cycle_versus_graph_given]]

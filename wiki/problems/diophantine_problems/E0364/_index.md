@@ -7,31 +7,28 @@ desc: |
 tags:
 - Number theory
 - Powerful numbers
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 364
 
 [[problems/diophantine_problems/_index|..]]
 
-[[problems/diophantine_problems/E0364/claims/_index|claims/]]: The 4 claim pages of Problem 364, one per claimant's result; the problem's standing derives from them.
+[[problems/diophantine_problems/E0364/claims/_index|claims/]]: The 5 claim pages of Problem 364, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
 **Statement.** Are there any triples of consecutive positive integers all of
 which are powerful (i.e. if $p\mid n$ then $p^2\mid n$)?
 
-**Status.** Verifiable, the erdosproblems.com label. It means open, but settled
-by a finite example if one exists. The page was last edited 13 April 2026, and
-the problem page and discussion thread were read 2026-10-07. No claim settles
-the question, and the frontmatter standing is derived from the claim pages. The
-erdosproblems.com proof-claims tab carried one partial proof claim: Sayim's
-exclusion of the two mixed shapes for the neighbors of a cube. It is recorded as
-pending on
-[[problems/diophantine_problems/E0364/claims/2026_06_12_sayim|its claim page]].
+**Status.** OpenAI
+[[problems/diophantine_problems/E0364/claims/2026_12_15_openai|claims a negative answer]].
+Its Theorem 1.1 would exclude both step one and step two in an
+increasing arithmetic progression of three powerful positive integers.
 
 **Source.** [erdosproblems.com/364](https://www.erdosproblems.com/364), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #364,
@@ -54,50 +51,58 @@ https://www.erdosproblems.com/364.
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9d259649abe0b02d7a25f7589b872db679b35e21/FormalConjectures/ErdosProblems/364.lean),
 pinned to the repository's revision of 2026-10-06, where the statement is
-tagged open and carries no formal proof.
+tagged open and carries no formal proof. The separate Lean development
+by dawncx0825 states
+[[../library/diophantine_problems/dawncx0825_2026_no_three_consecutive_powerful_numbers/erdos_364|the exclusion of every consecutive triple]].
 
 ## Current assessment
 
-The standing judges the erdosproblems.com formulation of 2026-09-04 above:
-whether three consecutive positive integers can all be powerful, the conjecture
-of Erdős, Mollin and Walsh that none can. The question is open. It is verifiable
-in erdosproblems.com's sense, since a single triple would settle it, and no
-finite computation can prove the conjecture; this page records that as a note,
-not as a claim. Pairs of consecutive powerful numbers are infinite, as Mahler
-answered Erdős from the Pell equation $x^2=8y^2+1$, and no four consecutive
-integers are all powerful, since one of them is $2$ modulo $4$. Erdős [Er76d]
-expected the answer to be no and, more strongly, that the $k$th powerful number
-$n_k$ satisfies $n_{k+2}-n_k>n_k^c$ for some constant $c>0$; the abc conjecture
-implies that only finitely many triples exist. By the erdosproblems.com
-commentary, the OEIS sequence A076445 shows that no triple starts below
-$7.38\times10^{28}$. The known partial results concern triples centered at a
-cube $x^3$ whose outer members are a prime power times a square or a cube. Two
-are accepted partial claims, refereed in Integers: Chan [Ch25] excludes the
+Erdős, Mollin and Walsh conjectured that no three consecutive positive
+integers are powerful. Pairs occur infinitely often, as Mahler observed
+from the Pell equation $x^2=8y^2+1$. Four consecutive integers include
+one congruent to $2$ modulo $4$, so they cannot all be powerful.
+
+In
+[[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/theorem_1_1|Theorem 1.1]],
+OpenAI claims to exclude triples by bounding the center $n=r^2s^3$
+with $s$ squarefree. A bound on $ns^3$ restricts the possible pairs
+$n,n+1$ with $4\mid n$. The paper reports 46 pairs in the search range
+and a prime dividing $n-1$ exactly once for each. Its
+[[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/theorem_1_2|lower bound on the step]]
+applies only to equally spaced triples. Erdős [Er76d] also expected
+$n_{k+2}-n_k>n_k^c$ for some $c>0$ for the sequence of powerful numbers
+$n_k$, where the gaps need not be equal.
+
+The sources examined include the erdosproblems.com page and discussion
+read 7 October 2026, its proof-claims tab, Sayim's Zenodo records, Ma's
+arXiv record and the OpenAI preprint and separate Lean development read
+20 December 2026. No independent proof review or Lean replay was made here.
+
+## Known results
+
+The abc conjecture would imply that only finitely many triples exist.
+According to the erdosproblems.com commentary read 7 October 2026, OEIS
+A076445 excludes starts below $7.38\times10^{28}$.
+
+For centers $x^3$, Chan [Ch25] excludes the
 shape $x^3\mp1=p^3\cdot\square$ on both sides
 ([[problems/diophantine_problems/E0364/claims/2025_01_17_chan|claim page]],
 [[../library/diophantine_problems/chan_2025_note_three_consecutive_powerful_numbers/_index|card]]),
 and She [Sh25] excludes $x^3\mp1=p^2\cdot\text{cube}$ on both sides
 ([[problems/diophantine_problems/E0364/claims/2025_07_07_she|claim page]],
 [[../library/diophantine_problems/she_2025_nonexistence_consecutive_powerful_triplets_around_cubes/_index|card]]).
-Sayim's pending claim
-([[problems/diophantine_problems/E0364/claims/2026_06_12_sayim|claim page]])
-excludes the two mixed combinations, so that all four combinations of these
-shapes are excluded if the claim holds. Ma's pending preprint of 2026-08-24
-([[problems/diophantine_problems/E0364/claims/2026_08_24_ma|claim page]])
-extends Chan's shape to middle members that are $n$th powers for every $n\geq5$
-whose prime factors are all $\equiv5\pmod 8$. None of this touches a triple
-whose middle member is not a perfect power.
+[[problems/diophantine_problems/E0364/claims/2026_06_12_sayim|Sayim]]
+claims to exclude the two mixed combinations.
+[[problems/diophantine_problems/E0364/claims/2026_08_24_ma|Ma]]
+claims to extend Chan's exclusion to centers that are $n$th powers for
+every $n\geq5$ whose prime factors are all $\equiv5\pmod 8$.
 
 Sayim's collected volume of 2026-10-04 (Zenodo 10.5281/zenodo.23127546),
 linked from the discussion thread, reports computations and reductions.
 Among them, no triple has a middle below $1.83\times10^{18}$, which is weaker
 than the OEIS bound, and the number of consecutive pairs has a lower bound.
-These settle no instance, so the volume has no claim page.
+These computations do not decide the general case.
 
-Search scope: the erdosproblems.com problem page and discussion thread, read
-2026-10-07, its proof-claims tab, the Zenodo records of Sayim's preprint and
-volume, and the arXiv record of Ma's preprint. Nothing on this page is
-independently reviewed.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -108,6 +113,15 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/diophantine_problems/chan_2025_note_three_consecutive_powerful_numbers/_index|chan_2025_note_three_consecutive_powerful_numbers]]
 - [[../library/diophantine_problems/cushing_2016_powerful_numbers_abc_conjecture/_index|cushing_2016_powerful_numbers_abc_conjecture]]
 - [[../library/diophantine_problems/cushing_2016_powerful_numbers_abc_conjecture/theorem_5_2|cushing_2016_powerful_numbers_abc_conjecture / theorem_5_2]]
+- [[../library/diophantine_problems/dawncx0825_2026_no_three_consecutive_powerful_numbers/_index|dawncx0825_2026_no_three_consecutive_powerful_numbers]]
+- [[../library/diophantine_problems/dawncx0825_2026_no_three_consecutive_powerful_numbers/erdos_364|dawncx0825_2026_no_three_consecutive_powerful_numbers / erdos_364]]
+- [[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/_index|openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions]]
+- [[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/proposition_16_1|openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions / proposition_16_1]]
+- [[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/theorem_15_3|openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions / theorem_15_3]]
+- [[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/theorem_15_4|openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions / theorem_15_4]]
+- [[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/theorem_1_1|openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions / theorem_1_1]]
+- [[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/theorem_1_2|openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions / theorem_1_2]]
+- [[../library/diophantine_problems/openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions/theorem_3_5|openai_2026_erdos_mollin_walsh_conjecture_gaps_powerful_progressions / theorem_3_5]]
 - [[../library/diophantine_problems/she_2025_nonexistence_consecutive_powerful_triplets_around_cubes/_index|she_2025_nonexistence_consecutive_powerful_triplets_around_cubes]]
 
 <!-- END problem library links -->

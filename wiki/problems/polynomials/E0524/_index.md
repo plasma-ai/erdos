@@ -12,14 +12,15 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 524
 
 [[problems/polynomials/_index|..]]
 
-[[problems/polynomials/E0524/claims/_index|claims/]]: The 2 claim pages of Problem 524, one per claimant's result; the problem's standing derives from them.
+[[problems/polynomials/E0524/claims/_index|claims/]]: The 3 claim pages of Problem 524, one per claimant's result; the problem's
+standing derives from them.
 
 ***
 
@@ -43,17 +44,15 @@ Sawhney read it: for almost every $t$, the signs are independent Rademacher
 variables, and the question asks for the almost sure lower envelope of
 $M_n(t)$, the upper envelope being Salem and Zygmund's.
 
-**Status.** Claimed:
-[[problems/polynomials/E0524/claims/2026_04_21_letwin_sawhney|Letwin–Sawhney 2026]],
-an arXiv preprint announced on the thread on 2026-04-24, claims the almost sure
-lower envelope, which together with Salem and Zygmund's upper envelope would
-answer the question. The erdosproblems.com label was OPEN (page last edited 27
-December 2025). A partial claim precedes the preprint.
-[[problems/polynomials/E0524/claims/2026_01_30_chojecki|Chojecki 2026]], a note
-posted on the thread on 2026-01-30, reproves the upper envelope and finds the
-lower-envelope scale along a sparse subsequence. Neither claim is refereed,
-registered on the erdosproblems.com proof-claims tab, or accepted by
-erdosproblems.com.
+**Status.** Salem and Zygmund proved the sharp upper envelope.
+[[problems/polynomials/E0524/claims/2026_01_30_chojecki|Chojecki]]
+claims bounds on a sparse sequence of degrees.
+[[problems/polynomials/E0524/claims/2026_04_21_letwin_sawhney|Letwin and Sawhney]]
+claim the lower envelope for the full sequence, with a sharp constant in
+the exponent.
+[[problems/polynomials/E0524/claims/2026_12_08_hoystad|Høystad]]
+claims both envelopes and a positive deterministic lower limit after
+division by $\sqrt n\exp(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3})$.
 
 **Source.** [erdosproblems.com/524](https://www.erdosproblems.com/524), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #524,
@@ -73,8 +72,12 @@ https://www.erdosproblems.com/524.
 - [SaZy54] Salem, R. and Zygmund, A., Some properties of trigonometric series
   whose terms have random signs. Acta Math. (1954), 245-301.
 
-**Formalization.** None recorded: no formal-conjectures statement file
-exists, and the community database lists the problem as unformalized.
+**Formalization.** The
+[[../library/polynomials/peilinliu66_dev_2026_erdos_524_compiled_lower_upper_envelopes/erdos_524_complete|October Lean development by peilinliu66-dev]]
+states both envelopes on a product of independent uniform signs, with a
+constant term. Adding a sign changes the maximum by at most $1$.
+[[../library/polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/theorem_1_1|Høystad's December development]]
+uses the binary digits of $t$ directly and starts at $k=1$.
 
 ## Current assessment
 
@@ -88,9 +91,9 @@ every $\epsilon>0$. Neither gets a claim page: Erdős [Er61, p. 253] reports
 the first as implied by a theorem of Chung and states the second as his own
 unpublished result, and no printed proof of either is cited anywhere.
 
-Two claims postdate the page. Chojecki's note [Ch26], posted on the thread on
-2026-01-30 and written, as the post says, with GPT 5.2 and a small input from
-Gemini and Grok, reproves the Salem–Zygmund upper envelope and shows that
+Chojecki's note [Ch26], posted on the thread on 2026-01-30 and written,
+as the post says, with GPT 5.2 and a small input from Gemini and Grok,
+claims the Salem–Zygmund upper envelope and states that
 along $n_m=\lfloor e^{m^3}\rfloor$ the minimal values of $M_n(t)$ occur at the
 scale $\sqrt n\exp(-\Theta((\log\log n)^{1/3}))$, with the constant pinned
 between two values taken from the Gao–Li–Wellner small-ball bounds; it does
@@ -99,20 +102,28 @@ erdosproblems.com curator wrote that they would view the problem as unresolved
 until an expert confirmed the argument or a formal proof existed, and Mehtaab
 Sawhney replied that the proof is correct and is what Sawhney had sketched on
 the thread, adding that neither the note nor the coming result with Letwin pins
-the answer down as precisely as Salem and Zygmund might have wanted. That
-result is the pending full claim [LeSa26]: almost surely
+the answer down as precisely as Salem and Zygmund might have wanted.
+Letwin and Sawhney [LeSa26] claim that almost surely
 
 $$
 \liminf_{n\to\infty}\frac{\log\bigl(M_n(t)/\sqrt n\bigr)}{(\log\log n)^{1/3}}
-=-\Bigl(\frac{3\pi^2}{4}\Bigr)^{1/3},
+=-\Bigl(\frac{3\pi^2}{4}\Bigr)^{1/3}.
 $$
 
-the lower envelope through the small-ball probability of the Gaussian process
-$\int_0^1e^{-st}\,dB_s$ and the leading constant of that probability. With the
-upper envelope this determines both envelopes of $M_n(t)$, the answer Erdős
-asked for. The preprint is not refereed, no proof claim is registered on the
-erdosproblems.com proof-claims tab, and neither argument is compiled or reviewed
-in this wiki; the erdosproblems.com page predates both postings.
+Together with the upper envelope this would answer Erdős's question.
+More precisely,
+[[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_1|Letwin and Sawhney's Theorem 1.1]]
+gives a claimed lower limit of one on an implicit scale defined by a
+quantile of $\sup_{t\ge0}|\int_0^1 e^{-st}\,dB_s|$ for Brownian motion $B$.
+
+Høystad uses the explicit scale
+$\psi(n)=\sqrt n\exp(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3})$. His
+[[../library/polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/theorem_1_1|Theorem 1.1]]
+claims that $\liminf_n M_n(t)/\psi(n)$ is a positive finite constant
+almost everywhere. The proof uses estimates for a finite Gaussian sum,
+transfers them to signs and invokes a zero–one law. The logarithmic
+formula alone would allow additional factors such as powers of
+$\log\log n$.
 
 Search scope, with the sources as they stood on 2026-10-07: the
 erdosproblems.com problem page as exported (last edited 27 December 2025), its
@@ -120,7 +131,11 @@ discussion thread (11 comments) and proof-claims tab (none), the community
 database entry (open, unformalized), the arXiv record of the Letwin–Sawhney
 preprint and the note's own page; formal-conjectures had no statement for the
 problem and no OpenAI release item named it. MathSciNet and zbMATH were not
-searched and X was not used.
+searched and X was not used. On 20 December 2026 the two Lean
+developments, Justin Sun Prize submission 4699, Høystad's paper and the
+Palomar registration were read for the main statements and proof structure.
+No proof was independently reviewed, built or replayed here.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -128,9 +143,14 @@ searched and X was not used.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/_index|hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials]]
+- [[../library/polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/theorem_1_1|hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials / theorem_1_1]]
+- [[../library/polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/theorem_1_2|hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials / theorem_1_2]]
 - [[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/_index|letwin_2026_maxima_littlewood_polynomials_1_1]]
 - [[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_1|letwin_2026_maxima_littlewood_polynomials_1_1 / theorem_1_1]]
 - [[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_2|letwin_2026_maxima_littlewood_polynomials_1_1 / theorem_1_2]]
 - [[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/theorem_2_7|letwin_2026_maxima_littlewood_polynomials_1_1 / theorem_2_7]]
+- [[../library/polynomials/peilinliu66_dev_2026_erdos_524_compiled_lower_upper_envelopes/_index|peilinliu66_dev_2026_erdos_524_compiled_lower_upper_envelopes]]
+- [[../library/polynomials/peilinliu66_dev_2026_erdos_524_compiled_lower_upper_envelopes/erdos_524_complete|peilinliu66_dev_2026_erdos_524_compiled_lower_upper_envelopes / erdos_524_complete]]
 
 <!-- END problem library links -->

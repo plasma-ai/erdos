@@ -7,18 +7,19 @@ desc: |
 tags:
 - Number theory
 - Powerful numbers
-status: open
-claim: none
+status: claimed
+claim: answered
 parts: [weak_bound, strong_bound]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T03:21:58Z
 ---
 
 # Problem 367
 
 [[problems/arithmetic_functions/_index|..]]
 
-[[problems/arithmetic_functions/E0367/claims/_index|claims/]]: The 3 claim pages of Problem 367, one per claimant's result; the problem's standing derives from them.
+[[problems/arithmetic_functions/E0367/claims/_index|claims/]]: The 9 claim pages of Problem 367, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -32,99 +33,130 @@ $$
 
 Or perhaps even $\ll_k n^2$?
 
-**Status.** Open, in the erdosproblems.com label (OPEN; page last edited 23
-March 2026). The label attaches to the pair of questions. The frontmatter lists
-them as the parts `weak_bound` (the bound $n^{2+o(1)}$) and `strong_bound` (the
-bound $\ll_k n^2$).
-
-The second question is answered no. For $k\le2$ the bound is trivial. For every
-$k\ge3$ the product exceeds $c\,n^2\log n$ infinitely often. This follows from a
-Pell-equation construction of van Doorn, which Tao completed with Gemini
-Deepthink in the problem's thread on 2025-11-20, and which the erdosproblems.com
-commentary credits. The corpus records it as the pending partial claim
-[[problems/arithmetic_functions/E0367/claims/2025_11_20_van_doorn|van Doorn 2025]].
-It records Hughes's sharpening of the rate as
-[[problems/arithmetic_functions/E0367/claims/2026_06_10_hughes|Hughes 2026]].
-Both are `claimed`, since Bloom's catalog labeled the problem OPEN and neither
-has a refereed publication or Lean the corpus built.
-
-The first question is open unconditionally. Hughes's conditional yes, under a
-consequence of the abc conjecture, is
-[[problems/arithmetic_functions/E0367/claims/2026_06_10_hughes_conditional|the conditional claim]].
+**Status.** Claimed. Max Guillabert, Peilin Liu and Mark Vladimir Prizmic
+claim the $n^{2+o(1)}$ bound for every fixed $k$ in Lean developments
+using OpenAI's work on abc and Vojta's conjecture. Andrew Sutherland
+claims it as a consequence of the Alpöge–Anonymous–Claude development.
+Sigurd Høystad and Steven Kearney also claim it. The sharper bound
+holds trivially for $k\le2$. Wouter van Doorn, Terence Tao and Kearney claim
+counterexamples for every $k\ge3$. A factor of $\log n$ above $n^2$
+would contradict the second bound while remaining compatible with the first.
 
 **Source.** [erdosproblems.com/367](https://www.erdosproblems.com/367), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #367,
 https://www.erdosproblems.com/367.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/367.lean);
-the Current assessment describes the file at a pinned commit.
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/367.lean)
+calls the two statements `erdos_367.parts.i` and `erdos_367.parts.ii`.
+The Lean developments below address the first with a vanishing exponent
+and the second by the failure of the bound for triples.
 
 ## Current assessment
 
-The question, as erdosproblems.com states it (page last edited 23 March 2026),
-has two parts, the bound $\prod_{n\le m<n+k}B_2(m)\ll n^{2+o(1)}$ for every
-fixed $k$ and the sharper $\ll_k n^2$.
+Write $D_k(n)=\prod_{n\le m<n+k}B_2(m)$ and $Q=n(n+1)\cdots(n+k-1)$.
+The first question asks whether $D_k(n)\ll_{k,\varepsilon}n^{2+\varepsilon}$
+for every $\varepsilon>0$. Equivalently, for each fixed $k$ there should
+be a single $e(n)\to0$ with $D_k(n)\le n^{2+e(n)}$ eventually. Indeed one
+can take $e(n)=\max(0,\log D_k(n)/\log n-2)$ for $n>1$.
 
-The second part is answered no. For $k\le2$ the product is at most
-$n(n+1)\le2n^2$, since $B_2(m)\le m$. For $k\ge3$ it fails: with $(x_j,y_j)$
-the solutions of $x^2-8y^2=1$ and $n_j=8y_j^2$, both $n_j$ and $n_j+1=x_j^2$
-are powerful, and $5^t$ divides $n_{j_t}+2$ for $j_t=(3\cdot5^{t-1}-1)/2$, so
-the product over $n_{j_t}\le m<n_{j_t}+3$ is at least
-$n_{j_t}(n_{j_t}+1)5^t\gg n_{j_t}^2\log n_{j_t}$. Van Doorn posted the
-construction with the divisibility assumed and Tao, with Gemini Deepthink,
-proved it the same day; Boris Alexeev's lean-proofs file, auto-formalized
-by Aristotle from Harmonic, proves the failure of the $O(n^2)$ bound at
-$k=3$ and is linked on van Doorn's claim page. Scott Hughes's repository of
-2026-06-10 strengthens the rate: the ratio of the $k=3$ product to
-$n^2\log n$ is unbounded, by running the construction over many primes
-$p\equiv5\pmod8$ at once; Hughes's claim page records that the repository's
-headline Lean statement is vacuous at $n=1$ and that the content lies in
-its key lemma. Neither result has a refereed publication, and the corpus has
-built neither Lean development.
+[[problems/arithmetic_functions/E0367/claims/2026_06_10_hughes_conditional|Scott Hughes]]
+claims the first estimate under the Granville–Langevin lower bound
+$\operatorname{rad}(Q)\gg_{k,\eta}n^{k-1-\eta}$ for every $\eta>0$.
+The claims below dispense with this hypothesis. Their proofs rely on
+unrefereed Lean developments.
 
-The first part is open. Hughes's repository proves, under the
-Granville–Langevin radical lower bound for $\prod_{i<k}(x+i)$ (a consequence
-of the abc conjecture, stated as an explicit hypothesis), that the product
-is $\ll_{k,\varepsilon}n^{2+\varepsilon}$ for every $k$; that is a
-conditional claim and decides nothing unconditionally. The erdosproblems.com
-commentary records that the problem is equivalent, up to constants, to
-[[problems/diophantine_problems/E0935/_index|Problem 935]], which asks the
-same questions for the powerful part of $n(n+1)\cdots(n+\ell)$; the
-constructions there are the same, and the library's card on the Gemini case
-study (linked below) records van Doorn's construction only as provenance
-context for that problem.
+- On 12 December 2026,
+  [[problems/arithmetic_functions/E0367/claims/2026_12_12_guillabert|Guillabert]],
+  [[problems/arithmetic_functions/E0367/claims/2026_12_12_liu|Liu]] and
+  [[problems/arithmetic_functions/E0367/claims/2026_12_12_prizmic|Prizmic]]
+  each claimed the first bound. They use $D_k(n)\le B_2(Q)$, connecting
+  it to [[problems/diophantine_problems/E0935/_index|Problem 935]].
+  Guillabert and Prizmic use OpenAI's abc theorem. Liu uses a bound for
+  linear forms from OpenAI's Vojta development.
+- In the edition of 16 December,
+  [[problems/arithmetic_functions/E0367/claims/2026_12_16_alpoge_claude_sutherland|Sutherland]]
+  identifies an estimate for $D_k(n+1)$ in the work of Levent Alpöge,
+  an anonymous collaborator and Claude. It has exponent $2+1/(j+1)$
+  for each integer $j\ge0$ and a constant depending on $k,j$.
+- Two registrations of 19 December give further arguments.
+  [[problems/arithmetic_functions/E0367/claims/2026_12_13_hoystad|Høystad]]
+  claims Hughes's radical estimate with an explicit constant via an
+  effective Granville inequality.
+  [[problems/arithmetic_functions/E0367/claims/2026_12_12_kearney|Kearney]]
+  uses OpenAI's abc theorem through Problem 935 to bound
+  $D_k(n)^r\le n^{2r+1}$ eventually for each positive integer $r$.
 
-The erdosproblems.com commentary also asks about the $r$-full parts $B_r$ for
-$r\ge3$: whether, for fixed $r,k\ge2$ and $\varepsilon>0$, the ratio of
-$\prod_{n\le m<n+k}B_r(m)$ to $n^{1+\varepsilon}$ has infinite limit
-superior. As printed, with every $\varepsilon>0$, this is false, since
-$B_r(m)\mid m$ bounds the product by about $n^k$. The intended reading, with
-$\varepsilon=\varepsilon(r,k)>0$ depending on $r$ and $k$, is open in the
-formal-conjectures file and is claimed by Hughes for all $r,k\ge2$ with any
-$\varepsilon<(r+1)/r^2$; the claimant's Lean covers odd $r$ only (the theorem
-`erdos367_iv`, with $n=(q^r-1)^r$), and the even case rests on the paper the
-README cites, which has no public posting. Hughes also claims
-$40/27\le E_3\le3/2$ for $E_3=\limsup\log(B_3(n)B_3(n+1))/\log n$, the
-upper bound under abc; the claimant's Lean proves only an arithmetic core of
-the lower bound under explicit prime-supply hypotheses, so the bounds are
-recorded as Hughes's claims and no claim page carries them.
+For the second question $D_k(n)\le n(n+1)\le2n^2$ for $1\le k\le2$.
+For $k\ge3$ one has $D_k(n)\ge D_3(n)$.
+[[problems/arithmetic_functions/E0367/claims/2025_11_20_van_doorn|Van Doorn and Tao]]
+claim $D_3(n)\gg n^2\log n$ infinitely often. Let
+$x_j+y_j\sqrt8=(3+\sqrt8)^j$ and $n_j=8y_j^2$. Both $n_j$ and
+$n_j+1=x_j^2$ are powerful. Tao, with Gemini Deepthink, supplied the
+congruence $5^t\mid n_{j_t}+2$ at $j_t=(3\cdot5^{t-1}-1)/2$ that
+van Doorn assumed. For $t\ge2$ this gives
+$D_3(n_{j_t})\ge n_{j_t}(n_{j_t}+1)5^t$.
 
-The
-[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/2e3d4a09db6b02a85ca5964ab8f9dd08b0a3adbf/FormalConjectures/ErdosProblems/367.lean)
-(at its last change, 2026-09-22) states the first question as
-`erdos_367.parts.i`, research open, and the second as `erdos_367.parts.ii`
-with the answer False, research solved; its variants `k_le_two` and
-`k_ge_three_lower` state the trivial case and the $n^2\log n$ rate as
-solved, and `higher_full_parts` states the $B_r$ question in the intended
-reading as open, all without proof. The corpus has not built it.
+Kearney's [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/theorem_4|Theorem 4]]
+of 12 December 2026 gives both bounds. For the second it uses
+Veljjanoski's variant of the Pell construction. Kearney's Lean
+submission for this problem concerns only the first bound.
 
-Search scope: the erdosproblems.com problem page as exported (last edited 23
-March 2026), its thread, accessed 2026-10-07 (the posts of 2025-11-20,
-2025-11-22 and 2026-06-10), the formal-conjectures file, the lean-proofs file
-and Hughes's repository with its README; no submitted forum proof claim and no
-OpenAI release item names this problem. An arXiv search found no posting of
-Hughes's paper and no other literature on the exact question.
+The sources examined include the erdosproblems.com thread read on
+7 October 2026, the
+[statement file of 22 September](https://github.com/google-deepmind/formal-conjectures/blob/2e3d4a09db6b02a85ca5964ab8f9dd08b0a3adbf/FormalConjectures/ErdosProblems/367.lean),
+the Lean files on the claim pages and the Zenodo and registry records
+read on 20 December 2026. The sources for Yu and Gupta below were read
+only at the level of the records. No outside proof was independently
+verified or rebuilt here.
+
+## Known Results
+
+**Lower bounds for triples.**
+[[problems/arithmetic_functions/E0367/claims/2026_06_10_hughes|Hughes]]
+claims an unbounded ratio $D_3(n)/(n^2\log n)$ by imposing the Pell
+congruences at several primes $p\equiv5\pmod8$ at once. His key lemma
+carries the assertion, since the headline inequality is vacuous at $n=1$.
+Yi Yu's [abstract of 1 December 2026](https://doi.org/10.5281/zenodo.24721146)
+claims $D_3(n)\gg n^2(\log n)^2$ infinitely often. The
+[3 December abstract](https://doi.org/10.5281/zenodo.24765776)
+claims a further factor of $\log^*n$
+([second posting](https://doi.org/10.5281/zenodo.24765784)).
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_367|Liu's note]]
+also claims the squared logarithm by selecting Pell indices $t$ for which
+$t^2\mid x_t$.
+
+**Higher full parts.** Let $B_r(m)$ retain the whole power of each prime
+whose exponent in $m$ is at least $r$. The erdosproblems.com commentary
+asks whether $\prod_{n\le m<n+k}B_r(m)/n^{1+\varepsilon}$ has infinite
+limit superior.
+Taken for every $\varepsilon>0$ this is false since $B_r(m)\mid m$ bounds
+the product by $O_k(n^k)$. The intended question asks for some
+$\varepsilon=\varepsilon(r,k)>0$. For $r\ge3$ and $k\ge2$, Guillabert
+and Liu cite
+[Shuichi Kusaba's formalization](https://github.com/kusasyu36/erdos367-higher-full-parts).
+Guillabert takes $n=(2^j+1)^r-1$ and Liu's Lean proof takes
+$n=(t^r+1)^r-1$. Both claim the result with $\varepsilon=1/(2r)$.
+
+Hughes claims the result for $r,k\ge2$ and $0<\varepsilon<(r+1)/r^2$.
+His Lean theorem `erdos367_iv` covers odd $r$ only, taking
+$n=(q^r-1)^r$. The even case rests on a paper cited in his README.
+He also claims $40/27\le E_3\le3/2$ for
+$E_3=\limsup\log(B_3(n)B_3(n+1))/\log n$, the upper bound under abc.
+His formalization of the lower bound assumes a supply of primes.
+
+Manan Gupta's
+[registry abstract of 9 December](https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000004&version=1)
+claims that for $k\ge2$ and every $\eta>0$ the product is at least
+$n^{\theta-\eta}$ infinitely often, with $\theta=r/(r-1)$ for even
+$r\ge2$ and for $r=3,5$. For odd $r\ge7$ it gives
+$\theta=1+(r^2+1)/(r(r^2-r+1))$. The abstract includes $r=5$ in this
+last formula too, giving a weaker bound there. His
+[12 December entry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-12-000010&version=1)
+claims under abc that the ratio tends to zero for $k=2$, $r\ge2$ and
+$\varepsilon>1/(r-1)$. Liu's note claims an upper exponent
+$r/(r-1)+o(1)$ for all fixed $k\ge1$ and $r\ge2$ using Theorem B of
+OpenAI's abc preprint.
 
 ## Prime-factor and interval interface
 
@@ -138,13 +170,17 @@ $$
  \le\left(\frac{Q}{\operatorname{rad}(Q)}\right)^2.
 $$
 
-No pairwise-coprimality assumption is needed: each prime appears at least once
-in the product of the individual radicals. For fixed $k$, a bound
-$\operatorname{rad}(Q)\gg_{k,\eta}n^{k-1-\eta}$ would imply
-$\prod_iB_2(n+i)\ll_{k,\eta}n^{2+2\eta}$. The radical estimate remains the
-missing unconditional input. This completed author implication does not prove
-the radical hypothesis or improve the standing of the abc-dependent account
-above.
+Each prime appears at least once in the product of the individual radicals,
+even if it divides several terms. Since $Q\le(kn)^k$ for $k,n\ge1$, the
+[[../library/arithmetic_functions/hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/radical_consecutive_product_lower|radical estimate claimed by Høystad]],
+$\operatorname{rad}(Q)\ge e^{-A(k,\eta)}n^{k-1-\eta}$, would give
+
+$$
+D_k(n)\le k^{2k} e^{2A(k,\eta)}n^{2+2\eta}.
+$$
+
+For each fixed $\eta>0$ this gives the required exponent up to $2\eta$.
+It gives no uniform constant as $\eta$ tends to zero.
 
 <!-- BEGIN problem library links -->
 
@@ -153,8 +189,29 @@ above.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/arithmetic_functions/guillabert_2026_erdos_problem_367/_index|guillabert_2026_erdos_problem_367]]
+- [[../library/arithmetic_functions/guillabert_2026_erdos_problem_367/erdos_367_parts_i|guillabert_2026_erdos_problem_367 / erdos_367_parts_i]]
+- [[../library/arithmetic_functions/guillabert_2026_erdos_problem_367/erdos_367_parts_ii|guillabert_2026_erdos_problem_367 / erdos_367_parts_ii]]
+- [[../library/arithmetic_functions/hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/_index|hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products]]
+- [[../library/arithmetic_functions/hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/erdos_367_parts_i|hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products / erdos_367_parts_i]]
+- [[../library/arithmetic_functions/hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/powerful_part_product_effective_upper|hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products / powerful_part_product_effective_upper]]
+- [[../library/arithmetic_functions/hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/radical_consecutive_product_lower|hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products / radical_consecutive_product_lower]]
+- [[../library/arithmetic_functions/kearney_2026_erdos_problem_367_powerful_parts_consecutive_integers/_index|kearney_2026_erdos_problem_367_powerful_parts_consecutive_integers]]
+- [[../library/arithmetic_functions/kearney_2026_erdos_problem_367_powerful_parts_consecutive_integers/erdos_367_parts_i|kearney_2026_erdos_problem_367_powerful_parts_consecutive_integers / erdos_367_parts_i]]
+- [[../library/diophantine_problems/hoystad_2026_effective_granville_ridout_roth_inequalities/_index|hoystad_2026_effective_granville_ridout_roth_inequalities]]
+- [[../library/diophantine_problems/hoystad_2026_effective_granville_ridout_roth_inequalities/effective_granville_additive|hoystad_2026_effective_granville_ridout_roth_inequalities / effective_granville_additive]]
 - [[../library/distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/_index|feng_2026_semi_autonomous_mathematics_discovery_gemini_case]]
 - [[../library/distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p22|feng_2026_semi_autonomous_mathematics_discovery_gemini_case / solution_p22]]
 - [[../library/distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/source_digest|feng_2026_semi_autonomous_mathematics_discovery_gemini_case / source_digest]]
+- [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/_index|kearney_2026_radicals_gaps_and_consecutive_products]]
+- [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/theorem_4|kearney_2026_radicals_gaps_and_consecutive_products / theorem_4]]
+- [[../library/factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/_index|prizmic_2026_erdos_problem_373_abc_consequences_lean]]
+- [[../library/factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/erdos_367|prizmic_2026_erdos_problem_373_abc_consequences_lean / erdos_367]]
+- [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_367|liu_2026_number_theory_notes / erdos_367]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_367_lean|liu_2026_number_theory_notes / erdos_367_lean]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_367_parts_ii|liu_2026_number_theory_notes / erdos_367_parts_ii]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_367|sutherland_2026_verification_alpoge_anonymous_claude / erdos_367]]
 
 <!-- END problem library links -->

@@ -8,15 +8,17 @@ desc: |
 tags:
 - Number theory
 - Additive combinatorics
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 52
 
 [[problems/additive_combinatorics/_index|..]]
+
+[[problems/additive_combinatorics/E0052/claims/_index|claims/]]: The 2 claim pages of Problem 52, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -27,7 +29,10 @@ $$
 \max( \lvert A+A\rvert,\lvert AA\rvert)\gg_\epsilon \lvert A\rvert^{2-\epsilon}?
 $$
 
-**Status.** Open.
+**Status.** Alpöge, an anonymous collaborator and Claude claim a
+sum-product theorem over number fields of bounded degree that implies
+the integer estimate. The account jxzd123452 claims a second Lean
+proof over the integers.
 
 **Source.** [erdosproblems.com/52](https://www.erdosproblems.com/52), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #52,
@@ -50,10 +55,26 @@ https://www.erdosproblems.com/52.
   the sum-product problem in finite fields. Int. Math. Res. Not. IMRN (2023),
   3516-3532.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/52.lean).
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/52.lean)
+takes $0<\epsilon<1$ and allows the empty set. Sanjay Keerthan reports
+a Lean derivation from the number-field theorem in Andrew Sutherland's
+edition. The jxzd123452 development states the estimate both in this
+range and for every $\epsilon>0$ on nonempty sets.
 
 ## Current assessment
+
+For nonempty sets the range $0<\epsilon<1$ suffices. For $\epsilon\ge1$
+a translate of $A$ inside $A+A$ gives $|A+A|\ge|A|\ge|A|^{2-\epsilon}$.
+The asymptotic question needs no convention for $0^0$.
+
+The
+[[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_52|number-field estimate]]
+would apply to the image of $A$ in $\mathbb Q$ with degree bound one
+and two terms. The other proof uses a
+[[../library/additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/integer_sum_product|covering argument]]
+with arithmetic estimates from OpenAI's Vojta development. Neither
+statement concerns arbitrary real sets.
 
 Clearing denominators is an exact transfer for a finite rational set $A$: if
 $qA\subset\mathbb Z$ and $q\ne0$, then $|qA+qA|=|A+A|$ and $|(qA)(qA)|=|AA|$.
@@ -71,9 +92,20 @@ family, or a separately proved exact collision-preserving map, remains
 necessary. The construction theorem was read at statement depth, without
 auditing its proof.
 
+The December statement files, final Lean declarations, Keerthan's
+specialization and the Palomar record were read on 2026-12-20. No
+independent proof review or Lean replay was made here.
+
 ## Known Results
 
-Not yet compiled.
+- Bloom, Sawin, Schildkraut and Zhelezov [BSSZ26] state a counterexample
+  over the reals using fields of growing degree.
+- The
+  [[problems/additive_combinatorics/E0052/claims/2026_12_07_alpoge_claude|Alpöge–Anonymous–Claude announcement]]
+  of 7 December 2026 claims the estimate for all fixed degree bounds.
+  Keerthan's 17 December formalization gives the integer specialization.
+- [[problems/additive_combinatorics/E0052/claims/2026_12_14_jxzd123452|The jxzd123452 development]]
+  claims the integer bound for every positive loss on nonempty sets.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -107,6 +139,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/hanson_et_al_2023_sum_product_problem_integers_few_prime_factors/_index|hanson_et_al_2023_sum_product_problem_integers_few_prime_factors]]
 - [[../library/additive_combinatorics/huang_2026_autonomous_disproofs_sum_product_real/_index|huang_2026_autonomous_disproofs_sum_product_real]]
 - [[../library/additive_combinatorics/huang_2026_autonomous_disproofs_sum_product_real/theorem_1|huang_2026_autonomous_disproofs_sum_product_real / theorem_1]]
+- [[../library/additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/_index|jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers]]
+- [[../library/additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/integer_sum_product|jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers / integer_sum_product]]
+- [[../library/additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/sum_product_all_positive|jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers / sum_product_all_positive]]
 - [[../library/additive_combinatorics/mohammadi_2023_attaining_exponent_5_4_sum_product/_index|mohammadi_2023_attaining_exponent_5_4_sum_product]]
 - [[../library/additive_combinatorics/roche_newton_et_al_2026_more_sum_product_type_counterexamples_products_shifts_aa/_index|roche_newton_et_al_2026_more_sum_product_type_counterexamples_products_shifts_aa]]
 - [[../library/additive_combinatorics/solymosi_2009_bounding_multiplicative_energy_sumset/_index|solymosi_2009_bounding_multiplicative_energy_sumset]]
@@ -123,5 +158,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/theorem_1_4|zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture / theorem_1_4]]
 - [[../library/discrete_geometry/erdos_1981_applications_graph_theory_combinatorial_methods_number/_index|erdos_1981_applications_graph_theory_combinatorial_methods_number]]
 - [[../library/discrete_geometry/erdos_1981_applications_graph_theory_combinatorial_methods_number/sums_products_p146|erdos_1981_applications_graph_theory_combinatorial_methods_number / sums_products_p146]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_52|sutherland_2026_verification_alpoge_anonymous_claude / erdos_52]]
 
 <!-- END problem library links -->

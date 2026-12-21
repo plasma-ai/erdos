@@ -7,17 +7,17 @@ desc: |
 tags:
 - Group theory
 - Covering systems
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 274
 
 [[problems/covering_systems/_index|..]]
 
-[[problems/covering_systems/E0274/claims/_index|claims/]]: The 6 claim pages of Problem 274, one per claimant's result; the problem's standing derives from them.
+[[problems/covering_systems/E0274/claims/_index|claims/]]: The 8 claim pages of Problem 274, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -53,7 +53,10 @@ for finite nilpotent groups and
 [[problems/covering_systems/E0274/claims/2003_06_05_sun|Sun]] for subnormal
 subgroups.
 
-**Status.** Open.
+**Status.**
+[[problems/covering_systems/E0274/claims/2026_12_16_heugh|Aydin Heugh]]
+claims a negative answer for all groups. His public announcement states
+the conclusion and two bounds, but access to the proof is restricted.
 
 **Source.** [erdosproblems.com/274](https://www.erdosproblems.com/274), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #274,
@@ -74,11 +77,18 @@ https://www.erdosproblems.com/274.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/274.lean).
+Heugh describes a partial Lean formalization in the restricted archive.
 
 ## Current assessment
 
-The arbitrary-group Herzog--Schönheim conjecture remains open. The abelian
-case, which Erdős asked in [Er77c] and [ErGr80], follows from
+[[../library/covering_systems/heugh_2026_erdos_problem_274_proposed_proof_herzog_schonheim_conjecture/main_claim|Heugh's announcement]]
+claims that distinct indices would force the uncovered proportion $D$
+in a finite quotient to satisfy
+$5.3\cdot10^{-9}\sigma\le D\le2.5\cdot10^{-9}\sigma$ for a positive
+$\sigma$. The public record does not explain how to derive either
+estimate.
+
+The abelian case, which Erdős asked in [Er77c] and [ErGr80], follows from
 [[../library/covering_systems/sun_2004_herzog_schonheim_conjecture_uniform_covers/_index|Sun's Theorem 1.1]]
 [Su04] for cosets of subnormal subgroups
 ([[problems/covering_systems/E0274/claims/2003_06_05_sun|claim page]]), and
@@ -135,14 +145,24 @@ Its only review is automated, no human expert has reviewed it, its informal
 write-up is not public, and the only earlier solvable-case claim
 (arXiv:1901.10131) was withdrawn in 2019. This is a different work from the
 [[../library/group_theory/menon_2026_two_questions_g_harmonic_tuples/_index|coset-partition note]]
-on $A_5$. It was neither built nor examined here. If the registered proof
-stands, solvable groups leave the remaining problem stated below; the status
-is unchanged.
+on $A_5$. The Lean proof was neither built nor examined here.
 
-The remaining problem is to prove the repeated-index conclusion without a
-cell bound or to construct and verify a counterexample with at least eight
-cells (at least eighteen if Itabe's pending claim holds), which in a finite
-group needs order at least $1440$ by Margolis and Schnabel's Theorem A.
+For non-solvable groups,
+[[problems/covering_systems/E0274/claims/2026_12_04_le|Nguyen Vu Le's preprint]]
+claims the repeated-index conclusion through order $40319$ without assuming
+Menon's solvable case. The proof uses a finite computation and is only
+partly formalized. If both claims hold, a finite counterexample must be
+non-solvable and have order at least $40320$.
+
+Heugh's announcement places no restriction on group order or cell count.
+The search covered the sources cited here, including the public Zenodo
+record on 20 December 2026. The proof files could not be read.
+
+## Known Results
+
+By Margolis and Schnabel's Theorem A, a finite counterexample needs order
+at least $1440$. It must have at least eight cells, or at least eighteen
+if Itabe's bound holds.
 
 The author-recorded [[research/covering_prime_interfaces/finite_certificates|finite-certificate comparison]] specifies the relevant periodic or finite-set test and the additional condition needed for the full question. It supplies no new witness or resolution.
 
@@ -153,6 +173,8 @@ The author-recorded [[research/covering_prime_interfaces/finite_certificates|fin
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/covering_systems/heugh_2026_erdos_problem_274_proposed_proof_herzog_schonheim_conjecture/_index|heugh_2026_erdos_problem_274_proposed_proof_herzog_schonheim_conjecture]]
+- [[../library/covering_systems/heugh_2026_erdos_problem_274_proposed_proof_herzog_schonheim_conjecture/main_claim|heugh_2026_erdos_problem_274_proposed_proof_herzog_schonheim_conjecture / main_claim]]
 - [[../library/covering_systems/margolis_2019_herzog_schonheim_conjecture_small_groups/_index|margolis_2019_herzog_schonheim_conjecture_small_groups]]
 - [[../library/covering_systems/margolis_2019_herzog_schonheim_conjecture_small_groups/lemma_2_3|margolis_2019_herzog_schonheim_conjecture_small_groups / lemma_2_3]]
 - [[../library/covering_systems/margolis_2019_herzog_schonheim_conjecture_small_groups/proposition_4_2|margolis_2019_herzog_schonheim_conjecture_small_groups / proposition_4_2]]

@@ -7,17 +7,17 @@ desc: |
   gaps can be at most $n^c$.
 tags:
 - Additive combinatorics
-status: open
-claim: none
+status: claimed
+claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 875
 
 [[problems/additive_combinatorics/_index|..]]
 
-[[problems/additive_combinatorics/E0875/claims/_index|claims/]]: The 1 claim page of Problem 875, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_combinatorics/E0875/claims/_index|claims/]]: The 2 claim pages of Problem 875, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -40,35 +40,15 @@ a sequence grow" asks how slowly it can grow, that is how large its
 counting function $A(x)=|A\cap[1,x]|$ can be; the gap questions ask for
 the smallest possible consecutive differences, and the last one for the
 exponents $c$ for which some admissible sequence has $a_{n+1}-a_n\le n^c$
-(for all $n$, or for all large $n$; erdosproblems.com does not say which; of the
-bounds below, the necessary $c\ge1$ holds in either reading, while the
-sufficient exponents are for all large $n$). erdosproblems.com quotes Erdős
-(1998) on the related property $a_{n+1}/a_n\to1$.
+for every $n\ge1$ or for all sufficiently large $n$. The wording leaves
+this choice open. erdosproblems.com also quotes Erdős (1998) on the
+related property $a_{n+1}/a_n\to1$.
 
-**Status.** Open. The erdosproblems.com label was OPEN (on 2026-09-18 and on
-2026-10-06).
-
-The primary sources give the following, each with the page it comes from. Every
-infinite admissible $A$ has $A(x)\le2\sqrt{x+1/4}-1$ for $x\ge N_0$, by Theorem
-1 of Deshouillers and Freiman applied to $A\cap[1,x]$. So $a_n\ge n(n+2)/4$ for
-large $n$, and a gap bound $a_{n+1}-a_n\le n^c$ for all large $n$ forces
-$c\ge1$. Erdős, Nicolas and Sárközy construct an infinite admissible $A$ with
-$A(x)\gg x^{5-2\sqrt6}$ (Théorème 2). Hence $a_n\ll n^{5+2\sqrt6}$ and,
-trivially, $a_{n+1}-a_n\ll n^{5+2\sqrt6}$ with an implied constant, where
-$5+2\sqrt6=9.899\ldots$. Erdős (1962) had constructed such a sequence with
-$A(x)>cx^\alpha$ for an unspecified $\alpha>0$. The two one-line deductions are
-made on this page and named as such.
-
-So $c\ge1$ is necessary, and every $c>5+2\sqrt6$ is possible for all large $n$.
-No source found places $c$ between them. None gives an admissible sequence with
-$a_{n+1}/a_n\to1$. Erdős's 1998 remark is quoted from erdosproblems.com, and the
-paper is not held. A note in the erdosproblems.com thread, generated with
-GPT-5.5 Pro and accompanied by a Lean development, claims gaps at most
-$n^{3+2\sqrt2}$ for every $n$ and $o(n^{3+2\sqrt2})$, where
-$3+2\sqrt2=5.828\ldots$. It has a partial claim page,
-[[problems/additive_combinatorics/E0875/claims/2026_05_07_mazur|Mazur's admissible sequence]],
-with status claimed. It is not a source for the bounds above. This is a bounded
-negative finding, not a certificate of openness.
+**Status.** Mazur's note claims gaps at most $n^{3+2\sqrt2}$ at every
+index. Howe, Huffman, Kohlmeyer and Kruer claim that the possible gap
+exponents are exactly $c\ge(5+\sqrt{17})/2$ in both readings. They
+also claim that the least exponent in $a_n=O(n^p)$ is $2+2\sqrt2$ and
+that consecutive ratios cannot tend to one.
 
 **Source.** [erdosproblems.com/875](https://www.erdosproblems.com/875),
 accessed 2026-09-18: the problem page (labeled OPEN, with the erdosproblems.com
@@ -121,16 +101,16 @@ proof-claim tab. Cite as: T. F. Bloom, Erdős Problem
   2026. Read status: the README, the statement map and the note's
   statements checked; the proofs unread. Claim page:
   [[problems/additive_combinatorics/E0875/claims/2026_05_07_mazur|Mazur's admissible sequence]].
+- [HHKK26] Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer,
+  [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/_index|Sharp growth and gap exponents for admissible sequences]].
+  Hexagon 2611.00581v1, 18 November 2026.
 
-**Formalization.** None. The main branch of google-deepmind/formal-conjectures
-held no file `ErdosProblems/875.lean` on 2026-09-18, and the erdosproblems.com
-indicator reads "Formalised statement? No". The community database on
-the same day records the problem open (31 August 2025), not formalized,
-no formal proof. The thread's Lean development ([Ma26]) formalizes the
-note's own theorem, an admissible sequence with the gap bound, not the
-erdosproblems.com question; what it states is recorded on the claim page. It is
-not among the Lean the corpus has built and audited, so it gives no `formalized`
-evidence.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/b576d527b271b936f9e61c0e367c302d7386bc80/FormalConjectures/ErdosProblems/875.lean)
+uses the eventual inequality according to
+[Chan Tin Ping's submission](https://github.com/TheJustinSunPrize/awards/pull/5606).
+Chan's Lean theorems state the sharp gap exponent under both readings.
+The Lean development in [Ma26] concerns the bound $3+2\sqrt2$.
 
 ## Current assessment
 
@@ -174,10 +154,10 @@ and two one-line deductions made on this page.
   has at most $2\sqrt{N+1/4}-1$ elements. For an infinite admissible
   $A=\{a_1<a_2<\cdots\}$ and $x\ge N_0$ the set $A\cap[1,x]$ is admissible, so
   $A(x)\le2\sqrt{x+1/4}-1$; with $x=a_n$ this reads $n\le2\sqrt{a_n+1/4}-1$,
-  that is $a_n\ge n(n+2)/4$, for all large $n$. If $a_{n+1}-a_n\le n^c$ for all
-  $n\ge n_0$ then $a_n\le a_{n_0}+\sum_{k<n}k^c\ll n^{c+1}$, which against
-  $a_n\gg n^2$ forces $c\ge1$ (and, for the reading "for all $n$", the same). No
-  source found excludes $c=1$ or any $c>1$.
+  that is $a_n\ge n(n+2)/4$ for all large $n$. An eventual gap bound
+  $a_{n+1}-a_n\le n^c$ requires $c\ge0$ since each gap is at least one.
+  Summing gives $a_n\ll n^{c+1}$, so $a_n\gg n^2$ forces $c\ge1$ under
+  either reading.
 - Lower density and the sufficiency of every $c>5+2\sqrt6$.
   [[../library/additive_combinatorics/erdos_1991_sommes_de_sous_ensembles/theoreme_2|Théorème
   2]] of [ENS91] (p. 65): there is an infinite admissible $\mathcal
@@ -197,10 +177,10 @@ and two one-line deductions made on this page.
   [[../library/additive_combinatorics/erdos_1962_szamelmeleti_megjegyzesek/theorem_iv|Theorem
   IV page]], whose exponent the paper calls easy to determine without giving it.
 - The ratio question. A gap bound $a_{n+1}-a_n\le n^c$ with $c<2$ would give
-  $a_{n+1}/a_n\le1+n^c/(n(n+2)/4)\to1$; no source found provides such a bound,
-  and whether the sequence of Théorème 2 has ratios tending to $1$ is not stated
-  in [ENS91]. [Er98] is not held; the remark rests on erdosproblems.com's
-  quotation.
+  $a_{n+1}/a_n\le1+n^c/(n(n+2)/4)\to1$. The
+  [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/lemma_2_1|large-gap lemma of Howe et al.]]
+  claims that no such limit is possible. The remark in [Er98] is known
+  here from erdosproblems.com's quotation.
 
 **The thread note.** The note [Ma26] of 7 May 2026 claims an infinite
 admissible sequence with $a_{n+1}-a_n\le n^{3+2\sqrt2}$ for every $n$ and
@@ -219,9 +199,18 @@ $c\ge1$ untouched. The 24
 February 2026 comment's references are the two papers used above and add
 nothing beyond them.
 
-**Search scope.** None of the routes below found a source placing the
-exponent $c$ below $5+2\sqrt6$ or above $1$, or an admissible
-sequence with $a_{n+1}/a_n\to1$.
+**The sharp exponents.** In
+[[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/theorem_1_1|Theorem 1.1 of Howe et al.]],
+the claimed boundary for simultaneous bounds is $p\ge8c/(c-2)^2$ from
+$c=(5+\sqrt{17})/2$ to $c=2+2\sqrt2$, then $p\ge2+2\sqrt2$. The
+authors thus claim that the two least exponents are each attainable
+but cannot be attained together. The paper compares counts of sums
+of a fixed number of terms with large gaps forced by admissibility.
+Its construction controls the cardinalities of equal sums by congruences.
+
+**Search scope.** The printed statements and selected proof steps of
+[HHKK26] and Chan's two Lean conclusions were read on 2026-12-20 in
+addition to the following sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab on
   2026-09-18; the community database record; the formal-conjectures
@@ -240,14 +229,21 @@ Theorem 1 of the first Deshouillers--Freiman paper [DeFr95] is the weaker
 bound recorded in the references and adds nothing to the deductions
 above.
 
-**Remaining gaps.** (1) [Er98] is not held: the problem's attribution to
-Deshouillers and Erdős and the $a_{n+1}/a_n\to1$ remark are erdosproblems.com's
-account. (2) The exponent question is open between $1$ and $5+2\sqrt6$ on
-the primary sources (the sufficient exponents are eventual), with the
-unreviewed note generated with GPT-5.5 Pro claiming $3+2\sqrt2$ on its
-claim page. (3) The proofs of Théorème 2 and Theorem 1 are checked for
-structure only. There is nothing to compile beyond the two theorems and
-the deductions above.
+**Remaining gaps.** [Er98] is not held. The attribution to Deshouillers
+and Erdős and the remark about $a_{n+1}/a_n\to1$ come from
+erdosproblems.com. The proofs of Théorème 2 and Theorem 1 were checked for
+structure only. The sharp bounds have no independent proof review or
+Lean replay here.
+
+## Known Results
+
+- Deshouillers and Freiman imply $c\ge1$. Erdős, Nicolas and Sárközy
+  give every $c>5+2\sqrt6$ for the eventual inequality.
+- [[problems/additive_combinatorics/E0875/claims/2026_05_07_mazur|Mazur's note]]
+  claims $c=3+2\sqrt2$ at all indices.
+- [[problems/additive_combinatorics/E0875/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe et al.]]
+  claim the exact threshold $(5+\sqrt{17})/2$ and the sharp counting
+  exponent $(\sqrt2-1)/2$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -263,5 +259,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/erdos_1962_szamelmeleti_megjegyzesek/theorem_iv|erdos_1962_szamelmeleti_megjegyzesek / theorem_iv]]
 - [[../library/additive_combinatorics/erdos_1991_sommes_de_sous_ensembles/_index|erdos_1991_sommes_de_sous_ensembles]]
 - [[../library/additive_combinatorics/erdos_1991_sommes_de_sous_ensembles/theoreme_2|erdos_1991_sommes_de_sous_ensembles / theoreme_2]]
+- [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/_index|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences]]
+- [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/lemma_2_1|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences / lemma_2_1]]
+- [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/theorem_1_1|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences / theorem_1_1]]
 
 <!-- END problem library links -->

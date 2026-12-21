@@ -4,20 +4,22 @@ title: Problem 1111
 desc: |
   Asks whether bounded clique number and large chromatic number force two
   anticomplete vertex sets, both of large chromatic number. This is the
-  El-Zahar–Erdős problem, open beyond the case of chromatic number $3$.
+  El-Zahar–Erdős problem. Two preprints claim counterexamples for $t=3$
+  and $c=7$.
 tags:
 - Graph theory
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 1111
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E1111/claims/_index|claims/]]: The 3 claim pages of Problem 1111, one per claimant's result; the problem's standing derives from them.
+[[problems/extremal_graph_theory/E1111/claims/_index|claims/]]: The 4 claim pages of Problem 1111, one per claimant's result; the problem's
+standing derives from them.
 
 ***
 
@@ -45,13 +47,17 @@ the case $t\le c$ suffices is the paper's reduction, "for a fixed $n$, an upper
 bound for $f(r,n)$, $r>n$, is given in terms of $f(r,n)$, $r\le n$" (p. 295; the
 bound is Theorem 1), which a thread comment of 16 December 2025 reads as the
 implication from $d(c,c)<\infty$ to $d(t,c)<\infty$ for all $t$. The statement
-is a conjecture; the erdosproblems.com label OPEN marks a problem that is open
-and not settled by a finite computation.
+is a conjecture. The erdosproblems.com label OPEN predated both disproofs
+claimed below.
 
-**Status.** Claimed: Liu and Meng's pending full claim
-([[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|their claim page]])
-claims the answer no, through triangle-free graphs that refute the statement for
-$t=3$ and $c=7$. The most recent refereed treatment is
+**Status.**
+[[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|Liu and Meng]]
+and
+[[problems/extremal_graph_theory/E1111/claims/2026_12_14_chen_wang|Chen and Wang]]
+claim that there are triangle-free graphs of arbitrarily large
+chromatic number in which every anticomplete pair has a side
+colorable with six colors. These would disprove the statement for
+$t=3$ and $c=7$. The most recent refereed treatment cited here is
 [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/problem_1_1|Problem 1.1]]
 of [NSS24] (J. Combin. Theory Ser. B 165 (2024), 211--222; cited in the arXiv v1
 text of March 2023). It restates the statement in erdosproblems.com's letters
@@ -73,26 +79,16 @@ Both cases are recorded as accepted partial claims, on
 [[problems/extremal_graph_theory/E1111/claims/1980_12_01_wagon|Wagon 1980]] and
 [[problems/extremal_graph_theory/E1111/claims/1985_12_01_el_zahar_erdos|El-Zahar and Erdős 1985]].
 
-For $c\ge4$ nothing found decides the statement for any $t\ge3$ (the cases
-$t\le2$ are trivial). Erdős wrote in 1985 that "great difficulties appeared for
-$k=4$" ([Er85b], p. 206). The strongest partial results are
+Neither construction decides the cases $c=4,5,6$ for $t\ge3$. Erdős wrote
+in 1985 that "great difficulties appeared for $k=4$" ([Er85b], p. 206).
+Related results are
 [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/result_1_2|1.2]]
 and
 [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/result_1_3|1.3]]
 of [NSS24]. Result 1.2 is the statement with $\chi(A)\ge c$ weakened to minimum
 degree at least $c$ on $A$. Result 1.3 is a minimum-degree variant with
 $K_{t,t}$ excluded instead of $K_t$. Neither settles an instance of the
-statement, so neither is a claim. No proof or disproof was found in the search
-whose scope the Current assessment records. This is a bounded negative finding,
-not a certificate of openness.
-
-After that search, Liu and Meng's arXiv preprint of 18 November 2026, with a
-Lean proof, claimed a negative answer: triangle-free graphs of arbitrarily
-large chromatic number in which every anticomplete pair has a side of
-chromatic number at most $6$, so the statement fails for $t=3$ and $c=7$. It
-is recorded as the pending full claim on
-[[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|Liu and Meng's claim page]],
-which leaves the cases $c=4,5,6$ undecided.
+statement.
 
 **Source.** [erdosproblems.com/1111](https://www.erdosproblems.com/1111),
 accessed 2026-09-18: the problem page
@@ -164,16 +160,26 @@ https://www.erdosproblems.com/1111, accessed 2026-09-18.
   cites as its [5] is a plausible identification made by title only, not
   checked.
 
-**Formalization.** No file `ErdosProblems/1111.lean` existed in
-google-deepmind/formal-conjectures (main on 2026-09-18); the erdosproblems.com
-indicator showed no formalized statement, and the community database
-(teorth/erdosproblems, `data/problems.yaml`, read 2026-09-18) records the
-problem open (last changed 7 December 2025), unformalized, with no formal proof.
-formal-conjectures added the statement file `ErdosProblems/1111.lean` on 22
-October 2026, and Liu and Meng's Lean disproof is described on
+**Formalization.** The statement is in `ErdosProblems/1111.lean` of
+formal-conjectures. Liu and Meng's Lean development states the large-girth
+counterexample described on
 [[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|their claim page]].
+[[../library/extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/erdos_1111|Tokengrinder's adaptation]]
+states the negative answer using $t=4$, $c=7$. Chen and Wang report a
+partial formalization that omits their probabilistic construction.
 
 ## Current assessment
+
+**Counterexamples.** Liu and Meng (18 November 2026) and Chen and Wang
+(14 December 2026) both claim graphs of arbitrarily large girth and
+chromatic number with no anticomplete pair requiring seven colors on
+each side. Both arguments use random edges between independent blocks.
+Chen and Wang's
+[[../library/extremal_graph_theory/chen_wang_2026_coloring_complete_pairs_domination_tournaments/theorem_3_1|Theorem 3.1]]
+also claims that the ordering gives a tournament with no complete
+pair whose sides both need four transitive classes. For the graph
+question the claimed examples would rule out a threshold for every
+$t\ge3$ and $c\ge7$, since they already exclude triangles.
 
 **The question (erdosproblems.com formulation, accessed 2026-09-18).** The
 statement above; OPEN; last edited 7 December 2025. The erdosproblems.com
@@ -323,9 +329,10 @@ located in either paper; [ElEr85] proves the symmetric $c=3$
 case (Corollary 3) and [Er85b] says "We proved this for $k=3$ and every $\ell$"
 (p. 206).
 
-**Search scope.** None of the routes below found a proof or
-disproof of the statement, a determination of $d(t,c)$ for any $c\ge4$, or a
-proof claim.
+**Search scope.** The 2026 preprints and Lean work described above
+supplement the September 2026 search below. On 20 December 2026 the
+reading covered the main statements and proof structure in both papers,
+Tokengrinder's Lean statement and its Palomar record.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   erdosproblems.com reference text for [Er85b]; the formal-conjectures directory
@@ -364,9 +371,9 @@ from Conjecture 4.1 to the problem is announced in [NSS24] and, by title only,
 appears to have been published in [NSS23], which is not held. (4) Proof
 coverage is statements only: Theorems 1--2 of 1985 were read with their proofs
 for structure; results 1.2--1.3 of 2024 at claims checked. (5) The journal
-text of [NSS24] was not compared with the arXiv preprint. (6) The Lean
-statements of the problem, in formal-conjectures and in Liu and Meng's
-development, have not been built or audited here.
+text of [NSS24] was not compared with the arXiv preprint. (6) Neither
+2026 proof has been independently reviewed here. The Lean developments
+have not been built or audited here.
 
 ## Known results
 
@@ -393,6 +400,10 @@ development, have not been built or audited here.
   the $K_{t,t}$-free minimum-degree variant; Conjecture 4.1, the tournament
   strengthening. Related: [[problems/extremal_graph_theory/E0061/_index|Problem 61]]
   shares the 2024 card.
+- [[../library/extremal_graph_theory/liu_meng_2026_disproof_el_zahar_erdos_conjecture/theorem_1|Liu and Meng, Theorem 1]]
+  and
+  [[../library/extremal_graph_theory/chen_wang_2026_coloring_complete_pairs_domination_tournaments/theorem_3_1|Chen and Wang, Theorem 3.1]]
+  (2026) both claim counterexamples to the statement for $t=3$, $c=7$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -400,6 +411,8 @@ development, have not been built or audited here.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/extremal_graph_theory/chen_wang_2026_coloring_complete_pairs_domination_tournaments/_index|chen_wang_2026_coloring_complete_pairs_domination_tournaments]]
+- [[../library/extremal_graph_theory/chen_wang_2026_coloring_complete_pairs_domination_tournaments/theorem_3_1|chen_wang_2026_coloring_complete_pairs_domination_tournaments / theorem_3_1]]
 - [[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/_index|elzahar_1985_existence_two_nonneighboring_subgraphs_graph]]
 - [[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/corollary_1|elzahar_1985_existence_two_nonneighboring_subgraphs_graph / corollary_1]]
 - [[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/corollary_2|elzahar_1985_existence_two_nonneighboring_subgraphs_graph / corollary_2]]
@@ -407,11 +420,15 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/theorem_1|elzahar_1985_existence_two_nonneighboring_subgraphs_graph / theorem_1]]
 - [[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/theorem_2|elzahar_1985_existence_two_nonneighboring_subgraphs_graph / theorem_2]]
 - [[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/theorem_4|elzahar_1985_existence_two_nonneighboring_subgraphs_graph / theorem_4]]
+- [[../library/extremal_graph_theory/liu_meng_2026_disproof_el_zahar_erdos_conjecture/_index|liu_meng_2026_disproof_el_zahar_erdos_conjecture]]
+- [[../library/extremal_graph_theory/liu_meng_2026_disproof_el_zahar_erdos_conjecture/theorem_1|liu_meng_2026_disproof_el_zahar_erdos_conjecture / theorem_1]]
 - [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/_index|nguyen_2024_problem_el_zahar_erdos]]
 - [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/conjecture_4_1|nguyen_2024_problem_el_zahar_erdos / conjecture_4_1]]
 - [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/problem_1_1|nguyen_2024_problem_el_zahar_erdos / problem_1_1]]
 - [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/result_1_2|nguyen_2024_problem_el_zahar_erdos / result_1_2]]
 - [[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/result_1_3|nguyen_2024_problem_el_zahar_erdos / result_1_3]]
+- [[../library/extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/_index|tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111]]
+- [[../library/extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/erdos_1111|tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111 / erdos_1111]]
 - [[../library/extremal_graph_theory/wagon_1980_bound_chromatic_number_graphs_without_certain_induced_subgraphs/_index|wagon_1980_bound_chromatic_number_graphs_without_certain_induced_subgraphs]]
 - [[../library/extremal_graph_theory/wagon_1980_bound_chromatic_number_graphs_without_certain_induced_subgraphs/theorem_p345|wagon_1980_bound_chromatic_number_graphs_without_certain_induced_subgraphs / theorem_p345]]
 - [[../library/extremal_graph_theory/wagon_1980_bound_chromatic_number_graphs_without_certain_induced_subgraphs/theorem_p346|wagon_1980_bound_chromatic_number_graphs_without_certain_induced_subgraphs / theorem_p346]]

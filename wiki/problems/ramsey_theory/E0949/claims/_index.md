@@ -1,10 +1,10 @@
 ---
 name: problems/ramsey_theory/E0949/claims
-desc: The 2 claim pages of Problem 949, one per claimant's result; the problem's standing derives from them.
+desc: The 5 claim pages of Problem 949, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/ramsey_theory/E0949/claims
@@ -20,5 +20,15 @@ closed under addition.
 [[problems/ramsey_theory/E0949/claims/2026_01_06_deepmind|2026_01_06_deepmind]]: AlphaProof found a Lean proof, merged into formal-conjectures, that every
 Sidon set of reals, and every set of fewer than continuum many reals, has a
 set of continuum size in its complement whose pairwise sums avoid it.
+
+[[problems/ramsey_theory/E0949/claims/2026_11_27_davis|2026_11_27_davis]]: Cinna Davis claims the conclusion of Problem 949 whenever the continuum
+is regular, by an argument for rational vector spaces.
+
+[[problems/ramsey_theory/E0949/claims/2026_11_30_dominik_o22|2026_11_30_dominik_o22]]: The account Dominik-O22 claims a Lean proof for a regular continuum,
+in particular under the continuum hypothesis.
+
+[[problems/ramsey_theory/E0949/claims/2026_12_13_neroli|2026_12_13_neroli]]: Ziyu Neroli claims that, assuming ZFC is consistent, the avoidance
+statement is independent of ZFC. The negative instance has a symmetric
+sum-free set and continuum $\aleph_{\omega_1}$.
 
 ***

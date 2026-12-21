@@ -1,10 +1,12 @@
 ---
 name: problems/analysis/E0517/claims
-desc: The 3 claim pages of Problem 517, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 4 claim pages of Problem 517, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # problems/analysis/E0517/claims
@@ -23,5 +25,9 @@ case of Problem 517, and the paper is refereed in Math. Z.
 [[problems/analysis/E0517/claims/1983_01_01_murai|1983_01_01_murai]]: Murai proves that an entire function whose exponents satisfy
 $\sum_k1/n_k<\infty$ has no finite deficient value, so it takes every value
 infinitely often. The paper is refereed in Ann. Inst. Fourier.
+
+[[problems/analysis/E0517/claims/2026_12_07_jordan|2026_12_07_jordan]]: Jordan claims that every entire series with Fabry gaps takes each complex
+value infinitely often, including for infinite order and divergent
+reciprocal exponent sum.
 
 ***

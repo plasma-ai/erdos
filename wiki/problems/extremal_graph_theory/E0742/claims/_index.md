@@ -1,10 +1,12 @@
 ---
 name: problems/extremal_graph_theory/E0742/claims
-desc: The 3 claim pages of Problem 742, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 4 claim pages of Problem 742, one per claimant's result; the problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/extremal_graph_theory/E0742/claims
@@ -24,5 +26,9 @@ publication.
 $\lfloor n^2/4\rfloor$ for every $n$ by induction on a deficiency count
 defined for all graphs, with a Lean file. By its submitter's account it is
 AI-generated, and it is unreviewed.
+
+[[problems/extremal_graph_theory/E0742/claims/2026_10_28_das_fox|2026_10_28_das_fox]]: Das and Fox claim the bound $\lfloor n^2/4\rfloor$ for every $n\ge3$
+and uniqueness of the balanced complete bipartite graph at equality.
+Traverso Gianini gives a Lean formalization.
 
 ***

@@ -9,14 +9,14 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T17:47:46Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 267
 
 [[problems/irrationality/_index|..]]
 
-[[problems/irrationality/E0267/claims/_index|claims/]]: The 6 claim pages of Problem 267, one per claimant's result; the problem's standing derives from them.
+[[problems/irrationality/E0267/claims/_index|claims/]]: The 7 claim pages of Problem 267, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -30,13 +30,12 @@ $$
 
 be irrational?
 
-**Status.** Claimed. Bloom's catalog labeled the problem OPEN (page last edited
-18 January 2026). The frontmatter standing follows from one pending full claim,
-[[problems/irrationality/E0267/claims/2026_07_15_snyder|a Lean 4 proof of 2026]],
-which asserts the answer yes for every $c>1$. The case $c\ge2$ is settled by
-Badea's 1993 corollary, the accepted partial claim on
-[[problems/irrationality/E0267/claims/1993_01_01_badea|the Badea claim page]].
-The erdosproblems.com commentary records the case $1<c<2$ as open.
+**Status.**
+[[problems/irrationality/E0267/claims/2026_07_15_snyder|Colin Snyder]]
+and [[problems/irrationality/E0267/claims/2026_12_17_an|Xiru An]]
+claim irrationality for every $c>1$.
+[[problems/irrationality/E0267/claims/1993_01_01_badea|Badea's 1993 corollary]]
+settles $c\ge2$.
 
 **Source.** [erdosproblems.com/267](https://www.erdosproblems.com/267), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #267,
@@ -66,15 +65,16 @@ variant `specialization_pow_two`, the instance $n_k=2^k$, cites a formal proof
 by AlphaProof, recorded on
 [[problems/irrationality/E0267/claims/2026_04_24_deepmind|its claim page]]. The
 corpus records no build or audit of either.
+[[../library/irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_1|An's Lean development]]
+includes versions with real and rational gap constants.
 
 ## Current assessment
 
-erdosproblems.com records Problem 267 as OPEN (page last edited 18 January
-2026). The Progress note below records the two literature results and the index
-range they leave open, $1<c<2$; the corpus records a check of their statements
-against the papers, no check of their proofs, and no literature search beyond
-the sources named below. The pending claim described next would close that
-range.
+Badea and Nguyen leave the range $1<c<2$ unresolved. Both Snyder and An
+claim the full result. An credits Snyder with the signed expansion and
+norm argument and uses a different way to control the odd parts of the
+indices. The search covered the cited sources, including the two Lean
+developments. The statements were read without independent proof review.
 
 **Proof claims on erdosproblems.com.** The proof-claims tab carries one full
 claim, submitted 2026-07-15 by Colin Snyder with an AI system credited for the
@@ -105,8 +105,8 @@ Badea notes that this answers the problem for every $c\ge2$. Nguyen's
 adds that the sum is transcendental whenever the index ratio is at least a
 fixed $c>2$, even if Fibonacci and Lucas reciprocals are mixed; the paper's
 introduction notes that irrationality in this range follows already from a
-simpler denominator-and-tail estimate. The question remains open for index
-ratios bounded below by a constant in $(1,2)$. Good's evaluation for indices
+simpler denominator-and-tail estimate. Neither result treats all ratios
+bounded below by a constant in $(1,2)$. Good's evaluation for indices
 $2^k$ gives a quadratic irrational, consistent with the original question.
 
 ## Known Results
@@ -131,10 +131,12 @@ Chattopadhyay's $n_k=n^k$ for integers $n\ge2$, cited in the thread on
 irrationality to transcendence for $c>2$. André-Jeannin's 1989 irrationality
 of $\sum1/F_n$ itself concerns the full sequence, whose index ratios tend to
 $1$, outside the problem's hypothesis, so it settles no instance and has no
-claim page. No result among the sources named on this page settles the whole
-range $1<c<2$, which the erdosproblems.com commentary records as open; the
-pending [[problems/irrationality/E0267/claims/2026_07_15_snyder|Snyder claim]]
-asserts the answer yes there.
+claim page.
+
+[[../library/irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_2|An's Theorem 2]]
+also claims that the sum lies in $\mathbb Q(\sqrt5)$ precisely when the
+indices form finitely many disjoint doubling orbits together with a
+finite set. Each orbit contributes $-\sqrt5/2$ modulo $\mathbb Q$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -142,6 +144,9 @@ asserts the answer yes there.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/_index|an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums]]
+- [[../library/irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_1|an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums / theorem_1]]
+- [[../library/irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_2|an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums / theorem_2]]
 - [[../library/irrationality/badea_1987_irrationality_certain_infinite_series/_index|badea_1987_irrationality_certain_infinite_series]]
 - [[../library/irrationality/badea_1987_irrationality_certain_infinite_series/corollary_1|badea_1987_irrationality_certain_infinite_series / corollary_1]]
 - [[../library/irrationality/badea_1987_irrationality_certain_infinite_series/corollary_4|badea_1987_irrationality_certain_infinite_series / corollary_4]]

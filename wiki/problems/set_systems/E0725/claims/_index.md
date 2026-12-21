@@ -1,10 +1,10 @@
 ---
 name: problems/set_systems/E0725/claims
-desc: The 4 claim pages of Problem 725, one per claimant's result; the problem's standing derives from them.
+desc: The 5 claim pages of Problem 725, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:36:08Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/set_systems/E0725/claims
@@ -28,5 +28,9 @@ sublinear $k$.
 [[problems/set_systems/E0725/claims/2026_08_03_li|2026_08_03_li]]: Li's 2026 manuscript states the Godsil–McKay formula for the number of
 $k\times n$ Latin rectangles for every $k=o(n)$, with a Lean development the
 author reports as complete. It is AI-assisted, unreviewed and not refereed.
+
+[[problems/set_systems/E0725/claims/2026_11_30_mineev_devin|2026_11_30_mineev_devin]]: Daniel Alex Mineev and Devin claim a uniform asymptotic count of Latin
+rectangles for every $0\le k\le n$, including Latin squares via the
+unique completion of a rectangle with one missing row.
 
 ***

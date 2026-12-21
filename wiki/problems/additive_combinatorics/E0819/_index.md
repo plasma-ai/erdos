@@ -2,23 +2,22 @@
 name: problems/additive_combinatorics/E0819
 title: Problem 819
 desc: |
-  Estimates $f(N)$, the largest size of $(A+A)\cap[1,N]$ for
-  $A\subseteq\{1,\ldots,N\}$ with $\lfloor N^{1/2}\rfloor$ elements; open. Erdős
-  and Freud (1991) bounded $f(N)/N$ asymptotically by $3/8$ and $1/2$, and an
-  unreviewed 2026 note claims the lower constant $0.469$.
+  Estimates the maximum number of distinct sums in $[1,N]$ from
+  $\lfloor\sqrt N\rfloor$ elements of that interval. Three claims give
+  the leading term $N/2$.
 tags:
 - Additive combinatorics
-status: open
-claim: none
+status: claimed
+claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 819
 
 [[problems/additive_combinatorics/_index|..]]
 
-[[problems/additive_combinatorics/E0819/claims/_index|claims/]]: The 2 claim pages of Problem 819, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_combinatorics/E0819/claims/_index|claims/]]: The 5 claim pages of Problem 819, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -41,35 +40,12 @@ removing $o(N^{1/2})$ elements from a set of $O(N^{1/2})$ loses $o(N)$
 sums (a one-line step made here). [Er91] is not held, so the problem's
 original wording is known here only as erdosproblems.com states it.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN. Its commentary
-credits Erdős and Freud [ErFr91] (J. Number Theory 38 (1991) 196--205, refereed)
-with $(\tfrac38-o(1))N\le f(N)\le(\tfrac12+o(1))N$. It ties the problem to how
-large a quasi-Sidon set can be,
-[[problems/additive_bases/E0840/_index|Problem 840]].
-
-The bounds are the paper's Proposition 1 (p. 203): "Given any $\varepsilon>0$,
-then for $n$ large enough $3/8-\varepsilon\le T(n)/n\le1/2+\varepsilon$". The
-upper bound counts all sums. The lower bound comes from the set $B\cup(3n/4-B)$
-for a maximally dense Sidon set $B\subset[1,n/4]$, whose sums are all distinct
-except those equal to $3n/4$. The link to quasi-Sidon sets rests on a statement
-in the paper (p. 204) that two problems are equivalent: improving the upper
-bound of Proposition 1, and pushing the coefficient in the trivial quasi-Sidon
-bound $k\le(2+o(1))n^{1/2}$ below $\sqrt2$. The lower bound is the accepted
-partial claim
-[[problems/additive_combinatorics/E0819/claims/1991_01_01_erdos_freud|Erdős and Freud's lower bound]],
-on the refereed paper.
-
-A discussion-thread comment of 15 May 2026 announces a nine-page note on the
-commenter's personal site. The note claims
-$\liminf f(N)/N\ge(16\sqrt2-17)/12\approx0.4690$. According to the comment, the
-result was found with GPT-5.5 and Rethlas and verified by hand. This corpus
-records the note's statement but does not check its argument. No proof claim is
-on the tab, and the erdosproblems.com commentary does not mention the note. The
-note has a partial claim page,
-[[problems/additive_combinatorics/E0819/claims/2026_05_15_liu|Liu's lower bound 0.469]],
-with status claimed. No refereed source improving the bounds was found in the
-search whose scope the Current assessment records. This is a bounded negative
-finding, not a certificate of openness.
+**Status.** Cinna Davis claims $f(N)\sim N/2$. Discovery Lab and the team
+of Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer also claim
+this asymptotic. It would attain the counting bound to leading order.
+Erdős and Freud proved a lower bound of $(3/8-o(1))N$. Pikhurko's
+Lemma 12 implies $(11/24-o(1))N$, and Yu Leon Liu claims a lower
+constant of $(16\sqrt2-17)/12\approx0.469$.
 
 **Source.** [erdosproblems.com/819](https://www.erdosproblems.com/819),
 accessed 2026-09-18: the problem page (labeled
@@ -111,8 +87,8 @@ Problem #819, https://www.erdosproblems.com/819, accessed 2026-10-07.
   [ErFr91]'s Lemma 1 (p. 197) on the uniform distribution of maximum Sidon
   sets, and its Lemma 12 (p. 2105) borrows from [ErFr91] the reflected set
   $A\cup(n-A)$ of a Sidon set $A$ (the construction of [ErFr91]'s
-  Proposition 1, p. 203, and its enlargement, p. 204). It does not restate
-  the bounds on $f(N)$ and is context for the problem, not progress on it.
+  Proposition 1, p. 203, and its enlargement, p. 204). Lemma 12 gives a
+  lower bound here by taking the summands in the first half of $[1,N]$.
 - [Liu26] Liu, Y. L., Erdős #819: Reflected Sidon lower bound. A note
   dated 15 May 2026, 9 pp., at
   https://leon2k2k2k.github.io/assets/pdf/erdos/erdos819.pdf (the thread
@@ -121,17 +97,52 @@ Problem #819, https://www.erdosproblems.com/819, accessed 2026-10-07.
   (p. 1) claims $\liminf f(N)/N\ge(16\sqrt2-17)/12$. Claim page:
   [[problems/additive_combinatorics/E0819/claims/2026_05_15_liu|Liu's lower bound 0.469]].
 
-**Formalization.** None. On 2026-10-07 google-deepmind/formal-conjectures
-had no file `ErdosProblems/819.lean`, the erdosproblems.com indicator read
-"Formalised statement? No", and the community database recorded the problem open
-and unformalized, with no formal proof.
+**Formalization.** Discovery Lab states the limit as `E819.limit_f`
+in Lean. Howe and coauthors state the asymptotic equivalence as
+`Truncated.erdos_819`. Both use Discovery Lab's finite cyclic theorem.
+The authors'
+[prize submission](https://github.com/TheJustinSunPrize/awards/pull/5759)
+also points to a
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/ErdosProblems/819.lean).
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-18).** The statement
-above; OPEN; no last-edited date. The commentary credits Erdős and Freud
-[ErFr91] with $(\frac38-o(1))N\le f(N)\le(\frac12+o(1))N$ and relates the
-problem to the largest possible quasi-Sidon set, Problem 840.
+**The leading term.** For $k=\lfloor\sqrt N\rfloor$, the
+$\binom{k+1}2$ unordered pairs, including doubles, give the upper
+bound $N/2+O(\sqrt N)$. The December claims would lose only $o(N)$
+to collisions and sums above $N$.
+
+- [[problems/additive_combinatorics/E0819/claims/2026_12_11_davis|Cinna Davis]]
+  claims a
+  [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819|quasi-Sidon set]]
+  of $(\sqrt2+o(1))\sqrt M$ elements in
+  $[1,M]$. For $M=\lfloor N/2\rfloor$ all the sums fit, and changing
+  the size by $o(\sqrt N)$ costs only $o(N)$ sums.
+- [[problems/additive_combinatorics/E0819/claims/2026_12_12_discovery_lab|Discovery Lab]]
+  claims a
+  [[../library/additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/theorem_1_1|construction]]
+  covering almost all residues in a cyclic group
+  of order just below $N/2$. Distinct residues give distinct sums of
+  integer representatives.
+- [[problems/additive_combinatorics/E0819/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|Howe and coauthors]]
+  claim the
+  [[../library/additive_combinatorics/howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud/theorem_1_1|same asymptotic]]
+  using the same finite cyclic input with arithmetic progressions of
+  pairwise coprime steps after a common factor is removed. Their other
+  argument uses quasi-Sidon sets of size $(3/2+o(1))\sqrt M$. The
+  inequality $3/2>\sqrt2$ leaves room to delete elements. Both interval
+  constructions bear on
+  [[problems/additive_bases/E0840/_index|Problem 840]].
+
+**Published lower bound.** As Discovery Lab notes on p. 1, Pikhurko's
+[[../library/additive_bases/pikhurko_2006_dense_edge_magic_graphs_thin_additive/lemma_12|Lemma 12]]
+at $c=\sqrt2$ gives sets of $\lfloor\sqrt{2M}\rfloor$ elements in $[1,M]$
+with at least $(11/12-o(1))M$ sums. With the same $M$ as above, adding
+at most one element of $[1,N]$ gives the required size without losing
+any sum. Thus $\liminf f(N)/N\ge11/24$.
+
+**Earlier reports.** The erdosproblems.com commentary credited Erdős and
+Freud [ErFr91] with $(\frac38-o(1))N\le f(N)\le(\frac12+o(1))N$.
 The thread: on 15 May 2026 the author of [Liu26] reported the lower bound
 $(16\sqrt2-17)/12\approx0.469$ with the note, describing the construction
 as two reflected copies of a maximum Sidon set with random shifts, taken
@@ -197,12 +208,9 @@ and no acceptance evidence exists (an unrefereed note on a personal site,
 not on a preprint server; the erdosproblems.com commentary on 2026-10-07 gives
 the bounds $3/8$ and $1/2$ and does not mention it). The claim page
 [[problems/additive_combinatorics/E0819/claims/2026_05_15_liu|Liu's lower bound 0.469]]
-records it as a partial claim with status claimed. If correct it raises
-the lower constant from $3/8$ to about $0.469$ and leaves the asymptotic
-size of $f(N)/N$ open below $1/2$.
+records this lower bound, which leaves a gap below $1/2$.
 
-**Search scope.** None of the routes below produced a refereed
-improvement of the bounds or a proof claim.
+**Search scope.** The September and October sources were as follows.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab on
   2026-09-18; formal-conjectures (no file for the problem on that date);
@@ -212,22 +220,17 @@ improvement of the bounds or a proof claim.
 - arXiv API: the search
   `(abs:Sidon AND abs:Erdős AND abs:Freud) OR abs:"quasi-Sidon"` sorted by
   date (two records: a 2021 paper on extremal Sidon sets being Fourier
-  uniform and [Pi06]'s 2003 arXiv version; neither bears on $f(N)$).
+  uniform and [Pi06]'s 2003 arXiv version).
 - The thread's note [Liu26], at statement depth.
 - [Pi06], searched for its Erdős--Freud passages.
 
 Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Er91].
 
-**Remaining gaps.** (1) The bounds are Proposition 1 of [ErFr91], recorded
-on an accepted partial claim page; the problem's original wording remains
-erdosproblems.com's account, [Er91] not being held. (2) The thread's $0.469$
-lower bound is unreviewed and was found with GPT-5.5 and Rethlas; its claim page
-records what it covers. (3) The connection to quasi-Sidon sets
-([[problems/additive_bases/E0840/_index|Problem 840]]) is recorded as the
-erdosproblems.com cross-reference, and it is the paper's printed equivalence (p.
-204); [Pi06] is context and gains no row here. (4) [ErFr91]'s library card and
-its result pages for Proposition 1 and the Definition (p. 203) name this
-problem.
+The further sources read on 20 December 2026 were Davis's announcement
+and manuscript, the manuscripts and Lean statements of Discovery Lab
+and Howe and coauthors, and the latter's prize submission. The proofs
+of the sharp asymptotic have not been independently checked here.
+Neither Lean development was built or replayed here.
 
 ## Limits of the available transfer
 
@@ -262,5 +265,13 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/pikhurko_2006_dense_edge_magic_graphs_thin_additive/_index|pikhurko_2006_dense_edge_magic_graphs_thin_additive]]
 - [[../library/additive_bases/pikhurko_2006_dense_edge_magic_graphs_thin_additive/lemma_10|pikhurko_2006_dense_edge_magic_graphs_thin_additive / lemma_10]]
 - [[../library/additive_bases/pikhurko_2006_dense_edge_magic_graphs_thin_additive/lemma_12|pikhurko_2006_dense_edge_magic_graphs_thin_additive / lemma_12]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819|davis_2026_solved_conjectures / erdos_819]]
+- [[../library/additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/_index|discovery_lab_2026_asymptotic_solution_erdos_problem_819]]
+- [[../library/additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/proposition_2_2|discovery_lab_2026_asymptotic_solution_erdos_problem_819 / proposition_2_2]]
+- [[../library/additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/theorem_1_1|discovery_lab_2026_asymptotic_solution_erdos_problem_819 / theorem_1_1]]
+- [[../library/additive_combinatorics/howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud/_index|howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud]]
+- [[../library/additive_combinatorics/howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud/theorem_1_1|howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud / theorem_1_1]]
+- [[../library/additive_combinatorics/howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud/theorem_1_2|howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud / theorem_1_2]]
 
 <!-- END problem library links -->

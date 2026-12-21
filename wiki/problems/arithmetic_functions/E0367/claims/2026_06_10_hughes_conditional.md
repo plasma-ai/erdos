@@ -21,7 +21,7 @@ links:
   kind: discussion
   date: 2026-06-10
 created: 2026-10-07T20:32:50Z
-updated: 2026-10-08T03:53:16Z
+updated: 2026-12-20T03:21:58Z
 ---
 
 ***
@@ -39,7 +39,7 @@ lower bound on the radical of $F(k,n)=\prod_{i<k}(n+i)$: for every
 $\varepsilon>0$ there is $C>0$ with
 $\operatorname{rad}F(k,n)\ge Cn^{k-1-\varepsilon}$ for all $n\ge1$. This is the
 Granville–Langevin radical bound for the polynomial $\prod_{i<k}(x+i)$, a
-consequence of the abc conjecture, and neither it nor abc is proved. Under it
+consequence of the abc conjecture. Hughes assumes the radical estimate. Under it
 the theorem `B2_upper_bound` of the module `GeneralKUpperBound` gives
 $B_2(F(k,n))\le C'n^{2+\varepsilon}$, and the product of the $B_2(n+i)$ divides
 $B_2(F(k,n))$, so it obeys the same bound; the module `K3AbcUpperBound` states
@@ -85,9 +85,10 @@ June 2026:
 **Depends on.** Nothing in this wiki; the development is self-contained
 apart from its stated hypothesis.
 
-**Standing.** Claimed, conditional. The result decides nothing unconditionally:
-the first question stays open, and the page is kept for the
-hypothesis-to-conclusion implication the Lean proves. The paper the repository's
+**Standing.** Claimed, conditional. Hughes's theorem takes `RadLB k` as a
+hypothesis.
+[[problems/arithmetic_functions/E0367/claims/2026_12_13_hoystad|Høystad]]
+claims that estimate for all $k\ge1$. The paper the repository's
 README cites has no public posting, and the erdosproblems.com commentary does
 not mention the result; the corpus has not built or audited the repository, so
 no evidence of any kind is listed. The unconditional part of Hughes's work, the

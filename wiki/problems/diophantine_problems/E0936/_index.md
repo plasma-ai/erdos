@@ -7,17 +7,18 @@ desc: |
 tags:
 - Number theory
 - Powerful numbers
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T03:21:58Z
 ---
 
 # Problem 936
 
 [[problems/diophantine_problems/_index|..]]
 
-[[problems/diophantine_problems/E0936/claims/_index|claims/]]: The 2 claim pages of Problem 936, one per claimant's result; the problem's standing derives from them.
+[[problems/diophantine_problems/E0936/claims/_index|claims/]]: The 7 claim pages of Problem 936, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -35,8 +36,10 @@ $$
 
 powerful (i.e. if $p\mid m$ then $p^2\mid m$) for only finitely many $n$?
 
-**Status.** Open, which is the erdosproblems.com label (OPEN). No claim settles
-the question. Both claim pages are conditional on the abc conjecture.
+**Status.** Peilin Liu, Steven Kearney, Max Guillabert and Hieu Le each
+claim finiteness for all four sequences using OpenAI's work on abc. Dave
+Goel claims that a powerful value requires $n<1000$ for $2^n\pm1$ and
+$n<9.3\times10^7$ for $n!\pm1$.
 
 **Source.** [erdosproblems.com/936](https://www.erdosproblems.com/936), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #936,
@@ -51,23 +54,57 @@ https://www.erdosproblems.com/936.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/936.lean).
+Liu, Kearney, Guillabert and Le each state all four conclusions in Lean
+without an abc hypothesis. Goel's Lean reduction of the cutoffs takes
+external estimates as hypotheses.
 
 ## Current assessment
 
-Both questions are open unconditionally. erdosproblems.com credits two results
-under the abc conjecture, each recorded as a conditional claim that settles no
-standing. Cushing and Pascoe [CuPa16] prove, assuming abc, that only finitely
+Let $x>1$ be $2^n$ or $n!$. A powerful neighbor $y=x\pm1$ satisfies
+$\operatorname{rad}(y)^2\le y$, where the radical is the product of the
+distinct prime divisors. The
+[[../library/diophantine_problems/openai_2026_abc_conjecture_lean/abc|abc inequality]]
+at $\varepsilon=1/2$, applied to $\min(x,y)+1=\max(x,y)$, would bound
+$x$ by a constant times $\operatorname{rad}(x)^6$. This fails for large
+$n$ since
+$\operatorname{rad}(2^n)=2$ for $n>0$ and $\operatorname{rad}(n!)\le4^n$.
+The four Lean arguments draw on OpenAI's unrefereed abc development
+to supply the needed estimates. Goel instead invokes a spectral height
+inequality from OpenAI's Erdős–Mollin–Walsh manuscript.
+
+The assessment covers the cited papers, Lean statements and public
+records through 20 December 2026. The proofs of the unconditional
+claims have not been independently checked here.
+
+## Known Results
+
+Cushing and Pascoe [CuPa16] claim, assuming abc, that only finitely
 many powerful numbers lie within a fixed distance of a factorial, which answers
 the second question
 ([[problems/diophantine_problems/E0936/claims/2016_11_03_cushing_pascoe|claim page]]);
 the half for $n!-k$ is left to the reader as an exercise. CrowdMath [Cr20]
-proves, assuming abc, that $k^n+r$ is powerful only finitely often for fixed
-coprime positive $k$ and $r$, which covers $2^n+1$
+claims, assuming abc, that $k^n+r$ takes only finitely many powerful
+values for fixed coprime positive $k$ and $r$, which covers $2^n+1$
 ([[problems/diophantine_problems/E0936/claims/2020_05_15_crowdmath|claim page]]);
 the paper's stated theorem does not treat $2^n-1$, although erdosproblems.com
 credits it with the whole first question. The direct conditional deduction
 below supplies the other sign without changing the scope attributed to
 that source.
+
+On 12 December 2026,
+[[problems/diophantine_problems/E0936/claims/2026_12_12_liu|Liu]]
+claimed a common cutoff for all four sequences by iterating $t\mapsto2^t$
+five times from $3\cdot10^{15}$.
+[[problems/diophantine_problems/E0936/claims/2026_12_12_kearney|Kearney]]
+uses a bound on exceptional heights and
+[[problems/diophantine_problems/E0936/claims/2026_12_12_guillabert|Guillabert]]
+uses the constant form of abc.
+[[problems/diophantine_problems/E0936/claims/2026_12_15_goel|Goel]]
+claims smaller explicit cutoffs by bounding the product of the primes
+dividing each term exactly once.
+[[problems/diophantine_problems/E0936/claims/2026_12_14_le|Le]]
+claims finiteness using $x\le K\operatorname{rad}(x)^4$ whenever $x>1$
+has a powerful neighbor.
 
 ## Scoped deduction
 
@@ -88,5 +125,20 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/diophantine_problems/cushing_2016_powerful_numbers_abc_conjecture/_index|cushing_2016_powerful_numbers_abc_conjecture]]
 - [[../library/diophantine_problems/cushing_2016_powerful_numbers_abc_conjecture/lemma_4_3|cushing_2016_powerful_numbers_abc_conjecture / lemma_4_3]]
 - [[../library/diophantine_problems/cushing_2016_powerful_numbers_abc_conjecture/theorem_4_1|cushing_2016_powerful_numbers_abc_conjecture / theorem_4_1]]
+- [[../library/diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/_index|guillabert_2026_erdos_problem_936_four_variants]]
+- [[../library/diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/erdos_936|guillabert_2026_erdos_problem_936_four_variants / erdos_936]]
+- [[../library/diophantine_problems/kearney_2026_open_math_agents/_index|kearney_2026_open_math_agents]]
+- [[../library/diophantine_problems/kearney_2026_open_math_agents/erdos_936|kearney_2026_open_math_agents / erdos_936]]
+- [[../library/diophantine_problems/le_2026_powerful_numbers_adjacent_powers_two_factorials/_index|le_2026_powerful_numbers_adjacent_powers_two_factorials]]
+- [[../library/diophantine_problems/le_2026_powerful_numbers_adjacent_powers_two_factorials/erdos_936|le_2026_powerful_numbers_adjacent_powers_two_factorials / erdos_936]]
+- [[../library/diophantine_problems/liu_2026_jsp_000778_lean/_index|liu_2026_jsp_000778_lean]]
+- [[../library/diophantine_problems/liu_2026_jsp_000778_lean/erdos_936|liu_2026_jsp_000778_lean / erdos_936]]
+- [[../library/factorials_binomials/goel_2026_brocards_1876_problem_solved_only_three_solutions_exist/_index|goel_2026_brocards_1876_problem_solved_only_three_solutions_exist]]
+- [[../library/factorials_binomials/goel_2026_brocards_1876_problem_solved_only_three_solutions_exist/theorem_1_3|goel_2026_brocards_1876_problem_solved_only_three_solutions_exist / theorem_1_3]]
+- [[../library/factorials_binomials/goel_2026_brocards_1876_problem_solved_only_three_solutions_exist/theorem_1_4|goel_2026_brocards_1876_problem_solved_only_three_solutions_exist / theorem_1_4]]
+- [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/_index|kearney_2026_radicals_gaps_and_consecutive_products]]
+- [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/theorem_3|kearney_2026_radicals_gaps_and_consecutive_products / theorem_3]]
+- [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_936|liu_2026_number_theory_notes / erdos_936]]
 
 <!-- END problem library links -->

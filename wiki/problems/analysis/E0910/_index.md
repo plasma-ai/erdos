@@ -2,21 +2,24 @@
 name: problems/analysis/E0910
 title: Problem 910
 desc: |
-  Asks whether every connected set in $\mathbb{R}^n$ has a connected subset that
-  is neither a point nor homeomorphic to the whole set.
+  Asks whether each nondegenerate connected Euclidean set contains a
+  nondegenerate connected subset not homeomorphic to it, and whether
+  dimension greater than one forces more than continuum many connected
+  subsets.
 tags:
 - Topology
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T04:19:00Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 910
 
 [[problems/analysis/_index|..]]
 
-[[problems/analysis/E0910/claims/_index|claims/]]: The 1 claim page of Problem 910, one per claimant's result; the problem's standing derives from them.
+[[problems/analysis/E0910/claims/_index|claims/]]: The 2 claim pages of Problem 910, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -63,17 +66,12 @@ there. The first defect is already in [Er82e], which excludes points for the
 subset only; the second is erdosproblems.com's. The $2^c$ form of [Er44] is a
 variant.
 
-**Status.** Bloom's catalog labeled the problem DISPROVED on the strength of
-Rudin's 1958 construction [Ru58]. Its commentary credits the construction, under
-the continuum hypothesis, with a negative answer to both questions. That result
-is recorded as a
-[[problems/analysis/E0910/claims/1958_01_01_rudin|rejected conditional claim]]:
-it answers the erdosproblems.com wording of the second question, and Rudin's
-set, of dimension one, is outside the corrected second question. The page
-departs from the DISPROVED label, as the Notes explain. The homeomorphism step
-that the credit needs for the first question is not in the paper and is
-unchecked here. A conditional claim derives nothing in any case, so the standing
-is open.
+**Status.** The first question is open. For the second,
+[[problems/analysis/E0910/claims/2026_11_30_nickpon|nickpon]] claims a
+counterexample in $\mathbb R^3$ without the continuum hypothesis. The
+[[problems/analysis/E0910/claims/1958_01_01_rudin|Rudin construction]]
+cited by Bloom's catalog under the continuum hypothesis has dimension
+one and leaves the homeomorphism question unresolved.
 
 **Source.** [erdosproblems.com/910](https://www.erdosproblems.com/910), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #910,
@@ -95,14 +93,26 @@ https://www.erdosproblems.com/910.
   question and the arc remark, printed p. 445; the dimension question,
   printed p. 446. Not an erdosproblems.com source key.
 
-**Formalization.** None recorded.
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/910.lean)
+states the dimension question as `erdos_910.parts.ii`. The
+[[../library/analysis/nickpon_2026_erdos_910_connected_graph/oma_disproof|Open Math Agents proof]]
+targets its negation.
 
 ## Current assessment
 
-Rudin’s theorem gives, under CH, a nondegenerate connected planar set with at
-most $\mathfrak c$ connected subsets, of dimension one, and its construction has
-not been reconstructed. Nothing on this page removes CH from Rudin’s theorem or
-settles either question of the modified Statement.
+Rudin's theorem gives, under the continuum hypothesis (CH), a
+nondegenerate connected planar set with at most $\mathfrak c$ connected
+subsets. Its dimension is one, below the threshold for the second
+question.
+
+In nickpon's argument the graph has dimension greater than one because
+every $G_\delta$ containing it contains a plane, whereas a set of dimension
+at most one admits a $G_\delta$ enlargement of dimension at most one.
+The graph has at most continuum many connected subsets because each is
+determined by its projection onto the line. The submission credits
+Tymchatyn and Yang (2004), Example 5.1, with an earlier counterexample.
+That example has not been checked in print.
 
 The source statements below are recorded at the stated scopes; complete source
 proofs remain uncompiled. See
@@ -115,12 +125,20 @@ Primary sources:
 [Erdős 1982](https://users.renyi.hu/~p_erdos/1982-33.pdf); the physical and
 PDF page numbers on this page index these files.
 
-No separate wider status-search date or scope is recorded on this page.
+On 2026-12-20 the formal-conjectures statement and selected steps
+in the Open Math Agents submission were read without a rebuild or an
+independent proof review.
 
 The dimension argument in Progress is author-recorded, and no retained record
 reviews it.
 
 ## Progress
+
+The
+[[problems/analysis/E0910/claims/2026_11_30_nickpon|claimed counterexample to (ii)]]
+uses a graph over the whole real line meeting every closed subset of
+$\mathbb R^3$ with continuum many first coordinates. This condition
+serves both to exclude a separation and to force the dimension bound.
 
 Rudin's *A connected subset of the plane*, Fundamenta Mathematicae 46 (1958),
 15–24, explicitly assumes the continuum hypothesis (CH). Her theorem (printed
@@ -209,6 +227,8 @@ argument and source boundaries: a nondegenerate connected planar set times an in
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/analysis/nickpon_2026_erdos_910_connected_graph/_index|nickpon_2026_erdos_910_connected_graph]]
+- [[../library/analysis/nickpon_2026_erdos_910_connected_graph/oma_disproof|nickpon_2026_erdos_910_connected_graph / oma_disproof]]
 - [[../library/analysis/rudin_1958_connected_subset_plane/_index|rudin_1958_connected_subset_plane]]
 
 <!-- END problem library links -->

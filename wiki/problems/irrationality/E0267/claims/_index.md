@@ -1,10 +1,10 @@
 ---
 name: problems/irrationality/E0267/claims
-desc: The 6 claim pages of Problem 267, one per claimant's result; the problem's standing derives from them.
+desc: The 7 claim pages of Problem 267, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:51:25Z
-updated: 2026-10-12T23:28:38Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/irrationality/E0267/claims
@@ -34,5 +34,8 @@ which is the instance $n_k=2^k$ of the question.
 site and the problem's proof-claims thread, claims that $\sum_k1/F_{n_k}$ is
 irrational for every index sequence with ratios $n_{k+1}/n_k$ at least some
 $c>1$.
+
+[[problems/irrationality/E0267/claims/2026_12_17_an|2026_12_17_an]]: Xiru An claims an alternative proof, with Lean files, of irrationality for
+every fixed ratio bound $c>1$.
 
 ***

@@ -12,14 +12,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 354
 
 [[problems/additive_bases/_index|..]]
 
-[[problems/additive_bases/E0354/claims/_index|claims/]]: The 6 claim pages of Problem 354, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_bases/E0354/claims/_index|claims/]]: The 8 claim pages of Problem 354, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -54,41 +54,24 @@ restatement (p. 58, the erdosproblems.com key) reads "What if 2 is replaced by
 $\gamma$ where $1<\gamma<2$?"; the two readings have different answers below.
 The erdosproblems.com source key is [ErGr80, p.58].
 
-**Status.** Open, the erdosproblems.com label OPEN (accessed 2026-09-28), which
-attached to the pair of questions. The second question has pending
-answers of opposite polarity under its two unfixed readings, so the
-derived standing remains open.
+**Status.** At base $2$,
+[[problems/additive_bases/E0354/claims/1989_03_01_hegyvari|Hegyvári]]
+proved completeness when exactly one coefficient is dyadic.
+[[problems/additive_bases/E0354/claims/2026_09_11_jenw1n|Kohlmeyer and Kruer]]
+proved it for every positive pair with irrational ratio.
+[[problems/additive_bases/E0354/claims/2026_09_13_yu_chen|Yu and Chen]]
+claim strong completeness of the nonzero value set.
 
-The first question (base $2$) has two accepted partial claims. One is
-[[problems/additive_bases/E0354/claims/2026_09_11_jenw1n|the bounty site Conjectures.io's certified Lean proof]],
-which answers it yes for all $\alpha,\beta>0$ with $\alpha/\beta$ irrational.
-The other is
-[[problems/additive_bases/E0354/claims/1989_03_01_hegyvari|Hegyvári's 1989 theorem]]
-(Acta Math. Hungar.; refereed), which answers it yes when one coefficient is a
-dyadic rational and the other is not. A third partial claim,
-[[problems/additive_bases/E0354/claims/2026_09_13_yu_chen|the Yu–Chen manuscript]],
-proves the stronger strong completeness; Plasma AI's internal review graded it
-sound, and it stays claimed until Plasma AI signs off. The full answer to the
-first question rests on this corpus's rebuild of the Conjectures.io file on the
-repository's pinned toolchain (Lean v4.34.1) and its kernel replay of the
-target, with Conjectures.io's certification reported, not counted; there is no
-refereed publication and no erdosproblems.com acceptance. The Current assessment
-records its provenance and limits.
-
-The second question has results under each of its two readings.
-[[problems/additive_bases/E0354/claims/2026_09_05_kitamura|Kitamura's Lean proof at one base]]
-answers yes under the reading "for some $\gamma\in(1,2)$".
-[[problems/additive_bases/E0354/claims/2026_09_20_geneson|Geneson's Salem-base counterexample]]
-answers no under the reading "for every $\gamma\in(1,2)$", graded sound by
-Plasma AI's internal review with the sign-off of Plasma AI pending; Kitamura's
-claim is pending too. The separate
-[[theory/additive_bases/L33_dyadic_root_floor_completeness/_index|Plasma AI deduction at $\sqrt2$]]
-answers the existential reading yes; its whole-conclusion examination and
-separate grade are internal to Plasma AI, and it is recorded as a pending
-partial claim on
-[[problems/additive_bases/E0354/claims/2026_10_19_plasma_ai|its claim page]],
-which awaits an outside sign-off. Neither reading fixes the ambiguity of the
-original question.
+The second question remains ambiguous. For a single base working for all
+pairs, [[problems/additive_bases/E0354/claims/2026_09_05_kitamura|Kitamura]]
+claims $\sqrt\varphi$ works, where $\varphi=(1+\sqrt5)/2$.
+[[problems/additive_bases/E0354/claims/2026_09_20_geneson|Geneson]]
+and [[problems/additive_bases/E0354/claims/2026_10_11_kohlmeyer|Kohlmeyer]]
+claim counterexamples to the assertion that every base works.
+[[problems/additive_bases/E0354/claims/2026_10_19_plasma_ai|Plasma AI]]
+claims completeness at $\sqrt2$ and
+[[problems/additive_bases/E0354/claims/2026_12_01_yu|Yi Yu]]
+claims completeness after finite deletions at $\sqrt\varphi$.
 
 **Source.** [erdosproblems.com/354](https://www.erdosproblems.com/354),
 accessed 2026-09-28: the problem page (OPEN, with the erdosproblems.com note
@@ -193,6 +176,11 @@ is of `parts.i` as fixed; see Status. The erdosproblems.com page marks the
 statement as formalized; the community database's `formal_status` field reads
 "unformalized" while its `formalized` field reads yes (2025-09-05), a
 stale pair.
+[Proposal 8003](https://github.com/google-deepmind/formal-conjectures/pull/8003)
+would put the universal reading in part (ii) and keep the existential
+reading as a variant. Kohlmeyer's
+[Lean package](https://github.com/JENW1N/complete-math-solutions/blob/af9feb6c310f5cea035e4ec34400c43fec01817e/proofs/erdos354/FullSolution.lean)
+states the two readings separately in `Erdos354Full.full_solution`.
 
 ## Current assessment
 
@@ -333,8 +321,11 @@ decidability term, and no redefinition of the formal-conjectures catalog's
 names, the whole file sitting in its own namespace; the mathematical core (a
 joining and disjointness argument on the binary digit sequences of $\alpha$ and
 $\beta$, about 9,000 lines) rests on Conjectures.io's kernel acceptance. The
-file's header names no author beyond Conjectures.io's solver handle. The theorem
-covers base $2$ and the irrational-ratio hypothesis only: the rational-ratio
+file's header names no author beyond Conjectures.io's solver handle.
+Kohlmeyer and Kruer's
+[written account](https://hexagonmath.org/abs/2611.00768v1)
+states the result in Theorem 1.1 and identifies the target in Section 8.
+The theorem covers base $2$ with irrational ratio. The rational-ratio
 cases of Hegyvári's conjecture ($\alpha/\beta$ rational but not a power of $2$,
 one of $\alpha,\beta$ not a dyadic rational) are outside it and are touched by
 no 2026 source. The later Yu--Chen manuscript ([YuCh26],
@@ -362,7 +353,8 @@ rational ratio; they have no claim page either.
 **Standing of the second question: unresolved, two readings.** Under
 "for every $\gamma\in(1,2)$",
 [[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/corollary_12|Geneson's Corollary 12]]
-([Ge26], p. 12) answers no: at a Salem number $\gamma\in(6/5,13/10)$
+([Ge26], p. 12) claims a negative answer. At a Salem number
+$\gamma\in(6/5,13/10)$
 there are $\alpha,\beta>0$ with $\beta/\alpha\ne r\gamma^k$ for all
 $r\in\mathbb Q$, $k\in\mathbb Z$ (so $\alpha/\beta$ irrational and
 neither sequence a tail of the other) with every
@@ -375,15 +367,22 @@ of 20 September 2026 with no outside review; its Theorem 9 and Corollary 12
 are reconstructed in the same research folder, with Dubickas's theorem
 imported, and the internal review graded both reconstructions faithful and
 sound, with no tier; Geneson's claim stays claimed until Plasma AI signs off.
+
+Kohlmeyer's
+[[../library/additive_bases/kohlmeyer_2026_mathematical_scope_proof_erdos_354/universal_counterexample|recurrence construction]]
+claims the same parity obstruction at a root of
+$x^6-x^5-x^4-x^3-x^2-x-1$ in $(1,2)$. It uses $\beta=\alpha(1+\gamma)$.
+The construction makes no claim to Geneson's stronger ratio exclusions.
+
 Under "for some $\gamma\in(1,2)$", the formal-conjectures catalog's existential
 form,
 [[../library/additive_bases/kitamura_2026_lean_proof_erdos_problem_354_ii/erdos_354_part_ii_solved|Kitamura's theorem]]
-([Ki26]) answers yes with $\gamma=\sqrt\varphi$: the single sequence
-$\lfloor\gamma^n\alpha\rfloor$ is complete for every $\alpha>0$, so the second
-sequence and the irrational ratio are not needed; an unreviewed GitHub proof of
-5 September 2026 (the author's axiom report only), its formal-conjectures PR
-open and the existential quantifier disputed as a misformalization in
-issue #6542. The thread adds two erdosproblems.com-attested items, neither
+([Ki26]) claims a positive answer at $\gamma=\sqrt\varphi$. It states that
+$\lfloor\gamma^n\alpha\rfloor$ alone is complete for every $\alpha>0$, so
+the conclusion would hold for every second sequence regardless of the ratio.
+The GitHub proof of 5 September 2026 has the author's axiom report only.
+Issue #6542 disputes the existential quantifier in the formal statement.
+The thread adds two erdosproblems.com-attested items, neither
 verified by anyone in the thread or by this corpus: van Doorn's remark of 20
 September 2025 that the proof of completeness for $\min(\alpha,\beta)<2$,
 $\max(\alpha,\beta)<3$ carries over at once to every base $\gamma\in(1,2)$, and
@@ -392,15 +391,18 @@ $\gamma=\sqrt2$ or even $1<\gamma\le\sqrt2$, which nobody in the thread
 verified. Fan's Remark 4.2 ([Fa26],
 [[../library/additive_bases/fan_2026_strongly_complete_sets_conjecture_erdos/remark_4_2|Remark 4.2]])
 concerns base $2$ only (the threshold $M_2^*=2$ would imply Hegyvári's
-conjecture; the paper proves $2\le M_2^*\le5$) and is context. Neither reading
-has a refereed or erdosproblems.com-accepted source; the every-base reading's no
-is claimed, graded sound by Plasma AI's internal review with its sign-off
-pending. The some-base reading's yes is claimed, with an outside sign-off
-pending, through the Plasma AI deduction
-[[theory/additive_bases/L33_dyadic_root_floor_completeness/_index|L33]] at
-$\gamma=\sqrt2$, which uses the accepted indexed base-two theorem. Kitamura's
-separate proof remains pending. The two readings have opposite answers, so their
-unresolved interpretation leaves the problem open.
+conjecture; the paper proves $2\le M_2^*\le5$) and is context.
+
+The Plasma AI deduction
+[[theory/additive_bases/L33_dyadic_root_floor_completeness/_index|L33]]
+uses the indexed base-two theorem to claim the existential result at
+$\gamma=\sqrt2$. Yi Yu's
+[[../library/additive_bases/yu_2026_completeness_finite_deletions_consecutive_summand_counts/theorem_1|single-sequence theorem]]
+claims more at $\sqrt\varphi$. Fix a finite set of deleted values and any
+desired length. For every sufficiently large target, the possible summand
+counts would include an interval of that length. One representation
+suffices for the existential reading. Neither construction fixes the
+quantifier in the original wording.
 
 **Search.** erdosproblems.com (problem page, history, all eleven thread
 comments, proof-claims tab); the community database copy
@@ -420,7 +422,11 @@ at the revision of 5 September 2026) and `Andrewyzzz/erdos354` (README,
 both texts searched for "354"); printed p. 58 of the 1980 monograph. Not
 searched: X, Google Scholar, MathSciNet, zbMATH, journal sites; no refereed
 version of any 2026 source was looked for beyond the arXiv records, which
-show no journal reference or DOI for either preprint.
+show no journal reference or DOI for either preprint. The additional sources
+read on 20 December 2026 were the Kohlmeyer–Kruer manuscript and Hexagon
+record, the prize submission and Kohlmeyer's proof note and Lean statements,
+proposal 8003 and Yu's Zenodo records and two theorems. These readings
+included no independent proof check or replay.
 
 **Remaining gaps.** (1) The second question's reading, "for some" or "for every"
 $\gamma$, is unfixed by erdosproblems.com and by both origins. Both
@@ -516,14 +522,14 @@ universal-base conclusion and does not settle the ambiguous question.
   no outside review; graded sound by Plasma AI's internal review of its
   reconstruction in the research folder, its sign-off pending.
 - Kitamura 2026 Lean proof [Ki26] (5 September 2026; unreviewed; PR #5286 open;
-  issue #6542 disputes the formalization): the formal-conjectures catalog's
-  existential form of the second question holds with
+  issue #6542 disputes the formalization) claims the existential form
+  of the second question with
   $\gamma=\sqrt\varphi\approx1.2720$, at which the single sequence
   $\lfloor\gamma^n\alpha\rfloor$ is complete for every $\alpha>0$;
   [[../library/additive_bases/kitamura_2026_lean_proof_erdos_problem_354_ii/erdos_354_part_ii_solved|erdos_354_part_ii_solved]];
   settles only the reading "for some $\gamma\in(1,2)$".
 - Geneson 2026 [Ge26] (arXiv:2609.25107v1, 20 September 2026, preprint),
-  Corollary 12: there are a Salem number $\gamma$ with $6/5<\gamma<13/10$ and
+  Corollary 12 claims a Salem number $\gamma$ with $6/5<\gamma<13/10$ and
   $\alpha,\beta>0$ with $\beta/\alpha\ne r\gamma^k$ for all $r\in\mathbb Q$,
   $k\in\mathbb Z$, hence $\alpha/\beta$ irrational, such that every
   $\lfloor\alpha\gamma^n\rfloor$ and $\lfloor\beta\gamma^n\rfloor$ is even, so
@@ -533,6 +539,19 @@ universal-base conclusion and does not settle the ambiguous question.
   existentially and with no explicit coefficient; the author states it does not
   resolve the base-$2$ question; graded sound by Plasma AI's internal review,
   its sign-off pending.
+- [[problems/additive_bases/E0354/claims/2026_10_11_kohlmeyer|Kohlmeyer]]
+  claims a counterexample by a six-term recurrence, making both sequences
+  even at a base of degree at most six.
+- [[problems/additive_bases/E0354/claims/2026_12_01_yu|Yi Yu]] claims
+  completeness after finite deletions at $\sqrt\varphi$ for one sequence.
+  [A further note](https://zenodo.org/records/24765732) of 3 December 2026
+  treats this as the interleaving at base $\varphi$ with
+  $\beta/\alpha=\sqrt\varphi$. Yu's
+  [[../library/additive_bases/yu_2026_consecutive_summand_counts_family_single_geometric_sequences/theorem_1|Theorem 1]]
+  of the same day claims completeness after finite deletion for every
+  $\gamma=q^{1/p}$ with $q>1$, $q^k=q^\ell+1$ and integers $k>\ell\ge1$,
+  $p\ge2$. Taking $h=0$ in the summand-count bound gives
+  this conclusion, which also implies the some-base reading.
 - Fan 2026 [Fa26] (arXiv:2607.14071v5, preprint), Corollary 1.2 and Remark 4.2:
   $2\le M_2^*\le5$, and $M_2^*=2$ would imply that $A_{\alpha,\beta}$ is
   strongly complete, hence Hegyvári's conjecture that it is complete, when
@@ -570,6 +589,12 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/jenw1n_2026_erdos_354_part_i_lean_proof/target|jenw1n_2026_erdos_354_part_i_lean_proof / target]]
 - [[../library/additive_bases/kitamura_2026_lean_proof_erdos_problem_354_ii/_index|kitamura_2026_lean_proof_erdos_problem_354_ii]]
 - [[../library/additive_bases/kitamura_2026_lean_proof_erdos_problem_354_ii/erdos_354_part_ii_solved|kitamura_2026_lean_proof_erdos_problem_354_ii / erdos_354_part_ii_solved]]
+- [[../library/additive_bases/kohlmeyer_2026_mathematical_scope_proof_erdos_354/_index|kohlmeyer_2026_mathematical_scope_proof_erdos_354]]
+- [[../library/additive_bases/kohlmeyer_2026_mathematical_scope_proof_erdos_354/universal_counterexample|kohlmeyer_2026_mathematical_scope_proof_erdos_354 / universal_counterexample]]
+- [[../library/additive_bases/yu_2026_completeness_finite_deletions_consecutive_summand_counts/_index|yu_2026_completeness_finite_deletions_consecutive_summand_counts]]
+- [[../library/additive_bases/yu_2026_completeness_finite_deletions_consecutive_summand_counts/theorem_1|yu_2026_completeness_finite_deletions_consecutive_summand_counts / theorem_1]]
+- [[../library/additive_bases/yu_2026_consecutive_summand_counts_family_single_geometric_sequences/_index|yu_2026_consecutive_summand_counts_family_single_geometric_sequences]]
+- [[../library/additive_bases/yu_2026_consecutive_summand_counts_family_single_geometric_sequences/theorem_1|yu_2026_consecutive_summand_counts_family_single_geometric_sequences / theorem_1]]
 - [[../library/additive_bases/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/_index|yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences]]
 - [[../library/additive_bases/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/theorem|yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences / theorem]]
 

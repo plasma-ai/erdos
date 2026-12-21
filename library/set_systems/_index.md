@@ -3,7 +3,7 @@ name: set_systems
 title: "Set Systems, Designs and Hypergraphs"
 desc: "Sources filed under Set Systems, Designs and Hypergraphs, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T23:10:14Z
+updated: 2026-12-20T02:33:19Z
 ---
 
 # Set Systems, Designs and Hypergraphs
@@ -76,6 +76,9 @@ system on k(k-1)+1 points.
 [[set_systems/bucic_et_al_2019_covering_graphs_by_monochromatic_trees_helly_type_results_hypergraphs/_index|bucic_et_al_2019_covering_graphs_by_monochromatic_trees_helly_type_results_hypergraphs/]]: Bounds the global cover number of a uniform hypergraph whose every q edges
 have a small cover, showing the Problem 644 quantity f(k,q) grows linearly in
 k without fixing its constant.
+
+[[set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/_index|chen_2026_formalized_disproof_erdos_problem_624_lean_4/]]: Chen formalizes the unrestricted set-mapping disproof with different
+parameters, claiming a gap of at most $31$ on powers $2^{8k}$.
 
 [[set_systems/chowla_1960_maximum_number_pairwise_orthogonal_latin_squares/_index|chowla_1960_maximum_number_pairwise_orthogonal_latin_squares/]]: Proves the maximum number of pairwise orthogonal Latin squares of order n
 tends to infinity, and exceeds (1/3) n^{1/91} for all sufficiently large n.
@@ -213,6 +216,10 @@ between 2r+2 and 2r + 2 log_2 r + O(log log r) for every r >= 4.
 [[set_systems/hefez_1989_non_reflexive_curves/_index|hefez_1989_non_reflexive_curves/]]: Reflexivity and generic tangent contact for projective curves in positive
 characteristic, including the degree-below-characteristic consequence.
 
+[[set_systems/howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem/_index|howe_et_al_2026_constant_gap_bound_erdos_hajnal_set_mapping_problem/]]: Howe, Huffman, Kohlmeyer and Kruer claim that the least covering
+threshold is within a constant of $\log_2 n$, both for unrestricted
+maps and when every proper subset maps outside itself.
+
 [[set_systems/huang_2012_size_hypergraph_matching_number/_index|huang_2012_size_hypergraph_matching_number/]]: Verifies Erdos's conjectured maximum edge count for k-uniform hypergraphs
 with no t disjoint edges whenever t is less than n/(3k^2).
 
@@ -282,6 +289,10 @@ network capacities given by polymatroid rank functions.
 obstruction for transversal criticality and a degree-seven construction
 for chromatic criticality.
 
+[[set_systems/liu_2026_extremal_uniform_hypergraphs_distinct_unions_disjoint_edges/_index|liu_2026_extremal_uniform_hypergraphs_distinct_unions_disjoint_edges/]]: Liu claims the asymptotic threshold for two disjoint pairs of edges
+with equal unions for all fixed uniformities at least three, with
+an exact formula from uniformity four onward for large ground sets.
+
 [[set_systems/liu_2026_number_4_9_is_non_jump/_index|liu_2026_number_4_9_is_non_jump/]]: Proves that 4/9 is a non-jump for 3-uniform hypergraphs, breaking the
 barrier of the finite-pattern Frankl-Rodl method.
 
@@ -297,6 +308,9 @@ and announced bounds for intersecting 3-chromatic hypergraphs.
 
 [[set_systems/luczak_2014_erdos_extremal_problem_matchings_hypergraphs/_index|luczak_2014_erdos_extremal_problem_matchings_hypergraphs/]]: Proves Erdos's matching conjecture for 3-uniform hypergraphs on sufficiently
 many vertices, and identifies the extremal hypergraphs.
+
+[[set_systems/mineev_devin_2026_resolving_erdos_problem_725/_index|mineev_devin_2026_resolving_erdos_problem_725/]]: Mineev and Devin claim a uniform asymptotic for labeled Latin rectangles of
+every shape. The formula at one missing row also counts Latin squares.
 
 [[set_systems/moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/_index|moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/]]: A theorem-indexed source review read from the complete arXiv preprint.
 
@@ -336,6 +350,9 @@ its variations, with new results on monotone subsequences of windows of an
 infinite sequence and a list of open problems, among them Erdős's weighted
 question and his question on the largest sum of a monotone subsequence.
 
+[[set_systems/stokes_2026_erdos_problem_835_composite_case/_index|stokes_2026_erdos_problem_835_composite_case/]]: Stokes gives a Lean formalization of Ma and Tang's exclusion of
+composite $k+1$ for the Johnson graph coloring problem.
+
 [[set_systems/szonyi_1992_blocking_sets_finite_planes_spaces/_index|szonyi_1992_blocking_sets_finite_planes_spaces/]]: Survey of blocking sets in finite geometries, including probabilistic methods and the few-collinear-points question.
 
 [[set_systems/tamir_1983_balanced_matrices_location_problems/_index|tamir_1983_balanced_matrices_location_problems/]]: Proves balancedness for intersection matrices of neighborhood subtrees, distinguishes an equality-polyhedron theorem from fractional covering examples, and gives two restricted polynomial location cases.
@@ -350,6 +367,9 @@ length 2k+1 for k = 2^m - 1.
 [[set_systems/tuza_1985_critical_hypergraphs_intersecting_set_pair_systems/_index|tuza_1985_critical_hypergraphs_intersecting_set_pair_systems/]]: Bounds the number of vertices of matching-critical and transversal-critical
 hypergraphs by the intersecting set-pair method, giving Problem 644 a finite
 critical-core framework but no linear bound.
+
+[[set_systems/uyar_2026_exact_turan_number_generalized_4_cycles_erdos_problem_643/_index|uyar_2026_exact_turan_number_generalized_4_cycles_erdos_problem_643/]]: Uyar's note describes a Lean formalization of the eventual exact
+extremal number for uniformities at least four from Huang, Ma and Yang.
 
 [[set_systems/van_wee_1991_covering_codes_perfect_codes_algebraic_curves/_index|van_wee_1991_covering_codes_perfect_codes_algebraic_curves/]]: Digests van Wee's dissertation of eight papers on covering codes, perfect and perfect multiple codes, normal codes, and algebraic-geometric codes, with result pages for the main results of each chapter.
 
@@ -448,6 +468,8 @@ Explicit links to this subject's problems support these cross-references.
 - [[extremal_graph_theory/janzer_2025_power_saving_brown_erdos_sos_problem/_index|janzer_2025_power_saving_brown_erdos_sos_problem]]
   - [[../wiki/problems/set_systems/E0716/_index|E0716]]
   - [[../wiki/problems/set_systems/E1178/_index|E1178]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/set_systems/E0643/_index|E0643]]
 - [[extremal_graph_theory/moon_moser_1965_cliques_graphs/_index|moon_moser_1965_cliques_graphs]]
   - [[../wiki/problems/set_systems/E0775/_index|E0775]]
 - [[extremal_graph_theory/spencer_1971_cliques_graphs/_index|spencer_1971_cliques_graphs]]

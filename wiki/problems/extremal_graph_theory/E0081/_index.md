@@ -9,7 +9,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 81
@@ -38,7 +38,9 @@ erdosproblems.com commentary states that the answer is yes and that
 $\lfloor n(n+1)/6\rfloor$ cliques always suffice, citing the formal proof in
 the repository of Morluto, Luo, Huang and Lee's claim; that repository claims
 the value only for large $n$, and its Lean proof takes three theorems from the
-literature as hypotheses.
+literature as hypotheses. A separate Lean development by `yeqkalx` claims
+the all-orders linear error and the eventual exact maximum without these
+hypotheses.
 
 **Source.** [erdosproblems.com/81](https://www.erdosproblems.com/81), accessed
 2026-12-05: the problem page (last edited 15 October 2026; source key [Er95];
@@ -124,7 +126,12 @@ split graphs, is tagged research solved and links Palomar registry entry
 PALOMAR-2026-10-29-000006, the formalization of [Tr26a]. The Lean
 developments of the full claims, among them that of [Tr26b] registered on the
 Palomar registry as PALOMAR-2026-11-01-000021 (version 2, 3 November 2026),
-are described on the claim pages; this repository has built none of them.
+are described on the claim pages. Traverso Gianini also states both
+partition bounds in
+[[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/_index|Note I]]
+(PALOMAR-2026-11-01-000022). The December
+[[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/_index|formalization by yeqkalx]]
+follows [MLHL26]. None of these developments was built here.
 
 ## Current assessment
 
@@ -186,12 +193,16 @@ repository has checked none of their proofs.
 - The manuscript [MLHL26], posted on 8 September 2026 and generated with
   GPT-5.6 and GPT-6 Astra as the submitters state, claims that for all large
   $n$ the maximum of $\operatorname{cp}$ over $n$-vertex chordal graphs is
-  $\lfloor n(n+1)/6\rfloor$, hence the answer yes. Its Lean development proves
-  the statement from three hypotheses: Vizing's theorem, the Häggkvist–Janssen
-  list edge-coloring bound, and a uniform transfer from fractional to integral
-  packings of triangles and $K_4$'s
+  $\lfloor n(n+1)/6\rfloor$, hence the answer yes. Its Lean development
+  assumes Vizing's theorem, the Häggkvist–Janssen list edge-coloring bound
+  and a uniform transfer from fractional to integral packings of triangles
+  and $K_4$'s
   ([[problems/extremal_graph_theory/E0081/claims/2026_09_08_morluto_luo_huang_lee|claim page]],
-  full).
+  full). On 16 December `yeqkalx` posted a separate proof of
+  [[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/erdos_81_upper|the linear-error bound]]
+  and
+  [[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/erdos_81_eventual_exact|the eventual exact maximum]]
+  in Lean, claiming both without the external hypotheses.
 - Okechukwu's preprint [Ok26] of 15 September 2026 claims, as its
   [[../library/extremal_graph_theory/okechukwu_2026_clique_partitions_bounded_simplicial_defect/corollary_1_2|Corollary 1.2]],
   that every chordal graph has $\operatorname{cp}\le\lfloor
@@ -208,7 +219,13 @@ repository has checked none of their proofs.
   n(n+1)/6\rfloor$ for all large $n$ (Theorem B), with a Lean development the
   author reports as free of unproved hypotheses
   ([[problems/extremal_graph_theory/E0081/claims/2026_09_22_traverso|claim page]],
-  full).
+  full). In Note I the same author presents the eventual and
+  all-orders bounds as
+  [[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/theorem_4_1|Theorem 4.1]]
+  and
+  [[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/corollary_4_2|Corollary 4.2]].
+  The note expresses Paper IV's packing estimates in the language of
+  Paper V's certificates.
 
 The three full claims describe related methods. Each compares fractional and
 integral packings of small cliques (triangles, and $K_4$'s in [MLHL26] and
@@ -232,7 +249,10 @@ and Paper IV claims it at every $n$ only up to the additive constant $b$. The
 community database
 ([teorth/erdosproblems](https://github.com/teorth/erdosproblems/blob/a3a50107c64d70acc03ff720250062c25a785cd0/data/problems.yaml),
 read 2026-12-05) records the problem as proved, updated 15 October 2026;
-formal-conjectures still tags it research open.
+formal-conjectures tags it research open in the version read. The
+[Justin Sun Prize submission](https://github.com/TheJustinSunPrize/awards/pull/5842)
+for JSP-000098 proposes listing the problem as solved. The proposal was
+open on 2026-12-20.
 
 **What remains open.** The question is answered yes if any one of the three
 full claims holds; it needs only the weaker bound $n^2/6+O(n)$, which each
@@ -258,7 +278,11 @@ typescript's text layer; [Ok26] for the statements of Theorem 1.1, Corollary
 1.2, Lemma 6.1 and Conjecture 7.1, without proofs. The other claims are known
 from their front matter, abstracts and theorem statements as their claim pages
 record, and [Ci26] from the tab's summary. No proof of any 2026 claim was
-checked, and nothing on this page is independently reviewed.
+checked in full here. On 2026-12-20 the additional reading covered
+Note I's deduction from its inputs, the registered Lean statements for
+the note, the declarations and final steps of the separate December
+formalization, its axiom log, and the prize submission. No Lean proof was
+replayed here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -278,5 +302,12 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/okechukwu_2026_clique_partitions_bounded_simplicial_defect/_index|okechukwu_2026_clique_partitions_bounded_simplicial_defect]]
 - [[../library/extremal_graph_theory/okechukwu_2026_clique_partitions_bounded_simplicial_defect/conjecture_7_1|okechukwu_2026_clique_partitions_bounded_simplicial_defect / conjecture_7_1]]
 - [[../library/extremal_graph_theory/okechukwu_2026_clique_partitions_bounded_simplicial_defect/corollary_1_2|okechukwu_2026_clique_partitions_bounded_simplicial_defect / corollary_1_2]]
+- [[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/_index|traverso_gianini_2026_realizability_certificates_erdos_81_bound]]
+- [[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/corollary_4_2|traverso_gianini_2026_realizability_certificates_erdos_81_bound / corollary_4_2]]
+- [[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/theorem_4_1|traverso_gianini_2026_realizability_certificates_erdos_81_bound / theorem_4_1]]
+- [[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/_index|yeqkalx_2026_jsp_000098_lean]]
+- [[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/erdos_81_eventual_exact|yeqkalx_2026_jsp_000098_lean / erdos_81_eventual_exact]]
+- [[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/erdos_81_lower|yeqkalx_2026_jsp_000098_lean / erdos_81_lower]]
+- [[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/erdos_81_upper|yeqkalx_2026_jsp_000098_lean / erdos_81_upper]]
 
 <!-- END problem library links -->

@@ -11,7 +11,7 @@ status: open
 claim: none
 parts: [powers_of_two, factorial]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:30:28Z
 ---
 
 # Problem 264
@@ -32,16 +32,10 @@ $$
 
 is irrational. Are $a_n=2^n$ or $a_n=n!$ examples of such a sequence?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 20
-January 2026). The problem asks two questions, which are its two parts. The
-powers-of-two part is answered no by
-[[problems/irrationality/E0264/claims/2024_11_27_kovac_tao|Kovač and Tao's
-accepted partial claim]]. Their Corollary 2.6 (Acta Math. Hungar. 175 (2025))
-shows that no strictly increasing sequence with bounded successive ratios is an
-irrationality sequence of this type.
-[[problems/irrationality/E0264/claims/2025_12_18_alexeev|An independent Lean
-proof by Aristotle]] is a pending partial claim of the same answer. The
-factorial part has no claim, and those results do not apply to factorials.
+**Status.** Open for factorials. For the powers of two the answer is no by
+[[problems/irrationality/E0264/claims/2024_11_27_kovac_tao|Kovač and Tao's Corollary 2.6]].
+It rules out every strictly increasing sequence with bounded successive
+ratios.
 
 **Source.** [erdosproblems.com/264](https://www.erdosproblems.com/264), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #264,
@@ -59,16 +53,19 @@ https://www.erdosproblems.com/264.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/264.lean).
+Skyler Niedzielski's Lean file uses integer perturbations and includes
+Kovač and Tao's criterion.
 
 ## Current assessment
 
 The powers-of-two part is answered no by Kovač and Tao's Corollary 2.6,
 published in Acta Math. Hungar. 175 (2025) and recorded on its claim page; the
 corpus has checked the statement against the paper and has not independently
-reviewed the proof. The factorial part is open in the sources named on this
-page, the erdosproblems.com record and the Kovač–Tao paper, and no literature
-search beyond them is recorded. Theorem 2.4's factorial-like denominators do not
-supply the bounded perturbations required by the question.
+reviewed the proof. The factorial question remains open in the sources
+cited here, including the erdosproblems.com record, the Kovač–Tao paper
+and the Lean files on the claim pages. The files were not replayed here.
+Theorem 2.4's factorial-like denominators do not supply the bounded
+perturbations required by the question.
 
 ## Known Results
 
@@ -79,9 +76,13 @@ series is rational. The result is recorded on
 and an independent Lean proof of the same answer by Aristotle, posted by Boris
 Alexeev, on
 [[problems/irrationality/E0264/claims/2025_12_18_alexeev|its own pending claim page]].
-Their Theorem 2.4 allows a rational sum with denominators asymptotic to $n!$,
-but the perturbations it constructs are not bounded, so it does not answer the
-factorial case. See
+[[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_264_parts_i|Niedzielski's proof]]
+uses the first term in the tail to obtain the lower bound $1/4$ needed
+for an application of Theorem 2.5.
+
+Kovač and Tao's Theorem 2.4 allows a rational sum with denominators
+asymptotic to $n!$, but the perturbations it constructs are not bounded,
+so it does not answer the factorial case. See
 [[../library/irrationality/kovac_2024_several_irrationality_problems_ahmes_series/_index|Kovač–Tao]].
 
 ## Scope of the irrationality criterion
@@ -122,5 +123,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/irrationality/borwein_1992_irrationality_certain_series/theorem_1|borwein_1992_irrationality_certain_series / theorem_1]]
 - [[../library/irrationality/erdos_1988_irrationality_certain_series_problems_results/_index|erdos_1988_irrationality_certain_series_problems_results]]
 - [[../library/irrationality/kovac_2024_several_irrationality_problems_ahmes_series/_index|kovac_2024_several_irrationality_problems_ahmes_series]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_264_parts_i|niedzielski_2026_formal_conjectures_proofs / erdos_264_parts_i]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_264_variants_ko_tao_neg|niedzielski_2026_formal_conjectures_proofs / erdos_264_variants_ko_tao_neg]]
 
 <!-- END problem library links -->

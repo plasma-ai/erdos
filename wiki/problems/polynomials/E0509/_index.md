@@ -8,17 +8,18 @@ desc: |
 tags:
 - Analysis
 - Polynomials
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 509
 
 [[problems/polynomials/_index|..]]
 
-[[problems/polynomials/E0509/claims/_index|claims/]]: The 3 claim pages of Problem 509, one per claimant's result; the problem's standing derives from them.
+[[problems/polynomials/E0509/claims/_index|claims/]]: The 5 claim pages of Problem 509, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -31,20 +32,10 @@ $$
 
 be covered by a set of circles the sum of whose radii is $\leq 2$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited
-2025-12-29). Two accepted partial claims, both Pommerenke's, answer yes in the
-connected case, which the erdosproblems.com remarks credit to him. His 1959
-theorem covers every monic $f$ whose open set $\{|f|<1\}$ is connected
-([[problems/polynomials/E0509/claims/1959_01_01_pommerenke|Pommerenke 1959]]).
-His 1961 paper covers every monic $f$ whose closed set $\{|f|\le1\}$ is
-connected
-([[problems/polynomials/E0509/claims/1961_01_01_pommerenke|Pommerenke 1961]]).
-One pending partial claim on the proof-claims tab is recorded here and not
-adopted. It is [[problems/polynomials/E0509/claims/2026_07_19_hong|Hong 2026]],
-registered on 2026-07-19 with a write-up in a shared file. It asserts the answer
-yes for degrees two to four, with the quartic case computer-assisted, and it
-credits ChatGPT for most of the text. No review or acceptance of it is recorded
-(proof-claims thread).
+**Status.** Claimed. Leo Gao claims that at most $\deg f$ closed disks of
+total radius at most $2$ suffice. Zhu Jiaqi claims the same disk count with
+total radius strictly less than $2$. Both claims cover disconnected sets.
+Pommerenke proved the connected case.
 
 **Source.** [erdosproblems.com/509](https://www.erdosproblems.com/509), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #509,
@@ -98,14 +89,17 @@ https://www.erdosproblems.com/509.
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/509.lean);
 at that commit the file states the question and three solved variants
 (Cartan's bound, Pommerenke's bound and the connected case) without proofs.
+The Lean developments of
+[[problems/polynomials/E0509/claims/2026_12_16_gao|Gao]] and
+[[problems/polynomials/E0509/claims/2026_12_17_zhu|Zhu]] state full
+covering results.
 
 ## Current assessment
 
-The general question is open. The known general bounds settle no instance
-of it: Cartan's lemma covers $\{|f|\le1\}$ by discs whose radii sum to
-$2e$, and Pommerenke [Po60] lowers that constant to $2.59$ (Satz 3, as
-Eremenko and Hayman (1999) also cite it; erdosproblems.com cites [Po61]; see
-References), while the question asks for the sum $2$. Pommerenke [Po59]
+Here a circle denotes a closed disk. Cartan's lemma covers $\{|f|\le1\}$
+by disks whose radii sum to at most $2e$. Pommerenke [Po60] lowers that
+constant to $2.59$ (Satz 3, also cited by Eremenko and Hayman in 1999).
+The question asks for the sum $2$. Pommerenke [Po59]
 proves that when the open set $\{|f|<1\}$ is connected, the lemniscate
 $|f|=1$ lies in the open disc of radius $2$ about the centroid of the zeros,
 so one disc of radius $2$ covers $\{|f|\le1\}$; that answers yes for every
@@ -116,14 +110,27 @@ when the closed set $\{|f|\le1\}$ is connected, it lies in the closed disc of
 radius $2$ about the centroid (proof of Theorem 10(b), p. 107), the accepted
 partial claim on
 [[problems/polynomials/E0509/claims/1961_01_01_pommerenke|Pommerenke 1961]].
-Both are refereed in the Michigan Mathematical Journal and credited by the
-erdosproblems.com remarks, which label the problem OPEN. The pending partial
-claim on [[problems/polynomials/E0509/claims/2026_07_19_hong|Hong 2026]] asserts
-the answer yes for degrees two to four, with a write-up behind a sign-in and no
-review. Erdős asked the higher-dimensional generalization as Problem 4.23 of
-[Ha74]. Search scope: the erdosproblems.com problem page (2026-10-07) and
-proof-claims tab, the formal-conjectures statement file, and the two Pommerenke
-papers filed in the library; no other literature search is recorded.
+[[problems/polynomials/E0509/claims/2026_07_19_hong|Hong]] claims the
+answer is yes for degrees two through four, with a computer-assisted
+quartic case.
+
+[[problems/polynomials/E0509/claims/2026_12_16_gao|Gao]]
+(16 December 2026) claims the full result by splitting the lemniscate
+while controlling the sum of the capacities and then inducting on the
+distinct roots. [[problems/polynomials/E0509/claims/2026_12_17_zhu|Zhu]]
+(17 December 2026) claims a strict bound using projected measures,
+an energy comparison and induction on connected pieces. The strict
+bound for each polynomial is compatible with uniform sharpness. Both
+authors use polynomials whose lemniscates contain real segments of length
+arbitrarily close to $4$. Projecting the disks onto the line shows why
+no constant below $2$ would suffice for all degrees.
+
+Erdős asked the higher-dimensional generalization as Problem 4.23 of
+[Ha74]. The sources consulted include the erdosproblems.com page and
+proof claims, the formal-conjectures statement and the two Pommerenke
+papers in the library, supplemented on 2026-12-20 by the two Lean
+developments, Palomar records and the reports of Erdős Problem a Day.
+Neither development was built or independently verified here.
 
 ## Known Results
 
@@ -141,6 +148,13 @@ papers filed in the library; no other literature search is recorded.
   [[problems/polynomials/E0509/claims/1961_01_01_pommerenke|Pommerenke 1961]].
 - Claimed, not accepted: the answer yes for monic $f$ of degree two, three or
   four, on [[problems/polynomials/E0509/claims/2026_07_19_hong|Hong 2026]].
+- [[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_finite|Gao's theorem]]
+  claims a sum at most $2$ with at most $\deg f$ disks. The claimed
+  [[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_sharp|sharpness]]
+  allows arbitrary families with summable radii.
+- [[../library/polynomials/zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets/erdos_509|Zhu's theorem]]
+  claims a sum less than $2\varepsilon$ with at most $\deg f$ disks for
+  $\{|f|\le\varepsilon^{\deg f}\}$, for every $\varepsilon>0$.
 
 **A deduction and its scope.**
 [[research/erdos_509/componentwise_cover_obstruction|Why separate component covers lose the radius budget]] gives the author-recorded
@@ -158,6 +172,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/analysis/pommerenke_1961_metric_properties_complex_polynomials/_index|pommerenke_1961_metric_properties_complex_polynomials]]
 - [[../library/analysis/pommerenke_1961_metric_properties_complex_polynomials/example_p103|pommerenke_1961_metric_properties_complex_polynomials / example_p103]]
 - [[../library/analysis/pommerenke_1961_metric_properties_complex_polynomials/theorem_10|pommerenke_1961_metric_properties_complex_polynomials / theorem_10]]
+- [[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/_index|gao_2026_disk_covers_polynomial_lemniscates]]
+- [[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_finite|gao_2026_disk_covers_polynomial_lemniscates / erdos_509_finite]]
+- [[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_sharp|gao_2026_disk_covers_polynomial_lemniscates / erdos_509_sharp]]
 - [[../library/polynomials/hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/_index|hong_2026_strategy_proposal_covering_lemniscates_erdos_problem]]
 - [[../library/polynomials/hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/claim_3_1|hong_2026_strategy_proposal_covering_lemniscates_erdos_problem / claim_3_1]]
 - [[../library/polynomials/hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/corollary_4_3|hong_2026_strategy_proposal_covering_lemniscates_erdos_problem / corollary_4_3]]
@@ -167,5 +184,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/polynomials/hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/lemma_7_1|hong_2026_strategy_proposal_covering_lemniscates_erdos_problem / lemma_7_1]]
 - [[../library/polynomials/hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/proposition_6_1|hong_2026_strategy_proposal_covering_lemniscates_erdos_problem / proposition_6_1]]
 - [[../library/polynomials/hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/section_8_4|hong_2026_strategy_proposal_covering_lemniscates_erdos_problem / section_8_4]]
+- [[../library/polynomials/zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets/_index|zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets]]
+- [[../library/polynomials/zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets/erdos_509|zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets / erdos_509]]
+- [[../library/polynomials/zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets/unit_scale_sharp|zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets / unit_scale_sharp]]
 
 <!-- END problem library links -->

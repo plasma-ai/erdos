@@ -1,10 +1,10 @@
 ---
 name: problems/set_theory/E0592/claims
-desc: The 4 claim pages of Problem 592, one per claimant's result; the problem's standing derives from them.
+desc: The 6 claim pages of Problem 592, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/set_theory/E0592/claims
@@ -26,6 +26,13 @@ $\omega^\beta$ fails the relation for every decomposable $\beta\ge3$.
 
 [[problems/set_theory/E0592/claims/2010_05_13_schipperus|2010_05_13_schipperus]]: Schipperus (Ann. Pure Appl. Logic 161, 2010, refereed) proves the relation for
 $\beta=\omega^\gamma$ with $\gamma$ the sum of one or two indecomposables, and
-refutes it for four or more. The case of three summands stays open.
+refutes it for four or more. His theorems leave three summands undecided.
+
+[[problems/set_theory/E0592/claims/2026_12_15_sanchez_foschiatti|2026_12_15_sanchez_foschiatti]]: A draft posted by Joaquín Sanchez Foschiatti claims a full classification
+by Cantor normal form, with a finite coordination argument for the
+positive three-term cases.
+
+[[problems/set_theory/E0592/claims/2026_12_16_gil_canete|2026_12_16_gil_canete]]: A draft submitted by Enrique Gil Cañete claims the classification by
+the number and kind of terms in expanded Cantor normal form.
 
 ***

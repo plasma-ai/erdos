@@ -3,7 +3,7 @@ name: polynomials
 title: "Polynomials"
 desc: "Sources filed under Polynomials, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-07T21:25:11Z
+updated: 2026-12-20T02:34:53Z
 ---
 
 # Polynomials
@@ -21,6 +21,10 @@ obstructions relevant to Problem 1150.
 [[polynomials/anon_2026_bernstein_density_proof_erdos_s_robust/_index|anon_2026_bernstein_density_proof_erdos_s_robust/]]: Claims a proof that for any bound C, arbitrary nodes in the interval admit
 labels no low-degree polynomial of small uniform norm can nearly
 interpolate.
+
+[[polynomials/arun_2026_unconditional_disproof_erdos_problem_1131/_index|arun_2026_unconditional_disproof_erdos_problem_1131/]]: Arun claims that the zeros of an explicit combination of three Legendre
+polynomials give a Lagrange integral below $2-41047/(40960n)$ for all
+sufficiently large $n$.
 
 [[polynomials/balint_1960_proof_conjecture_erdos/_index|balint_1960_proof_conjecture_erdos/]]: Proves Erdos's conjecture that the gaps between consecutive zeros of the
 derivative of a polynomial with equally spaced real zeros increase outward.
@@ -43,6 +47,10 @@ trigonometric and conjugate-reciprocal Littlewood-type classes.
 
 [[polynomials/borwein_mossinghoff_2008_barker_sequences_flat_polynomials/_index|borwein_mossinghoff_2008_barker_sequences_flat_polynomials/]]: Barker autocorrelation identities and the conditional consequences of long
 Barker sequences for Littlewood flatness, Mahler measure, and L1 norms.
+
+[[polynomials/chen_et_al_2026_limit_point_set_real_roots_random_polynomials/_index|chen_et_al_2026_limit_point_set_real_roots_random_polynomials/]]: Chen, Liu, Peng, Wang and Zhang claim the almost sure limit set of the
+real root count divided by log n for Kac polynomials with a finite
+absolute exponential moment. It is a nondegenerate interval.
 
 [[polynomials/cook_2021_universality_minimum_modulus_random_trigonometric_polynomials/_index|cook_2021_universality_minimum_modulus_random_trigonometric_polynomials/]]: Proves that the minimum modulus of a random trigonometric polynomial with
 centered sub-Gaussian coefficients, scaled by the degree, has the same
@@ -137,6 +145,10 @@ Legendre polynomial, and computes the sum at other classical nodes.
 [[polynomials/fryntov_2009_new_estimates_length_erdos_herzog/_index|fryntov_2009_new_estimates_length_erdos_herzog/]]: Shows the lemniscate length of a monic degree-n polynomial is at most
 2n+O(n^{7/8}), and is locally maximal at z^n-1.
 
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/_index|gao_2026_disk_covers_polynomial_lemniscates/]]: Leo Gao claims that a monic polynomial of degree n at least one has its
+closed unit lemniscate covered by at most n disks of total radius at most
+two, with sharpness even for infinite covers with summable radii.
+
 [[polynomials/gunther_schmidt_2015_merit_factors_polynomials_derived_from_difference_sets/_index|gunther_schmidt_2015_merit_factors_polynomials_derived_from_difference_sets/]]: Computes the limiting merit factors of Littlewood polynomials built from
 Gordon–Mills–Welch, Sidelnikov and cyclotomic sets; every limit is finite.
 
@@ -151,6 +163,10 @@ progress updates on each.
 
 [[polynomials/hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/_index|hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/]]: A self-described strategy note proposing a mean-centered partition approach
 to covering polynomial lemniscates by disks of total radius at most two.
+
+[[polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/_index|hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/]]: Sigurd Høystad claims an almost sure positive deterministic lower limit
+at an explicit scale for random Littlewood polynomials, together with
+the sharp upper envelope.
 
 [[polynomials/jedwab_et_al_2012_littlewood_polynomials_small_l_4_norm/_index|jedwab_et_al_2012_littlewood_polynomials_small_l_4_norm/]]: Disproves the conjecture that (7/6)^(1/4) is the least asymptotic L4 to L2
 ratio of Littlewood polynomials, and determines the least ratio attained
@@ -197,6 +213,14 @@ whose polynomial has modulus between (1-epsilon)sqrt N and (1+epsilon)sqrt N
 on the whole unit circle, by a capped near-unimodular wave construction on
 the circle and discrepancy rounding; bears on Problems 1150, 228 and 230.
 
+[[polynomials/peilinliu66_dev_2026_erdos_524_compiled_lower_upper_envelopes/_index|peilinliu66_dev_2026_erdos_524_compiled_lower_upper_envelopes/]]: The account peilinliu66-dev gives a Lean formalization of the logarithmic
+lower envelope and the sharp upper envelope of the supremum norm of
+random Littlewood polynomials on $[-1,1]$.
+
+[[polynomials/peilinliu66_dev_2026_robust_polynomial_interpolation_obstruction/_index|peilinliu66_dev_2026_robust_polynomial_interpolation_obstruction/]]: A Lean development by peilinliu66-dev claims the qualitative obstruction
+to robust polynomial interpolation for arbitrary indexed nodes, using a
+finite obstruction for entire functions.
+
 [[polynomials/plasma_ai_2026_nested_interpolation_nodes/_index|plasma_ai_2026_nested_interpolation_nodes/]]: Plasma AI's separate Lean development proving that, for the prefixes of
 every sequence of distinct nodes in [-1, 1], the excess of the Lebesgue
 function over (2/pi) log n is unbounded on a comeager set, and, from a
@@ -241,6 +265,10 @@ one.
 [[polynomials/yakir_2021_approximately_half_roots_random_littlewood_polynomial/_index|yakir_2021_approximately_half_roots_random_littlewood_polynomial/]]: Proves that all but o(2^n) of the sign polynomials of degree n-1 have n/2 +
 o(n) roots inside the unit disk.
 
+[[polynomials/zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets/_index|zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets/]]: Zhu Jiaqi claims a cover of the closed polynomial sublevel set at
+level ε^n by at most n disks of total radius strictly below 2ε and
+sharpness of the uniform constant for finite covers.
+
 ***
 
 <!-- BEGIN library subjects -->
@@ -283,6 +311,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/polynomials/E0115/_index|E0115]]
   - [[../wiki/problems/polynomials/E0521/_index|E0521]]
   - [[../wiki/problems/polynomials/E0524/_index|E0524]]
+- [[number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/polynomials/E1133/_index|E1133]]
 - [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
   - [[../wiki/problems/polynomials/E1152/_index|E1152]]
   - [[../wiki/problems/polynomials/E1153/_index|E1153]]

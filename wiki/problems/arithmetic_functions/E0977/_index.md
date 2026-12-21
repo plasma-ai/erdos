@@ -44,11 +44,11 @@ https://www.erdosproblems.com/977.
   (2021).
 - [MuWo02] Murty, Ram and Wong, Siman, The $ABC$ conjecture and prime divisors
   of the Lucas and Lehmer sequences. (2002), 43-54.
-- [Sc62] Schinzel, A., On primitive prime factors of $a\sp{n}-b\sp{n}$. Proc.
+- [Sc62] Schinzel, A., On primitive prime factors of $a^n-b^n$. Proc.
   Cambridge Philos. Soc. (1962), 555-562.
 - [St13] Stewart, Cameron L., On divisors of Lucas and Lehmer numbers. Acta
   Math. (2013), 291-314.
-- [St74b] Stewart, C. L., The greatest prime factor of $a\sp{n}-b\sp{n}$. Acta
+- [St74b] Stewart, C. L., The greatest prime factor of $a^n-b^n$. Acta
   Arith. (1974/75), 427-433.
 
 **Formalization.** Statement in
@@ -166,6 +166,32 @@ erdosproblems.com remarks. It is a different sequence and a different conclusion
 from $P(2^n-1)/n\to\infty$; this finite limsup lower bound does not prove
 a divergent factorial limit either.
 
+**Claims on the factorial variant, December 2026.** None has a claim page,
+since the variant is not the problem's question. The Palomar registry lists M.
+V. Prizmic's Lean proof that the abc conjecture implies $P(n!+1)/n\to\infty$,
+the Formal Conjectures variant `Erdos977.erdos_977.variants.factorial`, as
+entry `PALOMAR-2026-12-09-000033`, registered on 9 December 2026; that
+statement is conditional. His Zenodo record created on 12 December 2026 lists
+the statement with no hypothesis, from the Lean proof of the abc conjecture in
+OpenAI's repository
+([[../library/factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/_index|card]]).
+M. Kosters's repository has a Lean theorem for the same limit under an
+explicit abc bound taken as a hypothesis
+([[../library/factorials_binomials/kosters_2026_formal_conjectures_proofs/_index|card]]).
+J. S. Hartley's preprint of 18 December 2026 claims, as its Theorem L, that
+$P(n!\pm1)\ge(0.159-o(1))\,n\log n$ for either sign, from a height inequality
+in OpenAI's Lean development for Beal's conjecture
+([[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/_index|card]]);
+its Lean tree states the bound with the constant $0.12$ for all large $n$.
+None of these is refereed. Hartley's tree was rebuilt and replayed here on
+2026-12-21, and its two theorems for this bound passed
+([[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/evidence/verify/replay_receipt_2|receipt]]),
+with no graded review of their statements filed; the others were not built or
+checked here. Palomar registered the same two statements in a later
+revision of Hartley's tree on 20 December 2026. The registry entries for
+Prizmic and Hartley were read on 2026-12-19 and 2026-12-21 respectively,
+and the other records on 2026-12-18.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -185,6 +211,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/arithmetic_functions/stewart_nd_greatest_prime_factor/lemma_3|stewart_nd_greatest_prime_factor / lemma_3]]
 - [[../library/arithmetic_functions/stewart_nd_greatest_prime_factor/theorem_1|stewart_nd_greatest_prime_factor / theorem_1]]
 - [[../library/arithmetic_functions/stewart_nd_greatest_prime_factor/theorem_2|stewart_nd_greatest_prime_factor / theorem_2]]
+- [[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/_index|hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares]]
 - [[../library/number_theory/erdos_1965_recent_advances_current_problems_number_theory/_index|erdos_1965_recent_advances_current_problems_number_theory]]
 
 <!-- END problem library links -->

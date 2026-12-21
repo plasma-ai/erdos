@@ -1,10 +1,12 @@
 ---
 name: problems/integer_sequences/E0675/claims
-desc: The 2 claim pages of Problem 675, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 3 claim pages of Problem 675, one per claimant's result. The
+  problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/integer_sequences/E0675/claims
@@ -19,5 +21,8 @@ $\prod_{p\le N^c}p^2$. So $t_N>\exp(N^c)$ for $c<25/72$ and large $N$.
 $\alpha$ the primes split into parts of densities $\alpha$ and $1-\alpha$ such
 that the integers built from the first part have the translation property. It
 concerns the second question.
+
+[[problems/integer_sequences/E0675/claims/2026_12_02_yu|2026_12_02_yu]]: Yi Yu claims a second proof of the prime partition assertion with both
+parts of relative density one half.
 
 ***

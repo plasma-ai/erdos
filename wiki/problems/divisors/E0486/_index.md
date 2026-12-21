@@ -12,14 +12,15 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 486
 
 [[problems/divisors/_index|..]]
 
-[[problems/divisors/E0486/claims/_index|claims/]]: The 2 claim pages of Problem 486, one per claimant's result; the problem's standing derives from them.
+[[problems/divisors/E0486/claims/_index|claims/]]: The 3 claim pages of Problem 486, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -38,15 +39,10 @@ $$
 
 exists?
 
-**Status.** Claimed: a 2026 manuscript of Wang, produced with GPT-5.6 Sol,
-claims a disproof by a fixed delayed congruence system whose survivor set has no
-logarithmic density. The erdosproblems.com label was OPEN (2026-10-06). The
-manuscript is a pending full claim on its
-[[problems/divisors/E0486/claims/2026_07_16_wang|claim page]]. It has no
-refereed publication, erdosproblems.com acceptance or review by a named
-reviewer. The case $X_n=\{0\}$, which the erdosproblems.com remark credits to
-Davenport and Erdős, is an accepted partial claim on its
-[[problems/divisors/E0486/claims/1936_01_01_davenport_erdos|claim page]].
+**Status.** Wang and OpenAI Codex claim counterexamples with fixed
+residue sets for which the logarithmic averages have different lower and
+upper limits. Davenport and Erdős's theorem on sets of multiples gives
+a positive answer when $X_n=\{0\}$ for every $n\in A$.
 
 **Source.** [erdosproblems.com/486](https://www.erdosproblems.com/486), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #486,
@@ -72,29 +68,18 @@ proofs: Boris Alexeev's Lean 4.33.0 port of Wang's own formalization, and a
 fork of formal-conjectures that carries Wang's development through Alexeev's
 port and adds a bridge to the formal-conjectures statement. Wang's development,
 Alexeev's port and the fork are linked at pinned commits from the
-[[problems/divisors/E0486/claims/2026_07_16_wang|claim page]]. This corpus has
-built and audited none of them, so none supplies `formalized` evidence; the
-formal-conjectures catalog links a formal proof and does not referee it.
+[[problems/divisors/E0486/claims/2026_07_16_wang|claim page]].
+[[problems/divisors/E0486/claims/2026_12_14_openai_codex|OpenAI Codex's separate Lean development]]
+covers the integer cutoff in formal-conjectures and the real cutoff above.
 
 ## Current assessment
 
-Bloom's catalog labeled the problem OPEN (2026-10-06; commentary last edited 8
-April 2026), and the standing follows the claim pages. The outstanding claim is
-[[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/_index|Wang's 2026 manuscript]],
-titled a proposed solution, whose Theorem 1.1 constructs fixed infinite $A$
-and fixed $X_n$ for which the logarithmic averages of the survivor set $B$
-have liminf at most $177/200$ and limsup at least $49/50$, so that $B$ has no
-logarithmic density; if correct, this disproves the exact question above. The
-claim was posted to the erdosproblems.com proof-claims tab on 16 July 2026 with
-a Lean development following on 17 July; the curator wrote that they had not
-checked the proof and would wait for a formalized version, a forum commenter
-reported a kernel replay of the development on 2 August 2026, and
-formal-conjectures has linked two formal proofs since 18 September 2026. None of
-these is a refereed publication, an erdosproblems.com acceptance or a review by
-a named reviewer, and no build or audit of any of the Lean developments by this
-corpus is recorded, so the claim stays `claimed` and the problem's standing is
-`claimed`, `disproved`, as the
-[[problems/divisors/E0486/claims/2026_07_16_wang|claim page]] records.
+[[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/_index|Wang's manuscript]]
+claims lower logarithmic density at most $177/200$ and upper logarithmic
+density at least $49/50$. OpenAI Codex claims a lower limit of zero
+and an upper limit of at least $99/100$ using
+[[../library/divisors/openai_codex_2026_delayed_sieve_without_logarithmic_density/counterexample|deterministic weights]].
+Each construction would use a single fixed system for all cutoffs.
 
 The positive case $X_n=\{0\}$ for all $n\in A$, in which $B$ is the set of
 integers that are not proper multiples of a member of $A$, is settled by
@@ -106,6 +91,10 @@ partial claim with refereed evidence on its
 with the authors' elementary proof of 1951 as a second publication. Wang's
 construction uses many residues per modulus and lies outside this case.
 
+The comparison on 2026-12-20 covered the December Lean submission to the
+Justin Sun Prize and Wang's recorded claim. Neither construction has been
+independently verified here.
+
 ## Progress
 
 Wang's
@@ -114,8 +103,9 @@ uses finite probabilistic deletion blocks. At each sufficiently large dyadic
 scale, many integers in a short interval are deleted by already-active moduli,
 while the completed periodic footprint of those residue classes is
 stretched-exponentially small. A gliding-hump construction places long runs of
-these blocks between recovery gaps and forces two distinct limiting regimes
-for the logarithmic averages.
+these blocks between recovery gaps to produce two distinct limiting
+regimes for the logarithmic averages. In Codex's construction, periodic
+weights control the cost of deleting whole intervals.
 
 ## Known Results
 
@@ -139,6 +129,13 @@ $$
 $$
 
 In particular, $B$ would have no logarithmic density.
+
+OpenAI Codex (14 December 2026) claims that the lower limit can be $0$
+and the upper limit at least $99/100$ for the same choice of residues
+under either $q<m$ or $q\le m$ as the rule for applying modulus $q$.
+The claimed
+[[../library/divisors/openai_codex_2026_delayed_sieve_without_logarithmic_density/oscillation|oscillation bounds]]
+apply even to every set lying between the two survivor sets.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -148,6 +145,8 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/divisors/davenport_1951_sequences_positive_integers/_index|davenport_1951_sequences_positive_integers]]
 - [[../library/divisors/davenport_1951_sequences_positive_integers/main_theorem|davenport_1951_sequences_positive_integers / main_theorem]]
+- [[../library/divisors/openai_codex_2026_delayed_sieve_without_logarithmic_density/_index|openai_codex_2026_delayed_sieve_without_logarithmic_density]]
+- [[../library/divisors/openai_codex_2026_delayed_sieve_without_logarithmic_density/counterexample|openai_codex_2026_delayed_sieve_without_logarithmic_density / counterexample]]
 - [[../library/integer_sequences/davenport_1936_sequences_positive_integers/_index|davenport_1936_sequences_positive_integers]]
 - [[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/_index|wang_2026_proposed_solution_erdos_problem_486]]
 

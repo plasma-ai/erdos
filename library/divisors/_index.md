@@ -3,7 +3,7 @@ name: divisors
 title: "Divisors and Multiples"
 desc: "Sources filed under Divisors and Multiples, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:44Z
 ---
 
 # Divisors and Multiples
@@ -35,6 +35,17 @@ questions.
 [[divisors/biro_2016_upper_bound_extremal_version_hajnal_s/_index|biro_2016_upper_bound_extremal_version_hajnal_s/]]: Proves that under optimal play the triangle-free saturation game on n
 vertices ends after at most (26/121)n^2 + o(n^2) edges.
 
+[[divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/_index|bowes_2026_erdos_problem_887_optimal_bound_divisors/]]: Bowes claims that five is the least absolute eventual bound for divisors
+just above the square root. The upper bound rests on a finiteness claim
+for rational quadratics and the lower bound on a Pell family.
+
+[[divisors/buddhdev_2026_divisor_antichain_game_guaranteed_length/_index|buddhdev_2026_divisor_antichain_game_guaranteed_length/]]: Buddhdev's July manuscript claims that the minimax length of the
+divisor-antichain game with Prolonger first is sublinear.
+
+[[divisors/buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders/_index|buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders/]]: Buddhdev claims sublinear upper bounds for both starting players in the
+primitive set game. The computer-assisted estimates are sharper than the
+bounds stated in Lean. Neither pair of bounds gives the order of growth.
+
 [[divisors/cambie_2025_resolution_erdos_problems_about_unimodularity/_index|cambie_2025_resolution_erdos_problems_about_unimodularity/]]: Disproves unimodality for the density of integers with one divisor in an
 interval and for the density of integers whose kth prime is p.
 
@@ -44,6 +55,10 @@ squares.
 
 [[divisors/chan_2015_factors_almost_squares_lattice_points_circles/_index|chan_2015_factors_almost_squares_lattice_points_circles/]]: Extends the bounded-divisor result near the square root from perfect squares
 to almost squares and bounds lattice points on circles near an axis.
+
+[[divisors/darkwingmcquack_2026_short_sums_distinct_divisors_factorial/_index|darkwingmcquack_2026_short_sums_distinct_divisors_factorial/]]: A Lean submission by DarkWingMcQuack claims a fifth-power logarithmic
+bound for factorial divisor sums by covering binary positions using
+translates of sets of digits.
 
 [[divisors/davenport_1951_sequences_positive_integers/_index|davenport_1951_sequences_positive_integers/]]: Gives a direct elementary proof that a set of multiples has lower density
 and logarithmic density both equal to the inclusion-exclusion limit A.
@@ -122,9 +137,24 @@ divisor in an interval, and settles conjectures of Erdos and Tenenbaum.
 [[divisors/gorodetsky_2024_erdos_sums_almost_primes/_index|gorodetsky_2024_erdos_sums_almost_primes/]]: Disproves the Banks-Martin monotonicity conjecture for Erdos sums of
 k-almost primes and gives an asymptotic with explicit secondary term.
 
+[[divisors/guillabert_2026_crx_erdos_885/_index|guillabert_2026_crx_erdos_885/]]: Guillabert's Lean development claims a negative answer to Problem 885
+through a polynomial vanishing on grids of square differences.
+
+[[divisors/guillabert_2026_crx_erdos_886/_index|guillabert_2026_crx_erdos_886/]]: Guillabert claims an eventual bound for every positive exponent in
+Ruzsa's divisor problem by applying a joint radical estimate to ratios
+of divisors.
+
+[[divisors/guillabert_2026_crx_erdos_887/_index|guillabert_2026_crx_erdos_887/]]: Guillabert claims the existence of an absolute eventual bound in the
+fourth-root interval by using a divisor bound at exponent $1/5$.
+
 [[divisors/hildebrand_1987_divisor_function_at_consecutive_integers/_index|hildebrand_1987_divisor_function_at_consecutive_integers/]]: Proves d(n) = d(n+1) for at least a constant times x(log log x)^-3
 integers n <= x and that the limit points of log(d(n+1)/d(n)) have positive
 lower density and contain an interval around 0.
+
+[[divisors/howe_et_al_2026_harmonic_dyadic_shifts_short_sums_factorial_divisors/_index|howe_et_al_2026_harmonic_dyadic_shifts_short_sums_factorial_divisors/]]: Howe, Huffman, Kohlmeyer and Kruer claim a ninth-power logarithmic bound
+for the number of distinct divisors needed to represent every integer
+from 1 to n! as a sum of divisors of n!. Their manuscript and Lean
+development address all three questions of Problem 18.
 
 [[divisors/hughes_2026_sums_distinct_divisors_factorials/_index|hughes_2026_sums_distinct_divisors_factorials/]]: Bounds the number of distinct divisors of n! needed to represent every
 integer up to n! by (2 log 2 + o(1)) n/log n, sharpening the
@@ -135,6 +165,14 @@ divisor-gap estimate.
 epsilon h(n!) is below n^epsilon for all large n, the second question of
 Problem 18: Conjectures.io-kernel verified, review approved and certified in
 September 2026, not refereed, and rebuilt and kernel-replayed here.
+
+[[divisors/kahlio_2026_erdos_problem_886/_index|kahlio_2026_erdos_problem_886/]]: Conjectures.io credits kahlio with a Lean proof of the affirmative
+statement of Problem 886. The record gives the target and a verification
+report.
+
+[[divisors/koch_2026_eventual_four_divisor_bound_erdos_problem_887/_index|koch_2026_eventual_four_divisor_bound_erdos_problem_887/]]: Koch claims an eventual upper bound of four near the square root.
+The Lean companion takes a reconstruction hypothesis. The claimed bound
+conflicts with constructions reporting five divisors.
 
 [[divisors/koukoulopoulos_2025_erdos_s_integer_dilation_approximation_problem/_index|koukoulopoulos_2025_erdos_s_integer_dilation_approximation_problem/]]: Resolves Erdos's 1948 integer dilation approximation problem for discrete
 sets of positive upper logarithmic density, using GCD graphs.
@@ -166,10 +204,27 @@ prime-gap bound of size one tenth of the square root.
 [[divisors/nicolas_1971_repartition_des_nombres_hautement_composes/_index|nicolas_1971_repartition_des_nombres_hautement_composes/]]: Proves that the number of highly composite numbers up to X is O((log
 X)^{1+c}) and improves Erdos's lower bound exponent.
 
+[[divisors/openai_codex_2026_delayed_sieve_without_logarithmic_density/_index|openai_codex_2026_delayed_sieve_without_logarithmic_density/]]: A Lean development claims that a fixed system of delayed congruence
+exclusions leaves a set with lower logarithmic density zero and upper
+logarithmic density at least 99/100. It allows either convention for
+excluding a residue at its own modulus.
+
+[[divisors/pommeret_pauzner_2026_erdos_problem_872_part_ii/_index|pommeret_pauzner_2026_erdos_problem_872_part_ii/]]: A Lean formalization of the odd-center strategy claims that with
+Prolonger first, the minimax length is at most the ceiling of n/2
+minus the floor of n/48.
+
 [[divisors/price_2026_sparse_divisor_sums/_index|price_2026_sparse_divisor_sums/]]: A proof claim posted on the erdosproblems.com proof-claims tab that
 infinitely many practical n have h(n) at most a constant times
 (log log n)^2, with an AI-generated write-up behind an Overleaf read link
 that is not held and unread here.
+
+[[divisors/radomskii_2026_lattice_points_short_arcs_divisors_short_intervals/_index|radomskii_2026_lattice_points_short_arcs_divisors_short_intervals/]]: Radomskii claims bounds for lattice points on short arcs and divisors
+in short intervals. The latter would give Ruzsa's bound and an absolute
+bound for every fixed fourth-root window.
+
+[[divisors/takeyama_2026_erdos_problem_872_part_i_disproof_lean_4/_index|takeyama_2026_erdos_problem_872_part_i_disproof_lean_4/]]: Takeyama claims a Lean proof that the guaranteed length of the primitive
+set game is sublinear with Prolonger moving first, using a nested family
+of sets of multiples.
 
 [[divisors/tenenbaum_1984_sur_la_probabilite_qu_un/_index|tenenbaum_1984_sur_la_probabilite_qu_un/]]: Gives matching upper and lower bounds, up to slowly varying factors, for the
 number of integers below x having a divisor in a given interval.
@@ -183,11 +238,26 @@ spaced divisors, then bounds the longest path in the divisor graph.
 [[divisors/tenenbaum_2013_erdos_unconventional_problems_number_theory/_index|tenenbaum_2013_erdos_unconventional_problems_number_theory/]]: Survey revisiting Erdos's 1979 unconventional number theory problems and
 reporting the progress made on them since.
 
+[[divisors/teruhashisama_2026_five_divisors_near_square_root/_index|teruhashisama_2026_five_divisors_near_square_root/]]: Teruhashisama claims a sharp upper bound of five near the square root
+via a surface cut out by four quadrics and a ramification argument.
+
+[[divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/_index|vinnor_2026_elementary_carry_free_proof_erdos_18/]]: The account vinnor claims a bound of order $(\log n)^3\log\log(n+16)$
+for the number of distinct divisors needed to sum to any positive
+integer at most n!, using prime fields and the Chinese remainder theorem.
+
 [[divisors/weingartner_2015_practical_numbers_distribution_divisors/_index|weingartner_2015_practical_numbers_distribution_divisors/]]: Proves Margenstern's conjecture that the count of practical numbers up to x
 is asymptotic to cx/log x, with error term.
 
 [[divisors/weingartner_2019_constant_factor_asymptotic_practical_numbers/_index|weingartner_2019_constant_factor_asymptotic_practical_numbers/]]: Narrows the constant in the asymptotic count of practical numbers to
 1.336073 < c < 1.336077.
+
+[[divisors/wijaya_2026_sublinear_upper_bound_prolonger_first_primitive_set_saturation_game/_index|wijaya_2026_sublinear_upper_bound_prolonger_first_primitive_set_saturation_game/]]: Wijaya claims a sublinear upper bound in the primitive set game with
+Prolonger first. Shortener prioritizes divisors whose sets of multiples
+are nested or disjoint.
+
+[[divisors/ziko_2026_non_existence_odd_weird_numbers/_index|ziko_2026_non_existence_odd_weird_numbers/]]: A preprint abstract claims that there are no odd weird numbers, by
+representing the excess of the divisor sum over twice the number as a
+subset sum. The full text is under embargo.
 
 ***
 
@@ -248,6 +318,10 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/divisors/E0945/_index|E0945]]
   - [[../wiki/problems/divisors/E0946/_index|E0946]]
   - [[../wiki/problems/divisors/E1054/_index|E1054]]
+- [[number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+  - [[../wiki/problems/divisors/E0885/_index|E0885]]
+  - [[../wiki/problems/divisors/E0886/_index|E0886]]
+  - [[../wiki/problems/divisors/E0887/_index|E0887]]
 - [[primes/baker_2001_difference_between_consecutive_primes/_index|baker_2001_difference_between_consecutive_primes]]
   - [[../wiki/problems/divisors/E0692/_index|E0692]]
 - [[ramsey_theory/erdos_1997_some_my_favorite_problems_results/_index|erdos_1997_some_my_favorite_problems_results]]

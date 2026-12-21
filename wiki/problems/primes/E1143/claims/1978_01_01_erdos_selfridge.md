@@ -21,6 +21,9 @@ links:
 - url: https://www.erdosproblems.com/forum/thread/1143
   kind: discussion
   date: 2026-04-26
+- url: https://github.com/google-deepmind/formal-conjectures/pull/8739
+  kind: formalization
+  date: 2026-11-30
 created: 2026-10-07T14:38:22Z
 updated: 2026-10-17T21:49:34Z
 ---
@@ -83,5 +86,16 @@ Erdős and Selfridge, which identifies what [Va99] refers to.
 evidence on record shows that it was refereed. Bloom's catalog labeled the
 problem OPEN, so the curator's commentary is not acceptance of a result on it.
 This corpus has not checked the proof.
+
+**Formalization.** The GitHub account raidwaleed's
+[Formal Conjectures submission](https://github.com/google-deepmind/formal-conjectures/pull/8739)
+of 30 November 2026 presents a Lean proof of the lower bound alone.
+In `FormalConjectures/ErdosProblems/1143.lean`,
+`erdos_1143.variants.lower` states that $4|P|\le F(P,k)^2$ for any
+finite set $P$ of positive moduli at most $M$ and $k\ge2M$. Each modulus
+is recovered as the difference of consecutive multiples on opposite
+sides of the cut after $M$ positions. The submission credits OpenAI Codex
+with assistance. The file was read on 20 December 2026 without a build.
+It supplies no formal proof of attainment.
 
 **Depends on.** No page of this wiki; the result rests on the cited papers.

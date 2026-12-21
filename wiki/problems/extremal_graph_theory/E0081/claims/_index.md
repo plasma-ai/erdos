@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 81, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/extremal_graph_theory/E0081/claims
@@ -24,7 +24,8 @@ covers the split case only.
 [[problems/extremal_graph_theory/E0081/claims/2026_09_08_morluto_luo_huang_lee|2026_09_08_morluto_luo_huang_lee]]: A manuscript and Lean 4 development in the N0zoM1z0/erdos-81 repository assert
 that for all large $n$ the largest clique partition number of an $n$-vertex
 chordal graph is $\lfloor n(n+1)/6\rfloor$, so $n^2/6+O(n)$. The Lean
-development assumes three theorems.
+development assumes three theorems. A separate Lean formalization by
+yeqkalx claims the result without these hypotheses.
 
 [[problems/extremal_graph_theory/E0081/claims/2026_09_15_okechukwu|2026_09_15_okechukwu]]: Okechukwu's arXiv preprint, announced on the thread and unreviewed, determines
 the eventual maximum clique partition number of graphs with rooted simplicial

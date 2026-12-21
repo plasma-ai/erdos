@@ -3,7 +3,7 @@ name: number_theory
 title: "Other Number Theory"
 desc: "Sources filed under Other Number Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-20T02:30:32Z
 ---
 
 # Other Number Theory
@@ -337,9 +337,19 @@ orbit bound is the closest Erdős came to the 3x+1 problem.
 [[number_theory/leveque_1953_uniform_distribution_modulo_subdivision/_index|leveque_1953_uniform_distribution_modulo_subdivision/]]: Gives criteria for uniform distribution of a sequence relative to a general
 subdivision of the half-line, including almost-all results.
 
+[[number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes/]]: Peilin Liu's notes and Lean developments claim bounds for divisors in
+short intervals, powerful parts of consecutive integers and squarefree
+gaps. Other notes concern rational and integral distances, sums of powers
+and Sidon sets.
+
 [[number_theory/neklyudov_2021_functional_analysis_collatz/_index|neklyudov_2021_functional_analysis_collatz/]]: Recasts cycles and divergent trajectories of the Collatz map as fixed points
 of a linear operator and bounds the number of cycles by an operator index;
 it proves no case of the Collatz conjecture.
+
+[[number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs/]]: Skyler Niedzielski's Lean formalizations of results from Formal
+Conjectures include a construction of an irrationality sequence whose
+$n$th roots do not tend to infinity and a criterion for the failure of
+irrationality under bounded shifts.
 
 [[number_theory/norton_1994_frequencies_large_values_divisor_functions/_index|norton_1994_frequencies_large_values_divisor_functions/]]: Norton's upper tail estimate supplies a precise external input for counting primitive covering numbers.
 
@@ -444,6 +454,11 @@ answer to the Erdős-Graham request behind the Graham-Pollak recurrence.
 [[number_theory/stoll_2006_problem_erdos_graham_concerning_digits/_index|stoll_2006_problem_erdos_graham_concerning_digits/]]: Extends the Graham-Pollak floor recurrence generating binary digits of sqrt
 2 to families of recurrences producing base-g digits of arbitrary positive
 reals.
+
+[[number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude/]]: Andrew V. Sutherland edits the Lean proofs of 41 announced statements,
+including a sum-product bound over number fields. He states 60 further
+theorems separately and relates several to Erdős problems on squarefree
+gaps, powerful parts and rational distances.
 
 [[number_theory/tan_zhang_2026_sharp_diameter_bounds_nonnegative_cyclotomic_multiples/_index|tan_zhang_2026_sharp_diameter_bounds_nonnegative_cyclotomic_multiples/]]: A focused E0774 digest with a complete local Markdown reading copy.
 

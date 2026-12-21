@@ -3,19 +3,23 @@ name: problems/extremal_graph_theory/E0642
 title: Problem 642
 desc: |
   Asks whether a graph on $n$ vertices in which every cycle has more vertices
-  than chords must have at most a constant times $n$ edges.
+  than chords must have at most a constant times $n$ edges. Three works
+  claim that the ratio of edges to vertices can grow without bound.
 tags:
 - Graph theory
 - Cycles
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 642
 
 [[problems/extremal_graph_theory/_index|..]]
+
+[[problems/extremal_graph_theory/E0642/claims/_index|claims/]]: The 3 claim pages of Problem 642, one per claimant's result; the problem's
+standing derives from them.
 
 ***
 
@@ -23,7 +27,15 @@ updated: 2026-10-08T14:17:37Z
 vertices such that all cycles have more vertices than chords. Is it true that
 $f(n)\ll n$?
 
-**Status.** Open.
+**Status.**
+[[problems/extremal_graph_theory/E0642/claims/2026_12_05_phal_gemini|Phal and Gemini]]
+claim that $f(n)/n\to+\infty$, a negative answer.
+[[problems/extremal_graph_theory/E0642/claims/2026_12_12_johnson|Johnson]]
+claims the same divergence with an arbitrarily small fixed upper bound
+on the ratio of chords to vertices on every cycle.
+[[problems/extremal_graph_theory/E0642/claims/2026_12_17_wang|Wang]]
+claims $f(n)=\Theta(n\mathcal A(n)/\log\mathcal A(n))$ for an inverse
+Ackermann function $\mathcal A$.
 
 **Source.** [erdosproblems.com/642](https://www.erdosproblems.com/642), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #642,
@@ -40,22 +52,34 @@ https://www.erdosproblems.com/642.
   with many chords]]. Random Structures Algorithms 65 (2024), no. 1, 3-16,
   doi:10.1002/rsa.21207.
 
-**Formalization.** None recorded.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/642.lean)
+defines `maxEdges` on simple graphs on `Fin n`. Phal and Gemini's
+`Erdos642.not_erdos_642` negates the proposed linear bound for that
+function. The statement file also links to
+[Alp Albayrak's formalization](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000062&version=1)
+of the weaker bound $f(n)\ll n^{3/2}$ of [CES96].
 
 ## Current assessment
 
+The gluing argument below gives an extended limit $\Lambda$ for $f(n)/n$.
+All three December 2026 papers claim $\Lambda=+\infty$. Phal and Gemini
+use bipartite graphs whose larger side has arbitrarily large prescribed
+degree. Johnson adapts their construction to limit the chords on paths
+as well as cycles. Wang controls the size of a recursive construction
+and claims an upper bound of the same order as the resulting lower
+bound. The conjectured linear estimate would therefore fail by a factor
+that grows more slowly than the iterated logarithm.
+
 The lower-bound observation below is due to DesmondWeisenberg,
 [comment #8678](https://www.erdosproblems.com/forum/thread/642#post-8678),
-1 September 2026. It gives a gluing inequality, an extended limit for $f(n)/n$, and finite
-witnesses for each fixed strict linear lower bound. This is an author-recorded
-reconstruction of that third-party argument, not a new project result. No
-independent review of the reconstruction is recorded. The Status gives the
-erdosproblems.com label; no literature search beyond erdosproblems.com and its
-thread is recorded.
+1 September 2026. For each $c$, one finite witness to $f(m)>cm$ suffices
+to prove $f(n)>cn$ for all sufficiently large $n$. The reconstruction of
+that argument below has had no independent review here.
 
 The erdosproblems.com commentary (page last edited 28 January 2026) records the
-upper bounds $f(n)\ll n^{3/2}$ of [CES96] and $f(n)\ll n(\log n)^8$ of [DMMS24],
-the latter the best known: by its Theorem 1.1, for large $n$ every
+upper bounds $f(n)\ll n^{3/2}$ of [CES96] and $f(n)\ll n(\log n)^8$ of [DMMS24].
+By Theorem 1.1 of [DMMS24], for large $n$ every
 $n$-vertex graph with at least $n\log^8n$ edges has a cycle with at least as
 many chords as vertices. Three other comments on the thread bear on the
 problem: a clarification of 12 January 2026 that a chord must be an edge of
@@ -67,9 +91,28 @@ May 2026 by AronBhalla presenting a sketch produced with GPT 5.5 Thinking,
 which claims that tightening the final parameter check of [DMMS24] gives
 $f(n)\ll n(\log n)^7$. That post is not a dated manuscript, its sketch is
 unreviewed, and a bound weaker than $f(n)\ll n$ settles no instance of the
-question, so it has no claim page.
+question.
+
+The 20 December 2026 reading covered the three papers, the Lean
+statements of the problem and disproof, and the public postings on
+GitHub, Zenodo and arXiv. The proofs have not been independently
+reviewed here and the Lean developments have not been built or replayed.
 
 ## Known Results
+
+### Claimed growth of the edge count
+
+- [[../library/extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/theorem_1_1|Phal and Gemini, Theorem 1.1]]
+  (5 December 2026) claims $f(n)/n\to+\infty$. Their
+  [[../library/extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/theorem_1_2|Theorem 1.2]]
+  claims examples of arbitrarily large girth and average degree.
+- [[../library/extremal_graph_theory/johnson_2026_graphs_unbounded_average_degree_arbitrarily_small_chord_ratios/theorem|Johnson's theorem]]
+  (12 December 2026) claims at least $Dn$ edges with at most
+  $\delta|V(C)|$ chords on each cycle $C$, for every fixed $D,\delta>0$
+  and all sufficiently large $n$.
+- [[../library/extremal_graph_theory/wang_2026_cycles_many_chords_inverse_ackermann_bound/theorem_1_1|Wang, Theorem 1.1]]
+  (17 December 2026) claims upper and lower bounds of order
+  $n\mathcal A(n)/\log\mathcal A(n)$.
 
 ### Gluing admissible graphs
 
@@ -180,7 +223,14 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/draganic_girao_2026_cycles_almost_linearly_many_chords/conjecture_5_1|draganic_girao_2026_cycles_almost_linearly_many_chords / conjecture_5_1]]
 - [[../library/extremal_graph_theory/draganic_girao_2026_cycles_almost_linearly_many_chords/theorem_1_1|draganic_girao_2026_cycles_almost_linearly_many_chords / theorem_1_1]]
 - [[../library/extremal_graph_theory/dvorak_et_al_2025_lollipops_dense_cycles_chords/_index|dvorak_et_al_2025_lollipops_dense_cycles_chords]]
+- [[../library/extremal_graph_theory/johnson_2026_graphs_unbounded_average_degree_arbitrarily_small_chord_ratios/_index|johnson_2026_graphs_unbounded_average_degree_arbitrarily_small_chord_ratios]]
+- [[../library/extremal_graph_theory/johnson_2026_graphs_unbounded_average_degree_arbitrarily_small_chord_ratios/theorem|johnson_2026_graphs_unbounded_average_degree_arbitrarily_small_chord_ratios / theorem]]
 - [[../library/extremal_graph_theory/letzter_et_al_2026_nearly_hamilton_cycles_sublinear_expanders_applications/_index|letzter_et_al_2026_nearly_hamilton_cycles_sublinear_expanders_applications]]
+- [[../library/extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/_index|phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices]]
+- [[../library/extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/theorem_1_1|phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices / theorem_1_1]]
+- [[../library/extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/theorem_1_2|phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices / theorem_1_2]]
+- [[../library/extremal_graph_theory/wang_2026_cycles_many_chords_inverse_ackermann_bound/_index|wang_2026_cycles_many_chords_inverse_ackermann_bound]]
+- [[../library/extremal_graph_theory/wang_2026_cycles_many_chords_inverse_ackermann_bound/theorem_1_1|wang_2026_cycles_many_chords_inverse_ackermann_bound / theorem_1_1]]
 - [[../library/ramsey_theory/erdos_1997_some_recent_problems_results_graph_theory/_index|erdos_1997_some_recent_problems_results_graph_theory]]
 
 <!-- END problem library links -->

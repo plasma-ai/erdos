@@ -1,10 +1,10 @@
 ---
 name: problems/covering_systems/E0274/claims
-desc: The 6 claim pages of Problem 274, one per claimant's result; the problem's standing derives from them.
+desc: The 8 claim pages of Problem 274, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/covering_systems/E0274/claims
@@ -36,5 +36,13 @@ finite-index subgroups repeats an index. The general question stays open.
 [[problems/covering_systems/E0274/claims/2026_10_02_menon|2026_10_02_menon]]: Murali Menon gives an AI-assisted Lean 4 proof, registered with Palomar, that
 a partition of a solvable group into two or more cosets repeats an index. It
 is unreviewed, has no informal write-up, and is pending.
+
+[[problems/covering_systems/E0274/claims/2026_12_04_le|2026_12_04_le]]: Nguyen Vu Le claims a computer-assisted proof of the Herzog–Schönheim
+conjecture for every finite non-solvable group of order at most 40319,
+independent of Menon's solvable case. The general question stays open.
+
+[[problems/covering_systems/E0274/claims/2026_12_16_heugh|2026_12_16_heugh]]: Aydin Heugh claims that every nontrivial finite partition of a group into
+cosets repeats an index. The public description states the result, but the
+proof files are restricted.
 
 ***

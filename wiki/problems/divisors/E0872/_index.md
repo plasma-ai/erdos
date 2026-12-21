@@ -9,17 +9,22 @@ desc: |
 tags:
 - Number theory
 - Primitive sets
+parts:
+- order
+- i
+- ii
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 872
 
 [[problems/divisors/_index|..]]
 
-[[problems/divisors/E0872/claims/_index|claims/]]: The 2 claim pages of Problem 872, one per claimant's result; the problem's standing derives from them.
+[[problems/divisors/E0872/claims/_index|claims/]]: The 5 claim pages of Problem 872, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -34,16 +39,11 @@ game be guaranteed to last for?
 At least $\epsilon n$ moves? (For $\epsilon>0$ and $n$ sufficiently large.) At
 least $(1-\epsilon)\frac{n}{2}$ moves?
 
-**Status.** Labeled open on erdosproblems.com. The page showed OPEN and was last
-edited 24 April 2026. Its proof-claims thread lists one proof claim as full. The
-frontmatter standing derives from the claim pages, and no full claim is recorded
-there. The pending partial claim
-[[problems/divisors/E0872/claims/2026_02_14_price|Price's Shortener strategy]]
-would answer the second displayed question in the negative, with Prolonger
-moving first. The pending partial claim
-[[problems/divisors/E0872/claims/2026_07_24_buddhdev|Buddhdev's sublinear
-bound]] would answer both displayed questions in the negative, while leaving the
-order of the game's length open.
+**Status.** The order of growth remains open. With Prolonger first,
+Price claims an upper bound of $(23/48+o(1))n$ moves. Buddhdev,
+Takeyama and Wijaya claim $o(n)$ moves, which would answer both
+threshold questions in the negative. Buddhdev also claims explicit
+sublinear bounds for either starting player.
 
 **Source.** [erdosproblems.com/872](https://www.erdosproblems.com/872), accessed
 2026-09-04 and 2026-10-07. Cite as: T. F. Bloom, Erdős Problem #872,
@@ -60,14 +60,13 @@ https://www.erdosproblems.com/872.
 - [FuSe91] Füredi, Zoltán and Reimer, Dave and Seress, Ákos, Hajnal's
   triangle-free game and extremal graph problems. Congr. Numer. (1991), 123-128.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc/FormalConjectures/ErdosProblems/872.lean),
-which, at the commit of 18 September 2026 linked here, defines the value by
-a finite minimax recursion with Prolonger moving first, states the two
-displayed questions as separate theorems and adds a statement on the $\pi(n)$
-lower bound; it carries no `formal_proof`. The Lean project of the pending
-claim and the Lean proof of the $23/48$ bound posted on the thread are
-described on the claim pages; this corpus has built neither.
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/872.lean)
+defines $L(n)$ by minimax recursion with Prolonger first. As read on
+2026-12-20 it links Pauzner's proof of the negative answer to (ii)
+and a proof of the $\pi(n)$ bound for terminal sets. It lists (i) as
+open. Leung, Takeyama and Wijaya give Lean arguments for (i).
+Buddhdev's December Lean package treats both starting players.
 
 ## Current assessment
 
@@ -78,12 +77,13 @@ common set that must stay free of divisibility between its members, one
 player prolonging and the other shortening, and poses two thresholds,
 $\epsilon n$ and $(1-\epsilon)n/2$. Erdős does not say who moves first, and
 the erdosproblems.com remarks note that the answer may depend on it; the forum,
-the formal-conjectures file and the pending claim all take Prolonger to move
-first, and computations reported on the discussion thread (exact values up
-to $n=120$) suggest that the Shortener-first value stays close to $\pi(n)$
-while the Prolonger-first value grows faster. The game is a number-theoretic
-form of Hajnal's triangle-free game; the erdosproblems.com remarks cite [FuSe91]
-for its $\gg n\log n$ lower bound and [BPW16] for the upper bound
+the formal-conjectures file and Buddhdev's July manuscript take Prolonger
+to move first. Write $L_P(n)=L(n)$ for this value and $L_S(n)$ when
+Shortener starts. The headline question asks for the order of growth.
+Parts (i) and (ii) ask for the two displayed linear lower bounds.
+The game is a number-theoretic form of Hajnal's triangle-free game.
+The erdosproblems.com remarks cite [FuSe91] for its $\gg n\log n$ lower
+bound and [BPW16] for the upper bound
 $(\tfrac{26}{121}+o(1))n^2$ on the graph game, and call the type a
 saturation game. Erdős poses the game in [Er92c, p. 47] as a
 number-theoretic form of Hajnal's game and says he thinks the prolonging
@@ -119,25 +119,56 @@ displayed question, so neither has a claim page. A Lean
 proof of the $23/48$ bound posted on the thread in May 2026 is recorded on
 Price's page.
 
-**The pending claim.** The partial claim
-[[problems/divisors/E0872/claims/2026_07_24_buddhdev|Buddhdev's sublinear
-bound]] (a Zenodo manuscript of 24 July 2026 produced with an AI research
-system, with a Lean project the author reports complete, posted as a forum
-proof claim on 2026-07-30 and reviewed by nobody) asserts $L(n)=o(n)$ with
-Prolonger first, which would answer both displayed questions in the
-negative and leaves the order of $L(n)$ open, between
-$n\log\log n/\log n$ (or $n(\log\log n)^2/\log n$ if the lower-bound claim
-of 12 July holds) and $o(n)$. The author agreed on the thread that the
-headline question is not closed, so the claim is recorded as partial and
-the standing stays `open`.
+**Sublinear bounds.** In July 2026
+[[problems/divisors/E0872/claims/2026_07_24_buddhdev|Buddhdev]]
+claimed $L_P(n)=o(n)$ by comparing play on sets of multiples with
+a variant allowing extra opening moves. On 3 December
+[[problems/divisors/E0872/claims/2026_12_03_takeyama|Takeyama]]
+claimed the same conclusion by nesting sets of multiples in levels.
+On 8 December
+[[problems/divisors/E0872/claims/2026_12_08_buddhdev|Buddhdev]]
+announced quantitative bounds for both starting players. On 13 December
+[[problems/divisors/E0872/claims/2026_12_13_wijaya|Wijaya]]
+claimed $L_P(n)=o(n)$ by counting divisors that Shortener can play.
+Sublinear growth would rule out (i), hence also (ii), since (ii) at
+$\epsilon=1/2$ requires at least $n/4$ moves.
 
-**Scope of this assessment.** This assessment rests on the problem page,
-its discussion thread and its proof-claims thread; on the pending claim's
-manuscript to its theorem, the outline of its argument and its
-verification notes, its Lean project unbuilt; and on Price's write-up as
-the thread and the erdosproblems.com remarks describe it. No independent review
-of any argument is recorded; the curator's remark on Price's result is
-commentary on a problem Bloom's catalog labeled OPEN.
+**Scope of this assessment.** The comparison on 2026-12-20 covered
+the Lean statements and selected deductions, Wijaya's manuscript,
+Buddhdev's December reports and the Palomar record. The earlier account
+uses the erdosproblems.com remarks and discussion, the proof claims and
+the theorem and proof outline of Buddhdev's July manuscript. The Lean
+developments and numerical certificates have not been replayed here.
+
+## Known Results
+
+With Prolonger first,
+[[problems/divisors/E0872/claims/2026_02_14_price|Price]]
+claims $L_P(n)\le(23/48+o(1))n$. The later sublinear claims are
+stronger. In particular,
+[[../library/divisors/wijaya_2026_sublinear_upper_bound_prolonger_first_primitive_set_saturation_game/main_result|Wijaya's theorem]]
+states that for every integer $K\ge2$, eventually $K L_P(n)\le8n$.
+
+For $i=P,S$, Buddhdev's
+[[../library/divisors/buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders/repaired_wave_2|computer-assisted argument]]
+claims that eventually
+
+$$
+\frac{n}{(\log n)^{0.601696}}<L_i(n)
+\ll\frac{n}{(\log n)^{20553/34250}}.
+$$
+
+His Lean development states the weaker
+[[../library/divisors/buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders/both_log_bound|upper bound]]
+$L_i(n)\ll n/(1+\log n)^{1/5000}$ and
+[[../library/divisors/buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders/growing_rank_lower|lower bounds]]
+that would imply $L_i(n)\log n/(n(\log\log n)^k)\to\infty$ for every
+fixed natural number $k$.
+
+Buddhdev's
+[computations](https://github.com/teorth/erdosproblems/issues/708#issuecomment-7733739289)
+of 15 December 2026 report values through $n=200$, including
+$L_P(200)=69$ and $L_S(200)=57$.
 
 ## Finite reductions and uniformity requirements
 
@@ -152,11 +183,8 @@ the primes themselves form a maximal primitive set.
 
 At the other extreme, odd-part doubling chains bound any primitive subset by
 $\lceil n/2\rceil$, attained by the upper half. Neither static example supplies
-a strategy against an opponent. The pending sublinear-game claim above rests on
-a strategy-inheritance recurrence whose manuscript proof remains uninspected
-here. The elementary bounds do not certify that recurrence or refute it. The
-relevant next input is a valid strategy and its behavior under successive play,
-with the starting-player convention retained.
+a strategy against an opponent. The proposed upper bounds require
+control of successive choices by both players.
 
 <!-- BEGIN problem library links -->
 
@@ -168,5 +196,13 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/divisors/biro_2016_upper_bound_extremal_version_hajnal_s/_index|biro_2016_upper_bound_extremal_version_hajnal_s]]
 - [[../library/divisors/biro_2016_upper_bound_extremal_version_hajnal_s/theorem_2|biro_2016_upper_bound_extremal_version_hajnal_s / theorem_2]]
 - [[../library/divisors/biro_2016_upper_bound_extremal_version_hajnal_s/theorem_3|biro_2016_upper_bound_extremal_version_hajnal_s / theorem_3]]
+- [[../library/divisors/buddhdev_2026_divisor_antichain_game_guaranteed_length/_index|buddhdev_2026_divisor_antichain_game_guaranteed_length]]
+- [[../library/divisors/buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders/_index|buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders]]
+- [[../library/divisors/buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders/repaired_wave_2|buddhdev_2026_erdos_problem_872_quantitative_bounds_both_move_orders / repaired_wave_2]]
+- [[../library/divisors/pommeret_pauzner_2026_erdos_problem_872_part_ii/_index|pommeret_pauzner_2026_erdos_problem_872_part_ii]]
+- [[../library/divisors/pommeret_pauzner_2026_erdos_problem_872_part_ii/l_upper_bound|pommeret_pauzner_2026_erdos_problem_872_part_ii / l_upper_bound]]
+- [[../library/divisors/takeyama_2026_erdos_problem_872_part_i_disproof_lean_4/_index|takeyama_2026_erdos_problem_872_part_i_disproof_lean_4]]
+- [[../library/divisors/takeyama_2026_erdos_problem_872_part_i_disproof_lean_4/l_o_n|takeyama_2026_erdos_problem_872_part_i_disproof_lean_4 / l_o_n]]
+- [[../library/divisors/wijaya_2026_sublinear_upper_bound_prolonger_first_primitive_set_saturation_game/_index|wijaya_2026_sublinear_upper_bound_prolonger_first_primitive_set_saturation_game]]
 
 <!-- END problem library links -->

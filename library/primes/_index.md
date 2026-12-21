@@ -3,7 +3,7 @@ name: primes
 title: "Primes"
 desc: "Sources filed under Primes, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-20T02:37:44Z
 ---
 
 # Primes
@@ -152,6 +152,18 @@ model that the largest prime gap up to x should be at least about
 [[primes/green_2017_arithmetic_kakeya_conjecture_katz_tao/_index|green_2017_arithmetic_kakeya_conjecture_katz_tao/]]: Gives several equivalent forms of the Katz-Tao arithmetic Kakeya conjecture,
 proves a finite field variant of it, and records lower bounds.
 
+[[primes/guillabert_2026_erdos_problem_462_riemann_hypothesis/_index|guillabert_2026_erdos_problem_462_riemann_hypothesis/]]: Max Guillabert claims a Lean proof under the Riemann hypothesis of the
+prime-inclusive bound for every sufficiently large natural starting
+point.
+
+[[primes/henriksson_2026_balanced_semiprimes_short_intervals_erdos_problem_462/_index|henriksson_2026_balanced_semiprimes_short_intervals_erdos_problem_462/]]: Adam Henriksson's Lean development claims a lower bound of 14/9 for
+the composite sum with coefficient 384, supplying the Riemann hypothesis
+from Alpöge's Lean development.
+
+[[primes/henriksson_2026_solution_composite_form_erdos_problem_462/_index|henriksson_2026_solution_composite_form_erdos_problem_462/]]: Adam Henriksson claims that two intervals at reciprocal scales yield
+enough products of primes for a positive lower bound on the composite
+sum under the Riemann hypothesis, with explicit constants at C = 384.
+
 [[primes/hensley_1974_primes_intervals/_index|hensley_1974_primes_intervals/]]: Proves that the largest admissible tuple in an interval of x integers
 exceeds the number of primes up to x by at least a constant times
 x/(log x)^2 for large x, so the prime k-tuples conjecture is incompatible
@@ -182,14 +194,27 @@ prime factors decrease: at most about 2 sqrt(x)/log x unconditionally,
 and of order at least sqrt(x)/(log x)^2 under a Cramér-type prime gap
 conjecture.
 
+[[primes/lee_2026_erdos_problem_1139_unbounded_gaps/_index|lee_2026_erdos_problem_1139_unbounded_gaps/]]: Bruce Lee's Lean development claims an infinite limsup for the gaps
+between consecutive integers with at most two prime factors, divided by
+the logarithm of the index. It uses a sieve and the Chinese remainder
+theorem.
+
 [[primes/leung_2024_moments_primes_progressions_large_modulus/_index|leung_2024_moments_primes_progressions_large_modulus/]]: Shows, under a uniform q-variant of the prime k-tuple conjecture, that the
 prime counts in the reduced classes mod q are asymptotically Gaussian or
 Poisson as the class varies, and that the least prime of a class, scaled by
 phi(q) log q, is exponentially distributed.
 
+[[primes/lixiang90_2026_jsp_375_selberg_semiprimes/_index|lixiang90_2026_jsp_375_selberg_semiprimes/]]: A Lean submission by lixiang90 claims that the weighted composite sum
+in Problem 462 is bounded below in every sufficiently large window
+for some fixed interval coefficient.
+
 [[primes/martineau_2022_coprime_percolation_visibility_graphon_local_limit/_index|martineau_2022_coprime_percolation_visibility_graphon_local_limit/]]: Identifies the local limit of the coprimality coloring of the integer
 lattice around a uniform point, and records percolation properties of the
 limit coloring that follow from Vardi's theorems.
+
+[[primes/martins_2026_least_prime_factors_short_intervals_riemann_hypothesis/_index|martins_2026_least_prime_factors_short_intervals_riemann_hypothesis/]]: Pedro Martins claims a positive lower bound for the composite sum
+in Problem 462 under the Riemann hypothesis for each positive fixed
+interval coefficient.
 
 [[primes/matomaki_2016_multiplicative_functions_short_intervals/_index|matomaki_2016_multiplicative_functions_short_intervals/]]: Shows that the short-interval average of a bounded multiplicative function
 matches its long average in almost all intervals of any growing length.
@@ -224,6 +249,10 @@ constant.
 Brun–Titchmarsh inequality and its error-free sharpening used at
 statement scope for reciprocal-mass estimates in Problem 12.
 
+[[primes/mori_2026_remark_erdos_problem_462_riemann_hypothesis_suffices/_index|mori_2026_remark_erdos_problem_462_riemann_hypothesis_suffices/]]: Ryota Mori claims under the Riemann hypothesis that the composite sum
+in Problem 462 is at least a positive constant times the interval
+coefficient for every sufficiently large fixed coefficient.
+
 [[primes/openai_2026_additive_indecomposability_primes/_index|openai_2026_additive_indecomposability_primes/]]: An 80-page manuscript of the OpenAI mathematics release claiming Ostmann's
 inverse Goldbach conjecture: no set that differs from the primes in finitely
 many elements is $A+B$ with $|A|,|B|\ge2$, by sieve, character-sum and
@@ -248,6 +277,9 @@ names no Erdős problem and deduces a polylogarithmic least-nonresidue bound.
 beta of every primitive nonprincipal real Dirichlet L-function of conductor
 q>=3, by comparing Hadamard and prime-divisibility bounds for an interpolation
 determinant; names no Erdős problem, touches pages via Siegel-zero inputs.
+
+[[primes/peilinliu66_dev_2026_jsp1006_erdos1201_formalization/_index|peilinliu66_dev_2026_jsp1006_erdos1201_formalization/]]: The account peilinliu66-dev submits a Lean formalization of the
+lower-density argument posted by Przemek Chojecki for Problem 1201.
 
 [[primes/pintz_2016_polignac_numbers_conjectures_erdos_gaps_primes/_index|pintz_2016_polignac_numbers_conjectures_erdos_gaps_primes/]]: Uses Zhang's bounded gap theorem to prove Polignac numbers have positive
 lower density and that some interval [0,c] consists of limit points of
@@ -329,6 +361,9 @@ version of Ruzsa's small-sieve covering-cost problem.
 in [1, x] for x^theta <= h <= x with theta > 17/30, and with theta > 1/2
 under the Riemann hypothesis; an unrefereed arXiv preprint of 2024.
 
+[[primes/yu_2026_upper_tail_bound_large_prime_factors_blocks/_index|yu_2026_upper_tail_bound_large_prime_factors_blocks/]]: Yi Yu claims a power bound in the block length for the upper density of
+starts whose block has no prime factor above the required threshold.
+
 [[primes/zhang_2014_bounded_gaps_between_primes/_index|zhang_2014_bounded_gaps_between_primes/]]: Proves that consecutive primes differ by less than 70 million infinitely
 often, the first bounded prime gap result.
 
@@ -365,6 +400,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/primes/E0860/_index|E0860]]
 - [[extremal_graph_theory/erdos_1978_problems_results_combinatorial_analysis_combinatorial_number/_index|erdos_1978_problems_results_combinatorial_analysis_combinatorial_number]]
   - [[../wiki/problems/primes/E1143/_index|E1143]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/primes/E1201/_index|E1201]]
 - [[integer_sequences/banks_2014_consecutive_primes_tuples/_index|banks_2014_consecutive_primes_tuples]]
   - [[../wiki/problems/primes/E0006/_index|E0006]]
 - [[integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]

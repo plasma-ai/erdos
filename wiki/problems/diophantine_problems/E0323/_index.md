@@ -8,17 +8,22 @@ desc: |
 tags:
 - Number theory
 - Powers
-status: open
-claim: none
+parts:
+- i
+- ii
+status: claimed
+claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # Problem 323
 
 [[problems/diophantine_problems/_index|..]]
 
-[[problems/diophantine_problems/E0323/claims/_index|claims/]]: The 1 claim page of Problem 323, one per claimant's result; the problem's standing derives from them.
+[[problems/diophantine_problems/E0323/claims/_index|claims/]]: The 2 claim pages of Problem 323, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -38,13 +43,9 @@ $$
 
 for sufficiently large $x$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN. Its commentary
-credits Landau with resolving the case $k=2$, through his asymptotic
-$f_{2,2}(x)\sim cx/\sqrt{\log x}$. This is recorded as an accepted partial claim
-on
-[[problems/diophantine_problems/E0323/claims/1908_01_01_landau|Landau's claim page]].
-For $k>2$, erdosproblems.com records that it is not even known whether
-$f_{k,k}(x)=o(x)$.
+**Status.** Peilin Liu claims both lower bounds, with an asymptotic
+formula when $m<k$. The near-linear lower bound for $m=k$ leaves open
+whether $f_{k,k}(x)=o(x)$ for $k>2$.
 
 **Source.** [erdosproblems.com/323](https://www.erdosproblems.com/323), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #323,
@@ -59,35 +60,48 @@ https://www.erdosproblems.com/323.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/323.lean).
+Liu's
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_323_lean|Lean theorem]]
+states both lower bounds for natural $x$ by a different argument from the
+written proof.
 
 ## Current assessment
 
-The erdosproblems.com formulation asks two questions about $f_{k,m}(x)$, the
-number of integers up to $x$ that are sums of $m$ nonnegative $k$th powers:
-whether $f_{k,k}(x)\gg_\epsilon x^{1-\epsilon}$ for every $\epsilon>0$, and
-whether $f_{k,m}(x)\gg x^{m/k}$ for $m<k$ and large $x$. The problem comes from
-Erdős and Graham's 1980 monograph [ErGr80], where the authors call it
-unattackable by the methods available to them; the erdosproblems.com commentary
-notes its bearing on Waring's problem.
+For part (i), $m=k$,
+[[problems/diophantine_problems/E0323/claims/2026_12_12_liu|Liu]]
+claims $f_{k,k}(x)\gg_{k,\epsilon}x^{1-\epsilon}$
+for every $k\ge1$ and every $\epsilon>0$. For $k\ge3$ he uses
+Cauchy–Schwarz with Davidson and Wooley's bound for equal sums. For part
+(ii), $m<k$, he counts unordered tuples by volume and claims that
+collisions between them contribute a lower-order error. This would give
+an asymptotic with a positive leading constant for every $1\le m<k$.
+
+The
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_323|written theorem]]
+relies on OpenAI's unrefereed strong Bombieri–Lang result for the
+hypothesis in Davidson and Wooley's estimates. The Lean argument uses
+OpenAI's arithmetic Jacobian bound to control multiplicities on a
+selected set of tuples. The two postings and the Justin Sun Prize
+submissions were read for their statements and proof outlines on
+2026-12-20. Neither proof has been verified here.
+
+## Known Results
+
+The problem comes from Erdős and Graham's 1980 monograph [ErGr80], where
+the authors call it unattackable by the methods available to them. The
+erdosproblems.com commentary notes its bearing on Waring's problem.
 
 The case $k=2$ is settled: Landau's theorem of 1908, that the integers
 up to $x$ which are sums of two squares number asymptotically
 $cx/\sqrt{\log x}$, gives the first question a yes at $k=2$, and at $k=2$
-the second question is the trivial count of squares. This is the accepted
-partial claim on
-[[problems/diophantine_problems/E0323/claims/1908_01_01_landau|Landau's claim page]],
-accepted on the refereed paper alone, with its proof not checked in this
-corpus. For $k\ge3$ the first question is not settled, and erdosproblems.com
-records that it is not known whether $f_{k,k}(x)=o(x)$. At $k=3$ it is the
-weaker form of [[problems/diophantine_problems/E0325/_index|Problem 325]] at
-$k=3$, $f_{3,3}(x)\gg_\epsilon x^{1-\epsilon}$, where the best bound recorded
-there is Wooley's $f_{3,3}(x)\gg x^{0.91709477}$
+the second question is the trivial count of squares. See
+[[problems/diophantine_problems/E0323/claims/1908_01_01_landau|Landau's theorem]].
+At $k=3$ the first question is the weaker form of
+[[problems/diophantine_problems/E0325/_index|Problem 325]] at $k=3$.
+Wooley proved $f_{3,3}(x)\gg x^{0.91709477}$
 ([[../library/diophantine_problems/wooley_2015_sums_three_cubes_ii/theorem_1_1|Theorem 1.1]]).
-The open standing of the first question for $k\ge3$ rests on the
-erdosproblems.com label.
 
-The second question is answered yes at several pairs $(k,m)$ by accepted
-results, which have no claim pages here. At $m=1$ it holds for every $k$,
+Several cases of the second question are known. At $m=1$ it holds for every $k$,
 since the $k$th powers up to $x$ number $\lfloor x^{1/k}\rfloor+1$. At $m=2$
 and $k=3$ it follows from Heath-Brown's 1997 corollary
 ([[../library/diophantine_problems/heath_brown_1997_density_rational_points_cubic_surfaces/corollary_p3|Corollary]],
@@ -108,8 +122,7 @@ $f_{k,2}(x)\gg x^{2/k}$; for odd $k$ the paper only asserts, without proof,
 the restricted form it would need. At $m=3$ and every $k\ge33$ it follows from
 Browning and Heath-Brown's corollary,
 [[problems/diophantine_problems/E0325/claims/2004_03_17_browning_heath_brown|accepted on Problem 325]]:
-$f_{k,3}(x)\ge(c/6+o(1))x^{3/k}$. Other pairs $(k,m)$ with $k\ge4$ are not
-assessed here.
+$f_{k,3}(x)\ge(c/6+o(1))x^{3/k}$.
 
 ## Route analysis
 
@@ -128,5 +141,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/diophantine_problems/erdos_2019_number_integers_represented_binary_form/main_theorem|erdos_2019_number_integers_represented_binary_form / main_theorem]]
 - [[../library/diophantine_problems/heath_brown_1997_density_rational_points_cubic_surfaces/_index|heath_brown_1997_density_rational_points_cubic_surfaces]]
 - [[../library/diophantine_problems/heath_brown_1997_density_rational_points_cubic_surfaces/corollary_p3|heath_brown_1997_density_rational_points_cubic_surfaces / corollary_p3]]
+- [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_323|liu_2026_number_theory_notes / erdos_323]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_323_lean|liu_2026_number_theory_notes / erdos_323_lean]]
 
 <!-- END problem library links -->

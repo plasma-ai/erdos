@@ -1,10 +1,12 @@
 ---
 name: problems/analysis/E0996/claims
-desc: The 3 claim pages of Problem 996, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 4 claim pages of Problem 996, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # problems/analysis/E0996/claims
@@ -23,5 +25,9 @@ so no absolute $C$ exists.
 [[problems/analysis/E0996/claims/2026_09_26_yang|2026_09_26_yang]]: Yang claims to construct a $\{0,1\}$-valued function and a sequence with
 $n_{j+1}\ge2n_j$ whose Fourier tail is at most $8/\sqrt{\log\log m}$ while its
 lacunary averages have limit superior at least $3/4$ almost everywhere.
+
+[[problems/analysis/E0996/claims/2026_12_01_leung|2026_12_01_leung]]: Mira Leung claims a mean-zero function in $L^2$ satisfying every
+triple-logarithmic Fourier tail bound and a lacunary sequence along
+which its averages fail to converge to zero almost everywhere.
 
 ***

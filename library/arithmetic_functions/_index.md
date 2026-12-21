@@ -3,7 +3,7 @@ name: arithmetic_functions
 title: "Arithmetic Functions"
 desc: "Sources filed under Arithmetic Functions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T22:05:47Z
+updated: 2026-12-21T04:14:37Z
 ---
 
 # Arithmetic Functions
@@ -12,6 +12,9 @@ updated: 2026-12-05T22:05:47Z
 
 [[arithmetic_functions/adamczewski_2026_erdos126/_index|adamczewski_2026_erdos126/]]: Gives the signed-laminar and two-copy matching proof of the square-root
 prime-support bound for pairwise sums in Erdős Problem 126.
+
+[[arithmetic_functions/aitobit_2026_additive_strengthening_erdos_problem_679/_index|aitobit_2026_additive_strengthening_erdos_problem_679/]]: AItoBit formalizes DottedCalculator's primorial obstruction to the
+additive bound for the number of distinct prime factors.
 
 [[arithmetic_functions/atherfold_2025_almost_sure_bounds_weighted_sums_rademacher/_index|atherfold_2025_almost_sure_bounds_weighted_sums_rademacher/]]: Gives almost sure upper and lower bounds for weighted partial sums of
 Rademacher random multiplicative functions.
@@ -206,6 +209,10 @@ prime-sum hypothesis, including an unconditional specialization to n^2+1.
 [[arithmetic_functions/grytczuk_2001_conjecture_erdos_concerning_inequalities_euler_totient/_index|grytczuk_2001_conjecture_erdos_concerning_inequalities_euler_totient/]]: Shows phi(n) > phi(n - phi(n)) holds for a set of lower density at least
 0.54 and that the reverse inequality holds infinitely often with a gap.
 
+[[arithmetic_functions/guillabert_2026_erdos_problem_367/_index|guillabert_2026_erdos_problem_367/]]: Max Guillabert claims the first bound in Lean from OpenAI's abc theorem.
+A separate development gives the failure of the quadratic bound by cubing
+solutions of a Pell equation.
+
 [[arithmetic_functions/gyory_1986_prime_factors_sums_integers_i/_index|gyory_1986_prime_factors_sums_integers_i/]]: Proves a conjecture of Erdős and Turán that the number of distinct prime
 factors of the product of pairwise sums grows at least logarithmically.
 
@@ -215,6 +222,14 @@ of order exp(s^{1/4}/log s) solutions with all prime factors of ac in S.
 [[arithmetic_functions/harper_2013_bounds_suprema_gaussian_processes_omega_results/_index|harper_2013_bounds_suprema_gaussian_processes_omega_results/]]: Gives explicit non-asymptotic lower bounds for Gaussian suprema tails and
 deduces new omega results for a random multiplicative function's partial
 sums.
+
+[[arithmetic_functions/hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/_index|hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/]]: Sigurd Høystad claims an explicit lower bound for the radical of a
+product of consecutive integers and an upper bound for the product of
+their powerful parts, giving the first estimate in Problem 367.
+
+[[arithmetic_functions/kearney_2026_erdos_problem_367_powerful_parts_consecutive_integers/_index|kearney_2026_erdos_problem_367_powerful_parts_consecutive_integers/]]: Steven Kearney claims a Lean proof of the first bound in Problem 367.
+He takes integer powers of the bound for the powerful part of a
+product in Problem 935 to produce a single vanishing exponent.
 
 [[arithmetic_functions/kinlaw_2020_equation_phi_n_phi_n_1/_index|kinlaw_2020_equation_phi_n_phi_n_1/]]: Proves that the reciprocal sum of the integers n with phi(n) = phi(n+1) is
 less than 7.8358.
@@ -308,6 +323,9 @@ cases of Erdos's conjecture that almost monotone ones are logarithms.
 kernel, that any two positive integers below 10^8 have a common iterate
 under n + tau(n), with Lean proofs of elementary facts from Li's
 reformulation of Problem 414.
+
+[[arithmetic_functions/nashar_2026_erdos_problem_415_complete_lean_4_formalization/_index|nashar_2026_erdos_problem_415_complete_lean_4_formalization/]]: Nashar's Lean development claims the two-term threshold for strict totient
+patterns, the counterexample at $826$ and the length-two density comparison.
 
 [[arithmetic_functions/ono_2000_distribution_partition_function_modulo_m/_index|ono_2000_distribution_partition_function_modulo_m/]]: Proves that for every prime m at least 5 a positive proportion of primes l
 give congruences for the partition function along the progressions
@@ -479,6 +497,9 @@ external premises and forty-two pending finite certificates.
 subsequential limit of V(cn)/V(n) and that the cluster set of V(cx)/V(x) is
 a closed interval containing c; explicitly not a proof of the limit.
 
+[[arithmetic_functions/zhou_2026_finiteness_unitary_perfect_numbers/_index|zhou_2026_finiteness_unitary_perfect_numbers/]]: Zhou claims that the five known unitary perfect numbers exhaust the
+solutions, by separating the possible powers of two in a solution.
+
 ***
 
 <!-- BEGIN library subjects -->
@@ -494,8 +515,12 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E0824/_index|E0824]]
 - [[additive_bases/romanoff_1934_uber_einige_satze_der_additiven/_index|romanoff_1934_uber_einige_satze_der_additiven]]
   - [[../wiki/problems/arithmetic_functions/E0205/_index|E0205]]
+- [[diophantine_problems/hoystad_2026_effective_granville_ridout_roth_inequalities/_index|hoystad_2026_effective_granville_ridout_roth_inequalities]]
+  - [[../wiki/problems/arithmetic_functions/E0367/_index|E0367]]
 - [[diophantine_problems/luca_2014_squares_factorials_products_factorials/_index|luca_2014_squares_factorials_products_factorials]]
   - [[../wiki/problems/arithmetic_functions/E0380/_index|E0380]]
+- [[diophantine_problems/openai_2026_abc_conjecture_lean/_index|openai_2026_abc_conjecture_lean]]
+  - [[../wiki/problems/arithmetic_functions/E0368/_index|E0368]]
 - [[diophantine_problems/tao_2026_products_consecutive_integers_unusual_anatomy/_index|tao_2026_products_consecutive_integers_unusual_anatomy]]
   - [[../wiki/problems/arithmetic_functions/E0380/_index|E0380]]
   - [[../wiki/problems/arithmetic_functions/E0382/_index|E0382]]
@@ -512,6 +537,16 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E0690/_index|E0690]]
 - [[factorials_binomials/erdos_1996_number_divisors/_index|erdos_1996_number_divisors]]
   - [[../wiki/problems/arithmetic_functions/E0420/_index|E0420]]
+- [[factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/_index|hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares]]
+  - [[../wiki/problems/arithmetic_functions/E0368/_index|E0368]]
+  - [[../wiki/problems/arithmetic_functions/E0977/_index|E0977]]
+- [[factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/_index|kearney_2026_radicals_gaps_and_consecutive_products]]
+  - [[../wiki/problems/arithmetic_functions/E0367/_index|E0367]]
+- [[factorials_binomials/kosters_2026_formal_conjectures_proofs/_index|kosters_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/arithmetic_functions/E0977/_index|E0977]]
+- [[factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/_index|prizmic_2026_erdos_problem_373_abc_consequences_lean]]
+  - [[../wiki/problems/arithmetic_functions/E0367/_index|E0367]]
+  - [[../wiki/problems/arithmetic_functions/E0977/_index|E0977]]
 - [[integer_sequences/erdos_1956_pseudoprimes_carmichael_numbers/_index|erdos_1956_pseudoprimes_carmichael_numbers]]
   - [[../wiki/problems/arithmetic_functions/E0821/_index|E0821]]
 - [[integer_sequences/ford_2010_prime_chains_pratt_trees/_index|ford_2010_prime_chains_pratt_trees]]
@@ -567,6 +602,10 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E1060/_index|E1060]]
   - [[../wiki/problems/arithmetic_functions/E1061/_index|E1061]]
   - [[../wiki/problems/arithmetic_functions/E1064/_index|E1064]]
+- [[number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+  - [[../wiki/problems/arithmetic_functions/E0367/_index|E0367]]
+- [[number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+  - [[../wiki/problems/arithmetic_functions/E0367/_index|E0367]]
 - [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
   - [[../wiki/problems/arithmetic_functions/E1144/_index|E1144]]
 - [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]

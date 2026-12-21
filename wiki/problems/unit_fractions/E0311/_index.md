@@ -8,15 +8,17 @@ desc: |
 tags:
 - Number theory
 - Unit fractions
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T02:16:54Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 311
 
 [[problems/unit_fractions/_index|..]]
+
+[[problems/unit_fractions/E0311/claims/_index|claims/]]: The 1 claim page of Problem 311, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -42,18 +44,10 @@ the question is whether $\delta(N)$ is exponentially small with a rate
 strictly between the trivial rate $1$ and $0$; erdosproblems.com writes the
 conjectured constant as $c\in(0,1)$.
 
-**Status.** Open. The known bounds are the trivial $\delta(N)\ge e^{-(1+o(1))N}$
-and Tang's $\delta(N)\le\exp(-c_0N/((\log N)^3(\log\log N)^3))$ for large $N$.
-Tang's bound comes from an unrefereed author note of January 2026, which the
-erdosproblems.com commentary adopts. These bounds leave the conjectured
-exponential rate open in both directions. Tang's bound settles no instance of
-the question, so it has no claim page. No refereed source proves any nontrivial
-bound. The discussion thread carries heuristics for the value of $c$ and a
-heuristic guess that the answer is no. It also carries unverified arguments that
-$\delta(N)>e^{-cN}$ infinitely often for every $c>5/6$, and that $c\le0.69$ if
-the asymptotic holds. No proof, disproof or proof claim for the exact statement
-was found in the search dated 2026-09-18 UTC whose scope the Current assessment
-records. This is a bounded negative finding.
+**Status.** [[problems/unit_fractions/E0311/claims/2026_12_18_astra|Astra]]
+claims a negative answer. The proposed disproof excludes every finite
+positive limit of $-\log\delta(N)/N$. It leaves open whether the ratio
+converges to zero.
 
 **Source.** [erdosproblems.com/311](https://www.erdosproblems.com/311),
 accessed 2026-09-18: the problem page (labeled OPEN, with erdosproblems.com's
@@ -83,30 +77,30 @@ https://www.erdosproblems.com/311, accessed 2026-09-18.
   used on this page only through that note. Library home:
   [[../library/unit_fractions/liu_2024_further_questions_regarding_unit_fractions/_index|liu_2024_further_questions_regarding_unit_fractions]].
 
-**Formalization.** None found on 2026-09-18. The problem page shows
-"Formalised statement? No (create one)"; the directory
-`FormalConjectures/ErdosProblems` of formal-conjectures (main; 672
-entries, full recursive tree of 1,739 entries) has
-no file for Problem 311, and the repository's issue 480 ("Erdős Problem
-311", opened 29 July 2025, marked "up for grabs"), a request for a
-statement, was its only record of the problem on that date. The
-community database (teorth/erdosproblems, `data/problems.yaml`) records
-status open (last updated 31 August 2025), no formalized statement,
-formal status unformalized and no OEIS entry. The thread links no Lean
-artifact.
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/311.lean)
+asks for convergence of $-\log\delta(N)/N$ to some $c\in(0,1)$.
+Astra's Lean theorem `Erdos311.negationOfPin` states its negation.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-18).** The statement
-above; OPEN, last edited 16 January 2026; source [ErGr80, p. 40]. The
-commentary makes three points: the lower bound
-$\delta(N)\ge1/[1,\ldots,N]=e^{-(1+o(1))N}$ is trivial; the monograph's
-formulation carries the extra condition that $A$ contain no $S$ with
-$\sum_{n\in S}1/n=1$, and a comment of Kovač shows the unconditioned
-formulation equivalent to it; and Tang proved
-$\delta(N)\le\exp(-c\,N/(\log N\log\log N)^3)$ for some constant $c>0$,
-the sentence that links the version-2 note. The thread (eight comments, all
-unverified by erdosproblems.com): 17 August 2025, the equivalence argument, a
+[[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/theorem_1|Astra's Theorem 1]]
+claims that $u(n)=-\log\delta(n)$ cannot grow as $cn+o(n)$ with
+$c>0$. The key step is a uniform bound, for each $\eta>0$, on the
+number of distinct values $u(n)\ge\eta N$ with $n\le N$. The proposed
+proof uses a height inequality from the Lean development of Vojta's
+conjecture by Alpöge, an anonymous collaborator and Claude. If the
+claimed bound holds, a positive limit would give too many distinct
+values by sampling equally spaced indices between $N/2$ and $N$.
+
+**The question (erdosproblems.com formulation of 2026-09-18).** Bloom's
+catalog labeled the problem OPEN. The commentary gives the trivial
+lower bound $\delta(N)\ge1/[1,\ldots,N]=e^{-(1+o(1))N}$ and records
+Kovač's equivalence of the two formulations. It also cites Tang's claim
+$\delta(N)\le\exp(-c\,N/(\log N\log\log N)^3)$ for some constant $c>0$
+in the second version of his note.
+The thread had eight comments, all unverified by erdosproblems.com.
+On 17 August 2025 it recorded the equivalence argument, a
 table of $\delta(N)$ for $N\le25$ and the observation
 $e^{-0.71N}\le\delta(N)\le e^{-0.52N}$ for $3\le N\le25$; 12 and 14 January
 2026, the author of the note announcing first the bound with $(\log\log N)^4$
@@ -120,8 +114,8 @@ $c=\int_0^1h(e^{-\alpha/t})\,dt$ with $\alpha$ solving
 $\int_0^1e^{-\alpha/t}\,dt/t=1$ and $h$ the binary entropy function; 2 July
 2026, two further comments by Sawin recorded below; 3 July 2026, an
 alternative candidate $c=\int_0^1h(1/(1+e^{\alpha t}))\,dt$ with $\alpha$
-solving $\int_0^1(1+e^{\alpha t})^{-1}\,dt/t=1$. The proof-claim tab is
-empty. The community database says open and unformalized.
+solving $\int_0^1(1+e^{\alpha t})^{-1}\,dt/t=1$. The proof-claim tab was
+empty on 18 September 2026.
 
 **Origin.** Printed p. 40 of the 1980 monograph, with $\mathscr X$ the
 family of finite sets of distinct positive integers whose reciprocals sum
@@ -134,8 +128,7 @@ trivially at least $\mathrm{lcm}(1,2,\ldots,n)^{-1}$ and it is probably much
 larger." The erdosproblems.com question is this one without the admissibility
 condition, which changes nothing by the argument above.
 
-**Status support.** Nothing is proved beyond two bounds. The lower bound
-is the trivial one: a nonzero $1-\sum_{n\in A}1/n$ is a nonzero rational
+**Bounds.** A nonzero $1-\sum_{n\in A}1/n$ is a nonzero rational
 with denominator dividing $\mathrm{lcm}(1,\ldots,N)$, and
 $\log\mathrm{lcm}(1,\ldots,N)=\psi(N)=(1+o(1))N$ by the prime number
 theorem. The upper bound is Tang's
@@ -152,8 +145,7 @@ Proposition 3.2 (four changes, listed in the note's Remark 3.2); that part
 is recorded in outline only. The note is an author's manuscript,
 distributed through GitHub, with no refereeing or independent review
 found; erdosproblems.com adopted the bound in its commentary (page edited 16
-January 2026). No bound of the form $e^{-cN}$ with $c<1$ is proved in
-either direction, so the question stands as posed.
+January 2026). These two bounds alone do not determine a limiting rate.
 
 **Small values (recomputed for this page).** $\delta(N)$ for $N\le25$ was recomputed
 by exact arithmetic (subset sums over the common denominator
@@ -195,9 +187,9 @@ consistency checks, not evidence for the conjectured rate.
   1/[1,\ldots,n]$ for large $n$) would imply $\delta(N)>1/[1,\ldots,N]$ for
   large $N$, which is itself unproved.
 
-**Formal statements.** None was found on 2026-09-18; see the Formalization
-line. The formal-conjectures issue is a request for a statement, not a
-formalization.
+**Formal statements.** Astra's `Erdos311.noPositiveLimit` excludes
+all finite positive limits. The formal-conjectures statement only asks
+about $(0,1)$.
 
 **Search scope (2026-09-18 UTC).** The problem, discussion and proof-claim
 pages; the community database record; the formal-conjectures directory
@@ -210,17 +202,16 @@ one unrelated record; "Erdos problem" with the problem number, none) and
 a Crossref title query for the note (no record); the monograph's p. 40;
 one general web search (the formal-conjectures issue and
 erdosproblems.com's own pages, nothing else). Not searched: MathSciNet, zbMATH,
-Google Scholar full text, X. Nothing found beyond Tang's note; this is a
-bounded negative finding.
+Google Scholar full text. On 20 December 2026 the sources examined also
+included the formal-conjectures statement, the preprint, its Lean files
+and the cited upstream declaration. No independent review or replay of
+the proposed disproof is recorded.
 
-**Remaining gaps.** (1) The conjectured rate is open in both directions;
-the only nontrivial bound is an unrefereed note whose main lemma rests on
-Liu--Sawhney machinery recorded in outline only. (2) Whether
-$\delta(N)>1/\mathrm{lcm}(1,\ldots,N)$ for all large $N$ is open. (3) The
-thread's heuristic guess of a negative answer and its arguments that
-$\delta(N)>e^{-cN}$ infinitely often for $c>5/6$ and that $c\le0.69$ under
-the asymptotic are unverified leads. (4) No formal statement was found on
-2026-09-18.
+**Remaining gaps.** The proposed disproof leaves the lower limit and
+the asymptotic size of $\delta(N)$ undetermined. Whether
+$\delta(N)>1/\mathrm{lcm}(1,\ldots,N)$ for all large $N$ remains open
+in the sources cited here. The thread's arguments about the possible
+value of $c$ are unverified.
 
 ## Progress and known results
 
@@ -230,6 +221,10 @@ the asymptotic are unverified leads. (4) No formal statement was found on
 - Tang (2026, author note):
   [[../library/unit_fractions/tang_2026_note_problem_311/theorem_4_1|Theorem 4.1]],
   $\delta(N)\le\exp(-c_0N/((\log N)^3(\log\log N)^3))$ for large $N$.
+- [[problems/unit_fractions/E0311/claims/2026_12_18_astra|Astra's claim]]
+  excludes a positive limiting exponential rate. It uses
+  [[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/lemma_1|a height bound]]
+  for the numerators of errors after clearing denominators.
 - Exact values for $N\le25$ (thread, 17 August 2025; recomputed for this
   page).
 - Related: the signed sums of [[problems/unit_fractions/E0317/_index|Problem 317]]
@@ -244,6 +239,10 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_311_tower_condition_5|sutherland_2026_verification_alpoge_anonymous_claude / erdos_311_tower_condition_5]]
+- [[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/_index|astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one]]
+- [[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/lemma_1|astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one / lemma_1]]
+- [[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/theorem_1|astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one / theorem_1]]
 - [[../library/unit_fractions/tang_2026_note_problem_311/_index|tang_2026_note_problem_311]]
 - [[../library/unit_fractions/tang_2026_note_problem_311/lemma_3_3|tang_2026_note_problem_311 / lemma_3_3]]
 - [[../library/unit_fractions/tang_2026_note_problem_311/theorem_4_1|tang_2026_note_problem_311 / theorem_4_1]]

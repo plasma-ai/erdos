@@ -1,10 +1,10 @@
 ---
 name: problems/additive_combinatorics/E0792/claims
-desc: The 6 claim pages of Problem 792, one per claimant's result; the problem's standing derives from them.
+desc: The 7 claim pages of Problem 792, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/additive_combinatorics/E0792/claims
@@ -40,5 +40,8 @@ unrefereed.
 Astra, that $f(n)\ge n/3+(\log n)^{1/3-o(1)}$, improving the $\log\log n$ of
 the claimant's preprint. The write-up is AI-generated, is on a file-sharing
 service and is unreviewed.
+
+[[problems/additive_combinatorics/E0792/claims/2026_11_24_zhang|2026_11_24_zhang]]: Zhang claims $f(n)\le n/3+O(n/\log n)$, with examples supported
+on $[1,n^2]$.
 
 ***

@@ -4,8 +4,7 @@ title: Ascher, Braune and Turchet's uniform bound under Lang's conjecture
 desc: |
   Ascher, Braune and Turchet (Bull. London Math. Soc. 2020) prove that Lang's
   conjecture implies a uniform bound on the size of rational distance sets in
-  general position. Under that unproven hypothesis, the answer is no for large
-  $n$.
+  general position. Under that hypothesis, the answer is no for large $n$.
 authors:
 - Kenneth Ascher
 - Lucas Braune
@@ -54,8 +53,10 @@ summarizes the argument.
 **Hypothesis.** The claim is conditional on Lang's conjecture, the paper's
 Conjecture 2.2, which says that the rational points of a variety of general
 type over a number field are not Zariski dense; the erdosproblems.com remarks
-call it the Bombieri–Lang conjecture. It is unproven, so this page derives
-nothing for the problem's standing. The theorem gives no explicit value of the
+call it the Bombieri–Lang conjecture.
+[[problems/distance_problems/E0213/claims/2026_12_13_desai|Desai]]
+claims to supply this hypothesis using OpenAI's unrefereed strong
+Bombieri–Lang result. The conditional theorem gives no explicit value of the
 bound and decides no single instance of the question; the paper itself notes the
 seven-point example of
 [[problems/distance_problems/E0213/claims/2007_09_29_kreisel_kurz|Kreisel and

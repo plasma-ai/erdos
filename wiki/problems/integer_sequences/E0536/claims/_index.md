@@ -1,10 +1,12 @@
 ---
 name: problems/integer_sequences/E0536/claims
-desc: The 5 claim pages of Problem 536, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 6 claim pages of Problem 536, one per claimant's result. The
+  problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/integer_sequences/E0536/claims
@@ -31,5 +33,8 @@ estimate $f(N)$.
 [[problems/integer_sequences/E0536/claims/2026_08_17_logsdon|2026_08_17_logsdon]]: Sara Logsdon's Lean development of August 2026, prepared with ChatGPT and
 Codex, refines the $5/6$ lattice bound for lcm-triangle-free sets to
 $(813/1000+o(1))N$. The corpus has not built it.
+
+[[problems/integer_sequences/E0536/claims/2026_12_13_wijaya|2026_12_13_wijaya]]: Raditya Muhyidin Wijaya claims $f(N)=o(N)$, answering the density
+question in Problem 536 without determining the order of growth.
 
 ***

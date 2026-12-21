@@ -4,20 +4,21 @@ title: Problem 742
 desc: |
   Asks whether a graph on $n$ vertices with diameter $2$, in which deleting any
   edge raises the diameter, has at most $n^2/4$ edges. Füredi proved this for
-  all large $n$, and one unreviewed proof claim covers every $n$.
+  all large $n$. Two claims cover every $n$.
 tags:
 - Graph theory
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 742
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E0742/claims/_index|claims/]]: The 3 claim pages of Problem 742, one per claimant's result; the problem's standing derives from them.
+[[problems/extremal_graph_theory/E0742/claims/_index|claims/]]: The 4 claim pages of Problem 742, one per claimant's result; the problem's
+standing derives from them.
 
 ***
 
@@ -31,46 +32,39 @@ showed no last-edited date). Such a graph is a minimal graph of diameter $2$
 an integer, "at most $n^2/4$" is "at most $\lfloor n^2/4\rfloor$", the bound
 Erdős prints as $[n^2/4]$ and Füredi as $\lfloor n^2/4\rfloor$. The complete
 bipartite graph
-$K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$ has diameter $2$, loses it when any
-edge is deleted, and has exactly $\lfloor n^2/4\rfloor$ edges, so the bound
-would be best possible; Füredi's Conjecture 1.1 adds the equality clause that
-it is the only extremal graph, which the erdosproblems.com wording does not ask.
-The statement is for every $n$. The label DECIDABLE is erdosproblems.com's; the
-erdosproblems.com page defines it as a problem settled apart from a finite
-check.
+$K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$ for $n\ge3$ has diameter $2$,
+loses it when any edge is deleted, and has exactly $\lfloor n^2/4\rfloor$
+edges. Thus the bound would be best possible. Füredi's Conjecture 1.1
+adds the equality clause that this is the only extremal graph, which
+the erdosproblems.com wording does not ask. The statement is for every
+$n$. The erdosproblems.com label DECIDABLE meant that only a finite
+check remained.
 
-**Status.** Claimed: a pending full claim, described below, asserts the bound
-$\lfloor n^2/4\rfloor$ for every $n$. DECIDABLE was the erdosproblems.com label.
-It describes the shape of what remains and is not a theorem. Füredi's large-$n$
-theorem is the accepted partial claim
-[[problems/extremal_graph_theory/E0742/claims/1988_03_01_furedi|Füredi 1988/1992]],
-which gives the reduction to a finite check. The proof claim for all $n$ on the
-erdosproblems.com proof-claim tab is the pending full claim
-[[problems/extremal_graph_theory/E0742/claims/2026_08_05_jstar|jstar 2026]],
-unreviewed and recorded below. The label matches Füredi's accepted reduction
-alone.
+**Status.** The
+[[problems/extremal_graph_theory/E0742/claims/2026_08_05_jstar|submission by jstar]]
+and the preprint of
+[[problems/extremal_graph_theory/E0742/claims/2026_10_28_das_fox|Das and Fox]]
+both claim the bound $\lfloor n^2/4\rfloor$ for every $n$. Das and Fox
+also claim that equality forces the balanced complete bipartite graph.
 
-The statement is proved for all sufficiently large $n$. Füredi's
+Füredi proved the result for all sufficiently large $n$. His
 [[../library/extremal_graph_theory/furedi_1992_maximum_number_edges_minimal_graph_diameter/theorem_1_2|Theorem 1.2]]
 [Fu92] (J. Graph Theory 16 (1992), 81--98, refereed; locators from the 1988
 preprint) states that Conjecture 1.1, the bound with its equality clause, is
 true for $n>n_0$. The paper adds: "The value of $n_0$ is explicitly computable,
 but the proof given here yields a vastly huge number (a tower of 2's of height
-about 1000)". The finite remainder $n\le n_0$ has no stated extent. Its checked
-part is Fan's verification for $n\le24$ and $n=26$, the accepted partial claim
-[[problems/extremal_graph_theory/E0742/claims/1987_12_01_fan|Fan 1987]]. This is
-Fan's
+about 1000)".
+[[problems/extremal_graph_theory/E0742/claims/1987_12_01_fan|Fan]]
+proved the inequality for $n\le24$ and $n=26$ in his
 [[../library/extremal_graph_theory/fan_1987_diameter_2_critical_graphs/theorem|Theorem]]
-(ii) with its Remark [Fa87] (Discrete Math. 67 (1987), refereed). As Füredi
-attests it, it proves the inequality and not the equality clause for those $n$.
+(ii) with its Remark [Fa87] (Discrete Math. 67 (1987), refereed).
+Fan leaves the equality clause open for those $n$.
 For every $n$, Füredi's paper proves $|E(G)|\le(1+o(1))n^2/4$, its
 [[../library/extremal_graph_theory/furedi_1992_maximum_number_edges_minimal_graph_diameter/corollary_3_6|Corollary 3.6]].
 
-The erdosproblems.com label was unchanged, and no accepted proof for all $n$ was
-found in the search whose scope the Current assessment records. A statement
-proved for all $n>n_0$, with $n_0$ astronomically large and unchecked for
-finitely many $n$, is a reduction to a finite check, and Füredi's claim page
-records it with the claim value `decidable`.
+The erdosproblems.com label DECIDABLE described the reduction to a finite
+check given by
+[[problems/extremal_graph_theory/E0742/claims/1988_03_01_furedi|Füredi's theorem]].
 
 **Source.** [erdosproblems.com/742](https://www.erdosproblems.com/742),
 accessed 2026-09-19: the problem page (DECIDABLE, with the erdosproblems.com
@@ -134,7 +128,13 @@ Problem #742, https://www.erdosproblems.com/742, accessed 2026-09-19.
   used in [3] is the same as that used in [2], which cannot prove the
   conjecture"; Fan's reference lists no corrigendum.
 
-**Formalization.** Statement only. The file
+**Formalization.** Juan Pablo Traverso Gianini's Lean formalization of
+Das and Fox's proof states the inequality for every $n$ in
+[[../library/extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/murty_simon|murty_simon]].
+It uses the extended diameter, which increases to infinity if deletion
+disconnects the graph. The
+[[problems/extremal_graph_theory/E0742/claims/2026_08_05_jstar|submission by jstar]]
+also links a Lean file. The statement file
 [`ErdosProblems/742.lean`](https://github.com/google-deepmind/formal-conjectures/blob/5657b3b9ae1c174fdbab9d9d600b018238ba573c/FormalConjectures/ErdosProblems/742.lean)
 of formal-conjectures (Apache License 2.0), linked at the commit that was the
 head of `main` on 2026-09-19 (the file is 5,062 bytes), defines
@@ -159,12 +159,20 @@ while marking the large-$n$ statement `solved`, which is the DECIDABLE label
 in the collection's terms. The external file (196,156 bytes, 4,376 lines) is
 described under the Current assessment and, as a self-declared formalization
 of Füredi's theorem, linked from its claim page; this corpus has built none of
-it, and the collection's statement file is no formalization link. The
-community database (fetched 2026-09-19) records the problem decidable (as of
-its last update, 31 August 2025), the statement formalized since 29 June 2026,
-`formal_status` unformalized and no formal proof.
+it. The community database records a Lean formalization dated 29 November
+2026.
 
 ## Current assessment
+
+**Claims for every $n$.** The 5 August 2026 submission by jstar argues
+by induction on a deficiency count. Das and Fox's 28 October 2026
+[[../library/extremal_graph_theory/das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/theorem_1_1|Theorem 1.1]]
+claims the sharp bound by comparing the number of edges outside a maximal
+matching with the number of missing edges. For a maximal matching of size $m$
+this gives $2|E(G)|\le\binom n2+m\le2\lfloor n^2/4\rfloor$. They claim
+that equality for every maximal matching forces triangle-freeness, so
+Mantel's theorem gives uniqueness. Neither approach needs a value for
+Füredi's threshold.
 
 **The question (erdosproblems.com formulation, accessed 2026-09-19).** The
 statement above; DECIDABLE, which erdosproblems.com defines as settled apart
@@ -301,9 +309,10 @@ spans $25\le n\le n_0$ except $n=26$, with $n_0$ unknown.
   (2024). None was opened; none is a proof for all $n$ or an explicit
   $n_0$ so far as its title shows.
 
-**Search scope.** None of the routes below found an
-accepted proof for all $n$, an explicit threshold $n_0$, a verification
-beyond Fan's, or a change of label.
+**Search scope.** The 20 December 2026 reading covered the statements
+in Das and Fox's arXiv v1, their proof outline, Traverso Gianini's Lean
+statement and the Palomar registration. The September 2026 search covered
+the following sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab;
   formal-conjectures `742.lean` at the commit linked above; the community
@@ -323,14 +332,14 @@ beyond Fan's, or a change of label.
 - `plby/lean-proofs` through the GitHub API: the head commit and the whole
   `Erdos742.lean` (its header and main theorem).
 
-Not searched: MathSciNet, zbMATH, Google Scholar, X; the claim's paper and
+Not searched: MathSciNet, zbMATH, Google Scholar, X; jstar's paper and
 Lean files beyond the first lines. Not held: [Pl75], [Xu84], the journal
 version of [Fu92].
 
-**Remaining gaps.** (1) The finite remainder $25\le n\le n_0$, $n\ne26$, is
-closed by no source cited here, and $n_0$ has no known value; reopening
-condition: an explicit $n_0$ with a reviewed check below it, or an accepted
-proof for all $n$ (the tab's claim, if reviewed and accepted, would be one).
+**Remaining gaps.** (1) Fan and Füredi leave the finite range
+$25\le n\le n_0$, $n\ne26$. Both claims for all $n$ cover this range.
+Neither proof has been reviewed here, and the Lean developments have
+not been built or replayed here.
 (2) The label-versus-statement question is recorded as a question of the
 erdosproblems.com labeling. (3) The proof-claim tab's entry
 ([[problems/extremal_graph_theory/E0742/claims/2026_08_05_jstar|claim page]])
@@ -350,6 +359,11 @@ credited for the observation behind it, and [CaHa79] does not name Plesník.
 
 ## Known results
 
+- The
+  [[problems/extremal_graph_theory/E0742/claims/2026_08_05_jstar|August 2026 submission]]
+  claims the inequality for all $n$.
+  [[../library/extremal_graph_theory/das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/theorem_1_1|Das and Fox, Theorem 1.1]]
+  (October 2026) claims the inequality and the equality clause for $n\ge3$.
 - [[../library/extremal_graph_theory/furedi_1992_maximum_number_edges_minimal_graph_diameter/theorem_1_2|Füredi, Theorem 1.2]]
   (1992, refereed; locators from the 1988 preprint): the conjecture, with its
   equality clause, for all $n>n_0$, $n_0$ a tower of 2's of height about
@@ -385,6 +399,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/caccetta_haggkvist_1979_diameter_critical_graphs/conjecture_p229|caccetta_haggkvist_1979_diameter_critical_graphs / conjecture_p229]]
 - [[../library/extremal_graph_theory/caccetta_haggkvist_1979_diameter_critical_graphs/theorem_1|caccetta_haggkvist_1979_diameter_critical_graphs / theorem_1]]
 - [[../library/extremal_graph_theory/caccetta_haggkvist_1979_diameter_critical_graphs/theorem_2|caccetta_haggkvist_1979_diameter_critical_graphs / theorem_2]]
+- [[../library/extremal_graph_theory/das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/_index|das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs]]
+- [[../library/extremal_graph_theory/das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/theorem_1_1|das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs / theorem_1_1]]
 - [[../library/extremal_graph_theory/fan_1987_diameter_2_critical_graphs/_index|fan_1987_diameter_2_critical_graphs]]
 - [[../library/extremal_graph_theory/fan_1987_diameter_2_critical_graphs/theorem|fan_1987_diameter_2_critical_graphs / theorem]]
 - [[../library/extremal_graph_theory/furedi_1992_maximum_number_edges_minimal_graph_diameter/_index|furedi_1992_maximum_number_edges_minimal_graph_diameter]]
@@ -392,6 +408,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/furedi_1992_maximum_number_edges_minimal_graph_diameter/lemma_2_1|furedi_1992_maximum_number_edges_minimal_graph_diameter / lemma_2_1]]
 - [[../library/extremal_graph_theory/furedi_1992_maximum_number_edges_minimal_graph_diameter/theorem_1_2|furedi_1992_maximum_number_edges_minimal_graph_diameter / theorem_1_2]]
 - [[../library/extremal_graph_theory/furedi_1992_maximum_number_edges_minimal_graph_diameter/theorem_5_1|furedi_1992_maximum_number_edges_minimal_graph_diameter / theorem_5_1]]
+- [[../library/extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/_index|traverso_gianini_2026_murty_simon_conjecture_lean]]
+- [[../library/extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/murty_simon|traverso_gianini_2026_murty_simon_conjecture_lean / murty_simon]]
 - [[../library/set_systems/erdos_1981_combinatorial_problems_which_i_would_most/_index|erdos_1981_combinatorial_problems_which_i_would_most]]
 
 <!-- END problem library links -->

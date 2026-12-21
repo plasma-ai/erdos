@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-20T02:30:28Z
 ---
 
 # Problem 620
@@ -54,21 +54,18 @@ induced reading. It is the wording of Problem 3 of Erdős, Gallai and Tuza
 (1992), quoted below, and of Erdős and Rogers's 1962 Theorem in the case
 $k=4$.
 
-**Status.** Claimed: a preprint of 17 July 2026 by Morris, Sahasrabudhe and
-Verstraëte claims $f(n)=\Theta(\sqrt{n\log n})$, which would determine the order
-asked for up to constants. The erdosproblems.com label was OPEN, with the
-erdosproblems.com note that no finite computation can settle the question. The
-preprint is unrefereed and not held in the library, and it is recorded as
-claimed on
-[[problems/extremal_graph_theory/E0620/claims/2026_07_17_morris_sahasrabudhe_verstraete|its claim page]].
+**Status.**
+[[problems/extremal_graph_theory/E0620/claims/2026_07_17_morris_sahasrabudhe_verstraete|Morris, Sahasrabudhe and Verstraëte]]
+claim $f(n)=\Theta(\sqrt{n\log n})$. Leung's Lean development states the
+same order with a different argument for the lower bound.
 The bounds that refereed papers print for $f(n)$ leave a factor of order
-$(\log n\log\log n)^{1/2}$:
+$(\log n\log\log n)^{1/2}$. For all large $n$ they give
 
 $$
-c\,\sqrt{\frac{n\log n}{\log\log n}}\ \le\ f(n)\ \le\ 2^{300}\sqrt n\,\log n
+c\,\sqrt{\frac{n\log n}{\log\log n}}\ \le\ f(n)\ \le\ 2^{300}\sqrt n\,\log n.
 $$
 
-for all large $n$. The upper bound is Theorem 1 of Mubayi and Verstraete,
+The upper bound is Theorem 1 of Mubayi and Verstraete,
 recorded as an accepted partial claim on
 [[problems/extremal_graph_theory/E0620/claims/2024_01_04_mubayi_verstraete|its claim page]].
 That theorem gives $f_s(n)=O(\sqrt n\log n)$ for each fixed $s\ge3$, with the
@@ -84,17 +81,9 @@ Sudakov credit. It is recorded as an accepted partial claim on
 [[problems/extremal_graph_theory/E0620/claims/2013_08_21_dudek_mubayi|its claim page]],
 and the deduction is written out on the corollary's result page.
 
-No refereed source determining the order was found in the search whose scope the
-Current assessment records. The July 2026 preprint that the search found is the
-claim above, which erdosproblems.com had not adopted. This is a bounded negative
-finding about the refereed record, not a certificate of openness. Corollary 2
-of [JMRS21] would yield $f(n)\ge c\sqrt{n\log n}$ in one line, as the Current
-assessment records, leaving a gap of order $(\log n)^{1/2}$. But the published
-proof of that paper's Theorem 1, from which the corollary is derived, has a
-gap, recorded on
-[[problems/extremal_graph_theory/E0610/_index|Problem 610]]. Theorem 1.1 of
-[OAI26] gives the same lower bound through the neighborhood argument, as the
-Current assessment also records.
+Theorem 1.1 of [OAI26] gives $f(n)\ge c\sqrt{n\log n}$ through the
+neighborhood argument below. The remaining gap to the refereed upper bound
+is a factor of order $(\log n)^{1/2}$.
 
 **Source.** [erdosproblems.com/620](https://www.erdosproblems.com/620),
 accessed 2026-09-18: the problem page (labeled open, with the note that no
@@ -197,7 +186,7 @@ Problem #620, https://www.erdosproblems.com/620, accessed 2026-09-18.
   remark after it (p. 3).
 - [MSV26] Morris, R., Sahasrabudhe, J. and Verstraëte, J., On the
   Erdős-Rogers function. arXiv:2607.16118v1 (17 July 2026), 22 pp.; no
-  journal reference on the arXiv record (2026-10-07); not held, its abstract
+  journal reference on the arXiv record (2026-12-20); not held, its abstract
   the source of this page's account. Claim, recorded below.
 - [JMRS21] Joret, G., Micek, P., Reed, B. and Smid, M., Tight bounds on the
   clique chromatic number. Electron. J. Combin. 28 (2021), no. 3, Paper
@@ -220,23 +209,26 @@ Problem #620, https://www.erdosproblems.com/620, accessed 2026-09-18.
   Combin. Probab. Comput. 8 (1999), 1--6. erdosproblems.com source key; not
   held.
 
-**Formalization.** None. Formal-conjectures had no file
-`ErdosProblems/620.lean` on 2026-09-18, the erdosproblems.com page shows no
-formalized statement, and the community database (teorth/erdosproblems,
-2026-09-18) records the problem open (last changed 31 August 2025), not
-formalized and without a formal proof.
+**Formalization.**
+[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/620.lean)
+states the order and points to
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_620|Mira Leung's Lean formalization]].
+It also links
+[znhjsnb's formalization](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000040&version=1)
+of the weaker consequence $f(n)=n^{1/2+o(1)}$, which already follows from
+the refereed bounds.
 
 ## Current assessment
 
 **The question (erdosproblems.com formulation, accessed 2026-09-18).** The
-statement above, labeled open. The erdosproblems.com commentary traces the
+statement above was labeled open. The erdosproblems.com commentary traces the
 question to Erdős and Rogers [ErRo62], gives it its usual name, and records the
 history of bounds on $f(n)$ through [BoHi91], [Kr94] and [Wo13] to the two
 bounds that stand in the refereed record, Shearer's [Sh95] below and Mubayi and
 Verstraete's [MuVe24] above; each of those bounds is stated with its source
 under Known results. The thread holds two comments, one described below and the
-other under Claims (2026); the proof-claim tab is empty; the community database
-record says open, not formalized.
+other under Claims (2026). The proof-claim tab was empty and the community
+database listed the problem as open and unformalized on 18 September 2026.
 
 **Origin.** The
 [[../library/extremal_graph_theory/erdos_1962_construction_certain_graphs/theorem_section_3|Section 3 Theorem]]
@@ -402,18 +394,19 @@ of [OAI26] states that for each $r\ge4$ there is a constant $c_r>0$ such that
 every $K_r$-free graph on $n$ vertices with average degree $d\ge2$ has
 $\alpha(G)\ge c_rn\ln d/d$. It is accepted with formalized evidence on
 [[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|Problem 802's claim page]];
-the manuscript is unrefereed. No claim page applies it to this problem. With it
-in place of Shearer's Corollary 1, the neighborhood argument gives
+the manuscript is unrefereed. With it in place of Shearer's Corollary 1, the
+neighborhood argument gives
 $f(n)\ge c\sqrt{n\log n}$ for large $n$: a vertex of degree at least
 $\sqrt{n\log n}$ has a triangle-free neighborhood, since the graph is
 $K_4$-free, and a $K_4$-free graph whose degrees are all below $\sqrt{n\log n}$
 has an independent set of at least $c\sqrt{n\log n}$ vertices by the theorem
-(a deduction made here, not reviewed). The same bound would follow in one line
+when $d\ge2$. For $d<2$ the graph has fewer than $n$ edges, so the usual
+bound $\alpha(G)\ge n/(d+1)$ gives more than $n/3$ vertices. This deduction
+has not been reviewed here. The same bound would follow in one line
 from Corollary 2 of [JMRS21], whose proof has the gap recorded on Problem 610,
 and it is the lower half of the pending [MSV26] claim.
 
-**Claims (2026).** One claim postdates the refereed record and is the
-source of this page's derived standing; it is not accepted.
+**Claims (2026).**
 
 - [MSV26], the preprint *On the Erdős-Rogers function* of Morris,
   Sahasrabudhe and Verstraëte (arXiv:2607.16118, v1 of 17 July 2026, 22
@@ -422,10 +415,10 @@ source of this page's derived standing; it is not accepted.
   vertices in which every set of at least $C(s)\sqrt{n\log n}$ vertices
   contains a $K_s$, and the lower bound deduced from the
   Joret--Micek--Reed--Smid theorem on the clique chromatic number. At $s=3$ this
-  determines the order of $f(n)$ up to constants. The lower half would be one
-  line from a refereed paper: Corollary 2 of [JMRS21], pending on
+  would determine the order of $f(n)$ up to constants. Corollary 2 of
+  [JMRS21], pending on
   [[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|Problem 610's claim page]],
-  gives every graph on $n\ge n_0$ vertices a coloring with at most
+  would give every graph on $n\ge n_0$ vertices a coloring with at most
   $A\sqrt{n/\log n}$ colors in which no maximal clique of size at least two is
   monochromatic; every triangle of a $K_4$-free graph is a maximal clique, so a
   largest color class spans no triangle and $f(n)\ge\sqrt{n\log n}/A$. No
@@ -435,12 +428,10 @@ source of this page's derived standing; it is not accepted.
   recorded above. The new part of the claim is the upper bound. A discussion
   comment of 7 September 2026 reports the preprint as a solution; the
   erdosproblems.com label was OPEN (accessed 2026-09-18) and the page carried no
-  update note. The preprint is unrefereed (no journal reference on the arXiv
-  record on 2026-10-07 and no Crossref record on 2026-09-18) and not held; no
-  review or acceptance evidence is known. Recorded as a pending full claim on
-  [[problems/extremal_graph_theory/E0620/claims/2026_07_17_morris_sahasrabudhe_verstraete|its claim page]];
-  its refereed publication or a documented independent acceptance is the
-  condition for this page's standing to change.
+  update note. The preprint is unrefereed.
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_620|Leung's theorem]]
+  states both bounds at $s=3$. It uses the construction of [MSV26] and
+  adapts [OAI26] for the lower bound, avoiding the gap in [JMRS21].
 
 **Leads with provenance (not status).**
 
@@ -464,8 +455,10 @@ source of this page's derived standing; it is not accepted.
 determination of the order of $f(n)$; the one claim found is the preprint
 above.
 
-- erdosproblems.com: problem page, discussion thread and proof-claim tab; the
-  formal-conjectures directory (no file 620); the community database.
+- The erdosproblems.com page, thread, proof-claim tab and community database.
+- Formal Conjectures, the Palomar records, Leung's Lean definitions and
+  assembly of the bounds, the `exponent_half` statement and the arXiv record
+  of [MSV26] (20 December 2026). Neither Lean proof was replayed here.
 - arXiv: the API record of 2401.02548 (v1 4 January 2024, v2 8 February
   2024, no journal reference); the abstract pages of 2607.16118 (one version)
   and 1008.4044 (one version); the API searches `all:Rogers AND all:Ramsey` (ten
@@ -492,10 +485,8 @@ $c\sqrt{n\log n/\log\log n}$ and $2^{300}\sqrt n\log n$; Theorem 1.1 of
 [OAI26] gives $f(n)\ge c\sqrt{n\log n}$ through the neighborhood argument, and
 Corollary 2 of [JMRS21] would give it in one line (its proof has the gap
 recorded on Problem 610's page), so the open part is a factor
-$(\log n)^{1/2}$. [MSV26] claims the matching upper bound $O(\sqrt{n\log n})$;
-what would settle the order is the refereed publication or documented
-independent acceptance of [MSV26], after which its theorem would be paged and
-its claim page moved to accepted. (2) The 2014 upper bound rests on a
+$(\log n)^{1/2}$. [MSV26] claims the matching upper bound $O(\sqrt{n\log n})$.
+(2) The 2014 upper bound rests on a
 second-hand quotation: [DRR14] is not held, and the account uses it through a
 held refereed introduction. [Sh95], [BoHi91] and [Wo13] were read in the
 publishers' copies and are filed in the library (no file is held), and the
@@ -554,10 +545,11 @@ journal texts of [MuVe24] and [Kr94] are not compared with the editions read.
   (2026, unrefereed; accepted with formalized evidence on
   [[problems/extremal_graph_theory/E0802/claims/2026_10_06_openai|Problem 802's claim page]]):
   $\alpha\ge c_rn\ln d/d$ for $K_r$-free graphs of average degree $d\ge2$,
-  $r\ge4$; with the neighborhood argument it gives $f(n)\gg\sqrt{n\log n}$,
-  and no claim page applies it to this problem (Current assessment).
+  $r\ge4$. With the neighborhood argument it gives $f(n)\gg\sqrt{n\log n}$.
 - [[problems/extremal_graph_theory/E0620/claims/2026_07_17_morris_sahasrabudhe_verstraete|Morris--Sahasrabudhe--Verstraëte 2026]]
-  (claimed, unrefereed): $f(n)=\Theta(\sqrt{n\log n})$.
+  claim $f(n)=\Theta(\sqrt{n\log n})$.
+  [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_620|Leung's formalization]]
+  states the same estimate using [OAI26] for the lower bound.
 - Related: [[problems/extremal_graph_theory/E0533/_index|Problem 533]] uses the
   1962 construction for its $\delta_3(7)\ge1/4$ observation.
 <!-- BEGIN problem library links -->
@@ -581,6 +573,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/krivelevich_1994_free_graphs_without_large_free_subgraphs/section_2|krivelevich_1994_free_graphs_without_large_free_subgraphs / section_2]]
 - [[../library/extremal_graph_theory/krivelevich_1994_free_graphs_without_large_free_subgraphs/theorem_1|krivelevich_1994_free_graphs_without_large_free_subgraphs / theorem_1]]
 - [[../library/extremal_graph_theory/krivelevich_1994_free_graphs_without_large_free_subgraphs/theorem_2|krivelevich_1994_free_graphs_without_large_free_subgraphs / theorem_2]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_620|leung_2026_formal_conjectures_proofs / erdos_620]]
 - [[../library/extremal_graph_theory/mubayi_2024_order_erdos_rogers_functions/_index|mubayi_2024_order_erdos_rogers_functions]]
 - [[../library/extremal_graph_theory/mubayi_2024_order_erdos_rogers_functions/equation_1|mubayi_2024_order_erdos_rogers_functions / equation_1]]
 - [[../library/extremal_graph_theory/mubayi_2024_order_erdos_rogers_functions/theorem_1|mubayi_2024_order_erdos_rogers_functions / theorem_1]]

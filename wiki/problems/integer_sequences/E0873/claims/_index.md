@@ -1,10 +1,12 @@
 ---
 name: problems/integer_sequences/E0873/claims
-desc: The 4 claim pages of Problem 873, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 6 claim pages of Problem 873, one per claimant's result. The
+  problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-10-14T00:14:27Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/integer_sequences/E0873/claims
@@ -29,5 +31,11 @@ every large $X$), not the Statement (whether some $k$ gives
 $F(A,X,k)<X^\epsilon$), so it does not count toward the problem's standing.
 Kenta Kitamura's Lean development, made with ChatGPT and OpenAI Codex, claims
 that no sequence does.
+
+[[problems/integer_sequences/E0873/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims that for every positive exponent one block length
+works for every increasing sequence and all positive thresholds.
+
+[[problems/integer_sequences/E0873/claims/2026_12_15_kahlio|2026_12_15_kahlio]]: The account kahlio claims a Lean proof of the consecutive lcm bound
+for every positive exponent and every positive threshold.
 
 ***

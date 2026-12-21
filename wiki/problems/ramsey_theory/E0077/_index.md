@@ -10,12 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T18:27:29Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 77
 
 [[problems/ramsey_theory/_index|..]]
+
+[[problems/ramsey_theory/E0077/claims/_index|claims/]]: The single claim page of Problem 77, from which its standing derives.
 
 ***
 
@@ -32,18 +34,19 @@ edited 8 February 2026). $R(k)=R(k,k)$ is the diagonal Ramsey number. The
 statement presupposes that the limit exists, which is itself unproved; Erdős
 kept the two questions apart, offering separate prizes for the existence of the
 limit and for its value (1988, 1995), and the formal-conjectures file encodes
-the existence of the limit with a value to be supplied. What is known is
-$\sqrt2\le\liminf_{k\to\infty}R(k)^{1/k}\le\limsup_{k\to\infty}R(k)^{1/k}\le3.7992\ldots$;
-the classical upper end $4$ was lowered in 2023 and 2024. erdosproblems.com
+the existence of the limit with a value to be supplied. The bounds
+concern the liminf and limsup of $R(k)^{1/k}$. The classical upper end
+$4$ was lowered in 2023 and 2024. erdosproblems.com
 relates the limit to Problem 627 and refers to Problem 1029, which asks whether
 $R(k)/(k2^{k/2})\to\infty$, for lower bounds.
 
 **Status.** Open. Neither the existence nor the value of the limit is known. The
 lower end $\sqrt2$ is Erdős's 1947 bound $R(k)>2^{k/2}$, as restated in
 Spencer's 1975 paper and in the introductions of [CGMS23], [BBCGHMST24] and
-[Mo26]. The upper end is the diagonal case of Theorem 1 of Gupta, Ndiaye, Norin
-and Wei, $R(k,k)\le(3.7992\ldots)^{k+o(k)}$. This is an arXiv preprint (v2 of 29
-August 2026) whose derivation declares AI assistance. The refereed bounds are
+[Mo26]. Gupta, Ndiaye, Norin and Wei claim
+$R(k,k)\le(3.7992\ldots)^{k+o(k)}$ in the diagonal case of Theorem 1
+of their arXiv preprint (v2 of 29 August 2026). The authors declare AI
+assistance. The refereed upper bounds are
 $R(k)\le(4-\varepsilon)^k$ with $\varepsilon=2^{-7}$ (Campos, Griffiths, Morris
 and Sahasrabudhe; Annals of Mathematics 2026) and the shorter proof of a
 $(4-c)^k$ bound by Balister, Bollobás, Campos, Griffiths, Hurley, Morris,
@@ -52,8 +55,10 @@ Sahasrabudhe and Tiba (J. Amer. Math. Soc. 2026). Erdős guessed "perhaps $c=2$?
 Current assessment records found no source proving the existence of the limit,
 determining its value, or moving the lower end. This is a bounded negative
 finding, not a certificate of openness. A September 2026 preprint claiming a
-smaller upper base is recorded below as an unreviewed lead. erdosproblems.com
-lists a prize, Erdős's offer for the value of the limit.
+smaller upper base is recorded below as an unreviewed lead.
+[[problems/ramsey_theory/E0077/claims/2026_11_02_puerto|Puerto]]
+claims an upper base of $3.76973$ by iterating the off-diagonal bound.
+erdosproblems.com lists a prize, Erdős's offer for the value of the limit.
 
 **Source.** [erdosproblems.com/77](https://www.erdosproblems.com/77), accessed
 2026-09-18: the problem page (OPEN, with the erdosproblems.com note that the
@@ -185,7 +190,9 @@ named by [GNNW24] for its Theorem 1 and Corollary 6
 its commit of 17 August 2026; its own claims are recorded on the [GNNW24] card);
 the Isabelle formalization of [CGMS23] reported in [Pa25] (abstract only); and
 the Lean 4 formalization that [LuWa26]'s arXiv comment names for its claim (not
-examined); none of the three was built here.
+examined). Puerto's [deposit](https://doi.org/10.5281/zenodo.23895553)
+reports Lean proofs of two auxiliary lemmas. None of these developments
+was built here.
 
 ## Current assessment
 
@@ -313,10 +320,9 @@ $r=2$ gives $R(k)\le(4e^{-2^{-172}})^k$ for $k\ge2^{220}$. [GNNW24]'s
 [[../library/ramsey_theory/gupta_2024_optimizing_cgms_upper_bound_ramsey_numbers/diagonal_bound_p3|diagonal case]]
 (p. 3):
 $R(k,k)\le e^{-0.14e^{-1}k+o(k)}\binom{2k}{k}=(4e^{-0.14e^{-1}})^{k+o(k)}=(3.7992\ldots)^{k+o(k)}$,
-rounded to $3.8$ in the abstract, so $\limsup R(k)^{1/k}\le3.7992\ldots$.
-Together:
-$\sqrt2\le\liminf R(k)^{1/k}\le\limsup R(k)^{1/k}\le3.7992\ldots$, with no
-result bearing on the existence of the limit.
+rounded to $3.8$ in the abstract. This would give
+$\sqrt2\le\liminf R(k)^{1/k}\le\limsup R(k)^{1/k}\le3.7992\ldots$.
+It leaves existence of the limit open.
 
 **Acceptance evidence.** [CGMS23] is published in the Annals of Mathematics (2)
 203 (2026) (Crossref record; the page range 869--932 is printed in [GNNW24]'s
@@ -331,7 +337,7 @@ own account, not independent attestation. The Bourbaki exposé [Wi24] presents
 both papers (abstract only). [Pa25] reports a formalization of [CGMS23]'s result
 in Isabelle (abstract only).
 
-**Provenance of the strongest bound (recorded, not judged).** [GNNW24] states
+**Provenance of the Gupta–Ndiaye–Norin–Wei bound.** [GNNW24] states
 (p. 3) that its main results were obtained in Summer 2024 without AI use; that
 the numerical calculations in the derivation of Theorem 1 from Theorem 14 "were
 incorrectly justified in the earliest public version" and were corrected in the
@@ -367,7 +373,16 @@ saving in $R_r(k)\le r^{rk}$ for large $r$; abstracts only. (4) The thread's
 $C_{17}$ remark and the Problem 627 connection are recorded without further
 sources.
 
-**Search scope.** None of the routes below found a proof
+**Puerto's bound.** In a submission of 2 November 2026 to erdosproblems.ai,
+Ella Agnes Puerto claims $R(k)\le3.76973^{k+o(k)}$. Her
+[[../library/ramsey_theory/puerto_2026_iterating_gupta_ndiaye_norin_wei_method/theorem_1_1|Theorem 1.1]]
+would give $\limsup R(k)^{1/k}\le3.7697215$ by eight applications of
+the induction in [GNNW24]. This would also imply the estimate suggested
+in Remark 17. The base claimed in [LuWa26] is smaller still.
+The theorem statement was checked against Puerto's paper.
+The argument and interval computations have not been verified here.
+
+**Search scope (September 2026).** None of the routes below found a proof
 that the limit exists, a value, a lower bound with base above $\sqrt2$, a
 refereed upper bound with base below $4-2^{-7}$, or a proof claim.
 
@@ -402,7 +417,7 @@ after this search.
 
 **Remaining gaps.** (1) Nothing bears on the existence of the limit; the
 question is open at both ends, with $\sqrt2$ untouched since 1947 and the upper
-end resting, below $4-2^{-7}$, on a preprint. (2) The passages of [Er93],
+end resting, below $4-2^{-7}$, on preprint claims. (2) The passages of [Er93],
 [Er97d] and [Er97c] (display (5), p. 338; item 6, p. 83; and p. 62) are quoted
 above; the passages of [Er71] and [Er81] for this problem are located on their
 cards (p. 99; Part V, display (1), p. 9), and the [Er61] passage is Part II,
@@ -446,6 +461,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/gupta_2024_optimizing_cgms_upper_bound_ramsey_numbers/diagonal_bound_p3|gupta_2024_optimizing_cgms_upper_bound_ramsey_numbers / diagonal_bound_p3]]
 - [[../library/ramsey_theory/gupta_2024_optimizing_cgms_upper_bound_ramsey_numbers/theorem_1|gupta_2024_optimizing_cgms_upper_bound_ramsey_numbers / theorem_1]]
 - [[../library/ramsey_theory/morris_2026_recent_results_ramsey_theory/_index|morris_2026_recent_results_ramsey_theory]]
+- [[../library/ramsey_theory/puerto_2026_iterating_gupta_ndiaye_norin_wei_method/_index|puerto_2026_iterating_gupta_ndiaye_norin_wei_method]]
+- [[../library/ramsey_theory/puerto_2026_iterating_gupta_ndiaye_norin_wei_method/theorem_1_1|puerto_2026_iterating_gupta_ndiaye_norin_wei_method / theorem_1_1]]
 - [[../library/ramsey_theory/spencer_1975_ramsey_theorem_new_lower_bound/_index|spencer_1975_ramsey_theorem_new_lower_bound]]
 - [[../library/ramsey_theory/spencer_1975_ramsey_theorem_new_lower_bound/corollary_1|spencer_1975_ramsey_theorem_new_lower_bound / corollary_1]]
 - [[../library/ramsey_theory/spencer_1975_ramsey_theorem_new_lower_bound/corollary_2|spencer_1975_ramsey_theorem_new_lower_bound / corollary_2]]

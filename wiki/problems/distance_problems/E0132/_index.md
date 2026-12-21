@@ -7,17 +7,19 @@ desc: |
   tends to infinity with $n$.
 tags:
 - Distances
-status: open
-claim: none
+status: claimed
+claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T05:08:43Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 132
 
 [[problems/distance_problems/_index|..]]
 
-[[problems/distance_problems/E0132/claims/_index|claims/]]: The 8 claim pages of Problem 132, one per claimant's result; the problem's standing derives from them.
+[[problems/distance_problems/E0132/claims/_index|claims/]]: The 13 claim pages of Problem 132, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -71,8 +73,12 @@ settle it. The counterexample at $n=4$ is recorded by the curator, by [CDL25]
 and in [ErFi95] itself; it settles no instance of the modified Statement and
 counts for nothing. The problem's standing judges the modified Statement.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN. Its commentary
-states the first question for $n\geq5$, as the modified Statement does.
+**Status.** Jiacheng Shi
+[[problems/distance_problems/E0132/claims/2026_12_13_shi|claims both conclusions]]
+of the modified Statement. Dwij Mehta also claims
+divergence, and Cinna Davis claims a power lower bound. A separate claim
+by Nguyễn Nhật Thanh for the first question relies on a disputed energy
+estimate.
 
 **Source.** [erdosproblems.com/132](https://www.erdosproblems.com/132), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #132,
@@ -96,15 +102,41 @@ https://www.erdosproblems.com/132.
 - [HoPa34] Hopf, H. and Pannwitz, E., Aufgabe 167. Jber. Deutsch. Math. Verein.
   (1934), 114.
 
-**Formalization.** None recorded.
+**Formalization.** Dwij Mehta's
+[[../library/distance_problems/mehta_2026_number_rare_distances_grows_without_bound/erdos_132_parts_ii|Lean development]]
+states the limit. Jiacheng Shi's
+[[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/main|Lean development]]
+states both conclusions. Formalizations of special cases are noted below.
 
 ## Current assessment
 
-Both questions of the modified Statement remain open. The diameter has
-multiplicity at most $n$, so the first asks for an additional rare distance.
-Erdős and Fishburn [ErFi95] proved it for $n=5$ and $n=6$, and Clemen,
-Dumitrescu, and Liu prove it for convex sets with $n\ge5$ and under conditions
-on the first two convex layers; a sufficient condition is
+Call a distance rare if it occurs between one and $n$ unordered pairs.
+The diameter is rare, so the first question asks for another rare distance
+for every $n\ge5$. The rhombus in the Notes explains the threshold.
+The second asks whether the minimum count tends to infinity.
+
+[[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/theorem_1_1|Shi's Theorem 1.1]]
+claims a rare distance below the diameter. Its proof compares the gaps
+between the three largest distances. For divergence,
+[[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/theorem_1_2|Shi's Theorem 1.2]]
+uses incidence bounds on convex chains. In a separate argument,
+[[../library/distance_problems/mehta_2026_number_rare_distances_grows_without_bound/theorem_1|Mehta's Theorem 1]]
+counts pairs at large distances within a fixed number of outer convex
+layers.
+[[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_132|Davis's power bound]]
+would give at least $c n^{1/32768}$ rare distances for all sufficiently
+large $n$ and some absolute $c>0$.
+
+The search covered arXiv, author pages, the erdosproblems.com discussion
+and proof claims, research announcements, Zenodo, GitHub, Palomar and
+the erdosproblems.ai discussion. The new statements were read without
+independent proof verification, computational reproduction or Lean replay.
+
+## Known Results
+
+Erdős and Fishburn [ErFi95] proved the first assertion for $n=5$ and $n=6$.
+Clemen, Dumitrescu and Liu proved it for convex sets with $n\ge5$ and under
+conditions on the first two convex layers. A sufficient condition is
 $|L_1|+|L_2|\le2n/3$. Their Theorems 1.2 and 1.3 and their formulation are
 stated in
 [arXiv:2505.04283v2, Section 1.1](https://arxiv.org/html/2505.04283v2#S1.SS1).
@@ -116,31 +148,18 @@ and
 [[problems/distance_problems/E0132/claims/2025_05_07_clemen_dumitrescu_liu|the Clemen–Dumitrescu–Liu page]];
 their proofs have not been independently reviewed for this assessment.
 
-A status search covered arXiv papers, indexed author publication pages, the
-erdosproblems.com discussion, and indexed X announcements; the small cases
-claimed in the erdosproblems.com discussion thread are recorded on the claim
-pages listed under Proof claims below. The 2026 unit-distance disproof
+The 2026 unit-distance disproof
 ([[../library/discrete_geometry/alon_2026_remarks_disproof_unit_distance_conjecture/_index|Alon et al., arXiv:2605.20695v1]])
 and the July 2026 preprint
 [*The Minkowski grid has robustly many repeated distances*](https://arxiv.org/abs/2607.05374v1)
-concern rich distance classes, and
-no resolution of these two rare-distance questions was identified. This
-is a scoped search, not proof that no later result exists.
+concern rich distance classes. Neither gives the required rare distances.
 
 The [[research/leads/number_field_rare_distances/_index|number-field research
 note]] holds author-recorded research on point sets in products of number
-fields and records why it does not extend to arbitrary configurations. It is
-not a claim and does not change the problem's open standing.
+fields and records why it does not extend to arbitrary configurations.
 
-**Proof claims.** The standing is derived from the claim pages in `claims/`:
-every claim is partial, so the problem stays open, and the erdosproblems.com
-label was OPEN. Two accepted partial claims rest on refereed publications: Erdős
-and Fishburn's cases $n=5$ and $n=6$ [ErFi95], on
-[[problems/distance_problems/E0132/claims/1995_06_01_erdos_fishburn|their page]],
-and Clemen, Dumitrescu and Liu's convex and two-layer cases [CDL25], on
-[[problems/distance_problems/E0132/claims/2025_05_07_clemen_dumitrescu_liu|their page]].
-Three pending partial claims are dated notes posted in the erdosproblems.com
-discussion thread: (i)
+**Proof claims.** Three partial claims are dated notes posted in the
+erdosproblems.com discussion thread. (i)
 [[problems/distance_problems/E0132/claims/2026_01_28_zeraoulia|Zeraoulia's page]]
 records Zeraoulia's note of 28 January 2026, which claims to prove the first
 question for $n=7$ by counting and the classification of seven-point
@@ -193,17 +212,38 @@ sets that a bounded number of such sets cover up to $o(n)$ points, and that
 for a set covered by $L$ such sets that number plus one is at least
 $c\,n^{1/64}/(L^{7/8}(\log 2n)^{1/8})$ for an absolute $c>0$, so that it tends
 to infinity when $L=o(n^{1/56}/(\log 2n)^{1/7})$ and all but $o(n)$ points
-are covered. These are partial answers to the second question, which stays
-open for arbitrary planar sets; the proofs are author-recorded in research
-notes. No acceptance
-evidence is documented for any of the six pending claims. One thread post
-has no page: Przemek Chojecki's post of 28 January 2026 gives an argument for
+are covered. These results concern restricted families in the second
+question. The proofs are author-recorded in research notes.
+
+Przemek Chojecki's thread post of 28 January 2026 gives an argument for
 $n=8$, attributed to GPT-5.2, through the classification of eight-point
 four-distance sets, but it is a thread post without a manuscript;
 ienjoymath's thread post of 25 July 2026 says the classification it invokes
 does not exist, while Marchetto's note identifies it as Theorem 1.2(a) of
 Shinohara's 2008 paper, which the library's card records, and notes that the
 post cites no source and exhibits no multiplicity tables.
+
+**Other claims.** On 10 September 2026,
+[[problems/distance_problems/E0132/claims/2026_09_10_thanh|Thanh]]
+claimed a positive answer to the first question for every $n\ge5$ in
+[[../library/distance_problems/thanh_2026_multiplicities_interpoint_distances_planar_point_sets/theorem_17|Theorem 17]].
+Davis and Shi dispute the
+[[../library/distance_problems/thanh_2026_multiplicities_interpoint_distances_planar_point_sets/theorem_15|energy estimate]]
+used for large sets. Two concentric regular polygons give their example.
+On 30 November
+[[problems/distance_problems/E0132/claims/2026_11_30_radoff|Jon Radoff]]
+claimed the
+[[../library/distance_problems/radoff_2026_two_rare_distances_among_eleven_points_plane/theorem|case $n=11$]]
+by exact computation without Wei's classification.
+
+Shi reports a proof of divergence in a 1 December submission for a
+restricted question.
+[[problems/distance_problems/E0132/claims/2026_12_02_mehta|Mehta's preprint]]
+is dated 2 December. On 11 December
+[[problems/distance_problems/E0132/claims/2026_12_11_davis|Davis]]
+claimed a rate by counting edges across many distance graphs together.
+[[problems/distance_problems/E0132/claims/2026_12_13_shi|Shi's combined claim]]
+of 13 December covers both questions without additional hypotheses.
 
 ## Research
 
@@ -217,6 +257,8 @@ records the current arguments, their scope, and the remaining gap.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_132|davis_2026_solved_conjectures / erdos_132]]
 - [[../library/distance_problems/bhowmick_2024_problem_erdos_about_rich_distances/_index|bhowmick_2024_problem_erdos_about_rich_distances]]
 - [[../library/distance_problems/clemen_2025_multiplicities_interpoint_distances/_index|clemen_2025_multiplicities_interpoint_distances]]
 - [[../library/distance_problems/clemen_2025_multiplicities_interpoint_distances/proposition_1_5|clemen_2025_multiplicities_interpoint_distances / proposition_1_5]]
@@ -241,6 +283,15 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/distance_problems/fishburn_1995_convex_polygons_few_intervertex_distances/theorem_3|fishburn_1995_convex_polygons_few_intervertex_distances / theorem_3]]
 - [[../library/distance_problems/mansfield_passant_2022_structural_theorem_sets_few_triangles/_index|mansfield_passant_2022_structural_theorem_sets_few_triangles]]
 - [[../library/distance_problems/mansfield_passant_2022_structural_theorem_sets_few_triangles/theorem_1_6|mansfield_passant_2022_structural_theorem_sets_few_triangles / theorem_1_6]]
+- [[../library/distance_problems/mehta_2026_number_rare_distances_grows_without_bound/_index|mehta_2026_number_rare_distances_grows_without_bound]]
+- [[../library/distance_problems/mehta_2026_number_rare_distances_grows_without_bound/erdos_132_parts_ii|mehta_2026_number_rare_distances_grows_without_bound / erdos_132_parts_ii]]
+- [[../library/distance_problems/mehta_2026_number_rare_distances_grows_without_bound/theorem_1|mehta_2026_number_rare_distances_grows_without_bound / theorem_1]]
+- [[../library/distance_problems/radoff_2026_two_rare_distances_among_eleven_points_plane/_index|radoff_2026_two_rare_distances_among_eleven_points_plane]]
+- [[../library/distance_problems/radoff_2026_two_rare_distances_among_eleven_points_plane/theorem|radoff_2026_two_rare_distances_among_eleven_points_plane / theorem]]
+- [[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/_index|shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132]]
+- [[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/main|shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132 / main]]
+- [[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/theorem_1_1|shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132 / theorem_1_1]]
+- [[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/theorem_1_2|shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132 / theorem_1_2]]
 - [[../library/distance_problems/shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space/_index|shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space]]
 - [[../library/distance_problems/shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space/theorem_1|shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space / theorem_1]]
 - [[../library/distance_problems/shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space/theorem_2|shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space / theorem_2]]
@@ -248,6 +299,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/distance_problems/shinohara_2008_uniqueness_maximum_planar_five_distance_sets/proposition_3_1|shinohara_2008_uniqueness_maximum_planar_five_distance_sets / proposition_3_1]]
 - [[../library/distance_problems/shinohara_2008_uniqueness_maximum_planar_five_distance_sets/theorem_1_1|shinohara_2008_uniqueness_maximum_planar_five_distance_sets / theorem_1_1]]
 - [[../library/distance_problems/shinohara_2008_uniqueness_maximum_planar_five_distance_sets/theorem_1_2|shinohara_2008_uniqueness_maximum_planar_five_distance_sets / theorem_1_2]]
+- [[../library/distance_problems/thanh_2026_multiplicities_interpoint_distances_planar_point_sets/_index|thanh_2026_multiplicities_interpoint_distances_planar_point_sets]]
+- [[../library/distance_problems/thanh_2026_multiplicities_interpoint_distances_planar_point_sets/theorem_15|thanh_2026_multiplicities_interpoint_distances_planar_point_sets / theorem_15]]
+- [[../library/distance_problems/thanh_2026_multiplicities_interpoint_distances_planar_point_sets/theorem_17|thanh_2026_multiplicities_interpoint_distances_planar_point_sets / theorem_17]]
 - [[../library/distance_problems/vesztergombi_1987_large_distances_planar_sets/_index|vesztergombi_1987_large_distances_planar_sets]]
 - [[../library/distance_problems/vesztergombi_1987_large_distances_planar_sets/construction_pp197_198|vesztergombi_1987_large_distances_planar_sets / construction_pp197_198]]
 - [[../library/distance_problems/vesztergombi_1987_large_distances_planar_sets/theorem_p192|vesztergombi_1987_large_distances_planar_sets / theorem_p192]]

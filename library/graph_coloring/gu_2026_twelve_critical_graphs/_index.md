@@ -2,16 +2,20 @@
 name: graph_coloring/gu_2026_twelve_critical_graphs
 title: Twelve-critical graphs with (2/5 + o(1))n^2 edges
 desc: |
-  Records two distinct Zenodo versions of Gu's unreviewed E917 preprint and
-  separates its mathematical and Lean claims from verified credit.
+  Gu claims critical graphs exceeding the proposed edge density at every
+  multiple of three from twelve on. The texts labeled Zenodo v7 differ in
+  the scope of their main theorems.
 license: CC-BY-4.0
 created: 2026-09-07T03:57:03Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-12-21T04:32:33Z
 ---
 
 # Twelve-critical graphs with (2/5 + o(1))n^2 edges
 
 [[graph_coloring/_index|..]]
+
+[[graph_coloring/gu_2026_twelve_critical_graphs/corollary_2_revised|corollary_2_revised]]: Gu claims larger coefficients than Toft's for $k\ge8$ except nine,
+refuting the proposed asymptotic for multiples of three from twelve on.
 
 [[graph_coloring/gu_2026_twelve_critical_graphs/proposition_3|proposition_3]]: From a K5-saturated graph on v >= 5 vertices with maximum degree
 d < v - 1 and an odd h >= 11 with v > 40hd, builds a 12-critical graph on
@@ -25,6 +29,9 @@ vertex for every odd k >= 9, with density (k - 5)/(2(k - 3)); a sketch only.
 [[graph_coloring/gu_2026_twelve_critical_graphs/theorem_1|theorem_1]]: Claims a sequence of 12-critical graphs whose order tends to infinity and
 whose edge count divided by the square of the order tends to 2/5, so that
 f_12(n) is not asymptotic to 3n^2/8; unreviewed preprint.
+
+[[graph_coloring/gu_2026_twelve_critical_graphs/theorem_1_revised|theorem_1_revised]]: Gu claims critical graph sequences with limiting density $(k-4)/(2(k-2))$
+for even $k\ge8$ and $(k-5)/(2(k-3))$ for odd $k\ge9$.
 
 ***
 
@@ -48,7 +55,31 @@ its Zenodo record 22352283 (version v3) had been removed when read on 2026-10-02
 listing no longer includes it, and no page now states its license; the term is
 unstated.
 
-## Reported mathematical scope
+## General theorem in the revised manuscript
+
+The [Zenodo record](https://doi.org/10.5281/zenodo.22569201) as read
+20 December 2026 lists *Dense critical graphs from saturated graphs*,
+creator Anonymous, still v7. It was updated 23 September 2026. Its file
+`erdos-917-dense-critical-graphs.pdf` differs from the held v7. Qiyuan Gu
+identifies his [Hexagon paper](https://hexagonmath.org/abs/2612.00037v1),
+*Dense critical graphs and Erdős Problem 917*, 1 December 2026, as a
+revision of the work at that DOI. Both records give CC BY 4.0, read
+20 December 2026. Neither revision is held.
+
+In both revisions,
+[[graph_coloring/gu_2026_twelve_critical_graphs/theorem_1_revised|Theorem 1]]
+covers every $k\ge8$ and
+[[graph_coloring/gu_2026_twelve_critical_graphs/corollary_2_revised|Corollary 2]]
+compares the coefficients for $k\ne9$. The revised Zenodo paper defines
+the extremal function by edge deletion, while Hexagon requires every
+proper subgraph to be $(k-1)$-colorable. The lower bounds apply to both.
+
+**Read status.** Claims checked for Theorem 1 and Corollary 2 in the
+two revised papers, including the limits and their comparison. The
+corresponding declarations in the revised Zenodo archive were read.
+The proofs were not checked.
+
+## Reported mathematical scope of the held version
 
 The selected manuscript's Theorem 1 (p. 1) claims that some sequence of
 twelve-critical graphs $G_s$ satisfies
@@ -119,8 +150,9 @@ the same or different people.
 
 ## Lean and archive limits
 
-V7 and its Zenodo metadata report a Lean development, a ZIP archive, a GitHub
-commit, a toolchain version, and a `FORMALIZATION.md` file. The pinned ZIP's
+The selected v7 and its Zenodo metadata report a Lean development, a ZIP
+archive, a GitHub commit, a toolchain version, and a `FORMALIZATION.md` file.
+The pinned ZIP's
 static 36-entry listing contains `README.md` but no `FORMALIZATION.md`; this is
 a metadata/archive inconsistency, not a mathematical finding. The ZIP is
 deliberately not adopted into this source home and was not executed or built.
@@ -128,13 +160,11 @@ This filing did not inspect theorem fidelity, verify the claimed placeholder
 or axiom checks, or certify the archive. All such descriptions remain
 manuscript/deposit claims and confer no formalization or proof credit.
 
-**Bears on.** [[../wiki/problems/graph_coloring/E0917/_index|#917]], third
-question: Theorem 1 claims that the proposed asymptotic fails at $k=12$,
-where it predicts $3n^2/8$, and the p. 6 remark sketches limits that, by the
-comparison made here, exceed the proposed coefficient at every multiple of
-$3$ from $12$ on. Both are an
-unreviewed source lead only; neither touches $k=6$.
+**Bears on.** [[../wiki/problems/graph_coloring/E0917/_index|Problem 917]],
+third question. The selected Theorem 1 claims failure of the formula at
+$k=12$, where it predicts $3n^2/8$. The p. 6 remark sketches the more
+general construction made explicit in the revised Theorem 1. Its limits
+exceed the proposed coefficient at every multiple of three from twelve
+on. Neither version treats $k=6$.
 
-Only the edition under an open license is held; the source's other editions are
-not, since no license on record permits their redistribution, and the card cites
-the edition it names above.
+Only the earlier v7 PDF is held.

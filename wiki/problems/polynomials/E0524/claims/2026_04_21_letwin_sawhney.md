@@ -2,7 +2,7 @@
 name: problems/polynomials/E0524/claims/2026_04_21_letwin_sawhney
 title: The almost sure lower envelope of M_n(t)
 desc: |
-  Letwin and Sawhney prove that almost surely the lower envelope of the maximum
+  Letwin and Sawhney claim that almost surely the lower envelope of the maximum
   of a random Littlewood polynomial on $[-1,1]$ is
   $\sqrt n\exp\bigl(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3}\bigr)$, to first order
   in the exponent.
@@ -70,7 +70,23 @@ Gaussian inequality used in Proposition 4.1 and that ChatGPT Codex was used to
 help write the manuscript. The source card is
 [[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/_index|Letwin and Sawhney 2026]].
 
-**Depends on.** No page of this wiki.
+**Depends on.**
+[[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_1|Theorem 1.1]]
+for the inverse normalization and
+[[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_2|Theorem 1.2]]
+for the leading constant of the small-ball estimate.
+
+**Formalization.** On 4 October 2026 peilinliu66-dev posted
+[[../library/polynomials/peilinliu66_dev_2026_erdos_524_compiled_lower_upper_envelopes/erdos_524_complete|a Lean formalization]]
+of the logarithmic lower envelope together with the sharp upper envelope
+for independent uniform signs. Its inverse normalization uses finite
+Gaussian box probabilities. The Lean proof does not identify their
+infimum with the Brownian probability in Theorem 1.1. The
+[[problems/polynomials/E0524/claims/2026_12_08_hoystad|development by Høystad]]
+also states the logarithmic result, by a separate argument with the
+binary expansion in the question. Neither proof was built or replayed here.
+
+**Dating.** The first arXiv version was submitted on 21 April 2026.
 
 **Standing.** Claimed. The paper is an arXiv preprint (v1 submitted
 2026-04-21), not refereed and not registered on the erdosproblems.com

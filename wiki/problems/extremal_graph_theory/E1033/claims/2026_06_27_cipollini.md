@@ -1,7 +1,10 @@
 ---
 name: problems/extremal_graph_theory/E1033/claims/2026_06_27_cipollini
 title: The original butterfly counterexample reported by Ricky Cipollini
-desc: Ricky Cipollini (account rickyc) reported the butterfly counterexample to the proposed constant; a reviewed rational certificate verifies that consequence, while the actual asymptotic constant remains open.
+desc: |
+  Ricky Cipollini (account rickyc) reported the butterfly counterexample to
+  the proposed constant. A reviewed rational certificate verifies that
+  consequence without determining the optimal constant.
 authors:
 - Ricky Cipollini
 status: claimed
@@ -35,8 +38,8 @@ transcript:
 > GPT-5.5 Pro claims to disprove the proposed lower bound with an explicit
 > construction here.
 
-**Covers.** The proposed asymptotic lower bound only. The main question, to
-determine the actual asymptotic constant of $h(n)$, remains open.
+**Covers.** The proposed asymptotic lower bound only. The counterexample
+does not determine the actual asymptotic constant of $h(n)$.
 
 **Depends on.** Nothing in this wiki for the original claim. The local
 verification below supplies a separate exact certificate of its consequence.

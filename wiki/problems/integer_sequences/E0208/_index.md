@@ -9,15 +9,16 @@ tags:
 - Number theory
 status: open
 claim: none
+parts: [i, ii]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 208
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0208/claims/_index|claims/]]: The 3 claim pages of Problem 208, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0208/claims/_index|claims/]]: The 6 claim pages of Problem 208, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -34,13 +35,12 @@ $$
 s_{n+1}-s_n \leq (1+o(1))\frac{\pi^2}{6}\frac{\log s_n}{\log\log s_n}?
 $$
 
-**Status.** Open: Bloom's catalog labeled the problem OPEN (page last edited 19
-October 2025). Neither question is answered. Filaseta and Trifonov (1992) proved
-the first for every $\epsilon>1/5$. Pandey's 2024 preprint claims it for every
-$\epsilon>1/5-\eta$ with some $\eta>0$, as a pending partial claim. Granville
-(1998) proved it for every $\epsilon>0$ under the abc conjecture. The second
-question is open. Erdős's 1951 lower bound shows that its constant $\pi^2/6$
-could not be lowered. The claim pages under claims/ record these results.
+**Status.** Peilin Liu, Max Guillabert and Andrew V. Sutherland each claim
+the first bound for every $\epsilon>0$. Granville proved it assuming abc.
+Filaseta and Trifonov proved it unconditionally for $\epsilon>1/5$, and
+Pandey claims it for $\epsilon>1/5-\eta$ with some $\eta>0$. The second
+question remains open. Erdős's lower bound shows that its constant
+$\pi^2/6$ could not be lowered.
 
 **Source.** [erdosproblems.com/208](https://www.erdosproblems.com/208), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #208,
@@ -59,63 +59,56 @@ https://www.erdosproblems.com/208.
 - [Pa24] Pandey, M., Squarefree numbers in short intervals. arXiv:2401.13981
   (2024).
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/208.lean).
+**Formalization.** The
+[formal-conjectures file of 18 September 2026](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/208.lean)
+states both parts and a variant with the bound $\log s_n$, all with
+`sorry`. Guillabert's Lean development and Sutherland's two bridges
+address `erdos_208.parts.i`.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation).** The two questions above,
-labeled OPEN, page last edited 19 October 2025. The erdosproblems.com
-commentary, in this page's words: Erdős [Er51] proved that infinitely many $n$
-have $s_{n+1}-s_n>(1+o(1))\frac{\pi^2}{6}\frac{\log s_n}{\log\log s_n}$, so the
-bound of the second question, if true, is best possible; in [Er79] Erdős
-suggests that perhaps $s_{n+1}-s_n\ll\log s_n$ but calls himself very
-doubtful of it; Filaseta and Trifonov [FiTr92] proved the upper bound
-$s_n^{1/5+o(1)}$; Pandey [Pa24] lowered the exponent to $1/5-c$ for some
-$c>0$; and Granville [Gr98] derived $s_{n+1}-s_n\ll_\epsilon s_n^\epsilon$
-for every $\epsilon>0$ from the abc conjecture. erdosproblems.com lists Problems
-489 and 145 as related and Problem 1101 as a more general form. No forum claim
-and no AI-assisted result on the problem is recorded.
+**Part (i).** It suffices to find a squarefree integer in
+$(x,x+x^\epsilon]$ for every large integer $x$. Liu and Guillabert
+adapt Granville's argument by using unrefereed estimates from OpenAI
+to bound how many integers in a short block have a large prime square
+divisor. Sutherland claims the gap bound from either of two statements
+in the Alpöge–Anonymous–Claude development. One asserts the existence of a
+squarefree integer in short intervals. The other states convergence of
+the positive moments
+in [[problems/integer_sequences/E0145/_index|Problem 145]]. Bounding a
+single term of the moment of order $1/\epsilon$ at $x=s_n$ would give
+$(s_{n+1}-s_n)^{1/\epsilon}\ll_\epsilon s_n$.
 
-**Claims.** The first question asks for the bound $s_{n+1}-s_n\ll_\epsilon
-s_n^\epsilon$ for every $\epsilon>0$. Unconditionally it is proved for every
-$\epsilon>1/5$ on
-[[problems/integer_sequences/E0208/claims/1992_04_01_filaseta_trifonov|Filaseta and Trifonov's claim page]]
-(J. London Math. Soc. (2) 45 (1992), 215--221, refereed; an accepted partial
-claim), and for every $\epsilon>1/5-\eta$, with an unspecified $\eta>0$, on
-[[problems/integer_sequences/E0208/claims/2024_01_25_pandey|Pandey's claim page]]
-(arXiv:2401.13981, a preprint with no publication record, so a pending
-partial claim). Under the abc conjecture it holds for every $\epsilon>0$ on
-[[problems/integer_sequences/E0208/claims/1998_01_01_granville|Granville's claim page]]
-(Internat. Math. Res. Notices 1998, 991--1009, refereed; an accepted
-conditional claim, which settles no standing). The second question has no
-claim page: Erdős's 1951 theorem is a lower bound for infinitely many $n$,
-which shows that the constant $\pi^2/6$ could not be lowered but answers neither
-question, so it has no claim page; the Richert--Rankin bound $n^{2/9+\epsilon}$
-that [Er79] reports, and the earlier exponents the [FiTr92] card lists, are
-superseded by [FiTr92] and are recorded on the cards only. Bloom's catalog
-labeled the problem OPEN, so the curator's commentary is not acceptance of any
-claim and no page lists `reviewed`; the corpus records no check of any of the
-proofs.
+**Part (ii).** The threshold in (i) can depend on $\epsilon$. The bound
+for each fixed exponent gives no logarithmic estimate. Erdős [Er51]
+proved a
+[[../library/integer_sequences/erdos_1951_problems_results_elementary_number_theory/inequality_20|lower bound]]
+of $(1+o(1))(\pi^2/6)\log s_n/\log\log s_n$ along a subsequence.
+In [Er79] he suggested the weaker upper bound $O(\log s_n)$ but expressed
+doubt about it. erdosproblems.com also lists Problem 489 as related and
+Problem 1101 as a generalization.
 
-**Formal statement.** The formal-conjectures file at its revision of
-2026-09-18
-([208.lean](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/208.lean))
-states both questions as separate parts and the $\log s_n$ bound as a
-variant, all with `sorry` and the category `research open`, and names no
-formal proof.
+The reading covers the erdosproblems.com commentary, formal-conjectures,
+the library cards of [Er51], [Er79], [FiTr92] and [Pa24], Liu's notes
+and the cited Lean statements and reports through 2026-12-20.
+The account of [Gr98] rests on the commentary and publisher's record.
+No proof was independently checked or replayed here.
 
-**Search scope.** The erdosproblems.com problem page and the
-formal-conjectures file at the revision above; the library cards of [Er51],
-[Er79], [FiTr92] and [Pa24]; the publishers' records of [FiTr92] and [Gr98]
-and the arXiv record of [Pa24]. No wider literature search is recorded, and
-the openness of the two questions rests on the erdosproblems.com label and these
-sources.
+## Known Results
 
-**Remaining gaps.** The first question for $\epsilon\le1/5-\eta$ without a
-hypothesis, and the second question entirely. The library holds no copy of
-[Gr98], whose result this page records from the erdosproblems.com commentary and
-the publisher's record.
+- [[problems/integer_sequences/E0208/claims/1992_04_01_filaseta_trifonov|Filaseta and Trifonov 1992]]
+  proved $s_{n+1}-s_n\ll s_n^{1/5}\log s_n$.
+- [[problems/integer_sequences/E0208/claims/1998_01_01_granville|Granville 1998]]
+  proved (i) assuming the abc conjecture.
+- [[problems/integer_sequences/E0208/claims/2024_01_25_pandey|Pandey 2024]]
+  claims an exponent $1/5-\eta$ for some $\eta>0$.
+- [[problems/integer_sequences/E0208/claims/2026_12_12_liu|Liu, 12 December 2026]]
+  claims (i) using finite differences and effective abc.
+- [[problems/integer_sequences/E0208/claims/2026_12_12_guillabert|Guillabert, 12 December 2026]]
+  claims (i) in Lean via the joint radical bound.
+- [[problems/integer_sequences/E0208/claims/2026_12_16_sutherland|Sutherland, 16 December 2026]]
+  claims (i) from either of two results in the Alpöge–Anonymous–Claude
+  development.
 
 The author-recorded [[research/covering_prime_interfaces/density_quantifiers|density and threshold comparison]] gives the precise implication of the available density or bound, with its remaining uniformity gap. It does not change the problem's standing.
 
@@ -132,6 +125,16 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1951_problems_results_elementary_number_theory/inequality_20|erdos_1951_problems_results_elementary_number_theory / inequality_20]]
 - [[../library/integer_sequences/filaseta_1992_gaps_between_squarefree_numbers_ii/_index|filaseta_1992_gaps_between_squarefree_numbers_ii]]
 - [[../library/integer_sequences/filaseta_1992_gaps_between_squarefree_numbers_ii/theorem|filaseta_1992_gaps_between_squarefree_numbers_ii / theorem]]
+- [[../library/integer_sequences/guillabert_2026_crx_erdos_208/_index|guillabert_2026_crx_erdos_208]]
+- [[../library/integer_sequences/guillabert_2026_crx_erdos_208/erdos_208_parts_i|guillabert_2026_crx_erdos_208 / erdos_208_parts_i]]
 - [[../library/number_theory/erdos_1979_unconventional_problems_number_theory_math_mag/_index|erdos_1979_unconventional_problems_number_theory_math_mag]]
+- [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_145_theorem_1|liu_2026_number_theory_notes / erdos_145_theorem_1]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_208_part_i|liu_2026_number_theory_notes / erdos_208_part_i]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_145_moment_rate|sutherland_2026_verification_alpoge_anonymous_claude / erdos_145_moment_rate]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_208_of_moments|sutherland_2026_verification_alpoge_anonymous_claude / erdos_208_of_moments]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_208_part_i|sutherland_2026_verification_alpoge_anonymous_claude / erdos_208_part_i]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_208_short_intervals|sutherland_2026_verification_alpoge_anonymous_claude / erdos_208_short_intervals]]
 
 <!-- END problem library links -->

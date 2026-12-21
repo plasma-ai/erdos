@@ -11,14 +11,15 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T00:09:57Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 1131
 
 [[problems/polynomials/_index|..]]
 
-[[problems/polynomials/E1131/claims/_index|claims/]]: The 2 claim pages of Problem 1131, one per claimant's result; the problem's standing derives from them.
+[[problems/polynomials/E1131/claims/_index|claims/]]: The 3 claim pages of Problem 1131, one per claimant's result; the problem's
+standing derives from them.
 
 ***
 
@@ -42,22 +43,15 @@ $$
 \min I =2-(1+o(1))\frac{1}{n}?
 $$
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited
-2026-01-23). Two partial claims are recorded, one pending and one accepted.
-[[problems/polynomials/E1131/claims/2026_04_26_price|Price 2026]], posted in the
-discussion thread on 2026-04-26, credits GPT-5.5 Pro with a disproof of the
-displayed asymptotic $\min I=2-(1+o(1))/n$. It does not determine the minimal
-value of $I$.
-[[problems/polynomials/E1131/claims/2026_12_01_plasma_ai|Plasma AI's Lean proof]],
-public since 2026-12-01, proves
-$n(2-\min I)\to\Gamma(1/4)^4/(16\pi^2)=1.0942\ldots$, which answers the second
-question no and gives the minimal value to first order in $1/n$, not exactly.
-That limit was proved on paper in two manuscripts of October 2026, so the claim
-is a formalization of their result. It is accepted: this corpus built the Lean
-proof and replayed it in the kernel on 2026-12-02, and a graded statement review
-found that the Lean statements say what the claim says. The thread's other
-postings are recorded under Current assessment, with the reasons they are not
-claims.
+**Status.** The exact minimum remains open in this record. The proposed
+asymptotic is false.
+[[problems/polynomials/E1131/claims/2026_04_26_price|Price]]
+posted a disproof claim in April 2026. Two October manuscripts state the
+sharp first-order asymptotic, and
+[[problems/polynomials/E1131/claims/2026_12_01_plasma_ai|Plasma AI's Lean proof]]
+establishes $n(2-\min I)\to\Gamma(1/4)^4/(16\pi^2)=1.0942\ldots$.
+[[problems/polynomials/E1131/claims/2026_12_04_arun|Arun]]
+claims a disproof using a specific family of nodes.
 
 **Source.** [erdosproblems.com/1131](https://www.erdosproblems.com/1131),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1131,
@@ -86,7 +80,8 @@ of 23 July 2026 by another author, linked from the card, states that the scaled
 defect does not tend to $1$; it was opened at its final statements and not
 built. On 2026-10-07 the community database listed the problem as unformalized
 and no formal-conjectures statement file existed for it; neither was read
-again.
+again. Arun's Lean file covers arithmetic steps in his construction. It
+does not formalize the asymptotic estimate.
 
 ## Current assessment
 
@@ -106,18 +101,17 @@ $$
 the upper bound attained at the roots of the integral of the Legendre
 polynomial.
 
-**Standing.** Open, with one pending and one accepted partial claim.
+**The proposed coefficient.**
 [[problems/polynomials/E1131/claims/2026_04_26_price|Price 2026]], a write-up
 posted in the erdosproblems.com discussion thread on 2026-04-26, credits GPT-5.5
 Pro with a disproof of the displayed asymptotic; a reply by Nat Sothanaphan on
 2026-04-27 reports that a standard check found no issues, and the
 erdosproblems.com label was unchanged. The claim would answer the second
-question no and leaves the first open, so the problem derives no settled
-standing from it. The numerical study of Brutman and Toledano [BrTo97], raised
-in the thread on 2026-04-07 and again in the reply of 2026-04-27, had earlier
-pointed against the asymptotic; a thread comment of 2026-08-14 reports its
-estimate of the limit of $n(2-\min I)$ as about $1.094$. Numerical evidence is
-not a proof, so [BrTo97] is cited and not paged as a claim.
+question no and leaves the first open. The numerical study of Brutman and
+Toledano [BrTo97], raised in the thread on 2026-04-07 and again in the
+reply of 2026-04-27, had earlier pointed against the asymptotic. A thread
+comment of 2026-08-14 reports its estimate of the limit of $n(2-\min I)$
+as about $1.094$. The study offers numerical evidence only.
 
 **Rafik's manuscript, not paged as a claim.** Zeraoulia Rafik announced in
 the thread on 2026-01-10 a manuscript, *Asymptotics of Erdős's $L^2$
@@ -166,6 +160,14 @@ construction of the minimum for each $n$ and a Lean proof; it was not opened
 here, and it is the only work named on this page that addresses the exact
 minimal value.
 
+**A specific perturbation.**
+[[../library/polynomials/arun_2026_unconditional_disproof_erdos_problem_1131/theorem_1|Arun's Theorem 1]]
+claims that at the zeros of $P_n-\tfrac89 P_{n-2}-\tfrac19 P_{n-4}$,
+where the $P_j$ are Legendre polynomials, the lower limit of $n(2-I)$
+is at least $3-(73/24)\arctan(3/4)=1.04268\ldots$. Arun uses orthogonality
+and uniform asymptotics for the interior roots. This would also exclude
+coefficient $1$, without giving the sharp constant.
+
 **Lean coverage.** Plasma AI's development proves the five theorems the
 Formalization paragraph lists. This corpus built it on its pinned toolchain, ran
 Comparator and replayed the five theorems from an empty kernel environment on
@@ -187,8 +189,10 @@ the problem. Price's write-up was read from its link on 2026-10-14
 ([[../library/polynomials/price_2026_perturbed_lobatto_nodes/_index|its card]]).
 On 2026-12-02 the two October manuscripts and the July Lean file were opened
 at the places the source card names; no search was made that day, and the
-works of 2026 named above are those Plasma AI's README lists. No proof is
-compiled in this wiki.
+works discussed there are those Plasma AI's README lists. The
+erdosproblems.ai submission of 4 December, Theorem 1 of Arun's paper and
+selected Lean statements were read on 20 December 2026. Arun's proof
+was not verified here.
 
 **A deduction and its scope.**
 [[research/erdos_1131/symmetric_four_node_test|An exact four-node integral comparison]] gives the author-recorded
@@ -201,6 +205,8 @@ argument and source boundaries: a rational symmetric node choice improves on the
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/polynomials/arun_2026_unconditional_disproof_erdos_problem_1131/_index|arun_2026_unconditional_disproof_erdos_problem_1131]]
+- [[../library/polynomials/arun_2026_unconditional_disproof_erdos_problem_1131/theorem_1|arun_2026_unconditional_disproof_erdos_problem_1131 / theorem_1]]
 - [[../library/polynomials/erdos_1961_problems_results_interpolation_ii/_index|erdos_1961_problems_results_interpolation_ii]]
 - [[../library/polynomials/erdos_1961_problems_results_interpolation_ii/theorem_4|erdos_1961_problems_results_interpolation_ii / theorem_4]]
 - [[../library/polynomials/erdos_1967_problems_results_convergence_divergence_properties_lagrange/_index|erdos_1967_problems_results_convergence_divergence_properties_lagrange]]

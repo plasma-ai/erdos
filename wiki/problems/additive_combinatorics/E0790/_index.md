@@ -4,13 +4,14 @@ title: Problem 790
 desc: |
   Estimates $l(n)$, the size of the largest subset guaranteed inside any $n$
   integers in which no element equals the sum of two or more other distinct
-  elements. Known bounds are $(n\log n/\log\log n)^{1/2}\ll l(n)\ll n/\log n$.
+  elements. Korsky claims $l(n)\gg n/(\log n)^2$, which would exclude
+  every fixed power saving.
 tags:
 - Additive combinatorics
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-20T02:30:28Z
 ---
 
 # Problem 790
@@ -62,13 +63,10 @@ bound $l(n)\ll n(\log\log n)^{-1/2}$ had already answered in the negative, and
 the 1975 upper bound answers again. The erdosproblems.com source keys are [Er65,
 p. 188], [Er73, p. 130] and [Va99, 1.22].
 
-**Status.** Claimed: a full proof claim by Samuel Korsky on the
-erdosproblems.com tab (13 September 2026), declaring the use of GPT Astra,
-claims $l(n)\gg n/(\log n)^2$, which would answer the second displayed question
-no. It is recorded as a pending claim on
-[[problems/additive_combinatorics/E0790/claims/2026_09_13_korsky|its claim page]].
-The erdosproblems.com label was OPEN on 2026-09-18 and on 2026-10-06. The
-erdosproblems.com commentary does not mention the claim.
+**Status.** Choi, Komlós and Szemerédi proved $l(n)/\sqrt n\to\infty$.
+Samuel Korsky claims $l(n)\gg n/(\log n)^2$. This would give a negative
+answer to the second question, since for every fixed $c>0$ the claimed
+lower bound eventually exceeds $n^{1-c}$.
 
 The bounds in hand come from the Theorem of Choi, Komlós and Szemerédi (Trans.
 Amer. Math. Soc. 212 (1975), refereed), an accepted partial claim on
@@ -147,14 +145,10 @@ https://www.erdosproblems.com/790, accessed 2026-09-18.
   that $l(n)=o(n)$. Not held; listed as references 2 and 4 of [CKS75] and
   in the Additions of [Er65].
 
-**Formalization.** None in formal-conjectures: google-deepmind/formal-conjectures
-had no file `ErdosProblems/790.lean` on 2026-09-18, nor on 2026-10-07, and
-the erdosproblems.com indicator read "Formalised statement? No (create one)" on
-2026-09-18 and on 2026-10-06. The community database (teorth/erdosproblems)
-recorded, on 2026-09-18, the problem open (last update 31 August 2025), the
-statement not formalized and an OEIS entry marked "possible". The
-third-party Lean formalization of the tab's claim is described under "The
-2026 claim" below and linked from its claim page.
+**Formalization.** HongJin HE and, separately, Jensen Kohlmeyer and Liam
+Kruer give Lean formalizations of Korsky's lower bound and its answers to
+both questions. The formal-conjectures directory had no file for the
+problem on 7 October 2026.
 
 ## Current assessment
 
@@ -238,17 +232,12 @@ distances to each element, so that an additive relation confines each point
 to avoid $O(\log^2n)$ dyadic intervals, and a random selection of intervals
 gives a sum-free subset of the expected size. The claimant's note leaves it
 to taste whether a result that still leaves a logarithmic gap between the
-bounds counts as a full resolution. The write-up is a document on a
-file-sharing service, linked from the claim page; the
-claim thread carries a third-party Lean formalization of the claim
-(2026-10-05), whose two authors state that the mathematics is entirely the
-claimant's, that the development was produced with the assistance of Claude
-(Anthropic), and that it is sorry-free with standard axioms only; this
-corpus has not built or audited it, so it gives no `formalized` evidence; the
-erdosproblems.com label and commentary do not adopt the claim. If accepted, it
-would answer the second displayed question in the negative ($l(n)\ge n^{1-o(1)}$
-contradicts $l(n)<n^{1-c}$); on 2026-10-06 the erdosproblems.com label was OPEN,
-its commentary did not mention the claim, and no acceptance was on record.
+bounds counts as a full resolution. In
+[[../library/ramsey_theory/he_2026_erdos_lean/erdos_790|HE's formalization]],
+averaging over colorings of the dyadic intervals gives the explicit
+constant $1/1024$ for $n\ge2$. Kohlmeyer and Kruer also state
+$\log l(n)/\log n\to1$. Either lower bound would rule out every fixed power
+saving in the second question.
 
 **Search scope.** None of the routes below found a
 refereed improvement of either bound of [CKS75], a review of the tab's
@@ -265,17 +254,18 @@ claim, or a second source for Choi's $(1+c)n^{1/2}$ in that form.
 - Crossref: the record of [CKS75].
 - The primary sources: [CKS75] pp. 307--308 and 312--313, [Er65] pp. 188 and
   190, [Er73] pp. 129--130 and [Va99] item 1.22.
+- HE's Lean statement and main theorem and the Justin Sun Prize submission
+  of Kohlmeyer and Kruer, read 20 December 2026.
 
 Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Ch73] (both
 papers), Cantor's paper "to appear" cited by [CKS75].
 
-**Remaining gaps.** (1) The second displayed question is open, and the order of
-$l(n)$ is unknown between $\sqrt{n\log n/\log\log n}$ and $n/\log n$. (2) Choi's
-1973 lower bound is second-hand, and its two reports disagree on the constant
-($(1+c)$ in [Er73], $35/36$ in the zbMATH review); the 1973 papers are not held.
-(3) The tab's full claim has no independent review, and its third-party Lean
-formalization is unbuilt by this corpus; its claim page records both. (4)
-Neither proof of [CKS75] is reviewed in this corpus.
+**Remaining gaps.** The refereed bounds alone leave the second question
+open. Choi's 1973 lower bound is known here second-hand, and its two
+reports disagree on the constant ($(1+c)$ in [Er73], $35/36$ in the
+zbMATH review). No independent review of Korsky's claim was found.
+Neither Lean formalization has been built here, and the proofs in
+[CKS75] were not reviewed here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -294,5 +284,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/erdos_1973_problems_results_combinatorial_number_theory/section_9|erdos_1973_problems_results_combinatorial_number_theory / section_9]]
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/problem_1_22|various_1999_some_pauls_favorite_problems / problem_1_22]]
+- [[../library/ramsey_theory/he_2026_erdos_lean/_index|he_2026_erdos_lean]]
+- [[../library/ramsey_theory/he_2026_erdos_lean/erdos_790|he_2026_erdos_lean / erdos_790]]
 
 <!-- END problem library links -->

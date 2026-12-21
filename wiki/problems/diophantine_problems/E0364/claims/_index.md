@@ -1,10 +1,12 @@
 ---
 name: problems/diophantine_problems/E0364/claims
-desc: The 4 claim pages of Problem 364, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 5 claim pages of Problem 364, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:40:53Z
 ---
 
 # problems/diophantine_problems/E0364/claims
@@ -27,5 +29,9 @@ Chan and She left open. The result is partial and leaves the question open.
 $x^n-1=q_1^3y^2$, $x^n$, $x^n+1=q_2^3z^2$ with $q_1,q_2$ prime and $n\ge5$
 built from primes $p\equiv5\pmod8$. This is a partial no, and it is
 unrefereed.
+
+[[problems/diophantine_problems/E0364/claims/2026_12_15_openai|2026_12_15_openai]]: OpenAI claims that a progression of three powerful positive integers cannot
+have step one or two. The account dawncx0825 gives a Lean formalization
+for step one.
 
 ***

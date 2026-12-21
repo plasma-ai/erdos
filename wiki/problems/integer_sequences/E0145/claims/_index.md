@@ -1,10 +1,10 @@
 ---
 name: problems/integer_sequences/E0145/claims
-desc: The 5 claim pages of Problem 145, one per claimant's result; the problem's standing derives from them.
+desc: The 11 claim pages of Problem 145, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/integer_sequences/E0145/claims
@@ -26,12 +26,36 @@ refereeing of the volume is on record, so the claim is pending.
 
 [[problems/integer_sequences/E0145/claims/1998_01_01_granville|1998_01_01_granville]]: Granville's 1998 paper derives from the abc conjecture the asymptotic,
 predicted by Erdős, for every moment of the gaps between consecutive
-squarefree numbers. The abc conjecture is unproven, so the page derives
-nothing for the problem's standing.
+squarefree numbers. This result is conditional on abc.
 
 [[problems/integer_sequences/E0145/claims/2023_10_12_chan|2023_10_12_chan]]: Chan's Theorem 1 of 2023 proves the asymptotic for the $\alpha$-th moment of
 the gaps between consecutive squarefree numbers for every $0\le\alpha<3.75$,
 the widest unconditional range. It is refereed and appeared in Mosc. J. Comb.
 Number Theory.
+
+[[problems/integer_sequences/E0145/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims a finite positive limit for each nonnegative real
+moment of squarefree gaps. His note gives an entire function for joint
+moments in short intervals. His Lean theorem states existence of each
+single-gap limit.
+
+[[problems/integer_sequences/E0145/claims/2026_12_13_an|2026_12_13_an]]: An Xiru claims convergence for every nonnegative real moment of the
+gaps between squarefree numbers, using a bound for the tail of each
+integer moment.
+
+[[problems/integer_sequences/E0145/claims/2026_12_13_dumbjack|2026_12_13_dumbjack]]: Hong Haomiao's repository claims convergence for every nonnegative real
+exponent by applying a formalization of Granville's implication to
+OpenAI's Lean abc theorem. Hong is the maintainer and disclaims personal
+authorship of the reasoning and proof code.
+
+[[problems/integer_sequences/E0145/claims/2026_12_13_guillabert|2026_12_13_guillabert]]: Max Guillabert claims convergence of the moment of every nonnegative
+real order for squarefree gaps. His Lean proof adapts Granville's
+argument using OpenAI's joint radical bound.
+
+[[problems/integer_sequences/E0145/claims/2026_12_15_jenw1n|2026_12_15_jenw1n]]: Conjectures.io reports a Lean proof for every nonnegative real moment of
+squarefree gaps from the account of Liam Kruer and Jensen Kohlmeyer.
+
+[[problems/integer_sequences/E0145/claims/2026_12_16_alpoge_claude|2026_12_16_alpoge_claude]]: A rate for positive moments in the Alpöge–Anonymous–Claude Lean
+development gives the full limit in Andrew V. Sutherland's bridge,
+including the zero exponent and real cutoffs.
 
 ***

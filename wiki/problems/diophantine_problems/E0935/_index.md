@@ -13,17 +13,18 @@ parts:
 - upper_bound
 - limsup
 - limit
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T03:21:58Z
 ---
 
 # Problem 935
 
 [[problems/diophantine_problems/_index|..]]
 
-[[problems/diophantine_problems/E0935/claims/_index|claims/]]: The 1 claim page of Problem 935, one per claimant's result; the problem's standing derives from them.
+[[problems/diophantine_problems/E0935/claims/_index|claims/]]: The 7 claim pages of Problem 935, one per claimant's result; the problem's
+standing derives from them.
 
 ***
 
@@ -55,7 +56,10 @@ $$
 \lim_{n\to \infty}\frac{Q_2(n(n+1)\cdots(n+\ell))}{n^{\ell+1}}=0?
 $$
 
-**Status.** Open.
+**Status.** Peilin Liu and Steven Kearney each claim affirmative answers to
+all three questions. Their upper bounds draw on OpenAI's work on abc and
+Vojta's conjecture. Wouter van Doorn and Terence Tao gave a Pell
+construction for the infinite limsup.
 
 **Source.** [erdosproblems.com/935](https://www.erdosproblems.com/935), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #935,
@@ -70,36 +74,89 @@ https://www.erdosproblems.com/935.
 - [Fe26] T. Feng et al, Semi-Autonomous Mathematics Discovery with Gemini: A
   Case Study on the Erdős Problems. arXiv:2601.22401 (2026).
 
-**Formalization.** None recorded.
+**Formalization.** The Lean developments of
+[[problems/diophantine_problems/E0935/claims/2026_12_12_liu|Liu]]
+and
+[[problems/diophantine_problems/E0935/claims/2026_12_12_kearney|Kearney]]
+state all three assertions. The separate proofs of individual parts are
+listed below.
 
 ## Current assessment
 
-The problem asks three questions, recorded as the parts `upper_bound` (whether
-$Q_2(n(n+1)\cdots(n+\ell))<n^{2+\epsilon}$ for every $\epsilon>0$ once $n$ is
-large), `limsup` (whether the ratio to $n^2$ is unbounded for $\ell\geq 2$)
-and `limit` (whether the ratio to $n^{\ell+1}$ tends to $0$ for
-$\ell\geq 2$). Erdős [Er76d] wrote that a proof, if the answer is yes, would
-be very difficult. erdosproblems.com notes that a theorem of Mahler gives a
-limsup of at least $1$ for the ratio to $n^2$ for every $\ell\geq 1$, and that
-each question can be asked with $Q_r$, the part made of prime powers with
-exponent at least $r$, in place of $Q_2$.
+Put $M=n(n+1)\cdots(n+\ell)$. For $\ell\ge2$, the first two questions
+ask whether every power $n^{2+\epsilon}$ with $\epsilon>0$ eventually
+bounds $Q_2(M)$ while every constant multiple of $n^2$ fails to do so.
+The third would follow from the first with $\epsilon=1/2$, since then
+$Q_2(M)/n^{\ell+1}$ would eventually be below $n^{-1/2}$.
 
-The second question is answered yes by a Pell construction. Wouter van Doorn
-posted it on 20 November 2025 as a comment on the erdosproblems.com thread for
-[[problems/arithmetic_functions/E0367/_index|Problem 367]], whose question is
-the same up to constants; a thread comment gets no claim page, and the Lean
-formalization of that comment posted on the same thread on 22 November 2025,
-produced with Aristotle, is context, not built here. The same construction,
-found by the Gemini-based agent Aletheia, is the claimed partial page
-[[problems/diophantine_problems/E0935/claims/2026_01_29_feng|Feng and coauthors 2026]].
-Bloom's catalog labeled the problem OPEN while crediting the construction with
-the second part, and the preprint has no journal publication, so the claim stays
-claimed.
+The common estimate behind the proposed upper bounds of Liu and Kearney
+is $Q_2(M)\operatorname{rad}(M)^2\le M^2$, where the radical multiplies
+the distinct prime divisors. It holds prime by prime. An exponent $e=1$
+contributes $2$ on each side, and $e\ge2$ gives $e+2\le2e$. Thus it would
+suffice to have $\operatorname{rad}(M)\gg_{\ell,\delta}n^{\ell-\delta}$
+for each $\delta>0$. Liu invokes a bound for moving binary forms and
+Kearney applies abc to polynomial values a fixed distance apart. These
+arguments draw on unrefereed work. The Pell constructions for the infinite
+limsup are independent of that input.
 
-Remark 4.2 of the same preprint states, without proof, that the abc conjecture
-implies a yes to the third question. That conditional statement decides no
-part of the problem and gets no claim page. The first and third questions are
-open.
+The assessment through 20 December 2026 covers the cited notes, Lean
+sources, release records and Palomar entries. The Lean statements and
+selected proof steps were read without a build, replay or independent
+proof review.
+
+## Known Results
+
+Erdős [Er76d] wrote that a proof of the first assertion would be very
+difficult. The remarks at erdosproblems.com, read on 4 September 2026,
+credit a theorem of Mahler with a limsup of at least $1$ for every
+$\ell\ge1$. They also ask the analogous questions with $Q_r$, retaining
+the prime powers of exponent at least $r$.
+
+On 20 November 2025 Wouter van Doorn posted a Pell construction and Terence
+Tao supplied the divisibility argument on the thread for
+[[problems/arithmetic_functions/E0367/claims/2025_11_20_van_doorn|Problem 367]].
+They claim that the product of three powerful parts is at least
+$c n^2\log n$ infinitely often for some $c>0$. This product divides
+$Q_2(M)$ for $\ell\ge2$. A Lean formalization of the unbounded ratio,
+produced with Aristotle, appeared on 22 November.
+[[problems/diophantine_problems/E0935/claims/2026_01_29_feng|Feng and coauthors]]
+report Aletheia's rediscovery of the Pell construction. With
+$x^2-8y^2=1$ they take $n=8y^2$, so $n$ and $n+1$ are powerful, and
+arrange for $n+2$ to have an arbitrarily large square divisor. Their
+Remark 4.2 states without proof that abc implies the third assertion.
+[[problems/diophantine_problems/E0935/claims/2026_11_01_veljjanoski|Daniel Veljjanoski]]
+claims a Lean proof of the infinite limsup using $n=x-1$ and forcing
+large powers of $3$ into $x$.
+
+For the third question, a
+[Left to Solve contribution](https://github.com/lefttosolve2/open-math-agents/blob/8afb54f7fbd1707e55a938c10322e1ec0c97665f/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.lean)
+dated 4 December 2026 applies abc to $1+n(n+2)=(n+1)^2$ for the
+three-factor case of the limit. On 8 December Mark Vladimir Prizmic and
+Max Guillabert each gave Lean deductions of (i) and (iii) assuming abc.
+
+Four works dated 12 December 2026 claim the upper bounds without an abc
+hypothesis.
+
+- [[problems/diophantine_problems/E0935/claims/2026_12_12_liu|Peilin Liu]]
+  claims all three parts. His upper bound allows a fixed number of
+  distinct shifts in $[0,H]$ with $\log(1+H)=o(\log n)$. His Lean proof
+  uses OpenAI's bound for linear forms for a fixed consecutive block.
+- [[problems/diophantine_problems/E0935/claims/2026_12_12_prizmic|Mark Vladimir Prizmic]]
+  claims (i) and (iii) from OpenAI's Lean abc theorem. For (iii) he
+  extends the three-factor case by adjoining one factor at a time.
+- [[problems/diophantine_problems/E0935/claims/2026_12_12_kearney|Steven Kearney]]
+  claims all three parts. He combines his polynomial argument for (i)
+  with Veljjanoski's proof for (ii) and work from Left to Solve for (iii).
+- [[problems/diophantine_problems/E0935/claims/2026_12_12_guillabert|Max Guillabert]]
+  claims (i) and (iii) using OpenAI's Lean abc theorem. Like Prizmic he
+  uses products over alternating shifts for the radical estimate.
+
+In his edition dated 16 December 2026,
+[[problems/diophantine_problems/E0935/claims/2026_12_16_alpoge_claude_sutherland|Andrew Sutherland]]
+claims (i) from a bound in the Alpöge–Anonymous–Claude development for
+the product of the individual powerful parts. For a fixed block the
+powerful part of the product is at most a constant times that product of
+parts, since only primes at most $\ell$ can divide two entries.
 
 ## Scoped deduction
 
@@ -117,7 +174,28 @@ This author reconstruction changes no source claim's standing.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/diophantine_problems/guillabert_2026_crx_erdos_935/_index|guillabert_2026_crx_erdos_935]]
+- [[../library/diophantine_problems/guillabert_2026_crx_erdos_935/erdos_935_parts_i|guillabert_2026_crx_erdos_935 / erdos_935_parts_i]]
+- [[../library/diophantine_problems/guillabert_2026_crx_erdos_935/erdos_935_parts_iii|guillabert_2026_crx_erdos_935 / erdos_935_parts_iii]]
+- [[../library/diophantine_problems/kearney_2026_open_math_agents/_index|kearney_2026_open_math_agents]]
+- [[../library/diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_i|kearney_2026_open_math_agents / erdos_935_parts_i]]
+- [[../library/diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_ii|kearney_2026_open_math_agents / erdos_935_parts_ii]]
+- [[../library/diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_iii|kearney_2026_open_math_agents / erdos_935_parts_iii]]
+- [[../library/diophantine_problems/veljjanoski_2026_erdos_935_powerful_parts_products_consecutive_integers/_index|veljjanoski_2026_erdos_935_powerful_parts_products_consecutive_integers]]
+- [[../library/diophantine_problems/veljjanoski_2026_erdos_935_powerful_parts_products_consecutive_integers/erdos_935_parts_ii|veljjanoski_2026_erdos_935_powerful_parts_products_consecutive_integers / erdos_935_parts_ii]]
 - [[../library/distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/_index|feng_2026_semi_autonomous_mathematics_discovery_gemini_case]]
 - [[../library/distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p22|feng_2026_semi_autonomous_mathematics_discovery_gemini_case / solution_p22]]
+- [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/_index|kearney_2026_radicals_gaps_and_consecutive_products]]
+- [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/theorem_4|kearney_2026_radicals_gaps_and_consecutive_products / theorem_4]]
+- [[../library/factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/_index|prizmic_2026_erdos_problem_373_abc_consequences_lean]]
+- [[../library/factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/erdos_935|prizmic_2026_erdos_problem_373_abc_consequences_lean / erdos_935]]
+- [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_935|liu_2026_number_theory_notes / erdos_935]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_935_parts_i|liu_2026_number_theory_notes / erdos_935_parts_i]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_935_parts_ii|liu_2026_number_theory_notes / erdos_935_parts_ii]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_935_parts_iii|liu_2026_number_theory_notes / erdos_935_parts_iii]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_935_theorem_2|liu_2026_number_theory_notes / erdos_935_theorem_2]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_935|sutherland_2026_verification_alpoge_anonymous_claude / erdos_935]]
 
 <!-- END problem library links -->

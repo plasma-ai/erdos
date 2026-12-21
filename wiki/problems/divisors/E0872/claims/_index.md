@@ -1,10 +1,12 @@
 ---
 name: problems/divisors/E0872/claims
-desc: The 2 claim pages of Problem 872, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 5 claim pages of Problem 872, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:37:55Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/divisors/E0872/claims
@@ -20,5 +22,16 @@ prompting, and the erdosproblems.com remarks note it.
 length $L(n)$ of the game is $o(n)$, so neither displayed question has a
 positive answer. It was produced with an AI research system and a Lean
 project, and posted as a forum proof claim.
+
+[[problems/divisors/E0872/claims/2026_12_03_takeyama|2026_12_03_takeyama]]: Keito Takeyama claims a strategy giving $L(n)=o(n)$ in the game with
+Prolonger first. The Lean file states both threshold disproofs.
+
+[[problems/divisors/E0872/claims/2026_12_08_buddhdev|2026_12_08_buddhdev]]: Buddhdev claims quantitative sublinear bounds for either starting
+player. The registered Lean statements give weaker estimates than the
+computer-assisted argument. Neither determines the order of growth.
+
+[[problems/divisors/E0872/claims/2026_12_13_wijaya|2026_12_13_wijaya]]: Wijaya claims that for each integer $K\ge2$, the game with Prolonger
+first lasts at most $8n/K$ moves for all sufficiently large $n$ under
+optimal play.
 
 ***

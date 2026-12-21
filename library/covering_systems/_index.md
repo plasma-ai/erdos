@@ -3,7 +3,7 @@ name: covering_systems
 title: "Covering Systems"
 desc: "Sources filed under Covering Systems, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-20T02:37:44Z
 ---
 
 # Covering Systems
@@ -106,6 +106,10 @@ application to b-Sierpiński numbers.
 [[covering_systems/harrington_sun_wong_2022_covering_systems_odd_moduli/_index|harrington_sun_wong_2022_covering_systems_odd_moduli/]]: Studies covering systems with odd moduli when one odd prime may repeat,
 proving square-free reduction and explicit multiplicity bounds for 7, 11,
 and large primes.
+
+[[covering_systems/heugh_2026_erdos_problem_274_proposed_proof_herzog_schonheim_conjecture/_index|heugh_2026_erdos_problem_274_proposed_proof_herzog_schonheim_conjecture/]]: Aydin Heugh announces a computer-assisted proof that every finite partition of
+a group into at least two cosets repeats an index. Access to the manuscripts
+and computations is restricted.
 
 [[covering_systems/ho_2026_non_intersecting_arithmetic_progressions_spread_cores/_index|ho_2026_non_intersecting_arithmetic_progressions_spread_cores/]]: Ho proves the sharp logarithmic scales for the number of disjoint
 progressions with bounded moduli and their reciprocal sums above a cutoff.
@@ -218,6 +222,8 @@ Explicit links to this subject's problems support these cross-references.
 - [[additive_combinatorics/erdos_1957_unsolved_problems/_index|erdos_1957_unsolved_problems]]
   - [[../wiki/problems/covering_systems/E0002/_index|E0002]]
   - [[../wiki/problems/covering_systems/E0007/_index|E0007]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/covering_systems/E1189/_index|E1189]]
 - [[group_theory/akman_sissokho_2025_steiner_coset_partitions_groups/_index|akman_sissokho_2025_steiner_coset_partitions_groups]]
   - [[../wiki/problems/covering_systems/E0274/_index|E0274]]
 - [[group_theory/akman_sissokho_2025_transversal_coset_partitions_groups/_index|akman_sissokho_2025_transversal_coset_partitions_groups]]
@@ -264,6 +270,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/covering_systems/E1190/_index|E1190]]
 - [[number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
   - [[../wiki/problems/covering_systems/E1113/_index|E1113]]
+- [[number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/covering_systems/E1189/_index|E1189]]
 - [[number_theory/norton_1994_frequencies_large_values_divisor_functions/_index|norton_1994_frequencies_large_values_divisor_functions]]
   - [[../wiki/problems/covering_systems/E0007/_index|E0007]]
 - [[primes/dusart_1999_kth_prime_lower_bound/_index|dusart_1999_kth_prime_lower_bound]]

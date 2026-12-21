@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:30:28Z
 ---
 
 # Problem 1199
@@ -50,13 +50,10 @@ source key is [Er80, p. 104].
 
 **Status.** Claimed: for two colors in general, a preprint of Huang, Lian, Shao,
 Xiao, Xu and Zhang ([HLSXXZ26], arXiv:2607.17333, v3 of 29 July 2026) claims an
-affirmative answer (its Theorem 1.1). No refereed version, independent review or
-citing paper of that claim was found. erdosproblems.com had not adopted it: its
-label was OPEN on 2026-09-18, seven weeks after a thread comment of 1 August
-2026 reported it. The claim is recorded as a pending full claim on its
-[[problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|claim page]].
-For the two-color statement, the absence of acceptance evidence is a bounded
-negative finding of the search, not a certificate of openness.
+affirmative answer (its Theorem 1.1). HongJin HE and Mira Leung each claim a
+Lean proof of this result, including the doubles. The
+[[problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|claim page]]
+records both formalizations.
 
 For three or more colors the answer is no. Hindman [Hi79] (J. Combin. Theory
 Ser. A 27 (1979), 19--32, refereed) constructed a three-cell partition with no
@@ -148,10 +145,10 @@ accessed 2026-09-18.
   14 May 2025). Context ([HLSXXZ26], p. 3, says its Question 3.8 is Owings's
   question), cited from its abstract.
 
-**Formalization.** Statement only here. The file
-[`ErdosProblems/1199.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/1199.lean)
-of formal-conjectures (main on 2026-09-18) declares
-`erdos_1199 : answer(sorry) ↔ ∀ (color : ℕ → Fin 2), ∃ (A : Set ℕ), A.Infinite ∧ ∀ n ∈ (A+A), ∀ m ∈ (A+A), color n = color m`
+**Formalization.** The
+[Formal Conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1199.lean)
+(read 2026-12-20) declares
+`erdos_1199 : ∀ (color : ℕ → Fin 2), ∃ (A : Set ℕ), A.Infinite ∧ ∀ n ∈ (A+A), ∀ m ∈ (A+A), color n = color m`
 under `category research open` with proof `sorry`, and the variant
 `erdos_1199.variants.three : ∃ (color : ℕ → Fin 3), ∀ (A : Set ℕ), A.Infinite → ∃ n ∈ (A+A), ∃ m ∈ (A+A), color n ≠ color m`
 under `research solved` with proof `sorry` and a `formal_proof` attribute naming
@@ -163,8 +160,11 @@ at a fixed commit; its docstring attributes the three-color failure to Hindman
 $\lfloor3\log n/\log4\rfloor\bmod3$ and proves the variant; the argument is
 checked below. The community database of 9 September 2026 records the problem
 open (last changed 4 April 2026), the statement formalized since 4 May 2026, no
-formal proof and an OEIS entry marked "possible". The corpus has built neither
-Lean file.
+formal proof and an OEIS entry marked "possible". The two-color theorem is
+the target of separate Lean projects by
+[[../library/ramsey_theory/he_2026_erdos_lean/erdos_1199|HE]]
+and
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1199|Leung]].
 
 ## Current assessment
 
@@ -326,12 +326,13 @@ Owings's sumset question completely". Acceptance evidence recorded on
 title found none), no citing paper (Semantic Scholar's citation list is empty),
 no erdosproblems.com adoption (label OPEN; the thread's report of 1 August 2026
 unanswered), no independent review found, and the community database of 9
-September 2026 records the problem open. The claim is recorded as a pending full
-claim on
-[[problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|its claim page]],
-from which the frontmatter standing `claimed`, `proved` is derived; a refereed
-publication or a documented independent acceptance would move the claim page to
-`accepted` and the standing with it.
+September 2026 records the problem open.
+
+HE's prize submission of 18 September and Leung's Palomar registration of
+9 December 2026 each describe a formalization of Theorem 1.1. HE explicitly
+requires a positive set in one version. Leung allows zero, which can be
+discarded without changing the conclusion. The statements and final proof
+steps were read, with no build or kernel replay here.
 
 **Search scope (2026-09-18 UTC).** None of the routes below found a
 refereed proof or disproof of the two-color statement, a review of the
@@ -361,7 +362,7 @@ its claim page to `accepted` and the standing with it. (2) The column of [Ow74]
 prints no solution, and whether the Monthly later printed one is not
 established. The proof of Hindman's Theorem 2.4 is followed above and the proof
 of Theorem 2.9 is not checked; the three-coloring checked above is the Lean
-file's, not Hindman's. (3) The corpus has built neither Lean file. (4) The
+file's, not Hindman's. (3) None of the Lean proofs was built here. (4) The
 surveys' display (1), $A_1(x)<cx^{1/2}$, is not printed in [Hi79]: the published
 construction has the sharper count $A_0(t)<(\log_2t)^2$ (p. 23), and p. 21
 mentions an earlier example with a density-zero cell without giving it; which
@@ -373,8 +374,11 @@ example display (1) describes is not settled.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1199|leung_2026_formal_conjectures_proofs / erdos_1199]]
 - [[../library/integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]
 - [[../library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
+- [[../library/ramsey_theory/he_2026_erdos_lean/_index|he_2026_erdos_lean]]
+- [[../library/ramsey_theory/he_2026_erdos_lean/erdos_1199|he_2026_erdos_lean / erdos_1199]]
 - [[../library/ramsey_theory/hindman_1979_partitions_sums_integers_repetition/_index|hindman_1979_partitions_sums_integers_repetition]]
 - [[../library/ramsey_theory/hindman_1979_partitions_sums_integers_repetition/corollary_2_10|hindman_1979_partitions_sums_integers_repetition / corollary_2_10]]
 - [[../library/ramsey_theory/hindman_1979_partitions_sums_integers_repetition/theorem_2_1|hindman_1979_partitions_sums_integers_repetition / theorem_2_1]]

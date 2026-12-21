@@ -1,10 +1,12 @@
 ---
 name: problems/graph_coloring/E0740/claims
-desc: The 5 claim pages of Problem 740, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 6 claim pages of Problem 740, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:36:08Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/graph_coloring/E0740/claims
@@ -32,5 +34,8 @@ its Lean formalization has not been built.
 infinite graph of infinite chromatic number has, for every odd $g$, a subgraph
 of infinite chromatic number and odd girth at least $g$. This is the case
 $\mathfrak{m}=\aleph_0$.
+
+[[problems/graph_coloring/E0740/claims/2026_12_14_eriksson|2026_12_14_eriksson]]: Lluis Eriksson claims an uncountably chromatic graph on relations in
+which every triangle-free subgraph is countably colorable.
 
 ***

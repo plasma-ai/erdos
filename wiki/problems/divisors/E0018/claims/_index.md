@@ -1,10 +1,12 @@
 ---
 name: problems/divisors/E0018/claims
-desc: The 3 claim pages of Problem 18, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 6 claim pages of Problem 18, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:37:55Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/divisors/E0018/claims
@@ -24,5 +26,16 @@ construction with an author-side Lean formalization, that infinitely many
 practical $n$ have $h(n)\le c_0(\log\log n)^2$ with $c_0=14/\log2$. Plasma AI's
 internal review graded this answer to the first question sound; it stays claimed
 until Plasma AI signs off.
+
+[[problems/divisors/E0018/claims/2026_11_01_howe_et_al|2026_11_01_howe_et_al]]: Howe, Huffman, Kohlmeyer and Kruer claim that $h(n!)\ll(\log n)^9$,
+giving affirmative answers to all three questions. The manuscript has
+a companion Lean development.
+
+[[problems/divisors/E0018/claims/2026_11_26_vinnor|2026_11_26_vinnor]]: The account vinnor claims that $h(n!)\ll(\log n)^3\log\log(n+16)$,
+answering all three questions. The first public bound was of order
+$(\log n)^5$.
+
+[[problems/divisors/E0018/claims/2026_11_27_darkwingmcquack|2026_11_27_darkwingmcquack]]: A Lean submission under the account DarkWingMcQuack claims
+$h(n!)\ll(\log n)^5$, which would answer all three questions.
 
 ***

@@ -12,14 +12,15 @@ status: claimed
 claim: proved
 parts: [density]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 536
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0536/claims/_index|claims/]]: The 5 claim pages of Problem 536, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0536/claims/_index|claims/]]: The 6 claim pages of Problem 536, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -48,18 +49,11 @@ no $k$ of which have pairwise the same least common multiple. The
 formal-conjectures file encodes the density form only. The second question is the part `density`. The first asks for an estimate
 of $f(N)$ with no target rather than a definite question, so it is open-ended: it is not a part, and it never blocks the standing.
 
-**Status.** Claimed: a pending partial claim would settle the definite second part,
-and the open-ended first question does not block the standing. The
-erdosproblems.com label was Open (page last edited 29 April 2026, proof-claims
-tab, accessed 2026-10-06). No proof or disproof of
-$f(N)=o(N)$ accepted by erdosproblems.com or by a refereed venue was found in
-the search whose scope the Current assessment records. This is a bounded
-negative finding, not a certificate of openness. Wang's manuscript of July 2026,
-hosted on GitHub and submitted to the erdosproblems.com proof-claim tab, claims
-$f(N)=o(N)$. The erdosproblems.com curator relabeled it a partial claim because
-it does not estimate $f(N)$. That claim is recorded on
-[[problems/integer_sequences/E0536/claims/2026_07_14_wang|its claim page]],
-pending and unreviewed; it settles the part `density`.
+**Status.**
+[[problems/integer_sequences/E0536/claims/2026_07_14_wang|Wang]]
+and [[problems/integer_sequences/E0536/claims/2026_12_13_wijaya|Wijaya]]
+claim that $f(N)=o(N)$. Both address the density question. The order of
+growth remains undetermined.
 
 The other results in hand are as follows. Abbott and Gardner proved the lower
 bound $f(N)>(1-\varepsilon)N\log\log N/\log N$
@@ -140,18 +134,11 @@ Erdős Problem #536, https://www.erdosproblems.com/536, accessed 2026-09-18.
   claim page
   [[../library/integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|theorem_1_1]].
 
-**Formalization.** Statement only. The file
-[`ErdosProblems/536.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/536.lean)
-of formal-conjectures at the commit that was main on 2026-09-18 declares
-`erdos_536 : answer(sorry) ↔ ∀ᵉ (ε > (0: ℝ)), ∀ᶠ N in atTop, ∀ (A : Finset ℕ), A
-⊆ Icc 1 N → (ε * (N : ℝ)) ≤ (A.card : ℝ) → ∃ᵉ (a ∈ A) (b ∈ A) (c ∈ A), # {a, b,
-c} = 3 ∧ a.lcm b = b.lcm c ∧ b.lcm c = a.lcm c` under `category research open`,
-with proof `sorry` and a comment that the statements from erdosproblems.com's
-additional material remain to be added; no `formal_proof` attribute. This is the
-density form of the question. The community database, read 2026-09-18, lists the
-problem open as of its last update on 31 August 2025, the statement formalized
-since 12 November 2025 and no formal proof. The erdosproblems.com page marks the
-statement as formalized. Nothing was built.
+**Formalization.** The
+[formal-conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/536.lean)
+states the density assertion directly, requiring the set of three witnesses
+to have cardinality three. Wijaya's `OMA.solution` claims this target in
+Lean.
 
 ## Current assessment
 
@@ -321,7 +308,7 @@ links no dated manuscript, and the Lean reported on 7 September covers only the
 reduction, not the two bounds. All of these are forum claims with dates; none
 is refereed, and none changes the label.
 
-**The $o(N)$ claim (a pending partial claim).**
+**The $o(N)$ claim of Wang.**
 [[../library/integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|Theorem 1.1 of [Wa26]]]
 (p. 1): $f(N)=o(N)$ as $N\to\infty$; the claim page is
 [[problems/integer_sequences/E0536/claims/2026_07_14_wang|2026_07_14_wang]].
@@ -363,9 +350,18 @@ nothing is independently reviewed. The thread comment of 7 December 2025 that
 the probabilistic method may settle the density-near-one case is a remark
 without an argument.
 
-**Search scope.** None of the routes below found a
-refereed proof or disproof of $f(N)=o(N)$, an acceptance of the manuscript,
-or a published bound beyond those above.
+**Wijaya's density claim.** The
+[[../library/integer_sequences/wijaya_2026_pairwise_equal_least_common_multiples_dense_sets/main_result|Lean proof]]
+uses the cube strategy of [Wa26]. An earlier reduction turns a bound on
+the size of progression-free subsets of a ternary cube into the desired
+density bound, provided balanced cubes cover a specified distribution on
+divisors. Wijaya claims to supply the cover by a second-moment estimate
+and a tensor product construction.
+
+**Search scope.** The December 2026 paper source, Lean statements and
+submission records were read on 20 December 2026, without a rebuild or
+independent proof check. The earlier searches below found no refereed
+proof or disproof of $f(N)=o(N)$.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   formal-conjectures file at the pinned commit; the community database, read
@@ -390,16 +386,11 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X; the two forum Lean
 repositories beyond their head commits. Not held: the Bényi–Nagy paper on
 $\Gamma$-free matrices cited in the thread.
 
-**Remaining gaps.** (1) The manuscript's claim is unreviewed and partial; a
-refereed version or an independent whole-argument review is the reopening
-condition for its claim page's standing, and even accepted it would settle the
-density question, not the estimate. (2) The forum bounds from $5/6$ down to
-$0.7845$ rest on comments and unbuilt repositories; the erdosproblems.com
-commentary still names $221/225$. (3) The commentary's [Er62] citation for the
-four-element result was not confirmed in the paper (above). (4) The [Er73]
-passage is quoted with its locator, and that card carries its Bears-on row for
-this problem. (5) Proof coverage is at statement level throughout; Theorem 1 of
-[Er70] is compiled with a proof pointer only.
+**Remaining gaps.** Neither density claim determines the order of $f(N)$.
+The forum bounds from $5/6$ down to $0.7845$ rest on comments and unbuilt
+repositories. The commentary's [Er62] citation for the four-element
+result was not confirmed in the paper. Theorem 1 of [Er70] is compiled
+with a proof pointer only.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -418,6 +409,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1964_problem_elementary_number_theory_combinatorial_problem/question_p646|erdos_1964_problem_elementary_number_theory_combinatorial_problem / question_p646]]
 - [[../library/integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/_index|wang_2026_proposed_complete_solution_erdos_problem_536]]
 - [[../library/integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|wang_2026_proposed_complete_solution_erdos_problem_536 / theorem_1_1]]
+- [[../library/integer_sequences/wijaya_2026_pairwise_equal_least_common_multiples_dense_sets/_index|wijaya_2026_pairwise_equal_least_common_multiples_dense_sets]]
+- [[../library/integer_sequences/wijaya_2026_pairwise_equal_least_common_multiples_dense_sets/main_result|wijaya_2026_pairwise_equal_least_common_multiples_dense_sets / main_result]]
 - [[../library/number_theory/guy_1991_western_number_theory_problems/_index|guy_1991_western_number_theory_problems]]
 - [[../library/number_theory/guy_1991_western_number_theory_problems/problem_91_01|guy_1991_western_number_theory_problems / problem_91_01]]
 

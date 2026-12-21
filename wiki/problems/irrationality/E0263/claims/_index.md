@@ -1,10 +1,10 @@
 ---
 name: problems/irrationality/E0263/claims
-desc: The 5 claim pages of Problem 263, one per claimant's result; the problem's standing derives from them.
+desc: The 6 claim pages of Problem 263, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:51:25Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/irrationality/E0263/claims
@@ -39,5 +39,8 @@ sequence, and whether every such sequence has $a_n^{1/n}\to\infty$), so it
 does not count toward the problem's standing. T. Alexander Lystad's Lean
 development, generated with Kimi K3, proves that a monotone sequence with
 $a_n^{1/2^n}\to\infty$ has irrational reciprocal sum.
+
+[[problems/irrationality/E0263/claims/2026_12_06_niedzielski|2026_12_06_niedzielski]]: Skyler Niedzielski claims a strictly increasing irrationality sequence with
+$a_n^{1/n}\le2$ at arbitrarily large indices.
 
 ***

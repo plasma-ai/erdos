@@ -9,17 +9,21 @@ desc: |
 tags:
 - Graph theory
 - Chromatic number
-status: open
-claim: none
+parts:
+- near_linear
+- linear
+status: claimed
+claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 75
 
 [[problems/graph_coloring/_index|..]]
 
-[[problems/graph_coloring/E0075/claims/_index|claims/]]: The 1 claim page of Problem 75, one per claimant's result; the problem's standing derives from them.
+[[problems/graph_coloring/E0075/claims/_index|claims/]]: The 3 claim pages of Problem 75, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -30,9 +34,9 @@ $>n^{1-\epsilon}$?
 
 What about an independent set of size $\gg n$?
 
-**Status.** Open, the erdosproblems.com label. The first question has a pending
-partial claim,
-[[problems/graph_coloring/E0075/claims/2026_04_12_chojecki|the Specker graph answers the n^(1-epsilon) question]].
+**Status.** Avart, Łuczak and Rödl's 2014 results give a positive answer
+to the first question. Chojecki claims the same bound up to a constant.
+Davis claims the linear question is independent of ZFC if ZFC is consistent.
 
 **Source.** [erdosproblems.com/75](https://www.erdosproblems.com/75), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #75,
@@ -64,26 +68,31 @@ Gemini: A Case Study on the Erdős Problems* (arXiv:2601.22401, Appendix A)
 reports that its agent Aletheia solved the problem as erdosproblems.com then
 stated it, before experts found that wording not to be the intended one.
 
-**Claims.** One claim page, pending. The first question has a positive
-answer in a note by Przemek Chojecki, obtained with GPT-5.4 Pro and posted in
-the erdosproblems.com discussion thread on 12 April 2026
-([[problems/graph_coloring/E0075/claims/2026_04_12_chojecki|claim page]]): the
-Specker graph $G_1(\omega_1,3)$ has chromatic number and size $\aleph_1$, and
-its finite subgraphs on $n$ vertices have independent sets of size at least
-$n/(C\log_2 n)$, by the chromatic-number bound for finite type-graphs of
-Avart, Kay, Reiher and Rödl (2017). A commenter's check with GPT-5.4 Thinking
-found one minor issue and noted the stronger bound $\gg n/\log n$; the curator
-replied that the construction was already studied in [EHS82] and that the
-lower bound was perhaps known but unpublished. The note is unrefereed and
-Bloom's catalog labeled the problem OPEN, so the claim is partial and pending,
-and the problem's standing is open. The second question, an independent set of
-size $\gg n$, has no claim: [EHS82, Theorem 2] bounds the least independence
-number over $m$-vertex subsets of the countable Specker graph by
-$O(m\log\log m/\log m)$, so no Specker graph answers it. The erdosproblems.com
-proof-claims tab lists no claim.
+The
+[[problems/graph_coloring/E0075/claims/2014_01_01_avart_luczak_rodl|2014 construction]]
+uses increasing triples from $\omega_1$ and the order type $112122$.
+Every $n$ triples use at most $3n$ ordinals, so the finite coloring bound
+gives $\alpha(H)\ge n/(2\log_2(3n))$ for $n\ge2$. This proves the first
+bound directly from the type graph, independently of the notation in
+[EHS82].
+[[problems/graph_coloring/E0075/claims/2026_04_12_chojecki|Chojecki's note]]
+claims the same order of lower bound via a 2017 theorem of Avart, Kay,
+Reiher and Rödl. Theorem 2 of [EHS82] gives an upper bound
+$O(m\log\log m/\log m)$ for the minimum independence number on $m$ vertices
+of the countable Specker graph. Thus this example fails the linear bound.
 
-Search scope: the erdosproblems.com page and remarks, its discussion thread
-(three comments of 12 April 2026) and proof-claims tab, the note itself, the
+[[problems/graph_coloring/E0075/claims/2026_12_12_davis|Davis's claim]]
+uses a different graph on a tree of countable sequences. Under the
+continuum hypothesis it would have the required cardinality and give
+independent sets of size at least $(n+1)/3$. For the other direction
+Davis claims a model in which every graph of that order with a uniform
+positive independence fraction is countably colorable.
+
+The 2014 results and Davis's theorem were read for their statements
+and proof steps on 20 December 2026. The proofs were
+not independently verified here. Other sources consulted include the
+erdosproblems.com page and remarks, its discussion thread (three comments
+of 12 April 2026), its proof-claims tab, Chojecki's note, the
 [formal-conjectures statement file](https://github.com/google-deepmind/formal-conjectures/blob/83397bad317ac2cf180ffd418f791b8613d1a78f/FormalConjectures/ErdosProblems/75.lean)
 (`erdos_75`, tagged research open, with no formal proof) and the Gemini
 case-study paper. Erdős's prize offer in [Er95d] for a complete solution to all
@@ -111,8 +120,14 @@ and it changes no existing claim's standing.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_75|davis_2026_solved_conjectures / erdos_75]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_75_continuum_tree|davis_2026_solved_conjectures / erdos_75_continuum_tree]]
 - [[../library/distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/_index|feng_2026_semi_autonomous_mathematics_discovery_gemini_case]]
 - [[../library/distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_14|feng_2026_semi_autonomous_mathematics_discovery_gemini_case / theorem_14]]
+- [[../library/graph_coloring/avart_luczak_rodl_2014_generalized_shift_graphs/_index|avart_luczak_rodl_2014_generalized_shift_graphs]]
+- [[../library/graph_coloring/avart_luczak_rodl_2014_generalized_shift_graphs/lemma_3_8|avart_luczak_rodl_2014_generalized_shift_graphs / lemma_3_8]]
+- [[../library/graph_coloring/avart_luczak_rodl_2014_generalized_shift_graphs/theorem_2_3|avart_luczak_rodl_2014_generalized_shift_graphs / theorem_2_3]]
 - [[../library/graph_coloring/chojecki_2026_note_n_1_epsilon_version_erdos/_index|chojecki_2026_note_n_1_epsilon_version_erdos]]
 - [[../library/graph_coloring/chojecki_2026_note_n_1_epsilon_version_erdos/lemma_1|chojecki_2026_note_n_1_epsilon_version_erdos / lemma_1]]
 - [[../library/graph_coloring/chojecki_2026_note_n_1_epsilon_version_erdos/theorem_1|chojecki_2026_note_n_1_epsilon_version_erdos / theorem_1]]

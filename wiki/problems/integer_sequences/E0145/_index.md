@@ -6,17 +6,17 @@ desc: |
   consecutive squarefree numbers up to $x$ has a limit for every $\alpha\geq0$.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 145
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0145/claims/_index|claims/]]: The 5 claim pages of Problem 145, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0145/claims/_index|claims/]]: The 11 claim pages of Problem 145, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -29,22 +29,12 @@ $$
 
 exists?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN (page last edited 19
-October 2025). Its commentary credits a chain of partial results, each recorded
-as a claim page. They are Erdős's range $0\le\alpha\le2$
-([[problems/integer_sequences/E0145/claims/1951_01_01_erdos|Erdős 1951]]),
-Hooley's $0\le\alpha\le3$
-([[problems/integer_sequences/E0145/claims/1973_12_01_hooley|Hooley 1973]]),
-Huxley's $0\le\alpha<11/3$
-([[problems/integer_sequences/E0145/claims/1997_01_30_huxley|Huxley 1997]],
-pending, since the proceedings volume has no refereeing on record) and Chan's
-$0\le\alpha<3.75$
-([[problems/integer_sequences/E0145/claims/2023_10_12_chan|Chan 2023]]). The
-chain also includes Granville's derivation of every $\alpha\ge0$ from the abc
-conjecture
-([[problems/integer_sequences/E0145/claims/1998_01_01_granville|Granville 1998]],
-conditional). Every exponent $\alpha\ge3.75$ is open unconditionally. So no full
-claim exists, and the frontmatter standing stays open.
+**Status.** Peilin Liu claims the limit exists for every real $\alpha\ge0$.
+Max Guillabert, the account `dumbjack`, An Xiru and JenW1N claim the
+same result in Lean. Andrew V. Sutherland's edition of the
+Alpöge–Anonymous–Claude proofs also claims the full result. Chan proved
+the range $0\le\alpha<3.75$ unconditionally. Granville proved the result
+for all $\alpha\ge0$ assuming the abc conjecture.
 
 **Source.** [erdosproblems.com/145](https://www.erdosproblems.com/145), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #145,
@@ -86,43 +76,62 @@ which tags `erdos_145` research open and its variants `le_two`, `le_three` and
 `lt_eleven_thirds` research solved, each citing the source erdosproblems.com
 credits (for `le_three` erdosproblems.com's [Ho73] key, the symposium paper, not
 the Canadian Journal paper on Hooley's claim page), every proof a `sorry` and no
-`formal_proof` attribute. The ranges are statements, not Lean proofs, and give
-no `formalized` evidence.
+`formal_proof` attribute. The December 2026 claims concern separate Lean
+developments. Liu's formalization states the single-gap limit. Sutherland's
+bridge supplies the zero exponent and real cutoffs. Conjectures.io reports
+a check of JenW1N's proof but did not display its source.
 
 ## Current assessment
 
-erdosproblems.com records Problem 145 as OPEN (page last edited 19 October
-2025). The question is the existence of the limit, for each $\alpha\ge0$, of the
-normalized $\alpha$-th moment of the gaps between consecutive squarefree
-numbers; wherever it is known to exist the limit is
-$B(\alpha)=\sum_{h\ge1}h^\alpha\alpha(h)$, with $\alpha(h)$ Mirsky's density
-of the gaps of length $h$, a series that converges for every $\alpha$. The
-unconditional record is Chan's range $0\le\alpha<3.75$, which subsumes the
-ranges of Erdős, Hooley and Huxley and the intermediate ranges that Chan's
-introduction records (Filaseta $29/9$, Filaseta and Trifonov $43/13$,
-Huxley $59/16$; not credited by erdosproblems.com and not paged, being
-subsumed). The endpoint $\alpha=3.75$ and every larger exponent are open
-unconditionally; Granville's paper derives every $\alpha\ge0$ from the abc
-conjecture. The claimed statements are checked against the papers' abstracts,
-Chan's introduction and theorem, and the Erdős card only; no proof is rechecked,
-and no literature search goes beyond the sources erdosproblems.com names. Chan's
-paper says that further progress depends on improving Huxley's treatment of
-the gaps built from many squares of mid-sized primes.
+Write $\rho(h)$ for Mirsky's density of squarefree starts with gap $h$.
+The expected limit $\sum_{h\ge1}h^\alpha\rho(h)$ converges for each
+$\alpha\ge0$. Passing from fixed gap sizes to all gaps requires control of
+the contribution from large $h$, uniformly as $x$ grows. Chan's result for
+$\alpha<3.75$ includes the earlier ranges of Erdős, Hooley and Huxley and
+the intermediate exponents $29/9$, $43/13$ and $59/16$ credited in Chan's
+introduction to Filaseta, Filaseta and Trifonov, and Huxley respectively.
+
+The claims extending the range through $3.75$ and beyond include several
+adaptations of Granville's argument. Liu, Guillabert, `dumbjack` and An
+use unrefereed abc or radical estimates from OpenAI to control large prime
+squares in short intervals. Sutherland uses an estimate in the separate
+Alpöge–Anonymous–Claude development. The inputs to JenW1N's proof are
+unknown. Convergence for every positive exponent would also answer the
+first question of [[problems/integer_sequences/E0208/_index|Problem 208]].
+At $x=s_n$ the single term $(s_{n+1}-s_n)^{1/\epsilon}$ would be
+$O_\epsilon(s_n)$.
+
+The reading covers the classical abstracts, Chan's introduction and theorem,
+the Erdős card, and the cited notes, Lean statements and records through
+2026-12-20. For JenW1N only the displayed target and report were available.
+No proof was independently checked or replayed here.
 
 ## Known Results
 
-- [[problems/integer_sequences/E0145/claims/1951_01_01_erdos|Erdős 1951]]:
-  the moment asymptotic for $0\le\alpha\le2$, accepted on refereed
-  publication.
-- [[problems/integer_sequences/E0145/claims/1973_12_01_hooley|Hooley 1973]]:
-  the range $0\le\alpha\le3$, accepted on refereed publication.
-- [[problems/integer_sequences/E0145/claims/1997_01_30_huxley|Huxley 1997]]:
-  the range $0\le\alpha<11/3$, pending, from a proceedings volume.
-- [[problems/integer_sequences/E0145/claims/2023_10_12_chan|Chan 2023]]: the
-  range $0\le\alpha<3.75$, accepted on refereed publication; the paper has a
-  library card.
-- [[problems/integer_sequences/E0145/claims/1998_01_01_granville|Granville 1998]]:
-  every $\alpha\ge0$ under the abc conjecture, a conditional claim.
+- [[problems/integer_sequences/E0145/claims/1951_01_01_erdos|Erdős 1951]]
+  gives the moment asymptotic for $0\le\alpha\le2$.
+- [[problems/integer_sequences/E0145/claims/1973_12_01_hooley|Hooley 1973]]
+  extends the range to $0\le\alpha\le3$.
+- [[problems/integer_sequences/E0145/claims/1997_01_30_huxley|Huxley 1997]]
+  states the range $0\le\alpha<11/3$ in the Cardiff proceedings.
+- [[problems/integer_sequences/E0145/claims/1998_01_01_granville|Granville 1998]]
+  proves the formula for every $\alpha\ge0$ assuming abc.
+- [[problems/integer_sequences/E0145/claims/2023_10_12_chan|Chan 2023]]
+  proves the formula for $0\le\alpha<3.75$.
+- [[problems/integer_sequences/E0145/claims/2026_12_12_liu|Liu, 12 December 2026]]
+  claims joint moments in short intervals and gives a Lean argument
+  for existence in the single-gap case.
+- [[problems/integer_sequences/E0145/claims/2026_12_13_guillabert|Guillabert, 13 December]]
+  claims a summable bound for the weighted gap frequencies in Lean.
+- [[problems/integer_sequences/E0145/claims/2026_12_13_dumbjack|The proof posted by dumbjack, 13 December]]
+  claims the full result using the constant form of abc.
+- [[problems/integer_sequences/E0145/claims/2026_12_13_an|An, 13 December]]
+  claims a uniform tail estimate for every integer moment.
+- [[problems/integer_sequences/E0145/claims/2026_12_15_jenw1n|JenW1N, 15 December]]
+  is credited by Conjectures.io with a Lean proof for all orders.
+- [[problems/integer_sequences/E0145/claims/2026_12_16_alpoge_claude|Alpöge–Anonymous–Claude, 16 December]]
+  is the source of a claimed rate uniform in bounded positive orders.
+  Sutherland's bridge treats order zero and real cutoffs.
 
 The author-recorded [[research/covering_prime_interfaces/density_quantifiers|density and threshold comparison]] gives the precise implication of the available density or bound, with its remaining uniformity gap. It does not change the problem's standing.
 
@@ -133,9 +142,24 @@ The author-recorded [[research/covering_prime_interfaces/density_quantifiers|den
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/integer_sequences/an_2026_erdos_problem_145_lean_4/_index|an_2026_erdos_problem_145_lean_4]]
+- [[../library/integer_sequences/an_2026_erdos_problem_145_lean_4/erdos_145|an_2026_erdos_problem_145_lean_4 / erdos_145]]
 - [[../library/integer_sequences/chan_2023_moments_gaps_between_consecutive_square_free/_index|chan_2023_moments_gaps_between_consecutive_square_free]]
+- [[../library/integer_sequences/dumbjack_2026_erdos_145_lean/_index|dumbjack_2026_erdos_145_lean]]
+- [[../library/integer_sequences/dumbjack_2026_erdos_145_lean/moments_converge|dumbjack_2026_erdos_145_lean / moments_converge]]
 - [[../library/integer_sequences/erdos_1951_problems_results_elementary_number_theory/_index|erdos_1951_problems_results_elementary_number_theory]]
 - [[../library/integer_sequences/erdos_1951_problems_results_elementary_number_theory/equation_23|erdos_1951_problems_results_elementary_number_theory / equation_23]]
 - [[../library/integer_sequences/erdos_1951_problems_results_elementary_number_theory/lemma_2|erdos_1951_problems_results_elementary_number_theory / lemma_2]]
+- [[../library/integer_sequences/guillabert_2026_crx_erdos_145/_index|guillabert_2026_crx_erdos_145]]
+- [[../library/integer_sequences/guillabert_2026_crx_erdos_145/erdos_145|guillabert_2026_crx_erdos_145 / erdos_145]]
+- [[../library/integer_sequences/jenw1n_2026_erdos_145_lean_proof/_index|jenw1n_2026_erdos_145_lean_proof]]
+- [[../library/integer_sequences/jenw1n_2026_erdos_145_lean_proof/target|jenw1n_2026_erdos_145_lean_proof / target]]
+- [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_145|liu_2026_number_theory_notes / erdos_145]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_145_corollary_2|liu_2026_number_theory_notes / erdos_145_corollary_2]]
+- [[../library/number_theory/liu_2026_number_theory_notes/erdos_145_theorem_1|liu_2026_number_theory_notes / erdos_145_theorem_1]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/_index|sutherland_2026_verification_alpoge_anonymous_claude]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_145|sutherland_2026_verification_alpoge_anonymous_claude / erdos_145]]
+- [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_145_moment_rate|sutherland_2026_verification_alpoge_anonymous_claude / erdos_145_moment_rate]]
 
 <!-- END problem library links -->

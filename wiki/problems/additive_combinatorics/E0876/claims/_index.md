@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 876, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # problems/additive_combinatorics/E0876/claims
@@ -17,7 +17,7 @@ negative answer to the second question. The argument rests on Fan's Corollary
 1.2 for Problem 254.
 
 [[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|2026_09_22_korsky]]: Samuel Korsky's full claim of 22 September 2026, credited to GPT Astra: for
-slowly varying $F\ge1$, gaps of order $nF(n)$ occur exactly when
+nondecreasing slowly varying $F\ge1$, gaps of order $nF(n)$ occur exactly when
 $\int^\infty dx/(xF(x))$ is finite, and gaps $O(n^c)$ with infinitely many
 bounded gaps need $c\ge(1+\sqrt{13})/2$.
 

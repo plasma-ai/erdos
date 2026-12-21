@@ -7,24 +7,28 @@ desc: |
 tags:
 - Geometry
 - Distances
-status: open
-claim: none
+status: claimed
+claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 89
 
 [[problems/distance_problems/_index|..]]
 
+[[problems/distance_problems/E0089/claims/_index|claims/]]: The 2 claim pages of Problem 89, one per claimant's result. The problem's
+standing derives from them.
+
 ***
 
 **Statement.** Does every set of $n$ distinct points in $\mathbb{R}^2$ determine
 $\gg n/\sqrt{\log n}$ many distinct distances?
 
-**Status.** Open. The erdosproblems.com export of 2026-09-04 labeled the problem
-"OPEN" (page last edited 23 January 2026). erdosproblems.com lists no proof
-claim for it.
+**Status.** Guth and Katz proved a lower bound of order $n/\log n$.
+[[problems/distance_problems/E0089/claims/2026_12_18_price|Liam Price]]
+claims the full bound, which would match the square grid up to a constant.
 
 **Source.** [erdosproblems.com/89](https://www.erdosproblems.com/89), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #89,
@@ -44,16 +48,20 @@ https://www.erdosproblems.com/89.
 
 ## Current assessment
 
-- **Question and standing.** The erdosproblems.com formulation above (page last
-  edited 23 January 2026) asks whether every $n$-point planar set determines
-  $\gg n/\sqrt{\log n}$ distinct distances. Nothing claims to settle it:
-  erdosproblems.com lists no proof claim, no forum claim and no release item
-  names the problem as its subject, and no literature result known here reaches
-  the conjectured bound. The problem is open.
+- **Question and standing.** The minimum is over all planar sets of $n$
+  points. Esen Aksoy Yazici
+  [[problems/distance_problems/E0089/claims/2020_02_09_aksoy_yazici|withdrew a claim]]
+  of the conjectured order in 2020 because a proof used in
+  [[../library/distance_problems/aksoy_yazici_2020_erdos_distance_problem_r_d/theorem_1_1|Theorem 1.1]]
+  was incorrect. In December 2026 Price's
+  [[../library/distance_problems/price_2026_proof_planar_erdos_distinct_distances_conjecture/theorem_1_1|Theorem 1.1]]
+  claimed the same bound. The argument seeks a large subset with controlled
+  coordinates in a number field, then counts segments subject to congruence
+  conditions.
 - **Known results.** The $\sqrt n\times\sqrt n$ integer grid determines
   $O(n/\sqrt{\log n})$ distinct distances, so the bound asked for would be
-  best possible. Guth and Katz [GuKa15], carded at
-  [[../library/distance_problems/guth_2015_erdos_distinct_distance_problem_plane/_index|guth_2015_erdos_distinct_distance_problem_plane]],
+  best possible. Guth and Katz [GuKa15],
+  [[../library/distance_problems/guth_2015_erdos_distinct_distance_problem_plane/theorem_1_1|Theorem 1.1]],
   proved that every $n$-point planar set determines $\gg n/\log n$ distinct
   distances, which leaves a factor of $\sqrt{\log n}$. erdosproblems.com records
   stronger forms, that a single point determines $\gg n/\sqrt{\log n}$
@@ -83,10 +91,11 @@ https://www.erdosproblems.com/89.
   ([[../library/distance_problems/openai_2026_higher_dimensional_erdos_distinct_distances_conjecture/theorem_b_12|Theorem B.12]]),
   without improving it, and has no claim page here. The item is background
   here and gives no claim page.
-- **Status search.** The erdosproblems.com page and its proof-claims tab; no
-  broader literature search is recorded.
-- **Proof coverage and review.** None: the problem is open, and no proof is
-  held or reviewed.
+- **Status search and proof coverage.** The sources considered include the
+  erdosproblems.com page and its proof claims, the erdosproblems.ai
+  discussion, the arXiv versions of Aksoy Yazici's paper and Hexagon
+  2612.03581v1. The preprint statements and their main reductions were
+  read. Neither proof was independently verified here.
 
 ## Route analysis
 
@@ -104,6 +113,8 @@ scale.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/distance_problems/aksoy_yazici_2020_erdos_distance_problem_r_d/_index|aksoy_yazici_2020_erdos_distance_problem_r_d]]
+- [[../library/distance_problems/aksoy_yazici_2020_erdos_distance_problem_r_d/theorem_1_1|aksoy_yazici_2020_erdos_distance_problem_r_d / theorem_1_1]]
 - [[../library/distance_problems/clarkson_1990_combinatorial_complexity_bounds_arrangements_curves_spheres/_index|clarkson_1990_combinatorial_complexity_bounds_arrangements_curves_spheres]]
 - [[../library/distance_problems/clarkson_1990_combinatorial_complexity_bounds_arrangements_curves_spheres/corollary_5_6|clarkson_1990_combinatorial_complexity_bounds_arrangements_curves_spheres / corollary_5_6]]
 - [[../library/distance_problems/erdos_1946_sets_distances_points/_index|erdos_1946_sets_distances_points]]
@@ -123,6 +134,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/distance_problems/pach_2002_isosceles_triangles_determined_planar_point_set/_index|pach_2002_isosceles_triangles_determined_planar_point_set]]
 - [[../library/distance_problems/pach_2002_isosceles_triangles_determined_planar_point_set/theorem_1|pach_2002_isosceles_triangles_determined_planar_point_set / theorem_1]]
 - [[../library/distance_problems/pach_2002_isosceles_triangles_determined_planar_point_set/theorem_2|pach_2002_isosceles_triangles_determined_planar_point_set / theorem_2]]
+- [[../library/distance_problems/price_2026_proof_planar_erdos_distinct_distances_conjecture/_index|price_2026_proof_planar_erdos_distinct_distances_conjecture]]
+- [[../library/distance_problems/price_2026_proof_planar_erdos_distinct_distances_conjecture/theorem_1_1|price_2026_proof_planar_erdos_distinct_distances_conjecture / theorem_1_1]]
 - [[../library/distance_problems/sheffer_2014_distinct_distances_open_problems_current_bounds/_index|sheffer_2014_distinct_distances_open_problems_current_bounds]]
 - [[../library/distance_problems/sheffer_2014_distinct_distances_open_problems_current_bounds/problem_1|sheffer_2014_distinct_distances_open_problems_current_bounds / problem_1]]
 - [[../library/integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics/_index|erdos_1997_some_old_new_problems_various_branches_combinatorics]]

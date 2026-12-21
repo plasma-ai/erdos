@@ -70,8 +70,12 @@ https://www.erdosproblems.com/1143.
   home:
   [[../library/primes/green_2017_arithmetic_kakeya_conjecture_katz_tao/_index|green_2017_arithmetic_kakeya_conjecture_katz_tao]].
 
-**Formalization.** None recorded. The community database recorded no
-formalized statement on 2026-10-06.
+**Formalization.** The GitHub account raidwaleed's
+[Formal Conjectures submission](https://github.com/google-deepmind/formal-conjectures/pull/8739)
+of 30 November 2026 states the extremal question and presents a Lean proof
+of the lower bound $4u\le F_k^2$ for $k\ge2p_u$. The matching
+construction for short blocks and the order at fixed $\alpha\ge3$ are
+left as open declarations.
 
 ## Current assessment
 

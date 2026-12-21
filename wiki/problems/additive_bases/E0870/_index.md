@@ -11,14 +11,14 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 870
 
 [[problems/additive_bases/_index|..]]
 
-[[problems/additive_bases/E0870/claims/_index|claims/]]: The 1 claim page of Problem 870, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_bases/E0870/claims/_index|claims/]]: The 2 claim pages of Problem 870, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -43,18 +43,14 @@ the source's hypothesis is the stronger one and a basis that answers
 erdosproblems.com's question no need not answer the source's. Daniel Larsen
 argued on the erdosproblems.com forum thread (4 May 2026) that Erdős meant
 representations by exactly $k$ terms; the thread holds no reply from the
-erdosproblems.com curator, and the wording was not changed. The pending claim
-answers only erdosproblems.com's at-most-$k$ wording and addresses neither the
-source's version nor the exactly-$k$ reading.
+erdosproblems.com curator, and the wording was not changed.
 
-**Status.** Claimed: David Turturean's pending full claim,
-[[problems/additive_bases/E0870/claims/2026_04_24_turturean|Turturean]], states
-the answer no for every $k\ge3$ in erdosproblems.com's at-most-$k$ wording: for
-every $k\ge3$ and every $C>0$ it constructs a basis of order $k$ with at least
-$C\log n$ representations of each large $n$ and no minimal subbasis of order
-$k$. The preprint and its Lean 4 development were produced with AI assistance
-and are not refereed. Their order-two input is the theorem of Larsen and Larsen
-[LaLa26] that answers Problem 868. On the positive side, Erdős and Nathanson
+**Status.**
+[[problems/additive_bases/E0870/claims/2026_04_24_turturean|David Turturean]]
+claims counterexamples for every $k\ge3$ and every logarithmic threshold.
+[[problems/additive_bases/E0870/claims/2026_11_30_koch|Bennet Luis Koch]]
+claims counterexamples with polynomially many representations even by exactly
+$k$ distinct terms. On the positive side, Erdős and Nathanson
 [ErNa79] proved the order-two statement with threshold $c>1/\log(4/3)$, and
 Erdős, Nathanson and Tetali [ENT95] proved that in every order $k$ a basis
 whose representation count tends to infinity contains a minimal subbasis when
@@ -127,6 +123,10 @@ https://www.erdosproblems.com/870, accessed 2026-12-05.
   Lemma 5.1 match by content the June edition's Propositions 2.1, 2.2 and 3.2
   and Lemma 3.1; result page
   [[../library/additive_bases/turturean_2026_negative_answer_erdos_problem_870/theorem_1_1|Theorem 1.1]].
+- [Ko26] Koch, Bennet Luis, Polynomially many representations in additive bases
+  without minimal subbases. Zenodo, version 2.0, 30 November 2026,
+  [[../library/additive_bases/koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/theorem_1|Theorem 1]],
+  p. 1.
 
 **Formalization.** erdosproblems.com shows no formalized statement; on
 2026-12-05 there was no `ErdosProblems/870.lean` in
@@ -134,10 +134,11 @@ https://www.erdosproblems.com/870, accessed 2026-12-05.
 (commit of 2026-12-04), and the community database
 ([teorth/erdosproblems](https://github.com/teorth/erdosproblems/blob/c1515ff370fa57e80c2122d72eeb4489f3529917/data/problems.yaml),
 commit of 2026-12-03) records the problem open and unformalized, in an entry
-last updated 31 August 2025. The claimant's Lean 4 development, linked on
+last updated 31 August 2025. Turturean's Lean 4 development, linked on
 [[problems/additive_bases/E0870/claims/2026_04_24_turturean|the claim page]],
 states the negation of the at-most-$k$ wording as `Erdos870.erdos_870`; its
 target definitions were read here, and it has not been built or audited here.
+Koch reports no Lean formalization of his theorem.
 
 ## Current assessment
 
@@ -191,7 +192,7 @@ representations by $k$ distinct elements is of order $\log n$, meets these
 conditions and so contains minimal subbases. No result that forces a minimal
 subbasis from a logarithmic bound alone was found for any $k\ge3$.
 
-**The pending claim.** David Turturean claims the answer no for every $k\ge3$
+**Logarithmic examples.** David Turturean claims the answer no for every $k\ge3$
 in the at-most-$k$ wording.
 [[../library/additive_bases/turturean_2026_negative_answer_erdos_problem_870/theorem_1_1|Theorem 1.1]]
 of [Tu26] (p. 2 of the April and the June editions) states that for every
@@ -230,13 +231,17 @@ erdosproblems.com wording, with representations counted as multisets of at
 most $k$ positive elements; the proofs were not built or checked here, and no
 referee has examined the paper. The claim page records the details.
 
-**What remains open.** (1) The at-most-$k$ question rests on the pending claim,
-which is neither refereed nor checked here. (2) The source's version [ErNa88],
-with sums of exactly $h$ elements and the count of pairwise disjoint
-representations, is not addressed by the claim, and no answer was found. (3)
-The reading with representations by exactly $k$ elements that Larsen proposed
-on the thread is likewise not addressed by the claim and has no answer in the
-sources searched.
+**Polynomial examples.** Koch [Ko26] claims that for any $k\ge3$ and
+$0<\gamma<1/(k-1)$ a basis can have at least $n^\gamma$ representations of
+every large $n$ by $k$ distinct elements, yet lose the basis property on
+every infinite deletion and retain it on every finite deletion. Every
+subbasis can therefore lose one more element. The same set is claimed to
+work for at most $k$ terms and for exactly $k$ terms, even allowing repeats.
+
+**What remains open.** Neither construction answers the question in [ErNa88]
+with a growing disjoint count. In Koch's construction the maximum number of
+pairwise disjoint representations is a fixed positive integer infinitely
+often. No answer to that question was found in the sources searched.
 
 **Search scope and read depth.** The search of 2026-12-05 covered the
 erdosproblems.com pages as saved that day; the problem's discussion record on
@@ -256,7 +261,9 @@ edition of [Tu26] for its introduction, the statements of Theorem 1.1 and of
 Propositions 2.1, 2.2, 3.2 and 4.1, Lemma 3.1 with its proof and the
 formalization appendix, not the probabilistic Sections 5 to 7; [ErNa79],
 [ErNa88] and [LaLa26] at the depth their library pages record; [Ha56] and
-[Na74] not read. Nothing on this page is independently reviewed.
+[Na74] not read. Theorem 1 of both Zenodo editions of [Ko26] was read on
+2026-12-20, with the proof outline in version 2.0. Nothing on this page is
+independently reviewed.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -272,6 +279,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/erdos_1995_independence_solution_sets_minimal_asymptotic_bases/_index|erdos_1995_independence_solution_sets_minimal_asymptotic_bases]]
 - [[../library/additive_bases/erdos_1995_independence_solution_sets_minimal_asymptotic_bases/theorem_1|erdos_1995_independence_solution_sets_minimal_asymptotic_bases / theorem_1]]
 - [[../library/additive_bases/erdos_1995_independence_solution_sets_minimal_asymptotic_bases/theorem_3|erdos_1995_independence_solution_sets_minimal_asymptotic_bases / theorem_3]]
+- [[../library/additive_bases/koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/_index|koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases]]
+- [[../library/additive_bases/koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/theorem_1|koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases / theorem_1]]
 - [[../library/additive_bases/larsen_2026_robust_additive_bases_without_minimal_subbases/_index|larsen_2026_robust_additive_bases_without_minimal_subbases]]
 - [[../library/additive_bases/larsen_2026_robust_additive_bases_without_minimal_subbases/theorem_1|larsen_2026_robust_additive_bases_without_minimal_subbases / theorem_1]]
 - [[../library/additive_bases/turturean_2026_negative_answer_erdos_problem_870/_index|turturean_2026_negative_answer_erdos_problem_870]]

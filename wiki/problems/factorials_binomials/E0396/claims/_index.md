@@ -1,10 +1,12 @@
 ---
 name: problems/factorials_binomials/E0396/claims
-desc: The 7 claim pages of Problem 396, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 8 claim pages of Problem 396, one per claimant's result; the problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-04T01:55:27Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # problems/factorials_binomials/E0396/claims
@@ -44,5 +46,8 @@ those instances have the answer yes.
 [[problems/factorials_binomials/E0396/claims/2026_04_03_dehorty_kesarwani|2026_04_03_dehorty_kesarwani]]: The term $a(14)=359503904702190$ of the OEIS entry A375077, credited to Justin
 Dehorty and Sharvil Kesarwani, is the least $n$ with
 $n(n-1)\cdots(n-14)\mid\binom{2n}{n}$. So $k=14$ has the answer yes.
+
+[[problems/factorials_binomials/E0396/claims/2026_12_12_elias|2026_12_12_elias]]: Elias claims that for every $k$ some $n$ has $n(n-1)\cdots(n-k)$ dividing
+the central binomial coefficient at $n$.
 
 ***

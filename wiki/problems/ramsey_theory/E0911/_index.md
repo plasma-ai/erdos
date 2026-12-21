@@ -4,19 +4,21 @@ title: Problem 911
 desc: |
   Asks whether the size Ramsey number of every graph with $n$ vertices and
   $e\ge Cn$ edges exceeds $f(C)e$ for some $f$ growing faster than linearly.
-  Open, with no result found beyond Erdős's 1982 statement.
+  Howe, Huffman, Kohlmeyer and Kruer claim an affirmative answer.
 tags:
 - Graph theory
 - Ramsey theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 911
 
 [[problems/ramsey_theory/_index|..]]
+
+[[problems/ramsey_theory/E0911/claims/_index|claims/]]: The 1 claim page of Problem 911, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -46,10 +48,10 @@ erdosproblems.com form. Since $\hat R(G)\ge e$ trivially, the question asks
 whether the ratio $\hat R(G)/e$ must exceed any linear function of the average
 degree once that degree is large, uniformly over all graphs.
 
-**Status.** Open. No source read states a bound of this kind for all graphs
-of given density, and no proof or disproof, preprint or proof claim was found
-in the search whose scope the Current assessment records. This is a bounded
-negative finding, not a certificate of openness.
+**Status.**
+[[problems/ramsey_theory/E0911/claims/2026_11_06_howe_et_al|Howe, Huffman, Kohlmeyer and Kruer]]
+claim an affirmative answer for every graph of positive order, with no
+restriction on degrees or the number of connected components.
 
 **Source.** [erdosproblems.com/911](https://www.erdosproblems.com/911),
 accessed 2026-09-18: the problem page (OPEN; no last-edited date; source key
@@ -72,14 +74,22 @@ Erdős Problem #911, https://www.erdosproblems.com/911, accessed 2026-09-18.
   [[../library/ramsey_theory/erdos_1978_size_ramsey_number/_index|erdos_1978_size_ramsey_number]].
   Context only: the definition and the $K_{m,n}$ example.
 
-**Formalization.** None found. No file for this problem exists in the
-directory `FormalConjectures/ErdosProblems/` of
-google-deepmind/formal-conjectures (main, 2026-09-18), and the community
-database (fetched 2026-09-18) records the problem open, not formalized, with
-no formal proof (record last updated 31 August 2025). erdosproblems.com's
-"Formalised statement?" indicator reads "No".
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/911.lean)
+requires $n>0$ and the strict inequality above. The authors' Lean theorem
+is `Erdos911.erdos_911_full_proof`. The file links
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_911|Mira Leung's separate formalization]].
 
 ## Current assessment
+
+**The claimed bound.**
+[[../library/ramsey_theory/howe_et_al_2026_size_ramsey_numbers_high_average_degree/theorem_1_1|Theorem 1.1]]
+of Howe, Huffman, Kohlmeyer and Kruer treats the question uniformly in
+$G$. For any fixed multiplier $M>0$, they claim that $\hat R(G)>MCe(G)$
+for all sufficiently large $C$ and all $G$ with $e(G)\ge Cv(G)>0$.
+Their argument reduces the degree range, extracts a locally sparse target
+and combines estimates over degree intervals. Positive order is implicit
+in Erdős's use of $e/n$.
 
 **The question (erdosproblems.com formulation, accessed 2026-09-18).** The
 statement above; status OPEN; no commentary. The thread has three comments of 22
@@ -111,8 +121,8 @@ Rödl's proof of Erdős's weighted-clique conjecture (3), which does not
 concern size Ramsey numbers. The erdosproblems.com statement follows the printed
 one up to the reformulation noted above.
 
-**What is known.** Nothing beyond the trivial in the sources read. The
-trivial lower bound is $\hat R(G)\ge e$. The bounded-degree results of
+**Comparison.** The trivial lower bound is $\hat R(G)\ge e$.
+The bounded-degree results of
 Problem 559 (graphs of maximum degree three with $\hat r(G)\gg n(\log n)^c$,
 by Rödl and Szemerédi, and with $\hat r(G)\ge cn\exp(c\sqrt{\log n})$, by
 Tikhomirov) concern growth in $n$ at a fixed density and say nothing about
@@ -126,13 +136,11 @@ $e^{-1}m2^{m-1}n<\hat r(K_{m,n})\le\frac{28}9m^22^{m-1}n$ for fixed $m\ge2$
 and large $n$, recorded on its card; the two bounds differ by a factor of order
 $m$, and the paper says on p. 160 that $\hat r(K_{m,n})$ is not known up to a
 constant), the ratio $\hat r/e$ grows
-exponentially in the density, consistent with a yes,
-but no source read addresses a uniform $f$ over all graphs. No source read
-names this problem or Erdős's displayed inequality.
+exponentially in the density. Such estimates alone give no uniform bound
+over all graphs.
 
-**Search scope.** None of the routes below found a bound of
-the form $\hat R(G)>f(C)e$ for all graphs of density at least $C$, a
-counterexample family, or a proof claim.
+**Search scope.** Besides the paper and formalizations above, the
+following sources were consulted.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   full directory listing of formal-conjectures of 2026-09-18 (no file); the
@@ -155,14 +163,16 @@ Not searched: MathSciNet, Google Scholar, X, and the 1987 note "Remarks on
 the size Ramsey number of graphs" that the citation index lists without an
 identifier.
 
-**Remaining gaps.** (1) The question is open with no partial result found;
-reopening condition: a source proving or refuting a uniform superlinear
-dependence on the density, or a family of graphs of large density with
-$\hat R(G)=O(Ce)$. (2) The erdosproblems.com reference text carries only the
-key; the passage is located on the printed page the thread names and quoted
-above. (3) There is nothing to compile: no proof exists for the statement, and
-the page's account rests on the origin passage and the search recorded above.
-(4) There is no Lean statement of the problem.
+**Proof coverage.** The statement of Theorem 1.1, parts of its final
+deduction and the Lean targets were read on 2026-12-20. The proof has
+not been independently verified here.
+
+## Known Results
+
+[[../library/ramsey_theory/erdos_1978_size_ramsey_number/theorem_6|Erdős, Faudree, Rousseau and Schelp]]
+give bounds for complete bipartite graphs with one part fixed. The
+[[problems/ramsey_theory/E0911/claims/2026_11_06_howe_et_al|November 2026 claim]]
+would give the required growth for every graph of high density.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -171,5 +181,7 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/discrete_geometry/erdos_1982_my_favourite_problems_which_recently_have/_index|erdos_1982_my_favourite_problems_which_recently_have]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_911|leung_2026_formal_conjectures_proofs / erdos_911]]
+- [[../library/ramsey_theory/howe_et_al_2026_size_ramsey_numbers_high_average_degree/_index|howe_et_al_2026_size_ramsey_numbers_high_average_degree]]
 
 <!-- END problem library links -->

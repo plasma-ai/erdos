@@ -6,7 +6,7 @@ desc: |
   and series, and the few purely probabilistic and topological problems that
   carry no subject co-tag.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-20T17:29:46Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Analysis
@@ -114,9 +114,10 @@ almost all $x$. The erdosproblems.com wording asks for a continuous first term.
 [[problems/analysis/E0909/_index|E0909/]]: Asks whether, for each $n\geq 2$,
 there is a space $S$ of dimension $n$ whose square $S^2$ also has dimension $n$.
 
-[[problems/analysis/E0910/_index|E0910/]]: Asks whether every connected set in
-$\mathbb{R}^n$ has a connected subset that is neither a point nor homeomorphic
-to the whole set.
+[[problems/analysis/E0910/_index|E0910/]]: Asks whether each nondegenerate
+connected Euclidean set contains a nondegenerate connected subset not
+homeomorphic to it, and whether dimension greater than one forces more than
+continuum many connected subsets.
 
 [[problems/analysis/E0967/_index|E0967/]]: Asks whether
 $1+\sum_ka_k^{-(1+it)}\neq 0$ for every real $t$ whenever $1<a_1<a_2<\cdots$ are

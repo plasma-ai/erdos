@@ -6,17 +6,18 @@ desc: |
   gaps must satisfy $q_n/n^2\to\infty$.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 455
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0455/claims/_index|claims/]]: The 3 claim pages of Problem 455, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0455/claims/_index|claims/]]: The 4 claim pages of Problem 455, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -32,30 +33,22 @@ $$
 \lim_n \frac{q_n}{n^2}=\infty?
 $$
 
-**Status.** Open, the erdosproblems.com label (page last edited 7 October 2025;
-proof-claims thread accessed 2026-10-06). erdosproblems.com records Richter's
-bound $\liminf q_n/n^2>0.352$ [Ri76]. This refereed result is recorded as an
-accepted partial claim on
-[[problems/integer_sequences/E0455/claims/1976_01_01_richter|Richter's claim
-page]]. Erdős and Graham pose the question in [ErGr80, p. 91] and cite Richter's
-result only as $\liminf q_n/n^2>0$.
+**Status.**
+[[problems/integer_sequences/E0455/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+claim the limit is infinite. For a sequence indexed from zero they claim
+$q_N>N^2(\log\log N)^{1/16}$ for all sufficiently large $N$, uniformly
+in the sequence.
 
-Two later partial results raise the bound and leave the limit question open.
-Neither is adopted here. Yongxi Lin claims $\liminf q_n/n^2>0.864289$ in a Lean
-4 development published on 27 September 2026, which was not built here. Its
-metadata says that the mathematics of the underlying draft (prepared with
-Claude) and the Lean development (Claude Opus 5.5 through Claude Code) were
-produced by AI under Lin's direction. It is recorded on
-[[problems/integer_sequences/E0455/claims/2026_09_27_lin|Lin's claim page]]. On
-6 October 2026 the user satorunet posted a partial proof claim to the
-erdosproblems.com proof-claims tab. It was produced with Claude Opus 5.5 and
-Claude Fable 5.1 (Anthropic) and GPT-6-Astra via Codex (OpenAI), as the tab
-names them. It extends Lin's method by one prime to $0.9200$ by a
-computer-certified residue argument, and it adds constraints on a
-counterexample. It is recorded on
-[[problems/integer_sequences/E0455/claims/2026_10_06_satorunet|its claim page]].
+[[problems/integer_sequences/E0455/claims/1976_01_01_richter|Richter]]
+proved $\liminf q_n/n^2>0.352$ [Ri76]. Erdős and Graham [ErGr80, p. 91]
+cite positivity of the liminf. For the same ratio,
+[[problems/integer_sequences/E0455/claims/2026_09_27_lin|Yongxi Lin]]
+claims a liminf above $0.864289$ and
+[[problems/integer_sequences/E0455/claims/2026_10_06_satorunet|satorunet]]
+claims a bound of $0.9200$ by extending the residue argument.
 
-The same user posted a claim on the tab on 5 October 2026 whose headline bound
+On 5 October 2026 satorunet posted a claim on the erdosproblems.com
+proof-claims tab whose headline bound
 was Lin's $0.8642$. Once Lin's prior work was found, that claim was withdrawn
 and replaced by the claim of 6 October, as the write-up of 6 October records. It
 has no page of its own, since the replacing page discloses it. That write-up
@@ -89,17 +82,22 @@ https://www.erdosproblems.com/455.
 of formal-conjectures, at the commit of 18 September 2026 that last changed it,
 states the question as `erdos_455` under `category research open` and
 Richter's bound as `erdos_455.variants.liminf`, $\liminf q_n/n^2>0.352$ in
-$[0,\infty]$, under `category research solved`; both bodies are `sorry`. Lin's
-repository restates and proves the `liminf` variant and its own sharper
-bound, as the claim page records; it is not built here. The community
-database records a formalized statement since 3 January 2026 and no formal
-proof.
+$[0,\infty]$, under `category research solved`. Both bodies are `sorry`.
+Lin claims a Lean proof of the `liminf` variant and a sharper bound.
+Howe and coauthors claim Lean proofs
+of the limit and the uniform finite estimate.
 
 ## Current assessment
 
-These deductions leave the full question unresolved. They have author-recorded
-standing; this assessment is limited to the arguments and source interfaces
-stated below. No comprehensive search for recent proof claims is recorded here.
+The
+[[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/theorem_1|claimed uniform bound]]
+uses the entropy of second differences to control even aperiodic gaps.
+The sieve for quadratic graphs uses OpenAI's unrefereed zero-free region
+$\Re s>7/8$ for Dirichlet $L$-functions. The assessment covers the cited
+bounds, the December 2026 preprint and the Lean statements through
+20 December 2026. The new proofs have not been independently verified here.
+
+## Known Results
 
 Write $d_n=q_{n+1}-q_n$ for
 an increasing prime sequence. Suppose $e_n=d_{n+1}-d_n$ is eventually
@@ -120,12 +118,7 @@ the periodic-word obstruction in the page's account. It does not exclude
 aperiodic bounded second differences or prove $q_n/n^2\to\infty$ under
 nondecreasing prime gaps.
 
-The unresolved obligation is to control arbitrary aperiodic nondecreasing gaps
-strongly enough to force q_n/n^2 to diverge. Before any
-periodic recurrence search, apply the explicit Q(2q) divisibility obstruction; a
-new route must quantify aperiodic residue avoidance. Stop at periodic-word
-exclusions, improved fixed constants, or averages in place of the requested
-limit.
+The earlier fixed lower bounds alone give no rate of divergence.
 
 <!-- BEGIN problem library links -->
 
@@ -140,6 +133,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/bruedern_2017_local_oscillations_moderately_dense_sequences_primes/theorem_1|bruedern_2017_local_oscillations_moderately_dense_sequences_primes / theorem_1]]
 - [[../library/integer_sequences/bruedern_2017_local_oscillations_moderately_dense_sequences_primes/theorem_2|bruedern_2017_local_oscillations_moderately_dense_sequences_primes / theorem_2]]
 - [[../library/integer_sequences/bruedern_2017_local_oscillations_moderately_dense_sequences_primes/theorem_3|bruedern_2017_local_oscillations_moderately_dense_sequences_primes / theorem_3]]
+- [[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/_index|howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps]]
+- [[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/theorem_1|howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps / theorem_1]]
 - [[../library/integer_sequences/richter_1976_uber_die_monotonie_von_differenzenfolgen/_index|richter_1976_uber_die_monotonie_von_differenzenfolgen]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
 
 <!-- END problem library links -->

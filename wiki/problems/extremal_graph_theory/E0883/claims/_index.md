@@ -1,10 +1,12 @@
 ---
 name: problems/extremal_graph_theory/E0883/claims
-desc: The 4 claim pages of Problem 883, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 7 claim pages of Problem 883, one per claimant's result. The
+  problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/extremal_graph_theory/E0883/claims
@@ -25,9 +27,18 @@ Problem 883 for all sufficiently large $n$: a set above the triangle threshold
 has every odd cycle of length at most $n/3+1$ in its coprime graph, and $1/6$
 is sharp. The claim is unreviewed.
 
+[[problems/extremal_graph_theory/E0883/claims/2026_10_05_bhattacharjee_mandal_bhattacharya|2026_10_05_bhattacharjee_mandal_bhattacharya]]: Bhattacharjee, Mandal and Bhattacharya claim the odd-cycle assertion
+for all sufficiently large $n$ in a paper and a Lean development.
+
 [[problems/extremal_graph_theory/E0883/claims/2026_10_05_pan|2026_10_05_pan]]: Pan's manuscript and Lean development claim the first question of Problem 883
 for every $n$, using an analytic argument for $n\ge200000$ and finite
 certificates below that. The claim does not address the second question and is
 unreviewed.
+
+[[problems/extremal_graph_theory/E0883/claims/2026_10_12_jentges|2026_10_12_jentges]]: Cecil Jentges claims all the required odd cycle lengths for every $n$,
+using a weighted matching argument and finite certificates.
+
+[[problems/extremal_graph_theory/E0883/claims/2026_12_06_zaileron|2026_12_06_zaileron]]: The account zaileron claims a Lean proof of the first question for
+every $n$ through Left to Solve.
 
 ***

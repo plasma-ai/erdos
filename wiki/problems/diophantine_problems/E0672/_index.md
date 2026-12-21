@@ -6,26 +6,27 @@ desc: |
   an arithmetic progression with $(n,d)=1$ can be a perfect power.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 672
 
 [[problems/diophantine_problems/_index|..]]
 
-[[problems/diophantine_problems/E0672/claims/_index|claims/]]: The 8 claim pages of Problem 672, one per claimant's result; the problem's standing derives from them.
+[[problems/diophantine_problems/E0672/claims/_index|claims/]]: The 9 claim pages of Problem 672. The problem's standing derives from them.
 
 ***
 
 **Statement.** Can the product of an arithmetic progression of positive integers
 $n,n+d,\ldots,n+(k-1)d$ of length $k\geq 4$ (with $(n,d)=1$) be a perfect power?
 
-**Status.** Verifiable, the erdosproblems.com label (VERIFIABLE). This is an
-open label. Refereed partial results settle instances in the negative (see the
-Current assessment).
+**Status.** Claimed.
+[[problems/diophantine_problems/E0672/claims/2026_12_15_an|An Xiru]]
+claims a negative answer for all lengths and exponents. The earlier
+erdosproblems.com label was VERIFIABLE.
 
 **Source.** [erdosproblems.com/672](https://www.erdosproblems.com/672), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #672,
@@ -63,27 +64,29 @@ https://www.erdosproblems.com/672.
 whose variant `erdos_672.variants.euler` ($k=4$, $\ell=2$) carries a
 `formal_proof` link to a Lean development this repository has not built; see
 [[problems/diophantine_problems/E0672/claims/2026_09_10_piscitelli|its claim page]].
+An's
+[[../library/diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/erdos_672|Lean theorem]]
+states the exclusion for all $k\ge4$ and $\ell\ge2$.
 
 ## Current assessment
 
 Here a primitive progression means $\gcd(n,d)=1$, with $n,d$ positive; it does
 not mean that every pair of terms is coprime. A perfect power means $y^\ell$
-with an integer exponent $\ell\geq2$. The full question was open in general on
-Bloom's catalog as accessed 2026-09-04. It is verifiable in erdosproblems.com's
-sense: a single product that is a perfect power would settle it, while a
-negative answer needs a proof. Search scope, 2026-09-05 and 2026-09-06: the
+with an integer exponent $\ell\geq2$. An's
+[[../library/diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/theorem_1|Theorem 1]]
+claims a uniform exclusion. The paper uses published results for short
+lengths and a spectral height inequality for the rest. The Lean proof uses
+a different spectral estimate and its own short-length reductions.
+
+The search on 2026-09-05 and 2026-09-06 covered the
 primary sources and the erdosproblems.com discussion, for a full resolution of
 the coprime positive-progression question; the Annals and arXiv versions of
 Bennett–Siksek's Theorem 2, with the Annals publisher record, for its
 prime-exponent restriction and finiteness clause; the published
 Győry–Hajdu–Pintér paper for the exact $4\leq k\leq34$ range; and the exact
 hypotheses of the 1975, 2004 and 2006 theorems against erdosproblems.com
-summary. The partial exclusions stand as recorded below, and no full resolution
-was found. The 2025 publisher description of Saradha Natarajan's *Perfect
-Powers—An Ode to Erdős*, under “About this book,” also describes the
-arithmetic-progression conjecture as unsolved (DOI
-[10.1007/978-981-96-2599-4](https://doi.org/10.1007/978-981-96-2599-4)). This is
-currentness corroboration, not primary theorem evidence.
+summary. An's manuscripts and Lean entry file were examined on 2026-12-20.
+The proofs have not been independently verified here.
 
 The claim pages record the refereed partial results, each an accepted
 partial claim that settles instances in the negative:
@@ -110,8 +113,10 @@ The proofs of these theorems are not reproduced here.
 
 ## Known Results
 
-The strongest length range recorded here is the published
-Győry–Hajdu–Pintér
+An claims to cover $k\ge35$ for $\ell\ge3$ and $k\ge101$ for squares by
+assigning each prime to a term with maximal valuation and bounding the
+size of the last term. For shorter lengths the first paper uses, among
+other results, the published Győry–Hajdu–Pintér
 [[../library/diophantine_problems/gyory_2009_perfect_powers_products_consecutive_terms_arithmetic_progression/theorem_1_1|Theorem 1.1]],
 *Compositio Mathematica* **145** (2009),
 845–864, DOI [10.1112/S0010437X09004114](https://doi.org/10.1112/S0010437X09004114).
@@ -208,6 +213,7 @@ finiteness deduction, are not reproduced here.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/_index|an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression]]
 - [[../library/diophantine_problems/bennett_2006_powers_products_consecutive_terms_arithmetic_progression/_index|bennett_2006_powers_products_consecutive_terms_arithmetic_progression]]
 - [[../library/diophantine_problems/bennett_2006_powers_products_consecutive_terms_arithmetic_progression/corollary_1_6|bennett_2006_powers_products_consecutive_terms_arithmetic_progression / corollary_1_6]]
 - [[../library/diophantine_problems/bennett_2006_powers_products_consecutive_terms_arithmetic_progression/theorem_1_1|bennett_2006_powers_products_consecutive_terms_arithmetic_progression / theorem_1_1]]

@@ -7,17 +7,17 @@ desc: |
 tags:
 - Number theory
 - Factorials
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-21T03:10:22Z
 ---
 
 # Problem 373
 
 [[problems/factorials_binomials/_index|..]]
 
-[[problems/factorials_binomials/E0373/claims/_index|claims/]]: The 1 claim page of Problem 373, one per claimant's result; the problem's standing derives from them.
+[[problems/factorials_binomials/E0373/claims/_index|claims/]]: The 5 claim pages of Problem 373, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -30,14 +30,37 @@ $$
 with $n-1>a_1\geq a_2\geq \cdots \geq a_k\geq 2$, has only finitely many
 solutions.
 
-**Status.** Open. This was the erdosproblems.com label, OPEN, which
-erdosproblems.com explained as open and not resolvable by a finite computation;
-its page, accessed 2026-10-07, was last edited 29 January 2026. No claim settles
-the question. The one claim page records Luca's finiteness result under the abc
-conjecture
-([[problems/factorials_binomials/E0373/claims/2007_11_01_luca|claim page]]). It
-is conditional and settles no standing. The Current assessment records the other
-conditional reduction and the unconditional results.
+**Status.** Claimed. Two pending claims of 12 December 2026 assert the
+statement, and neither is accepted:
+[[problems/factorials_binomials/E0373/claims/2026_12_12_prizmic|Mark Vladimir Prizmic's]]
+Zenodo record and repository and
+[[problems/factorials_binomials/E0373/claims/2026_12_12_guillabert|Max Guillabert's]]
+repository each state finiteness as a Lean theorem with no hypothesis,
+derived from the Lean proof of the abc conjecture in OpenAI's repository.
+That proof is not refereed, and neither development was built here. The
+erdosproblems.com label was OPEN when read on 2026-10-07, which
+erdosproblems.com explained as open and not resolvable by a finite
+computation. Its page, last edited 15 December 2026 and read again on
+2026-12-18, cites Prizmic's Palomar registry entry for finiteness, which it
+calls unconditional since the formalized proof of the abc conjecture, and
+cites a
+[result on Conjectures.io](https://conjectures.io/results/c1396222-cbee-4182-84ea-46fb6d67d88b)
+that claims Hickerson's stronger conjecture; its list of proof claims was
+empty. Conjectures.io shows that result as accepted by Lean on 15 December
+2026 and not yet reviewed; its proof was not read, and it has no claim page
+here.
+Luca's finiteness result under the abc conjecture
+([[problems/factorials_binomials/E0373/claims/2007_11_01_luca|claim page]]) is
+conditional and settles no standing.
+[[problems/factorials_binomials/E0373/claims/2026_12_16_mahajan|Mahajan]]
+claims the exact two-factor solution $6!\,7!=10!$ in Lean.
+[[problems/factorials_binomials/E0373/claims/2026_12_18_hartley|Hartley's preprint]]
+of 18 December 2026 claims finiteness for two factorials
+([[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/corollary_8_7|its Corollary 8.7]])
+by a route that does not pass through abc. Plasma AI accepted the Lean
+proof for two factors. The preprint is unrefereed.
+The Current assessment records these, the other conditional
+reduction and the unconditional results.
 
 **Source.** [erdosproblems.com/373](https://www.erdosproblems.com/373), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #373,
@@ -92,8 +115,10 @@ lists the problem as unformalized. A statement file is not a formalization.
 The standing judges the erdosproblems.com formulation of 2026-09-04 above: the
 nontrivial solutions of $n!=a_1!\cdots a_k!$ are finitely many, where the
 condition $a_1<n-1$ excludes the trivial solutions in which $n=a_2!\cdots a_k!$
-and $a_1=n-1$. The question is open. No claim settles it; the one claim page is
-conditional.
+and $a_1=n-1$. The frontmatter standing derives from the claim pages: the
+problem is `claimed`, on the two pending full claims of December 2026. No
+full claim is accepted. Luca's accepted claim is conditional. Hartley's
+accepted result and Mahajan's pending claim cover two factorials only.
 
 Conditional results. Luca [Lu07b] proved finiteness under the abc
 conjecture, a refereed result recorded as an accepted conditional claim on
@@ -135,13 +160,73 @@ states the stronger form, that every other solution has $a_1\ge10^{3000}$.
 Guy's section B23 [Gu04] states the equation, Hickerson's solutions and the
 searches to 18160 and $10^6$.
 
+The developments of December 2026. OpenAI's public repository has held a Lean
+proof of the abc conjecture since a merge dated 12 December 2026; under abc,
+Luca's theorem gives finiteness for every $k$
+([[../library/diophantine_problems/openai_2026_abc_conjecture_lean/_index|card]]).
+Two public records state that they derive the whole problem in Lean on that
+plan, and each has a claim page.
+[[problems/factorials_binomials/E0373/claims/2026_12_12_prizmic|Prizmic's]]
+Zenodo record, created on 12 December 2026 (19:51 UTC), and its repository
+apply his own Lean proof of the implication, registered in the Palomar
+registry on 10 December 2026 as a conditional theorem, to OpenAI's theorem
+([[../library/factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/_index|card]]).
+[[problems/factorials_binomials/E0373/claims/2026_12_12_guillabert|Guillabert's]]
+repository, whose first commit is dated the same day (21:02 UTC), does the
+same with a different Lean proof of the implication and the constant form of
+OpenAI's theorem; its default branch lacks two of OpenAI's modules that the
+proof imports, and a second branch holds them
+([[../library/factorials_binomials/guillabert_2026_crx_erdos_373/_index|card]]).
+The Palomar registry, read on 2026-12-19, lists a theorem
+`Erdos373.erdos_373` from each, as its entries `PALOMAR-2026-12-15-000022`
+(Prizmic) and `PALOMAR-2026-12-15-000036` (Guillabert, from the second
+branch), both registered on 15 December 2026 and each recorded there as
+checked by two kernels; neither check was replayed here. The other records
+were read on 2026-12-18; the Lean files were read as text and nothing was
+built. Both rest on OpenAI's proof of abc, which is not refereed, and neither
+gives a bound on the solutions. The Conjectures.io result that
+erdosproblems.com cites states such a bound: its formal statement is that
+$16!=14!\,5!\,2!$ is a solution and that every solution has $n\le16$, which
+is the Formal Conjectures form of Hickerson's conjecture; his list of four
+solutions would follow from it with a finite check of $n\le16$. Its page,
+read on 2026-12-19, credits it to the solver name "good dragon"; its proof
+was not read.
+
+[[problems/factorials_binomials/E0373/claims/2026_12_16_mahajan|Mahajan's repository]]
+of 16 December 2026 claims the exact solution for $k=2$
+([[../library/factorials_binomials/mahajan_2026_suranyi_conjecture/suranyi|Surányi's conjecture]]).
+Palomar registered `PALOMAR-2026-12-19-000145` on 19 December and reports
+verification by two kernels on 17 December. This would imply finiteness
+for $k=2$. The argument does not address any larger $k$. The proof was
+not replayed here.
+[[problems/factorials_binomials/E0373/claims/2026_12_18_hartley|Hartley's preprint]]
+of 18 December 2026 credits Prizmic and Guillabert. From a height
+inequality in OpenAI's Lean development for Beal's conjecture it claims
+that $a!\,b!=c!$ has finitely many solutions with $2\le a\le b\le c-2$
+([[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/corollary_8_7|its Corollary 8.7]]),
+with no explicit bound, and that $(6,7,10)$ is the only one with $c-b\le4$.
+The preprint is unrefereed. Palomar registered a later revision on 20
+December 2026 with the same statements. Plasma AI accepted the two corollaries
+after the [[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/evidence/verify/replay_receipt_2|offline replay]]
+of 21 December 2026. The graded review of 20 December found that the
+two Lean statements give
+finiteness for two factorials and force $(6,7,10)$ on a solution with
+$c-b\le4$
+([[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/evidence/verify/statement_fidelity_3/grade|grade]]).
+The paper's Proposition 9.3, which claims $P(n(n+1))\ge0.1596\log n-6.32$ for
+$n\ge e^{27}$, does not reach the sufficient conditions above.
+
 Search scope: the erdosproblems.com problem page and commentary, its discussion
 thread and its proof-claims tab, which carried no claim; the community
 database's entry; the formal-conjectures statement file at the pinned
 revision; the publisher's record of Luca's paper; and the library cards for
 [Er76d], [Er93], [Gu04], [BhRa10] and [Ha19]. On 2026-10-07 none of the others
-showed another claim on the problem. Nothing on this page is independently
-reviewed.
+showed another claim on the problem. On 2026-12-18 the search also covered
+the erdosproblems.com problem page again, arXiv, Zenodo and the public
+repositories named above, and on 2026-12-19 the Palomar registry and the
+Conjectures.io page that erdosproblems.com cites. Mahajan's repository
+and the corresponding registry entry were read on 2026-12-20.
+Nothing on this page is independently reviewed.
 
 ## Finite reductions and uniformity requirements
 
@@ -186,14 +271,26 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/diophantine_problems/luca_2014_squares_factorials_products_factorials/_index|luca_2014_squares_factorials_products_factorials]]
 - [[../library/diophantine_problems/luca_2014_squares_factorials_products_factorials/theorem_3|luca_2014_squares_factorials_products_factorials / theorem_3]]
 - [[../library/diophantine_problems/luca_2014_squares_factorials_products_factorials/theorem_4|luca_2014_squares_factorials_products_factorials / theorem_4]]
+- [[../library/diophantine_problems/openai_2026_abc_conjecture_lean/_index|openai_2026_abc_conjecture_lean]]
+- [[../library/diophantine_problems/openai_2026_abc_conjecture_lean/abc|openai_2026_abc_conjecture_lean / abc]]
 - [[../library/extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory]]
 - [[../library/factorials_binomials/bhat_2010_remark_factorials_that_are_products_factorials/_index|bhat_2010_remark_factorials_that_are_products_factorials]]
 - [[../library/factorials_binomials/bhat_2010_remark_factorials_that_are_products_factorials/theorem_p350|bhat_2010_remark_factorials_that_are_products_factorials / theorem_p350]]
+- [[../library/factorials_binomials/guillabert_2026_crx_erdos_373/_index|guillabert_2026_crx_erdos_373]]
+- [[../library/factorials_binomials/guillabert_2026_crx_erdos_373/erdos_373|guillabert_2026_crx_erdos_373 / erdos_373]]
 - [[../library/factorials_binomials/habsieger_2019_explicit_bounds_diophantine_equation/_index|habsieger_2019_explicit_bounds_diophantine_equation]]
 - [[../library/factorials_binomials/habsieger_2019_explicit_bounds_diophantine_equation/theorem_1_1|habsieger_2019_explicit_bounds_diophantine_equation / theorem_1_1]]
 - [[../library/factorials_binomials/habsieger_2019_explicit_bounds_diophantine_equation/theorem_1_2|habsieger_2019_explicit_bounds_diophantine_equation / theorem_1_2]]
 - [[../library/factorials_binomials/habsieger_2019_explicit_bounds_diophantine_equation/theorem_1_3|habsieger_2019_explicit_bounds_diophantine_equation / theorem_1_3]]
 - [[../library/factorials_binomials/habsieger_2019_explicit_bounds_diophantine_equation/theorem_1_4|habsieger_2019_explicit_bounds_diophantine_equation / theorem_1_4]]
+- [[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/_index|hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares]]
+- [[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/corollary_8_7|hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares / corollary_8_7]]
+- [[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/theorem_d|hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares / theorem_d]]
+- [[../library/factorials_binomials/hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares/theorem_j|hartley_2026_resolving_brocard_ramanujan_erdos_393_factorials_near_squares / theorem_j]]
+- [[../library/factorials_binomials/mahajan_2026_suranyi_conjecture/_index|mahajan_2026_suranyi_conjecture]]
+- [[../library/factorials_binomials/mahajan_2026_suranyi_conjecture/suranyi|mahajan_2026_suranyi_conjecture / suranyi]]
+- [[../library/factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/_index|prizmic_2026_erdos_problem_373_abc_consequences_lean]]
+- [[../library/factorials_binomials/prizmic_2026_erdos_problem_373_abc_consequences_lean/erdos_373|prizmic_2026_erdos_problem_373_abc_consequences_lean / erdos_373]]
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
 
 <!-- END problem library links -->

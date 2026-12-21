@@ -1,10 +1,10 @@
 ---
 name: problems/ramsey_theory/E0556/claims
-desc: The 4 claim pages of Problem 556, one per claimant's result; the problem's standing derives from them.
+desc: The 6 claim pages of Problem 556, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/ramsey_theory/E0556/claims
@@ -27,5 +27,11 @@ holds with room to spare for every sufficiently large even $n$.
 [[problems/ramsey_theory/E0556/claims/2016_08_19_jenssen_skokan|2016_08_19_jenssen_skokan]]: Theorem 1.2 of Jenssen and Skokan (Adv. Math. 2021) gives the exact $k$-color
 Ramsey number of long odd cycles for every fixed $k$. Its case $k=3$ is
 $R_3(C_n)=4n-3$ for all large odd $n$, the problem's bound with equality.
+
+[[problems/ramsey_theory/E0556/claims/2026_12_14_vinnor|2026_12_14_vinnor]]: The account vinnor claims a proof for all cycle lengths $n\ge4$,
+including the orders below the thresholds in the asymptotic results.
+
+[[problems/ramsey_theory/E0556/claims/2026_12_16_russell|2026_12_16_russell]]: Russell claims $R_3(C_n)\le4n-3$ for every $n\ge4$ and equality for
+every odd $n\ge5$.
 
 ***

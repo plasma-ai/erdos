@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 671
@@ -59,17 +59,12 @@ $$
 \mathcal{L}^nf(x) \to f(x)?
 $$
 
-**Status.** Claimed: two pending full claims on the erdosproblems.com
-proof-claims tab, both with declared AI assistance, claim the answer yes to both
-questions with one construction. The first is
-[[problems/analysis/E0671/claims/2026_06_22_price|Price's claim]] of 22 June
-2026 (filed on the tab on 15 July), with a write-up and a Lean file. The second
-is
-[[problems/analysis/E0671/claims/2026_07_24_quietmethod|QuietMethod's re-derivation]]
-of 24 July 2026, which declares itself a verification and refinement of the
-first. erdosproblems.com has accepted neither, and this corpus has built neither
-Lean file. Bloom's catalog labeled the problem OPEN (page last edited 23 January
-2026).
+**Status.** [[problems/analysis/E0671/claims/2026_06_22_price|Liam Price]]
+and [[problems/analysis/E0671/claims/2026_07_24_quietmethod|QuietMethod]]
+claim affirmative answers to both questions. Each claims an array
+with Lebesgue functions unbounded at every point, yet with a point
+of convergence for each continuous function. QuietMethod adapts
+Price's construction using fewer samples per stage.
 
 **Source.** [erdosproblems.com/671](https://www.erdosproblems.com/671), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #671,
@@ -89,14 +84,16 @@ https://www.erdosproblems.com/671.
   erdosproblems.com list; cited for the withdrawn assertion recorded under Known
   results.
 
-**Formalization.** No formal-conjectures statement is recorded for this
-problem. The two pending claims link Lean files of their own, Price's as a
-Lean web-editor address carried in the thread posts linked on its page and
-QuietMethod's on the claimant's hosting site, neither built nor audited here;
-the links are on
-[[problems/analysis/E0671/claims/2026_06_22_price|Price's claim page]] and
-[[problems/analysis/E0671/claims/2026_07_24_quietmethod|QuietMethod's claim
-page]].
+**Formalization.** The
+[[../library/analysis/price_2026_everywhere_unbounded_lagrange_arrays/erdos_671|copy of Price's Lean theorem]]
+in `umaia1234/agentic-conjectures` states both conclusions. QuietMethod's
+[Lean file](https://quietmethod-erdos671.gintsuta-kobo.chatgpt.site/Erdos671_square_samples.lean)
+is an adaptation. A
+[formal-conjectures proposal](https://github.com/google-deepmind/formal-conjectures/pull/7997)
+for both statements was open on 2026-12-20. The 12 August 2026 repository
+notes report a successful build of Price's proof on Lean 4.30.0.
+The 29 November audit reports two failures for Price's file on Mathlib
+4.33.1 and a successful build for QuietMethod's file on that version.
 
 ## Current assessment
 
@@ -145,14 +142,19 @@ verification and quantitative refinement of the first, re-deriving a staged
 coalescing-node construction with $k^2+1$ cluster values per stage in place
 of $k^3+1$, with assistance from the system named as OpenAI Codex (GPT-5) and
 a Lean file whose self-reported axiom report is the three standard axioms.
-erdosproblems.com has accepted neither and this corpus has built neither Lean
-file, so both stay claimed and the derived standing is claimed, with the claim
-value proved, since both assert the affirmative answers.
+The theorem in the copy of Price's file selects the point separately for
+each function and gives convergence along all rows. The construction
+chooses a nested sequence of intervals using pairs with close function
+values at each stage.
 
 **Search scope.** The erdosproblems.com problem page, its discussion thread
 (five comments, among them the post of 22 June 2026) and its proof-claims tab,
-accessed 2026-10-06, including the comments on the first claim. No refereed
-work beyond the references was found.
+accessed 2026-10-06, including the comments on the first claim. On
+2026-12-20 the copy of Price's file, its repository notes, the audit
+iis:2611.00469 and the descriptions of the formal-conjectures and
+[community database proposals](https://github.com/teorth/erdosproblems/pull/699)
+were consulted. Neither proof has been rebuilt or independently checked
+here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -163,5 +165,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/analysis/erdos_1981_correction_misprints_our_paper_almost_everywhere/_index|erdos_1981_correction_misprints_our_paper_almost_everywhere]]
 - [[../library/analysis/erdos_1981_correction_misprints_our_paper_almost_everywhere/conjecture_p71|erdos_1981_correction_misprints_our_paper_almost_everywhere / conjecture_p71]]
 - [[../library/analysis/erdos_1981_correction_misprints_our_paper_almost_everywhere/theorem|erdos_1981_correction_misprints_our_paper_almost_everywhere / theorem]]
+- [[../library/analysis/price_2026_everywhere_unbounded_lagrange_arrays/_index|price_2026_everywhere_unbounded_lagrange_arrays]]
+- [[../library/analysis/price_2026_everywhere_unbounded_lagrange_arrays/erdos_671|price_2026_everywhere_unbounded_lagrange_arrays / erdos_671]]
 
 <!-- END problem library links -->

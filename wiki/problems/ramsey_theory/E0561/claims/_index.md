@@ -1,10 +1,10 @@
 ---
 name: problems/ramsey_theory/E0561/claims
-desc: The 7 claim pages of Problem 561, one per claimant's result; the problem's standing derives from them.
+desc: The 8 claim pages of Problem 561, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-12-04T04:57:38Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/ramsey_theory/E0561/claims
@@ -44,5 +44,8 @@ and then at least two. It is unreviewed.
 pair of nonempty star forests. The claim is accepted because this corpus
 rebuilt the proof, replayed it in the kernel and had its statement
 reviewed.
+
+[[problems/ramsey_theory/E0561/claims/2026_12_04_arun|2026_12_04_arun]]: Rohan Arun claims the star-forest formula for several classes of pairs,
+including those with three or four stars on each side in equal numbers.
 
 ***

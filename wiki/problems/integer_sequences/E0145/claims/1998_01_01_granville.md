@@ -4,8 +4,7 @@ title: Granville's moment asymptotic for every exponent under abc
 desc: |
   Granville's 1998 paper derives from the abc conjecture the asymptotic,
   predicted by Erdős, for every moment of the gaps between consecutive
-  squarefree numbers. The abc conjecture is unproven, so the page derives
-  nothing for the problem's standing.
+  squarefree numbers. This result is conditional on abc.
 authors:
 - Andrew Granville
 status: accepted
@@ -41,11 +40,13 @@ the range as all $\alpha\ge0$. The claim is conditional: the abc conjecture
 asserts that for every $\varepsilon>0$ there are only finitely many coprime
 triples of positive integers $a+b=c$ with $c$ larger than the
 $(1+\varepsilon)$-th power of the product of the distinct primes dividing
-$abc$, and it is unproven, so this page derives nothing for the problem's
-standing. The gap bound $s_{n+1}-s_n\ll s_n^\varepsilon$ under abc is what
-controls the tail of the moment sum for every $\alpha$; without it the
-unconditional range stops at
-[[problems/integer_sequences/E0145/claims/2023_10_12_chan|Chan's $\alpha<3.75$]].
+$abc$. The gap bound $s_{n+1}-s_n\ll s_n^\varepsilon$ under abc controls
+the tail of the moment sum for every $\alpha$. It also allows the cutoff
+to be placed at the left endpoint. The one possible extra term divided
+by $x$ is $O(x^{\varepsilon\alpha-1})$ with $\varepsilon\alpha<1$.
+The
+[[problems/integer_sequences/E0145/claims/2026_12_13_dumbjack|Lean proof posted by dumbjack]]
+claims to supply the hypothesis using OpenAI's unrefereed abc theorem.
 
 **Acceptance.** Refereed: International Mathematics Research Notices, volume
 1998, issue 19, pp. 991--1009, as given by the Crossref record of the DOI.

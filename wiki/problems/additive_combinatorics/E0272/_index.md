@@ -3,23 +3,22 @@ name: problems/additive_combinatorics/E0272
 title: Problem 272
 desc: |
   Asks for the largest number of subsets of $\{1,\ldots,N\}$ whose pairwise
-  intersections are all non-empty arithmetic progressions. The exact value is
-  open, while Szabó's linear-error question, whether it is $N^2/2+O(N)$, has a
-  Lean proof that Conjectures.io accepted.
+  intersections are all non-empty arithmetic progressions. Jain and
+  O’Keefe claim the exact value for every positive $N$.
 tags:
 - Additive combinatorics
 - Arithmetic progressions
-status: open
-claim: none
+status: claimed
+claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T06:48:05Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 272
 
 [[problems/additive_combinatorics/_index|..]]
 
-[[problems/additive_combinatorics/E0272/claims/_index|claims/]]: The 4 claim pages of Problem 272, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_combinatorics/E0272/claims/_index|claims/]]: The 6 claim pages of Problem 272, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -32,21 +31,15 @@ Graham, Simonovits and Sós, Szabó, Yang and the formal-conjectures statement
 count them. Read as Bloom's catalog words it, the question allows repeats, and
 then no largest $t$ exists (take every $A_i=\{1\}$).
 
-**Status.** Open, the erdosproblems.com label. The exact maximum $t(N)$ is not
-known for general $N$. The refereed bounds are recorded as accepted partial
-claims on the claim pages of
-[[problems/additive_combinatorics/E0272/claims/1981_12_01_simonovits_sos|Simonovits and Sós]]
-and [[problems/additive_combinatorics/E0272/claims/1999_07_01_szabo|Szabó]].
-Yang's reported exact values for $3\leq N\leq12$ are recorded as a claimed
-partial claim on
-[[problems/additive_combinatorics/E0272/claims/2026_07_25_yang|its]] claim page.
-Szabó's linear-error question asks whether $t(N)=N^2/2+O(N)$. It is the second
-of the two questions in Section 6 of the 1999 paper. It has an affirmative Lean
-proof, which the bounty site Conjectures.io verified on 9 September 2026 and
-approved on 11 September 2026. That proof gives a bound on the Statement's own
-$t(N)$, not its exact value. It is recorded as an accepted partial claim on
-[[problems/additive_combinatorics/E0272/claims/2026_09_09_jenw1n|its claim page]]
-(see Current assessment).
+**Status.** Jain and O’Keefe each claim that Szabó's construction is
+optimal for every positive integer $N$, giving
+
+$$
+t(N)=\binom N2+\left\lceil N/4\right\rceil .
+$$
+
+Kruer and Kohlmeyer's Lean proof establishes the linear-error estimate
+$t(N)=N^2/2+O(N)$.
 
 **Source.** [erdosproblems.com/272](https://www.erdosproblems.com/272), accessed
 2026-09-04; on 2026-09-28 the page showed the label OPEN, which
@@ -68,6 +61,12 @@ Bloom, Erdős Problem #272, https://www.erdosproblems.com/272.
 - [Sz99] Szabó, Tibor,
   [[../library/additive_combinatorics/szabo_1999_intersection_properties_subsets_integers/_index|Intersection properties of subsets of integers]].
   European J. Combin. (1999), 429-444.
+- [Ja26] S. Jain,
+  [[../library/additive_combinatorics/jain_2026_families_arithmetic_progression_intersections/_index|Families with arithmetic progression intersections]].
+  Version 3.7.2, 14 December 2026.
+- [OK26] D. O’Keefe,
+  [[../library/additive_combinatorics/okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/_index|A sharp bound for families with arithmetic progression intersections]].
+  Zenodo 25211062, 14 December 2026.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/f5f23b44304be14f7caf502e4fecb7beecdcfa73/FormalConjectures/ErdosProblems/272.lean)
@@ -79,12 +78,14 @@ its variant `Erdos272.erdos_272.variants.szabo_strong`,
 `(fun N ↦ (maxArithInterCard N - N ^ 2 / 2 : ℝ)) =O[atTop] fun N : ℕ ↦ (N : ℝ)`,
 is the statement the Conjectures.io proof establishes, which the
 formal-conjectures default branch labeled `research open` on 2026-09-27.
+Jain reports Lean proofs of the exact maximum for $1\le N\le20$ and
+$N\ge300$ and separate calculations for $21\le N\le299$.
 
 ## Current assessment
 
 The
 [[research/arithmetic_construction_interfaces/progression_transfers|common-point
-interface]] isolates the missing implication from the common-point upper bound
+interface]] isolates the step from the common-point upper bound
 to the unrestricted exact value. In particular, the additional hypotheses in
 the $N\ge10000$ structural results do not give a finite complement below that
 threshold; a private triple cannot simply replace a larger member while
@@ -94,15 +95,21 @@ The erdosproblems.com formulation asks for the exact largest $t=t(N)$ for each
 $N\geq1$; on 2026-09-28 the page showed the label OPEN, which erdosproblems.com
 explains as not settled by any finite computation, seven comments from August
 and September 2025 (among them the computations of $t(N)$ for $N\leq9$ described
-under Progress) and no proof claim. No source determines $t(N)$ for general $N$,
-so the erdosproblems.com label was open and every claim page of the problem is
-partial.
+under Progress) and no proof claim.
+
+The preprints [Ja26] and [OK26] claim the matching upper bound without any
+common-point hypothesis. Jain counts triples occurring in only one
+member and uses the smallest sizes of sets avoiding individual points.
+O’Keefe also counts such triples, splitting families by the existence of
+a pair of points meeting every member and by the minimum member size.
+For positive $N$, $\lceil N/4\rceil=1+\lfloor(N-1)/4\rfloor$, so the
+formulas agree.
 
 Best known progress. [Sz99] gives $t(N)=N^2/2+O(N^{5/3}(\log N)^3)$ and
 $t(N)\geq\binom N2+\lfloor(N-1)/4\rfloor+1$. Yang (arXiv:2607.23004,
 unrefereed preprint, 2026;
 [[../library/additive_combinatorics/yang_2026_exact_values_exact_upper_bounds_families_integers_arithmetic_progression_intersections_erdos_problem_272/_index|card]])
-reports $t(N)$ exactly for $3\leq N\leq12$ by computation and proves the upper
+reports $t(N)$ exactly for $3\leq N\leq12$ by computation and claims the upper
 bound $\binom N2+1+\lfloor(N-1)/4\rfloor$ for every family with a common
 element, reducing Yang's sharpened conjecture to Szabó's kernel question. A Lean
 proof accepted by the bounty site Conjectures.io (record
@@ -175,9 +182,9 @@ download, the problem page and the papers directory), the conjectures-io task
 and contribution repositories, the formal-conjectures catalog (`272.lean`, its
 history, PR #5807 and issue #5632) and arXiv (searches for "Erdős Problem 272"
 and "arithmetic progression intersections": only Yang's preprint, v1 of
-2026-07-25). Remaining gaps: $t(N)$ for $N\geq13$ and Szabó's kernel conjecture;
-no proof of the problem has been compiled or independently reviewed by this
-corpus.
+2026-07-25). The two preprints and their publication records below were
+read on 2026-12-20 at statement and proof-outline depth. No proof of the
+exact formula was independently verified here.
 
 **Provenance of the proof file.** Conjectures.io serves the file at
 https://conjectures.io/results/c3277f4a-d573-42a9-bfca-e45fb2cb39ff/solution/download
@@ -188,17 +195,17 @@ it.
 
 The asymptotic $t(N)=(1/2+o(1))N^2$ is Szabó's, with error
 $O(N^{5/3}(\log N)^3)$ [Sz99]; the Conjectures.io-accepted Lean proof of 2026
-sharpens the error to $O(N)$, which Szabó had asked for. The exact value is
-reported only for $3\leq N\leq12$: computations posted on the erdosproblems.com
+sharpens the error to $O(N)$, which Szabó had asked for. The earlier exact
+computations cover $3\leq N\leq12$. Posts on the erdosproblems.com
 discussion thread in August 2025 by Stijn Cambie (user StijnC, whom the
 erdosproblems.com commentary thanks) gave $t(N)=4,7,12,17,23,30,39$ for
 $3\leq N\leq9$ and the formula $\binom N2+\lceil N/4\rceil$, verified for
 $N\leq9$ and, under the assumption that an extremal family contains a singleton,
 for $10\leq N\leq14$; Yang's unrefereed preprint of 2026 reports the same values
-and adds $N=10,11,12$ (code unavailable). In that range $t(N)$ equals Szabó's
-lower bound $\binom N2+1+\lfloor(N-1)/4\rfloor$; Yang proves that bound exact
-for families with a common element and conjectures it for every $N$, which would
-follow from Szabó's kernel conjecture. Neither is settled. The thread
+and adds $N=10,11,12$ (code unavailable). All these values match Szabó's
+lower bound $\binom N2+1+\lfloor(N-1)/4\rfloor$. Yang claims that bound is
+exact for families with a common element and conjectures it for every $N$.
+Jain and O’Keefe each claim the unrestricted formula. The thread
 computations have no claim page, since they are thread posts and not a dated
 manuscript; Yang's are recorded on
 [[problems/additive_combinatorics/E0272/claims/2026_07_25_yang|a claim page]].
@@ -257,6 +264,11 @@ manuscript; Yang's are recorded on
   the exact value, not the kernel conjecture; Conjectures.io-accepted, no
   refereed publication, no erdosproblems.com or formal-conjectures acceptance;
   accepted here on this corpus's kernel replay of the file.
+- [[problems/additive_combinatorics/E0272/claims/2026_12_14_jain|Jain]]
+  and [[problems/additive_combinatorics/E0272/claims/2026_12_14_okeefe|O’Keefe]]
+  each claim $t(N)=\binom N2+\lceil N/4\rceil$ for every $N\ge1$.
+  Both preprints appeared on 14 December 2026 and use computer-assisted
+  proofs.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -274,8 +286,12 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/graham_et_al_1980_note_intersection_properties_subsets_integers/proposition_1|graham_et_al_1980_note_intersection_properties_subsets_integers / proposition_1]]
 - [[../library/additive_combinatorics/graham_et_al_1980_note_intersection_properties_subsets_integers/proposition_2|graham_et_al_1980_note_intersection_properties_subsets_integers / proposition_2]]
 - [[../library/additive_combinatorics/graham_et_al_1980_note_intersection_properties_subsets_integers/proposition_4|graham_et_al_1980_note_intersection_properties_subsets_integers / proposition_4]]
+- [[../library/additive_combinatorics/jain_2026_families_arithmetic_progression_intersections/_index|jain_2026_families_arithmetic_progression_intersections]]
+- [[../library/additive_combinatorics/jain_2026_families_arithmetic_progression_intersections/theorem_1_1|jain_2026_families_arithmetic_progression_intersections / theorem_1_1]]
 - [[../library/additive_combinatorics/jenw1n_2026_erdos_problem_272_szabo_strong/_index|jenw1n_2026_erdos_problem_272_szabo_strong]]
 - [[../library/additive_combinatorics/keevash_2026_non_trivial_bound_3ap_intersecting_families/_index|keevash_2026_non_trivial_bound_3ap_intersecting_families]]
+- [[../library/additive_combinatorics/okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/_index|okeefe_2026_sharp_bound_families_arithmetic_progression_intersections]]
+- [[../library/additive_combinatorics/okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/theorem_1_1|okeefe_2026_sharp_bound_families_arithmetic_progression_intersections / theorem_1_1]]
 - [[../library/additive_combinatorics/simonovits_1981_intersection_properties_subsets_integers/_index|simonovits_1981_intersection_properties_subsets_integers]]
 - [[../library/additive_combinatorics/simonovits_1981_intersection_properties_subsets_integers/problem_1|simonovits_1981_intersection_properties_subsets_integers / problem_1]]
 - [[../library/additive_combinatorics/simonovits_1981_intersection_properties_subsets_integers/theorem_1|simonovits_1981_intersection_properties_subsets_integers / theorem_1]]

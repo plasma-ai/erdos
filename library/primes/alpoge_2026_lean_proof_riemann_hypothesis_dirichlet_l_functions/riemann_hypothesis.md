@@ -73,7 +73,8 @@ and the Mathlib Initiative certifies this theorem's statement and proof.
   $p_{n+1}-p_n\ll\sqrt{p_n}\log p_n$, proved under the Riemann hypothesis,
   holds unconditionally and puts a prime in every window of the
   erdosproblems.com wording for large $x$, a summand equal to one, a pending
-  full claim; the composite-only reading stays open.
+  full claim. Mori, lixiang90, Henriksson and Martins each claim a positive
+  lower bound from composites alone under the Riemann hypothesis.
 - [[../wiki/problems/factorials_binomials/E0683/_index|Problem 683]]:
   Carneiro, Milinovich and Soundararajan's Theorem 5, a prime in every
   interval $[x,x+\frac{22}{25}\sqrt x\log x]$ with $x\ge4$, proved under the

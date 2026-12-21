@@ -25,6 +25,26 @@ links:
   date: 1984-12
 - url: https://www.erdosproblems.com/514
   kind: discussion
+- url: https://github.com/hongjin-he/erdos-lean/tree/b932841ff3d80f369a5a9308b6b3e88a78dd37ee/ErdosLean/Erdos514
+  kind: formalization
+  date: 2026-09-18
+- url: https://github.com/TheJustinSunPrize/awards/pull/1356
+  kind: discussion
+  date: 2026-09-18
+- url: https://github.com/Svyable/erdos-514
+  kind: formalization
+- url: https://github.com/Svyable/formal-conjectures/tree/55cbc7cb26a75048238ae11ff586861eb81ea085
+  kind: formalization
+  date: 2026-12-08
+- url: https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000043&version=1
+  kind: record
+  date: 2026-12-08
+- url: https://github.com/Svyable/erdos-514-ii-palomar/tree/5c84f9816c5d5ad76bf3079a07ee6b8addbed16e
+  kind: formalization
+  date: 2026-12-11
+- url: https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000027&version=1
+  kind: record
+  date: 2026-12-11
 created: 2026-10-07T20:32:50Z
 updated: 2026-10-07T21:55:30Z
 ---
@@ -68,6 +88,13 @@ path-growth clause. Wu's 1985 paper restates the theorem as its Theorem B, the
 form in which [[problems/analysis/E0514/claims/2026_04_20_chojecki|Chojecki's
 note]] applies it and adds the length estimate the second question asks for.
 
+**Submission note.** Sven Hardy Benson registered the path assertion with
+Palomar on 8 December 2026 (PALOMAR-2026-12-08-000043 v1) and the path
+with its length bound on 11 December (PALOMAR-2026-12-11-000027 v1).
+These are Benson's formalizations of the assertions for entire functions.
+The records name the maintainer as submitter without an account name.
+Neither records a submission by Lewis, Rossi and Weitsman.
+
 **Covers.** The first question (the part `path`), answered yes, and the
 second (the part `length`), answered yes. The paper states no length bound,
 but one follows from the integral condition on the same path $\Gamma$. Fix
@@ -102,3 +129,18 @@ with the first question. It does not credit this paper, so the page lists no
 
 **Dating.** The page is dated by the issue month in the publisher's record
 (Crossref), December 1984; the day is a placeholder.
+
+**Formalization.** HongJin HE's
+[[../library/ramsey_theory/he_2026_erdos_lean/erdos_514|Lean proof of the path assertion]]
+uses Taylor shifts. In his
+[submission](https://github.com/TheJustinSunPrize/awards/pull/1356)
+of 18 September 2026 HE reports only `propext`, `Classical.choice` and
+`Quot.sound` for the theorem. Sven Hardy Benson builds on HE for
+[[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/parts_i|the path assertion]]
+in a development registered on 8 December 2026. His separate
+[[../library/analysis/benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path/length_variant|length theorem]],
+registered on 11 December, adapts the argument of Lewis, Rossi and
+Weitsman and bounds the total length inside the disk on one such path.
+Palomar reports verification of the two developments on 8 and 10 December
+respectively. These are formalizations of the consequences for entire
+functions. None was rebuilt or replayed here.

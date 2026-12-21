@@ -3,7 +3,7 @@ name: extremal_graph_theory
 title: "Extremal and Structural Graph Theory"
 desc: "Sources filed under Extremal and Structural Graph Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-20T02:39:18Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -137,6 +137,13 @@ packing theorem; its concluding remarks restate Győri's exact ranges for
 edge-disjoint triangles and show that K_4-freeness matters beyond
 k = 17n²/169.
 
+[[extremal_graph_theory/balogh_et_al_2026_upper_lower_bounds_locally_ramsey_graphs/_index|balogh_et_al_2026_upper_lower_bounds_locally_ramsey_graphs/]]: Balogh, Bucić, Luo and Methuku claim that the least size of a set
+forcing a clique and an independent set of logarithmic order in some
+graph grows faster than every fixed power of the logarithm.
+
+[[extremal_graph_theory/baobingzhang_2026_erdos_883_part_ii/_index|baobingzhang_2026_erdos_883_part_ii/]]: The account baobingzhang gives a Lean formalization of the fixed-size
+tripartite conclusion in Problem 883.
+
 [[extremal_graph_theory/bartfai_1960_solution_problem_posed_erdos/_index|bartfai_1960_solution_problem_posed_erdos/]]: Shows every loopless graph on 2n+1 vertices with at least 3n+1 edges
 contains a simple closed circuit of even length, and that 3n edges do not
 suffice.
@@ -161,6 +168,10 @@ girth eight and girth twelve using incidence in quadrics.
 [[extremal_graph_theory/bermond_1983_graphs_interconnection_networks_diameter_vulnerability/_index|bermond_1983_graphs_interconnection_networks_diameter_vulnerability/]]: Surveys diameter and connectivity of interconnection networks:
 degree-diameter graphs, disjoint paths, diameter vulnerability and
 hypergraphs.
+
+[[extremal_graph_theory/bhattacharjee_mandal_bhattacharya_2026_odd_cycles_coprime_graphs_answer_question_erdos_sarkozy/_index|bhattacharjee_mandal_bhattacharya_2026_odd_cycles_coprime_graphs_answer_question_erdos_sarkozy/]]: Bhattacharjee, Mandal and Bhattacharya claim all odd cycle lengths
+up to $n/3+1$ above the coprime graph triangle threshold for every
+sufficiently large $n$.
 
 [[extremal_graph_theory/blanche_2021_gallai_s_path_decomposition_planar_graphs/_index|blanche_2021_gallai_s_path_decomposition_planar_graphs/]]: Proves Gallai's conjecture for planar graphs: every connected planar graph
 on n vertices decomposes into ceil(n/2) paths.
@@ -368,6 +379,11 @@ Rousseau and Schelp.
 n^2+n edges other than the complete bipartite graph with parts n and n+1
 has two equal-degree vertices joined by a path of length three.
 
+[[extremal_graph_theory/chen_wang_2026_coloring_complete_pairs_domination_tournaments/_index|chen_wang_2026_coloring_complete_pairs_domination_tournaments/]]: Chen and Wang claim arbitrarily high chromatic number and girth in
+graphs where every anticomplete pair has a side colorable with six
+colors. The same construction gives tournaments with no complete pair
+of sides both requiring four transitive classes.
+
 [[extremal_graph_theory/chu_2026_gallai_s_conjecture_path_number_odd_semi_cliques/_index|chu_2026_gallai_s_conjecture_path_number_odd_semi_cliques/]]: Chu, Fan and Zhou's 2026 paper on Gallai's path conjecture: Theorem 1.3, a
 graph on n vertices whose even-degree vertices induce a complete graph K_m
 with m at most 15 decomposes into at most floor(n/2) + 1 edge-disjoint paths,
@@ -456,6 +472,10 @@ graphs and proves replacement bounds for k-colorable graphs.
 
 [[extremal_graph_theory/czabarka_2023_maximum_diameter_3_4_colorable_graphs/_index|czabarka_2023_maximum_diameter_3_4_colorable_graphs/]]: Proves that every connected k-colorable graph of order n and minimum degree
 at least d >= 1 has diameter at most (3 - 2/k)n/d - 1 for k = 3 and 4.
+
+[[extremal_graph_theory/das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/_index|das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/]]: Das and Fox claim the Murty–Simon conjecture for all orders. Their proof
+compares edges outside a maximal matching with missing edges and treats
+equality by reducing to Mantel's theorem.
 
 [[extremal_graph_theory/davey_2026_strong_edge_colouring_local_flag_algebras/_index|davey_2026_strong_edge_colouring_local_flag_algebras/]]: A July 2026 preprint of Davey, Hurley, de Joannis de Verclos, Kang and
 Volec claiming the strong chromatic index bounds 1.73 Δ² for all graphs,
@@ -874,6 +894,10 @@ general.
 [[extremal_graph_theory/gyori_2017_number_edge_disjoint_triangles_k_4_free_graphs/_index|gyori_2017_number_edge_disjoint_triangles_k_4_free_graphs/]]: Proves Győri's conjecture, open for about 25 years: floor(n^2/4)+k edges
 on n vertices force k edge-disjoint triangles in a K_4-free graph.
 
+[[extremal_graph_theory/hamilton_2026_erdos883_lean/_index|hamilton_2026_erdos883_lean/]]: Hamilton gives Lean formalizations of both questions of Problem 883,
+the odd cycles for every order and the complete tripartite graph for
+each fixed part size at sufficiently large orders.
+
 [[extremal_graph_theory/hao_2026_strong_chromatic_index_bipartite_graphs/_index|hao_2026_strong_chromatic_index_bipartite_graphs/]]: A 2026 preprint of Hao, Yang and Yu bounding the strong chromatic index of
 a bipartite graph by 1.676 times the product of the two sides' maximum
 degrees when both are large, toward the Brualdi–Quinn Massey conjecture
@@ -896,6 +920,10 @@ induction improves ε to (23 - sqrt(481))/8.
 transversal in r-partite graphs for odd r, showing it equals the threshold
 for r-1 parts.
 
+[[extremal_graph_theory/he_ma_yang_2019_stability_supersaturation_4_cycles/_index|he_ma_yang_2019_stability_supersaturation_4_cycles/]]: He, Ma and Yang give an exact minimum four-cycle count at one edge over
+the extremal number for certain orders, and a conditional construction
+with just one four-cycle at the next order.
+
 [[extremal_graph_theory/heilman_2020_independent_sets_random_trees_sparse_random_graphs/_index|heilman_2020_independent_sets_random_trees_sparse_random_graphs/]]: Proves that a uniformly random labelled n-vertex tree has strictly
 increasing independent set counts up to size floor(0.26543n) with
 probability at least 1 - e^{-cn}, gives increasing and decreasing ranges for
@@ -903,6 +931,10 @@ sparse random graphs, and does not settle Problem 993.
 
 [[extremal_graph_theory/hofmeister_1998_k_partite_subgraphs/_index|hofmeister_1998_k_partite_subgraphs/]]: Gives lower bounds for large k-partite subgraphs, generalizing the Edwards
 maximum-cut bound; written out, its k=2 case is parity-sensitive.
+
+[[extremal_graph_theory/hong_2026_erdos_611_lean/_index|hong_2026_erdos_611_lean/]]: The Lean development maintained by Hong Haomiao claims to formalize
+Davis's linear lower bounds for clique transversals and the order of the
+clique threshold.
 
 [[extremal_graph_theory/horak_1993_induced_matchings_cubic_graphs/_index|horak_1993_induced_matchings_cubic_graphs/]]: Horák, He and Trotter's 1993 theorem that the edges of every graph of
 maximum degree at most three can be partitioned into ten induced
@@ -915,6 +947,26 @@ edges of a graph of unit-distance dimension 4: the minimum is 9, and
 K_{3,3} is the only 4-dimensional graph with 9 edges, by a reduction to
 43 biconnected candidate graphs and a drawn embedding of each of the other
 42 in the plane or in 3-space.
+
+[[extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/_index|howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/]]: Howe, Huffman, Kohlmeyer and Kruer claim that every edge coloring of
+$K_{r^2+1}$ with $r\ge3$ colors misses a color on some $r+1$ vertices.
+They give a manuscript and a Lean development.
+
+[[extremal_graph_theory/howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/_index|howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/]]: Howe, Huffman, Kohlmeyer and Kruer claim a family of graphs of girth at
+least five with a fixed proportional gain over the bipartite asymptotic
+along an unbounded sequence of orders.
+
+[[extremal_graph_theory/howe_et_al_2026_four_cycles_one_edge_above_extremal_threshold/_index|howe_et_al_2026_four_cycles_one_edge_above_extremal_threshold/]]: Howe, Huffman, Kohlmeyer and Kruer claim a sequence of orders on which a
+graph with one edge more than the four-cycle extremal number can have
+$o(\sqrt n)$ four-cycles.
+
+[[extremal_graph_theory/howe_et_al_2026_induced_regular_subgraphs_superlogarithmic_order/_index|howe_et_al_2026_induced_regular_subgraphs_superlogarithmic_order/]]: Howe, Huffman, Kohlmeyer and Kruer claim a Lean proof that every graph on
+sufficiently many vertices has a regular induced subgraph of order greater
+than any prescribed constant times the logarithm of the number of vertices.
+
+[[extremal_graph_theory/howe_et_al_2026_spanning_hypercubes_graphs_high_minimum_degree/_index|howe_et_al_2026_spanning_hypercubes_graphs_high_minimum_degree/]]: Howe, Huffman, Kohlmeyer and Kruer claim that minimum degree greater
+than $(1-1/(2\cdot10^{250}))2^r$ forces a spanning cube in a graph on
+$2^r$ vertices. They give a manuscript and a Lean development.
 
 [[extremal_graph_theory/huang_2018_strong_chromatic_index_graphs_maximum_degree_four/_index|huang_2018_strong_chromatic_index_graphs_maximum_degree_four/]]: Huang, Santana and Yu's 2018 theorem that every graph (multigraph) of
 maximum degree four has strong chromatic index at most 21, one above the
@@ -959,6 +1011,9 @@ additive constant of 38.
 [[extremal_graph_theory/jeffries_2026_schutte_s_property_sets_tournaments_application/_index|jeffries_2026_schutte_s_property_sets_tournaments_application/]]: Generalizes Schutte's domination property to sets of tournaments, bounding
 the least vertex count f(m,k) and building new unfair dice games.
 
+[[extremal_graph_theory/jentges_2026_ordered_weight_certificates_odd_cycles_dense_coprime_graphs/_index|jentges_2026_ordered_weight_certificates_odd_cycles_dense_coprime_graphs/]]: Jentges claims all the odd cycle lengths in the first question of
+Problem 883 for every $n$, using ordered weights and finite certificates.
+
 [[extremal_graph_theory/jiang_2020_negligible_obstructions_turan_exponents/_index|jiang_2020_negligible_obstructions_turan_exponents/]]: Realizes infinitely many new rational Turan exponents by single graphs,
 verifying the Bukh-Conlon conjecture for a family of rooted trees.
 
@@ -979,6 +1034,10 @@ bipartite graphs with no even subdivision.
 exponents 1 + (rt-1)/(2rt+2r), t at least 2 and r at least 2t+3, by
 bounding the Turan number of rooted powers of the subdivided height-two
 tree.
+
+[[extremal_graph_theory/johnson_2026_graphs_unbounded_average_degree_arbitrarily_small_chord_ratios/_index|johnson_2026_graphs_unbounded_average_degree_arbitrarily_small_chord_ratios/]]: Johnson claims that the number of edges can exceed any fixed multiple
+of the order while the number of chords of every cycle stays below any
+prescribed positive fraction of its length.
 
 [[extremal_graph_theory/joos_2019_optimal_packings_bounded_degree_trees/_index|joos_2019_optimal_packings_bounded_degree_trees/]]: Proves the Gyarfas-Lehel tree packing conjecture and Ringel's conjecture for
 all bounded degree trees and large n.
@@ -1004,6 +1063,10 @@ matching number, for every p.
 congruent to plus or minus 1 mod a, giving infinitely many limit points.
 
 [[extremal_graph_theory/kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite/_index|kang_pikhurko_2005_maximum_k_r_1_free_graphs_which_are_not_r_partite/]]: Source record and research digest.
+
+[[extremal_graph_theory/kang_wang_zhao_2026_bipartite_turan_numbers_without_asymptotic_leading_coefficients/_index|kang_wang_zhao_2026_bipartite_turan_numbers_without_asymptotic_leading_coefficients/]]: Kang, Wang and Zhao claim examples of single forbidden bipartite graphs
+for which the extremal number has order $n^{3/2}$ but its ratio to
+$n^{3/2}$ fails to converge.
 
 [[extremal_graph_theory/kara_2026_machine_verified_fixed_r5_erdos_617/_index|kara_2026_machine_verified_fixed_r5_erdos_617/]]: Formally verifies the fixed five-color case of Problem 617 in Lean, with
 LRAT-certified finite endpoints and an explicit statement boundary.
@@ -1115,6 +1178,11 @@ six edge-disjoint paths in a graph on n vertices.
 subdivisions of any fixed graph, and shows n(log n)^130 edges force a cycle
 with at least as many chords as vertices, bounding E642.
 
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs/]]: A collection of Lean 4 developments for formal-conjectures. Among the
+claims are the order of the Erdős–Rogers function for triangles in
+$K_4$-free graphs and a negative answer to the logarithmic bound question
+for additive complements to the primes.
+
 [[extremal_graph_theory/levit_mandrescu_2002_unimodality_independence_polynomials_some_well_covered_trees/_index|levit_mandrescu_2002_unimodality_independence_polynomials_some_well_covered_trees/]]: Proves that well-covered spiders, centipedes and joined centipedes have
 unimodal independence polynomials, settling tree families for E993 without
 proving it for all trees and forests.
@@ -1141,6 +1209,9 @@ Ramsey-Turan densities and refuting the conjectured periodic structure.
 unique graph on 2n + 1 vertices with at least n² + n edges and no two
 equal-degree vertices joined by a path of length three is K_{n,n+1}, with
 the even-order analog for n at least 3.
+
+[[extremal_graph_theory/liu_meng_2026_disproof_el_zahar_erdos_conjecture/_index|liu_meng_2026_disproof_el_zahar_erdos_conjecture/]]: Liu and Meng claim graphs of arbitrarily large girth and chromatic
+number with no anticomplete pair in which each set needs seven colors.
 
 [[extremal_graph_theory/lovasz_1983_number_complete_subgraphs_graph_ii/_index|lovasz_1983_number_complete_subgraphs_graph_ii/]]: Lovász and Simonovits's 1983 chapter on the minimum number of complete
 p-graphs in a graph with given numbers of vertices and edges, whose
@@ -1217,6 +1288,10 @@ largest adjacency eigenvalue and to maximum degree.
 count exceeds the Zarankiewicz number by at most n, for n = q^2+q+1 with q
 a prime power, with asymptotically sharp results for K_{2,t}.
 
+[[extremal_graph_theory/nagy_2026_dense_graphs_girth_five/_index|nagy_2026_dense_graphs_girth_five/]]: Zoltán Lóránt Nagy claims a lower bound for the number of edges attainable
+at girth at least five that exceeds the bipartite asymptotic by a fixed
+proportion at every sufficiently large order.
+
 [[extremal_graph_theory/narins_2017_graphs_without_proper_subgraphs_minimum_degree/_index|narins_2017_graphs_without_proper_subgraphs_minimum_degree/]]: Disproves the Erdos-Faudree-Gyarfas-Schelp conjecture on cycle lengths in
 degree 3-critical graphs by building ones with no 23-cycle.
 
@@ -1233,6 +1308,10 @@ anticomplete subgraphs of large chromatic number.
 
 [[extremal_graph_theory/nguyen_2026_induced_subgraph_density/_index|nguyen_2026_induced_subgraph_density/]]: Proves the Erdos-Hajnal conjecture for the five-vertex path, completing the
 conjecture for all five-vertex graphs.
+
+[[extremal_graph_theory/ning_zhai_2021_counting_substructures_eigenvalues_ii_quadrilaterals/_index|ning_zhai_2021_counting_substructures_eigenvalues_ii_quadrilaterals/]]: In the introduction to a paper on spectral conditions forcing
+four-cycles, Ning and Zhai report an announcement by He, Ma and Yang
+on the number forced by an edge condition.
 
 [[extremal_graph_theory/norin_2015_sparse_halves_dense_triangle_free_graphs/_index|norin_2015_sparse_halves_dense_triangle_free_graphs/]]: Proves Erdős's sparse-halves conjecture for triangle-free graphs of minimum
 degree at least 5n/14, for those with at least (1/5 - gamma)n^2 edges, and
@@ -1266,6 +1345,10 @@ two different arcs, hence ρ(a) + ρ(b) ≥ n − 1 for all nonadjacent pairs
 gives a Hamilton arc, and
 the sharp edge counts (n − 1)(n − 2)/2 + 1 for a Hamilton arc and
 (n − 1)(n − 2)/2 + 2 for a Hamilton circuit, with the extremal graphs.
+
+[[extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/_index|phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/]]: Phal and Gemini claim that the maximum number of edges in an $n$-vertex
+graph with fewer chords than vertices on every cycle grows faster than
+$n$. The paper and Lean development use unbalanced bipartite graphs.
 
 [[extremal_graph_theory/plasma_ai_2026_clique_partitions_graphs_given_size/_index|plasma_ai_2026_clique_partitions_graphs_given_size/]]: Plasma AI's separate Lean development proving that the clique partition
 extremum f(n, k) equals n^2 B(k/n^2) + o(n^2) uniformly in k, for an
@@ -1393,6 +1476,18 @@ special K_4-subdivision), with the characterization of the graphs with
 2n−3 edges and no such configuration as the (K_3, K_{3,3})-cockades, and
 the corollary reproving Dirac's theorem on subdivisions of K_4.
 
+[[extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/_index|tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/]]: Tokengrinder's Lean development of Liu and Meng's construction states
+the negation of the El-Zahar–Erdős conjecture using graphs with no
+four-clique and no anticomplete pair requiring seven colors on each side.
+
+[[extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/_index|traverso_gianini_2026_murty_simon_conjecture_lean/]]: Juan Pablo Traverso Gianini's Lean 4 formalization of Das and Fox's
+Murty–Simon argument states the bound for all finite graphs of diameter
+two in which each edge deletion raises the diameter.
+
+[[extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/_index|traverso_gianini_2026_realizability_certificates_erdos_81_bound/]]: Traverso Gianini reformulates the packing estimates of Paper IV as
+certificates for his transfer theorem, obtaining the same proposed
+bounds for chordal graphs.
+
 [[extremal_graph_theory/tuza_1990_covering_all_cliques_graph/_index|tuza_1990_covering_all_cliques_graph/]]: Bounds the clique-transversal number of chordal graphs by n/2, and by n/3
 when every edge lies in a triangle, by n/k for strongly chordal and n/4 for
 split graphs when every edge lies in a clique of that order, with split
@@ -1417,9 +1512,18 @@ k disjoint cycles of length 4, proved by contradiction from an extremal
 chain of a triangle and k − 1 disjoint four-cycles through seven claims and
 a 42-page case analysis.
 
+[[extremal_graph_theory/wang_2026_cycles_many_chords_inverse_ackermann_bound/_index|wang_2026_cycles_many_chords_inverse_ackermann_bound/]]: Wang claims matching bounds of order $n\mathcal A(n)/\log\mathcal A(n)$
+for the maximum number of edges in a graph with fewer chords than
+vertices on each cycle, where $\mathcal A$ is an inverse Ackermann
+function.
+
 [[extremal_graph_theory/wang_zhu_2010_unimodality_independence_polynomials_some_graphs/_index|wang_zhu_2010_unimodality_independence_polynomials_some_graphs/]]: Factors independence polynomials of graphs built by attaching a rooted graph
 at each vertex of a path, proving log-concavity for vertebrated trees and
 real-rootedness for concatenations of claw-free graphs and for the graphs H_n.
+
+[[extremal_graph_theory/white_2026_butterfly_constant_triangle_degree_sums/_index|white_2026_butterfly_constant_triangle_degree_sums/]]: White claims that the smallest real root of the butterfly polynomial
+gives the sharp leading term for the largest triangle degree sum forced
+above Mantel's threshold, with bounded additive error.
 
 [[extremal_graph_theory/wigderson_2022_erdossimonovits_compactness_conjecture_needs_more_assumptions/_index|wigderson_2022_erdossimonovits_compactness_conjecture_needs_more_assumptions/]]: Records a counterexample to the unrestricted Erdos-Simonovits compactness
 question and a proposed restriction excluding every forest member.
@@ -1438,6 +1542,10 @@ C(n − r − 1, 2) + C(r + 2, 2) + 1 edges has a circuit of every length from
 3 to n − r, sharp by two complete graphs sharing a vertex; Theorem 11 is the
 version with minimum valency k, and Theorem 2D a directed Ore theorem.
 
+[[extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/_index|yeqkalx_2026_jsp_000098_lean/]]: The development by yeqkalx claims the linear-error bound for chordal
+graphs and the eventual exact maximum without hypotheses on external
+packing or edge-coloring theorems.
+
 [[extremal_graph_theory/yi_2026_improved_upper_bound_tuza_s_conjecture/_index|yi_2026_improved_upper_bound_tuza_s_conjecture/]]: An August 2026 four-page preprint of Yi improving Haxell's general bound
 for Tuza's conjecture from 66/23 to 63/22 (and to (162 + 4√3)/59) through
 the bound (1 + √3)ν for "2-colorable" triangle families; unrefereed, with a
@@ -1447,6 +1555,9 @@ the manuscript only.
 [[extremal_graph_theory/yosef_et_al_2021_unimodality_independence_polynomials_trees/_index|yosef_et_al_2021_unimodality_independence_polynomials_trees/]]: Reports a database computation in which every unlabeled tree on at most 20
 vertices was found to have a log-concave, hence unimodal, independence
 polynomial, the tree case of Problem 993 through 20 vertices.
+
+[[extremal_graph_theory/zaileron_2026_odd_cycles_dense_induced_coprime_graphs/_index|zaileron_2026_odd_cycles_dense_induced_coprime_graphs/]]: A Lean submission by the account zaileron claims the odd-cycle statement
+of Problem 883 for all orders, using an ordered matching construction.
 
 [[extremal_graph_theory/zhang_tang_2019_minimum_label_st_cut_integrality_gaps/_index|zhang_tang_2019_minimum_label_st_cut_integrality_gaps/]]: Zhang and Tang's integrality-gap constructions for the minimum label s-t cut problem and its two linear-programming relaxations.
 
@@ -1465,8 +1576,14 @@ This folder holds sources whose primary subject is
 
 Explicit links to this subject's problems support these cross-references.
 
+- [[additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+  - [[../wiki/problems/extremal_graph_theory/E0611/_index|E0611]]
+  - [[../wiki/problems/extremal_graph_theory/E1033/_index|E1033]]
+  - [[../wiki/problems/extremal_graph_theory/E1035/_index|E1035]]
 - [[discrete_geometry/csizmadia_1998_independence_number_minimum_distance_graphs/_index|csizmadia_1998_independence_number_minimum_distance_graphs]]
   - [[../wiki/problems/extremal_graph_theory/E1066/_index|E1066]]
+- [[discrete_geometry/epoch_ai_2026_lean_open_problems_results/_index|epoch_ai_2026_lean_open_problems_results]]
+  - [[../wiki/problems/extremal_graph_theory/E0713/_index|E0713]]
 - [[discrete_geometry/erdos_1982_my_favourite_problems_which_recently_have/_index|erdos_1982_my_favourite_problems_which_recently_have]]
   - [[../wiki/problems/extremal_graph_theory/E0071/_index|E0071]]
   - [[../wiki/problems/extremal_graph_theory/E0746/_index|E0746]]
@@ -1477,6 +1594,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/extremal_graph_theory/E1034/_index|E1034]]
 - [[discrete_geometry/swanepoel_2002_independence_numbers_planar_contact_graphs/_index|swanepoel_2002_independence_numbers_planar_contact_graphs]]
   - [[../wiki/problems/extremal_graph_theory/E1066/_index|E1066]]
+- [[distance_problems/ukniusanqian_alt_2026_erdos654_lean/_index|ukniusanqian_alt_2026_erdos654_lean]]
+  - [[../wiki/problems/extremal_graph_theory/E1033/_index|E1033]]
 - [[graph_coloring/davies_2022_ramsey_problem_triangle_free_graphs/_index|davies_2022_ramsey_problem_triangle_free_graphs]]
   - [[../wiki/problems/extremal_graph_theory/E1011/_index|E1011]]
 - [[graph_coloring/erdos_1961_graph_theory_probability/_index|erdos_1961_graph_theory_probability]]

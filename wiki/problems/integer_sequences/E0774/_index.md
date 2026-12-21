@@ -7,15 +7,18 @@ desc: |
   size is a finite union of dissociated sets.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-16T06:44:50Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 774
 
 [[problems/integer_sequences/_index|..]]
+
+[[problems/integer_sequences/E0774/claims/_index|claims/]]: The 2 claim pages of Problem 774, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -29,7 +32,9 @@ dissociated if every finite $B\subset A$ contains a dissociated set of size $\gg
 Is every proportionately dissociated set the union of a finite number of
 dissociated sets?
 
-**Status.** Open.
+**Status.** Kruer and Kohlmeyer and, separately, Yu claim an affirmative
+answer. Both claim a bound depending only on the extraction fraction.
+Yu's bound for the integers is linear in its reciprocal.
 
 **Source.** [erdosproblems.com/774](https://www.erdosproblems.com/774), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #774,
@@ -46,20 +51,27 @@ https://www.erdosproblems.com/774.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/774.lean).
+[[problems/integer_sequences/E0774/claims/2026_12_12_kruer_kohlmeyer|Kruer and Kohlmeyer]]
+claim a proof in Lean.
 
 ## Current assessment
 
-The integer problem remains open; the repository's Lean claims
-[[theory/integer_sequences/L20_roots_of_unity_analytic_sidon/_index|L20]] and
-[[theory/integer_sequences/L21_roots_of_unity_proportional_dissociation/_index|L21]]
-(tier 2 for the Lean sources and statements as they stood on 2026-09-28, the
-warrant bound by a grade decision to the Lean v4.34.1 tree that the non-author
-clean gate of 2026-10-13 checked) concern the roots-of-unity analog only, as the
-closing paragraph of this assessment states. Pisier's arithmetic
-characterization identifies proportionate dissociation with harmonic-analysis
-Sidonicity, so the question is equivalently whether every Sidon subset of the
-positive integers is a finite union of quasi-independent sets; see
+Pisier's arithmetic characterization identifies proportionate dissociation
+with harmonic-analysis Sidonicity, so the question is equivalently whether
+every Sidon subset of the positive integers is a finite union of
+quasi-independent sets. See
 [[../library/analysis/pisier_1983_arithmetic_characterizations_sidon_sets/_index|Pisier 1983]].
+
+Both claims of 12 December 2026 proceed through uniform bounds for finite
+sets and compactness. Kruer and Kohlmeyer use weighted extraction to obtain
+a finite coloring. [[problems/integer_sequences/E0774/claims/2026_12_12_yu|Yu]]
+claims a partition into at most $4m\,2^{5m}$ dissociated sets in any
+abelian group for extraction fraction $\delta$ and
+$m=\lceil32/\delta\rceil$, and at most $2^{336}/\delta$ sets over
+$\mathbb Z$. The assessment covers these statements and the works below
+through 20 December 2026. Neither new proof was independently checked here.
+
+## Known Results
 
 The closest negative result is fixed-order. Nešetřil, Rödl, and Sales construct,
 for every fixed $h$, a set which is locally proportionally $h$-free but is not
@@ -68,9 +80,9 @@ their subsets may still have relations with both sides longer than $h$, so the
 construction does not give proportional dissociation; see
 [[../library/integer_sequences/nesetril_2024_pisier_type_theorems/_index|Nešetřil--Rödl--Sales 2024]].
 
-Positive results also stop short of the integer question. Hare and Yang show
-that a Sidon set in a torsion-free group has linearly large subsets avoiding
-relations with any one fixed coefficient bound. Lewko proves a finite
+Hare and Yang show that a Sidon set in a torsion-free group has linearly
+large subsets avoiding relations with any one fixed coefficient bound.
+Lewko proves a finite
 quasi-independent decomposition for every bounded-torsion dual group, with a
 quantitative prime-power bound, but explicitly excludes the torsion-free group
 $\mathbb Z$; see
@@ -206,7 +218,11 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/group_theory/lam_leung_2000_vanishing_sums_roots_unity/corollary_3_4|lam_leung_2000_vanishing_sums_roots_unity / corollary_3_4]]
 - [[../library/group_theory/lam_leung_2000_vanishing_sums_roots_unity/main_theorem|lam_leung_2000_vanishing_sums_roots_unity / main_theorem]]
 - [[../library/group_theory/lam_leung_2000_vanishing_sums_roots_unity/theorem_3_3|lam_leung_2000_vanishing_sums_roots_unity / theorem_3_3]]
+- [[../library/integer_sequences/kruer_kohlmeyer_2026_erdos_problem_774/_index|kruer_kohlmeyer_2026_erdos_problem_774]]
+- [[../library/integer_sequences/kruer_kohlmeyer_2026_erdos_problem_774/erdos774_uniform|kruer_kohlmeyer_2026_erdos_problem_774 / erdos774_uniform]]
 - [[../library/integer_sequences/nesetril_2024_pisier_type_theorems/_index|nesetril_2024_pisier_type_theorems]]
+- [[../library/integer_sequences/yu_2026_proportionately_dissociated_sets/_index|yu_2026_proportionately_dissociated_sets]]
+- [[../library/integer_sequences/yu_2026_proportionately_dissociated_sets/theorem_2|yu_2026_proportionately_dissociated_sets / theorem_2]]
 - [[../library/number_theory/bzdega_2010_bounds_ternary_cyclotomic_coefficients/_index|bzdega_2010_bounds_ternary_cyclotomic_coefficients]]
 - [[../library/number_theory/christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/_index|christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity]]
 - [[../library/number_theory/christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/proposition_2_3|christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity / proposition_2_3]]

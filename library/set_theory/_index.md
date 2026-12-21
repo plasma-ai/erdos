@@ -3,7 +3,7 @@ name: set_theory
 title: "Set Theory and Infinite Combinatorics"
 desc: "Sources filed under Set Theory and Infinite Combinatorics, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T03:11:47Z
+updated: 2026-12-20T02:33:19Z
 ---
 
 # Set Theory and Infinite Combinatorics
@@ -107,16 +107,35 @@ cardinals.
 limit cardinals is consistent without GCH, addressing an Erdos-Hajnal
 question.
 
+[[set_theory/gil_canete_2026_classification_countable_partition_ordinals/_index|gil_canete_2026_classification_countable_partition_ordinals/]]: A research draft claims the triangle partition relation for a precise
+class of countable powers of omega, using games and pattern colorings.
+
 [[set_theory/glazer_2026_erdos_problem_501_after_adding_random_reals/_index|glazer_2026_erdos_problem_501_after_adding_random_reals/]]: Proves that adding omega_2 random reals to any model of ZFC plus CH gives a
 model in which every family of sets of outer measure below one has an
 infinite independent set, so the first question of Problem 501 is
 independent of ZFC; a self-published draft with a public Lean development.
+
+[[set_theory/gomez_motwani_2026_set_mapping_omega_omega_plus_one_no_large_free_set/_index|gomez_motwani_2026_set_mapping_omega_omega_plus_one_no_large_free_set/]]: Gomez and Motwani claim a counterexample to the free-set question from
+$2^{\aleph_\omega}=\aleph_{\omega+1}$ using a diamond sequence. Their Lean
+development states the negative answer under GCH.
 
 [[set_theory/hajnal_komjath_2003_simultaneous_chromatic_number/_index|hajnal_komjath_2003_simultaneous_chromatic_number/]]: Shows that adding a Cohen subset of kappa, where kappa^{<kappa} = kappa,
 makes every graph of chromatic number kappa^+ edge-colorable with kappa^+
 colors so that every partition of its vertices into at most kappa parts has
 a part spanning all colors (one Cohen real suffices at aleph_1), with
 related ZFC, diamond-plus and consistency results.
+
+[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/_index|howe_et_al_2026_erdos_problem_597_finite_target_independence/]]: Howe, Huffman, Kohlmeyer and Kruer claim a ZFC counterexample for an
+uncountable target and independence from ZFC for finite targets.
+
+[[set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/_index|howe_et_al_2026_finite_color_partition_relation_omega_1_squared/]]: Howe, Huffman, Kohlmeyer and Kruer claim the finite-color relation on
+$\omega_1^2$ with one target $\omega_1\cdot\omega$ and arbitrarily many
+triangle targets in ZFC.
+
+[[set_theory/howe_et_al_2026_set_mapping_small_intersections_no_large_free_set/_index|howe_et_al_2026_set_mapping_small_intersections_no_large_free_set/]]: Howe, Huffman, Kohlmeyer and Kruer claim a counterexample to the free-set
+question at the successor of each uncountable cardinal $\mu$ of countable
+cofinality with $2^\mu=\mu^+$. Their Lean development takes GCH and
+$\mu=\aleph_\omega$.
 
 [[set_theory/koepke_1984_consistency_strength_free_subset_property_omega/_index|koepke_1984_consistency_strength_free_subset_property_omega/]]: Shows the free-subset property for omega_omega is equiconsistent with the
 existence of a measurable cardinal.
@@ -166,11 +185,20 @@ values of measure less than one has an infinite free set, answering
 Problem 38(B) of Erdős and Hajnal, with finite free-set bounds under an
 integral condition.
 
+[[set_theory/petkov_2026_classification_obligatory_triple_systems/_index|petkov_2026_classification_obligatory_triple_systems/]]: Petkov registers a Lean formalization of the characterization of
+obligatory finite triple systems by their incidence graphs.
+
+[[set_theory/petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions/_index|petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions/]]: Petkov studies the structure of finite obligatory triple systems and gives
+an alternative proof of Li's classification.
+
 [[set_theory/plasma_ai_2026_bipartizing_finite_subgraphs_uncountably_chromatic_graphs/_index|plasma_ai_2026_bipartizing_finite_subgraphs_uncountably_chromatic_graphs/]]: Plasma AI's 2026 Lean formalization proving that every graph whose finite
 subgraphs on $m$ vertices can be made bipartite by deleting at most $Cm$
 edges has countable chromatic number, and hence that $h_G(n)/n\to\infty$
 for every graph $G$ that is not countably colorable, answering the second
 question of Problem 111; it carries a prose blueprint of the proof.
+
+[[set_theory/sanchez_foschiatti_2026_classification_countable_partition_ordinals_triangles/_index|sanchez_foschiatti_2026_classification_countable_partition_ordinals_triangles/]]: A research draft claims a classification of the countable exponents
+giving the triangle partition relation, including the three-term case.
 
 [[set_theory/schilhan_2024_wetzel_families_continuum/_index|schilhan_2024_wetzel_families_continuum/]]: Shows a family of entire functions taking few values at each point is
 consistent with any value of the continuum of uncountable cofinality.
@@ -201,6 +229,16 @@ mainly about chromatic number, with their known consistency status.
 [[set_theory/soukup_2015_trees_ladders_graphs/_index|soukup_2015_trees_ladders_graphs/]]: Builds in ZFC an uncountably chromatic graph with no uncountable
 omega-connected subgraph, answering a 1985 Erdos-Hajnal question.
 
+[[set_theory/toktatop_2026_candidate_solution_erdos_problem_595/_index|toktatop_2026_candidate_solution_erdos_problem_595/]]: A review draft and Lean proof claim a graph with no four-clique that
+cannot be covered by countably many triangle-free graphs.
+
+[[set_theory/xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4/_index|xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4/]]: Xiang reports Lean formalizations of three independence results. For the
+free-set question at $\aleph_\omega$ the hypothesis is satisfiability of
+ZFC plus a measurable cardinal.
+
+[[set_theory/yu_2026_erdos_problem_597_zfc_counterexample_countable_ranks/_index|yu_2026_erdos_problem_597_zfc_counterexample_countable_ranks/]]: Yu claims that a family of targets can be forced simultaneously at all
+countable ranks but omitted at the first uncountable rank.
+
 ***
 
 <!-- BEGIN library subjects -->
@@ -212,6 +250,8 @@ This folder holds sources whose primary subject is
 
 Explicit links to this subject's problems support these cross-references.
 
+- [[discrete_geometry/epoch_ai_2026_lean_open_problems_results/_index|epoch_ai_2026_lean_open_problems_results]]
+  - [[../wiki/problems/set_theory/E0595/_index|E0595]]
 - [[discrete_geometry/erdos_1978_set_theoretic/_index|erdos_1978_set_theoretic]]
   - [[../wiki/problems/set_theory/E1127/_index|E1127]]
 - [[discrete_geometry/erdos_1982_my_favourite_problems_which_recently_have/_index|erdos_1982_my_favourite_problems_which_recently_have]]

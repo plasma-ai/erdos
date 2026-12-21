@@ -11,14 +11,15 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 906
 
 [[problems/analysis/_index|..]]
 
-[[problems/analysis/E0906/claims/_index|claims/]]: The 4 claim pages of Problem 906, one per claimant's result; the problem's standing derives from them.
+[[problems/analysis/E0906/claims/_index|claims/]]: The 7 claim pages of Problem 906, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -64,22 +65,10 @@ polynomial observation answers the erdosproblems.com wording only and counts for
 nothing; no claim page records it, since no one presented it as settling the
 problem. The page's standing judges the modified Statement.
 
-**Status.** Claimed: four pending full claims, each with declared AI assistance,
-claim constructions of such a transcendental function. Two were posted on the
-erdosproblems.com discussion thread on 25 April 2026:
-[[problems/analysis/E0906/claims/2026_04_25_almeida|Almeida's planar Gaussian series]]
-and
-[[problems/analysis/E0906/claims/2026_04_25_chojecki|Chojecki's Gaussian series]].
-Two are on the erdosproblems.com proof-claims tab:
-[[problems/analysis/E0906/claims/2026_07_21_hou|Hou's random Fock series]] of 21
-July 2026 and
-[[problems/analysis/E0906/claims/2026_09_17_he|He's sparse Fock series]] of 17
-September 2026. He's claim does not claim to be the first solution. A 1973
-theorem of Boas and Reddy, as printed, excludes three of the four constructions,
-and the conflict is unresolved. erdosproblems.com has accepted none of them, and
-this corpus has built neither of the two Lean developments. Bloom's catalog
-labeled the problem OPEN (page last edited 1 October 2025), a label that
-describes the modified Statement.
+**Status.** Claimed. Seven manuscripts claim constructions giving a zero
+of every sufficiently high derivative in each fixed open disk. Kohlmeyer
+and Kruer claim that order one suffices. Several examples conflict with
+the 1973 theorem of Boas and Reddy as printed.
 
 **Source.** [erdosproblems.com/906](https://www.erdosproblems.com/906), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #906,
@@ -97,6 +86,9 @@ https://www.erdosproblems.com/906.
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/906.lean),
 which at the revision linked asks for a transcendental entire function with
 the density property and tags the question open.
+[[problems/analysis/E0906/claims/2026_07_21_hou|Hou]] and
+[[problems/analysis/E0906/claims/2026_09_17_he|He]] report Lean proofs of
+their constructions.
 
 ## Current assessment
 
@@ -117,10 +109,13 @@ Math. 234 (1969); J. London Math. Soc. (2) 2 (1970); J. London Math. Soc. (2) 4
 that the 1972 paper contains no such result; that report is erdosproblems.com's.
 No published solution is recorded on erdosproblems.com or on this wiki.
 
-**Pending claims.** Four full claims each construct a transcendental entire
-function whose high derivatives have a zero in every fixed nonempty open set,
-which is equivalent to the question's density condition and so answers the
-modified Statement yes. Two were posted on the erdosproblems.com discussion
+**Proposed constructions.** The density condition is equivalent to asking
+that each fixed open disk meet the zero set of every sufficiently high
+derivative. If infinitely many derivatives have no zero in one disk, their
+orders form a sequence whose union of zero sets misses the disk. Conversely,
+any increasing sequence eventually passes the threshold for each disk.
+
+The first two proposals were posted on the erdosproblems.com discussion
 thread on 25 April 2026, each with a dated manuscript.
 [[problems/analysis/E0906/claims/2026_04_25_almeida|Almeida's claim]], whose
 manuscript says it was prepared with AI assistance and whose document metadata
@@ -146,26 +141,48 @@ Astra and Aristotle, uses the explicit sparse Fock series with exponents
 $\lfloor j^{3/2}\rfloor$, locating the zeros of $F^{(n)}$ within $Cn^{-1/6}$ of
 every point of a fixed annulus, which strengthens the density condition
 quantitatively, with a Lean development, and does not claim to be the first
-solution. erdosproblems.com has accepted none of them, and this corpus has built
-and audited neither Lean development, so all four stay claimed and the derived
-standing is claimed, with the claim value proved, since all four assert the
-affirmative answer.
+solution.
+
+[[problems/analysis/E0906/claims/2026_10_04_kohlmeyer_kruer|Kohlmeyer and Kruer]]
+(4 October 2026) claim an example of order one and infinite exponential
+type, using slowly growing weights in a random series. They also claim
+that finite exponential type is impossible. Two proposals dated 12 December
+2026 use explicit series with quadratic phase.
+[[problems/analysis/E0906/claims/2026_12_12_rking00|Rking00]] claims an
+order-three example with zeros within $O_{a,b}(n^{-1/3})$ of every point
+of $0<a\le |z|\le b$ for large $n$.
+[[problems/analysis/E0906/claims/2026_12_12_johnson|Johnson]] claims an
+order-two example and a criterion for how slowly a solution can grow.
 
 **A conflicting theorem.** Theorem 1 of Boas and Reddy (Bull. Amer. Math. Soc.
 79 (1973), 64-65; expanded in J. Math. Anal. Appl. 42 (1973), 466-473), as Hou's
 manuscript reports it, states that a transcendental entire function of order at
 most 2 and finite type has arbitrarily large disks on each of which infinitely
 many of its derivatives have no zero, so no such function has the property
-asked for. Hou's and He's functions satisfy
+asked for. Hou's, He's and Johnson's order-two functions satisfy
 $\lvert f(z)\rvert\le\sqrt2\exp(\lvert z\rvert^2)$, and Almeida's Gaussian
-series has order 2 and type $1/2$ almost surely. So each of these three claims,
-if correct, refutes that theorem as printed, as Hou's manuscript states.
-Chojecki's functions have order $1/(1-\beta)>2$ and lie outside it. The conflict
-is unresolved.
+series has order 2 and type $1/2$ almost surely. Each of these four examples
+would contradict the printed theorem. Chojecki's functions have order
+$1/(1-\beta)>2$ and the Rking00 example has order 3. Kohlmeyer and Kruer
+specify infinite type at order one. The conflict remains unresolved.
 
 **Search scope.** The erdosproblems.com problem page and proof-claims tab as
-cached on 2026-10-06, and the erdosproblems.com discussion thread of the
-problem. No refereed work beyond the references was found.
+cached on 2026-10-06 and the discussion thread, supplemented on 2026-12-20
+by Hou's arXiv abstract, two Justin Sun Prize submissions, the Hexagon and
+Zenodo preprints and the draft posted by Rking00. No refereed solution was
+found. Neither Lean development was built here and no independent check
+of the seven arguments is recorded here.
+
+## Known Results
+
+- [[../library/analysis/kohlmeyer_kruer_2026_cofinite_derivative_zeros_order_one_threshold/theorem_2|Kohlmeyer and Kruer]]
+  claim a solution with $\log M_f(r)=O(r\log r\log\log r)$, where
+  $M_f(r)=\max_{|z|=r}|f(z)|$, and exclude finite exponential type.
+- [[../library/analysis/johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906/theorem_section_3|Johnson]]
+  claims that for any positive function $H$ on $[1,\infty)$ a solution
+  with $\log M_f(r)\le rH(r)$ eventually exists exactly when
+  $H(r)\to\infty$.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -173,6 +190,13 @@ problem. No refereed work beyond the references was found.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/analysis/johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906/_index|johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906]]
+- [[../library/analysis/johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906/section_2|johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906 / section_2]]
+- [[../library/analysis/johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906/theorem_section_3|johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906 / theorem_section_3]]
+- [[../library/analysis/kohlmeyer_kruer_2026_cofinite_derivative_zeros_order_one_threshold/_index|kohlmeyer_kruer_2026_cofinite_derivative_zeros_order_one_threshold]]
+- [[../library/analysis/kohlmeyer_kruer_2026_cofinite_derivative_zeros_order_one_threshold/theorem_2|kohlmeyer_kruer_2026_cofinite_derivative_zeros_order_one_threshold / theorem_2]]
+- [[../library/analysis/rking00_2026_zeros_high_derivatives_quadratic_phase_entire_function/_index|rking00_2026_zeros_high_derivatives_quadratic_phase_entire_function]]
+- [[../library/analysis/rking00_2026_zeros_high_derivatives_quadratic_phase_entire_function/theorem|rking00_2026_zeros_high_derivatives_quadratic_phase_entire_function / theorem]]
 - [[../library/discrete_geometry/erdos_1982_my_favourite_problems_which_recently_have/_index|erdos_1982_my_favourite_problems_which_recently_have]]
 
 <!-- END problem library links -->

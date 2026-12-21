@@ -10,14 +10,15 @@ tags:
 status: claimed
 claim: independent
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 623
 
 [[problems/set_theory/_index|..]]
 
-[[problems/set_theory/E0623/claims/_index|claims/]]: The 2 claim pages of Problem 623, one per claimant's result; the problem's standing derives from them.
+[[problems/set_theory/E0623/claims/_index|claims/]]: The 3 claim pages of Problem 623, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -26,13 +27,15 @@ function from the finite subsets of $X$ to $X$ such that $f(A)\not\in A$ for all
 $A$. Must there exist an infinite $Y\subseteq X$ that is independent - that is,
 for all finite $B\subset Y$ we have $f(B)\not\in Y$?
 
-**Status.** Claimed:
-[[problems/set_theory/E0623/claims/2026_06_04_lee|Lee's pending full claim]] is
-that the question is independent of ZFC, a positive answer being equiconsistent
-with a measurable cardinal and a negative one with ZFC alone.
-[[problems/set_theory/E0623/claims/2026_08_21_crawford|Crawford's pending partial claim]]
-is that a positive answer is consistent relative to a measurable cardinal. The
-erdosproblems.com label was OPEN.
+**Status.** Claimed.
+[[problems/set_theory/E0623/claims/2026_06_04_lee|Lee]]
+claims independence from ZFC, with the positive answer equiconsistent
+with a measurable cardinal and the negative answer equiconsistent with
+ZFC alone.
+[[problems/set_theory/E0623/claims/2025_01_06_koepke|Komjáth's survey]]
+credits the positive equiconsistency to Koepke.
+[[problems/set_theory/E0623/claims/2026_08_21_crawford|Crawford]]
+also claims consistency of the positive answer from a measurable cardinal.
 
 **Source.** [erdosproblems.com/623](https://www.erdosproblems.com/623), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #623,
@@ -45,57 +48,51 @@ https://www.erdosproblems.com/623.
 - [ErHa58] Erdős, P. and Hajnal, A., On the structure of set mappings. Acta
   Math. Acad. Sci. Hungar. 9 (1958), 111-131.
 
-**Formalization.** Statement only. The file
-[`ErdosProblems/623.lean`](https://github.com/google-deepmind/formal-conjectures/blob/9d259649abe0b02d7a25f7589b872db679b35e21/FormalConjectures/ErdosProblems/623.lean)
-of formal-conjectures, at the commit linked, declares `erdos_623` under
-`category research open` with `answer(sorry)` and no `formal_proof`
-attribute; a statement file is not a formalization link, and nothing was
-built here.
+**Formalization.** The
+[Formal Conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/9d259649abe0b02d7a25f7589b872db679b35e21/FormalConjectures/ErdosProblems/623.lean)
+states the question. Lee's development covers the equivalence with
+Koepke's property.
+[[../library/set_theory/xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4/theorem_4_1|Xiang's Lean development]]
+also reports both non-entailments relative to a model of ZFC with a
+measurable cardinal.
 
 ## Current assessment
 
-**Scope.** This assessment rests on the erdosproblems.com problem page,
-proof-claims tab and discussion thread, the statement file of formal-conjectures
-at the commit linked above, the library cards of Koepke's 1984 paper and Lee's
-manuscript, and the proof-claims tab's summary of Crawford's note, whose
-text is not covered. No literature search beyond erdosproblems.com was made, and
-the proof coverage of neither claimed argument was assessed.
+Koepke's
+[[../library/set_theory/koepke_1984_consistency_strength_free_subset_property_omega/theorem_4_4|forcing theorem]]
+produces a model of the free-subset property for structures with countably
+many symbols from a measurable cardinal. Coding $f$ by one function for
+each arity gives a positive answer in that model. The
+[[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/problem_33|2025 survey]]
+credits Koepke with equiconsistency for the set-mapping relation itself
+but gives no reduction back to structures.
 
-**Claims.** Two results are claimed from outside the project, neither
-accepted by erdosproblems.com, which kept the label OPEN.
-[[problems/set_theory/E0623/claims/2026_06_04_lee|Lee's independence result]]
-(manuscript dated 2026-06-04, found with GPT-5.5 Pro) asserts that the
-positive answer is equiconsistent with a measurable cardinal and the negative
-answer with ZFC, through the equivalence of the problem with Koepke's
-free-subset property $\mathrm{Fr}_\omega(\aleph_\omega,\omega)$; three
-commenters in the erdosproblems.com thread endorsed it, which is not an
-acceptance, and the claim stays `claimed`, so the problem's standing is
-`claimed` with the claim `independent`.
-[[problems/set_theory/E0623/claims/2026_08_21_crawford|Crawford's consistency proof]]
-(2026-08-21) is a partial claim covering the measurable-cardinal half, that a
-positive answer cannot be refuted in ZFC, assuming ZFC plus a measurable
-cardinal is consistent. A thread comment of 2026-04-25 by
-Ritvik Nayak reports a partial reduction, that a counterexample must have a
-fiber of size $\aleph_\omega$; it is a thread post without a manuscript and
-has no claim page.
+[[../library/set_theory/lee_2026_erdos_problem_623_free_subset_property/corollary_5_1|Lee's argument]]
+passes through mappings with countable forbidden sets to get both
+directions. Xiang's formalization claims independence with the measurable
+cardinal assumption on consistency. It does not give the lower bound on
+consistency strength of the positive answer.
+
+The assessment covers the catalog, its forum and proof-claims tab,
+Koepke's paper, Lee's manuscript and Crawford's summary. Komjáth's
+Problem 33 commentary and Xiang's statements were read on 20 December
+2026. The proofs were not independently verified or replayed here.
 
 ## Known Results
 
-Erdős and Hajnal [ErHa58] proved that the answer is no when
-$|X|<\aleph_\omega$, and Erdős [Er99] suggested that the $\aleph_\omega$ case
-might be undecidable,
-as the erdosproblems.com commentary records. Koepke's 1984 theorem, on the
-[[../library/set_theory/koepke_1984_consistency_strength_free_subset_property_omega/_index|Koepke card]],
-makes the free-subset property $\mathrm{Fr}_\omega(\aleph_\omega,\omega)$
-equiconsistent with a measurable cardinal. The claimed results are on the
-claim pages:
-[[problems/set_theory/E0623/claims/2026_06_04_lee|Lee's independence result]],
-which reduces the problem to that property and so claims exactly the
-undecidability Erdős suggested, and
-[[problems/set_theory/E0623/claims/2026_08_21_crawford|Crawford's partial claim]],
-a consistency proof of the positive answer from a measurable cardinal that its
-author describes as similar to Lee's but found independently. Neither is
-accepted by erdosproblems.com.
+Erdős and Hajnal [ErHa58] gave counterexamples for
+$\aleph_0\le|X|<\aleph_\omega$. A
+[Palomar entry by liuhua](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000007&version=1)
+of 8 December 2026 reports a Lean proof in this smaller range. Only the
+entry and challenge statement were read. Erdős [Er99] suggested that the
+$\aleph_\omega$ case might be undecidable, as the catalog records.
+
+Ritvik Nayak's forum post of 25 April 2026 reports that a counterexample
+would have a fiber of size $\aleph_\omega$. Crawford describes the
+positive consistency argument as found independently of Lee's. Xiang's
+paper (§4.1) credits a link between single-valued mappings and the
+structure property to Komjáth (1988), a paper not examined here.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -109,11 +106,15 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/set_theory/koepke_1984_consistency_strength_free_subset_property_omega/_index|koepke_1984_consistency_strength_free_subset_property_omega]]
 - [[../library/set_theory/koepke_1984_consistency_strength_free_subset_property_omega/theorem_2_2|koepke_1984_consistency_strength_free_subset_property_omega / theorem_2_2]]
 - [[../library/set_theory/koepke_1984_consistency_strength_free_subset_property_omega/theorem_4_4|koepke_1984_consistency_strength_free_subset_property_omega / theorem_4_4]]
+- [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|komjath_2025_erdos_hajnal_problem_list]]
+- [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/problem_33|komjath_2025_erdos_hajnal_problem_list / problem_33]]
 - [[../library/set_theory/lee_2026_erdos_problem_623_free_subset_property/_index|lee_2026_erdos_problem_623_free_subset_property]]
 - [[../library/set_theory/lee_2026_erdos_problem_623_free_subset_property/corollary_5_1|lee_2026_erdos_problem_623_free_subset_property / corollary_5_1]]
 - [[../library/set_theory/lee_2026_erdos_problem_623_free_subset_property/proposition_2_2|lee_2026_erdos_problem_623_free_subset_property / proposition_2_2]]
 - [[../library/set_theory/lee_2026_erdos_problem_623_free_subset_property/proposition_3_1|lee_2026_erdos_problem_623_free_subset_property / proposition_3_1]]
 - [[../library/set_theory/lee_2026_erdos_problem_623_free_subset_property/proposition_4_3|lee_2026_erdos_problem_623_free_subset_property / proposition_4_3]]
 - [[../library/set_theory/lee_2026_erdos_problem_623_free_subset_property/theorem_1_1|lee_2026_erdos_problem_623_free_subset_property / theorem_1_1]]
+- [[../library/set_theory/xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4/_index|xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4]]
+- [[../library/set_theory/xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4/theorem_4_1|xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4 / theorem_4_1]]
 
 <!-- END problem library links -->

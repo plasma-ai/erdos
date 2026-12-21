@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-20T02:34:48Z
 ---
 
 # Problem 662
@@ -96,20 +96,13 @@ fewer than $12$ neighbors below $\sqrt3-\epsilon$, which the write-up proves. If
 the curator adopts a form, or [Er97e] is read and prints one that differs from
 the erdosproblems.com wording, the page takes the steps again on that form.
 
-**Status.** Claimed: two pending full claims, described below, assert that the
-printed question fails under every counting reading. Bloom's catalog labeled the
-problem OPEN and credits no result. This page departs from that label. The
-Formulation explains the departure: following the label would state as open a
-wording refuted under every counting reading. The erdosproblems.com commentary
-says the wording does not make sense as written and fixes no intended form. So
-the label describes a question erdosproblems.com does not state. The
-erdosproblems.com proof-claims tab carries one claim, submitted 2026-07-15,
-which the
-[[problems/distance_problems/E0662/claims/2026_07_15_snyder|Snyder claim page]]
-records. The erdosproblems.com discussion thread carries Przemek Chojecki's note
-of 2026-04-23, which the
-[[problems/distance_problems/E0662/claims/2026_04_23_chojecki|Chojecki claim page]]
-records. Each refutes the wording, and erdosproblems.com adopts neither.
+**Status.** Claimed.
+[[problems/distance_problems/E0662/claims/2026_04_23_chojecki|Przemek Chojecki]]
+and [[problems/distance_problems/E0662/claims/2026_07_15_snyder|Colin Snyder]]
+claim counterexamples under every counting reading. In particular, Snyder
+claims arbitrarily large examples with more than $126=f(6)$ neighbors on
+average within distance $6$. Bloom's catalog labeled the problem OPEN.
+Its commentary questions the wording and fixes no intended repair.
 
 **Source.** [erdosproblems.com/662](https://www.erdosproblems.com/662), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #662,
@@ -120,7 +113,11 @@ https://www.erdosproblems.com/662.
 - [Er97e] Erdős, Paul, Some of my favourite unsolved problems. Math. Japon.
   (1997), 527-537. The problem is on p. 532. Unread.
 
-**Formalization.** None recorded.
+**Formalization.** Snyder supplies a Lean archive. The
+[[../library/distance_problems/snyder_2026_erdos_662_corrected_global_threshold_conjecture/not_global_threshold_conjecture|Lean port by AItoBit]]
+treats the closed-threshold average comparison. The
+[[problems/distance_problems/E0662/claims/2026_07_15_snyder|claim page]]
+records outside checks of both. Neither was replayed here.
 
 ## Current assessment
 
@@ -128,18 +125,16 @@ No source identifies the intended question, and no proposed repair has been
 compared with the complete printed text of [Er97e]. So no source fixes a form
 other than the erdosproblems.com wording, which the page judges as printed.
 
-The wording fails under each counting reading, by the direct computations in
-the Formulation. The standing is derived from the claim pages in `claims/`.
+The Formulation compares the different counting readings.
 [[problems/distance_problems/E0662/claims/2026_04_23_chojecki|Chojecki's
-note]] refutes the wording under each reading (its display (1), Proposition 1
+note]] claims a disproof under each reading (its display (1), Proposition 1
 and Theorem 2(c)), and
 [[problems/distance_problems/E0662/claims/2026_07_15_snyder|Snyder's
-oblique-lattice counterexample]] refutes the average comparison, and with it
-each reading, at $t=6$. Both are pending full claims, so the problem reads
-claimed, disproved. The repaired questions each proposes, Chojecki's
-threshold equality for $1\le t<\sqrt2$, Snyder's strict-threshold
-counterexample and Snyder's positive answer to a repaired final clause, are
-variants and are not counted.
+oblique-lattice counterexample]] would refute the average comparison, and
+with it each reading, at $t=6$. Three results concern variants only.
+They are Chojecki's threshold equality for $1\le t<\sqrt2$, Snyder's
+strict-threshold counterexample and Snyder's positive answer to a repaired
+final clause.
 
 OpenAI's release of 6 October 2026 claims universal optimality of the
 triangular lattice, with a Lean formalization: at fixed density it minimizes
@@ -230,10 +225,9 @@ within radius $6$, and a $365\times365$ patch $X$ of it with
 $2E_6(X)>126|X|$ for the normalized closed-threshold comparison, with a
 strict-threshold counterexample and a repaired final clause beside it. The
 [[problems/distance_problems/E0662/claims/2026_07_15_snyder|claim page]]
-records the claim, its Lean archive and the absence of acceptance evidence.
-Its closed-threshold counterexample refutes the average comparison, and so
-each counting reading of the Statement, at $t=6$; its strict-threshold
-counterexample and its repaired final clause are variants.
+records the claim, its Lean archive, the audit by firesh and the port
+by AItoBit. The latter uses the average comparison $2E_t(X)\le f(t)|X|$.
+The strict-threshold counterexample and repaired final clause are variants.
 
 <!-- BEGIN problem library links -->
 
@@ -252,6 +246,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/discrete_geometry/openai_2026_triangular_minimality_planar_coulomb_renormalized_energy/theorem_1_1|openai_2026_triangular_minimality_planar_coulomb_renormalized_energy / theorem_1_1]]
 - [[../library/discrete_geometry/openai_2026_universal_optimality_triangular_lattice/_index|openai_2026_universal_optimality_triangular_lattice]]
 - [[../library/discrete_geometry/openai_2026_universal_optimality_triangular_lattice/theorem_1_1|openai_2026_universal_optimality_triangular_lattice / theorem_1_1]]
+- [[../library/distance_problems/snyder_2026_erdos_662_corrected_global_threshold_conjecture/_index|snyder_2026_erdos_662_corrected_global_threshold_conjecture]]
+- [[../library/distance_problems/snyder_2026_erdos_662_corrected_global_threshold_conjecture/not_global_threshold_conjecture|snyder_2026_erdos_662_corrected_global_threshold_conjecture / not_global_threshold_conjecture]]
 - [[../library/distance_problems/vesztergombi_1987_bounds_number_small_distances_finite_planar_set/_index|vesztergombi_1987_bounds_number_small_distances_finite_planar_set]]
 - [[../library/distance_problems/vesztergombi_1987_bounds_number_small_distances_finite_planar_set/construction_pp99_100|vesztergombi_1987_bounds_number_small_distances_finite_planar_set / construction_pp99_100]]
 - [[../library/distance_problems/vesztergombi_1987_bounds_number_small_distances_finite_planar_set/theorem_p100|vesztergombi_1987_bounds_number_small_distances_finite_planar_set / theorem_p100]]

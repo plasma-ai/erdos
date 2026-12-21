@@ -11,14 +11,14 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 1189
 
 [[problems/covering_systems/_index|..]]
 
-[[problems/covering_systems/E1189/claims/_index|claims/]]: The 5 claim pages of Problem 1189, one per claimant's result; the problem's standing derives from them.
+[[problems/covering_systems/E1189/claims/_index|claims/]]: The 6 claim pages of Problem 1189, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -43,8 +43,8 @@ $1<n_1<\cdots<n_k\le x$ and asks to determine or estimate
 $\max\sum1/n_i$, a maximum over systems whose largest modulus is at most
 $x$; the erdosproblems.com version ranges over irreducible covering sets of size
 $k$. The pending claims below answer erdosproblems.com's size-$k$ version,
-$R(k)=\Theta(\log k)$; neither states Erdős's version, which is bounded by
-the largest modulus $x$. Pickhardt's lower-bound construction for $R(k)$
+$R(k)=\Theta(\log k)$. They do not state Erdős's version with the largest
+modulus bounded by $x$. Pickhardt's lower-bound construction for $R(k)$
 (Section 7, built on the exact-cardinality frame of Section 6, all of whose
 moduli are $O(k(\log k)^2)$) gives, for every large $x$, irreducible covering
 sets with all moduli at most $x$ and reciprocal sum $\gg\log x$. With the
@@ -52,11 +52,11 @@ trivial bound $\sum_{2\le n\le x}1/n\le\log x$, Erdős's version would then
 be $\Theta(\log x)$, a consequence that stands or falls with that pending
 claim. The standing concerns the erdosproblems.com formulation.
 
-**Status.** Claimed: two pending full claims, by Jeff Pickhardt and by Colin
-Snyder, described below, assert answers to the first three questions, and Sun
-proved that the answer to the last is yes. No outside review is recorded for
-either full claim. Bloom's catalog labeled the problem OPEN (page last edited 8
-April 2026).
+**Status.** Colin Snyder and Jeff Pickhardt claim answers to the first
+three questions.
+[[problems/covering_systems/E1189/claims/2026_12_06_leung|Mira Leung]]
+also claims the order $\log k$ for the maximum reciprocal sum. Sun proved
+that the answer to the last question is yes.
 
 The erdosproblems.com commentary records the last question as settled by Sun.
 The theorem that the divisors of $2^{p-1}p$ above one form an irreducible
@@ -106,11 +106,14 @@ Erdős Problem #1189, https://www.erdosproblems.com/1189.
 - [Su07] Sun, Zhi-Wei, On covering numbers. Integers 7 (2007), no. 2, A33;
   also Combinatorial Number Theory, de Gruyter (2007), 443-453.
 
-**Formalization.** No formal-conjectures statement file exists for the
-problem. A third-party Lean 4 development of the claimed answers, Star Fleet
-Math's bundle and its update of 2026-07-13, is described on
-[[problems/covering_systems/E1189/claims/2026_07_13_snyder|Snyder's claim page]];
-this corpus has not built it.
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1189.lean)
+links Lean formalizations by
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1189_parts_iii|Leung]]
+for the reciprocal sum and by
+[[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_1189_parts_iv|Skyler Niedzielski]]
+for the divisor question. See also
+[[problems/covering_systems/E1189/claims/2026_07_13_snyder|Snyder's Lean development]].
 
 ## Current assessment
 
@@ -140,16 +143,30 @@ and a 2026 manuscript co-authored with an AI research agent, which claims the
 count's constant as its new content and describes the Lean development as
 concurrent work
 ([[problems/covering_systems/E1189/claims/2026_07_28_pickhardt|Pickhardt's claim page]]).
+Leung claims the same order for the reciprocal sum by an iterated
+construction whose size can be adjusted to every sufficiently large $k$.
+
 A discussion-thread comment of 2026-04-16 by van Doorn gives the construction
 with largest modulus $3\cdot2^{k-3}$, and an edit of 2026-06-21 to that comment
 announced without proof that the value is optimal; a comment of 2026-08-17
 remarks that the bound $n_k\le2^{k-1}$ the commentary credits to Simpson's 1985
 paper follows from that paper's results rather than being stated there; neither
-comment is a claim page. This page records no status search beyond
-erdosproblems.com, its forum and the sources linked from the claim pages, and no
-independent proof review.
+comment is a claim page. The search covered erdosproblems.com, its forum,
+the linked sources, formal-conjectures and the two Palomar registrations.
+No independent review or local replay of these Lean proofs is recorded.
 
 ## Known Results
+
+[[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_1189_variants_sun|Niedzielski's formalization]]
+of Sun's theorem treats the divisors of $2^{p-1}p$ above one for odd
+primes $p$. The powers of two cover all integers except the multiples of
+$2^{p-1}$, and the remaining moduli handle those multiples by residue
+modulo $p$.
+
+[[problems/covering_systems/E1189/claims/2026_12_06_leung|Leung]]
+claims that $(\log k)/64\le R(k)\le2\log k$ for $k\ge262144$. The upper
+estimate uses only the distinctness of the moduli and their lower bound
+of two.
 
 [[../library/covering_systems/simpson_1985_regular_coverings_integers_arithmetic_progressions/theorem_1|Simpson's Theorem 1 (1985)]]
 gives disjoint companions to any chosen progression at every depth of a fixed
@@ -175,6 +192,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/covering_systems/sun_2007_covering_numbers/corollary_1_3|sun_2007_covering_numbers / corollary_1_3]]
 - [[../library/covering_systems/sun_2007_covering_numbers/theorem_1_3|sun_2007_covering_numbers / theorem_1_3]]
 - [[../library/covering_systems/sun_2007_covering_numbers/theorem_1_4|sun_2007_covering_numbers / theorem_1_4]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1189_parts_iii|leung_2026_formal_conjectures_proofs / erdos_1189_parts_iii]]
 - [[../library/group_theory/lettl_sun_2008_covers_abelian_groups_cosets/_index|lettl_sun_2008_covers_abelian_groups_cosets]]
 - [[../library/group_theory/lettl_sun_2008_covers_abelian_groups_cosets/theorem_1_3|lettl_sun_2008_covers_abelian_groups_cosets / theorem_1_3]]
 - [[../library/group_theory/lettl_sun_2008_covers_abelian_groups_cosets/theorem_2_1|lettl_sun_2008_covers_abelian_groups_cosets / theorem_2_1]]
@@ -182,5 +201,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/balister_2019_structure_number_erdos_covering_systems/theorem_1_1|balister_2019_structure_number_erdos_covering_systems / theorem_1_1]]
 - [[../library/integer_sequences/balister_2019_structure_number_erdos_covering_systems/theorem_2_3|balister_2019_structure_number_erdos_covering_systems / theorem_2_3]]
 - [[../library/integer_sequences/balister_2019_structure_number_erdos_covering_systems/theorem_2_4|balister_2019_structure_number_erdos_covering_systems / theorem_2_4]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_1189_parts_iv|niedzielski_2026_formal_conjectures_proofs / erdos_1189_parts_iv]]
+- [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/erdos_1189_variants_sun|niedzielski_2026_formal_conjectures_proofs / erdos_1189_variants_sun]]
 
 <!-- END problem library links -->

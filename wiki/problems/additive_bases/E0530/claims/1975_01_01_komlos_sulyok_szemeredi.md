@@ -13,6 +13,8 @@ authors:
 status: accepted
 claim: proved
 scope: partial
+settles:
+- order
 evidence:
 - refereed
 published: 1975
@@ -64,8 +66,8 @@ directly.
 bound $\ell(N)\le(1+o(1))N^{1/2}$ from $A=\{1,\ldots,N\}$ it fixes the
 order of $\ell(N)$ at $N^{1/2}$, the problem's first question, and it
 supersedes Erdős's earlier $\ell(N)\gg N^{1/3}$. It does not determine the
-constant, so the problem's second question, whether $\ell(N)\sim N^{1/2}$,
-stays open. The later explicit constants, Abbott's $c<2/25$ (1990) and
+constant or answer the second question, whether $\ell(N)\sim N^{1/2}$.
+The later explicit constants, Abbott's $c<2/25$ (1990) and
 Bailleul and Riblet's $1/(3\sqrt3)+o(1)$ (2026), improve the constant
 only and are recorded on the problem page without claim pages.
 

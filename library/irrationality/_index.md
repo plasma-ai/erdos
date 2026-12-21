@@ -3,12 +3,16 @@ name: irrationality
 title: "Irrationality and Diophantine Approximation"
 desc: "Sources filed under Irrationality and Diophantine Approximation, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-16T07:23:06Z
+updated: 2026-12-20T02:37:44Z
 ---
 
 # Irrationality and Diophantine Approximation
 
 [[_index|..]]
+
+[[irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/_index|an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/]]: Xiru An claims irrationality under any fixed multiplicative gap greater than
+one between consecutive Fibonacci indices. The paper also classifies the sums
+in $\mathbb Q(\sqrt5)$.
 
 [[irrationality/badea_1987_irrationality_certain_infinite_series/_index|badea_1987_irrationality_certain_infinite_series/]]: Gives an irrationality criterion for series of positive rationals and uses
 it to settle two Erdos-Graham questions on Fibonacci and Lucas reciprocals.
@@ -237,6 +241,10 @@ uniform prime-tuples conjecture implies normality, hence irrationality, of
 the dyadic prime series of problem 251, with the author's AI attribution,
 erdosproblems.com's partial proof claim and the author-run Lean report.
 
+[[irrationality/ruiz_camacho_2026_diophantine_stability_adelic_obstructions_reciprocal_sums_arbitrary_subsets/_index|ruiz_camacho_2026_diophantine_stability_adelic_obstructions_reciprocal_sums_arbitrary_subsets/]]: Daniel E. Ruiz Camacho claims irrationality of Lambert subsums. Version 4
+qualifies the general argument by a requirement on carries, though Theorem
+16.2 still states an unrestricted conclusion.
+
 [[irrationality/schlagepuchta_2006_irrationality_number_theoretical_series/_index|schlagepuchta_2006_irrationality_number_theoretical_series/]]: Proves the series of divisor-power sums over factorials is irrational for
 every exponent under Schinzel's hypothesis H, and unconditionally for
 exponent 3.
@@ -324,6 +332,9 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/irrationality/E0260/_index|E0260]]
 - [[number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
   - [[../wiki/problems/irrationality/E0252/_index|E0252]]
+- [[number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/irrationality/E0263/_index|E0263]]
+  - [[../wiki/problems/irrationality/E0264/_index|E0264]]
 - [[primes/goldston_pintz_yildirim_2011_small_prime_gaps/_index|goldston_pintz_yildirim_2011_small_prime_gaps]]
   - [[../wiki/problems/irrationality/E0251/_index|E0251]]
 - [[primes/kuperberg_2023_sums_singular_series_large_sets_tail/_index|kuperberg_2023_sums_singular_series_large_sets_tail]]

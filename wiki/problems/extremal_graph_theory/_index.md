@@ -6,7 +6,7 @@ desc: |
   and edge counts, cycles and girth, degree and subgraph-counting conditions,
   planarity, and structural questions such as the Erdos-Hajnal conjecture.
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T21:56:47Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -181,8 +181,8 @@ and $k=5$ and open for every other $k$.
 
 [[problems/extremal_graph_theory/E0573/_index|E0573/]]: Asks whether
 $\mathrm{ex}(n;\{C_3,C_4\})$, the most edges of a graph on $n$ vertices with no
-triangle and no four-cycle, is asymptotic to $(n/2)^{3/2}$. The ratio is known
-only to lie between $1$ and $\sqrt2$.
+triangle and no four-cycle, is asymptotic to $(n/2)^{3/2}$. Two constructions
+claim a fixed proportional excess over this estimate.
 
 [[problems/extremal_graph_theory/E0574/_index|E0574/]]: Asks whether, for every
 $k\ge2$, the most edges of a graph on $n$ vertices with no cycle of length
@@ -254,11 +254,10 @@ labels it PROVED (LEAN) on the Joret–Micek–Reed–Smid clique-coloring bound
 which would give the answer $n-\Theta(\sqrt{n\log n})$, but the published proof
 of that bound has a gap.
 
-[[problems/extremal_graph_theory/E0611/_index|E0611/]]: Asks whether cliques of
-at least $cn$ vertices force a sublinear clique transversal $\tau$, and which
-clique size $k_c(n)$ forces $\tau<(1-c)n$. Open; by 1992, $k_c(n)\ge
-n^{c'/\log\log n}$ for infinitely many $n$, and $\tau\le n-\sqrt{kn}$ with small
-exceptions if cliques exceed $k$ vertices.
+[[problems/extremal_graph_theory/E0611/_index|E0611/]]: Asks whether large
+maximal cliques force small transversals. Cinna Davis claims linear
+counterexamples for every fixed $0<c<1$ and a linear threshold $k_c(n)$ for
+every such $c$.
 
 [[problems/extremal_graph_theory/E0612/_index|E0612/]]: Asks whether the two
 Erdős–Pach–Pollack–Tuza diameter bounds hold for connected graphs with no
@@ -309,7 +308,8 @@ has $k$ edge-disjoint cycles on the same vertex set, for every $k$.
 
 [[problems/extremal_graph_theory/E0642/_index|E0642/]]: Asks whether a graph on
 $n$ vertices in which every cycle has more vertices than chords must have at
-most a constant times $n$ edges.
+most a constant times $n$ edges. Three works claim that the ratio of edges to
+vertices can grow without bound.
 
 [[problems/extremal_graph_theory/E0666/_index|E0666/]]: Asks whether, for every
 $\epsilon>0$ and all large $n$, every subgraph of the hypercube $Q_n$ with at
@@ -322,8 +322,9 @@ prize offers stand.
 
 [[problems/extremal_graph_theory/E0713/_index|E0713/]]: Asks whether every
 bipartite graph $G$ with at least two edges has $\mathrm{ex}(n;G)\sim cn^\alpha$
-for some $c>0$ and $\alpha\in[1,2)$, and whether $\alpha$ must be rational. The
-exponent forms Erdős proposed in 1967 were disproved in 1970.
+for some $c>0$ and $\alpha\in[1,2)$, and whether $\alpha$ must be rational. Two
+claimed counterexamples address existence. The rationality question remains
+open.
 
 [[problems/extremal_graph_theory/E0714/_index|E0714/]]: Asks whether the maximum
 number of edges in a $K_{r,r}$-free graph on $n$ vertices is $\gg n^{2-1/r}$.
@@ -345,8 +346,8 @@ proved by Bollobás and Thomason and by Komlós and Szemerédi.
 
 [[problems/extremal_graph_theory/E0742/_index|E0742/]]: Asks whether a graph on
 $n$ vertices with diameter $2$, in which deleting any edge raises the diameter,
-has at most $n^2/4$ edges. Füredi proved this for all large $n$, and one
-unreviewed proof claim covers every $n$.
+has at most $n^2/4$ edges. Füredi proved this for all large $n$. Two claims
+cover every $n$.
 
 [[problems/extremal_graph_theory/E0743/_index|E0743/]]: Asks whether $K_n$ can
 always be written as the edge-disjoint union of given trees $T_2,\ldots,T_n$,
@@ -571,9 +572,8 @@ complete.
 the largest degree sum forced on some triangle in a graph on $n$ vertices with
 more than $n^2/4$ edges, and whether $h(n)\ge(2(\sqrt3-1)-o(1))n$, about
 $1.464n$. A reviewed rational butterfly construction refutes that proposed
-constant and gives $h(n)<183n/125$ for $n\ge10^{13}$. Unverified forum claims
-would narrow the asymptotic constant to about 1.4525–1.463877; the optimum
-remains undetermined.
+constant and gives $h(n)<183n/125$ for $n\ge10^{13}$. Davis and White each claim
+$h(n)=y_0n+O(1)$ with $y_0\approx1.463877226961$.
 
 [[problems/extremal_graph_theory/E1034/_index|E1034/]]: Asks whether every graph
 on $n$ vertices with more than $n^2/4$ edges has a triangle with more than
@@ -624,8 +624,8 @@ are not held.
 
 [[problems/extremal_graph_theory/E1111/_index|E1111/]]: Asks whether bounded
 clique number and large chromatic number force two anticomplete vertex sets,
-both of large chromatic number. This is the El-Zahar–Erdős problem, open beyond
-the case of chromatic number $3$.
+both of large chromatic number. This is the El-Zahar–Erdős problem. Two
+preprints claim counterexamples for $t=3$ and $c=7$.
 
 [[problems/extremal_graph_theory/E1155/_index|E1155/]]: Asks for the typical
 structure of the graph left by removing uniformly random triangles from $K_n$

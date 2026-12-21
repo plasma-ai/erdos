@@ -4,21 +4,24 @@ title: Problem 708
 desc: |
   Asks for bounds on the fewest integers from a run of $\max(A)$ consecutive
   integers whose product is divisible by $\prod_{a\in A}a$, for any set $A$ of
-  $n$ integers. The corrected at-most statement is open, with a partial bound of
-  $12n$ pending.
+  $n$ integers. Ali Romman and others claim the uniform upper bound $2n$ in
+  the at-most formulation.
 tags:
 - Number theory
-status: open
-claim: none
+parts:
+- asymptotic
+- uniform
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 708
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0708/claims/_index|claims/]]: The 1 claim page of Problem 708, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0708/claims/_index|claims/]]: The 7 claim pages of Problem 708, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -76,16 +79,11 @@ Mazur posted the exact-size failure in
 2026, attributing the observation to GPT-5.5 Pro. The page's standing judges the
 modified Statement.
 
-**Status.** The erdosproblems.com label was Open, and both questions of the
-modified Statement are open. A partial proof claim of 5 September 2026 gives
-explicit linear upper bounds in the at-most convention. It gives $g(n)\le12n$
-for every $n$, with a Lean development its author reports kernel-checked, and
-the conjectured $2n$ for sets with $\max(A)\ge8n^3$. It is pending on
-[[problems/integer_sequences/E0708/claims/2026_09_05_chen|its claim page]],
-unreviewed outside its author's pipeline and not built here. It leaves both
-displayed questions, $(2+o(1))n$ and $2n$, unresolved. erdosproblems.com's
-exact-size wording admits no $g(n)$ for large $n$. This observation answers only
-the printed wording (Notes).
+**Status.** Ali Romman claims that $g(n)\le2n$ for every $n\ge1$, which
+would answer both questions of the modified Statement yes. Denis Paliy
+claims $g(n)\le2n-1$ and a saving of order $\sqrt n$. John Tripodo,
+Rian-T and Maxwell Flanagan also claim the uniform bound. Flanagan further
+claims an exact formula for all sufficiently large $n$.
 
 **Source.** [erdosproblems.com/708](https://www.erdosproblems.com/708), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #708,
@@ -102,57 +100,36 @@ https://www.erdosproblems.com/708.
   Mat. Lapok 10 (1959), 39--48 (Hungarian, with Russian and German
   summaries).
 
-**Formalization.** No formal statement of the problem is recorded. A
-third-party Lean development of a partial bound, $g_{\le}(n)\le12n$, is
-linked from
-[[problems/integer_sequences/E0708/claims/2026_09_05_chen|the claim page]];
-it was not built or audited here.
+**Formalization.** Two drafts of formal-conjectures,
+[pull request 8104](https://github.com/google-deepmind/formal-conjectures/pull/8104)
+and
+[pull request 4388](https://github.com/google-deepmind/formal-conjectures/pull/4388),
+use the at-most convention. Tripodo's Lean development includes both
+formulations. Romman, Paliy, Tripodo, Rian-T and Flanagan give Lean
+developments of the uniform bound. The account begcdn gives one for the
+asymptotic question. Haoyu Chen reports formalizing his $12n$ bound.
 
 ## Current assessment
 
+With the printed exact-size requirement there is no common budget for
+large $n$ (Notes). In the at-most formulation Erdős and Surányi's examples
+require more than $(2-\varepsilon)n$ selections for every fixed
+$\varepsilon>0$ and all sufficiently large $n$. The claimed uniform upper
+bound would therefore give $g(n)/n\to2$. The finer question is the size
+of $2n-g(n)$.
+
 The
-[[research/arithmetic_construction_interfaces/multiplicative_selection|sign and
-residue reductions]] show that the at-most formulation over positive intervals
-is equivalent to the one over arbitrary integer intervals: reflect negative
-intervals and use $\{0\}$ when zero is present. For fixed $A$, starts modulo
-$\prod A$ give a complete finite test. Even conditional on the claimed
-large-maximum theorem, $n$ remains unbounded, so this is not a finite complement
-to either displayed question.
+[[research/arithmetic_construction_interfaces/multiplicative_selection|sign and residue reductions]]
+show that positive intervals suffice. Reflect entirely negative intervals
+and select $\{0\}$ if zero occurs. For each fixed $A$ it suffices to test
+starts modulo $\prod A$. This leaves the size of $A$ unbounded. Romman's
+and Tripodo's signed theorems apply directly to all integer shifts.
 
-The modified Statement, the sources' at-most reading of the erdosproblems.com
-question, is the dated target; Bloom's catalog labeled the question OPEN.
-
-This account checks the selection convention against the two cited sources; it
-does not resolve either asymptotic question. Read as written,
-erdosproblems.com's exact-size question fails for large $n$; that observation
-answers the printed wording, not the modified Statement. The modified Statement
-is open, with Chen's partial claim pending.
-
-**The at-most reading.** Both displayed questions are open: the 1959
-construction gives $g_{\le}(n)>(2-\varepsilon)n$ for every $\varepsilon>0$
-and large $n$, the sources prove no upper bound beyond $g(3)=4$, and the only
-upper bounds claimed are the pending partial claim's $12n$ for every $n$ and
-$2n$ when $\max(A)\ge8n^3$, both stated for intervals of positive integers.
-
-**Search scope.** The two cited sources, the erdosproblems.com discussion
-thread, accessed 2026-09-06, and the erdosproblems.com proof-claim tab, accessed
-2026-10-06, with no wider literature search.
-
-**Proof limits.** The source statements and locators were checked against
-the two sources, but the source proofs were not reconstructed or independently
-reviewed. No independently accepted compilation proof coverage, formal
-verification or current openness assessment follows from this account.
-
-**Proof claims on erdosproblems.com.** The erdosproblems.com proof-claim tab
-carries one partial claim, submitted 2026-09-05 by Haoyu Chen with declared
-assistance from GPT-5.6 Sol (ChatGPT Pro) and Claude (Fable 5.1 / Opus) for
-proof search and refereeing: explicit linear upper bounds for $g(n)$ in the
-at-most convention, $g(n)\le12n$ for all $n$ with a Lean development, and the
-bound $2n$ for sets with $\max(A)\ge8n^3$, which the claimant presents as
-partial progress and not as a resolution of the $(2+o(1))n$ question. The claim,
-its write-up, its repository and its one comment are recorded on
-[[problems/integer_sequences/E0708/claims/2026_09_05_chen|its claim page]];
-the erdosproblems.com label was OPEN, and nothing is adopted here.
+The sources include the two historical papers, the erdosproblems.com
+discussion read on 6 September and proof claims read on 6 October 2026,
+and the Lean sources, preprints, Palomar record and Erdős Problem a Day
+review read on 20 December 2026. The recent statements and proof outlines
+were read without independent proof verification or Lean replay here.
 
 ## Progress
 
@@ -189,6 +166,41 @@ formulation-consistency argument using the reported lower bound, whose proof
 has not been independently reconstructed here.
 
 ## Known Results
+
+### Upper bounds in the at-most convention
+
+[[problems/integer_sequences/E0708/claims/2026_09_05_chen|Haoyu Chen]]
+claims $g(n)\le12n$ and the sharper bound $2n$ for sets with
+$\max A\ge8n^3$.
+
+[[problems/integer_sequences/E0708/claims/2026_11_27_romman|Ali Romman]]
+claims the asymptotic bound in a posting of 27 November 2026 and the
+uniform bound in a revision of 28 November. His uniform argument matches
+inputs to positions in the interval and uses a weighted comparison to
+bound the cost of rounding a fractional selection.
+
+[[problems/integer_sequences/E0708/claims/2026_11_29_begcdn|The account begcdn]]
+claims the asymptotic bound by treating dense and sparse sets separately.
+Sanjay Keerthan gives
+[[../library/integer_sequences/keerthan_2026_blueprint_explicit_rates_erdos_708/erdos_708_explicit_rate|an explicit rate]]
+for this argument. His
+[[../library/integer_sequences/keerthan_2026_blueprint_explicit_rates_erdos_708/erdos_708_rate8|sharper estimate]]
+states $g(n)\le2n+2^{19}n/\sqrt{\log^{(8)}n}$ for
+$n\ge\exp^{(8)}(2^{38})$, where the superscripts denote iteration.
+
+[[problems/integer_sequences/E0708/claims/2026_12_11_paliy|Denis Paliy]]
+claims that at most $2n-1$ selections suffice for every positive $n$ and
+that $2n-g(n)=\Theta(\sqrt n)$. On 12 December
+[[problems/integer_sequences/E0708/claims/2026_12_12_tripodo|John Tripodo]],
+[[problems/integer_sequences/E0708/claims/2026_12_12_rian_t|Rian-T]] and
+[[problems/integer_sequences/E0708/claims/2026_12_12_flanagan|Maxwell Flanagan]]
+each claimed $2n$ for all $n$. Flanagan further claims that
+$(2n-g(n))/\sqrt n\to\sqrt6$ and, more precisely, that for all sufficiently
+large $n$,
+
+$$
+g(n)=2n+1-\min\{w\in\mathbb N:w(w+1)\ge6n\}.
+$$
 
 ### Source formulations and locators
 
@@ -233,7 +245,28 @@ original hypotheses and standing; it does not verify the external proof.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/integer_sequences/begcdn_2026_asymptotic_upper_bound_erdos_suranyi_function/_index|begcdn_2026_asymptotic_upper_bound_erdos_suranyi_function]]
+- [[../library/integer_sequences/begcdn_2026_asymptotic_upper_bound_erdos_suranyi_function/main|begcdn_2026_asymptotic_upper_bound_erdos_suranyi_function / main]]
 - [[../library/integer_sequences/erdos_1959_megjegyzesek_egy_versenyfeladathoz_remarks_problem_bemerkungen/_index|erdos_1959_megjegyzesek_egy_versenyfeladathoz_remarks_problem_bemerkungen]]
 - [[../library/integer_sequences/erdos_1992_my_forgotten_problems_number_theory/_index|erdos_1992_my_forgotten_problems_number_theory]]
+- [[../library/integer_sequences/flanagan_2026_proposed_proof_erdos_708/_index|flanagan_2026_proposed_proof_erdos_708]]
+- [[../library/integer_sequences/flanagan_2026_proposed_proof_erdos_708/erdos708|flanagan_2026_proposed_proof_erdos_708 / erdos708]]
+- [[../library/integer_sequences/flanagan_2026_proposed_proof_erdos_708/erdos708_sharp|flanagan_2026_proposed_proof_erdos_708 / erdos708_sharp]]
+- [[../library/integer_sequences/flanagan_2026_proposed_proof_erdos_708/eventual_exact|flanagan_2026_proposed_proof_erdos_708 / eventual_exact]]
+- [[../library/integer_sequences/keerthan_2026_blueprint_explicit_rates_erdos_708/_index|keerthan_2026_blueprint_explicit_rates_erdos_708]]
+- [[../library/integer_sequences/keerthan_2026_blueprint_explicit_rates_erdos_708/erdos_708_explicit_rate|keerthan_2026_blueprint_explicit_rates_erdos_708 / erdos_708_explicit_rate]]
+- [[../library/integer_sequences/keerthan_2026_blueprint_explicit_rates_erdos_708/erdos_708_rate8|keerthan_2026_blueprint_explicit_rates_erdos_708 / erdos_708_rate8]]
+- [[../library/integer_sequences/paliy_2026_erdos_problem_708/_index|paliy_2026_erdos_problem_708]]
+- [[../library/integer_sequences/paliy_2026_erdos_problem_708/strict_cover_signed|paliy_2026_erdos_problem_708 / strict_cover_signed]]
+- [[../library/integer_sequences/paliy_2026_erdos_problem_708/unrestricted|paliy_2026_erdos_problem_708 / unrestricted]]
+- [[../library/integer_sequences/rian_t_2026_erdos_708/_index|rian_t_2026_erdos_708]]
+- [[../library/integer_sequences/rian_t_2026_erdos_708/erdos708_int|rian_t_2026_erdos_708 / erdos708_int]]
+- [[../library/integer_sequences/romman_2026_proof_erdos_problem_708/_index|romman_2026_proof_erdos_problem_708]]
+- [[../library/integer_sequences/romman_2026_proof_erdos_problem_708/pointwise_resolution|romman_2026_proof_erdos_problem_708 / pointwise_resolution]]
+- [[../library/integer_sequences/romman_2026_proof_erdos_problem_708/resolution|romman_2026_proof_erdos_problem_708 / resolution]]
+- [[../library/integer_sequences/tripodo_2026_two_sites_per_input/_index|tripodo_2026_two_sites_per_input]]
+- [[../library/integer_sequences/tripodo_2026_two_sites_per_input/cover|tripodo_2026_two_sites_per_input / cover]]
+- [[../library/integer_sequences/tripodo_2026_two_sites_per_input/signed|tripodo_2026_two_sites_per_input / signed]]
+- [[../library/integer_sequences/tripodo_2026_two_sites_per_input/theorem_1|tripodo_2026_two_sites_per_input / theorem_1]]
 
 <!-- END problem library links -->

@@ -21,6 +21,12 @@ links:
 - url: https://www.erdosproblems.com/forum/thread/671/proof-claims#proof-claim-127
   kind: discussion
   date: 2026-07-24
+- url: https://isitsolved.com/journal/2611.00469/audit-of-erdos-671-250-listed-open-a-lean-proof-answering
+  kind: record
+  date: 2026-11-29
+- url: https://github.com/teorth/erdosproblems/pull/699
+  kind: record
+  date: 2026-12-03
 created: 2026-10-07T07:28:42Z
 updated: 2026-10-08T02:32:02Z
 ---
@@ -87,14 +93,23 @@ used:
 > proof summary, attribution, verification information, and public files:
 > https://quietmethod-erdos671.gintsuta-kobo.chatgpt.site/
 
-**Standing.** The claim was filed on the erdosproblems.com proof-claims tab on
-24 July 2026 as a full proof, with no comments. The erdosproblems.com label was
-OPEN with the page last edited 23 January 2026, before the claim, and its
-commentary does not mention it. No refereed publication and no outside review
-was found. The notes report a Lean formalization checked with Lean 4 and
-Mathlib, with no `sorry`, `admit` or custom axiom and an axiom report of
-`propext`, `Classical.choice` and `Quot.sound`; this corpus has not built it, so
-the self-report gives no `formalized` evidence. The claim stays claimed.
-
 **Depends on.** Nothing beyond the cited write-up, which re-derives the
 argument it refines rather than citing it as a premise.
+
+**Dating.** QuietMethod filed the full claim on the erdosproblems.com
+proof-claims tab on 24 July 2026.
+
+**Formalization.** In the 29 November 2026 audit iis:2611.00469,
+erdos-sweep with Sanjay Keerthan reports a successful build of
+`Erdos671_square_samples.lean` with Mathlib 4.33.1 and only `propext`,
+`Classical.choice` and `Quot.sound`. The audit describes the file as
+an adaptation of Price's with $k^2$ replacing $k^3$ and two proof
+repairs. It is marked unreviewed. The community database proposal of
+3 December 2026 also reports a successful build on version 4.33.1 with
+the same three axioms.
+
+**Standing.** The entry had no comments. The erdosproblems.com page,
+last edited 23 January 2026, labeled the problem OPEN. No refereed
+publication or independent acceptance is recorded. QuietMethod reports
+a build with Lean 4.33.0-rc1 and Mathlib, with only `propext`,
+`Classical.choice` and `Quot.sound`. The file has not been built here.

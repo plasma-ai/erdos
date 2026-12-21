@@ -3,12 +3,16 @@ name: discrepancy
 title: "Discrepancy"
 desc: "Sources filed under Discrepancy, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-10-15T05:59:54Z
+updated: 2026-12-20T02:33:19Z
 ---
 
 # Discrepancy
 
 [[_index|..]]
+
+[[discrepancy/aitobit_2026_erdos_problem_176_two_cubic_finite_forcing_bounds/_index|aitobit_2026_erdos_problem_176_two_cubic_finite_forcing_bounds/]]: AItoBit claims Lean proofs of cubic bounds for forcing a progression of
+length $k$ with discrepancy at least two or at least $c\sqrt k$ for
+fixed $0\le c<1$.
 
 [[discrepancy/astashkin_2024_random_unconditional_convergence_rademacher_chaos_discrepancy/_index|astashkin_2024_random_unconditional_convergence_rademacher_chaos_discrepancy/]]: Proves two-sided estimates for the discrepancy of edge-weighted graphs
 and homogeneous hypergraphs in terms of the weights, extending the
@@ -48,6 +52,10 @@ and poses Khintchine's question on measurable sets (Problem 994).
 the Riesz s-energy on the d-sphere, improving earlier bounds in several
 ranges of s.
 
+[[discrepancy/mubayi_2026_large_blow_ups_uniform_hypergraphs/_index|mubayi_2026_large_blow_ups_uniform_hypergraphs/]]: Mubayi claims that a positive density of copies of a fixed $k$-graph
+forces a blow-up with parts of order $(\log n)^{1/(k-1)}$. He applies
+the clique case to the jump question for balanced colorings.
+
 [[discrepancy/openai_2026_euclidean_steinitz_bergstrom_theorem/_index|openai_2026_euclidean_steinitz_bergstrom_theorem/]]: A 29-page release manuscript claiming that every finite sequence in the
 Euclidean unit ball of $\mathbb R^d$ has one signing with all prefix sums of
 norm at most $C\sqrt d$, uniformly in length, so $S_2(d)=\Theta(\sqrt d)$;
@@ -76,6 +84,8 @@ This folder holds sources whose primary subject is
 
 Explicit links to this subject's problems support these cross-references.
 
+- [[additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+  - [[../wiki/problems/discrepancy/E0176/_index|E0176]]
 - [[additive_combinatorics/erdos_1979_old_new_problems_results_combinatorial_number/_index|erdos_1979_old_new_problems_results_combinatorial_number]]
   - [[../wiki/problems/discrepancy/E0067/_index|E0067]]
   - [[../wiki/problems/discrepancy/E0176/_index|E0176]]
@@ -84,6 +94,14 @@ Explicit links to this subject's problems support these cross-references.
 - [[analysis/erdos_1949_strong_law_large_numbers/_index|erdos_1949_strong_law_large_numbers]]
   - [[../wiki/problems/discrepancy/E0995/_index|E0995]]
 - [[analysis/ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike/_index|ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike]]
+  - [[../wiki/problems/discrepancy/E0995/_index|E0995]]
+- [[analysis/hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale/_index|hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale]]
+  - [[../wiki/problems/discrepancy/E0995/_index|E0995]]
+- [[analysis/koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995/_index|koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995]]
+  - [[../wiki/problems/discrepancy/E0995/_index|E0995]]
+- [[analysis/peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization/_index|peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization]]
+  - [[../wiki/problems/discrepancy/E0995/_index|E0995]]
+- [[analysis/quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages/_index|quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages]]
   - [[../wiki/problems/discrepancy/E0995/_index|E0995]]
 - [[arithmetic_functions/erdos_1985_problems_results_number_theory/_index|erdos_1985_problems_results_number_theory]]
   - [[../wiki/problems/discrepancy/E0997/_index|E0997]]
@@ -101,6 +119,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/discrepancy/E0992/_index|E0992]]
 - [[extremal_graph_theory/erdos_1971_unsolved_problems_graph_theory_combinatorial_analysis/_index|erdos_1971_unsolved_problems_graph_theory_combinatorial_analysis]]
   - [[../wiki/problems/discrepancy/E1028/_index|E1028]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/discrepancy/E0995/_index|E0995]]
 - [[integer_sequences/erdos_1962_szamelmeleti_megjegyzesek_iv/_index|erdos_1962_szamelmeleti_megjegyzesek_iv]]
   - [[../wiki/problems/discrepancy/E0067/_index|E0067]]
 - [[number_theory/alexeev_2026_short_proofs_combinatorics_number_theory/_index|alexeev_2026_short_proofs_combinatorics_number_theory]]

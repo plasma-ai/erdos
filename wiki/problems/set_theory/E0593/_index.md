@@ -12,7 +12,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 593
@@ -26,13 +26,9 @@ updated: 2026-12-04T06:18:38Z
 **Statement.** Characterize those finite 3-uniform hypergraphs which appear in
 every 3-uniform hypergraph of chromatic number $>\aleph_0$.
 
-**Status.** Claimed: two pending full claims, by Eric Li and by Samuil Petkov,
-recorded on their claim pages, give the same characterization of these
-hypergraphs. Bloom's catalog labeled the problem OPEN. The erdosproblems.com
-proof-claims tab carries two full proof claims, both found with AI systems and
-both with Lean developments. erdosproblems.com shows no verdict on either, and
-its label was unchanged (proof-claims thread accessed 2026-10-06). Neither claim
-is refereed or reviewed by anyone the record names, so neither is accepted.
+**Status.** Claimed. Eric Li and Samuil Petkov claim the same classification.
+Bloom's catalog labeled the problem OPEN and erdosproblems.com showed no
+verdict on either proof claim when read on 2026-10-06.
 
 **Source.** [erdosproblems.com/593](https://www.erdosproblems.com/593), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #593,
@@ -45,49 +41,37 @@ https://www.erdosproblems.com/593.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/593.lean).
+Both authors supply Lean developments. Petkov's
+[[../library/set_theory/petkov_2026_classification_obligatory_triple_systems/is_obligatory_iff_isolated_reduction_intrinsic|registered theorem]]
+quantifies over hosts in the same universe as the finite system.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation, accessed 2026-09-04).** The
-statement above; OPEN. The erdosproblems.com commentary points to Erdős, Galvin
-and Hajnal [EGH75] for related problems and records Erdős's view that the graph
-case is settled: a graph of chromatic number at least $\aleph_1$ contains every
-finite bipartite graph but need not contain any given odd cycle. The
-question asks for the analogous characterization for finite $3$-uniform
-hypergraphs.
+[[problems/set_theory/E0593/claims/2026_06_23_li|Eric Li]] and
+[[problems/set_theory/E0593/claims/2026_07_15_petkov|Samuil Petkov]]
+claim that a finite triple system is forced by uncountable chromatic number
+exactly when, after removal of isolated vertices, distinct triples share at
+most one point, each triple meets a bridge in the incidence graph and every
+Berge cycle is even. Copies need not be induced. Petkov credits Li's June
+preprint with the first public classification. His alternative proof also
+uses sequence lifts to construct hosts avoiding forbidden configurations.
+Li's preprint also addresses [[problems/set_theory/E1177/_index|Problem 1177]].
 
-**Claims.** Two pending full claims give the same answer: a finite triple
-system is forced by uncountable chromatic number exactly when, isolated
-vertices removed, it is linear, every edge-node of its Levi graph lies on a
-bridge and every Berge cycle is even.
-[[problems/set_theory/E0593/claims/2026_06_23_li|Li's classification]]
-(arXiv preprint of 2026-06-23, filed on erdosproblems.com on 2026-07-17) and
-[[problems/set_theory/E0593/claims/2026_07_15_petkov|Petkov's alternative proof]]
-(filed 2026-07-15, manuscript distributed from the claimant's repository,
-which credits Li's preprint as the first complete proof) were both found with
-AI systems, named on the claim pages, and both come with Lean developments
-that this corpus has not built. Neither is refereed or reviewed by anyone the
-record names, and erdosproblems.com shows no verdict, so both stay `claimed`;
-the two pending claims agree, which is what the frontmatter records. Li's paper
-also claims the answers to [[problems/set_theory/E1177/_index|Problem 1177]];
-that claim belongs on that problem's page.
+The sources checked include erdosproblems.com, Li's arXiv record, the two
+authors' repositories and, on 2026-12-20, Petkov's Palomar and Hexagon
+postings. Neither proof was independently reviewed or built here.
 
-**Search scope:** the erdosproblems.com problem page, commentary, discussion
-thread and proof-claims page, with the comments erdosproblems.com listed on the
-two claims (three and seven); the arXiv record of Li's preprint; the READMEs of
-both repositories and their commit records for dates and pins. arXiv beyond the
-record, Crossref, MathSciNet, zbMATH, Google Scholar and X were not searched.
+## Known Results
 
-**Remaining gaps.** (1) Neither manuscript has a referee or a named reviewer.
-(2) Neither Lean development was built or audited here, so neither claim page
-lists `formalized` evidence, and whether Petkov's Lean definitions reach the
-uncountable hosts of the question was not examined. (3) The two proofs are not
-informationally independent by the second claimant's later account: in an
-erdosproblems.com comment of 2026-07-15 Petkov called the second proof
-independent, but the manuscript revision of 2026-07-21 presents an alternative
-proof that reuses Li's one-apex sequence-lift and bridge-trace framework for the
-converse, credits Li's preprint as the first complete proof and claims no
-informational independence.
+For graphs, the erdosproblems.com commentary notes that every graph of
+uncountable chromatic number contains every finite bipartite graph but may
+omit any specified odd cycle. For triples, Petkov's
+[[../library/set_theory/petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions/theorem_a|Theorem A]]
+states the equivalent construction from expansions of finite bipartite
+graphs and edgeless systems by disjoint unions and one-point amalgamations.
+The preprint also studies canonical decompositions and the possible numbers
+of vertices, triples and components.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -103,5 +87,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/set_theory/erdos_1975_set_systems_having_large_chromatic_number/theorem_3_8|erdos_1975_set_systems_having_large_chromatic_number / theorem_3_8]]
 - [[../library/set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/_index|li_2026_resolution_erdos_problems_593_1177_obligatory]]
 - [[../library/set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/theorem_1_1|li_2026_resolution_erdos_problems_593_1177_obligatory / theorem_1_1]]
+- [[../library/set_theory/petkov_2026_classification_obligatory_triple_systems/_index|petkov_2026_classification_obligatory_triple_systems]]
+- [[../library/set_theory/petkov_2026_classification_obligatory_triple_systems/is_obligatory_iff_isolated_reduction_intrinsic|petkov_2026_classification_obligatory_triple_systems / is_obligatory_iff_isolated_reduction_intrinsic]]
+- [[../library/set_theory/petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions/_index|petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions]]
+- [[../library/set_theory/petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions/theorem_a|petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions / theorem_a]]
 
 <!-- END problem library links -->

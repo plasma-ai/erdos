@@ -3,22 +3,21 @@ name: problems/ramsey_theory/E0949
 title: Problem 949
 desc: |
   Asks whether the complement of every sum-free set $S\subseteq\mathbb R$
-  contains a set $A$ of size continuum with $A+A$ also outside $S$. Open, with
-  AlphaProof's Lean proof of the Sidon case pending as a claim and a thread
-  comment arguing the Baire case.
+  contains a set $A$ of size continuum with $A+A$ also outside $S$.
+  Ziyu Neroli claims independence from ZFC, assuming its consistency.
 tags:
 - Ramsey theory
-status: open
-claim: none
+status: claimed
+claim: independent
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:01:57Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 949
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0949/claims/_index|claims/]]: The 2 claim pages of Problem 949, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0949/claims/_index|claims/]]: The 5 claim pages of Problem 949, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -43,22 +42,13 @@ present one, which that $S$ does not refute ($A=[0,1/2)$ works for it). The
 erdosproblems.com commentary calls $S$ Sidon when the sums $a+b$ with $a,b\in S$
 are distinct apart from $a+b=b+a$.
 
-**Status.** Open. No proof or disproof of the statement for an arbitrary
-sum-free $S\subseteq\mathbb R$ was found in the search whose scope the Current
-assessment records. This is a bounded negative finding, not a certificate of
-openness. The proof-claim tab is empty. Two special cases have been argued, and
-neither is the problem itself. The first is the case where $S$ is Sidon, which
-is erdosproblems.com's variant. It is claimed by an argument that AlphaProof
-found. The argument was merged as a Lean proof into the formal-conjectures
-statement file on 6 January 2026, posted to the erdosproblems.com discussion on
-7 January 2026 and adopted by the erdosproblems.com commentary. The first case
-of that argument also covers every $S$ of cardinality less than $\mathfrak c$,
-without the Sidon hypothesis. It is recorded as a pending partial claim on
-[[problems/ramsey_theory/E0949/claims/2026_01_06_deepmind|its claim page]].
-Adoption by the commentary on an open problem does not make it accepted. The
-second is the case where $S$ has the property of Baire. It is argued in a thread
-comment of 23 January 2026, which the commentary did not adopt. It is a thread
-post, not a dated manuscript or a Lean proof, so it has no claim page.
+**Status.**
+[[problems/ramsey_theory/E0949/claims/2026_12_13_neroli|Ziyu Neroli]]
+claims that if ZFC is consistent, the answer is independent of ZFC.
+[[problems/ramsey_theory/E0949/claims/2026_11_27_davis|Cinna Davis]]
+and [[problems/ramsey_theory/E0949/claims/2026_11_30_dominik_o22|Dominik-O22]]
+claim a positive answer for a regular continuum. Neroli claims a
+counterexample in a forcing extension with $\mathfrak c=\aleph_{\omega_1}$.
 
 **Source.** [erdosproblems.com/949](https://www.erdosproblems.com/949),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -76,7 +66,13 @@ key [Er77c]), its eight-comment discussion thread (17 August 2025 to 23 January
   library holds no copy. Library home:
   [[../library/integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]].
 
-**Formalization.** Statement, with a proved variant. The file
+**Formalization.**
+[[../library/ramsey_theory/dominik_o22_2026_erdos_949_regular_continuum/erdos_949_of_is_regular|Dominik-O22's Lean theorem]]
+takes regularity of $\mathfrak c$ as a hypothesis.
+[[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/independence949|Neroli's Lean theorem]]
+uses satisfiability of first-order theories and a sentence about all
+complete ordered fields in a model of set theory. It does not directly
+assert the statement for Lean's $\mathbb R$. The file
 [`ErdosProblems/949.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/949.lean)
 of formal-conjectures, at the commit the link pins,
 declares
@@ -86,12 +82,24 @@ under `category research open`, with proof `sorry`, and the variant
 under `category research solved`, proved inside the file (lines 44 to 113, no
 `sorry`), a proof carried by the collection file itself and recorded on
 [[problems/ramsey_theory/E0949/claims/2026_01_06_deepmind|its claim page]].
-The community database (accessed 2026-09-18) records the problem open, the
-statement formalized, `formal_status` unformalized and no formal proof
-(record last updated 31 August 2025); the erdosproblems.com indicator reports a
-formalized statement. The corpus has not built the file.
+The file itself has not been built here.
 
 ## Current assessment
+
+**The independence claim.** Write $\Phi$ for the Statement. If the
+continuum is regular, the
+[[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_949|argument of Davis]]
+and
+[[../library/ramsey_theory/dominik_o22_2026_erdos_949_regular_continuum/erdos_949_of_is_regular|that of Dominik-O22]]
+would each give $\Phi$. In particular this would give $\Phi$ in the
+constructible universe, where the continuum is $\aleph_1$.
+[[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/theorem_6_1|Neroli's Theorem 6.1]]
+claims the opposite answer in a forcing extension where the continuum
+is singular. The construction uses a symmetric sum-free subset of a
+rational vector space and transfers it to the reals by a linear
+isomorphism.
+[[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/corollary_8_1|Corollary 8.1]]
+combines the two directions.
 
 **The question (erdosproblems.com formulation, accessed 2026-09-18).** The
 statement above; OPEN, with the erdosproblems.com note that no finite
@@ -175,15 +183,15 @@ January 2026: if $\mathbb R\setminus S$ contains a neighborhood
 $(-\varepsilon,\varepsilon)$ of $0$, take $A=(0,\varepsilon/2)$; otherwise $0$
 is in the closure of $S$, and $S$ is then meagre (if $S$ were comeagre in an
 interval $I$, a small $s\in S$ would give $x\in S$ with $x+s\in S$,
-contradicting sum-freeness), so the set of "bad pairs"
-$(S\times\mathbb R)\cup(\mathbb R\times S)\cup\{(x,y):x+y\in S\}$ is meagre in
-$\mathbb R^2$, and a theorem of Mycielski (cited by name in the comment,
-without a reference) gives a perfect set $P$ with $P\times P$ disjoint from
-it; $A=P$ has cardinality $\mathfrak c$. The argument is not reviewed in
-this corpus; the erdosproblems.com commentary does not mention it. Together with
-the Sidon case it leaves, as the comment says, only non-Sidon sets of size
-$\mathfrak c$ without the property of Baire (and, by the measurable analog
-the comment gestures at, non-measurable) as possible counterexamples.
+contradicting sum-freeness). The
+[Erdős Problem a Day report](https://erdosproblemaday.com/report/949)
+of 28 July 2026 points out that Mycielski's theorem as used here
+controls distinct pairs only. It adds $S/2=\{x:2x\in S\}$ to $S$ as
+a set of forbidden individual points. Both are meager, and so is the
+relation $x+y\in S$ in the plane. The proposed perfect set avoids the
+two individual restrictions and avoids this relation on distinct pairs,
+which together would handle all sums. The report also argues the
+Lebesgue-measurable case.
 
 **Adjacent question.** [[problems/ramsey_theory/E0965/_index|Problem 965]] asks, for
 an arbitrary $2$-coloring of $\mathbb R$, for a set of size $\aleph_1$ whose
@@ -191,8 +199,8 @@ sums of distinct pairs are monochromatic, and is answered negatively in ZFC;
 here the two classes are a sum-free $S$ and its complement, the sums are
 required to fall into the complement, and $A$ itself must lie there.
 
-**Search scope.** None of the routes below found a proof or
-disproof of the statement for arbitrary sum-free $S$, or a proof claim.
+**Search scope.** In addition to the GitHub developments, Zenodo papers
+and Erdős Problem a Day reports above, the following sources were read.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   formal-conjectures file at the pinned commit, including the variant's
@@ -212,13 +220,22 @@ page links the pull request that carries AlphaProof's own version. Not held:
 [Er77c], of which the library holds no copy; the Mycielski theorem invoked in
 the thread is not identified to a paper.
 
-**Remaining gaps.** (1) Nothing proves or refutes the statement for an
-arbitrary sum-free $S$; there is nothing to compile. (2) The Sidon variant
-rests on an argument that AlphaProof found, adopted by the erdosproblems.com
-commentary and formalized inside the collection file; the corpus has not built
-the file, and the claim stays pending. (3) The Baire-case argument is a
-discussion proof, unreviewed and not adopted by erdosproblems.com. (4) The
-origin passage is quoted as printed; its "$S_x$" is marked as a misprint.
+**Proof coverage.** The statements, selected proof steps and the Lean
+targets for regularity and independence were read on 2026-12-20.
+The forcing and regularity arguments were not independently verified
+here. No Lean code was built or replayed here.
+
+## Known Results
+
+- [[problems/ramsey_theory/E0949/claims/2026_01_06_deepmind|AlphaProof's argument]]
+  covers the Sidon variant and sets of size less than $\mathfrak c$.
+- [[problems/ramsey_theory/E0949/claims/2026_11_27_davis|Davis]]
+  and [[problems/ramsey_theory/E0949/claims/2026_11_30_dominik_o22|Dominik-O22]]
+  claim that regularity of the continuum suffices without any extra
+  hypothesis on $S$.
+- [[problems/ramsey_theory/E0949/claims/2026_12_13_neroli|Neroli]]
+  combines the regular case with a claimed forcing construction to
+  conclude independence.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -226,6 +243,9 @@ origin passage is quoted as printed; its "$S_x$" is marked as a misprint.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_949|davis_2026_solved_conjectures / erdos_949]]
 - [[../library/integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]
+- [[../library/ramsey_theory/dominik_o22_2026_erdos_949_regular_continuum/_index|dominik_o22_2026_erdos_949_regular_continuum]]
+- [[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/_index|neroli_2026_sum_free_sets_size_continuum]]
 
 <!-- END problem library links -->

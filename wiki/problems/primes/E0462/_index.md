@@ -11,14 +11,14 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 462
 
 [[problems/primes/_index|..]]
 
-[[problems/primes/E0462/claims/_index|claims/]]: The 1 claim page of Problem 462, one per claimant's result; the problem's standing derives from them.
+[[problems/primes/E0462/claims/_index|claims/]]: The 5 claim pages of Problem 462, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -50,11 +50,18 @@ This page's standing concerns the erdosproblems.com wording, which includes
 primes. A prime $n$ contributes $p(n)/n=1$, so an affirmative answer for
 composites alone gives an affirmative answer as worded.
 
-**Status.** Claimed for the erdosproblems.com wording, which counts primes.
+**Status.** For the sum as printed,
 [[problems/primes/E0462/claims/1920_01_01_cramer|Cramér's prime-gap bound]]
-holds unconditionally by the Riemann hypothesis theorem. It gives a prime in
-the required window, contributing one to the sum. The claim's sign-off is
-pending.
+with
+[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the Riemann hypothesis theorem]]
+gives a prime in the required window for all sufficiently large $x$,
+contributing one. For the sum over composites alone,
+[[problems/primes/E0462/claims/2026_11_14_mori|Ryota Mori]] and
+[[problems/primes/E0462/claims/2026_11_20_lixiang90|lixiang90]] claim a
+positive lower bound for a suitable fixed $C$.
+[[problems/primes/E0462/claims/2026_11_21_henriksson|Adam Henriksson]] and
+[[problems/primes/E0462/claims/2026_11_22_martins|Pedro Martins]] claim a
+positive lower bound for every fixed $C>0$.
 
 **Source.** [erdosproblems.com/462](https://www.erdosproblems.com/462), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #462,
@@ -62,10 +69,38 @@ https://www.erdosproblems.com/462.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/462.lean).
+[[../library/primes/lixiang90_2026_jsp_375_selberg_semiprimes/erdos_462|lixiang90]]
+and
+[[../library/primes/henriksson_2026_balanced_semiprimes_short_intervals_erdos_problem_462/composite_sum_384|Henriksson]]
+supply the Riemann hypothesis in Lean for their composite bounds.
+[[../library/primes/guillabert_2026_erdos_problem_462_riemann_hypothesis/erdos_462_of_riemann_hypothesis|Max Guillabert]]
+takes it as a premise for the sum including primes.
 
 ## Current assessment
 
-**Composite-only results.** X. Zhang's *On the sum of least prime factors
+**Composite bounds for every large start.** Let $\mu_C(x)$ be the sum
+in the question restricted to composites. The following bounds are
+claimed under the Riemann hypothesis. Each argument counts products of
+two primes of size comparable to $\sqrt x$.
+
+- [[../library/primes/mori_2026_remark_erdos_problem_462_riemann_hypothesis_suffices/theorem_1|Mori]]
+  uses the explicit formula in both prime variables and claims
+  $\mu_C(x)\ge cC$ for absolute $c>0$ and every fixed $C\ge C_0$.
+- The development by lixiang90 uses a Selberg mean-square estimate to
+  control the number of pairs of intervals with too few primes.
+- [[../library/primes/henriksson_2026_solution_composite_form_erdos_problem_462/theorem_1_1|Henriksson]]
+  claims $\mu_{384}(x)\ge14/9$ for $x\ge9.6\cdot10^{37}$. He pairs
+  intervals starting at $t$ and $x/t$ and bounds how long a given pair of
+  primes can contribute. His
+  [[../library/primes/henriksson_2026_solution_composite_form_erdos_problem_462/theorem_1_2|second theorem]]
+  claims $\mu_C(x)\ge c_C>0$ for every fixed $C>0$ and sufficiently
+  large $x$.
+- [[../library/primes/martins_2026_least_prime_factors_short_intervals_riemann_hypothesis/theorem_1_3|Martins]]
+  uses a sieve for prime pairs and a mean-square estimate to claim
+  $\mu_C(x)\ge\min\{C/54,C^2/K\}$ for some absolute $K\ge1$, every
+  fixed $C>0$ and all $x\ge x_0(C)$.
+
+**Average results.** X. Zhang's *On the sum of least prime factors
 in short intervals*, arXiv:2608.24930, was submitted 22 August
 2026 and linked from the erdosproblems.com discussion thread on 18
 September 2026. No journal publication or outside review of it is recorded, and
@@ -74,8 +109,8 @@ premise's asymptotic (Theorem 1.1). For each fixed $C>0$, the composite window
 sums $\mu_C(x)$ over $x\le n\le x+Cx^{1/2}(\log x)^2$ average $4C+O_C(1/\log X)$
 over $x\le X$ (Theorem 1.3), with mean-square deviation from $4C$ of
 $O_C((\log X)^{-2})$ (Theorem 1.4); hence $|\mu_C(x)-4C|\le\varepsilon$ for
-all but $o(X)$ of the $x\le X$ (Corollary 1.5). These results settle no
-instance of a question about every large $x$.
+all but $o(X)$ of the $x\le X$ (Corollary 1.5). These estimates allow
+exceptional windows.
 
 Theorem 1.8 gives $\mu_C(x)=4C+O_C(1/\log x)$ for all large $x$, an
 affirmative answer, under the preprint's Hypothesis 1.6: for every $C_0>0$
@@ -95,7 +130,9 @@ nothing about the composite-only variant, and the preprint has no claim page.
 The search for Zhang's result covered the erdosproblems.com page and its
 discussion thread (two comments by 2026-10-07, of 2025-09-28 and 2026-09-18),
 the formal-conjectures statement file at its 2026-09-18 commit (no formal proof
-recorded) and the arXiv record of the preprint.
+recorded) and the arXiv record of the preprint. The later Zenodo papers,
+the Lean statements, the erdosproblems.ai claim and Henriksson's Palomar
+record were read on 20 December 2026. No Lean proof was replayed here.
 
 ## Exact local reduction for prime-free windows
 
@@ -120,9 +157,9 @@ preprint was read at its theorem statements and at the use of its Hypothesis
 1.6 in Section 5, as the Current assessment records. The held
 [[../library/primes/granville_1995_harald_cramer_distribution_prime_numbers/_index|statement
 of Maier's irregularity theorem]] supports the already-recorded objection to
-the quoted uniform prime-count hypothesis. An argument using composites in
-prime-free windows would need a uniform lower bound on their weighted
-semiprime mass.
+the quoted uniform prime-count hypothesis. The four composite arguments
+above claim a uniform lower bound for this weighted semiprime mass
+without assuming Zhang's pointwise estimate.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -132,5 +169,18 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
 - [[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions / riemann_hypothesis]]
+- [[../library/primes/guillabert_2026_erdos_problem_462_riemann_hypothesis/_index|guillabert_2026_erdos_problem_462_riemann_hypothesis]]
+- [[../library/primes/guillabert_2026_erdos_problem_462_riemann_hypothesis/erdos_462_of_riemann_hypothesis|guillabert_2026_erdos_problem_462_riemann_hypothesis / erdos_462_of_riemann_hypothesis]]
+- [[../library/primes/henriksson_2026_balanced_semiprimes_short_intervals_erdos_problem_462/_index|henriksson_2026_balanced_semiprimes_short_intervals_erdos_problem_462]]
+- [[../library/primes/henriksson_2026_balanced_semiprimes_short_intervals_erdos_problem_462/composite_sum_384|henriksson_2026_balanced_semiprimes_short_intervals_erdos_problem_462 / composite_sum_384]]
+- [[../library/primes/henriksson_2026_solution_composite_form_erdos_problem_462/_index|henriksson_2026_solution_composite_form_erdos_problem_462]]
+- [[../library/primes/henriksson_2026_solution_composite_form_erdos_problem_462/theorem_1_1|henriksson_2026_solution_composite_form_erdos_problem_462 / theorem_1_1]]
+- [[../library/primes/henriksson_2026_solution_composite_form_erdos_problem_462/theorem_1_2|henriksson_2026_solution_composite_form_erdos_problem_462 / theorem_1_2]]
+- [[../library/primes/lixiang90_2026_jsp_375_selberg_semiprimes/_index|lixiang90_2026_jsp_375_selberg_semiprimes]]
+- [[../library/primes/lixiang90_2026_jsp_375_selberg_semiprimes/erdos_462|lixiang90_2026_jsp_375_selberg_semiprimes / erdos_462]]
+- [[../library/primes/martins_2026_least_prime_factors_short_intervals_riemann_hypothesis/_index|martins_2026_least_prime_factors_short_intervals_riemann_hypothesis]]
+- [[../library/primes/martins_2026_least_prime_factors_short_intervals_riemann_hypothesis/theorem_1_3|martins_2026_least_prime_factors_short_intervals_riemann_hypothesis / theorem_1_3]]
+- [[../library/primes/mori_2026_remark_erdos_problem_462_riemann_hypothesis_suffices/_index|mori_2026_remark_erdos_problem_462_riemann_hypothesis_suffices]]
+- [[../library/primes/mori_2026_remark_erdos_problem_462_riemann_hypothesis_suffices/theorem_1|mori_2026_remark_erdos_problem_462_riemann_hypothesis_suffices / theorem_1]]
 
 <!-- END problem library links -->

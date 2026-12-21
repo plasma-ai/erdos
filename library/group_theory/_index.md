@@ -3,7 +3,7 @@ name: group_theory
 title: "Group Theory"
 desc: "Sources filed under Group Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-07T22:30:40Z
+updated: 2026-12-20T02:33:19Z
 ---
 
 # Group Theory
@@ -58,6 +58,9 @@ using prime-factorization bounds and intersecting support hypergraphs.
 abelian groups and proves the inverse conjecture for finite cyclic groups,
 finite abelian p-groups, and finite abelian groups of rank two.
 
+[[group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/_index|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/]]: The account haoruilee gives a Lean development of Lecomte's sharp
+growth estimate for the Abelian covering number.
+
 [[group_theory/itabe_2026_herzog_schonheim_conjecture_coset_partitions_at_most_seventeen_cells/_index|itabe_2026_herzog_schonheim_conjecture_coset_partitions_at_most_seventeen_cells/]]: An unreviewed computer-assisted proof candidate, with a complete retained
 Lean 4 release, claiming that any counterexample requires at least eighteen
 cells.
@@ -67,6 +70,15 @@ cells.
 [[group_theory/kriz_2013_maximal_cross_number_unique_factorization_sequences/_index|kriz_2013_maximal_cross_number_unique_factorization_sequences/]]: Bounds the maximal cross number of unique factorization indexed multisets over finite abelian groups, proving the Gao–Wang formula for several families and asymptotically approaching it in broad classes.
 
 [[group_theory/lam_leung_2000_vanishing_sums_roots_unity/_index|lam_leung_2000_vanishing_sums_roots_unity/]]: Determines the possible weights of vanishing sums of m-th roots of unity and analyzes minimal relations through integral group rings of cyclic groups.
+
+[[group_theory/lecomte_2026_abelian_covers_index_centre_group/_index|lecomte_2026_abelian_covers_index_centre_group/]]: Lecomte claims the exact value of $h(n)$ for every positive integer and
+compares it to the largest possible index of the center.
+
+[[group_theory/lecomte_2026_eventual_exactness_rigidity_abelian_covers_groups/_index|lecomte_2026_eventual_exactness_rigidity_abelian_covers_groups/]]: Lecomte claims the exact covering number for every noncommuting set
+bound $n\ge63$ and characterizes the groups attaining it.
+
+[[group_theory/lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity/_index|lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity/]]: Lecomte claims the maximum index of the center under every bound on
+the size of a pairwise noncommuting set and classifies the maximizers.
 
 [[group_theory/lettl_sun_2008_covers_abelian_groups_cosets/_index|lettl_sun_2008_covers_abelian_groups_cosets/]]: Records Lettl and Sun's index and Mycielski-function bounds for exact and
 minimal multiple covers of abelian groups by cosets.
@@ -85,6 +97,9 @@ size.
 of S_n is asymptotic to Sarid's leading term and that the order of a
 uniformly random subgroup obeys a Gaussian law; accepted here on its
 replayed build and a graded statement review.
+
+[[group_theory/plasma_ai_2026_group_counts_below_powers_of_two/_index|plasma_ai_2026_group_counts_below_powers_of_two/]]: Plasma AI's computer-assisted proof for every exponent and its partial
+Lean formalization, with a conditional reduction for the full comparison.
 
 [[group_theory/plasma_ai_2026_law_uniform_subgroup_orders/_index|plasma_ai_2026_law_uniform_subgroup_orders/]]: Plasma AI's separate Lean development proving the order law of a uniformly
 random subgroup of the symmetric group and bounds on the number of distinct
@@ -111,6 +126,8 @@ This folder holds sources whose primary subject is
 
 Explicit links to this subject's problems support these cross-references.
 
+- [[analysis/plby_2026_lean_proofs/_index|plby_2026_lean_proofs]]
+  - [[../wiki/problems/group_theory/E0117/_index|E0117]]
 - [[extremal_graph_theory/erdos_1997_some_unsolved_problems/_index|erdos_1997_some_unsolved_problems]]
   - [[../wiki/problems/group_theory/E0117/_index|E0117]]
 - [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]

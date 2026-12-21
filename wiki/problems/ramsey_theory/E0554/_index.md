@@ -7,17 +7,17 @@ desc: |
 tags:
 - Graph theory
 - Ramsey theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # Problem 554
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0554/claims/_index|claims/]]: The 1 claim page of Problem 554, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0554/claims/_index|claims/]]: The 2 claim pages of Problem 554, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -41,26 +41,10 @@ Erdős and Graham's 1975 paper writes $r(C_{2n+1};k)$ with the same convention;
 Erdős's 1981 survey writes $r(C_{2n+1},k)$ for the largest order that admits a
 good coloring, one less, which does not affect the ratio.
 
-**Status.** Open, in the erdosproblems.com label. No source proves the limit for
-every $n\ge2$. For $n\ge4$ the limit is $0$, by an elementary comparison of two
-accepted bounds. The first is the refereed upper bound
-$R_k(C_{2n+1})\le(4n-2)^kk^{k/n}+1$ of Axenovich, Cames van Batenburg, Janzer,
-Michel and Rundström [ACJMR25]. The second is the lower bound
-$R_k(K_3)\ge(ck^{1/3}/\log k)^k$ of the 2026 OpenAI report. The claim page
-[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|OpenAI 2026]] of Problem
-183 records this bound as accepted. It comes from an unrefereed report and was
-reviewed by the erdosproblems.com curator and through Rob Morris's exposition
-hosted on erdosproblems.com. The research report of 1 August 2026 linked from
-the discussion thread claims the comparison, conditionally on those two bounds.
-That report is recorded on the partial claim page
-[[problems/ramsey_theory/E0554/claims/2026_08_01_mysticflounder|mysticflounder 2026]],
-and this page's own comparison below reproduces it. For $n=2$ and $n=3$ the same
-bounds are inconclusive. The search, whose scope the Current assessment records,
-found no proof, disproof or proof claim for these two cases. erdosproblems.com
-says the problem is open even for $n=2$. This is a bounded negative finding on
-the two remaining cases, not a certificate of openness. The OpenAI report itself
-has no claim page here, since its theorem asserts nothing about this problem's
-statement.
+**Status.** The upper bound of Axenovich and coauthors and the OpenAI
+triangle lower bound imply the limit for $n\ge4$. Mills claims it for
+every $n\ge2$, but his numerator estimate contradicts Day and Johnson's
+lower bound. The comparison for $n\ge4$ does not settle $n=2,3$.
 
 **Source.** [erdosproblems.com/554](https://www.erdosproblems.com/554),
 accessed 2026-09-17: the problem page (OPEN, which erdosproblems.com qualifies
@@ -141,18 +125,21 @@ https://www.erdosproblems.com/554, accessed 2026-09-17.
   from the discussion thread (accessed 2026-10-07). Claim page
   [[problems/ramsey_theory/E0554/claims/2026_08_01_mysticflounder|mysticflounder 2026]].
 
-**Formalization.** None. No file `ErdosProblems/554.lean` exists in
-formal-conjectures (main; none on 2026-09-17 or 2026-10-07), the
-erdosproblems.com page records no formalized statement, and the community
-database (teorth/erdosproblems, accessed 2026-10-06) records the problem as open
-and unformalized with no formal-proof URL.
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/554.lean)
+states the open question and links
+[Skyler Niedzielski's Palomar entry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000008&version=1)
+for four bounds on the numerator.
+[AItoBit](https://github.com/AItoBit/erdos554-lean) states the
+$n\ge4$ comparison for functions satisfying the input inequalities.
+Mills's formal result likewise assumes bounds on functions.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-17).** The statement
-above; OPEN; last edited 8 February 2026. The erdosproblems.com commentary
-attributes the problem to Erdős and Graham and says that even the case $n=2$ is
-unsettled. It credits Schur with $C^k\ll R_k(K_3)\ll k!$ and records
+**The question.** Bloom's catalog labeled it OPEN. The commentary read
+17 September 2026 attributes the problem to Erdős and Graham and says that
+even the case $n=2$ is unsettled. It credits Schur with
+$C^k\ll R_k(K_3)\ll k!$ and records
 Erdős's conjecture (Problem 183) that $R_k(K_3)\le C^k$; it credits Bondy
 and Erdős and Erdős and Graham with $n2^k+1\le R_k(C_{2n+1})\le2n(k+2)!$,
 Jenssen and Skokan with the sharpness of that lower bound for fixed $k$ and
@@ -280,9 +267,14 @@ For $n=3$ the first base is $(10/c)\log k$ and for $n=2$ it is
 $(6/c)k^{1/6}\log k$, both unbounded, so the same inputs decide nothing;
 replacing $k^{k/n}$ by the preprints' $(k!)^{1/n}$ or Huang, Yang and
 Chen's sharper form changes the constants and lower-order factors but not
-the exponent of $k$, so the cases $n=2$ and $n=3$ remain open, as
-erdosproblems.com says. Nothing here is independently reviewed; the comparison
-is elementary and unreviewed, and it is not a status.
+the exponent of $k$.
+
+**The seven-cycle and five-cycle cases.**
+[[problems/ramsey_theory/E0554/claims/2026_09_20_mills|Mills]]
+claims geometric decay for the entire range. The proof in §2 takes
+$R_k(C_{2n+1})\le(2n+1)2^k$ from §1. The lower bound of Day and Johnson
+above eventually exceeds this for every fixed $n$. The inequality on
+p. 53 of Bondy and Erdős has $(k+2)!$ in place of $2^k$.
 
 **Forum and AI-assisted items.** The discussion thread (accessed 2026-09-17;
 erdosproblems.com does not verify comments): a comment of 1
@@ -296,8 +288,8 @@ and a typo report of 27 July 2026, which discloses GPT-5.5, complete the
 thread. The gist is the research report [My26]: it
 states that if the Chapter 9 lower bound and the [ACJMR25]
 upper bound are correct then the limit is $0$ for every fixed $n\ge4$, by
-the same two-term comparison as the previous paragraph, leaves $n=2$ and
-$n=3$ open with the exponent and logarithmic gaps named, and reports a
+the two-term comparison above, leaves $n=2$ and $n=3$ open with the
+exponent and logarithmic gaps named, and reports a
 source-level inspection of the OpenAI Lean bundle without a build or axiom
 audit; it is recorded as the partial claim page
 [[problems/ramsey_theory/E0554/claims/2026_08_01_mysticflounder|mysticflounder 2026]].
@@ -318,13 +310,12 @@ $n\ge2$) and makes the numerator superexponential, but it gives no
 comparison with $R_k(K_3)$ and so nothing on the ratio for $n=2,3$. Only
 the abstracts of the two preprints are cited, and neither is held.
 
-**Search scope.** The status rests on these routes;
-none found a proof or disproof for $n=2$ or $n=3$, a refutation of the
-inputs above, or a proof claim.
+**Search scope.** The 20 December 2026 reading covered Mills's preprint
+and the formal statements cited above. The earlier search covered these
+sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
-  community database record; the formal-conjectures directory on main (no
-  file 554).
+  community database record and the formal-conjectures directory.
 - The primary sources: [ErGr75] pp. 515 and 521--527; [Er81c] pp. 9--14;
   [Sc16] pp. 114--117; [BoEr73] pp. 53--54; [DaJo17] pp. 1--3; [JeSk21]
   p. 2; [ACJMR25] p. 2; [MMPZ26] p. 5; [HYC26] p. 3; the library's compiled
@@ -350,15 +341,13 @@ every bound above (statements only, except the OpenAI route as compiled on
 Problem 183's page); [St26] and 2608.02522 beyond their abstracts; [FrSw00]
 beyond pp. 1--2; [GrGl55]. Read in full: [My26].
 
-**Remaining gaps.** (1) The cases $n=2$ and $n=3$ are open; the exponent
-comparison above fails there, and no other route was found. (2) The
-$n\ge4$ conclusion rests on the OpenAI theorem's standing (accepted on
-Problem 183's claim page as reviewed, by the erdosproblems.com curator and
-Morris's exposition, from an unrefereed report with no refereed version) and on
-Axenovich et
-al.'s statement as printed in the arXiv version; the journal text was not
-compared. The comparison itself, on this page and in [My26], is
-unreviewed. (3) The denominator's classical bounds are obtained through
+**Remaining gaps.** (1) Mills's argument for $n=2,3$ has the conflict
+above. (2) The $n\ge4$ comparison uses the unrefereed OpenAI theorem
+reviewed by the erdosproblems.com curator and through Morris's exposition,
+as recorded on Problem 183's claim page. It also uses the bound of
+Axenovich and coauthors as printed in the arXiv version. The journal text
+was not compared. The comparison here and in [My26] is unreviewed.
+(3) The denominator's classical bounds are obtained through
 translations Schur's paper does not make: Schur's pp. 114--117 give
 $S(m)<m!\,e$ and $S(m)\ge(3^m-1)/2$ for the Schur numbers; the lower bound
 passes to $R_k(K_3)\ge S(k)+2$ by the standard
@@ -396,6 +385,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/huang_2026_new_upper_bound_ramsey_number_odd_cycles/theorem_5|huang_2026_new_upper_bound_ramsey_number_odd_cycles / theorem_5]]
 - [[../library/ramsey_theory/jenssen_2021_exact_ramsey_numbers_odd_cycles_via/_index|jenssen_2021_exact_ramsey_numbers_odd_cycles_via]]
 - [[../library/ramsey_theory/jenssen_2021_exact_ramsey_numbers_odd_cycles_via/theorem_1_2|jenssen_2021_exact_ramsey_numbers_odd_cycles_via / theorem_1_2]]
+- [[../library/ramsey_theory/mills_2026_multicolour_ratio_vanishes/_index|mills_2026_multicolour_ratio_vanishes]]
 - [[../library/ramsey_theory/openai_2026_ten_advances_mathematics_theoretical_computer_science/_index|openai_2026_ten_advances_mathematics_theoretical_computer_science]]
 - [[../library/ramsey_theory/openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/theorem_1_1|openai_2026_ten_advances_mathematics_theoretical_computer_science / chapter_9/theorem_1_1]]
 - [[../library/ramsey_theory/schur_1916_uber_die_kongruenz/_index|schur_1916_uber_die_kongruenz]]

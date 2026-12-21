@@ -9,7 +9,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 876
@@ -50,9 +50,13 @@ $\sum_{n\in A}1/n$ over all such sets, which the commentary raises from
 [Er75b] and [Er77c], is a related question outside the statement. The
 counting function is written $A(x)=|A\cap[1,x]|$.
 
-**Status.** Claimed: Samuel Korsky's pending full claim, described below,
-asserts a characterization of the attainable gap sizes that would settle the gap
-questions. The erdosproblems.com label was OPEN.
+**Status.** Liam Price claims that for every infinite sum-free sequence,
+$\limsup(a_{n+1}-a_n)/n=\infty$. This would rule out gaps eventually
+below $n$. Samuel Korsky claims a criterion for gaps $O(nF(n))$ when
+$F\ge1$ is nondecreasing and slowly varying. Such a sequence would exist
+exactly when $\int^\infty dx/(xF(x))$ converges. With the extra condition
+of infinitely many bounded gaps, Korsky claims the least exponent in
+an upper bound $O(n^c)$ is $(1+\sqrt{13})/2$.
 
 The refereed sources give the following. Erdős (1962, Theorems I--III and the
 construction) shows that a sum-free set has density zero, $\sum1/a_i<103$ and
@@ -70,21 +74,9 @@ near-linear gap statement $a_{n+1}-a_n<n^{1+o(1)}$ (Graham, as reported by
 Erdős 1998) and the $a_n\sim n^{3+o(1)}$ construction (Deshouillers, Erdős and
 Melfi 1999) rest on papers not held and are reported from erdosproblems.com.
 
-Two claims on the erdosproblems.com proof-claims tab bear on the gap questions
-and have claim pages. erdosproblems.com has adopted neither.
-[[problems/additive_combinatorics/E0876/claims/2026_07_18_price|Price's partial
-claim]] of 18 July 2026, credited to GPT 5.6 Sol Pro, states that every sum-free
-sequence has $\limsup(a_{n+1}-a_n)/n=\infty$, a negative answer to the second
-question.
-[[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|Korsky's full
-claim]] of 22 September 2026, credited to GPT Astra, has two theorems. First,
-for a nondecreasing slowly varying $F\ge1$, a sum-free sequence with gaps of the
-order $nF(n)$ exists if and only if the integral $\int^\infty dx/(xF(x))$ is
-finite. Its claim page states how that reading of the summary's $\Omega(nF(n))$
-is reached. Second, the smallest $c$ for which a sum-free sequence can have gaps
-$O(n^c)$ and infinitely many bounded gaps is $(1+\sqrt{13})/2$. Both claims are
-unreviewed. Neither touches the reciprocal-sum question. The refereed sources
-alone give a bounded negative finding, not a certificate of openness.
+The specific inequality already fails at $n=1$, since the first gap is
+a positive integer. The substantive question is whether it could hold
+for all sufficiently large $n$.
 
 **Source.** [erdosproblems.com/876](https://www.erdosproblems.com/876),
 accessed 2026-09-18: the problem page (OPEN, with
@@ -150,11 +142,20 @@ submitted 2026-07-18 (seven comments) and a full claim submitted
   (read status: claims checked for Corollary 1.2, p. 4; the rest at
   statement level).
 
-**Formalization.** None. The main branch of google-deepmind/formal-conjectures
-held no file `ErdosProblems/876.lean` on 2026-09-18, erdosproblems.com indicated
-no formalized statement, and the community database on the same day recorded the
-problem open (record last updated 31 August 2025), not formalized and without a
-formal proof.
+**Formalization.** In
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6ea45416de5d24565d8ba203f89b5fbad4c092a9/FormalConjectures/ErdosProblems/876.lean),
+`erdos_876.parts.i` is the negative answer to the eventual gap question.
+It links
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_876_parts_i|Mira Leung's Lean proof]].
+The
+[[../library/additive_combinatorics/ssmele_2026_lean_refutation_erdos_problem_876_i/erdos_876_parts_i_disproved|proof by ssmele]]
+negates the existence statement in the October version, so the two
+conclusions agree. The development by `jackanderson123456` states
+[[../library/additive_combinatorics/jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences/erdos876_linear|Price's unbounded ratio]]
+and
+[[../library/additive_combinatorics/jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences/erdos876_integral_criterion|Korsky's integral criterion]].
+The reciprocal-sum question, `parts.ii` in formal-conjectures, lies
+outside the Statement.
 
 ## Current assessment
 
@@ -253,35 +254,22 @@ $b_1<b_2<\ldots$ with $kB(x)<c_1x$ whenever $b_1+\cdots+b_k\le x$ there is a
 sum-free sequence with $a_r<c_2b_r$ for all $r$, is an early form of the gap
 question; Erdős writes there that he expects a negative answer.
 
-**Claims and leads (not status).** Three items on erdosproblems.com, none
-adopted by it; the two tab claims have claim pages and are summarized here.
+**The gap claims.** Write $\Delta_n=a_{n+1}-a_n$.
 
-- The proof-claim tab, 2026-07-18: a partial claim by Liam Price, credited
-  to GPT 5.6 Sol Pro, that every infinite sum-free sequence has
-  $\limsup_{n\to\infty}(a_{n+1}-a_n)/n=\infty$, so that $a_{n+1}-a_n<n$
-  fails for infinitely many $n$, a negative answer to the second question in
-  both readings; the summary says the proof uses Corollary 1.2 of [Fa26],
-  which it calls a resolution of Problem 254. Recorded on
-  [[problems/additive_combinatorics/E0876/claims/2026_07_18_price|its claim page]].
-  The write-up is a read-only document on a collaborative editor (read
-  status: unread); of the seven comments, one by the author of [Fa26] reports
-  checking the proof and believes it correct, and another reduces the claim to
-  Fan's theorem. The label was OPEN and the commentary did not mention the claim
-  on 2026-10-06. If accepted, the claim leaves the first question and the
-  reciprocal-sum question open.
-- The proof-claim tab, 2026-09-22: a full claim by Samuel Korsky, credited
-  to GPT Astra, with a write-up on a file-sharing service (read status:
-  unread), recorded on
-  [[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|its claim page]]:
-  for nondecreasing slowly varying $F\ge1$, a sum-free sequence with gaps of
-  the order $nF(n)$ exists if and only if $\int^\infty dx/(xF(x))$ is finite
-  (the claim page explains the reading of the summary's $\Omega(nF(n))$), and
-  the smallest $c$ for which a sum-free sequence can have gaps $O(n^c)$ and
-  infinitely many bounded gaps is $(1+\sqrt{13})/2$. The claimant's notes
-  say that the gap question admits several readings and that the two
-  theorems answer it completely enough to count as a full resolution; the
-  claim had no comments and no response from the curator on 2026-10-06. As a
-  pending full claim it derives the standing claimed.
+- [[problems/additive_combinatorics/E0876/claims/2026_07_18_price|Price's claim]]
+  of 18 July 2026 uses Fan's Corollary 1.2 [Fa26] to rule out a uniform
+  bound $\Delta_n=O(n)$. Leung's argument for the weaker conclusion
+  that $\Delta_n<n$ fails infinitely often also uses methods of Fan.
+- [[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|Korsky's claim]]
+  of 22 September includes Price's conclusion by taking $F=1$ in
+  [[../library/additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_1|Theorem 1.1]].
+  Its divergent case uses the completeness theorem of Bergelson and
+  Simmons. It would even rule out $O(n\log n)$ gaps. In the convergent
+  case a rotation construction would give $\Delta_n\asymp nF(n)$,
+  for example with $F(n)=(\log n)^{1+\epsilon}$ for any $\epsilon>0$.
+  For gaps that are bounded infinitely often,
+  [[../library/additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_2|Theorem 1.2]]
+  claims a sharp power bound attained with infinitely many gaps of one.
 - The thread, 23 June 2026, a comment by Korsky: a sketch of a log-free
   form of Theorem 3, $\liminf_{x\to\infty}A(x)/\sqrt x\le C$ for an
   absolute $C$, obtained by inserting Theorem 1.9 of a Conlon--Fox--Pham
@@ -293,9 +281,9 @@ adopted by it; the two tab claims have claim pages and are summarized here.
   unreviewed; if right it sharpens the density bound and still does not
   decide the gap questions.
 
-**Search scope.** None of the routes below found a source deciding either
-gap question, a copy of [Er98] or [DEM99], or a determination of the
-reciprocal-sum maximum.
+**Search scope.** The literature search below found no refereed decision
+of either gap question, copy of [Er98] or [DEM99], or determination of
+the reciprocal-sum maximum.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab on
   2026-09-18; the community database record; the formal-conjectures
@@ -314,14 +302,15 @@ Not searched: MathSciNet, zbMATH for this page, Google Scholar, X. Not
 held: [Er98], [DEM99], Sullivan's paper, Levine and Sullivan's Acta
 Arithmetica paper (as cited in [Er77c]), Graham's and Melfi's results.
 
-**Remaining gaps.** (1) The gap questions are open; the only gap-specific
-results (Graham, Melfi, Deshouillers--Erdős--Melfi) are second-hand from
-erdosproblems.com. (2) The reciprocal-sum maximum is open between $2$ and
-Sullivan's $4$, both second-hand; the bounds in the primary sources are $103$
-(1962) and an unspecified $C$ said to be almost surely below $10$ (1974). (3)
-The two tab claims and the thread sketch are unreviewed; the claim pages record
-their standing. (4) The proofs of Theorems I--III and of Theorem 2 of
-[LuSc00] are checked for structure only.
+The formal-conjectures file, read 20 December 2026, cites Levine and
+O'Sullivan and Abbott via [DEM99, p. 50] for the bounds $2.064<R<4$
+on the reciprocal-sum supremum $R$. These are second-hand here.
+
+The comparison on 20 December also covered Korsky's Hexagon v1 and the
+three Lean developments above at statement depth. It did not verify the
+proofs or replay Lean. Price's manuscript remains unread. The proofs of
+Theorems I–III of [Er62c] and Theorem 2 of [LuSc00] were read for
+structure only.
 
 <!-- BEGIN problem library links -->
 
@@ -333,12 +322,22 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/erdos_1962_szamelmeleti_megjegyzesek/_index|erdos_1962_szamelmeleti_megjegyzesek]]
 - [[../library/additive_combinatorics/erdos_1962_szamelmeleti_megjegyzesek/theorem_i_iii|erdos_1962_szamelmeleti_megjegyzesek / theorem_i_iii]]
 - [[../library/additive_combinatorics/erdos_1975_problems_results_combinatorial_number_theory/_index|erdos_1975_problems_results_combinatorial_number_theory]]
+- [[../library/additive_combinatorics/jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences/_index|jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences]]
+- [[../library/additive_combinatorics/jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences/erdos876_integral_criterion|jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences / erdos876_integral_criterion]]
+- [[../library/additive_combinatorics/jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences/erdos876_linear|jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences / erdos876_linear]]
+- [[../library/additive_combinatorics/jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences/integral_gap_construction|jackanderson123456_2026_consecutive_gaps_subset_sum_free_sequences / integral_gap_construction]]
+- [[../library/additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/_index|korsky_2026_integral_criterion_gaps_sum_free_sequences]]
+- [[../library/additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_1|korsky_2026_integral_criterion_gaps_sum_free_sequences / theorem_1_1]]
+- [[../library/additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_2|korsky_2026_integral_criterion_gaps_sum_free_sequences / theorem_1_2]]
 - [[../library/additive_combinatorics/luczak_2000_maximal_density_sum_free_sets/_index|luczak_2000_maximal_density_sum_free_sets]]
 - [[../library/additive_combinatorics/luczak_2000_maximal_density_sum_free_sets/construction_section_3|luczak_2000_maximal_density_sum_free_sets / construction_section_3]]
 - [[../library/additive_combinatorics/luczak_2000_maximal_density_sum_free_sets/theorem_3|luczak_2000_maximal_density_sum_free_sets / theorem_3]]
+- [[../library/additive_combinatorics/ssmele_2026_lean_refutation_erdos_problem_876_i/_index|ssmele_2026_lean_refutation_erdos_problem_876_i]]
+- [[../library/additive_combinatorics/ssmele_2026_lean_refutation_erdos_problem_876_i/erdos_876_parts_i_disproved|ssmele_2026_lean_refutation_erdos_problem_876_i / erdos_876_parts_i_disproved]]
 - [[../library/diophantine_problems/melfi_2004_certain_positive_integer_sequences/_index|melfi_2004_certain_positive_integer_sequences]]
 - [[../library/divisors/benkoski_1974_weird_pseudoperfect_numbers/_index|benkoski_1974_weird_pseudoperfect_numbers]]
 - [[../library/divisors/benkoski_1974_weird_pseudoperfect_numbers/theorem_2|benkoski_1974_weird_pseudoperfect_numbers / theorem_2]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_876_parts_i|leung_2026_formal_conjectures_proofs / erdos_876_parts_i]]
 - [[../library/integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]
 
 <!-- END problem library links -->

@@ -7,17 +7,18 @@ desc: |
 tags:
 - Set theory
 - Ramsey theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-19T06:24:28Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 1171
 
 [[problems/set_theory/_index|..]]
 
-[[problems/set_theory/E1171/claims/_index|claims/]]: The 4 claim pages of Problem 1171, one per claimant's result; the problem's standing derives from them.
+[[problems/set_theory/E1171/claims/_index|claims/]]: The 5 claim pages of Problem 1171, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -27,19 +28,15 @@ $$
 \omega_1^2\to (\omega_1\omega, 3,\ldots,3)_{k+1}^2?
 $$
 
-**Status.** Open. Bloom's catalog labeled the problem NOT DISPROVABLE. Its label
-note says the question is open in general and holds in some models of set
-theory. The accepted partial claim
-[[problems/set_theory/E1171/claims/1989_01_01_baumgartner|Baumgartner's partition ordinal under Martin's axiom]]
-shows that ZFC does not refute the relation. This is one side of an independence
-result. Whether ZFC proves the relation is open for $k\ge3$. The ZFC case
-$k=1$ is the accepted partial claim
-[[problems/set_theory/E1171/claims/1971_09_01_erdos_hajnal|Erdős and Hajnal 1971]],
-and the ZFC cases $k\le2$ are on the accepted partial page
-[[problems/set_theory/E1171/claims/1987_01_01_baumgartner_hajnal|Baumgartner and Hajnal 1987]].
-The deposit that prompted the erdosproblems.com label has its own page,
-[[problems/set_theory/E1171/claims/2026_09_05_gao|Gao's conditional proof]],
-recorded as withdrawn.
+**Status.** Claimed.
+[[problems/set_theory/E1171/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+claim the relation for every finite $k$ in ZFC.
+[[problems/set_theory/E1171/claims/1971_09_01_erdos_hajnal|Erdős and Hajnal]]
+proved the case $k=1$ and
+[[problems/set_theory/E1171/claims/1987_01_01_baumgartner_hajnal|Baumgartner and Hajnal]]
+proved $k=2$.
+[[problems/set_theory/E1171/claims/1989_01_01_baumgartner|Baumgartner's theorem]]
+gives all finite $k$ under Martin's axiom for $\aleph_1$ dense sets.
 
 **Source.** [erdosproblems.com/1171](https://www.erdosproblems.com/1171),
 accessed 2026-09-27: the problem page (NOT DISPROVABLE; its label note says the
@@ -97,12 +94,11 @@ Erdős Problem #1171, https://www.erdosproblems.com/1171.
   (section 7). Library home:
   [[../library/number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]].
 
-**Formalization.** None recorded. erdosproblems.com answers its
-formalized-statement field with "No"; no file `ErdosProblems/1171.lean` exists
-in google-deepmind/formal-conjectures (the path returns HTTP 404 while sibling
-files resolve); conjectures.io lists no settled item and no problem for 1171;
-and the community database records the formal status as unformalized (all
-checked 2026-09-27).
+**Formalization.** The
+[Formal Conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/b576d527b271b936f9e61c0e367c302d7386bc80/FormalConjectures/ErdosProblems/1171.lean)
+states the problem. Chan Tin Ping's
+[Lean development](https://github.com/ChanTinPing/Erdos_1171_Lean)
+states `Jsp000976.erdos_1171` for every finite $k$ by a direct argument.
 
 ## Current assessment
 
@@ -118,18 +114,18 @@ holds for every finite $k$, with $k$ triangle targets: every coloring of the
 pairs from $\omega_1^2$ with $k+1$ colors has a set of order type
 $\omega_1\omega$ homogeneous in color $0$ or a triangle homogeneous in one of
 the other colors. The booklet item [Va99, 7.84] asks the same question in the
-notation $(\omega_1\omega,(3)_k)^2$. The problem is open. The relation is not
-known to be a theorem of ZFC, but it holds in every model of
-$\mathrm{MA}_{\aleph_1}$, Martin's axiom for $\aleph_1$ dense sets, which is
-consistent relative to ZFC [SoTe71], so ZFC does not refute it. That is one side
-of an independence result; the other side, a model in which the relation fails,
-is not known for $k\ge3$, and for $k\le2$ the relation is a theorem of ZFC.
-Bloom's catalog labeled the problem not disprovable: its label and the community
-database changed from open to not disprovable on 5 September 2026, after a
-comment in the discussion thread asked for the change on the strength of the
-deposit [Ga26]. The author withdrew the deposit on 1 October 2026 and the
-erdosproblems.com proof-claims tab no longer lists it, while the label stands;
-the claim pages record both.
+notation $(\omega_1\omega,(3)_k)^2$.
+[[../library/set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/theorem_1_1|Howe and coauthors]]
+claim this in ZFC. They work in a Cohen extension, where a category
+hypothesis allows an induction on the colors, and argue that a homogeneous
+set meeting infinitely many rows in uncountable slices can be recovered
+in the ground model. Chan Tin Ping's Lean proof retains the reduction to
+nested edges and uses an induction with no forcing.
+
+The relation holds in every model of $\mathrm{MA}_{\aleph_1}$, which is
+consistent relative to ZFC [SoTe71]. This explains the catalog's historical
+label NOT DISPROVABLE. Gao withdrew the deposit [Ga26] that prompted that
+label.
 
 **Consistency.** The consistency rests on Baumgartner's published theorem that
 $\mathrm{MA}_{\aleph_1}$ makes $\omega_1\omega$ a partition ordinal,
@@ -143,12 +139,11 @@ finite Ramsey number for triangles in $k$ colors, a $(k+1)$-coloring of
 $[\omega_1\omega]^2$ has a color-$0$ homogeneous set of type $\omega_1\omega$ or
 an $n$-element set colored from the other $k$ colors, hence a monochromatic
 triangle, and $\omega_1\omega$ is an initial segment of $\omega_1^2$. This
-bridging deduction is author-recorded here and not independently reviewed. Its
-only written form found is the color-reduction lemma of an unrefereed,
-AI-assisted Zenodo deposit
-([[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/lemma_2_1|Gao 2026, Lemma 2.1]]),
-which reaches the same conclusion from the weaker case $n=3$ that
-erdosproblems.com quotes; the lemma and the deposit's
+bridging deduction is author-recorded here and not independently reviewed.
+The color-reduction lemma in the unrefereed, AI-assisted Zenodo deposit
+([[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/lemma_2_1|Gao 2026, Lemma 2.1]])
+reaches the same conclusion from the weaker case $n=3$ that
+erdosproblems.com quotes. The lemma and the deposit's
 [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/theorem_3_1|Theorem 3.1]]
 have their proofs followed on the card, an author-recorded check, and their
 research reconstructions were independently reviewed and graded faithful and
@@ -159,8 +154,7 @@ the form above suffices. The deposit's argument is reconstructed step by step,
 with Baumgartner's relation stated as the imported input in the exact case used,
 in [[research/erdos_1171/_index|the research folder for this problem]]
 (independently reviewed as it stood on 2026-09-28 and graded faithful and sound
-in [[research/erdos_1171/evidence/verify/grade|the grade]]; no tier; the status
-is unchanged).
+in [[research/erdos_1171/evidence/verify/grade|the grade]], with no tier).
 
 **ZFC.** The cases $k\le2$ are theorems of ZFC:
 $\omega_1^2\to(\omega_1\omega,3,3)^2$
@@ -179,9 +173,8 @@ paper's $k=0$ and $\mu=\omega_1\omega$, a refereed theorem that carries no
 hypothesis beyond ZFC, although the paper's review summarizes its relations
 under GCH; it is the accepted partial claim
 [[problems/set_theory/E1171/claims/1971_09_01_erdos_hajnal|Erdős and Hajnal 1971]].
-Komjáth's Problem 54 discussion records the case $k=3$,
-$\omega_1^2\to(\omega_1\omega,3,3,3)^2$, as unknown, so the exact question is
-open in ZFC for $k\ge3$. The triangle targets are sharp: CH gives
+Komjáth's Problem 54 discussion lists $k=3$ as open in 2025. The
+triangle targets are sharp. CH gives
 $\omega_1^2\not\to(\omega_1\omega,4)^2$
 ([[../library/set_theory/baumgartner_1987_remark_partition_relations_infinite_ordinals/negative_relation|Baumgartner and Hajnal 1987]]),
 and $\mathfrak d=\aleph_1$ already suffices (Chen, Garti and Weinert, Theorem
@@ -189,25 +182,13 @@ and $\mathfrak d=\aleph_1$ already suffices (Chen, Garti and Weinert, Theorem
 Hajnal, as the review of [Ba89b] records), so the route through $\omega_1\omega$
 needs a hypothesis beyond ZFC.
 
-**Search scope.** erdosproblems.com (the problem page, its discussion thread,
-its proof-claims tab, its revision history and its LaTeX source); the community
-database (teorth/erdosproblems, entry 1171: status and informal status "not
-disprovable" since 2026-09-05, formal status unformalized, no formalization);
-conjectures.io (its results page, its problem catalog and its search: no item
-for 1171); google-deepmind/formal-conjectures (no `ErdosProblems/1171.lean`);
-Zenodo (the deposit's record and its PDF); zbMATH Open (the reviews of [Ba89b]
-and [BaHa87]); arXiv (a preprint of Golshani, arXiv:2608.13213, on the relation
-$\omega_1^2\to(\omega_1^2,3)^2$ of Problem 1169, cites this problem and adds
-nothing to it; a date-sorted query on partition relations for $\omega_1^2$ found
-nothing else); the Rényi Erdős archive (the scan of [ErHa70]); and the texts of
-[Ko25], of Chen, Garti and Weinert, and of [Va99]; and, after the search, the
-Rényi archive's scan of [ErHa71] and its zbMATH review. Not searched: X,
-MathSciNet, and the Hajnal--Larson Handbook chapter on partition relations. Not
-held: the PDFs of [Ba89b], [BaHa87] and [ErHa71]; the $k=1$ attribution to
-[ErHa70] is Komjáth's and is not found in that paper. The bridging step from
-Baumgartner's theorem is author-recorded here; the only independent review
-recorded is the 2026-09-28 grade of the research reconstructions noted above,
-which awards no tier.
+**Search scope.** The September 2026 search covered the catalog and
+discussion, the community database, conjectures.io, Formal Conjectures,
+Zenodo, zbMATH, arXiv, the Rényi archive and the sources cited above.
+On 20 December 2026 the Hexagon preprint and Chan's Lean statement,
+closing theorem and prize submission were read. Neither new proof was
+independently verified or replayed here. The review of the earlier
+research reconstructions covers only the argument under Martin's axiom.
 
 ## Known Results
 
@@ -251,12 +232,11 @@ which awards no tier.
   as an accepted partial claim. Komjáth attributes the case $k=1$,
   $\omega_1^2\to(\omega_1\alpha,3)^2$ for $\alpha<\omega_1$, to Erdős and Hajnal
   [ErHa70]; the attribution is Komjáth's and is not found in that paper.
-- **Open in ZFC for $k\ge3$.** Komjáth 2025 (Problem 54 discussion) records
-  that it is unknown whether $\omega_1^2\to(\omega_1\omega,3,3,3)^2$ holds,
-  or even whether $\alpha\not\to(\beta,4)^2$ together with
-  $\alpha\to(\beta,3,3,3)^2$ is consistent for some ordinals $\alpha,\beta$.
-  The erdosproblems.com summary of Gao's claim likewise says the ZFC case
-  remains open. An author-recorded analysis on
+- **All finite $k$ in ZFC.**
+  [[../library/set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/theorem_1_1|Theorem 1.1]]
+  of Howe, Huffman, Kohlmeyer and Kruer claims this for the ordinal square.
+  The earlier discussion of Problem 54 in Komjáth 2025 lists even $k=3$
+  as unknown. An author-recorded analysis on
   [[research/erdos_1171/connections|the folder's connections page]] shows that
   the color-reduction induction, even in a descent-chain form, yields from
   two-color relations that are theorems of ZFC only the case $k=1$, since under
@@ -280,6 +260,15 @@ which awards no tier.
   Theorem 2.9). CH also gives $\omega_1\omega\not\to(\omega_1\omega,3)^2$
   (Erdős and Hajnal, as the review of [Ba89b] records), so Baumgartner's
   route through $\omega_1\omega$ needs a hypothesis beyond ZFC.
+- **Finite blocks.** Yi Yu's Zenodo abstracts of 1 December 2026 claim
+  criteria in terms of labeled directed graphs for
+  [a finite-block relation](https://zenodo.org/records/24715699)
+  with source $\omega_1 n$ and target $\omega_1 m+\gamma$, where $m,n$
+  are finite and $\gamma<\omega_1$, and for a
+  [stationary version](https://zenodo.org/records/24731388).
+  Neither asks for the target $\omega_1\omega$. Only the abstracts were
+  read.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -301,6 +290,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/_index|gao_2026_finite_color_partition_relation_omega_1_squared]]
 - [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/lemma_2_1|gao_2026_finite_color_partition_relation_omega_1_squared / lemma_2_1]]
 - [[../library/set_theory/gao_2026_finite_color_partition_relation_omega_1_squared/theorem_3_1|gao_2026_finite_color_partition_relation_omega_1_squared / theorem_3_1]]
+- [[../library/set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/_index|howe_et_al_2026_finite_color_partition_relation_omega_1_squared]]
+- [[../library/set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/theorem_1_1|howe_et_al_2026_finite_color_partition_relation_omega_1_squared / theorem_1_1]]
 - [[../library/set_theory/komjath_2025_erdos_hajnal_problem_list/_index|komjath_2025_erdos_hajnal_problem_list]]
 
 <!-- END problem library links -->

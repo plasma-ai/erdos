@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:51:25Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 835
@@ -27,15 +27,12 @@ $\{1,\ldots,2k\}$ can be coloured with $k+1$ colours such that for every
 $A\subset \{1,\ldots,2k\}$ with $\lvert A\rvert=k+1$ all $k+1$ colours appear
 among the $k$-sized subsets of $A$?
 
-**Status.** Verifiable. This is the erdosproblems.com label for an open question
-whose positive answer a single finite coloring would witness. The label does not
-mean that such a coloring has been found. The erdosproblems.com page (last
-edited 22 January
-2026) carries no proof claim. Two partial claim pages,
-[[problems/set_systems/E0835/claims/2025_12_31_ma_tang|Ma and Tang 2025]] and
-[[problems/set_systems/E0835/claims/2026_01_23_deepmind|AlphaProof 2026]],
-record exclusions of particular $k$. Neither settles the question, so the
-derived standing is open.
+**Status.** Open.
+[[problems/set_systems/E0835/claims/2025_12_31_ma_tang|Ma and Tang]]
+claim that $k+1$ must be prime. The
+[[problems/set_systems/E0835/claims/2026_01_23_deepmind|AlphaProof result]]
+for $k=9$ lies within that exclusion. The reported exclusions below
+leave $k=16$ as the first candidate.
 
 **Source.** [erdosproblems.com/835](https://www.erdosproblems.com/835), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #835,
@@ -51,15 +48,13 @@ https://www.erdosproblems.com/835.
   https://github.com/QuanyuTang/erdos-problem-835/blob/7f131832bab5abfc903014ddb61efff21d56ae01/On_Problem_835.pdf
   (the revision).
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/b87dcb3daf945f8abfcfa3017c3eef188addf1cf/FormalConjectures/ErdosProblems/835.lean),
-in the original form and in the Johnson-graph form described below. The same
-file admits the partial results below without proof (the cases $3\le k\le 8$,
-the case $k=9$, the odd $k$, and the composite $k+1$ of [MaTa25]), and derives
-the odd case for $k\le 300$ by computing Johnson's bound, resting on the lemma
-`indepNum_johnson_le_johnsonBound`, which the file also admits without proof.
-No Lean audited by the corpus covers any part of the problem, and a statement
-file is not a formalization of a result.
+**Formalization.** The
+[formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/d5e7b76052b93154250a86c7bf68e578edc2e1f7/FormalConjectures/ErdosProblems/835.lean)
+gives the equivalence with the Johnson graph statement and links
+[[../library/set_systems/stokes_2026_erdos_problem_835_composite_case/johnson_chromaticNumber_composite|Matt Stokes's formalization]]
+for the composite, odd and $k=9$ exclusions. The proof bodies for those
+three statements are in Stokes's `Solution.lean`. None of the Lean
+developments was built or replayed here.
 
 ## Current assessment
 
@@ -88,8 +83,8 @@ results all exclude values of $k$:
   each exceeding $k+1$. The table compiles computed values from several
   sources and is neither a dated manuscript nor one claimant's result, so it
   has no claim page; its values are recorded on this page.
-- For every $k>2$ with $k+1$ composite the answer is no [MaTa25, Theorem 2.2],
-  the partial claim on
+- Theorem 2.2 of [MaTa25] claims a negative answer whenever $k>2$ and
+  $k+1$ is composite. See
   [[problems/set_systems/E0835/claims/2025_12_31_ma_tang|Ma and Tang 2025]].
   The note observes that $\chi(J(2k,k))=k+1$ gives a maximum independent set
   with at least $\binom{2k}{k}/(k+1)$ members; double-counting its members
@@ -99,10 +94,10 @@ results all exclude values of $k$:
   $\binom{k+t}{t-1}$ for every $1\le t\le k$ [MaTa25, Proposition 2.1];
   Theorem 2.2 then applies Lucas's theorem at a prime divisor
   $p\le (k+1)/2$ of $k+1$. This covers every odd $k>2$.
-- For $k=9$ the answer is no by a Lean proof that AlphaProof found, posted in
-  two commits of a formal-conjectures pull request on 23 January 2026 and
-  reported in the erdosproblems.com thread on 26 January 2026, the partial claim
-  on [[problems/set_systems/E0835/claims/2026_01_23_deepmind|AlphaProof 2026]].
+- A Lean proof attributed to AlphaProof claims a negative answer for $k=9$.
+  It was posted in a formal-conjectures pull request on 23 January 2026 and
+  reported in the erdosproblems.com thread on 26 January 2026. See
+  [[problems/set_systems/E0835/claims/2026_01_23_deepmind|AlphaProof 2026]].
   The second commit adapts the proof to every odd $k\ge 11$, an adaptation the
   comment describes as human work; both proofs were removed before the pull
   request was merged. Separately, the comment notes that Johnson's bound on the
@@ -110,10 +105,10 @@ results all exclude values of $k$:
   chromatic number, gives $\chi(J(2k,k))\ge k+2$ exactly when $k+1$ is
   composite, so these instances were already excluded.
 
-The open cases are the $k$ not covered by the results above, that is, the $k>8$
-with $k+1$ prime. The erdosproblems.com discussion thread (nine comments,
-accessed 2026-10-07) carries further reported exclusions and observations, none
-of them a dated manuscript: a comment of 31 December 2025 that derives the
+These exclusions leave $k>8$ with $k+1$ prime. The erdosproblems.com
+discussion thread (nine comments, accessed 2026-10-07) carries further
+reported exclusions and observations. They include a comment of
+31 December 2025 that derives the
 constant-weight-code lower bound $\chi(J(2k,k))\ge\binom{2k}{k}/A(2k,4,k)$ from
 $\alpha(J(n,k))=A(n,4,k)$ and concludes from an online table of bounds on
 $A(n,4,w)$ that the answer is no for $3\le k\le14$, which takes in the cases
@@ -147,7 +142,9 @@ proof-claims listing (none), the community database (teorth/erdosproblems), the
 formal-conjectures statement file and the pull request behind it, Brouwer's
 table of Johnson-graph parameters, the Ma--Tang note at its posted address, and
 a web search for an arXiv or journal version of that note, which found none on
-2026-10-07.
+2026-10-07. The Palomar entry of 1 November 2026 and Stokes's Lean
+statements cover the same composite case. No independent proof review
+was made here.
 
 ## Scoped deduction
 
@@ -162,3 +159,14 @@ necessary conditions exclude no additional parameter here.
 
 [[research/erdos_835/_index|Research guide for Problem 835]]
 records the current arguments, their scope, and the remaining gap.
+<!-- BEGIN problem library links -->
+
+## Linked library material
+
+These entries are derived from explicit links on library pages. They are
+navigation only and do not by themselves record mathematical progress.
+
+- [[../library/set_systems/stokes_2026_erdos_problem_835_composite_case/_index|stokes_2026_erdos_problem_835_composite_case]]
+- [[../library/set_systems/stokes_2026_erdos_problem_835_composite_case/johnson_chromaticNumber_composite|stokes_2026_erdos_problem_835_composite_case / johnson_chromaticNumber_composite]]
+
+<!-- END problem library links -->

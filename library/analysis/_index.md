@@ -3,7 +3,7 @@ name: analysis
 title: "Analysis"
 desc: "Sources filed under Analysis, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-05T23:48:24Z
+updated: 2026-12-20T02:34:53Z
 ---
 
 # Analysis
@@ -22,6 +22,11 @@ as K itself.
 points on unit spheres in every relevant dimension by a finite Gram-matrix
 computation, with a clear but restricted connection to E1045.
 
+[[analysis/astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/_index|astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/]]: Astra 6.2 and Shengtong Zhang claim arbitrarily large sets of positive
+integers whose cosine sums have negative excursions arbitrarily small
+relative to the square root of the set size. The manuscript and its Lean
+formalization appear together in Zhang's repository.
+
 [[analysis/atkinson_1961_problem_erdos_szekeres/_index|atkinson_1961_problem_erdos_szekeres/]]: Sharpens the Erdos-Szekeres upper bound on the least possible maximum over
 the unit circle of a product of factors 1 - z^{a_k}: its logarithm is at
 most about the square root of n times log n.
@@ -36,6 +41,19 @@ any n-term cosine sum over positive integers dips below -n^{1/5-o(1)}.
 nonincreasing nonnegative integer coefficients summing to n between
 (log n)^2/log log n and (log n)^3, giving log f(n) << (log n)^4 for the
 Erdos-Szekeres product.
+
+[[analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/_index|benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/]]: Sven Hardy Benson's Lean development addresses paths of rapid growth
+for transcendental entire functions and the failure of fixed comparisons
+with the maximum modulus. It also relates families of comparisons to
+the dominating number.
+
+[[analysis/benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path/_index|benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path/]]: Benson's Lean statement gives a path on which a transcendental entire
+function outgrows every power of the radius and whose total length in
+the open disk is little-o of every positive power of the maximum modulus.
+
+[[analysis/bessa_2026_erdos_1166_favorite_sites/_index|bessa_2026_erdos_1166_favorite_sites/]]: Bessa claims a bound of $(\log n)^5$ on the number of sites ever favorite
+by time $n$ for planar simple random walk, using a bound linear in the
+maximum local time for the number of simultaneous favorites.
 
 [[analysis/biro_1994_problem_turan_concerning_sums_powers_complex/_index|biro_1994_problem_turan_concerning_sums_powers_complex/]]: Proves by Newton--Girard identities and a planar geometric dichotomy that
 the first n power sums have maximum modulus strictly greater than one half
@@ -84,6 +102,14 @@ distances and beats the regular polygon for even orders.
 [[analysis/carnielli_2011_adjusting_conjecture_erdos/_index|carnielli_2011_adjusting_conjecture_erdos/]]: Disproves Erdos's reverse Littlewood-Offord conjecture in every dimension
 above one and proposes a corrected dimension-dependent version.
 
+[[analysis/chan_2026_erdos_problem_513_lean/_index|chan_2026_erdos_problem_513_lean/]]: Chan Tin Ping's Lean development states the exact value and attainment
+of the maximum-term constant, both with the paper's definitions and
+with the formal-conjectures optimization quantity.
+
+[[analysis/chaudhary_2026_erdos_513_corrected_proof_lean_formalization/_index|chaudhary_2026_erdos_513_corrected_proof_lean_formalization/]]: Sahil Chaudhary gives a correction to the residue classification in the
+sharp maximum-term argument and claims a Lean proof of the exact value
+and attainment in Problem 513.
+
 [[analysis/chojecki_2026_note_erdos_path_problem_transcendental_entire/_index|chojecki_2026_note_erdos_path_problem_transcendental_entire/]]: Answers two of Erdős's questions on paths to infinity for entire functions,
 and shows no fixed power of the maximum modulus can be forced.
 
@@ -92,6 +118,14 @@ Corput sequence the ratio of the largest to the smallest sum of r ≥ 2
 consecutive gaps stays below 1 + c log r/r for all large n, so the third
 de Bruijn–Erdős constant satisfies μ_r ≤ 1 + c log r/r; an unrefereed
 preprint that bounds the growth in the third part of Problem 1221.
+
+[[analysis/conjectures_io_2026_erdos_517_lean_fabry_gaps/_index|conjectures_io_2026_erdos_517_lean_fabry_gaps/]]: Jordan claims that an entire function with Fabry gaps assumes each value
+infinitely often, by descent on the exponential factor of a function
+with finitely many zeros.
+
+[[analysis/correia_2026_quarter_power_lower_logarithmic_upper_bound_chowla_cosine_problem/_index|correia_2026_quarter_power_lower_logarithmic_upper_bound_chowla_cosine_problem/]]: Correia claims a quarter-power lower bound for the least possible depth of
+an $n$-term cosine sum and a logarithmic saving over $\sqrt n$ in the
+opposite direction for all sufficiently large $n$.
 
 [[analysis/csaki_2005_frequently_visited_sets_random_walks/_index|csaki_2005_frequently_visited_sets_random_walks/]]: Shows that the most visited translate of a finite set by a symmetric
 transient walk on Z^d with finite second moments is occupied about
@@ -243,6 +277,14 @@ unit disk with probability exactly 2^{-floor(n/2)}, and proves that for n
 of parity opposite to d some signed sum of unit vectors in d-space has
 norm at most root of d minus epsilon, with epsilon = 2^{-100} d^{-80}.
 
+[[analysis/howe_et_al_2026_sharp_constant_erdos_maximum_term_problem/_index|howe_et_al_2026_sharp_constant_erdos_maximum_term_problem/]]: Howe, Huffman, Kohlmeyer and Kruer claim the exact maximum-term constant
+for transcendental entire functions and an extremizer in the He–Tang
+family. Two Lean developments address a disputed step in §9.2.
+
+[[analysis/hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale/_index|hoystad_2026_erdos_problem_995_lean_disproof_sharp_universal_growth_scale/]]: Sigurd Høystad claims a Lean disproof of the proposed double-logarithm
+bound, the universal $o(N\sqrt{\log N})$ bound and a lacunary example
+for every prescribed smaller scale.
+
 [[analysis/huang_2025_many_lemniscates_large_diameter/_index|huang_2025_many_lemniscates_large_diameter/]]: Constructs monic polynomials whose sublevel set has arbitrarily many
 components of diameter near 4, refuting a bounded-count question of Erdos.
 
@@ -250,6 +292,10 @@ components of diameter near 4, refuting a bounded-count question of Erdos.
 
 [[analysis/jin_2025_small_eigenvalues_large_cuts_chowla_s/_index|jin_2025_small_eigenvalues_large_cuts_chowla_s/]]: Proves graphs with small least eigenvalue contain large cliques, giving the
 first polynomial bound for Chowla's cosine problem.
+
+[[analysis/johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906/_index|johnson_2026_quadratic_phases_zeros_high_derivatives_erdos_problem_906/]]: Claims a family of quadratic-phase series whose sufficiently high
+derivatives have zeros in each fixed open disk, and a criterion for the
+possible growth of such functions.
 
 [[analysis/jung_2024_fifty_years_erdos_similarity_conjecture/_index|jung_2024_fifty_years_erdos_similarity_conjecture/]]: Surveys progress on the Erdos similarity conjecture and its bi-Lipschitz,
 topological and large-scale variants after fifty years.
@@ -262,6 +308,14 @@ essentially-continuous-difference shift subgroups as the finite subgroups.
 
 [[analysis/kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/_index|kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/]]: Proves the sharp complex signed-sum bound through symmetric chains
 and two-color Sperner, while preserving the later geometric proof limits.
+
+[[analysis/koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995/_index|koch_2026_sharp_growth_lacunary_dilate_sums_erdos_problem_995/]]: Koch claims the sharp little-o scale $N(\log N)^{1/p}$ for $1<p<\infty$
+and divergence in both directions for every smaller scale, with the
+ratios confined to any prescribed nondegenerate interval above one.
+
+[[analysis/kohlmeyer_kruer_2026_cofinite_derivative_zeros_order_one_threshold/_index|kohlmeyer_kruer_2026_cofinite_derivative_zeros_order_one_threshold/]]: Claims that an entire transcendental function of order one can have a
+zero of every sufficiently high derivative in each open disk, and that
+finite exponential type precludes this property.
 
 [[analysis/kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure/_index|kolountzakis_1997_infinite_patterns_that_can_be_avoided_by_measure/]]: Proves that every infinite set of reals is avoided in almost every affine
 copy by a set of measure close to 1 (Theorems 1 and 2), and that a set
@@ -327,6 +381,10 @@ independent of K.
 [[analysis/murai_1983_deficiency_entire_functions_fejer_gaps/_index|murai_1983_deficiency_entire_functions_fejer_gaps/]]: Proves an entire function whose exponent set has convergent reciprocal sum
 has no finite deficient value, and that this fails under Fabry gaps.
 
+[[analysis/nickpon_2026_erdos_910_connected_graph/_index|nickpon_2026_erdos_910_connected_graph/]]: The Lean file submitted by nickpon claims a connected graph in three
+dimensions of small inductive dimension greater than one with at most
+continuum many connected subsets.
+
 [[analysis/openai_2026_dyadic_case_erdos_similarity_conjecture/_index|openai_2026_dyadic_case_erdos_similarity_conjecture/]]: A sixteen-page manuscript of the OpenAI mathematics release claiming the
 dyadic case of the Erdős similarity conjecture (Problem 120): for every
 $\eta\in(0,1)$ a compact $E\subseteq[0,1]$ of measure above $1-\eta$ contains
@@ -343,6 +401,10 @@ construction on a finite ordered tree of dyadic grids; bears on Problem 120.
 function to have a path where its modulus outgrows that function of the
 maximum modulus.
 
+[[analysis/peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization/_index|peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization/]]: The account peilinliu66-dev claims a Lean formalization of Ho's
+counterexample and the upper and lower estimates with positive
+exponent losses.
+
 [[analysis/pendyala_2026_radial_access_lemniscates/_index|pendyala_2026_radial_access_lemniscates/]]: Claims that every monic polynomial of degree at most three with all zeros
 in the closed unit disk has a whole radius from 0 to the unit circle on
 which its modulus is at most 1, while an explicit degree-six one, certified
@@ -356,6 +418,10 @@ the extremal escape-path length in a lemniscate problem of Erdős.
 quasi-independent subsets in every finite subset, which, the author says, in
 some sense reduces the finite-union question for Sidon sets to a combinatorial
 question whose case of sets of positive integers is E0774.
+
+[[analysis/plby_2026_lean_proofs/_index|plby_2026_lean_proofs/]]: Boris Alexeev's collection of Lean formalizations includes Lecomte's
+estimates for Abelian covers and Cambie and Freschi's sharp coefficient
+for odd cycles in a Ramsey bound.
 
 [[analysis/pommerenke_1959_some_problems_erdos_herzog_piranian/_index|pommerenke_1959_some_problems_erdos_herzog_piranian/]]: Pommerenke's 1959 answers to questions of Erdős, Herzog and Piranian on
 the lemniscate |f(z)| = 1 of a monic polynomial: a lemniscate lying within
@@ -376,6 +442,15 @@ of radius 2 about the centroid (Theorem 10), a nonconvex component
 of conformal maps, cited for the Koebe distortion and one-quarter
 theorems, quasidisks and capacity; unread.
 
+[[analysis/price_2026_everywhere_unbounded_lagrange_arrays/_index|price_2026_everywhere_unbounded_lagrange_arrays/]]: The Lean file posted by Liam Price claims one array with unbounded
+Lebesgue functions at every point and a point of convergence of the
+interpolants for each continuous function.
+
+[[analysis/quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages/_index|quas_wierdl_2004_rates_divergence_non_conventional_ergodic_averages/]]: Quas and Wierdl give the almost sure little-o scale
+$N(\log N)^{1/p}$ for ergodic sums in $L^p$, $1<p<\infty$.
+For every smaller scale they give divergence even at the fixed
+sequence of times $2^j$.
+
 [[analysis/ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/_index|ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/]]: Characterizes the permutations of the n-th roots of unity that preserve
 their quasi-independent or independent subsets in the plane, and bounds the
 largest quasi-independent subset as a prime factor of n is enlarged.
@@ -385,6 +460,10 @@ independent or quasi-independent in the additive group of the complex
 numbers, with a square-free coset reduction, a local form of Pisier's
 criterion, and exact values of the largest quasi-independent subset of
 the n-th roots of unity for several families of n.
+
+[[analysis/rking00_2026_zeros_high_derivatives_quadratic_phase_entire_function/_index|rking00_2026_zeros_high_derivatives_quadratic_phase_entire_function/]]: Claims that high derivatives of a quadratic-phase series of order three
+have zeros within O(n^{-1/3}) of every point of a fixed compact annulus
+away from zero.
 
 [[analysis/rudin_1958_connected_subset_plane/_index|rudin_1958_connected_subset_plane/]]: Under the continuum hypothesis, constructs a connected planar set every
 non-degenerate connected subset of which has countable complement in it.
@@ -400,6 +479,10 @@ n-gon by a constant factor.
 [[analysis/steinhaus_1920_sur_les_distances_des_points_dans/_index|steinhaus_1920_sur_les_distances_des_points_dans/]]: Proves a set of positive measure contains infinitely many points with
 pairwise rational distances and that its distance set contains an interval.
 
+[[analysis/toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument/_index|toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument/]]: States bounds for the infimum of the length of the positivity set of
+a logarithmic potential on the real line. The lower bound 1.828 assumes
+a reduction of the class of measures and a finite-atom selection rule.
+
 [[analysis/toppila_1976_counting_function_values_meromorphic_function/_index|toppila_1976_counting_function_values_meromorphic_function/]]: Constructs a meromorphic function whose value counting functions have
 unbounded ratio for every pair of distinct values, answering a question of
 Erdős.
@@ -409,8 +492,16 @@ four or more favorite (most visited) sites at only finitely many times, by
 bounding the expected number of steps onto one of exactly four favorites,
 and leaves the case of three favorites open.
 
+[[analysis/umaru_2026_certified_lower_bound_erdos_problem_1038/_index|umaru_2026_certified_lower_bound_erdos_problem_1038/]]: States a lower bound of 229/125 for the length of the real unit
+sublevel set of any monic nonconstant polynomial with all roots in
+the real interval [−1,1].
+
 [[analysis/wang_2026_proposed_solution_erdos_problem_1002/_index|wang_2026_proposed_solution_erdos_problem_1002/]]: Claims that the normalized discrepancy sum of a random rotation converges to
 a centered Cauchy law with scale one over two pi.
+
+[[analysis/wentainx_2026_jsp_000971_erdos_1166/_index|wentainx_2026_jsp_000971_erdos_1166/]]: A Lean formalization of the almost-sure $O((\log n)^2)$ upper bound on
+the number of sites ever favorite by time $n$ for planar simple random
+walk.
 
 [[analysis/wu_1985_length_paths_subharmonic_functions/_index|wu_1985_length_paths_subharmonic_functions/]]: Sharpens length estimates for paths along which a subharmonic function
 grows, improving the Lewis-Rossi-Weitsman strengthening of Hall's lemma.
@@ -446,6 +537,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/analysis/E0910/_index|E0910]]
 - [[distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/_index|feng_2026_semi_autonomous_mathematics_discovery_gemini_case]]
   - [[../wiki/problems/analysis/E1040/_index|E1040]]
+- [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
+  - [[../wiki/problems/analysis/E0996/_index|E0996]]
 - [[number_theory/bloom_2026_erdos_problems_openai_proofs/_index|bloom_2026_erdos_problems_openai_proofs]]
   - [[../wiki/problems/analysis/E0120/_index|E0120]]
 - [[number_theory/erdos_1961_unsolved_problems/_index|erdos_1961_unsolved_problems]]
@@ -484,5 +577,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/analysis/E1040/_index|E1040]]
 - [[polynomials/wang_2026_proposed_complete_solution_erdos_problem_1038/_index|wang_2026_proposed_complete_solution_erdos_problem_1038]]
   - [[../wiki/problems/analysis/E1038/_index|E1038]]
+- [[ramsey_theory/he_2026_erdos_lean/_index|he_2026_erdos_lean]]
+  - [[../wiki/problems/analysis/E0514/_index|E0514]]
+  - [[../wiki/problems/analysis/E0996/_index|E0996]]
 
 <!-- END library subjects -->

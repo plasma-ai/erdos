@@ -8,17 +8,17 @@ desc: |
 tags:
 - Number theory
 - Additive bases
-status: open
-claim: none
+status: claimed
+claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:33:13Z
 ---
 
 # Problem 881
 
 [[problems/additive_bases/_index|..]]
 
-[[problems/additive_bases/E0881/claims/_index|claims/]]: The 1 claim page of Problem 881, one per claimant's result; the problem's standing derives from them.
+[[problems/additive_bases/E0881/claims/_index|claims/]]: The 3 claim pages of Problem 881, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -49,25 +49,37 @@ most $k+1$ summands, and its counterexample settles no instance of the
 question as this page reads it. The exactly-$k$ reading is a variant, which
 this page sets aside.
 
-**Status.** Open. The erdosproblems.com label was OPEN, and erdosproblems.com
-lists no proof claim. One claim is recorded,
-[[problems/additive_bases/E0881/claims/2026_05_03_svyable|Svyable]], a
-manuscript posted in the erdosproblems.com thread on 2026-05-03. It claims a
-complete answer, no for every $k\ge2$, but it counts sums of exactly $k$
-elements, a variant the Formulation above sets aside, so its claim page is
-rejected. A reader's AI check also finds fatal defects in its proof.
+**Status.**
+[[problems/additive_bases/E0881/claims/2026_12_01_guillabert_camelo|Guillabert and Camelo]]
+claim a counterexample at order 17.
+[[problems/additive_bases/E0881/claims/2026_12_07_yan|Yan]]
+claims counterexamples for every $k\ge3$. Both cover sums of at most the
+indicated number of terms.
 
 **Source.** [erdosproblems.com/881](https://www.erdosproblems.com/881), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #881,
 https://www.erdosproblems.com/881.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/881.lean).
+**Formalization.** The exact-term statement in
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/881.lean)
+is the subject of
+[Guillabert's Lean development](https://github.com/max-otc/crx-erdos-881).
+The passage to shorter sums is given on paper.
 
 ## Current assessment
 
-The at-most-$k$ formulation above is unresolved for $k\ge2$ in this account.
-The rejected exact-$k$ manuscript does not remove its convention gap.
+Guillabert and Camelo's proposed basis contains zero. Each nonzero $a$ has
+a distinct integer missing from the 18-term sums after removal of $a$. If
+infinitely many elements are removed, even restoring zero to pad shorter
+sums leaves all those integers missing. Yan works directly with positive
+integers. In each infinite deletion just three of the removed elements
+already account for infinitely many missed integers.
+
+The assessment covers the two preprints and the order-17 Lean statements.
+It includes no independent proof review, Lean replay or comprehensive search.
+
+## Known Results
+
 The case $k=1$ has an elementary positive answer, without needing the minimality
 hypothesis. An asymptotic basis of order at most one is cofinite. Remove an
 infinite density-zero subset $B\subset A$, for example all sufficiently large
@@ -76,12 +88,18 @@ $n$, both $C\cap[0,n]$ and $n-(C\cap[0,n])$ have more than $(n+1)/2$
 elements in $[0,n]$ and therefore intersect. The intersection gives $n=c+c'$
 with $c,c'\in C$, so $C$ is a basis of order at most two.
 
-This author-recorded argument by Plasma AI settles only that elementary case. For higher orders,
-adjoining zero can identify the coverage predicates, but it does not
-establish that a minimality or infinite-deletion obstruction survives. A useful
-transfer must prove those hypotheses as well. The mathematical account here
-uses the existing formulation and rejection record; it is not an independent
-review of the manuscript or a new comprehensive status search.
+This argument by Plasma AI covers only order one. At order two Yan (p. 2)
+attributes the positive result for exact sums to Bruce Lee and explains
+the passage to shorter sums via Lemma 2.1. That case was not checked here.
+
+[[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/corollary_1_2|Corollary 1.2 of Guillabert and Camelo]]
+states the order-17 obstruction in both conventions.
+[[../library/additive_bases/yan_2026_infinite_deletions_asymptotic_bases/theorem_1_1|Yan's Theorem 1.1]]
+claims the stronger three-element obstruction at every order from three on.
+[[problems/additive_bases/E0881/claims/2026_05_03_svyable|Svyable's manuscript]]
+concerns the exact-term variant. Its claim page records the convention gap
+and the objections reported in the forum.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -89,6 +107,9 @@ review of the manuscript or a new comprehensive status search.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/_index|guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17]]
+- [[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/corollary_1_2|guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17 / corollary_1_2]]
+- [[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/theorem_1_1|guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17 / theorem_1_1]]
 - [[../library/additive_bases/svyable_2026_infinite_deletions_strongly_minimal_additive_bases/_index|svyable_2026_infinite_deletions_strongly_minimal_additive_bases]]
 - [[../library/additive_bases/svyable_2026_infinite_deletions_strongly_minimal_additive_bases/lemma_8|svyable_2026_infinite_deletions_strongly_minimal_additive_bases / lemma_8]]
 - [[../library/additive_bases/svyable_2026_infinite_deletions_strongly_minimal_additive_bases/lemma_9|svyable_2026_infinite_deletions_strongly_minimal_additive_bases / lemma_9]]
@@ -96,5 +117,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/svyable_2026_infinite_deletions_strongly_minimal_additive_bases/proposition_12|svyable_2026_infinite_deletions_strongly_minimal_additive_bases / proposition_12]]
 - [[../library/additive_bases/svyable_2026_infinite_deletions_strongly_minimal_additive_bases/proposition_7|svyable_2026_infinite_deletions_strongly_minimal_additive_bases / proposition_7]]
 - [[../library/additive_bases/svyable_2026_infinite_deletions_strongly_minimal_additive_bases/theorem_11|svyable_2026_infinite_deletions_strongly_minimal_additive_bases / theorem_11]]
+- [[../library/additive_bases/yan_2026_infinite_deletions_asymptotic_bases/_index|yan_2026_infinite_deletions_asymptotic_bases]]
+- [[../library/additive_bases/yan_2026_infinite_deletions_asymptotic_bases/theorem_1_1|yan_2026_infinite_deletions_asymptotic_bases / theorem_1_1]]
 
 <!-- END problem library links -->

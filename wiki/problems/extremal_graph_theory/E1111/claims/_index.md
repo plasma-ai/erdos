@@ -1,10 +1,12 @@
 ---
 name: problems/extremal_graph_theory/E1111/claims
-desc: The 3 claim pages of Problem 1111, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 4 claim pages of Problem 1111, one per claimant's result; the problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-11-25T09:29:52Z
+updated: 2026-12-20T02:39:15Z
 ---
 
 # problems/extremal_graph_theory/E1111/claims
@@ -23,5 +25,9 @@ $c=3$.
 chromatic number in which no two anticomplete sets both have chromatic number
 at least 7, so the statement fails for $t=3$ and $c=7$. A Lean proof
 accompanies it. Neither has been checked here, and the claim is pending.
+
+[[problems/extremal_graph_theory/E1111/claims/2026_12_14_chen_wang|2026_12_14_chen_wang]]: Chen and Wang claim graphs of arbitrarily large girth and chromatic
+number in which every anticomplete pair has a side of chromatic number
+at most six. This would disprove the statement for $t=3$ and $c=7$.
 
 ***

@@ -14,14 +14,14 @@ parts:
 - q1
 - q2
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-13T13:29:21Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 919
 
 [[problems/graph_coloring/_index|..]]
 
-[[problems/graph_coloring/E0919/claims/_index|claims/]]: The 1 claim page of Problem 919, one per claimant's result; the problem's standing derives from them.
+[[problems/graph_coloring/E0919/claims/_index|claims/]]: The 2 claim pages of Problem 919, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -31,10 +31,11 @@ chromatic number $\leq \aleph_0$?
 
 What if instead we ask for $G$ to have chromatic number $\aleph_1$?
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN, with the note that
-it cannot be resolved with a finite computation. The first question (the part
-`q1`) is not provable relative to a huge cardinal, by Foreman and Laver 1988;
-its positive side is open. The second question (the part `q2`) is open.
+**Status.** Foreman and Laver give a negative model for the first question
+relative to a huge cardinal. Gupta claims that the positive models for
+Problem 918(i) transfer to this question, giving independence relative to
+a huge cardinal. He also claims a positive answer to the second question
+under the continuum hypothesis. The second question remains open in ZFC.
 
 **Source.** [erdosproblems.com/919](https://www.erdosproblems.com/919), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #919,
@@ -46,7 +47,10 @@ https://www.erdosproblems.com/919.
   Techniques in Graph Theory (Proc. Second Ann Arbor Graph Theory Conf., Ann
   Arbor, Mich., 1968) (1969), 27-35.
 
-**Formalization.** None recorded.
+**Formalization.** Gupta's
+[[problems/graph_coloring/E0919/claims/2026_10_13_gupta|Lean development]]
+covers two equivalences, an implication and the result under the continuum
+hypothesis. The consistency arguments are outside its scope.
 
 ## Current assessment
 
@@ -72,30 +76,31 @@ has a subgraph of size and chromatic number $\aleph_1$, so no such graph
 exists there, and relative to a huge cardinal ZFC + GCH does not prove that
 one exists
 ([[problems/graph_coloring/E0919/claims/1988_02_01_foreman_laver|claim page]],
-accepted on the refereed paper). The positive side is open. The models that
-answer Problem 918's first question positively, Baumgartner's among them, do
-not transfer: they make countably chromatic only the subgraphs on $\aleph_1$
-vertices, while a vertex set of smaller type than $\omega_2^2$, such as
-$\omega_2\cdot\alpha$ for $1\le\alpha<\omega_2$, can have $\aleph_2$
-elements.
+accepted on the refereed paper).
 
-**Second question.** No result on it is recorded here. A graph with chromatic
-number $\aleph_1$ answers neither question of Problem 918, so the models
-recorded there do not bear on it.
+The converse needs a construction. Even a set of type $\omega_2$ has
+$\aleph_2$ elements, so Problem 918(i) gives no direct coloring of it.
+[[problems/graph_coloring/E0919/claims/2026_10_13_gupta|Gupta]] claims that
+replacing each vertex with a row of type $\omega_2$ and restricting which
+vertices can see later rows preserves chromatic number $\aleph_2$ and gives
+the required colorings. This would transfer Baumgartner's positive model of
+Problem 918(i) to the first question here.
 
-**Standing.** The problem lists its two questions as the parts `q1` and `q2`,
-and its standing derives from the claim pages. Foreman and Laver's page
-settles only the not provable side of `q1`, and one side alone leaves that
-question open; `q2` has no claim page. So the problem is open, and Bloom's
-catalog labeled it OPEN.
+**Second question.** Gupta claims that it suffices to start with a graph
+on $\aleph_2$ vertices of any uncountable chromatic number whose subgraphs
+on $\aleph_1$ vertices are countably colorable. He takes a tensor product
+with the complete graph on $\omega_1$ before the row construction. Under
+the continuum hypothesis the Erdős–Hajnal shift graph supplies such a
+starting graph. No model refuting this existence statement is claimed.
 
 **Search scope.** The erdosproblems.com problem page, discussion thread and
 proof-claim tab as accessed 2026-09-05 (no comments, no proof claims); the held
 sources [Er69b] and Shelah's 2012 paper on incompactness of the chromatic number
 ([[../library/graph_coloring/shelah_2012_incompactness_chromatic_number_graphs/_index|source card]]),
 which does not treat order types and answers neither question; and the claim
-pages of Problem 918. Not searched: the literature beyond these sources,
-arXiv, MathSciNet, zbMATH, Google Scholar, X.
+pages of Problem 918. The 20 December 2026 reading also covered Gupta's
+formal-conjectures submission, Palomar entry and Lean theorem statements.
+No wider literature search or local proof replay is recorded.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -104,6 +109,7 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/graph_coloring/erdos_1969_problems_results_chromatic_graph_theory/_index|erdos_1969_problems_results_chromatic_graph_theory]]
+- [[../library/graph_coloring/gupta_2026_reductions_erdos_problem_919/_index|gupta_2026_reductions_erdos_problem_919]]
 - [[../library/graph_coloring/shelah_2012_incompactness_chromatic_number_graphs/_index|shelah_2012_incompactness_chromatic_number_graphs]]
 - [[../library/graph_coloring/shelah_2012_incompactness_chromatic_number_graphs/claim_1_1|shelah_2012_incompactness_chromatic_number_graphs / claim_1_1]]
 - [[../library/graph_coloring/shelah_2012_incompactness_chromatic_number_graphs/claim_1_2|shelah_2012_incompactness_chromatic_number_graphs / claim_1_2]]

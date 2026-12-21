@@ -20,6 +20,8 @@ links:
   date: 2005-03
 - url: https://www.erdosproblems.com/338
   kind: discussion
+- url: https://github.com/ChironTheCentaur/formal-conjectures-proofs/blob/f3043aeea679b12dae5f447c0b11adab07bbde77/FormalConjecturesProofs/Erdos338RestrictedBasesFC.lean
+  kind: formalization
 created: 2026-10-07T21:33:46Z
 updated: 2026-10-08T00:44:24Z
 ---
@@ -59,5 +61,10 @@ above, in the Ramanujan Journal. Bloom's catalog labeled the problem OPEN, so
 its remarks credit the paper without settling the problem and no `reviewed`
 evidence is listed. The publication record dates the issue to March 2005 and
 gives no finer date, so the page is dated to the first day of that month.
+
+**Formalization.** Skyler Niedzielski's
+`Erdos338.erdos_338.variants.kelly` states the upper bound for every
+asymptotic basis of order at most two. This declaration does not include
+the example attaining four. It was read without a rebuild or replay.
 
 **Depends on.** Nothing in this wiki.

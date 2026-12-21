@@ -4,8 +4,8 @@ title: Problem 713
 desc: |
   Asks whether every bipartite graph $G$ with at least two edges has
   $\mathrm{ex}(n;G)\sim cn^\alpha$ for some $c>0$ and $\alpha\in[1,2)$, and
-  whether $\alpha$ must be rational. The exponent forms Erdős proposed in 1967
-  were disproved in 1970.
+  whether $\alpha$ must be rational. Two claimed counterexamples address
+  existence. The rationality question remains open.
 tags:
 - Graph theory
 - Turán numbers
@@ -15,12 +15,15 @@ parts:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T18:42:20Z
+updated: 2026-12-21T04:32:30Z
 ---
 
 # Problem 713
 
 [[problems/extremal_graph_theory/_index|..]]
+
+[[problems/extremal_graph_theory/E0713/claims/_index|claims/]]: The 2 claim pages of Problem 713, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -90,12 +93,13 @@ with $\mathrm{ex}(n;G)\asymp n^\alpha$ in place of the asymptotic formula; no
 proof or disproof of that variant for every bipartite graph is compiled on this
 page.
 
-**Status.** Open. Bloom's catalog labeled the problem OPEN, with a prize
-(snapshot accessed 2026-09-04). This label describes the modified Statement.
-Neither question of the modified Statement has a claim page, so the frontmatter
-standing derived from the claim pages is open with no claim. The
-erdosproblems.com wording fails at graphs with at most one edge, as the Notes
-record.
+**Status.**
+[[problems/extremal_graph_theory/E0713/claims/2026_12_10_gpt_6_2_astra|GPT-6.2 Astra]]
+produced a claimed Lean disproof of the first question of the modified
+Statement, posted by Epoch AI on 10 December 2026.
+[[problems/extremal_graph_theory/E0713/claims/2026_12_15_kang_wang_zhao|Kang, Wang and Zhao]]
+also claim counterexamples. Neither result decides whether $\alpha$
+must be rational when the asymptotic holds.
 
 **Source.** [erdosproblems.com/713](https://www.erdosproblems.com/713), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #713,
@@ -122,30 +126,37 @@ asymptotic holds), both tagged `research open` and neither with a formal
 proof. Both parts require the bipartite graph $G$ to have at least two
 edges, as the modified Statement does; the file's docstring says the
 condition excludes degenerate forbidden graphs whose extremal number is
-eventually zero. The community database records the problem formalized
-since 2026-09-07, with no formal proof.
+eventually zero. The Epoch AI submission targets part (i) with
+[[../library/discrete_geometry/epoch_ai_2026_lean_open_problems_results/erdos_713|Erdos713.erdos_713.parts.i.disproof]].
 
 ## Current assessment
 
-Neither question of the modified Statement has a claim, so the problem's
-standing is open with no claim.
+Requiring two edges excludes the trivial failures in the catalog
+wording. Both proposed disproofs use much larger bipartite graphs. The
+[[../library/discrete_geometry/epoch_ai_2026_lean_open_problems_results/erdos_713|Lean argument]]
+uses a graph on 735 vertices. It would force a particular leading
+coefficient at exponent $3/2$ under the asymptotic hypothesis and then
+exclude that coefficient along a sequence of orders.
 
-A bounded primary-source search checked arXiv material on bipartite extremal
-exponents, the public E571 repository, contemporary research announcements and
-targeted X queries. It located no proof or disproof of the first question of the
-modified Statement. The contemporary
-[Epoch benchmark account](https://epoch.ai/benchmarks/frontiermath-erdos) lists
-the two parts of E0713 separately among its questions with no known proof in
-August 2026. This is attributed status evidence, not a proof of openness or a
-check of the benchmark's precise formal targets. The searches do not settle
-exhaustive priority, later unindexed work or either clause.
+In
+[[../library/extremal_graph_theory/kang_wang_zhao_2026_bipartite_turan_numbers_without_asymptotic_leading_coefficients/theorem_1_2|Theorem 1.2]],
+Kang, Wang and Zhao claim that the normalized extremal number for their
+graphs approaches $\sqrt3/2$ precisely along orders asymptotic to odd
+powers of three, with a uniform gap along even powers. The order would
+still be $n^{3/2}$. Thus the existence of an exponent in the weaker
+two-sided estimate and the existence of an asymptotic coefficient are
+distinct issues.
 
-The results under Known Results are recorded at statement level, from
+The earlier search covered arXiv material on bipartite extremal exponents,
+Problem 571 and research announcements. The two December statements and
+proof outlines were read on 2026-12-20. Neither argument was verified
+here.
+
+The realization results below are recorded at statement level, from
 Bukh--Conlon pp. 1--3, Kang--Kim--Liu pp. 1--2, Jiang--Qiu pp. 1--2,
 Conlon--Janzer pp. 1--2 and the preliminary E571 exposition p. 1. Their
 descriptions of the single-graph realization conjecture as open predate the
-E571 result of September 2026. No proof or disproof of either question of
-the modified Statement is compiled on this page.
+E571 result of September 2026.
 
 ## Progress
 
@@ -182,6 +193,13 @@ described above. The source unit's E571 proof reconstruction, qualifications
 and public Lean-check records do not become proof coverage for E0713.
 
 ## Known Results
+
+- [[problems/extremal_graph_theory/E0713/claims/2026_12_10_gpt_6_2_astra|GPT-6.2 Astra's submission]]
+  claims a counterexample excluding every real power with a
+  positive coefficient.
+- [[problems/extremal_graph_theory/E0713/claims/2026_12_15_kang_wang_zhao|Kang, Wang and Zhao]]
+  claim examples for every even $\ell\ge58$, including a 407-vertex graph
+  at $\ell=58$.
 
 Erdős and Simonovits [ErSi70] disproved a different statement, Erdős's 1967
 restriction of the exponent to the shapes $\alpha=1+1/k$ or $\alpha=2-1/k$,
@@ -224,6 +242,8 @@ depend on the exponent parameters.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/discrete_geometry/epoch_ai_2026_lean_open_problems_results/_index|epoch_ai_2026_lean_open_problems_results]]
+- [[../library/discrete_geometry/epoch_ai_2026_lean_open_problems_results/erdos_713|epoch_ai_2026_lean_open_problems_results / erdos_713]]
 - [[../library/extremal_graph_theory/adamczewski_2026_erdos571/_index|adamczewski_2026_erdos571]]
 - [[../library/extremal_graph_theory/adamczewski_2026_erdos571/historical_methods|adamczewski_2026_erdos571 / historical_methods]]
 - [[../library/extremal_graph_theory/bukh_2018_rational_exponents_extremal_graph_theory/_index|bukh_2018_rational_exponents_extremal_graph_theory]]
@@ -236,5 +256,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/extremal_graph_theory/furedi_2021_hypergraphs_without_exponents/conjecture_p2|furedi_2021_hypergraphs_without_exponents / conjecture_p2]]
 - [[../library/extremal_graph_theory/furedi_2021_hypergraphs_without_exponents/theorem_3_1|furedi_2021_hypergraphs_without_exponents / theorem_3_1]]
 - [[../library/extremal_graph_theory/furedi_2021_hypergraphs_without_exponents/theorem_3_3|furedi_2021_hypergraphs_without_exponents / theorem_3_3]]
+- [[../library/extremal_graph_theory/kang_wang_zhao_2026_bipartite_turan_numbers_without_asymptotic_leading_coefficients/_index|kang_wang_zhao_2026_bipartite_turan_numbers_without_asymptotic_leading_coefficients]]
+- [[../library/extremal_graph_theory/kang_wang_zhao_2026_bipartite_turan_numbers_without_asymptotic_leading_coefficients/theorem_1_2|kang_wang_zhao_2026_bipartite_turan_numbers_without_asymptotic_leading_coefficients / theorem_1_2]]
 
 <!-- END problem library links -->

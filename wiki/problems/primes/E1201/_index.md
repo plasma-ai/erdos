@@ -11,14 +11,14 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 1201
 
 [[problems/primes/_index|..]]
 
-[[problems/primes/E1201/claims/_index|claims/]]: The 2 claim pages of Problem 1201, one per claimant's result; the problem's standing derives from them.
+[[problems/primes/E1201/claims/_index|claims/]]: The 4 claim pages of Problem 1201, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -112,24 +112,13 @@ shifted down by one, is contained in Erdős's set for $k+1$ and $\epsilon$, sinc
 $n^{1-\epsilon/2}>(n-1)^{1-\epsilon}$; a smaller $\eta$ absorbs the boundary
 value $1-\eta$. Under the natural-density variant both forms are open.
 
-**Status.** Claimed: Przemek Chojecki's note of 30 April 2026 claims the
-modified Statement as a consequence of the Matomäki--Radziwiłł theorem, and
-erdosproblems.com has not accepted it. OPEN was the erdosproblems.com label,
-with the explanation that the question cannot be settled by a finite
-computation. The erdosproblems.com commentary records that Erdős wrote of having
-a proof of the case $\epsilon=1/2$.
-
-The problem has no entry on the proof-claims tab. The erdosproblems.com thread
-carries two notes by Przemek Chojecki, both posted as written by GPT-5.5 Pro.
-The note of 2026-04-30 deduces the modified Statement from the
-Matomäki--Radziwiłł theorem. It is recorded as a pending full claim on
-[[problems/primes/E1201/claims/2026_04_30_chojecki|Chojecki's claim page]]. The
-conditional natural-density note of 2026-05-01 is recorded as a pending
-conditional claim on
-[[problems/primes/E1201/claims/2026_05_01_chojecki|the conditional page]]. It
-reaches the natural-density variant, and through it the modified Statement,
-only under an unproven hypothesis and only for $\epsilon<1/2$, so it derives
-nothing for the standing. erdosproblems.com has accepted neither note.
+**Status.**
+[[problems/primes/E1201/claims/2026_04_30_chojecki|Przemek Chojecki]]
+and [[problems/primes/E1201/claims/2026_12_01_yu|Yi Yu]] claim the
+lower-density bound from the Matomäki--Radziwiłł theorem.
+[[problems/primes/E1201/claims/2026_12_06_leung|Mira Leung]] claims it
+in Lean. The natural-density variant remains open. Erdős reported a proof
+for $\epsilon=1/2$, according to the erdosproblems.com commentary.
 
 **Source.** [erdosproblems.com/1201](https://www.erdosproblems.com/1201),
 accessed 2026-09-04; its discussion thread accessed 2026-10-07. Cite as:
@@ -147,7 +136,10 @@ density, the `liminf` of the counting ratio being at least $1-\eta$, which
 is the modified Statement, under which Chojecki's Theorem 1 would answer the
 question affirmatively; the same file tags
 `erdos_1201.variants.epsilon_half`, Erdős's $\epsilon=1/2$ remark, as
-solved. The statement file is not a formalization link.
+solved. The account peilinliu66-dev submitted a
+[[../library/primes/peilinliu66_dev_2026_jsp1006_erdos1201_formalization/erdos_1201|formalization of Chojecki's argument]].
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1201|Leung's Lean theorem]]
+states the affirmative answer and includes the half-exponent case.
 
 ## Current assessment
 
@@ -184,6 +176,15 @@ Tao withdrew it after Will Sawin's correction. A thread comment of 2026-05-29
 questions whether Erdős's remark about $\epsilon=1/2$ should read
 $n^{1/2-\epsilon}$, citing an earlier paper; the point is unchecked.
 
+For $H=k+1$,
+[[../library/primes/yu_2026_upper_tail_bound_large_prime_factors_blocks/proposition_1|Yu's Proposition 1]]
+claims an upper density $O_\epsilon(H^{-c(\epsilon)})$ for the exceptional
+starts, with $c(\epsilon)>0$. Yu counts integers with a prime divisor
+above $(2X)^{1-\epsilon}$ in $[X,2X]$ and compares the complementary
+indicator's short and long averages. Leung's development uses a variance
+estimate to bound the exceptional proportion on dyadic intervals. Neither
+result claims that the density exists for a fixed $k$.
+
 Sources that do not bear on the question. The OpenAI release's manuscript
 on the joint Dickman law for consecutive integers,
 [[../library/arithmetic_functions/openai_2026_joint_dickman_law_consecutive_integers/_index|the joint Dickman law manuscript]],
@@ -194,8 +195,12 @@ note names two adjacent results, unchecked: Balog and Wooley's arbitrarily
 long strings of
 consecutive integers without large prime factors, a sparse set compatible
 with the density statement, and Laishram and Shorey's deterministic lower
-bounds for $P(n(n+1)\cdots(n+k-1))$ in terms of $k$. The wider literature
-on known results is not assessed on this page.
+bounds for $P(n(n+1)\cdots(n+k-1))$ in terms of $k$.
+
+**Search scope.** In addition to the thread and sources above, the Justin
+Sun Prize submission, Yu's preprint, Leung's Formal Conjectures posting,
+Palomar entry and Lean statement were read on 20 December 2026. Neither
+development was replayed here. There was no wider literature survey.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -207,10 +212,15 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/arithmetic_functions/teravainen_2018_binary_correlations_multiplicative_functions/_index|teravainen_2018_binary_correlations_multiplicative_functions]]
 - [[../library/diophantine_problems/erdos_1976_problems_results_number_theoretic_properties_consecutive/_index|erdos_1976_problems_results_number_theoretic_properties_consecutive]]
 - [[../library/diophantine_problems/erdos_1976_problems_results_number_theoretic_properties_consecutive/theorem_1|erdos_1976_problems_results_number_theoretic_properties_consecutive / theorem_1]]
+- [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1201|leung_2026_formal_conjectures_proofs / erdos_1201]]
 - [[../library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
 - [[../library/primes/chojecki_2026_note_erdos_problem_1201/_index|chojecki_2026_note_erdos_problem_1201]]
 - [[../library/primes/chojecki_2026_note_erdos_problem_1201/theorem_1|chojecki_2026_note_erdos_problem_1201 / theorem_1]]
 - [[../library/primes/matomaki_2016_multiplicative_functions_short_intervals/_index|matomaki_2016_multiplicative_functions_short_intervals]]
 - [[../library/primes/matomaki_2016_multiplicative_functions_short_intervals/theorem_1|matomaki_2016_multiplicative_functions_short_intervals / theorem_1]]
+- [[../library/primes/peilinliu66_dev_2026_jsp1006_erdos1201_formalization/_index|peilinliu66_dev_2026_jsp1006_erdos1201_formalization]]
+- [[../library/primes/peilinliu66_dev_2026_jsp1006_erdos1201_formalization/erdos_1201|peilinliu66_dev_2026_jsp1006_erdos1201_formalization / erdos_1201]]
+- [[../library/primes/yu_2026_upper_tail_bound_large_prime_factors_blocks/_index|yu_2026_upper_tail_bound_large_prime_factors_blocks]]
+- [[../library/primes/yu_2026_upper_tail_bound_large_prime_factors_blocks/proposition_1|yu_2026_upper_tail_bound_large_prime_factors_blocks / proposition_1]]
 
 <!-- END problem library links -->

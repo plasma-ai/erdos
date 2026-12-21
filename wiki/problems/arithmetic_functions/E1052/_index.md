@@ -6,15 +6,18 @@ desc: |
   integers $n$ equal to the sum of their proper divisors $d$ with $(d,n/d)=1$.
 tags:
 - Number theory
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-20T02:37:39Z
 ---
 
 # Problem 1052
 
 [[problems/arithmetic_functions/_index|..]]
+
+[[problems/arithmetic_functions/E1052/claims/_index|claims/]]: The 1 claim page of Problem 1052, one per claimant's result; the problem's
+standing derives from them.
 
 ***
 
@@ -24,7 +27,8 @@ divisors (aside from $n$ itself).
 
 Are there only finitely many unitary perfect numbers?
 
-**Status.** Open.
+**Status.** [[problems/arithmetic_functions/E1052/claims/2026_01_27_zhou|Zhou]]
+claims that the five known examples are all the unitary perfect numbers.
 
 **Source.** [erdosproblems.com/1052](https://www.erdosproblems.com/1052),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1052,
@@ -58,18 +62,25 @@ comparison of $2$-adic valuations yields $\sum_i v_2(p_i^{e_i}+1)=a+1$. The
 number of odd prime factors is therefore at most $a+1$, which is not a uniform
 bound because $a$ is unbounded.
 
-The finite box in
-[[../library/arithmetic_functions/maciejewski_2026_bounded_box_reductions_subbarao_warren_problem/_index|Maciejewski's
-source]] does not cover all parameters. Its already-recorded Proposition 1 gap
-is substantive: an odd prime dividing $p-1$ need not divide $p^e+1$ for odd
-$e$, as $p=7,e=1,q=3$ shows. This defeats that proof step, not the finiteness
-assertion. The parity argument above is author-recorded; the source's suspect
-site and finite scope were inspected, without replaying its computation. A
-global parameter bound remains necessary.
+Zhou claims to exclude every $a\ge19$ and to classify the smaller cases.
+The argument for large $a$ needs to show that the conditions on the odd
+prime powers cannot all hold at once. Section 3 refers to Step H, which
+discusses shared prime divisors and ends by asserting the exclusion.
+
+The parity argument above is direct. The reading covered Zhou's English
+statements and selected proof steps, Maciejewski's version 2 argument at
+Proposition 1 and his version 3 abstract. No full proof or computation was
+independently checked.
 
 ## Known Results
 
-Not yet compiled.
+The finite box in
+[[../library/arithmetic_functions/maciejewski_2026_bounded_box_reductions_subbarao_warren_problem/_index|Maciejewski's preprint]]
+does not cover all parameters. The argument in Proposition 1 of version 2
+uses a divisibility that fails for $p=7$ and $e=1$, since $3\mid7-1$
+but $3\nmid7^1+1$.
+Maciejewski's [version 3 abstract](https://doi.org/10.5281/zenodo.24543262)
+acknowledges the gap and treats the 3-Higgs hypothesis as open.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -78,6 +89,8 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/arithmetic_functions/maciejewski_2026_bounded_box_reductions_subbarao_warren_problem/_index|maciejewski_2026_bounded_box_reductions_subbarao_warren_problem]]
+- [[../library/arithmetic_functions/zhou_2026_finiteness_unitary_perfect_numbers/_index|zhou_2026_finiteness_unitary_perfect_numbers]]
+- [[../library/arithmetic_functions/zhou_2026_finiteness_unitary_perfect_numbers/theorem_1|zhou_2026_finiteness_unitary_perfect_numbers / theorem_1]]
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
 
 <!-- END problem library links -->

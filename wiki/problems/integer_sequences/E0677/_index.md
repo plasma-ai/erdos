@@ -10,12 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:06:00Z
+updated: 2026-12-22T18:49:48Z
 ---
 
 # Problem 677
 
 [[problems/integer_sequences/_index|..]]
+
+[[problems/integer_sequences/E0677/claims/_index|claims/]]: The 1 claim page of Problem 677, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -42,9 +44,13 @@ $A(n;k)=\prod_{i\le k}(n+i)$; the passage is quoted under Current
 assessment. The erdosproblems.com source keys are
 [Er79], [Er79d] and [ErGr80], with [Gu04] cited in the commentary.
 
-**Status.** The erdosproblems.com label was Open. No proof or disproof of the
-same-$k$ conjecture was found in the search whose scope the Current assessment
-records. This is a bounded negative finding, not a certificate of openness.
+**Status.** Open. The erdosproblems.com label was Open. No full proof or
+disproof of the same-$k$ conjecture is recorded.
+[[problems/integer_sequences/E0677/claims/2026_12_21_wang|Wang 2026]] is a
+pending partial claim in Lean 4 resolving $k=4$ unconditionally together with
+universal ratio, sub-$e^{2k}$ gap-exponent, Zone 3 conic, defect-period,
+Runge-ratio, and $k=6,7,8$ gap and height exclusions, leaving the general
+problem open.
 
 The record holds the following. The 1980 monograph (p. 76) remarks, and
 erdosproblems.com repeats, that the Thue–Siegel theorem gives only finitely many
@@ -105,7 +111,7 @@ Bloom, Erdős Problem #677, https://www.erdosproblems.com/677, accessed
   $n(n+1)\cdots(n+k)/\operatorname{lcm}(n,\ldots,n+k)$; linked from the
   thread as possibly of interest; context, not this problem; not held.
 
-**Formalization.** Statement only here. The file
+**Formalization.** Statement only in formal-conjectures. The file
 [`ErdosProblems/677.lean`](https://github.com/google-deepmind/formal-conjectures/blob/fe0601160638ba1feedc32858970070c326b7534/FormalConjectures/ErdosProblems/677.lean)
 of formal-conjectures (main on 2026-09-18, the commit the link pins) declares
 `erdos_677 : ∀ (m n k : ℕ), k > 0 → m ≥ n + k → lcmInterval m k ≠ lcmInterval n k`
@@ -116,7 +122,11 @@ by `decide` under `category test`; a comment says the other statements of the
 source remain to be added. The community database, read 2026-09-18, records the
 problem open (last changed 31 August 2025), the statement formalized since 2
 December 2025, `formal_status` unformalized, no formal proof and OEIS
-"possible". Nothing was built.
+"possible". Separately,
+[[problems/integer_sequences/E0677/claims/2026_12_21_wang|Wang 2026]] links an
+unconditional Lean 4 + Mathlib development covering $k=4$ and the universal
+ratio, gap, Zone 3, and Zone 4 exclusions recorded on its claim page. Nothing
+was built here.
 
 ## Current assessment
 

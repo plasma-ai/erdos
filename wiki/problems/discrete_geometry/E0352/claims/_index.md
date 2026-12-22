@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # problems/discrete_geometry/E0352/claims
@@ -31,7 +31,11 @@ yes: some $c>0$ makes every measurable planar set of measure at least $c$
 contain the vertices of a triangle of area $1$. Independent review is
 pending.
 
-[[problems/discrete_geometry/E0352/claims/2026_12_16_yxchen_leo|2026_12_16_yxchen_leo]]: The Left to Solve contributor yxchen-leo claims that $c=74$ suffices
+[[problems/discrete_geometry/E0352/claims/2026_12_16_yxchen_leo|2026_12_16_yxchen_leo]]: The Left to Solve contributor yxchen-leo proves that $c=74$ suffices
 for all measurable planar sets, including those of infinite area.
+
+[[problems/discrete_geometry/E0352/claims/evidence/_index|evidence/]]: Evidence for Problem 352. The estimate gives a triangle of area one at
+measure 74 and above, including infinite measure. It does not assert
+sharpness.
 
 ***

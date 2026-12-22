@@ -6,7 +6,7 @@ desc: |
   some path of length less than 2 inside the set where |f| < 1 joins two of
   the zeros; the source of Problem 1041.
 created: 2026-10-08T14:17:40Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-12-22T06:06:37Z
 ---
 
 ***
@@ -29,8 +29,11 @@ polynomials*, J. Analyse Math. 6 (1958), 125--148, doi:10.1007/BF02790232;
 Problem 5 on p. 139. The copy read is identified on the
 [[polynomials/erdos_1958_metric_properties_polynomials/_index|source card]].
 
-**Read depth.** Claims checked: the problem and the sentence before it were
-read on the page image of p. 139. Nothing here is independently reviewed.
+**Read depth.** Claims checked. The problem and the sentence before it
+were read on the page image of p. 139. The later
+[[polynomials/cook_2026_erdos_1041_lean/evidence/verify/statement_fidelity/report|statement review]]
+compares the question with the counterexample below. It does not
+check the 1958 proof of the component bound.
 
 ## Dependencies
 
@@ -40,3 +43,14 @@ None.
 
 - [[../wiki/problems/polynomials/E1041/_index|#1041]]: the problem is
   Problem 5, with the zeros in the open disk $|z_i|<1$ as in the paper.
+
+**Later answer.** The
+[[polynomials/cook_2026_erdos_1041_lean/erdos_1041|degree-seven example]]
+of ani, formalized by Will Cook at $s=10^{-6}$, answers Problem 5
+negatively. Its seven roots are simple. Any path in $E$ joining two
+of them has length greater than $2$, both in total variation and in
+one-dimensional Hausdorff measure of its image. The
+[[polynomials/cook_2026_erdos_1041_lean/evidence/verify/replay_receipt|kernel replay]]
+checks the three Lean proofs. The
+[[polynomials/cook_2026_erdos_1041_lean/evidence/verify/statement_fidelity/grade|graded comparison]]
+confirms that their statements together answer the question on p. 139.

@@ -6,7 +6,7 @@ desc: |
   omega), that every map sending finite subsets of aleph_omega to sets of at
   most one point has a countably infinite free set.
 created: 2026-10-08T15:44:04Z
-updated: 2026-10-08T15:44:04Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -50,8 +50,10 @@ $\mathsf{FS}_1(\aleph_\omega,\omega)$: identify $X$ with $\aleph_\omega$
 and put $F(A)=\{f(A)\}$; since $f(A)\notin A$, an $F$-free set is
 $f$-independent.
 
-**Read depth.** Claims checked: Definition 2.1 and the statement were read
-clause by clause on p. 2. The proof was read, not checked here.
+**Read depth.** Proof verified for Proposition 2.2. The
+[[../wiki/problems/set_theory/E0623/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks Definition 2.1 and both directions on p. 2, including the empty
+input and forbidden sets contained in their inputs.
 
 ## Dependencies
 

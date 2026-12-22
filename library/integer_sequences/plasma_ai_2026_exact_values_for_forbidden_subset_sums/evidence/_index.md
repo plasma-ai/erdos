@@ -4,15 +4,14 @@ desc: |
   The full source tree for Problem 361, including the paper, the arithmetic
   tables and the Lean proofs of the 14 target statements.
 created: 2026-12-17T09:35:54Z
-updated: 2026-12-21T04:25:52Z
+updated: 2026-12-21T18:55:27Z
 ---
 
 # integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence
 
 [[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/_index|..]]
 
-[[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/_index|verify/]]: Statement review of the 14 Problem 361 targets. No replay receipt
-is filed.
+[[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/_index|verify/]]: Replay receipt and statement review of the 14 Problem 361 targets.
 
 ***
 
@@ -80,7 +79,8 @@ The retry compares the source with the archive and checks the archive,
 saved export and NanoDa binary against the original run. It does not
 rebuild or repeat the Lean checks. A successful retry covers only NanoDa.
 Record the interruption and retry separately. A rejection is a failed
-check. No replay receipt is filed here.
+check. The [[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/replay_receipt|replay receipt]]
+records one run and how it departed from this script.
 
 ## Statement fidelity
 

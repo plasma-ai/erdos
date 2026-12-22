@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 638, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 # problems/ramsey_theory/E0638/claims
@@ -18,9 +18,11 @@ recorded in the erdosproblems.com commentary, is that a sparse family of
 complete graphs meets the hypothesis of Problem 638, while no graph has all
 its finite subgraphs in it.
 
-[[problems/ramsey_theory/E0638/claims/2026_04_26_saturnino|2026_04_26_saturnino]]: Main Theorem 1 of Saturnino's AI-assisted note, posted to the
-erdosproblems.com thread on 26 April 2026, states that some hereditary class
-of finite graphs forces monochromatic triangles for every finite number of
-colors but for no infinite cardinal.
+[[problems/ramsey_theory/E0638/claims/2026_04_26_saturnino|2026_04_26_saturnino]]: Brian Saturnino constructs a class closed under ordinary subgraphs that
+disproves the modified Statement. A second class gives a counterexample
+for induced subgraphs.
+
+[[problems/ramsey_theory/E0638/claims/evidence/_index|evidence/]]: Evidence for Problem 638. The ordinary class disproves the modified
+Statement. The induced class answers a separate variant.
 
 ***

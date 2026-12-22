@@ -6,10 +6,11 @@ desc: |
   mean-normalized form for sequences of distinct points, with the two
   one-sided excesses at least a constant times root log r and the ratio at
   least 1 + log r/(100 r); an unrefereed, AI-assisted preprint registered as
-  a proof claim for Problem 1221, with no acceptance evidence found.
+  a proof claim for Problem 1221. The stronger ratio coefficient in the
+  preprint is outside the reviewed technical completion.
 license: CC-BY-4.0
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-20T17:29:46Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # Korsky: A resolution of the de Bruijn–Erdős consecutive-gap problem
@@ -19,8 +20,8 @@ updated: 2026-10-20T17:29:46Z
 [[analysis/korsky_2026_resolution_debruijn_erdos_consecutive_gap_problem/theorem_1_1|theorem_1_1]]: For all large r and every sequence of distinct points on the circle, the
 upper limits of n M_n − r and of r − n m_n are at least c root log r and
 the upper limit of M_n/m_n is at least 1 + log r/(100 r); a claimed
-resolution of the mean-normalized de Bruijn–Erdős conjecture, unrefereed
-and unreviewed.
+resolution of the mean-normalized de Bruijn–Erdős conjecture. The
+reviewed completion uses the weaker ratio coefficient 1/200.
 
 ***
 
@@ -144,15 +145,16 @@ families is not settled in the sources read; and the paper's constants $c$,
 $r_0$ are unspecified. erdosproblems.com showed the problem OPEN with this as
 its one registered proof claim, the community database keeps the entry open, and
 the two erdosproblems.com comments on the claim (10 September 2026) discuss the
-speed of posting and the attribution of the AI's role, not the mathematics. The
-problem is recorded here as claimed, by
-[[../wiki/problems/analysis/E1221/claims/2026_09_08_korsky|Korsky's full claim]],
-with acceptance pending. The extension to coincident points is documented as a
-local technical completion in
-[[../wiki/theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]],
-whose tier-1 warrant covers the all-sequence divergences with ratio coefficient
-$1/200$, not the source's stronger $1/100$.
+speed of posting and the attribution of the AI's role, not the mathematics.
+[[../wiki/problems/analysis/E1221/claims/2026_09_08_korsky|Korsky's full claim]]
+remains pending because the intended normalization is uncertain. His
+argument proves the modified Statement with Plasma AI's technical completion in
+[[../wiki/theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]].
+That separately reviewed proof covers all sequences, including coincident
+points, with ratio coefficient $1/200$. The preprint's stronger $1/100$
+remains unverified.
 
-**Bears on.** [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: a claimed proof of
-all three parts under the mean-normalized reading, for distinct points;
-claimed, unrefereed, unreviewed.
+**Bears on.** The preprint supplies the argument for distinct points behind
+the proof of the modified Statement of
+[[../wiki/problems/analysis/E1221/_index|Problem 1221]].
+Its exact theorem remains unrefereed and unverified.

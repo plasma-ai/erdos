@@ -1,0 +1,26 @@
+# Scratch configuration for the held solution and challenge.
+# The top-level Lean options belong to individual libraries here.
+name = "DistinctDistances"
+defaultTargets = ["DistinctDistances"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "DistinctDistances"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Challenge"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "OAI"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "PrimeNumberTheoremAndErdos970"
+roots = ["PrimeNumberTheoremAnd.Erdos970"]
+globs = ["PrimeNumberTheoremAnd.Erdos970.*"]

@@ -5,7 +5,7 @@ desc: |
   States that two positions per input suffice to match the number of
   multiples of each prime power in the input set.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -33,7 +33,10 @@ comparison used to choose distinct positions for inputs with at least
 three prime divisors.
 
 **Read status.** Claims checked on p. 1. The outline and start of the
-allocation argument were read without checking the proof.
+allocation argument were read without checking the proof. The
+[[integer_sequences/tripodo_2026_two_sites_per_input/cover|two registered theorems]]
+require product divisibility alone. They impose no separate bounds
+on the counts $d_{r,j}(B)$.
 
 **Bears on.**
 

@@ -2,23 +2,24 @@
 name: problems/analysis/E1117
 title: Problem 1117
 desc: |
-  Asks whether $\limsup\nu(r)=\infty$ is possible, and whether
-  $\liminf\nu(r)=\infty$ is, where $\nu(r)$ counts the points of $|z|=r$ at
-  which a non-monomial entire function attains its maximum modulus.
+  For a nonmonomial entire function the number of maximum modulus
+  points on circles can have infinite upper limit, but its lower
+  limit is always finite.
 tags:
 - Analysis
-status: claimed
+status: solved
 claim: answered
 parts: [limsup, liminf]
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Problem 1117
 
 [[problems/analysis/_index|..]]
 
-[[problems/analysis/E1117/claims/_index|claims/]]: The 2 claim pages of Problem 1117, one per claimant's result; the problem's standing derives from them.
+[[problems/analysis/E1117/claims/_index|claims/]]: The 3 claim pages of Problem 1117, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -39,24 +40,16 @@ $$
 \liminf \nu(r)=\infty?
 $$
 
-**Status.** Claimed: two pending partial claims, by Herzog and Piranian (1968)
-and by Qiyuan Gu, assert the answer yes to the first question and no to the
-second. Bloom's catalog labeled the problem OPEN (page last edited 29 December
-2025). The erdosproblems.com commentary records that the first question has the
-answer yes, by Herzog and Piranian (1968). This is a pending partial claim on
-[[problems/analysis/E1117/claims/1968_01_01_herzog_piranian|their page]]. The
-commentary records the second question as open, with an approximate affirmative
-analogue by Glücksam and Pardo-Simón [GlPa24].
-
-The erdosproblems.com proof-claims tab carries a claim credited to Qiyuan Gu,
-submitted 2026-09-05 and listed there as a full claim. The claim's notes say
-that GPT-6 Astra generated the proofs and that GPT-5.6 Sol and Claude Opus 5
-were used for editorial review. It asserts $\nu(r)\le2k$ outside a countable set
-of radii, where $k$ is the gap between the exponents of the first two nonzero
-terms of $f$. So $\liminf\nu(r)<\infty$ for every non-monomial entire $f$, which
-is a negative answer to the second question. The claim is pending on
-[[problems/analysis/E1117/claims/2026_09_05_gu|its page]] as a partial claim
-settling the second question (proof-claims thread accessed 2026-10-06).
+**Status.** Yes for the upper limit and no for the lower limit,
+both taken as $r\to\infty$ for a single fixed function.
+[[problems/analysis/E1117/claims/1968_01_01_herzog_piranian|Herzog and Piranian]]
+are credited with the first answer in 1968. The later construction
+of [[problems/analysis/E1117/claims/2026_07_10_pardo_simon_sixsmith|Pardo-Simón and Sixsmith]]
+gives $\nu(r_n)\ge2n+1$ along radii $r_n\to\infty$.
+The [[problems/analysis/E1117/claims/2026_09_05_gu|result submitted by Qiyuan Gu]]
+gives $\nu(r)\le2k$ outside a countable set of radii for each
+nonzero nonmonomial entire $f$, where $k$ is the gap between the
+exponents of its first two nonzero Taylor terms.
 
 **Source.** [erdosproblems.com/1117](https://www.erdosproblems.com/1117),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1117,
@@ -72,34 +65,47 @@ https://www.erdosproblems.com/1117.
 - [HePi68] Herzog, F. and Piranian, G., The counting function for points of
   maximum modulus. (1968), 240-243.
 
-**Formalization.** None recorded.
+**Formalization.** The manuscript submitted by Gu reports a partial
+Lean formalization. The lower-limit deduction assumes an analytic
+fiber bound. The two answers here rest on written proofs.
 
 ## Current assessment
 
-**First question answered yes; second question claimed no, pending.** The
-problem asks whether a non-monomial entire function can have
-$\limsup\nu(r)=\infty$, and whether it can have $\liminf\nu(r)=\infty$.
-Herzog and Piranian [HePi68] construct an entire function with $\nu(n)=n$ for
-every natural $n$, which answers the first question yes; the erdosproblems.com
-commentary and Hayman and Lingham's survey of Hayman's problems credit them, but
-the paper is in a symposium volume, so it is a pending partial claim on
-[[problems/analysis/E1117/claims/1968_01_01_herzog_piranian|their page]].
-Their construction gives no control of $\nu(r)$ between integers. For the
-second question, Glücksam and Pardo-Simón [GlPa24] construct an entire
-function for which, for every $\varepsilon>0$, the number of components of
-$\{|z|=r\}$ meeting the $\varepsilon$-approximate maximum modulus set tends to
-infinity; this concerns approximate rather than exact maximum modulus points,
-so it settles no part and is not a claim. Gu's manuscript asserts
-$\nu(r)\le2k$ outside a countable set of radii, a negative answer to the
-second question; it is unrefereed and unreviewed, and is a pending partial
-claim on [[problems/analysis/E1117/claims/2026_09_05_gu|its page]]. With both
-parts covered by pending claims, the problem's derived standing is claimed,
-answered.
+**Upper limit.** The erdosproblems.com commentary and Hayman and
+Lingham's [[../library/polynomials/hayman_lingham_2018_research_problems_function_theory/problem_2_16|Update 2.16]]
+credit Herzog and Piranian [HePi68] with the first answer.
+Glücksam and Pardo-Simón [GlPa24] report that the 1968 example
+has $\nu(n)=n$ at every positive integer. This leaves the behavior
+between these radii undetermined.
 
-**Search scope.** The erdosproblems.com page and commentary (last edited 29
-December 2025), its proof-claims tab (accessed 2026-10-06), the Zenodo record of
-Gu's manuscript, and the library cards of [GlPa24] and of Hayman and Lingham's
-survey; [HePi68] and [Ha74] are cited from erdosproblems.com and that survey.
+In a different [[../library/analysis/pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points/theorem_1_1|construction]],
+Pardo-Simón and Sixsmith use logarithmic coordinates, so each
+vertical line corresponds to a circle. They adjust openings in
+a domain until the maxima on a central interval and $n$ pairs of
+side intervals are equal. Compactness gives a single function
+realizing the equalities at every selected radius. The general
+approximation estimate in their Theorem 2.2 fails, but the
+[[../library/analysis/pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points/theorem_2_2|restricted estimate]]
+holds for the domains used here.
+
+**Lower limit.** The
+[[../library/analysis/anonymous_2026_bound_number_maximum_modulus_points/theorem_1_1|countable-exception theorem]]
+uses $A(z)=zf'(z)/f(z)$. At every radius where $\log M(r,f)$
+is differentiable in $\log r$, all maximizing points have the
+same real value of $A$. A degree bound for the corresponding
+analytic curve limits their number to $2k$ after at most countably
+many further radii are excluded. Every interval $(R,R+1)$ with
+$R>0$ contains a remaining radius. Thus
+$\liminf_{r\to\infty}\nu(r)\le2k$, even though there can be
+arbitrarily many maxima at selected exceptional radii.
+
+Glücksam and Pardo-Simón's
+[[../library/analysis/glucksam_2024_approximate_solution_erdos_maximum_modulus_points/theorem_1_2|approximate analogue]]
+gives a function for which, for each $\varepsilon>0$, the number
+of connected components of
+$\{|z|=r,\ |f(z)|>M(r,f)-\varepsilon\}$ tends to infinity.
+These arcs need not each contain an exact maximum.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -107,9 +113,16 @@ survey; [HePi68] and [Ha74] are cited from erdosproblems.com and that survey.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/analysis/anonymous_2026_bound_number_maximum_modulus_points/_index|anonymous_2026_bound_number_maximum_modulus_points]]
+- [[../library/analysis/anonymous_2026_bound_number_maximum_modulus_points/lemma_3_1|anonymous_2026_bound_number_maximum_modulus_points / lemma_3_1]]
+- [[../library/analysis/anonymous_2026_bound_number_maximum_modulus_points/proposition_4_2|anonymous_2026_bound_number_maximum_modulus_points / proposition_4_2]]
+- [[../library/analysis/anonymous_2026_bound_number_maximum_modulus_points/theorem_1_1|anonymous_2026_bound_number_maximum_modulus_points / theorem_1_1]]
 - [[../library/analysis/glucksam_2024_approximate_solution_erdos_maximum_modulus_points/_index|glucksam_2024_approximate_solution_erdos_maximum_modulus_points]]
 - [[../library/analysis/glucksam_2024_approximate_solution_erdos_maximum_modulus_points/question_1_1|glucksam_2024_approximate_solution_erdos_maximum_modulus_points / question_1_1]]
 - [[../library/analysis/glucksam_2024_approximate_solution_erdos_maximum_modulus_points/theorem_1_2|glucksam_2024_approximate_solution_erdos_maximum_modulus_points / theorem_1_2]]
+- [[../library/analysis/pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points/_index|pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points]]
+- [[../library/analysis/pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points/theorem_1_1|pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points / theorem_1_1]]
+- [[../library/analysis/pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points/theorem_2_2|pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points / theorem_2_2]]
 - [[../library/polynomials/hayman_lingham_2018_research_problems_function_theory/_index|hayman_lingham_2018_research_problems_function_theory]]
 - [[../library/polynomials/hayman_lingham_2018_research_problems_function_theory/problem_2_16|hayman_lingham_2018_research_problems_function_theory / problem_2_16]]
 

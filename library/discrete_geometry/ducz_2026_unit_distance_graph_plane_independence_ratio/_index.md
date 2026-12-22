@@ -5,7 +5,7 @@ desc: |
   below 1/4, answering a question of Erdős negatively.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:54:55Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio
@@ -26,6 +26,9 @@ recovering de Grey's lower bound by a different route.
 two points at distance 1 is strictly less than 1/4, a Fourier-free proof of
 a conjecture of Erdős first proved by Ambrus, Csiszárik, Matolcsi, Varga and
 Zsámboki.
+
+[[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/_index|evidence/]]: Numerical certificate and written review of the quarter question in Problem
+1070.
 
 [[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/lemma_1|lemma_1]]: The unit-distance graph G_29, the 27-vertex configuration of Matolcsi,
 Ruzsa, Varga and Zsámboki with two added points, has geometric fractional
@@ -73,10 +76,30 @@ Source: <https://arxiv.org/abs/2606.28157v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2606.28157), every other right
 reserved.
 
+**Read status.** Proof partially verified. For
+[[../wiki/problems/discrete_geometry/E1070/_index|Problem 1070]],
+the
+[[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/verify/quarter/report|independent review]]
+and
+[[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/verify/quarter/grade|grade of PASS]]
+on 22 December 2026 cover the complete proofs of Lemma 1 and Theorem 1,
+including the exact certificate, the transfer arguments of Matolcsi
+et al. with the corrections on the theorem page, and the consequences
+for all large orders. The optimal face in §5, the other corollaries
+and the formal proofs are outside this review.
+
+**Certificate data.** The two
+[[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/_index|numerical sources]]
+are unmodified files from Beatrix Benkő's formalization as distributed
+by Dániel Varga, with their
+[Apache License 2.0](evidence/assets/quarter/data/LICENSE)
+(read 22 December 2026). The calculations read the data as text.
+
 **Bears on.** [[../wiki/problems/discrete_geometry/E1070/_index|#1070]]:
 [[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/theorem_1|Theorem 1]] gives an N-point planar set with f(N) < N/4, the
 negative answer to the particular question whether f(n) >= n/4 for all n, as
-the paper states (p. 1); it does not estimate f(n), and
+the paper states (p. 1). Its consequence for the limsup is a strict
+improvement on the upper bound of 1/4. The sharp estimate remains open.
 [[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/conjecture_1|Conjecture 1]] is the authors' conjectured asymptotic,
 unproved.
 [[../wiki/problems/discrete_geometry/E0508/_index|#508]]:
@@ -103,5 +126,5 @@ colorings of G_27, as the convex hull of 23 extremal colorings spanning an
 affine set of dimension 11, each a k-fold coloring with k <= 22, is an
 unnumbered computational result and has no page of its own.
 
-No file of this source is held: no license on record permits its redistribution,
-and the card cites the edition it names above.
+No copy of the paper is held under open terms. The numerical files
+have their own license.

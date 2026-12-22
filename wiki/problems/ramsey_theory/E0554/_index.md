@@ -7,8 +7,9 @@ desc: |
 tags:
 - Graph theory
 - Ramsey theory
-status: claimed
-claim: proved
+status: open
+claim: none
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-20T02:39:15Z
 ---
@@ -41,10 +42,11 @@ Erdős and Graham's 1975 paper writes $r(C_{2n+1};k)$ with the same convention;
 Erdős's 1981 survey writes $r(C_{2n+1},k)$ for the largest order that admits a
 good coloring, one less, which does not affect the ratio.
 
-**Status.** The upper bound of Axenovich and coauthors and the OpenAI
-triangle lower bound imply the limit for $n\ge4$. Mills claims it for
-every $n\ge2$, but his numerator estimate contradicts Day and Johnson's
-lower bound. The comparison for $n\ge4$ does not settle $n=2,3$.
+**Status.** Open for $n=2,3$. For every fixed $n\ge4$ the upper
+bound of Axenovich and coauthors and the OpenAI triangle lower
+bound imply the limit. The
+[[problems/ramsey_theory/E0554/claims/2026_09_20_mills|proposed proof by C. Lando Mills]]
+has an error in the upper bound for the cycle Ramsey number.
 
 **Source.** [erdosproblems.com/554](https://www.erdosproblems.com/554),
 accessed 2026-09-17: the problem page (OPEN, which erdosproblems.com qualifies
@@ -249,9 +251,9 @@ on erdosproblems.com, from an unrefereed report. It refutes the conjecture
 $R_k(K_3)\le C^k$ that the erdosproblems.com commentary on this problem still
 records and settles Problem 183.
 
-**What the two bounds give (a deduction made on this page, also stated as
-Section 4 of [My26]).** For $n\ge4$, Axenovich et al. and the OpenAI
-theorem give
+**The comparison for fixed $n\ge4$.** In §4 of [My26],
+[[problems/ramsey_theory/E0554/claims/2026_08_01_mysticflounder|Adam McKenna (mysticflounder)]]
+combines [ACJMR25] with the explicit lower bound in [OAI26] to give
 
 $$
 \frac{R_k(C_{2n+1})}{R_k(K_3)}
@@ -259,22 +261,34 @@ $$
 +\Bigl(\frac{\log k}{c\,k^{1/3}}\Bigr)^k\longrightarrow0,
 $$
 
-because $\frac1n-\frac13\le-\frac1{12}<0$ makes both bases tend to $0$. So
-the statement holds for every $n\ge4$, resting on two accepted inputs:
-[ACJMR25], refereed, and the OpenAI bound, reviewed on Problem 183's claim
-page. The same deduction, with the same two terms, is Section 4 of [My26].
+because $\frac13-\frac1n\ge\frac1{12}>0$ makes both bases tend to $0$.
+The second term accounts for the $+1$ in the cycle bound. For each
+fixed $n\ge4$ both bases are eventually at most $1/2$, so the ratio
+is at most $2^{1-k}$. The
+[[problems/ramsey_theory/E0554/claims/evidence/verify/fixed_n_ge_four/_index|written review and grade]]
+cover this comparison and its application under the two stated bounds.
+
 For $n=3$ the first base is $(10/c)\log k$ and for $n=2$ it is
 $(6/c)k^{1/6}\log k$, both unbounded, so the same inputs decide nothing;
 replacing $k^{k/n}$ by the preprints' $(k!)^{1/n}$ or Huang, Yang and
 Chen's sharper form changes the constants and lower-order factors but not
 the exponent of $k$.
 
-**The seven-cycle and five-cycle cases.**
-[[problems/ramsey_theory/E0554/claims/2026_09_20_mills|Mills]]
-claims geometric decay for the entire range. The proof in §2 takes
-$R_k(C_{2n+1})\le(2n+1)2^k$ from §1. The lower bound of Day and Johnson
-above eventually exceeds this for every fixed $n$. The inequality on
-p. 53 of Bondy and Erdős has $(k+2)!$ in place of $2^k$.
+**The five-cycle and seven-cycle cases.** The
+[[problems/ramsey_theory/E0554/claims/evidence/verify/whole_claim/report|review of Mills's argument]]
+and [[problems/ramsey_theory/E0554/claims/evidence/verify/whole_claim/grade|independent confirmation]]
+identify the error in §1 of
+[Mills's paper](https://doi.org/10.5281/zenodo.22883486).
+The proof of Theorem 2.1 uses $R_k(C_{2n+1})\le(2n+1)2^k$.
+Bondy and Erdős give $(2n+1)(k+2)!$ as the upper bound. Even
+after division by $R_k(K_3)$ this upper bound tends to infinity.
+Separately, the Day–Johnson lower bound above exceeds Mills's
+numerator estimate for each fixed $n\ge2$ and all large $k$.
+
+Mills's theorem and corollary include $n=1$, when the ratio is
+identically one. This refutes both statements as printed. It
+gives no counterexample for $n\ge2$. In particular, whether the
+ratios for $C_5$ and $C_7$ tend to zero remains open.
 
 **Forum and AI-assisted items.** The discussion thread (accessed 2026-09-17;
 erdosproblems.com does not verify comments): a comment of 1
@@ -310,9 +324,14 @@ $n\ge2$) and makes the numerator superexponential, but it gives no
 comparison with $R_k(K_3)$ and so nothing on the ratio for $n=2,3$. Only
 the abstracts of the two preprints are cited, and neither is held.
 
-**Search scope.** The 20 December 2026 reading covered Mills's preprint
-and the formal statements cited above. The earlier search covered these
-sources.
+**Search scope.** The reviews of 22 December 2026 covered the
+comparison in [My26], the statement of [ACJMR25] in arXiv v1,
+the triangle bound in both August editions of [OAI26], Mills's
+§§1–2 and references, Bondy and Erdős §4 on p. 53, and
+[[../library/ramsey_theory/ageron_2021_new_lower_bounds_schur_weak_schur/corollary_2_9|Ageron et al., Corollary 2.9]]
+and its proof. The 20 December 2026 reading covered Mills's preprint
+and the formal statements cited above. The earlier search covered
+these sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   community database record and the formal-conjectures directory.
@@ -336,17 +355,19 @@ sources.
   (Schur-like numbers) and 2602.05960 (size-Ramsey); none reports a proof
   or disproof of the ratio statement.
 
-Not searched: MathSciNet, zbMATH, Google Scholar, X. Not read: the proofs of
-every bound above (statements only, except the OpenAI route as compiled on
-Problem 183's page); [St26] and 2608.02522 beyond their abstracts; [FrSw00]
-beyond pp. 1--2; [GrGl55]. Read in full: [My26].
+The earlier search omitted MathSciNet, zbMATH, Google Scholar and
+X. It covered the bounds above at statement level, except for the
+OpenAI route as compiled on Problem 183's page. It covered [St26]
+and 2608.02522 only through their abstracts, [FrSw00] through
+pp. 1–2 and [My26] in full. It did not include [GrGl55].
 
-**Remaining gaps.** (1) Mills's argument for $n=2,3$ has the conflict
-above. (2) The $n\ge4$ comparison uses the unrefereed OpenAI theorem
+**Remaining gaps.** (1) The two unanswered cases are $n=2,3$.
+(2) The $n\ge4$ comparison uses the unrefereed OpenAI theorem
 reviewed by the erdosproblems.com curator and through Morris's exposition,
 as recorded on Problem 183's claim page. It also uses the bound of
 Axenovich and coauthors as printed in the arXiv version. The journal text
-was not compared. The comparison here and in [My26] is unreviewed.
+was not compared. The independent review covers the deduction in
+[My26] for fixed $n\ge4$.
 (3) The denominator's classical bounds are obtained through
 translations Schur's paper does not make: Schur's pp. 114--117 give
 $S(m)<m!\,e$ and $S(m)\ge(3^m-1)/2$ for the Schur numbers; the lower bound
@@ -356,9 +377,13 @@ Greenwood--Gleason recursion, attested second-hand through [DaJo17];
 reopening condition: the Greenwood--Gleason paper. (4) The
 superexponential numerator bound of [St26] is a preprint lead with an AI
 declaration and a superseding version; if refereed or reviewed it would
-settle the 1975 companion question. (5) Proof coverage: the numerator and
-denominator bounds are recorded at statement level (claims checked); no
-proof here is rewritten or independently reviewed.
+settle the 1975 companion question. (5) The review of Mills's
+comparison proved the doubling lower bound and verified the transfer
+of the stated Schur recurrence to a triangle lower bound. It did not
+check the construction behind the recurrence or the Day–Johnson
+proof. The separate review of [My26] used the two external results
+at statement depth. It covered neither external proof nor any Lean
+development.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

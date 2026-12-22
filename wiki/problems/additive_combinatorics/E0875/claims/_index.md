@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 875, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/additive_combinatorics/E0875/claims
@@ -16,7 +16,9 @@ updated: 2026-12-20T02:33:13Z
 construct an infinite admissible set with gaps at most $n^{3+2\sqrt2}$. It is
 a post, so its status is claimed.
 
-[[problems/additive_combinatorics/E0875/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|2026_11_18_howe_huffman_kohlmeyer_kruer]]: Claims that $\Delta_n\le n^c$ is possible exactly for
-$c\ge(5+\sqrt{17})/2$, both eventually and at every positive index.
+[[problems/additive_combinatorics/E0875/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|2026_11_18_howe_huffman_kohlmeyer_kruer]]: Determines the joint growth and gap exponents of an infinite admissible
+sequence and proves that the sharp gap bound holds from the first index.
+
+[[problems/additive_combinatorics/E0875/claims/evidence/_index|evidence/]]: Written evidence for the sharp growth and gap exponents in Problem 875.
 
 ***

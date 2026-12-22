@@ -2,23 +2,23 @@
 name: problems/integer_sequences/E0710
 title: Problem 710
 desc: |
-  Asks for an asymptotic formula for the least $f(n)$ such that $(n,n+f(n))$
-  holds distinct $a_1,\ldots,a_n$ with $k\mid a_k$ for each $k$. It is known to
-  lie between $n\sqrt{\log n/\log\log n}$ and $1.74\,n\sqrt{\log n}$, with a
-  2026 claim pending.
+  The least integer length $f(n)$ of an open interval starting at $n$
+  containing distinct multiples of $1,\ldots,n$ satisfies
+  $f(n)\sim(\sqrt2/e)n\sqrt{\log n}$.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # Problem 710
 
 [[problems/integer_sequences/_index|..]]
 
-[[problems/integer_sequences/E0710/claims/_index|claims/]]: The 1 claim page of Problem 710, one per claimant's result; the problem's standing derives from them.
+[[problems/integer_sequences/E0710/claims/_index|claims/]]: The 2 claim pages of Problem 710, one per claimant's result. The
+problem's standing derives from them.
 
 ***
 
@@ -37,24 +37,17 @@ their $f(n,n)+1$. Their example $f(10)=24$ is erdosproblems.com's $f(10)=15$,
 the OEIS value (recomputed here). The shifts do not affect the asymptotic bounds
 below. The erdosproblems.com source keys are [ErPo80] and [Er92c].
 
-**Status.** Claimed: David Turturean's pending full claim of 23 September 2026
-asserts $f(n)\sim(\sqrt2/e)\,n\sqrt{\log n}$; it is recorded on
-[[problems/integer_sequences/E0710/claims/2026_09_23_turturean|its claim page]].
-The erdosproblems.com label was OPEN at the access of 2026-10-06. That claim was
-elicited from the AI system GPT-6-Astra Pro. Its manuscript was not read, and it
-has no curator action and no outside check. No asymptotic formula was found in
-the search whose scope the Current assessment records. What is known is the
-Erdős–Pomerance pair of bounds
-$(2/\sqrt e+o(1))\,n\sqrt{\log n/\log\log n}\le f(n)\le(2+o(1))\,n\sqrt{\log n}$
-(Theorems 2 and 3, 1980). There is also a sketched improvement of the upper
-constant to $c=\sqrt r/(1-r)=1.7398\ldots$, where $e^{-r}=r$ (display (11), p.
-154). This is the constant erdosproblems.com prints. The two sides differ by a
-factor of order $\sqrt{\log\log n}$. A forum attempt of February 2026, made with
-the AI system Opus 4.6 and heavy computation, conjectures that the lower bound
-is the truth and reports a computation to $n\le10^6$. It is a lead, not status.
-This is a bounded negative finding, not a certificate of openness.
-erdosproblems.com lists a prize for Erdős's offer of 1992 for an asymptotic
-formula (below).
+**Status.** Howe, Huffman, Kohlmeyer and Kruer [HHKK26, Theorem 1.1]
+prove
+
+$$
+f(n)\sim\frac{\sqrt2}{e}\,n\sqrt{\log n}.
+$$
+
+They credit David Turturean with announcing the formula on
+23 September 2026 and with the two-prime method for the lower bound.
+Their upper bound constructs a fractional matching from finite
+histograms of prime valuations.
 
 **Source.** [erdosproblems.com/710](https://www.erdosproblems.com/710), accessed
 2026-09-18: the problem page (labeled OPEN, with the erdosproblems.com note that
@@ -65,6 +58,10 @@ empty proof-claim tab. Cite as: T. F. Bloom, Erdős Problem #710,
 https://www.erdosproblems.com/710, accessed 2026-09-18.
 
 **References.**
+
+- [HHKK26] W. Howe, G. Huffman, J. Kohlmeyer and L. Kruer,
+  [The sharp asymptotic for distinct multiples in an interval: a Lean formalization](https://hexagonmath.org/pdf/2611.00754v1),
+  2 November 2026, Theorem 1.1 and §§1–10.
 
 - [ErPo80] Erdős, P. and Pomerance, C., Matching the natural numbers up to
   $n$ with distinct multiples in another interval. Indag. Math. (Proc.) 83
@@ -95,8 +92,10 @@ https://www.erdosproblems.com/710, accessed 2026-09-18.
   $n<b_i<n+k$ and $b_i$ divisible by $i$ for $1\le i\le n$, the
   erdosproblems.com convention; $2,3,4,6,6,9,9,11,13,15,\ldots$
 
-**Formalization.** None found on 2026-09-18: the problem page shows no
-formalized statement; there is no `ErdosProblems/710.lean` in
+**Formalization.** [HHKK26, Appendix A] describes a Lean development
+for Theorem 1.1. The review concerns the written argument.
+On 2026-09-18 the problem page showed no formalized statement and
+there was no `ErdosProblems/710.lean` in
 [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures/tree/fe0601160638ba1feedc32858970070c326b7534/FormalConjectures/ErdosProblems);
 the community database
 ([teorth/erdosproblems](https://github.com/teorth/erdosproblems/blob/5466d4a29b4971ce39df3a41e3b618d853d3ec3a/data/problems.yaml),
@@ -160,10 +159,8 @@ $f(n)=n+f(n,n)$; erdosproblems.com's $f(n)$ differs by $n-1$, which the $o(1)$
 terms absorb. Read depth: the definitions, Theorems 1--3 and display (11) are
 checked against the print; the proofs of Theorems 1 and 3 and the deduction of
 Theorem 2 from Lemma 2 were read through, the sketch of (11) for its structure,
-and the proof of Lemma 2 was not read; nothing is independently reviewed by this
-project. The gap between the two sides is a factor of order $\sqrt{\log\log n}$
-and a constant; the asymptotic formula asked for is unknown. Van Doorn's 2026
-theorem concerns $\max_mf(n,m)$ (Problem 711), not the diagonal, and the paper's
+and the proof of Lemma 2 was not read. The review of [HHKK26] does not
+cover these earlier proofs. Van Doorn's 2026 theorem concerns $\max_mf(n,m)$ (Problem 711), not the diagonal, and the paper's
 Lemma 3 quotes the two bounds above; the OEIS entry A390246 lists
 erdosproblems.com's $f(n)$ for small $n$ ($f(10)=15$; not recomputed beyond
 $n=10$ here).
@@ -186,9 +183,8 @@ answered, with Claude writing the reply, the eight issues GPT had raised.
 Nothing in the thread is a proof claim, and the erdosproblems.com label was
 unchanged.
 
-**Search scope.** None of the routes below found an
-asymptotic formula or a published bound beyond Theorems 2 and 3 and display
-(11).
+**Search scope.** The September 2026 search for bounds beyond
+[ErPo80] covered the following sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab,
   accessed 2026-09-18; the formal-conjectures directory listing and full tree at
@@ -207,14 +203,19 @@ asymptotic formula or a published bound beyond Theorems 2 and 3 and display
 Not searched: MathSciNet, zbMATH, Google Scholar, X. Not read: the Zenodo
 document beyond its metadata; the proof of Lemma 2 of [ErPo80].
 
-**Remaining gaps.** (1) The asymptotic order of $f(n)$ is open between
-$n\sqrt{\log n/\log\log n}$ and $n\sqrt{\log n}$ on reviewed sources; the
-forum conjecture of February 2026 (that the lower bound is sharp) and the
-pending claim of September 2026 (that the upper order is the truth, with
-constant $\sqrt2/e$) cannot both hold, and neither is reviewed. (2)
-erdosproblems.com's upper constant rests on a sketch the paper does not prove in
-full; Theorem 3's constant $2$ is the proved one. (3) Proof coverage is at
-statement level, with the proofs of Theorems 1 and 3 read through only.
+**The sharp asymptotic.** Let $M(n)$ be the least possible largest
+chosen multiple. The strict right endpoint gives $f(n)=M(n)-n+1$.
+In [HHKK26] weighted counting rules out a matching below any fixed
+coefficient smaller than $\sqrt2/e$. Above that coefficient the
+authors construct fractional weights with row sums at least one
+and column sums at most one. Summing over a set of rows gives
+Hall's condition and hence distinct multiples. The shift by $n-1$
+does not affect the limit. For the smallest sources in §10, the
+prime number theorem gives convergence of the displayed lower
+bound for the row sum. Convergence of the entire sum is unnecessary.
+The
+[[problems/integer_sequences/E0710/claims/2026_11_03_howe_huffman_kohlmeyer_kruer|written proof]]
+covers every sufficiently large integer.
 
 **Proof claims on erdosproblems.com (accessed 2026-10-06).** The
 erdosproblems.com proof-claim tab carries one full claim, submitted 2026-09-23
@@ -224,7 +225,8 @@ convention, by weighted matching arguments on the bipartite graph of indices
 against candidate multiples, with a manuscript on a shared editor. The claim,
 its four comments and its provenance are recorded on
 [[problems/integer_sequences/E0710/claims/2026_09_23_turturean|its claim page]];
-the erdosproblems.com label was unchanged (OPEN), and nothing is adopted here.
+the label was OPEN at that access. The review of [HHKK26] does
+not assess Turturean's manuscript.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

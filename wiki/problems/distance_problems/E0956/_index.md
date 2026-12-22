@@ -11,8 +11,9 @@ tags:
 - Convexity
 status: claimed
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 956
@@ -42,10 +43,13 @@ $$
 Determine $h(n)$ - in particular, prove that there exists a constant $c>0$ such
 that $h(n)>n^{1+c}$ for all large $n$.
 
-**Status.** Claimed: two pending claims, Valtr's announcement of 2005 and
-Chojecki's note of 2026, assert that $h(n)$ has order $n^{4/3}$, which would
-give $h(n)>n^{1+c}$ for every $c<1/3$. Bloom's catalog labeled the problem OPEN.
-The Current assessment lists their claim pages.
+**Status.** $h(n)=\Theta(n^{4/3})$. Erdős and Pach proved the upper bound.
+Valtr announced the matching order in 2005. The construction in
+[[problems/distance_problems/E0956/claims/2026_04_27_chojecki|Chojecki's note]]
+gives the lower bound for all sufficiently large $n$. Thus $h(n)>n^{1+c}$
+eventually for every fixed $0<c<1/3$. This answers the power-growth
+question. It is unclear whether "Determine $h(n)$" asks for the order
+of growth alone or for the exact maximum at each $n$, which remains open.
 
 **Source.** [erdosproblems.com/956](https://www.erdosproblems.com/956), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #956,
@@ -63,28 +67,24 @@ neither has been built here.
 
 ## Current assessment
 
-**Claimed.** Erdős and Pach proved $h(n)=O(n^{4/3})$, recorded on the
-accepted partial
-[[problems/distance_problems/E0956/claims/1990_09_01_erdos_pach|claim page]].
-For the lower bound, a single point is a compact convex set, so $h(n)$ is at
-least the largest number of unit distances among $n$ planar points, as
-erdosproblems.com remarks; with the accepted
-[[problems/distance_problems/E0090/claims/2026_05_20_openai|claim]] on
-[[problems/distance_problems/E0090/_index|Problem 90]] this gives
-$h(n)\geq n^{1+\delta}$ for a fixed $\delta>0$ and infinitely many $n$ (a
-remark of this page), which is short of all large $n$. Valtr announced
-$h(n)=\Theta(n^{4/3})$ in an Oberwolfach abstract of 2005 without a
-published proof, recorded on
-[[problems/distance_problems/E0956/claims/2006_03_31_valtr|its claim page]].
-Chojecki's note of 27 April 2026, whose result the author attributed to GPT-5.5
-Pro, gives an explicit parabolic-cap construction with $h(n)\geq c_0n^{4/3}$ and
-hence $h(n)=\Theta(n^{4/3})$, recorded on
-[[problems/distance_problems/E0956/claims/2026_04_27_chojecki|its claim page]]
-together with Aristotle's partial Lean file and Linmiao Xu's Lean
-development of lower bounds, registered in the Palomar registry on 4 October
-2026. Neither claim is refereed or independently reviewed, so the standing
-is a pending full claim. Search scope: the erdosproblems.com problem page and
-discussion thread, the Oberwolfach report, the claimant's note and Lean file,
-the Lean repository and registry record, and the formal-conjectures catalog; no
-forum proof claim named the problem, and on 2026-10-07 no release item or lead
-did.
+[[problems/distance_problems/E0956/claims/1990_09_01_erdos_pach|Erdős and Pach's upper bound]]
+is uniform over the compact convex set $C$, which may vary with $n$.
+[[problems/distance_problems/E0956/claims/2006_03_31_valtr|Valtr's Oberwolfach abstract]]
+announced that the bound is sharp even for centrally symmetric $C$.
+The abstract gives no construction.
+
+The note posted by Przemek Chojecki credits Valtr for the grid. The key
+is to make $D=C-C$ so small that no two grid points differ by a nonzero
+vector in $D$, while a whole parabolic arc lies at distance one from $D$.
+These two conditions ensure disjointness and give many unit distances
+between translates. In
+[[problems/distance_problems/E0956/claims/2026_04_27_chojecki|Plasma AI's reconstruction]],
+$8m^3$ translates give at least $m^4$ unordered unit pairs. Adding distant
+translates gives $h(n)\ge n^{4/3}/256$ for every $n\ge64$.
+
+Taking $C$ to be a single point also bounds $h(n)$ below by the maximum
+number of unit distances among $n$ planar points, as erdosproblems.com
+remarks. The
+[[problems/distance_problems/E0090/claims/2026_05_20_openai|lower bound for Problem 90]]
+thus gives $h(n)\ge n^{1+\delta}$ for some fixed $\delta>0$ and infinitely
+many $n$. The construction with a convex body covers every large $n$.

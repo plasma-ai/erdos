@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-20T02:34:48Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # problems/discrete_geometry/E0104/claims
@@ -17,9 +17,8 @@ updated: 2026-12-20T02:34:48Z
 subquadratic bound for the maximum number of unit circles through
 at least three of $n$ planar points.
 
-[[problems/discrete_geometry/E0104/claims/2026_12_12_erdos_104_research_project|2026_12_12_erdos_104_research_project]]: The Erdős 104 research project claims a subquadratic bound on distinct
-unit circles through at least three points and gives a separate Lean
-proof of the same statement.
+[[problems/discrete_geometry/E0104/claims/2026_12_12_erdos_104_research_project|2026_12_12_erdos_104_research_project]]: The Erdős 104 research project proves that $n$ planar points determine
+only $o(n^2)$ distinct unit circles through at least three of them.
 
 [[problems/discrete_geometry/E0104/claims/2026_12_12_jenw1n|2026_12_12_jenw1n]]: Conjectures.io reports kernel acceptance of JenW1N's Lean proof of the
 little-o estimate. Its reward decision cites Epoch AI's earlier proof.

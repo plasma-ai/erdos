@@ -7,7 +7,7 @@ desc: |
   Erdos-Szekeres product.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T16:32:40Z
+updated: 2026-12-22T05:02:36Z
 ---
 
 # analysis/belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial
@@ -85,6 +85,16 @@ Russian Academy of Sciences, and/or by other copyright holder" and that
 reproduction or republication "requires written permission of the copyright
 holder" (https://www.mathnet.ru/php/agreement.phtml?option_lang=eng, read
 2026-10-02), every other right reserved.
+
+**Read status.** Claims checked for the decreasing $K$ definition on
+p. 628 and the upper bound of
+[[analysis/belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial/corollary_1|Corollary 1]]
+on p. 629. The
+[[../wiki/problems/additive_bases/E0345/claims/evidence/verify/whole_claim/report|review]]
+of [[../wiki/problems/additive_bases/E0345/_index|Problem 345]]
+uses only this note for the cosine polynomial. It derives the
+coefficient bound with an absolute implied constant. The note
+supplies no proof of its corollary.
 
 **Bears on.** [[../wiki/problems/analysis/E0256/_index|#256]]: the note's f(n)
 is the problem's f(n), and [[analysis/belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial/corollary_2|Corollary 2]] states log f(n) <<

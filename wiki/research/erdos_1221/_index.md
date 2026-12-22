@@ -1,18 +1,23 @@
 ---
 name: research/erdos_1221
 title: Consecutive-gap constants on the circle
-desc: "Consecutive-gap source reconstructions and complete local proofs over all sequences, with independently graded ratio, one-sided and whole-conclusion warrants for the supplied mean-normalized question; catalog acceptance remains pending."
+desc: |
+  Consecutive-gap source reconstructions and the reviewed completion of
+  Korsky's argument for all sequences. The three mean-normalized divergences
+  follow with ratio coefficient $1/200$.
 tags: []
 sources: []
 created: 2026-09-28T04:38:10Z
-updated: 2026-10-16T04:55:23Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Consecutive-gap constants on the circle
 
 [[research/_index|..]]
 
-[[research/erdos_1221/all_sequence_composition|all_sequence_composition]]: The composed all-sequence consecutive-gap argument, with independently graded ratio, one-sided and whole-conclusion warrants; the mean-normalized catalog claim remains pending.
+[[research/erdos_1221/all_sequence_composition|all_sequence_composition]]: The complete argument for all three mean-normalized divergences,
+including coincident points, with separate graded reviews of the
+ratio bound, the two one-sided bounds and their conjunction.
 
 [[research/erdos_1221/clst25_theorem_2_reconstruction|clst25_theorem_2_reconstruction]]: Reconstructs the one-paragraph derivation of the upper bound on the ratio
 of the largest to the smallest r-span from the short-interval counting
@@ -151,10 +156,10 @@ review; they change no status and assign no tier.
 
 ## Where things stand
 
-**The full native conclusion has a passing grade; catalog acceptance remains pending.** The erdosproblems.com wording is defective in its
-first two parts, and the assessed question is the mean-normalized reading:
-whether $\Lambda_r-r$, $r-\lambda_r$ and $r(\mu_r-1)$ tend to infinity. The 1949
-note proves $\Lambda_r-r\ge\tfrac12+o(1)$
+**The modified Statement is proved.** Correcting the normalization of
+the first two expressions in the erdosproblems.com wording gives the
+question whether $\Lambda_r-r$, $r-\lambda_r$ and $r(\mu_r-1)$ tend to
+infinity. The 1949 note proves $\Lambda_r-r\ge\tfrac12+o(1)$
 ([[research/erdos_1221/dber49_inequality_3_3_reconstruction|Section 3]]),
 $r-\lambda_r\ge\tfrac12+o(1)$
 ([[research/erdos_1221/dber49_inequality_4_3_reconstruction|(4.3)]]) and
@@ -224,12 +229,15 @@ has its own whole-conclusion warrant at tier 1: for all large $r$ and every sequ
 terms allowed, the two one-sided expressions are at least
 $c\sqrt{\log r}$ and $r(\mu_r-1)\ge(\log r)/200$.
 It does not need the two families' constants to agree. The
-[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|proposed full conclusion]]
+[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|combined proof]]
 has an independent whole-conclusion examination with verdict
 **refutation-failed** for the supplied modified Statement, accepted by its
 [distinct whole-contract PASS grade](../../theory/analysis/L165_consecutive_gap_growth_conjunction/evidence/verify/whole_statement/grade.md)
-on 2026-10-16 UTC. Catalog acceptance remains pending. No historical-source
-fidelity is asserted by that formulation comparison.
+on 2026-10-16 UTC. The comparison does not establish historical-source
+fidelity.
+[[problems/analysis/E1221/claims/2026_09_08_korsky|Korsky's full claim]]
+with this technical completion remains pending because the intended
+normalization is uncertain.
 
 **Mechanism and leads.** The 1949 bounds and both Korsky arguments rest on the
 same two facts: inserting a point splits one gap and changes only the nearby

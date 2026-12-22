@@ -7,10 +7,11 @@ desc: |
   $\frac1x\sum_{b_i<x}(b_{i+1}-b_i)^2$ exists and is finite.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # Problem 489
@@ -41,21 +42,24 @@ sequence $a_1<a_2<\cdots$ with $a_k/k^2\to\infty$, which for an infinite $A$ is
 the hypothesis $|A\cap[1,x]|=o(x^{1/2})$, with the same normalization
 $\frac1n\sum_{b_i<n}$; he added, without proof, that $a_k<ck^2$ alone does not
 make the limit exist. The Statement tacitly excludes $1\in A$, for which $B$ is
-empty. For every other admissible $A$ the sum $\sum_{a\in A}1/a$ converges, so
-$B$ has a positive density and is infinite; the formal statements below assume
-that $B$ is infinite.
+empty. A possible zero in $A$ divides no positive integer and may be
+discarded. When $1\notin A$ the proof gives infinitely many survivors.
+A gap counts in full whenever $b_i<x$, even if $b_{i+1}\ge x$.
 
-**Status.** Claimed: Colin Snyder's pending full claim of 15 July 2026, made
-with GPT 5.6 (custom harness), states a Lean 4 proof that the limit exists and
-is finite for every admissible $A$; it is recorded on
-[[problems/integer_sequences/E0489/claims/2026_07_15_snyder|its claim page]].
-On the refereed record only special cases are settled. Erdős (1951) proved that
-the limit exists and is finite for the squarefree numbers, the case
-$A=\{p^2:p\text{ prime}\}$
+**Status.** Yes. The limit exists and is finite. Plasma AI accepted the
+[written reconstruction](claims/evidence/assets/whole_claim/derivation.md)
+of [[problems/integer_sequences/E0489/claims/2026_07_15_snyder|Colin Snyder's argument]]
+after independent review and grading. Snyder submitted the result on
+15 July 2026, crediting GPT 5.6 (custom harness). The acceptance covers
+the strict real cutoff and gives no verification of the Lean project.
+
+Erdős (1951) proved the limit exists and is finite for the squarefree
+numbers, the case $A=\{p^2:p\text{ prime}\}$
 ([[problems/integer_sequences/E0489/claims/1951_05_04_erdos|Erdős's squarefree case]]),
 and Graham's (1993) moment bounds for gaps between $k$-free numbers give the
-same for $A=\{p^k:p\text{ prime}\}$. A note posted by Przemek Chojecki on 20
-April 2026, made with GPT-5.4 Pro, claims that the limit always exists in
+same for $A=\{p^k:p\text{ prime}\}$, $k\ge2$. A note posted by Przemek
+Chojecki on 20 April 2026, made with GPT-5.4 Pro, claims that the limit
+always exists in
 $[0,+\infty]$ and is finite for a structured class of pairwise coprime $A$
 ([[problems/integer_sequences/E0489/claims/2026_04_20_chojecki|Chojecki's note]]);
 the Current assessment explains a gap in the step that gives a finite limit.
@@ -116,16 +120,16 @@ https://www.erdosproblems.com/489, accessed 2026-12-05.
 [`ErdosProblems/489.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/489.lean)
 of formal-conjectures, pinned to its last change of 2026-10-29 and the same on
 main on 2026-12-05, defines `sievedSet A` as the positive integers divisible by
-no member of `A` and `GapSumSq A x` as the sum of the squared gaps between
-consecutive members below `x`, and declares
+no member of `A` and `GapSumSq A x` as the sum of the squares of the gaps
+starting below `x`, and declares
 `erdos_489 : ∀ A, (counting function of A on [1,x]) =o[atTop] √x → (sievedSet A).Infinite → ∃ L : ℝ, Tendsto (GapSumSq A x / x) atTop (𝓝 L)`,
 with `x` running over the naturals, tagged `question` and
 `category research solved`, with proof `sorry` and a `formal_proof` attribute
 pointing at the copy of Snyder's Lean proof in the `williamjblair/lean-proofs`
 repository; a second declaration, `erdos_489.variants.squarefree`, states the
 squarefree case. The erdosproblems.com indicator records a formalized
-statement. The solved marking records Snyder's claim and is not acceptance
-evidence; nothing was built or audited here.
+statement. The written review does not certify the formal statement,
+proof, build or axioms.
 
 ## Current assessment
 
@@ -144,7 +148,7 @@ than $x^{1/2}$ members below $x$, so it does not meet the hypothesis. Bloom's
 catalog labeled the problem OPEN, as not resolvable by a finite computation, up
 to 6 October 2026.
 
-**What is proved.** Erdős [Er51] proved the case
+**Refereed special cases.** Erdős [Er51] proved the case
 $A=\{p^2:p\text{ prime}\}$:
 [[../library/integer_sequences/erdos_1951_problems_results_elementary_number_theory/equation_23|the case α = 2 of (23)]]
 gives $\sum_{s_{i+1}\le x}(s_{i+1}-s_i)^2=x\sum_{t\ge1}t^2\beta_t+o(x)$ with
@@ -197,26 +201,42 @@ in the thread on 20 April 2026 reported that an automated check found several
 issues and confirmed one about the bibliography. The note itself states that
 finiteness under the sparseness hypothesis alone remains open (p. 7).
 
-**Snyder's claim.** The write-up [Sn26] claims the full answer yes, with a
-Lean 4 development whose final theorem, `erdos489_statement`, has the
-hypotheses and conclusion of the formal-conjectures statement above, as read
-here in the hosted copy's `Erdos489.lean`. Its outline targets exactly the
-uniform control the note lacks. It compares the sieve with its periodic
-truncations, as the note does, and charges each long gap to pairs of large
-coprime members of $A$ that remove candidates inside it: a gap of length $G$
-yields on the order of $G^2$ such pairs, and a lattice-point count bounds the
-total charge any pair receives over all gaps by a convergent double sum. The
-write-up quotes an "independent referee" who rebuilt the development under Lean
-4.31.0; that report is the claimant site's own and names nobody. The claim drew
-no comment on erdosproblems.com, and no review, refereed version or other
-acceptance is on record.
+**Snyder's argument.** The Star Fleet Math report [Sn26] outlines a
+uniform bound on the contribution from long gaps. Plasma AI's
+[written reconstruction](claims/evidence/assets/whole_claim/derivation.md)
+proves this bound and the passage to the limit. Assume $1\notin A$.
+For infinite $A$, list its positive elements as $a_1<a_2<\cdots$.
+Put $A(t)=|A\cap[1,t]|$ and $G_b=b_{i+1}-b_i$ for $b=b_i$.
+For every sufficiently large integer $X$ the interval $(X,2X]$ contains
+a survivor, so every gap starting below $X$ ends by $2X$.
 
-**What remains open.** On the refereed record the problem is open: among the
-results found, the limit is known to exist and be finite only for the $k$-free
-numbers, $k\ge2$. The
-pending full claim would settle it; its Lean proof has not been built or
-audited here, and the partial claim of [Ch26] is affected by the gap described
-above.
+In a long gap, choose interior integers in one progression and assign
+each a distinct rank $r$ for which $a_r$ divides it. Discard noncoprime
+pairs of these integers. A gap of length $G$ yields
+at least $\eta^2G^2$ ordered pairs for a fixed $\eta>0$, each with both
+ranks at least $\eta G$. For each ordered rank pair, a triangle area
+bound counts the corresponding pairs of integers across all gaps at
+once. Equation (2) of the reconstruction gives, for sufficiently large
+$H$ and $X$,
+
+$$
+\frac1X\sum_{\substack{b\in B,\ b<X\\G_b\ge H}}G_b^2
+\le\frac{A(2X)^2}{\eta^2X}
++\frac8{\eta^3}\sum_{r,s\ge\eta H}\frac{\min(r,s)}{a_ra_s}.
+$$
+
+The first term tends to zero as $X\to\infty$. The second tends to zero
+as $H\to\infty$ since $r^2/a_r\to0$. For fixed $H$, the costs for gaps
+shorter than $H$ depend only on windows of $H$ consecutive integers.
+Periodic finite sieves approximate their averages with arbitrarily small
+eventual error. Together these facts give a finite limit. A finite $A$
+gives periodic costs directly. For real $x$, taking $X=\lceil x\rceil$
+preserves the entire numerator and $X/x\to1$.
+
+The [[problems/integer_sequences/E0489/claims/evidence/verify/whole_claim/report|review]]
+and [[problems/integer_sequences/E0489/claims/evidence/verify/whole_claim/grade|grade]]
+cover this whole argument. The partial claim of [Ch26] remains pending.
+Its proof and its proposed formula for the limit were outside this review.
 
 **Search scope and read depth.** The status search, made on 2026-12-05,
 covered: the erdosproblems.com problem page, thread and proof-claims tab
@@ -236,8 +256,11 @@ the note's title. Read depth: [Er51] at the depth its result pages record
 library's transcription; [Ch26] whole, statements checked and proofs read step
 by step; [GMR22] the definition of sieving sets and Corollary 6.3 with its
 proof; [Gr93] its zbMATH review only, the paper not read; [Sn26] its statement,
-outline and final Lean file, nothing built. None of this is independently
-reviewed.
+outline and final Lean file. The
+[[problems/integer_sequences/E0489/claims/evidence/verify/whole_claim/_index|review record]]
+gives the sources and scope of the independent written assessment of
+22 December 2026 UTC.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material

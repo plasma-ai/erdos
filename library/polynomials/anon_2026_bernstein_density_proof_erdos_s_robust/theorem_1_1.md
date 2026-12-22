@@ -7,7 +7,7 @@ desc: |
   polynomial of degree below (1 + epsilon)n fitting at least (1 - epsilon)n
   of them has sup norm above C on [-1, 1].
 created: 2026-10-08T17:47:40Z
-updated: 2026-10-08T17:47:40Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -19,9 +19,12 @@ manuscript dated 29 April 2026, no author byline,
 [[polynomials/anon_2026_bernstein_density_proof_erdos_s_robust/_index|source card]].
 An unrefereed manuscript.
 
-**Read depth.** Claims checked: the statement was read clause by clause on
-the print; the proof (Sections 4 and 5, pp. 7-9) was read for its structure,
-not checked step by step. Nothing here is independently reviewed.
+**Read depth.** Claims checked against the print on pp. 1–2, with the
+proof on pp. 7–9 read for its structure. The
+[[../wiki/problems/polynomials/E1133/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+verifies a reconstruction of Theorem 1.1, including the block count and
+angular rescaling. It uses a separate proof of Proposition 3.1 and does
+not assess the draft's proof of Lemma 3.2.
 
 ## Statement
 
@@ -77,6 +80,6 @@ Theorem 1.
 
 ## Bears on
 
-- [[../wiki/problems/polynomials/E1133/_index|#1133]]: the paper states
-  Theorem 1.1 as the problem, in its notation (p. 1), with nodes counted with
-  multiplicity and complex polynomials allowed, and claims a proof of it.
+- [[../wiki/problems/polynomials/E1133/_index|#1133]]: Theorem 1.1 gives the
+  full qualitative assertion with nodes counted with multiplicity and
+  complex polynomials allowed.

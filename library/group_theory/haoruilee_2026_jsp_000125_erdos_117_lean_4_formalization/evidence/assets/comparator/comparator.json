@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "JSP000125.Main",
+  "theorem_names": [
+    "JSP000125.erdos_117_sharp_asymptotic",
+    "JSP000125.erdos_117_root_limit",
+    "JSP000125.erdos117H_isLeast",
+    "JSP000125.erdos117H_univ_eq"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

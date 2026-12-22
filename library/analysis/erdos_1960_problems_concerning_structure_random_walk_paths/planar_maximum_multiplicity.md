@@ -5,7 +5,7 @@ desc: |
   Proves that planar simple random walk has maximum local time with limit
   superior at most one over pi times the square of the logarithm.
 created: 2026-09-05T06:35:08Z
-updated: 2026-10-08T14:48:47Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 ***
@@ -104,8 +104,7 @@ the strong Markov property, and the first Borel–Cantelli lemma.
 
 **Bears on.** [[../wiki/problems/analysis/E1166/_index|#1166]]: with the
 eventual bound of at most three favorite sites from Hao, Li, Okada and
-Zheng, Theorem 1.1, this bound gives the recorded deduction that the union
-of favorite sets by time $n$ has size $O((\log n)^2)$ almost surely, as
-written on the
+Zheng, Theorem 1.1, this bound shows that for simple symmetric walk
+the union of favorite sets by time $n$ has size $O((\log n)^2)$ almost
+surely, as written on the
 [[analysis/hao_2024_favorite_sites_simple_random_walk_two/favorite_union_corollary|favorite-union page]].
-That deduction is a pending claim on the problem's claim pages.

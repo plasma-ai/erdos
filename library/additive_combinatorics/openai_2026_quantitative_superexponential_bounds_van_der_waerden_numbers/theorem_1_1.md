@@ -4,10 +4,11 @@ title: "Theorem 1.1: W_r(k) > k^(ck⌊log₂ r⌋) with c = 10⁻⁵ for all r �
 desc: |
   The manuscript's main claim: one absolute threshold K_0 and c = 10^(-5)
   with W_r(k) > k^(c k floor(log_2 r)) for every r >= 2 and k >= K_0, so
-  W_r(k)^(1/k) tends to infinity for each fixed r; the two-color case is the
-  displayed question of Problem 138. Claims checked only, nothing verified.
+  W_r(k)^(1/k) tends to infinity for each fixed r. The two-color case
+  answers the displayed question of Problem 138 and rules out the
+  exponential bound at $c=1$ in Problem 176.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-07T20:33:22Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -40,9 +41,11 @@ TeX `sections/01-introduction.tex`, label `main:intro` (PDF p. 1); proof in
 
 **Read depth.** Claims checked: the statement, the definition of $W_r(k)$ and
 the statements of Theorem 6.3 and Proposition 7.1 were read clause by clause in
-the TeX source. The proof chain through Sections 2 to 7 was read for its
-structure (below) and no step was checked. Nothing here is independently
-reviewed.
+the TeX source. The definition, Theorem 1.1 and the finiteness statement
+of Theorem A.1 were also checked against the PDF (pp. 1 and 22).
+The proof chain through Sections 2 to 7 was read for its structure (below)
+and no step was checked. The review for Problem 176 covers only the
+deduction from the stated premises.
 
 ## Proof pointer
 
@@ -114,3 +117,8 @@ without an in-text proof; none was checked here.
 - [[../wiki/problems/additive_combinatorics/E0169/_index|Problem 169]]: supplies, if
   accepted, $\log W(k)\ge ck\log k$, an input to the ratio $f(k)/\log W(k)$ that
   does not settle its limit; not named by the manuscript.
+- [[../wiki/problems/discrepancy/E0176/_index|Problem 176]]: a sum of $k$
+  signs has absolute value $k$ exactly when all signs agree. Hence
+  $N(k,k)=W_2(k)>k^{k/100000}$ for all large $k$. The
+  [[../wiki/problems/discrepancy/E0176/claims/2026_10_06_openai|endpoint argument]]
+  answers the universal question without addressing $0<c<1$.

@@ -5,7 +5,7 @@ desc: |
   Cresswell's registered Lean theorem states the two complementary
   natural densities of represented and non-represented integers.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 ***
@@ -25,11 +25,21 @@ $\{2,7\},\{2,9\},\{3,4\}$ respectively and is zero otherwise.
 `Erdos1110.nonrepresentable_density`, matching the two limits in the
 [[diophantine_problems/cresswell_2026_density_sums_divisibility_antichains/theorem|density preprint]].
 
-**Read status.** Claims checked against the complete entry file. The
+**Read status.** Claims checked against `Solution.lean`. The
 [Palomar record](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000016&version=1)
-reports a comparator check on 12 December 2026 by `con-ron` and `nanoda`
-with `propext`, `Classical.choice` and `Quot.sound` permitted. No build
-or replay was made here.
+reports a comparator check on Lean 4.36.0 on 12 December 2026 by
+`con-ron` and `nanoda` with `propext`, `Classical.choice` and `Quot.sound`
+permitted.
+
+**Formalization.** On 22 December 2026 Plasma AI rebuilt the registered
+project on Lean 4.36.0. Comparator accepted `ErdosLewin.densities`
+against the project's `Challenge.lean`. The
+[[diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/replay_receipt|kernel replay]]
+checked all 41,826 constants in the proof's dependency closure and
+compared 1,511 constants in the statement. The
+[[diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/statement_fidelity/grade|graded statement review]]
+found that the declaration covers both limits. The limits alone leave
+open the existence of coprime exceptions when their density is zero.
 
 **Bears on.**
 

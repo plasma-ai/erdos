@@ -4,14 +4,15 @@ title: Problem 1205
 desc: |
   Asks for estimates of $F(x)$, the largest $F$ such that some choice of one
   class $a_n\pmod n$ for each $n\le x$ makes every $m\le x$ satisfy at least $F$
-  of the congruences. erdosproblems.com's own argument, a pending claim, gives
-  $F(x)\sim\log x$.
+  of the congruences. Bloom's argument with Plasma AI's rounding correction
+  and details of the lower bound gives $F(x)\sim\log x$.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: solved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Problem 1205
@@ -29,10 +30,11 @@ $F(x)$ of these congruences.
 Estimate $F(x)$.
 
 **Formulation.** The erdosproblems.com wording (page last edited 8 April 2026).
-One residue class is chosen for every modulus $n\le x$, and $F(x)$ is the
-largest multiplicity that some choice guarantees for every $m\le x$; the
-class modulo $1$ is satisfied by every $m$, so $F(x)\ge1$. Erdős's 1980
-survey (printed p. 108) defines the function right after the prime-modulus
+Both $m$ and $n$ range over the positive integers through $x$. One residue
+class is chosen for each $n$, and $F(x)$ is the largest multiplicity that
+some choice guarantees for every $m$. The class modulo $1$ is satisfied
+by every $m$, so $F(x)\ge1$. Erdős's 1980 survey (printed p. 108) defines
+the function right after the prime-modulus
 version that is Problem 689: "Denote by $F(x)$ the largest integer for which there
 is a system of congruences $a_n\pmod n$ (8) (where $n$ runs through the
 integers not exceeding $x$) so that every integer $t\le x$ satisfies at
@@ -41,19 +43,14 @@ that $F(x)\to\infty$ as $x\to\infty$. The only problem is to determine or
 estimate how fast $F(x)$ tends to infinity." The erdosproblems.com statement is
 this question with $m$ for $t$.
 
-**Status.** Claimed: erdosproblems.com's own commentary gives an argument that
-$F(x)\sim\log x$, with the two-sided bound
-$\log x-O(\sqrt{\log x\log\log x})\le F(x)\le\log x+O(1)$. SOLVED was the
-erdosproblems.com label, which the page glosses as a resolution by some means
-other than a proof or disproof. The status-defining source is that commentary
-(last edited 8 April 2026), which this compilation admits as a source for
-status. No paper, preprint or independent review of the argument exists. The
-label is also the claimant's own: the erdosproblems.com curator, T. F. Bloom,
-wrote the argument, so the curator's label is no independent review. For these
-reasons the argument is a pending claim
-([[problems/integer_sequences/E1205/claims/2026_04_08_bloom|erdosproblems.com's argument, April 2026]]).
-The argument is presented below as erdosproblems.com's account with its steps
-named. It is not checked step by step here.
+**Status.** The first-order estimate is $F(x)\sim\log x$.
+[[problems/integer_sequences/E1205/claims/2026_04_08_bloom|Bloom's argument]],
+with Plasma AI's rounding correction to the upper bound and completion of
+the lower bound, gives
+
+$$
+\log x-O\bigl(\sqrt{\log x\log\log x}\bigr)\le F(x)\le\log x+O(1).
+$$
 
 **Source.** [erdosproblems.com/1205](https://www.erdosproblems.com/1205),
 accessed 2026-09-18 at 10:27 UTC: the problem page (SOLVED, with
@@ -80,20 +77,13 @@ unformalized and no formal-proof URL.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation, accessed 2026-09-18).** The
-statement above; SOLVED, last edited 8 April 2026. The commentary, which is the
-status-defining source, recalls that Erdős called $F(x)\to\infty$ a
-"simple exercise", points to Problem 689 as the prime-modulus analogue,
-and then gives an argument, which it says was suggested by the comments on
-that problem, for $F(x)\sim\log x$: a pigeonhole upper bound
-$F(x)\le\sum_{n\le x}1/n=\log x+O(1)$, a lower bound from uniformly
-random classes for the moduli $n\le x/2$ with a Chernoff-type
-concentration step leaving $O(x/(\log x)^2)$ exceptional integers, and a
-greedy choice of the classes for $x/2<n\le x$ covering those exceptions
-$\gg(\log x)^2$ times; its conclusion is the displayed two-sided bound. The
-thread and the proof-claim tab are empty. The claim page
-[[problems/integer_sequences/E1205/claims/2026_04_08_bloom|erdosproblems.com's
-argument, April 2026]] records it as a pending full claim.
+**The question.** The erdosproblems.com commentary (accessed 2026-09-18)
+gives a first-order estimate for the largest guaranteed multiplicity,
+$F(x)\sim\log x$. Bloom credits the comments on the prime-modulus
+analogue, Problem 689, for the idea. Its claims remain pending. The
+[[problems/integer_sequences/E1205/claims/2026_04_08_bloom|claim page]]
+distinguishes Bloom's argument from Plasma AI's rounding correction and
+details of the lower bound.
 
 **The origin.** Item 6 of Section 6, "Some
 problems on sieve methods", of the survey, printed p. 108, quoted under
@@ -104,26 +94,25 @@ of the congruences ... I can not even prove that $f(x)\ge2$ for $x>x_0$"),
 and Erdős asserts $F(x)\to\infty$ as an exercise without an argument or a
 rate.
 
-**erdosproblems.com's argument, as erdosproblems.com's.** Three steps, named
-here and not re-proved. An averaging upper bound: each modulus $n$ puts about
-$x/n$ of the integers $m\le x$ into its class, so the average number of
-congruences an integer $m\le x$ satisfies is
-$\sum_{n\le x}1/n+O(1)=\log x+O(1)$, and some $m$ is at or below the average. A
-random lower bound for the moduli $n\le x/2$: each $m$ lies in the class of $n$
-with probability $1/n$, the expected count is $\log x+O(1)$, and a Chernoff-type
-concentration bound leaves at most $O(x/(\log x)^2)$ integers $m\le x$ covered
-fewer than $\log x-O(\sqrt{\log x\log\log x})$ times. A greedy repair with the
-moduli $x/2<n\le x$: each of these classes can be aimed at one of the
-exceptional integers, and there are far more such moduli than exceptional
-integers, so the exceptional ones end up covered $\gg(\log x)^2$ times. Together
-these give $F(x)=\log x+O(\sqrt{\log x\log\log x})$, hence $F(x)\sim\log x$. The
-compilation records this as erdosproblems.com's account: the concentration step
-and the greedy count are not written out on erdosproblems.com, no published
-version exists, and no step is checked here; an independent whole-argument
-review, an elementary one, is the evidence that would accept it. The
-erdosproblems.com remark that the argument was inspired by the comments on
-Problem 689 is recorded; that page carries the prime-modulus question, which
-remains open.
+**Upper bound.** Write $N=\lfloor x\rfloor$ and $H_N=\sum_{n=1}^N1/n$.
+The erdosproblems.com inequality $F(x)\le H_N$ fails at $x=3$. The classes
+$0\bmod 1$, $1\bmod 2$ and $2\bmod 3$ cover each of $1,2,3$ twice, whereas
+$H_3=11/6$. A class modulo $n$ covers at most $\lceil N/n\rceil$ of the
+$N$ integers, so averaging gives
+
+$$
+F(x)\le\frac1N\sum_{n=1}^N\left\lceil\frac Nn\right\rceil
+\le H_N+1=\log x+O(1).
+$$
+
+**Lower bound.** Choose independent uniform classes for $n\le x/2$.
+Every fixed $m\le x$ has mean coverage $\log x+O(1)$ from these classes.
+A Chernoff bound and linearity of expectation give a choice for which
+only $O(x/(\log x)^2)$ integers have coverage below
+$\log x-O(\sqrt{\log x\log\log x})$. Each remaining modulus $x/2<n\le x$
+can cover any one prescribed exception. There are enough such moduli to
+cover each exception $\gg(\log x)^2$ times, giving the same lower bound
+throughout the range.
 
 **Context, not consumed.** Sun's 1999 theorem on the covering multiplicity
 of a finite system of residue classes
@@ -148,13 +137,7 @@ term, or a dispute of erdosproblems.com's argument.
 
 Not searched: MathSciNet, zbMATH, Google Scholar, X.
 
-**Remaining gaps.** (1) The label rested on erdosproblems.com's own argument,
-which has no publication and no independent review, so its claim page is
-`claimed` and the problem's standing is `claimed`; a written proof, a review or
-a refereed source is the evidence that would accept it. (2) The second-order
-term is open: the argument gives
-$\log x-O(\sqrt{\log x\log\log x})\le F(x)\le\log x+O(1)$ and nothing narrower
-was found. (3) No formalization exists.
+**Remaining gap.** The bounds leave the second-order term open.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

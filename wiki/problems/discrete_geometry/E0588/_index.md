@@ -6,10 +6,10 @@ desc: |
   determine only $o(n^2)$ lines through $k$ points.
 tags:
 - Geometry
-status: claimed
+status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 # Problem 588
@@ -31,10 +31,10 @@ $$
 
 for $k\geq 4$?
 
-**Status.** JenW1N, the Planar incidence project, Nempnett Thrubwell
-and Tokengrinder claim results giving affirmative answers for every fixed
-$k\ge4$. Solymosi and Stojaković's lower bound rules out any fixed power
-saving over $n^2$.
+**Status.** Solved. Tokengrinder's
+[[problems/discrete_geometry/E0588/claims/2026_12_15_tokengrinder|Lean proof]]
+gives $f_k(n)=o(n^2)$ for each fixed $k\ge4$. Solymosi and Stojaković's
+lower bound rules out any fixed power saving over $n^2$.
 
 **Source.** [erdosproblems.com/588](https://www.erdosproblems.com/588), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #588,
@@ -71,18 +71,17 @@ $k$ points. The question fixes $k$ before taking $n$ to infinity. Counting
 pairs gives $f_k(n)\le n(n-1)/(k(k-1))$. The difficulty is to save a
 factor tending to infinity with $n$ even when $k$ is fixed.
 
+Tokengrinder extends the four-point argument by marking four points
+on each rich line while allowing up to $k$ points on the line. The
+[[../library/discrete_geometry/tokengrinder_2026_erdos_588/erdos_588|replayed theorem]]
+allows the threshold for $n$ to depend on $k$. The accepted answer
+concerns this fixed-parameter question.
+
 JenW1N and the Planar incidence project claim a bound on all lines with
 at least four points under any fixed cap on collinearity. Thrubwell
 claims a bound on all collinear four-tuples under the same restriction.
 Either bound would suffice since distinct lines through $k\ge4$ points
-supply distinct four-tuples. Tokengrinder claims to extend the argument for
-[[problems/discrete_geometry/E0101/_index|Problem 101]] by keeping four
-marked points on each line while allowing up to $k$ points on the line.
-
-The December 2026 sources examined on 2026-12-20 include Conjectures.io's
-review, ThVerg's and Tokengrinder's Lean submissions, the companion
-draft, the Hexagon preprint and Palomar's record. The proofs have not
-been independently checked here.
+supply distinct four-tuples. These three claims remain unverified here.
 
 ## Known results
 
@@ -94,7 +93,7 @@ where $c=2\log_2(4k+9)$. Yi Yu's
 lines containing a triple of distinct points $x,y,z$ with
 $y=(1-t)x+tz$ for $t$ in a prescribed finite list.
 
-The qualitative upper bounds follow from claims by
+The qualitative upper bound was claimed by
 [[problems/discrete_geometry/E0588/claims/2026_12_12_jenw1n|JenW1N]]
 and the
 [[problems/discrete_geometry/E0588/claims/2026_12_12_planar_incidence_project|Planar incidence project]]

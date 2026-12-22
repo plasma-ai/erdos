@@ -6,7 +6,7 @@ desc: |
   prime, p is a uniqueness prime exactly when m_{M/r} is at most M for every
   prime divisor r of M.
 created: 2026-10-08T17:37:10Z
-updated: 2026-10-08T17:37:10Z
+updated: 2026-12-22T07:29:50Z
 ---
 
 ***
@@ -54,13 +54,21 @@ None outside Section 2 of the paper.
 
 ## Read depth
 
-Proof verified: Lemmas 2.1--2.3 and their proofs were read on pp. 7--8 and
-each step was checked. Nothing here is independently reviewed.
+Proof verified for Lemmas 2.1–2.3 on pp. 7–8. The
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/report|written review]]
+checks both directions and the exclusion of $M=1$ in its treatment
+of Theorem 1.4. The
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/grade|independent grade]]
+of 22 December 2026 UTC checks its use at $M=8\ell$.
 
 ## Bears on
 
 - [[../wiki/problems/arithmetic_functions/E0456/_index|Problem 456]]: the
   lemma reduces the uniqueness property asked about in the third question,
-  for a given prime $p\ge3$, to finitely many bounds $m_{(p-1)/r}\le p-1$. It
-  does not by itself give infinitely many such primes; the paper uses it for
+  for a given prime $p\ge3$, to finitely many bounds $m_{(p-1)/r}\le p-1$.
+  The May paper uses it for
   [[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_4|Theorem 1.4]].
+  The [[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/uniqueness_primes/_index|reconstruction of the September method]]
+  proves the criterion again. For its candidate primes the bounds at
+  $r=2,3$ follow from totient identities. Each remaining failure has
+  a witness $(p-1)/r$ that determines $p$ uniquely.

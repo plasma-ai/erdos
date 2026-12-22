@@ -2,14 +2,15 @@
 name: problems/discrete_geometry/E0104
 title: Problem 104
 desc: |
-  Asks whether $n$ points in the plane lie on only $o(n^2)$ distinct unit
-  circles that each contain at least three of them.
+  The maximum number of distinct unit circles through at least three
+  of $n$ points in the plane is $o(n^2)$.
 tags:
 - Geometry
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # Problem 104
@@ -24,11 +25,10 @@ problem's standing derives from them.
 **Statement.** Given $n$ points in $\mathbb{R}^2$ the number of distinct unit
 circles containing at least three points is $o(n^2)$.
 
-**Status.** Epoch AI reports a Lean proof by GPT-6.2 Astra of the
-$o(n^2)$ bound. The Erdős 104 research project, JenW1N and soyo174-aku
-also claim proofs. Aydin Heugh claims an explicit rate of decay for the
-ratio to $n^2$. These claims leave the stronger $O(n^{3/2})$ question
-open.
+**Status.** Yes. The
+[[problems/discrete_geometry/E0104/claims/2026_12_12_erdos_104_research_project|Erdős 104 research project]]
+proved the $o(n^2)$ bound. Epoch AI reports an earlier proof by GPT-6.2
+Astra. The stronger $O(n^{3/2})$ question remains open.
 
 **Source.** [erdosproblems.com/104](https://www.erdosproblems.com/104), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #104,
@@ -48,9 +48,11 @@ https://www.erdosproblems.com/104.
 - [HaMe86] Harborth, Heiko and Mengersen, Ingrid, Point sets with many unit
   circles. Discrete Math. (1986), 193-197.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/104.lean).
-The target takes the maximum over all $n$-point planar sets. Epoch AI's
+**Formalization.** ThVerg's
+[[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_104|Lean proof]]
+establishes the
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/104.lean),
+which takes the maximum over all $n$-point planar sets. Epoch AI's
 [[../library/discrete_geometry/epoch_ai_2026_lean_open_problems_results/erdos_104|Lean submission]]
 uses the same counting definitions. The later Lean results are listed
 below.
@@ -67,9 +69,11 @@ In [Er92e] Erdős asked for the matching upper bound.
 
 In the plane of possible centers, each point gives a unit circle. The
 problem counts distinct crossings incident to at least three of these
-circles. Epoch AI's argument reduces a positive quadratic count to
-incidence patterns realizable in arbitrarily small disks. Heugh claims
-the stronger estimate
+circles. A crossing counts once even if more than three circles pass
+through it. The Erdős 104 research project uses finite windows in this
+plane to rule out a positive quadratic count for arbitrarily large $n$.
+Epoch AI's argument reduces such a count to incidence patterns realizable
+in arbitrarily small disks. Aydin Heugh claims the stronger estimate
 
 $$
 U(n)\le n^2\exp\left(-c\frac{\log\log n}{\log\log\log n}\right)
@@ -79,10 +83,6 @@ for some $c>0$ and all sufficiently large $n$. The exponential factor
 tends to zero more slowly than $n^{-\varepsilon}$ for every fixed
 $\varepsilon>0$, so this estimate alone does not reach the order
 suggested by Elekes's construction.
-
-The December claims were examined on 2026-12-20 through Epoch AI's
-release, ThVerg's manuscript and Lean file, Conjectures.io's record and
-two Is It Solved submissions. No proof was independently verified here.
 
 ## Known results
 

@@ -5,15 +5,15 @@ desc: |
   Retains the review of the project's deduction of a counterexample to Problem
   97 from the accepted disproof of Problem 96.
 created: 2026-10-14T01:24:27Z
-updated: 2026-10-14T01:24:59Z
+updated: 2026-12-22T00:42:23Z
 ---
 
 # Evidence for the project's claim on Problem 97
 
 [[problems/distance_problems/E0097/claims/_index|..]]
 
-[[problems/distance_problems/E0097/claims/evidence/verify/_index|verify/]]: Links the review of 2026-10-14 of the project's deduction of a counterexample
-to Problem 97 from the accepted disproof of Problem 96.
+[[problems/distance_problems/E0097/claims/evidence/verify/_index|verify/]]: Reviews the deduction from Problem 96 and distinguishes the existence
+result from the proposed construction and vertex count.
 
 ***
 

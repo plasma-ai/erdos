@@ -2,9 +2,9 @@
 name: problems/set_theory/E0597
 title: Problem 597
 desc: |
-  Asks whether $\omega_1^2\to(\omega_1\omega,G)^2$ holds for every graph $G$ on
-  at most $\aleph_1$ vertices with no $K_4$ and no $K_{\aleph_0,\aleph_0}$.
-  It also asks whether the relation holds for every finite $K_4$-free graph.
+  A bipartite graph of size $\aleph_1$ with no $K_{\aleph_0,\aleph_0}$ refutes
+  $\omega_1^2\to(\omega_1\omega,G)^2$. The assertion for all finite
+  $K_4$-free graphs is independent of ZFC if ZFC is consistent.
 tags:
 - Graph theory
 - Ramsey theory
@@ -12,10 +12,11 @@ tags:
 parts:
 - general
 - finite
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # Problem 597
@@ -53,10 +54,10 @@ takes it as a hypothesis. For finite $G$ the two forms coincide, since no
 finite graph contains $K_{\aleph_0,\aleph_0}$. erdosproblems.com states the
 problem with both excluded subgraphs, and that question sets the standing.
 
-**Status.** Claimed. Howe, Huffman, Kohlmeyer and Kruer claim a ZFC
-counterexample for the general question and independence from ZFC for
-the finite question. Yu also claims a counterexample to the first.
-Bloom's catalog labeled the problem OPEN.
+**Status.** Solved. Howe, Huffman, Kohlmeyer and Kruer give a
+counterexample to the general assertion in ZFC. The finite assertion
+is independent of ZFC if ZFC is consistent. Bloom's catalog labels the
+problem open.
 
 **Source.** [erdosproblems.com/597](https://www.erdosproblems.com/597), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #597,
@@ -70,27 +71,42 @@ of the second. Li's development assumes the negative biclique relation.
 
 ## Current assessment
 
+The red set must have inherited order type $\omega_1\cdot\omega$.
+A blue copy is an injection preserving edges. Extra blue edges are
+allowed, and the copy has no order constraint.
+
 For the first question,
 [[problems/set_theory/E0597/claims/2026_11_12_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim a negative answer even for a connected bipartite graph of diameter
-at most three. Their blue graph joins strictly nested intervals. They
-argue that every set of type $\omega_1\omega$ contains a blue edge and
-every nonempty induced subgraph has a vertex of at most countable degree.
-This would exclude a tree with $\aleph_1$ children at each vertex.
-[[problems/set_theory/E0597/claims/2026_12_03_yu|Yu's counterexample]]
-instead uses an enumeration increasing within each row to bound the rank
-of any blue rooted copy by its starting row.
+give a connected bipartite counterexample of diameter at most three.
+Their blue graph joins strictly nested intervals. Every set of type
+$\omega_1\omega$ contains a blue edge, yet every nonempty induced
+subgraph has a vertex of at most countable degree. This excludes a
+tree with $\aleph_1$ children at each vertex. Two additional vertices
+in the target give the diameter bound while preserving both exclusions.
+[[problems/set_theory/E0597/claims/2026_12_03_yu|Yu's proposed counterexample]]
+uses an enumeration increasing within each row to bound the rank of any
+blue rooted copy by its starting row.
 
-For finite $G$ the November paper claims a fixed $K_4$-free graph
-omitted under the continuum hypothesis. Under Martin's axiom for
-$\aleph_1$ dense sets, Baumgartner's positive partition relation would
-give every finite graph. Together these give the paper's
-[[../library/set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/corollary_1_3|independence claim]]
-assuming ZFC is consistent.
+Howe, Huffman, Kohlmeyer and Kruer fix one finite $K_4$-free graph
+$H_0$ in ZFC. Under the continuum hypothesis the relation fails for $H_0$.
+Martin's axiom for $\aleph_1$ dense sets gives the relation for every
+finite graph by Baumgartner's partition theorem. If ZFC is consistent,
+the
+[[../library/set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/corollary_1_3|two independence conclusions]]
+apply to the universal finite question and to the single assertion for
+$H_0$. Some individual finite targets are already settled in ZFC.
 
-The sources checked on 2026-12-20 include Formal Conjectures, the authors'
-repository and prize submission, Hexagon, Zenodo and Palomar. The new
-proofs were not independently reviewed here. No Lean proof was rebuilt.
+Plasma AI accepted the four authors' written proof of 12 November 2026
+after
+[[problems/set_theory/E0597/claims/evidence/verify/whole_claim/report|independent mathematical review]]
+and a separate
+[[problems/set_theory/E0597/claims/evidence/verify/whole_claim/grade|grade]]
+on 22 December 2026. The review checked Baumgartner's result as stated
+by Chen, Garti and Weinert and the relative consistency inputs in
+Neeman's notes. Baumgartner's chapter and the cited theorem number
+were unavailable for direct checking. Sources read on 20 December 2026 include
+Formal Conjectures, the authors' repository and prize submission,
+Hexagon, Zenodo and Palomar. No Lean proof was rebuilt.
 
 ## Known Results
 
@@ -127,6 +143,9 @@ author-recorded research relating this question to
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/set_theory/baumgartner_1989_remarks_partition_ordinals/_index|baumgartner_1989_remarks_partition_ordinals]]
+- [[../library/set_theory/baumgartner_1989_remarks_partition_ordinals/main_theorem|baumgartner_1989_remarks_partition_ordinals / main_theorem]]
+- [[../library/set_theory/chen_2018_cardinal_characteristics_continuum_partitions/_index|chen_2018_cardinal_characteristics_continuum_partitions]]
 - [[../library/set_theory/erdos_1987_problems_finite_infinite_graphs/_index|erdos_1987_problems_finite_infinite_graphs]]
 - [[../library/set_theory/erdos_1987_problems_finite_infinite_graphs/problem_3|erdos_1987_problems_finite_infinite_graphs / problem_3]]
 - [[../library/set_theory/garti_2025_problem_erdos_hajnal/_index|garti_2025_problem_erdos_hajnal]]

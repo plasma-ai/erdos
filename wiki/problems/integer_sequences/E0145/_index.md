@@ -2,14 +2,16 @@
 name: problems/integer_sequences/E0145
 title: Problem 145
 desc: |
-  Asks whether the average of the $\alpha$-th powers of the gaps between
-  consecutive squarefree numbers up to $x$ has a limit for every $\alpha\geq0$.
+  For every real $\alpha\ge0$, the sum of the $\alpha$-th powers of the
+  gaps between consecutive squarefree numbers with left endpoint at most
+  $x$, divided by $x$, has a finite limit.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # Problem 145
@@ -29,12 +31,11 @@ $$
 
 exists?
 
-**Status.** Peilin Liu claims the limit exists for every real $\alpha\ge0$.
-Max Guillabert, the account `dumbjack`, An Xiru and JenW1N claim the
-same result in Lean. Andrew V. Sutherland's edition of the
-Alpöge–Anonymous–Claude proofs also claims the full result. Chan proved
-the range $0\le\alpha<3.75$ unconditionally. Granville proved the result
-for all $\alpha\ge0$ assuming the abc conjecture.
+**Status.** Yes. The
+[[problems/integer_sequences/E0145/claims/2026_12_13_dumbjack|Lean proof]]
+posted by `dumbjack` gives a finite limit for every real $\alpha\ge0$.
+It formalizes Andrew Granville's implication from abc and supplies the
+hypothesis using OpenAI's Lean proof of the required abc bound.
 
 **Source.** [erdosproblems.com/145](https://www.erdosproblems.com/145), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #145,
@@ -76,8 +77,10 @@ which tags `erdos_145` research open and its variants `le_two`, `le_three` and
 `lt_eleven_thirds` research solved, each citing the source erdosproblems.com
 credits (for `le_three` erdosproblems.com's [Ho73] key, the symposium paper, not
 the Canadian Journal paper on Hooley's claim page), every proof a `sorry` and no
-`formal_proof` attribute. The December 2026 claims concern separate Lean
-developments. Liu's formalization states the single-gap limit. Sutherland's
+`formal_proof` attribute. The
+[[../library/integer_sequences/dumbjack_2026_erdos_145_lean/moments_converge|registered theorem]]
+includes the gap crossing $x$ and divides by the real number $x$.
+Liu's separate formalization states the single-gap limit. Sutherland's
 bridge supplies the zero exponent and real cutoffs. Conjectures.io reports
 a check of JenW1N's proof but did not display its source.
 
@@ -91,20 +94,28 @@ $\alpha<3.75$ includes the earlier ranges of Erdős, Hooley and Huxley and
 the intermediate exponents $29/9$, $43/13$ and $59/16$ credited in Chan's
 introduction to Filaseta, Filaseta and Trifonov, and Huxley respectively.
 
-The claims extending the range through $3.75$ and beyond include several
-adaptations of Granville's argument. Liu, Guillabert, `dumbjack` and An
-use unrefereed abc or radical estimates from OpenAI to control large prime
-squares in short intervals. Sutherland uses an estimate in the separate
+The proof posted by `dumbjack` uses the constant form of abc to control
+large gaps. Its conclusion gives existence for each fixed exponent
+without specifying the limit. Peilin Liu's earlier note claims a formula
+for joint moments in short intervals. Liu, Max Guillabert and An Xiru
+use unrefereed estimates from OpenAI to control large prime squares in
+short intervals. Andrew V. Sutherland uses an estimate in the separate
 Alpöge–Anonymous–Claude development. The inputs to JenW1N's proof are
-unknown. Convergence for every positive exponent would also answer the
-first question of [[problems/integer_sequences/E0208/_index|Problem 208]].
-At $x=s_n$ the single term $(s_{n+1}-s_n)^{1/\epsilon}$ would be
-$O_\epsilon(s_n)$.
+unknown.
 
-The reading covers the classical abstracts, Chan's introduction and theorem,
-the Erdős card, and the cited notes, Lean statements and records through
-2026-12-20. For JenW1N only the displayed target and report were available.
-No proof was independently checked or replayed here.
+Convergence for every positive exponent also gives the first bound in
+[[problems/integer_sequences/E0208/_index|Problem 208]]. Fix $\epsilon>0$
+and take $\alpha=1/\epsilon$ and $x=s_n$. Since the summands are
+nonnegative, the last term satisfies
+
+$$
+(s_{n+1}-s_n)^{1/\epsilon}
+\le\sum_{s_j\le s_n}(s_{j+1}-s_j)^{1/\epsilon}\ll_\epsilon s_n.
+$$
+
+Thus $s_{n+1}-s_n\ll_\epsilon s_n^\epsilon$. As the author-recorded
+[[research/covering_prime_interfaces/density_quantifiers|comparison]]
+notes, this argument gives no logarithmic bound.
 
 ## Known Results
 
@@ -124,7 +135,7 @@ No proof was independently checked or replayed here.
 - [[problems/integer_sequences/E0145/claims/2026_12_13_guillabert|Guillabert, 13 December]]
   claims a summable bound for the weighted gap frequencies in Lean.
 - [[problems/integer_sequences/E0145/claims/2026_12_13_dumbjack|The proof posted by dumbjack, 13 December]]
-  claims the full result using the constant form of abc.
+  proves convergence for every $\alpha\ge0$ using the constant form of abc.
 - [[problems/integer_sequences/E0145/claims/2026_12_13_an|An, 13 December]]
   claims a uniform tail estimate for every integer moment.
 - [[problems/integer_sequences/E0145/claims/2026_12_15_jenw1n|JenW1N, 15 December]]
@@ -132,8 +143,6 @@ No proof was independently checked or replayed here.
 - [[problems/integer_sequences/E0145/claims/2026_12_16_alpoge_claude|Alpöge–Anonymous–Claude, 16 December]]
   is the source of a claimed rate uniform in bounded positive orders.
   Sutherland's bridge treats order zero and real cutoffs.
-
-The author-recorded [[research/covering_prime_interfaces/density_quantifiers|density and threshold comparison]] gives the precise implication of the available density or bound, with its remaining uniformity gap. It does not change the problem's standing.
 
 <!-- BEGIN problem library links -->
 

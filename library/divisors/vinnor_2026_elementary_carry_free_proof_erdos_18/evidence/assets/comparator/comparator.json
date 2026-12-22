@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos18.PrimeFieldMain",
+  "theorem_names": [
+    "Erdos18.erdos18_alpha3_loglog1",
+    "Erdos18.erdos18_alpha5"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:53:37Z
 ---
 
 # problems/integer_sequences/E0873/claims
@@ -32,8 +32,9 @@ $F(A,X,k)<X^\epsilon$), so it does not count toward the problem's standing.
 Kenta Kitamura's Lean development, made with ChatGPT and OpenAI Codex, claims
 that no sequence does.
 
-[[problems/integer_sequences/E0873/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims that for every positive exponent one block length
-works for every increasing sequence and all positive thresholds.
+[[problems/integer_sequences/E0873/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu proves in Lean that for each positive exponent one block
+length works for all strictly increasing sequences of positive
+integers and all positive real thresholds.
 
 [[problems/integer_sequences/E0873/claims/2026_12_15_kahlio|2026_12_15_kahlio]]: The account kahlio claims a Lean proof of the consecutive lcm bound
 for every positive exponent and every positive threshold.

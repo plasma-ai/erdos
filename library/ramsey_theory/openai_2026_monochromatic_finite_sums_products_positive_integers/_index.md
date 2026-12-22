@@ -1,13 +1,12 @@
 ---
 name: ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers
 desc: |
-  Claims Hindman's finite sums-and-products conjecture, Problem 172: every
-  finite coloring of the positive integers contains, for each m, an m-element
-  set whose nonempty subset sums and subset products share one color; argued
-  by a weighted count with nilsequence models and nilpotent recurrence.
+  OpenAI proves Hindman's finite sums and products conjecture for
+  every finite coloring of the positive integers. The manuscript
+  also states stronger separation and distinctness conclusions.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-12-05T02:20:36Z
+updated: 2026-12-22T05:33:55Z
 ---
 
 # ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers
@@ -56,20 +55,18 @@ own README carries only the title, author ("OpenAI"), date and the citation
 block above; it adds no sentence about human assistance or verification. The PDF
 names no individual author, carries no arXiv identifier and no journal, and
 attributes nothing beyond the author line "OpenAI". No refereed publication,
-arXiv version or independent review of the manuscript is recorded here, and
-nothing on this card is independently reviewed.
+arXiv version or independent review of the written proof is recorded here.
 
-Formalization: the release's Lean catalogue (`lean/formalization.yaml`)
-lists no entry for this manuscript or its family, and the release has no
-`lean/docs` page for the family. The release's Lean tree at adc7f1241 has
-no catalog entry or comparator challenge for the manuscript but holds
-`lean/OAI/Combinatorics/SumProduct/Alignment/` (259 files, no `sorry`,
-imported by the root module), whose top declaration
-`SourceRawMenu.alignment` states and proves Principle 2.4 (Alignment) and
-not Theorem 1.1, the Prediction Principle (Principle 2.3) or the deduction
-of Section 2.5, as the
-[[../wiki/problems/ramsey_theory/E0172/claims/2026_10_06_openai|claim page]]
-also reads it; nothing built or audited.
+**Formalization.** The release's Lean catalog (`lean/formalization.yaml`)
+has no entry or Comparator challenge for this manuscript. Its
+`lean/OAI/Combinatorics/SumProduct/Alignment/` development (259 files)
+includes `SourceRawMenu.alignment` for Principle 2.4. The Lean tree
+omits the Prediction Principle and the final deduction. Yao Xu's
+[[ramsey_theory/xu_2026_hindman_sums_products_lean_4/hindman_finite_sums_products|separate Lean proof]]
+uses the release's alignment and cyclic inverse theorems. The
+[[ramsey_theory/xu_2026_hindman_sums_products_lean_4/evidence/verify/replay_receipt|kernel replay]]
+and [[ramsey_theory/xu_2026_hindman_sums_products_lean_4/evidence/verify/statement_fidelity/grade|graded statement review]]
+cover the finite common-color conclusion only.
 
 Companions: the release groups this manuscript alone in its family
 (Hindman's finite sums and products conjecture); no companion, alternate
@@ -80,8 +77,8 @@ and 2.4, Lemma 2.5 and Corollary 2.6, read clause by clause in the TeX
 source (`main.tex`, `sections/01_introduction.tex` lines 13--47,
 `sections/02_framework.tex` lines 58--232, 258--263 and 407--420); the
 statements of the lemmas and propositions of Sections 3--8 were read, and the
-proofs were read for their structure only and no step was checked; nothing here
-is independently reviewed.
+proofs were read for structure only. The written arguments remain
+unchecked.
 
 ## Contents
 
@@ -260,20 +257,14 @@ PDF, its README and the TeX source; there is no verification folder.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: claimed resolution of
-  the whole problem in the affirmative. Theorem 1.1 for each $m$ gives an
-  $m$-element set whose sums and products of distinct elements are one color,
-  which is the problem's statement as its page reads it (Hindman's conjecture
-  in Alweiss's form), with the singletons included; Corollary 1.2 adds that
-  the sums and products are pairwise distinct apart from the elements
-  themselves, and Corollary 2.6 a finite-interval form without an estimate.
-  The claim is unverified here: the proof was read for structure only, and
-  the page's status rests on acceptance evidence, not on this card.
-- [[ramsey_theory/alweiss_2023_monochromatic_sums_products_over/conjecture_1_1|Alweiss, Conjecture 1.1]]:
-  Theorem 1.1 is the statement of that conjecture (every $n\ge2$ there, every
-  $m\ge1$ here), which the library page records as open; the manuscript
-  claims to prove it, unverified here.
-- [[ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/question_3_3|Hindman 1980, Question 3.3]]:
-  Theorem 1.1 with $m=k$ is a claimed affirmative answer to that question for
-  every $k$ and $r$; the manuscript cites the paper for the infinite
-  counterexample and does not cite the question itself. Unverified here.
+- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]] is settled by the
+  common-color clause of Theorem 1.1. The
+  [[../wiki/problems/ramsey_theory/E0172/claims/2026_10_06_openai|accepted claim]]
+  covers all nonempty subsets, including singletons. The additional
+  separation in (1.1), the count in Corollary 1.2 and the finite
+  interval in Corollary 2.6 lie outside the verified statement.
+- [[ramsey_theory/alweiss_2023_monochromatic_sums_products_over/conjecture_1_1|Alweiss, Conjecture 1.1]]
+  asks for the same common color for each $n\ge2$.
+- [[ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/question_3_3|Hindman 1980, Question 3.3]]
+  has an affirmative answer by taking $m=k$. The manuscript cites the
+  paper for the infinite counterexample.

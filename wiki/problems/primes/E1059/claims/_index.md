@@ -4,16 +4,15 @@ desc: The 1 claim page of Problem 1059, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # problems/primes/E1059/claims
 
 [[problems/primes/E1059/_index|..]]
 
-[[problems/primes/E1059/claims/2026_09_05_land|2026_09_05_land]]: Johan Land's AI-assisted manuscript, a pending tab claim, asserts that for
-$o(\log X)$ shifts in $[1,X]$ some prime in $(2X,3X]$ avoids them all by
-composite differences. It deduces that there are infinitely many primes $p$
-with $p-k!$ composite for every $k!<p$.
+[[problems/primes/E1059/claims/2026_09_05_land|2026_09_05_land]]: Johan Land proves that for every sufficiently large $m$ a prime
+in $(2m!,3m!]$ has composite difference from every smaller
+factorial, by a theorem allowing $o(\log X)$ prescribed shifts.
 
 ***

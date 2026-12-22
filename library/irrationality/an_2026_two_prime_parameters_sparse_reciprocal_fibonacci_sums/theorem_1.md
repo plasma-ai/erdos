@@ -2,10 +2,10 @@
 name: irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_1
 title: Theorem 1
 desc: |
-  An claims that $\sum_i1/F_{n_i}$ is irrational for every positive integer
-  sequence with $n_{i+1}\ge c n_i$ for some fixed $c>1$.
+  An proves that $\sum_i1/F_{n_i}$ is irrational for every infinite sequence
+  of positive integers with $n_{i+1}\ge c n_i$ for some fixed $c>1$.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T02:19:40Z
 ---
 
 ***
@@ -34,9 +34,12 @@ in one direction. In the other, an index of zero would give a zero
 quotient in Lean, contradicting the lower bound. The extra integer
 $q$ with $c^q\ge2$ in `Sparse` is obtained from $c>1$.
 
-**Read status.** Claims checked. The printed statement, expansion,
-descent and Section 5 were read, as were the main Lean file and definitions
-in `Digits.lean` and `Lattice.lean`. No build or replay was made.
+**Read status.** Proof verified for the written theorem. The
+[[../wiki/problems/irrationality/E0267/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks Lemmas 3 and 4, Propositions 5 and 6 and the final descent. It
+derives the prime bound in Proposition 5 directly. Section 5, the main
+Lean file and definitions in `Digits.lean` and `Lattice.lean` were read
+without a build or replay.
 
 **Bears on.**
 

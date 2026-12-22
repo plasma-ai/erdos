@@ -19,7 +19,7 @@ links:
 - url: https://users.renyi.hu/~p_erdos/1982-01.pdf
   kind: paper
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-05T03:09:03Z
+updated: 2026-12-22T05:19:28Z
 ---
 
 ***
@@ -45,9 +45,9 @@ which is the question the problem asks. The paper is carded at
 The proceedings carry no finer date than the year, by which this page is named.
 
 **Covers.** The order of magnitude only: a constant $c$ with
-$f(n)-2n\sim cn/\log n$, if one exists, lies in $[c_1,c_2]$. Neither its
-existence nor its value is settled; the pending full claim
-[[problems/factorials_binomials/E0390/claims/2026_07_18_wang|Wang 2026]] asserts
+$f(n)-2n\sim cn/\log n$, if one exists, lies in $[c_1,c_2]$. The paper leaves
+existence and the exact value open.
+[[problems/factorials_binomials/E0390/claims/2026_07_18_wang|Wang 2026]] establishes
 both, and the pending partial claim
 [[problems/factorials_binomials/E0390/claims/2026_05_02_mausberg|Mausberg 2026]]
 raises the lower constant.

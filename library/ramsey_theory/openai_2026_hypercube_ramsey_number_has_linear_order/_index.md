@@ -1,24 +1,21 @@
 ---
 name: ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order
 desc: |
-  A 172-page manuscript of the OpenAI mathematics release claiming that the
-  two-color Ramsey number of the n-dimensional hypercube is at most C 2^n for
-  an absolute constant C, by a contradiction argument along a counterexample
-  sequence that forces density discrepancy and then embeds the cube through
-  patch tilings and Hall matchings; the claimed resolution of Problem 181.
+  OpenAI's manuscript gives a linear bound for the two-color Ramsey
+  number of the hypercube. The argument uses discrepancy estimates,
+  tilings by subcubes and Hall matchings. Yao Xu formalized the bound.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:50:13Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order
 
 [[ramsey_theory/_index|..]]
 
-[[ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/theorem_1_1|theorem_1_1]]: The linear upper bound for the two-color Ramsey number of the hypercube,
-claimed by the OpenAI release through a contradiction along a counterexample
-sequence, discrepancy reductions and a patch tiling closed by Hall
-matchings; the claimed resolution of Problem 181.
+[[ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/theorem_1_1|theorem_1_1]]: OpenAI's Theorem 1.1 bounds the two-color Ramsey number of the
+$n$-dimensional cube by $C2^n$ with a single positive constant
+for every $n\ge0$. Yao Xu proved the bound in Lean.
 
 ***
 
@@ -52,14 +49,14 @@ in the release adds nothing beyond the title, the author line "OpenAI", the date
 and the citation block; the title page names no person. These sentences are
 recorded here as the source's historical attestations of its own provenance, not
 as this corpus's review. No refereed publication, no arXiv version and no
-independent review of the manuscript is recorded here, and nothing on this card
-is independently reviewed.
+independent review of the written proof is recorded here.
 
-Formalization: the release lists none for this manuscript. Its catalog
-`lean/formalization.yaml` carries no entry naming it and
-there is no Lean page for it. This is read statically
-from the release's catalog; nothing was built, replayed or audited here, and
-no Lean file is a proof of an Erdős problem here.
+**Formalization.** The release's `lean/formalization.yaml` carries no
+entry for the manuscript. Its
+[hypercube module](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Ramsey/Hypercube.lean)
+supplies the elementary bounds and Lemma 2.1. Yao Xu's
+[[ramsey_theory/xu_2026_hypercube_ramsey_number_has_linear_order_lean_4/erdos_181|separate Lean proof]]
+uses this module and proves Theorem 1.1.
 
 The release groups this manuscript alone, under the title "The hypercube
 Ramsey conjecture"; it has no companion manuscript in the release.
@@ -84,8 +81,8 @@ in the files `sections/04-bias-versus-purity-at-power-widths.tex`,
 `sections/13-patch-tiling-under-9.tex`, `sections/15-high-modes-of-the-tiling.tex`
 and `sections/18-late-dynamics-and-its-transfer-problem.tex`, the last with
 its paragraph "Conclusion of Theorem 1.1"); the proofs in Sections 3--18 (about
-155 pages) were read for their structure only and no step was checked; nothing
-here is independently reviewed.
+155 pages) were read for their structure only. The verification of
+Xu's Lean proof covers the upper bound in Theorem 1.1.
 
 ## Contents
 
@@ -106,10 +103,9 @@ necessarily induced, copy of $H$.
   necessary condition; records the two-block lower bound
   $R(Q_n)\ge3\cdot2^{n-1}-1$ (blocks of sizes $2^n-1$ and $2^{n-1}-1$, red
   inside, blue across; cited to the introduction of Conlon, Fox, Lee and
-  Sudakov 2016 and verified in two sentences), so that, the manuscript
-  concludes, the claimed theorem would determine the order of $R(Q_n)$; and
-  says the theorem "gives no numerical value for $C$ and does not determine
-  whether $R(Q_n)/2^n$ converges" (p. 2). The historical
+  Sudakov 2016 and verified in two sentences). Together the bounds give
+  $R(Q_n)=\Theta(2^n)$. The theorem "gives no numerical value for $C$ and
+  does not determine whether $R(Q_n)/2^n$ converges" (p. 2). The historical
   survey lists Chvátal--Rödl--Szemerédi--Trotter 1983 and Lee 2017 (linear
   Ramsey numbers for fixed maximum degree or degeneracy, with constants that
   may grow with $n$ for the cube), Beck 1983, Graham--Rödl--Ruciński 2001
@@ -245,16 +241,15 @@ directory and no `verification/` folder.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0181/_index|Problem 181]]: claimed resolution.
-  Theorem 1.1 asserts $R(Q_n)\le C2^n$ for every $n\ge0$ with an absolute
+- Theorem 1.1 settles [[../wiki/problems/ramsey_theory/E0181/_index|Problem 181]].
+  It gives $R(Q_n)\le C2^n$ for every $n\ge0$ with an absolute
   constant $C$, which is the problem's statement $R(Q_n)\ll2^n$. The
   manuscript's abstract calls it "the hypercube Ramsey conjecture of Burr and
   Erdős" (p. 1) while its Section 1.1 says Burr and Erdős asked the
   question; the page records that the 1975 source poses it as a test case and
   that Erdős in 1981 expected it to fail. Beside the trivial lower bound $2^n$
   the page records the two-block bound $R(Q_n)\ge3\cdot2^{n-1}-1$, which
-  the manuscript's Section 1.1 states and proves, so that the claimed theorem
-  gives $R(Q_n)=\Theta(2^n)$; the manuscript says the theorem gives no value
-  of $C$ and does not decide whether $R(Q_n)/2^n$ converges. The manuscript
-  names no Erdős problem number. The claim is unverified here; the page's
-  status rests on acceptance evidence.
+  the manuscript's Section 1.1 proves for $n\ge1$. Together the bounds
+  give $R(Q_n)=\Theta(2^n)$. The theorem gives no value of $C$ and
+  does not decide whether $R(Q_n)/2^n$ converges. The manuscript
+  names no Erdős problem number.

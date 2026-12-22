@@ -2,15 +2,17 @@
 name: problems/primes/E1139
 title: Problem 1139
 desc: |
-  Asks whether the sequence $u_1<u_2<\cdots$ of integers with at most two prime
-  factors has $\limsup (u_{k+1}-u_k)/\log k=\infty$.
+  The increasing sequence $u_1<u_2<\cdots$ of positive integers with at
+  most two prime factors counted with multiplicity satisfies
+  $\limsup (u_{k+1}-u_k)/\log k=\infty$.
 tags:
 - Number theory
 - Primes
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:05:49Z
 ---
 
 # Problem 1139
@@ -33,16 +35,13 @@ sequence consists of $1$, the primes and the products of two primes, equal
 or not. This is how the OEIS sequence A037143 that erdosproblems.com links and
 the [formal-conjectures
 statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1139.lean)
-($\Omega(n)\le2$) read the wording, and the claimed construction uses it,
-counting a forced square factor $p^2$ as two prime factors.
+($\Omega(n)\le2$) read the wording. A forced square factor $p^2$ counts
+as two prime factors.
 
-**Status.** [[problems/primes/E1139/claims/2026_06_19_price|Liam Price]]
-(with GPT Pro) and
-[[problems/primes/E1139/claims/2026_10_05_xu|Linmiao Xu]] claim an
-affirmative answer using the Green--Tao theorem on linear forms in primes.
-[[problems/primes/E1139/claims/2026_11_24_lee|Bruce Lee]] claims the same
-result using elementary sieve estimates. Bloom's catalog labeled the problem
-OPEN (page last edited 23 January 2026).
+**Status.** Yes.
+[[problems/primes/E1139/claims/2026_11_24_lee|Bruce Lee's Lean proof]]
+shows unconditionally that for every $B>0$ infinitely many consecutive
+gaps $u_{k+1}-u_k$ exceed $B\log k$. It uses elementary sieve estimates.
 
 **Source.** [erdosproblems.com/1139](https://www.erdosproblems.com/1139),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1139,
@@ -50,21 +49,34 @@ https://www.erdosproblems.com/1139.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1139.lean).
-Xu's Lean theorem takes the linear-forms estimate as a hypothesis.
-Lee's development imports only Mathlib.
+[[../library/primes/lee_2026_erdos_problem_1139_unbounded_gaps/erdos_1139|Lee's theorem]]
+enumerates the sequence from index zero, so its denominator at index $k$
+is $\log(k+1)$. It imports only Mathlib. Xu's Lean theorem for the
+infinite limsup takes an estimate for linear forms in primes as a
+hypothesis.
 
 ## Current assessment
 
-The erdosproblems.com formulation (accessed 2026-09-04; thread accessed
-2026-10-07) asks whether the gaps between consecutive integers with at most two
-prime factors exceed every constant multiple of $\log k$ infinitely often, $k$
-the index; erdosproblems.com states the problem without commentary. Price's
-claim is the only entry on the erdosproblems.com proof-claims tab, and its page
-records the route (a Chinese-remainder modulus making $N+n$ have at least three
-prime factors for every offset $n\le Y$, with the Green--Tao theorem on linear
-equations in primes behind the covering) and its standing: a thread comment
-reports a screening check with no issues found, which is not a review, and
-erdosproblems.com did not accept it.
+For each $0<\eta\le1$, Lee's proof constructs arbitrarily long intervals
+$(N,N+y]$ with $N\ge y$ and $\log(N+1)\le\eta y$ that contain no term
+of the sequence. It chooses residues for small primes by averaging, uses
+a second moment estimate for groups of larger primes and assigns a prime
+square to each remaining offset. The Chinese remainder theorem then gives
+each integer in the interval a proper divisor with two prime factors.
+The remaining cofactor supplies at least a third.
+
+Take $k$ with $u_k\le N<u_{k+1}$. Then $u_{k+1}>N+y$ and
+$k\le u_k\le N$. For $k\ge2$ the gap divided by $\log k$ therefore
+exceeds $1/\eta$. The indices are unbounded since $N\ge y$ and $y$
+can be arbitrarily large.
+
+## Other approaches
+
+[[problems/primes/E1139/claims/2026_06_19_price|Liam Price]]
+(with GPT Pro) claims the same answer in the only entry on the
+erdosproblems.com proof-claims tab. The argument uses the Green--Tao
+theorem on linear forms in primes to count prime patterns for a covering
+that forces at least three prime factors at every offset.
 
 Linmiao Xu's Lean development, registered in the Palomar registry on 6
 October 2026 and recorded on
@@ -87,15 +99,7 @@ the limsup is at least some $A>1$, by extending the double covering of
 [[problems/integer_sequences/E0689/_index|Problem 689]]. The registry's
 comparison for Xu covers only the unconditional theorems.
 
-Lee's
-[[../library/primes/lee_2026_erdos_problem_1139_unbounded_gaps/erdos_1139|construction]]
-also uses the Chinese remainder theorem. It chooses small-prime residues
-by averaging, treats groups of larger primes by a second moment estimate
-and assigns a prime square to each remaining offset. The aim is to give
-each integer in the interval a proper divisor with two prime factors.
-Palomar's challenge for Lee includes the infinite limsup.
-
-The thread also holds proposals that are not claims and have no claim page.
+The erdosproblems.com thread (accessed 2026-10-07) also holds proposals.
 A comment of 2026-01-24 reports that a literature search found no nontrivial
 lower bound for the gaps. Przemek Chojecki's posts of 26 to 28 January 2026
 propose a route through Maynard's form of the Erdős--Rankin construction,
@@ -108,12 +112,6 @@ author replied that they would concentrate on proving it, so no complete
 proof was claimed and the note has no claim page. A covering-reduction
 framework posted on 2026-04-29 isolates a sparse multi-covering statement as
 the open technical point and claims no proof.
-
-**Search scope.** The erdosproblems.com problem page, its thread and its
-proof-claims tab, and the formal-conjectures statement file at the pinned
-commit. The two Palomar entries and the corresponding Lean developments
-were also consulted, Lee's on 20 December 2026. Neither Lean proof was
-replayed here. There was no wider literature survey.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

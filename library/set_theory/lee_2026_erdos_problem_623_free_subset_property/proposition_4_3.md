@@ -6,7 +6,7 @@ desc: |
   property FS_mu(kappa, lambda) for maps on finite sets is equivalent to
   Koepke's free-subset property Fr_mu(kappa, lambda) for structures.
 created: 2026-10-08T15:34:40Z
-updated: 2026-10-08T15:34:40Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -53,15 +53,16 @@ $F(A)=\kappa\cap\mathcal S[A]$, which has size at most $\mu$ because
 $\mu$ is infinite and there are at most $\mu$ terms over a finite set; an
 $F$-free set is free in $\mathcal S$ because membership in a generated
 substructure is witnessed by a finite set. From $\mathrm{Fr}_\mu$
-(pp. 4--5): list each $F(A)$ as $e_i(A)$, $i<\mu$, and build on
+(pp. 4--5): cover each $F(A)$ by a family $e_i(A)$, $i<\mu$, and build on
 $\kappa$ the structure with the $n$-ary operations
 $g_{n,i}(x_0,\dots,x_{n-1})=e_i(\{x_0,\dots,x_{n-1}\})$ and the unary
 operations $h_i(x)=e_i(\varnothing)$; a subset of size $\lambda$ of a free
 set in it is $F$-free.
 
-**Read depth.** Claims checked: Definitions 4.1 and 4.2 and the statement
-were read clause by clause on pp. 3--4. The proof on pp. 4--5 was read, not
-checked here.
+**Read depth.** Proof verified for Proposition 4.3. The
+[[../wiki/problems/set_theory/E0623/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks the definitions and both directions on pp. 3–5, including term
+values outside $\kappa$ and the unary operations for the empty input.
 
 ## Dependencies
 

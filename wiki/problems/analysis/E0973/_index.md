@@ -7,10 +7,11 @@ desc: |
   $\lvert\sum_iz_i^k\rvert<C^{-n}$ for all $2\leq k\leq n+1$.
 tags:
 - Analysis
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # Problem 973
@@ -29,17 +30,11 @@ $$
 \max_{2\leq k\leq n+1}\left\lvert \sum_{1\leq i\leq n}z_i^k\right\rvert < C^{-n}?
 $$
 
-**Status.** Claimed: two pending full claims, by Luo, Yang and Zhu and by Tan,
-Wang, Huang and Chen, each claim that no such constant $C$ exists. The
-erdosproblems.com proof-claims tab carries one full proof claim, filed 15 July
-2026 by Luo, Yang and Zhu, who name GPT 5.6 Sol Pro on the tab. The
-erdosproblems.com label was unchanged (OPEN; page last edited 23 January 2026,
-before the claim). The formal-conjectures statement file marks the problem
-research solved, citing their preprint. The pending claims, both negative
-answers, are
-[[problems/analysis/E0973/claims/2026_07_15_luo_yang_zhu|the page of Luo, Yang and Zhu]]
-and
-[[problems/analysis/E0973/claims/2026_08_03_tan_wang_huang_chen|the page of Tan, Wang, Huang and Chen]].
+**Status.** No.
+[[problems/analysis/E0973/claims/2026_07_15_luo_yang_zhu|Luo, Yang and Zhu]]
+show that for each fixed $C>1$ and all sufficiently large $n$, the
+maximum exceeds $C^{-n}$ for every tuple with $|z_j|\ge1$, even without
+$z_1=1$.
 
 **Source.** [erdosproblems.com/973](https://www.erdosproblems.com/973), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #973,
@@ -74,35 +69,30 @@ least one. Turturean's unpublished manuscript of April 2026
 (<https://github.com/davidturturean/erdos-973>), which Luo, Yang and Zhu cite,
 claims that the normalized infimum of the maximum is at least
 $\exp(-(0.0597505\ldots+o(1))n)$, so that any admissible constant would satisfy
-$C\le 1.06157\ldots$; the closing paragraph of its verification appendix records
-a remaining gap in the proof of its numerical lemma, which the first version of
-Tan, Wang, Huang and Chen also notes; it has not been reviewed, the
-erdosproblems.com thread and proof-claims tab do not carry it, and, as a bound
-that both negative answers below supersede, it is recorded here in prose and has
-no claim page. Two preprints answer the question negatively. Luo, Yang and Zhu
-prove that the maximum exceeds $e^{-\lambda n}$ for every fixed $\lambda>0$ once
-$n$ is large, so the $n$th root of the optimal maximum tends to $1$; Tan, Wang,
-Huang and Chen prove the sharper bound $\exp(-(1+o(1))\sqrt n\log n)$ (in the
-third version of their preprint; the first gave a bound with exponent of order
-$n^{2/3}(\log n)^{2/3}$) through a residual bound for polynomials with zeros in
-the closed unit disk. Both are recorded as pending full claims on
-[[problems/analysis/E0973/claims/2026_07_15_luo_yang_zhu|the page of Luo, Yang and Zhu]]
-and
-[[problems/analysis/E0973/claims/2026_08_03_tan_wang_huang_chen|the page of Tan, Wang, Huang and Chen]];
-neither is refereed, erdosproblems.com has neither changed its label nor
-credited either paper, and the proofs have not been checked. The frontmatter's
-standing derives from these two agreeing pending claims.
+$C\le 1.06157\ldots$. Its verification appendix records a gap in the proof
+of its numerical lemma, also noted in the first version of the paper by
+Tan, Wang, Huang and Chen.
 
-No Lean proof of the statement has been built or audited here, so neither claim
-lists formalized evidence. The claimants' repository checks supporting
-identities and the final contradiction but not the theorem, as its README says
-and a thread comment notes, and is recorded as code on their page; the
-formal-conjectures file marks the problem research solved with the answer no on
-the strength of the preprint, which is a statement file and no formalization;
-and Linmiao Xu's Lean development, registered in the Palomar registry on 20
-September 2026 and following the method of Tan, Wang, Huang and Chen, is linked
-from their page as a formalization with the registry's own caveats, not built
-here. The search scope is the erdosproblems.com page, its thread and
-proof-claims tab, the two arXiv records, the formal-conjectures file, the
-claimants' repository and the Palomar record; no wider literature search was
-made.
+**The exterior bound.** For every fixed $\lambda>0$ the maximum exceeds
+$e^{-\lambda n}$ for all large $n$. Thus its infimum has $n$th root
+tending to one with or without $z_1=1$. Plasma AI's
+[[problems/analysis/E0973/claims/2026_07_15_luo_yang_zhu|reconstruction]]
+combines Luo, Yang and Zhu's normal-family argument with the residual
+polynomial $F'-F'(0)F$ of Tan, Wang, Huang and Chen, where
+$F(t)=\prod_j(1-z_jt)$.
+Exponential smallness of the power sums would make $F'/(nF)$ approach a
+constant along a subsequence on a disk outside the unit circle. Any
+locally uniform limit on $|t|>1$ would then vanish throughout that region.
+Yet $F'/(nF)$ integrates to $2\pi i$ around $|t|=2$ for every $n$.
+
+[[problems/analysis/E0973/claims/2026_08_03_tan_wang_huang_chen|Tan, Wang, Huang and Chen]]
+claim the sharper lower bound $\exp(-(1+o(1))\sqrt n\log n)$ in the
+third version of their preprint. Their claim rests on a lower bound for
+the normalized residual of polynomials with constant term one and all
+zeros in the closed unit disk.
+The negative answer above requires no such estimate.
+
+The search covered the erdosproblems.com page, thread and proof-claims
+tab, both arXiv records, the formal-conjectures file, Luo, Yang and Zhu's
+code and the Palomar record of Linmiao Xu's Lean proof. No Lean proof
+was built or audited here.

@@ -1,24 +1,27 @@
 ---
 name: problems/analysis/E1117/claims
-desc: The 2 claim pages of Problem 1117, one per claimant's result; the problem's standing derives from them.
+desc: The 3 claim pages of Problem 1117, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # problems/analysis/E1117/claims
 
 [[problems/analysis/E1117/_index|..]]
 
-[[problems/analysis/E1117/claims/1968_01_01_herzog_piranian|1968_01_01_herzog_piranian]]: Herzog and Piranian construct a non-monomial entire function whose number of
-maximum modulus points on the circle of radius $r$ is unbounded as $r$ grows.
-This answers the first question of Problem 1117 affirmatively and is credited
-by erdosproblems.com.
+[[problems/analysis/E1117/claims/1968_01_01_herzog_piranian|1968_01_01_herzog_piranian]]: Herzog and Piranian are credited with the first affirmative answer
+on the unbounded upper limit of the maximum modulus count.
 
-[[problems/analysis/E1117/claims/2026_09_05_gu|2026_09_05_gu]]: Qiyuan Gu's manuscript, written with GPT-6 Astra, claims that a non-monomial
-entire function has at most $2k$ maximum modulus points on all but countably
-many circles, so that the second question of Problem 1117 has a negative
-answer.
+[[problems/analysis/E1117/claims/2026_07_10_pardo_simon_sixsmith|2026_07_10_pardo_simon_sixsmith]]: Pardo-Simón and Sixsmith's construction, with the restricted approximation
+proved in the review, gives one entire function with unbounded exact counts
+along escaping radii.
+
+[[problems/analysis/E1117/claims/2026_09_05_gu|2026_09_05_gu]]: The result submitted by Qiyuan Gu bounds the number of maximum
+modulus points by twice the first exponent gap outside a countable
+set of radii. This gives a negative answer to the second question.
+
+[[problems/analysis/E1117/claims/evidence/_index|evidence/]]: Evidence for the two answers to Problem 1117.
 
 ***

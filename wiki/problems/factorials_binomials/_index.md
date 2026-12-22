@@ -5,7 +5,7 @@ desc: |
   Divisibility, prime factorization and digit arithmetic of factorials,
   binomial coefficients, and products of consecutive integers.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Factorials and Binomial Coefficients
@@ -17,7 +17,7 @@ $\binom{2n}{n}$ fails to be squarefree for every $n\ge5$. Proved for large $n$
 by Sárközy (1985), and for every $n\ge5$ by Velammal (1995) and by Granville and
 Ramaré (1996).
 
-[[problems/factorials_binomials/E0373/_index|E0373/]]: Asks whether
+[[problems/factorials_binomials/E0373/_index|E0373/]]: The equation
 $n!=a_1!a_2!\cdots a_k!$ with $n-1>a_1\ge a_2\ge\cdots\ge a_k\ge2$ has only
 finitely many solutions.
 

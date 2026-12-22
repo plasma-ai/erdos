@@ -2,22 +2,22 @@
 name: additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences
 title: An Integral Criterion for Gaps in Sum-Free Sequences
 desc: |
-  Samuel Korsky claims a test for eventual gap bounds of the form $O(nF(n))$
+  Samuel Korsky proves a test for eventual gap bounds of the form $O(nF(n))$
   and a sharp exponent for the case of infinitely many bounded gaps.
 license: CC-BY-4.0
 created: 2026-12-20T02:33:19Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T05:43:51Z
 ---
 
 # An Integral Criterion for Gaps in Sum-Free Sequences
 
 [[additive_combinatorics/_index|..]]
 
-[[additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_1|theorem_1_1]]: Korsky claims an integral criterion for the existence of infinite
+[[additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_1|theorem_1_1]]: Korsky proves an integral criterion for the existence of infinite
 sum-free sequences whose gaps are eventually bounded by a constant
 times $nF(n)$.
 
-[[additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_2|theorem_1_2]]: Korsky claims that the smallest power allowing infinitely many bounded
+[[additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_2|theorem_1_2]]: Korsky proves that the smallest power allowing infinitely many bounded
 gaps in an infinite sum-free sequence is $(1+\sqrt{13})/2$.
 
 ***
@@ -37,16 +37,20 @@ The divergent case uses the completeness theorem of Bergelson and Simmons.
 In the convergent case the construction uses an irrational rotation.
 Under the extra requirement of recurring bounded gaps,
 [[additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_2|Theorem 1.2]]
-claims the sharp power $(1+\sqrt{13})/2$.
+gives the sharp power $(1+\sqrt{13})/2$.
 
 **License.** The Hexagon record gives CC BY 4.0 for v1, read 20 December
 2026. No file is held.
 
-**Read status.** Claims checked on 20 December 2026 against pp. 1–2 of
-v1. Sections 2, 3.3 and 4 were read for the constructions and reductions.
-The proofs were not verified. The manuscript linked from the September
-submission was not compared with v1.
+**Read status.** Proof verified for Theorems 1.1 and 1.2 in
+Hexagon 2612.00286v1, pp. 1–7. The independent
+[[../wiki/problems/additive_combinatorics/E0876/claims/evidence/verify/whole_claim/_index|review and grade]]
+cover both integral cases with slow variation. They check the
+statement and application of Bergelson and Simmons, Main Theorem 2.1
+in [arXiv:1507.02208v2](https://arxiv.org/abs/1507.02208v2), and
+derive the required continued-fraction estimates. The September
+manuscript was not compared with v1.
 
-**Bears on.** The criterion would answer the eventual gap question of
+**Bears on.** The criterion answers the eventual gap question of
 [[../wiki/problems/additive_combinatorics/E0876/_index|Problem 876]]
 in the negative by taking $F=1$.

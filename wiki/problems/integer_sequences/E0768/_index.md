@@ -4,13 +4,15 @@ title: Problem 768
 desc: |
   Asks whether the proportion of $n\le N$ such that every prime $p\mid n$ has a
   divisor $d>1$ of $n$ with $d\equiv1\pmod p$ is
-  $\exp(-(c+o(1))\sqrt{\log N}\log\log N)$.
+  $\exp(-(c+o(1))\sqrt{\log N}\log\log N)$. Li proves this with
+  $c=1/(2\sqrt{\log 2})$.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Problem 768
@@ -30,30 +32,42 @@ $$
 \frac{\lvert A\cap [1,N]\rvert}{N}=\exp(-(c+o(1))\sqrt{\log N}\log\log N).
 $$
 
-**Status.** Claimed: Eric Li's pending full claim, a preprint of June 2026,
-asserts the asymptotic asked for with $c=1/(2\sqrt{\log2})$, which would answer
-the question yes. The erdosproblems.com label was OPEN (page last edited 14
-September 2025; proof-claim tab accessed 2026-10-06).
+**Status.** Yes.
+[[problems/integer_sequences/E0768/claims/2026_06_23_li|Eric Li]]
+proves the asymptotic with $c=1/(2\sqrt{\log 2})$.
 
 **Source.** [erdosproblems.com/768](https://www.erdosproblems.com/768), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #768,
 https://www.erdosproblems.com/768.
 
-**Formalization.** No formalized statement on erdosproblems.com. The claimant's
-Lean 4 development and Johan Land's independent development of Li's proof are
-linked from the claim page; neither was built or audited here.
+**Formalization.** No formalized statement on erdosproblems.com. The
+[[problems/integer_sequences/E0768/claims/2026_06_23_li|claim page]]
+links Li's Lean 4 development and Johan Land's independent formalization
+of Li's proof. Neither was built or audited here.
 
 ## Current assessment
 
-The standing derives from the claim pages: the full claim
-[[problems/integer_sequences/E0768/claims/2026_06_23_li|Li 2026]], an arXiv
-preprint of 23 June 2026 submitted to the erdosproblems.com proof-claim tab on
-17 July 2026, where the tab records it as made using GPT-5.5 Pro, asserts that
-the asymptotic holds with $c=1/(2\sqrt{\log2})$, with a Lean 4 development the
-author says proves the main theorem. erdosproblems.com had not acted on it when
-the tab was accessed on 2026-10-06, no referee or named expert is recorded as
-having examined it, and nothing was built or audited here, so the claim is
-`claimed` and the problem's standing is claimed, proved.
+Write $A(x)=\lvert A\cap[1,x]\rvert$. Li's
+[[../library/integer_sequences/li_2026_resolution_erdos_problem_768_sylow_divisor/theorem_1_1|Theorem 1.1]]
+(arXiv:2606.24872v2) gives
+
+$$
+\lim_{x\to\infty}\frac{\log(x/A(x))}{\sqrt{\log x}\,\log\log x}
+=\frac{1}{2\sqrt{\log 2}}.
+$$
+
+For the
+[[../library/integer_sequences/li_2026_resolution_erdos_problem_768_sylow_divisor/theorem_4_3|lower bound]],
+Li discards primes with large character sums and then chooses one
+prime from each of several disjoint intervals. For almost every tuple,
+each chosen prime has a witness among the nonempty products of the
+others. The
+[[../library/integer_sequences/li_2026_resolution_erdos_problem_768_sylow_divisor/theorem_8_3|upper bound]]
+covers repeated prime factors too. Li selects prime factors of $n$
+and divides out one copy of each. He recovers $n$ from the quotient
+and a short record constructed from the least witness divisors.
+Bounds on the number of such records and on moments of the divisor
+function give the same constant.
 
 The erdosproblems.com commentary records Erdős's own bounds: a lower bound
 $\exp(-c\sqrt{\log N}\log\log N)$ for some $c>0$ and an upper bound

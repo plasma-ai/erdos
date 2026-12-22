@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 789, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # problems/additive_combinatorics/E0789/claims
@@ -25,9 +25,8 @@ nonzero integers contain an admissible subset of size $\gg(n\log n)^{1/3}$.
 This is the best refereed lower bound for $h(n)$ and refines Erdős's
 $n^{1/3}$.
 
-[[problems/additive_combinatorics/E0789/claims/2026_09_12_korsky|2026_09_12_korsky]]: Samuel Korsky makes an AI-assisted full claim that every set of $n$ integers
-has an admissible subset of size at least $c(n\log\log n/\log n)^{1/2}$, which
-with Straus's bound would fix $h(n)$ up to logarithms. The write-up is on a
-file-sharing service, with a third-party Lean proof.
+[[problems/additive_combinatorics/E0789/claims/2026_09_12_korsky|2026_09_12_korsky]]: Samuel Korsky proves $h(n)\gg\sqrt{n\log\log n/\log n}$. Together
+with Straus's upper bound this fixes the exponent at $1/2$ and
+leaves a factor of order $\sqrt{\log n/\log\log n}$.
 
 ***

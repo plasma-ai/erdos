@@ -2,10 +2,10 @@
 name: diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/erdos_936
 title: "erdos_936.variants: the four consequences of abc"
 desc: |
-  Guillabert claims in Lean that for all sufficiently large $n$ none
+  Guillabert proves in Lean that for all sufficiently large $n$ none
   of $2^n+1$, $2^n-1$, $n!+1$ and $n!-1$ is powerful.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -24,15 +24,35 @@ exponent one, as required by
 ## Proof pointer
 
 Each proof applies a theorem of `AbcCond.Erdos936` in `Derivations.lean`
-to
+to the port of OpenAI's proof of
 [[diophantine_problems/openai_2026_abc_conjecture_lean/abc|the constant form of abc]],
 `OAI.NumberTheory.ABC.abc.variants.lt_constant_mul`.
-With $x=2^n$ or $n!$, a powerful neighbor $y$ and $c=\max(x,y)$, one
-has $\operatorname{rad}(xy)^2\le\operatorname{rad}(x)^2c$. At
-$\varepsilon=1/2$, `abc_sq_bound` yields
-$c<K^4\operatorname{rad}(x)^6$. This would bound $2^n$ by a constant
-or $n!$ by a constant times $4096^n$.
+This supplies the hypothesis `MasserOesterle` of the four implications.
+The final theorems have no abc hypothesis.
 
-**Read status.** Claims checked. The statements and the definitions of
-`EventuallyNotPowerful`, `Nat.Powerful` and `MasserOesterle` were read
-on 2026-12-20, with the indicated steps. The proofs were not checked.
+Let $x>1$ be $2^n$ or $n!$, and suppose $y=x\pm1$ is powerful. Set
+$c=\max(x,y)$. The three positive integers in $\min(x,y)+1=c$ are
+pairwise coprime. At $\varepsilon=1/2$ the abc inequality gives
+$c<K\operatorname{rad}(xy)^{3/2}$ for a constant $K$ independent of
+$n$. Since $\operatorname{rad}(y)^2\le y\le c$,
+$\operatorname{rad}(xy)^2\le\operatorname{rad}(x)^2c$. Taking fourth
+powers and canceling $c^3$ gives the bound in `abc_sq_bound`,
+$c<K^4\operatorname{rad}(x)^6$. As $\operatorname{rad}(2^n)\le2$ and
+$\operatorname{rad}(n!)\le4^n$, this would give $2^n<64K^4$ or
+$n!<K^4\cdot4096^n$. Both inequalities fail for all sufficiently large
+$n$.
+
+**Read status.** Proof verified for the four final theorems. The
+statements and definitions in `Challenge.lean` and `Solution.lean`,
+the implications in `Derivations.lean` and the abc input in
+`OAI/NumberTheory/ABC/Main.lean` were read. The
+[[diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 checked each proof and its dependencies. The
+[[diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/evidence/verify/statement_fidelity/grade|graded statement review]]
+of that day identifies the four challenge statements with the four
+finiteness assertions.
+
+**Bears on.** A single threshold suffices for
+[[../wiki/problems/diophantine_problems/E0936/_index|Problem 936]]
+by taking the maximum of the four thresholds. The statements specify
+no numerical cutoff.

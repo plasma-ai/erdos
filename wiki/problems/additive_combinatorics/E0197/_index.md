@@ -2,14 +2,16 @@
 name: problems/additive_combinatorics/E0197
 title: Problem 197
 desc: |
-  Asks whether the positive integers can be split into two sets, each of which
-  can be permuted to avoid monotone three-term arithmetic progressions.
+  In every split of the positive integers into two sets, any choice of
+  listings forces a monotone three-term arithmetic progression in at
+  least one listing.
 tags:
 - Arithmetic progressions
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # Problem 197
@@ -41,13 +43,15 @@ of [DEGS77] forbids (below). The same question for all of $\mathbb Z$, which
 Erdős and Graham called uninvestigated [ErGr80, p. 22], is a different
 problem.
 
-**Status.** The GitHub account `humanfia` claims a Lean 4 proof, published on
-3 December 2026, that the answer is no; it has not been built or reviewed
-here, and
-[[problems/additive_combinatorics/E0197/claims/2026_12_03_humanfia|its claim page]]
-records it. Before that claim the question was open. Davis, Entringer, Graham
-and Simmons, who posed it, proved that the positive integers cannot be
-permuted in this way and split them into three sets that can [DEGS77].
+**Status.** No. The
+[[problems/additive_combinatorics/E0197/claims/2026_12_03_humanfia|written argument published by humanfia]]
+rules out every two-set split. It covers both conventions on zero and
+also excludes a finite part. The indices $i<j<k$ need not be equally
+spaced. The arithmetic progression is in the values at those indices.
+
+Davis, Entringer, Graham and Simmons, who posed the question, proved
+that the positive integers cannot be permuted in this way and split
+them into three sets that can [DEGS77].
 LeSaulnier and Vijay remarked that a split into two such sets needs the
 largest possible upper and lower densities of such a set to sum to at least
 $1$, and conjectured values that fail this test [LV11]; Geneson's 2026
@@ -115,8 +119,9 @@ Problem #197, https://www.erdosproblems.com/197, accessed 2026-12-05.
 - [hf26] The GitHub account `humanfia`, the Lean 4 development
   [`erdos/erdos_197`](https://github.com/humanfia/math/tree/439eca295b9a8da3349bdc804287835b93d629f2/erdos/erdos_197)
   of the repository `humanfia/math`, added on 3 December 2026; the theorem
-  `erdos_197` in `Solution.lean`, line 8, and the proof notes
-  `reference/proof.md`. No card.
+  `erdos_197` in `Solution.lean`, line 8, and the
+  [[../library/additive_combinatorics/humanfia_2026_erdos_197/_index|written proof and corrections]]
+  in `reference/`.
 
 **Formalization.** The formal-conjectures statement
 [`Erdos197.erdos_197`](https://github.com/google-deepmind/formal-conjectures/blob/7db2ea3b91bfbd0ab620215163e6c488bbb916d5/FormalConjectures/ErdosProblems/197.lean#L37),
@@ -146,20 +151,30 @@ modulo $3$ in increasing order, a construction they call easily checked
 known, and Erdős and Graham repeated the question as "a very annoying
 question" [ErGr79, p. 338; ErGr80, p. 22].
 
-**The claimed answer.** The GitHub account `humanfia` published on 3 December
-2026 a Lean 4 development whose theorem `erdos_197` states the answer no: no
-complementary sets $A,B\subseteq\mathbb N$ have bijections from $\mathbb N$
-whose sequences both avoid monotone 3-term progressions [hf26]. Its statement
-is the negation of the formal-conjectures statement, and a split with a finite
-part, which the Lean statement leaves out, fails by Fact 3 of [DEGS77], as
-under Formulation. The proof notes pass to limits of the two listings at
-scales tending to infinity, read the limits as rank functions of a positive
-real variable and a point of a compact group, and reach a contradiction
-through a dilation-invariant average. The development names no author, and
-no paper, outside check or comment on it is known. Nothing of it has been
-built or reviewed here, and the proof was not read;
-[[problems/additive_combinatorics/E0197/claims/2026_12_03_humanfia|its claim page]]
-records what was read.
+**Why two sets fail.** In the
+[[../library/additive_combinatorics/humanfia_2026_erdos_197/main_theorem|written proof]]
+the key restriction is on the position of a midpoint. For three
+equally spaced values in one part, the midpoint must occur before
+both endpoints or after both. In particular, fix an entry $a$ and
+take a sufficiently large entry $n$ of that part. If $2n-a$ belongs
+to it too, then $2n-a$ must precede $n$.
+
+The proof encodes the two orders by weighted ranks at growing scales.
+A limit keeps both ordinary residues and additional phase coordinates.
+The midpoint restriction forces each color to occupy a positive
+proportion of every sufficiently wide interval at large scales, also
+in fixed arithmetic progressions. When the ranks of both colors are
+fixed by the ordinary residue on a wide band, a count of the positions
+where the color can change contradicts these lower bounds.
+
+A dilation-invariant average forces both color weights to have mean
+one half almost everywhere over the ordinary residues. If neither
+color has a common rank there, the resulting complementary half-arcs
+violate the midpoint restriction. If just one does, the width of a
+half-arc along a phase line must double under dilation while keeping
+the same probability law. No positive finite width can do so.
+The [[problems/additive_combinatorics/E0197/claims/2026_12_03_humanfia|claim page]]
+records the precise reading of §2 and the §4 error bounds.
 
 **The density test.** Let $\alpha(3)$ and $\beta(3)$ be the suprema of the
 upper and lower densities of sets of positive integers that have such a
@@ -209,12 +224,10 @@ three sets that can each be listed without monotone 3-term progressions and
 notes the analogous density test [Ad24, p. 16]. This answers nothing about
 the positive integers.
 
-**What remains open.** The `humanfia` claim, if its proof is sound, answers
-the question no; no check of it is known. Apart from that claim, no split into
-two sets is known to work, no proof that none exists has appeared in print,
-$\alpha(3)$ is known only to lie in $[\frac23,1]$ and $\beta(3)$ in
-$[\frac14,1]$, and the one split excluded in print, the dyadic one, is
-excluded by a preprint that is not refereed.
+**Scope.** The negative answer does not determine the two density
+suprema. The bounds cited here put $\alpha(3)$ in $[\frac23,1]$
+and $\beta(3)$ in $[\frac14,1]$. The argument concerns the natural
+numbers and makes no assertion about a two-set partition of $\mathbb Z$.
 
 The status search of 2026-12-05 covered the erdosproblems.com problem page,
 thread and proof-claim tab as saved that day (with the copies saved on
@@ -234,8 +247,10 @@ statements of [LV11] Theorem 3, [Ge26] Theorem 1.1 and [Ka26] Theorems 16, 21
 and 22 and Remark 30 checked clause by clause in the arXiv text layers, the
 proofs for the density bounds of [LV11] and of [Ge26] on the positive
 integers read through, the proof of [Ka26] Theorem 22 not read; the
-`humanfia` theorem statement read and its proof notes read only in their
-opening section; nothing independently reviewed.
+`humanfia` Lean theorem statement read. The independent review on
+22 December 2026 covers the opening and §§1–11 of the written proof,
+the mathematical correction notes and the application to this question.
+It excludes the Lean development.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -250,6 +265,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/geneson_2019_forbidden_arithmetic_progressions_permutations_subsets_integers/proposition_11|geneson_2019_forbidden_arithmetic_progressions_permutations_subsets_integers / proposition_11]]
 - [[../library/additive_combinatorics/geneson_2026_density_bounds_permutations_avoiding_monotone_arithmetic_progressions/_index|geneson_2026_density_bounds_permutations_avoiding_monotone_arithmetic_progressions]]
 - [[../library/additive_combinatorics/geneson_2026_density_bounds_permutations_avoiding_monotone_arithmetic_progressions/theorem_1_1|geneson_2026_density_bounds_permutations_avoiding_monotone_arithmetic_progressions / theorem_1_1]]
+- [[../library/additive_combinatorics/humanfia_2026_erdos_197/_index|humanfia_2026_erdos_197]]
+- [[../library/additive_combinatorics/humanfia_2026_erdos_197/main_theorem|humanfia_2026_erdos_197 / main_theorem]]
 - [[../library/additive_combinatorics/kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem/_index|kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem]]
 - [[../library/additive_combinatorics/kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem/theorem_21|kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem / theorem_21]]
 - [[../library/additive_combinatorics/lesaulnier_2011_permutations_avoiding_arithmetic_progressions/_index|lesaulnier_2011_permutations_avoiding_arithmetic_progressions]]

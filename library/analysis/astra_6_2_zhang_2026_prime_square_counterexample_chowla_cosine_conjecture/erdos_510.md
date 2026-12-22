@@ -5,7 +5,7 @@ desc: |
   Negates in Lean a uniform square-root bound on the minimum cosine sum
   even when it need hold only for sufficiently large sets.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -26,5 +26,14 @@ It maps the positive integers into the naturals and evaluates at
 $t=\theta/(2\pi)$ to contradict the strict upper bound.
 
 **Read status.** Claims checked in both files and against `cosineSum` in
-`ChowlaOpus/Basic.lean`. The deduction was read, without a rebuild or
-replay here.
+`ChowlaOpus/Basic.lean`. The
+[[analysis/astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/evidence/verify/replay_receipt|kernel replay]]
+and
+[[analysis/astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 establish the disproof. Negating the strict upper
+bound gives a weak lower bound at every angle for some set above any
+given size threshold. Applying this with $c=\varepsilon/2$ and $N\ge1$
+gives the strict lower bound at $\varepsilon$.
+
+**Bears on.** The positive-integer counterexamples also disprove the
+integer formulation of [[../wiki/problems/analysis/E0510/_index|Problem 510]].

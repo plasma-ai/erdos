@@ -6,8 +6,9 @@ desc: |
   $n_{k+1}/n_k\ge c>1$, where $F_n$ are the Fibonacci numbers.
 tags:
 - Irrationality
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -30,10 +31,11 @@ $$
 
 be irrational?
 
-**Status.**
+**Status.** Yes, for every fixed real $c>1$.
 [[problems/irrationality/E0267/claims/2026_07_15_snyder|Colin Snyder]]
-and [[problems/irrationality/E0267/claims/2026_12_17_an|Xiru An]]
-claim irrationality for every $c>1$.
+claimed the full result in July 2026.
+[[problems/irrationality/E0267/claims/2026_12_17_an|Xiru An]]
+gives an alternative proof using two auxiliary primes.
 [[problems/irrationality/E0267/claims/1993_01_01_badea|Badea's 1993 corollary]]
 settles $c\ge2$.
 
@@ -70,17 +72,25 @@ includes versions with real and rational gap constants.
 
 ## Current assessment
 
-Badea and Nguyen leave the range $1<c<2$ unresolved. Both Snyder and An
-claim the full result. An credits Snyder with the signed expansion and
-norm argument and uses a different way to control the odd parts of the
-indices. The search covered the cited sources, including the two Lean
-developments. The statements were read without independent proof review.
+[[../library/irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_1|An's Theorem 1]]
+covers the range $1<c<2$ left by Badea and Nguyen. An credits Snyder
+with the signed expansion and norm argument. If the sum lies in
+$\mathbb Q(\sqrt5)$, two sufficiently long blocks of coefficients
+within the range of the norm estimate cannot differ only at their
+centers. An uses two primes to produce just such blocks if the odd
+parts of the indices are unbounded.
+
+[[../library/irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_2|An's Theorem 2]]
+shows that the sum lies in $\mathbb Q(\sqrt5)$ exactly when the index
+set is the disjoint union of a finite set and finitely many doubling
+orbits $\{m2^j:j\ge0\}$. Each orbit contributes a rational number minus
+$\sqrt5/2$. The index set is infinite, so there is at least one orbit
+in any such decomposition and the sum cannot be rational.
 
 **Proof claims on erdosproblems.com.** The proof-claims tab carries one full
 claim, submitted 2026-07-15 by Colin Snyder with an AI system credited for the
 proof: a Lean 4 development stating that the sum is irrational for every index
-sequence with $n_{k+1}/n_k\ge c$ for some real $c>1$, which would close the
-range $1<c<2$. The claim page
+sequence with $n_{k+1}/n_k\ge c$ for some real $c>1$. The claim page
 [[problems/irrationality/E0267/claims/2026_07_15_snyder|records the formal statement and its standing]]:
 Bloom's catalog labeled the problem OPEN, the proof-claim entry has no comments,
 the only referee report is an automated one on the hosting site, and the
@@ -133,10 +143,6 @@ of $\sum1/F_n$ itself concerns the full sequence, whose index ratios tend to
 $1$, outside the problem's hypothesis, so it settles no instance and has no
 claim page.
 
-[[../library/irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_2|An's Theorem 2]]
-also claims that the sum lies in $\mathbb Q(\sqrt5)$ precisely when the
-indices form finitely many disjoint doubling orbits together with a
-finite set. Each orbit contributes $-\sqrt5/2$ modulo $\mathbb Q$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

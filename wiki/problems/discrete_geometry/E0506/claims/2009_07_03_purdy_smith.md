@@ -5,7 +5,7 @@ desc: |
   Purdy and Smith correct Elliott's 1967 theorem. For $n>393$, $n$ points not
   all on one circle or line determine at least
   $1+\binom{n-1}{2}-\lfloor(n-1)/2\rfloor$ circles, and the bound is attained,
-  so only finitely many $n$ remain.
+  leaving only finitely many $n$ outside their range.
 authors:
 - George B. Purdy
 - Justin W. Smith
@@ -25,7 +25,7 @@ links:
 - url: https://www.erdosproblems.com/506
   kind: discussion
 created: 2026-10-07T05:51:48Z
-updated: 2026-10-07T21:55:30Z
+updated: 2026-12-22T05:14:03Z
 ---
 
 ***
@@ -49,12 +49,11 @@ $$
 $$
 
 circles, and asserts that Elliott's proof can easily be modified to give
-exactly this lower bound for the same range $n\ge394$. The modified proof is
-not printed there, and none of the cited sources prints it: the value for
-every $n\ge394$ rests on Elliott's 1967 argument as Purdy and Smith say it
-can be modified, with the circle-and-point configuration attaining the
-bound. The paper records that Bálintová and Bálint had printed the corrected
-bound in 1994 without explanation
+exactly this lower bound for the same range $n\ge394$. Neither Purdy and
+Smith nor the other sources cited here print the modification.
+The circle-and-point configuration attains the bound. The paper
+records that Bálintová and Bálint had printed the corrected bound
+in 1994 without explanation
 ([[problems/discrete_geometry/E0506/claims/1994_09_01_balintova_balint|their claim page]]),
 which the authors and Elliott had taken for a misprint, and that Segre's
 eight-point counterexample to Elliott's bound, the projection of a cube, had
@@ -62,16 +61,12 @@ not revealed the general construction. The same section proves a further
 bound, Corollary 2.6, for sets with at most $n-k$ points on any line or
 circle, which is not part of this claim.
 
-**Covers.** The value of $f(n)$ for every $n\ge394$. What remains of
-[[problems/discrete_geometry/E0506/_index|Problem 506]] is the finite list of
-values $f(n)$ for $4\le n\le393$, which is why Bloom's catalog labeled the
-problem resolved up to a finite check. The result takes the nondegeneracy
-condition to be that the points are not all on one circle or one line; the
-erdosproblems.com statement says only that they are not all on a circle, and its
-remark that some such condition is intended is recorded on the problem page.
-[[problems/discrete_geometry/E0506/claims/2026_08_20_wrona|Wrona's claim]]
-asserts the remaining values, with the same formula from $n=9$ on, and is
-pending.
+**Covers.** The value of $f(n)$ for every $n\ge394$ in the modified
+Statement of [[problems/discrete_geometry/E0506/_index|Problem 506]].
+The finite range $4\le n\le393$ lies outside this result.
+[[problems/discrete_geometry/E0506/claims/2026_08_20_wrona|Wrona's theorem]]
+covers all $n\ge4$ under the same condition, with the same formula
+from $n=9$ on.
 
 **Depends on.** No page of this wiki.
 

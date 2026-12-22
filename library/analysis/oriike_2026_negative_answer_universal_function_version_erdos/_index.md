@@ -49,12 +49,19 @@ the subharmonic path results of Huber, Lewis–Rossi–Weitsman and Wu, which
 Chojecki's note applies to them, and that the positive path-growth results of
 Rossi–Weitsman and Toda are stated in terms of |z| and tract geometry rather
 than as universal lower bounds in terms of M_f(r). For Problem 514 this note
-claims a negative answer to the universal-function version of the third question
+gives a negative answer to the universal-function version of the third question
 only; it does not reprove the first two questions.
 
 Source:
-<https://github.com/yuta0x89/ErdosProblems/blob/main/notes/514/erdos_514_third_question_forum_note_revised.pdf>.
-The copy's retrieval date was not recorded.
+<https://github.com/yuta0x89/ErdosProblems/blob/c4b8a44732a5813ac3e6f1f9f43c32c1e06fceb9/notes/514/erdos_514_third_question_forum_note_revised.pdf>.
+
+**Read status.** Proof verified for Theorem 1 by the direct construction
+and for Corollary 1. The
+[[../wiki/problems/analysis/E0514/claims/evidence/verify/whole_claim/report|independent review]]
+covers §1 and the mathematical argument in §§3–8. The extracts were
+checked separately against pp. 1–3 and 5–9 of the revised PDF on
+22 December 2026 UTC. The review excludes the argument from Hayman's
+theorem in §2 and the Lean file.
 
 **Bears on.** [[../wiki/problems/analysis/E0514/_index|#514]], third
 question, read with the comparison function fixed before $f$:

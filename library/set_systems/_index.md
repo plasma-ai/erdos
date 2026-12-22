@@ -3,7 +3,7 @@ name: set_systems
 title: "Set Systems, Designs and Hypergraphs"
 desc: "Sources filed under Set Systems, Designs and Hypergraphs, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T05:33:55Z
 ---
 
 # Set Systems, Designs and Hypergraphs
@@ -77,8 +77,8 @@ system on k(k-1)+1 points.
 have a small cover, showing the Problem 644 quantity f(k,q) grows linearly in
 k without fixing its constant.
 
-[[set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/_index|chen_2026_formalized_disproof_erdos_problem_624_lean_4/]]: Chen formalizes the unrestricted set-mapping disproof with different
-parameters, claiming a gap of at most $31$ on powers $2^{8k}$.
+[[set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/_index|chen_2026_formalized_disproof_erdos_problem_624_lean_4/]]: Ying Chen formalizes the disproof of divergence for unrestricted maps
+by the method of Howe, Huffman, Kohlmeyer and Kruer.
 
 [[set_systems/chowla_1960_maximum_number_pairwise_orthogonal_latin_squares/_index|chowla_1960_maximum_number_pairwise_orthogonal_latin_squares/]]: Proves the maximum number of pairwise orthogonal Latin squares of order n
 tends to infinity, and exceeds (1/3) n^{1/91} for all sufficiently large n.
@@ -309,7 +309,7 @@ and announced bounds for intersecting 3-chromatic hypergraphs.
 [[set_systems/luczak_2014_erdos_extremal_problem_matchings_hypergraphs/_index|luczak_2014_erdos_extremal_problem_matchings_hypergraphs/]]: Proves Erdos's matching conjecture for 3-uniform hypergraphs on sufficiently
 many vertices, and identifies the extremal hypergraphs.
 
-[[set_systems/mineev_devin_2026_resolving_erdos_problem_725/_index|mineev_devin_2026_resolving_erdos_problem_725/]]: Mineev and Devin claim a uniform asymptotic for labeled Latin rectangles of
+[[set_systems/mineev_devin_2026_resolving_erdos_problem_725/_index|mineev_devin_2026_resolving_erdos_problem_725/]]: Mineev and Devin prove a uniform asymptotic for labeled Latin rectangles of
 every shape. The formula at one missing row also counts Latin squares.
 
 [[set_systems/moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/_index|moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/]]: A theorem-indexed source review read from the complete arXiv preprint.
@@ -356,6 +356,10 @@ composite $k+1$ for the Johnson graph coloring problem.
 [[set_systems/szonyi_1992_blocking_sets_finite_planes_spaces/_index|szonyi_1992_blocking_sets_finite_planes_spaces/]]: Survey of blocking sets in finite geometries, including probabilistic methods and the few-collinear-points question.
 
 [[set_systems/tamir_1983_balanced_matrices_location_problems/_index|tamir_1983_balanced_matrices_location_problems/]]: Proves balancedness for intersection matrices of neighborhood subtrees, distinguishes an equality-polyhedron theorem from fractional covering examples, and gives two restricted polynomial location cases.
+
+[[set_systems/thiim_2026_leanified_proof_erdos_problem_776/_index|thiim_2026_leanified_proof_erdos_problem_776/]]: M. Thiim's Lean formalization gives the exact threshold for the maximum
+number of occupied levels at multiplicities of at least 378 and relates
+the maximum to the existence of an extremal family.
 
 [[set_systems/tidor_2016_1_color_avoiding_paths_special_tournaments/_index|tidor_2016_1_color_avoiding_paths_special_tournaments/]]: Studies Loh's question on 1-color-avoiding paths in 3-colored transitive
 tournaments and derives a weighted Erdos-Szekeres bound.

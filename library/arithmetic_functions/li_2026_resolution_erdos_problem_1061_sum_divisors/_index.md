@@ -1,8 +1,8 @@
 ---
 name: arithmetic_functions/li_2026_resolution_erdos_problem_1061_sum_divisors
 desc: |
-  Claims a resolution of Erdős Problem 1061, showing the count of pairs with
-  sigma(a)+sigma(b)=sigma(a+b) exceeds x times any fixed power of log x.
+  Li proves that the count of pairs with $\sigma(a)+\sigma(b)=\sigma(a+b)$
+  and $a+b\le x$ grows faster than $x$ times any fixed power of $\log x$.
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:41:31Z
@@ -34,52 +34,45 @@ page cited here are that version's. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2606.25849), every other right
 reserved.
 
-Theorem 1.1 claims that S(x), the number of ordered pairs (a,b) with a+b <= x
-and sigma(a)+sigma(b) = sigma(a+b), satisfies S(x)/(x (log x)^R) -> infinity for
-every fixed R > 0, so in particular S(x) is not asymptotic to cx and Erdős
-Problem 1061 is answered in the negative extreme. The construction fixes
-(K, M, N) = 3600(15, 31, 508), three integers with the common abundancy index
-sigma(n)/n = 806/225 (2.1): if six distinct primes p_1, ..., p_6 > 127 satisfy
-the two equations (2.2)-(2.3), then a = K p_1 p_2 and b = M p_3 p_4 satisfy the
-identity, with a + b = N p_5 p_6. A linear change of variables turns (2.2)-(2.3)
-into the split quadric 15 y_1 y_2 + 31 y_3 y_4 + 462 y_5 zeta = 0 (3.1). Planes
-on this quadric, rational in three parameters, carry six affine linear forms in
-two variables (3.2)-(3.7); after an exact lattice-index computation and an
-elementary sieve over the parameters in codimension two, Bienvenu's
-higher-dimensional Siegel-Walfisz theorem gives prime values of all six forms
-uniformly on the retained planes. The cores (u,v) so produced are not solutions,
-but (3600u, 3600v) are (Sections 2 and 8); the fixed multiplier 3600 is not
-coprime to the cores. Multiplying such a solution by any g coprime to
-3600uv(u+v) gives another solution, and counting these multiples over
-geometrically spaced scales gives the stated growth (Section 9). Theorem 1.3,
-the two-height core theorem, is the quantitative engine: there is an absolute
-constant c_0 in (0,1) such that for every kappa > 0, with constants c_kappa > 0,
-Y_kappa, Q_kappa and Z_kappa depending on kappa, whenever Y >= Y_kappa,
-Q_kappa <= Q <= (log Y)^kappa and Z_kappa <= Z <= (log Y)^kappa there are at
-least c_kappa Y Q^2 Z (log Y)^{-6} coprime ordered pairs (u,v) with
-c_0 Y <= u+v <= Y that satisfy the identity after multiplication by 3600 but
-not before. Remark 1.2 records that there are no diagonal solutions, so the
-unordered count is exactly S(x)/2. The only deep theorem used as a black box is
-Bienvenu's Proposition 2.1 (Green-Tao linear-forms method plus
-Mobius-nilsequence and inverse-theorem machinery), specialized in Section 7.
-The identities (2.1), (3.1) and (8.12), and the fact that the ruling forms
-(3.2)-(3.7) satisfy (2.2)-(2.3) identically, check by direct computation; the
-prime-point count and the rest of the argument are not checked here. The
-paper's statement on AI tools (p. 2) reads "Large language models, primarily
-OpenAI's ChatGPT, were used extensively throughout the research" and adds that
-the models "contributed substantially to the technical development of the
-work".
+Li fixes $(K,M,N)=3600(15,31,508)$, three integers with common abundancy
+index $\sigma(n)/n=806/225$ by (2.1). If six distinct primes above 127
+satisfy (2.2)–(2.3), then $a=Kp_1p_2$, $b=Mp_3p_4$ satisfy the identity
+with $a+b=Np_5p_6$. The change of variables in §3 gives the split quadric
+$15y_1y_2+31y_3y_4+462y_5\zeta=0$. A three-parameter family of planes
+on it carries the six affine forms (3.2)–(3.7). After computing the
+lattice index and sieving the parameters, Li uses Bienvenu's
+Proposition 2.1 to count simultaneous prime values uniformly over
+the retained planes.
+
+This gives the coprime pairs $(u,v)$ of Theorem 1.3. They fail the
+equation before multiplication by 3600. The scaled pair $(3600u,3600v)$
+solves it and so does every multiple by $g$ coprime to $3600uv(u+v)$.
+Counting these multiples over geometrically spaced scales yields the
+growth in Theorem 1.1. Li acknowledges extensive use of large language
+models, primarily OpenAI's ChatGPT, in the research and technical
+development (p. 2).
+
+**Read status.** Proof verified for Theorems 1.1 and 1.3 with a separate
+reconstruction of the prime estimate, and for Remark 1.2. The
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/report|whole-proof review]]
+and its
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/grade|grade]]
+cover [Li v1](https://arxiv.org/pdf/2606.25849v1), p. 1, mathematical
+excerpts for p. 2, and pp. 3–25. The
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/six_forms/_index|six-form record]]
+identifies Plasma AI's derivation of the case Li uses. It retains
+the actual integral shifts that reducing the offsets in Bienvenu's
+(5.9) would move into the intervals. The review relies on two checked
+literature statements, the inverse theorem at $s=4$ and Möbius
+orthogonality for linear nilsequences. It gives no general verification
+of Bienvenu's argument or full proofs of the two inputs.
 
 Source: <https://arxiv.org/abs/2606.25849v1>.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E1061/_index|#1061]]:
-Theorem 1.1 asserts that the number of ordered solutions of
-sigma(a)+sigma(b) = sigma(a+b) with a+b <= x exceeds x (log x)^R for every
-fixed R > 0; if the theorem holds, the count is not asymptotic to cx for any
-c > 0, which answers the problem's second question no. The theorem is a lower
-bound and does not determine the order of growth. Remark 1.2 shows that the
-ordered and unordered counts differ by exactly a factor 2. The preprint is
-unrefereed.
+**Bears on.** For [[../wiki/problems/arithmetic_functions/E1061/_index|Problem 1061]],
+Theorem 1.1 rules out a linear asymptotic. Remark 1.2 shows that the
+unordered count is half the ordered count. The precise order of growth
+remains open.
 
 **Results.**
 

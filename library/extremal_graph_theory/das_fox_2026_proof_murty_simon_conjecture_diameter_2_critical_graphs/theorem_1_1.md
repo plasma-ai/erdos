@@ -2,11 +2,11 @@
 name: extremal_graph_theory/das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/theorem_1_1
 title: Theorem 1.1
 desc: |
-  Das and Fox claim that every diameter-$2$-critical graph on $n\ge3$
-  vertices has at most $\lfloor n^2/4\rfloor$ edges, with equality only
-  for the balanced complete bipartite graph.
+  Every diameter-$2$-critical graph on $n\ge3$ vertices has at most
+  $\lfloor n^2/4\rfloor$ edges, with equality only for the balanced
+  complete bipartite graph.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -38,6 +38,9 @@ case gives the stated graph.
 
 **Read status.** Claims checked against the printed statement in v1.
 The counting argument and equality analysis were read for structure only.
+The
+[[extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/murty_simon|formal proof by Traverso Gianini]]
+establishes both conclusions separately from the written proof.
 
 **Bears on.** The inequality is the whole question in
 [[../wiki/problems/extremal_graph_theory/E0742/_index|Problem 742]].

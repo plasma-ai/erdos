@@ -6,7 +6,7 @@ desc: |
   edges of G has a monochromatic triangle if and only if the triangle
   hypergraph of G has chromatic number greater than kappa.
 created: 2026-10-08T15:26:53Z
-updated: 2026-10-08T15:26:53Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
@@ -28,9 +28,12 @@ file-sharing site, with no arXiv identifier, DOI or journal; Definition 3 on
 p. 3, Lemma 4 on p. 4. The version read is identified on the
 [[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/_index|source card]].
 
-**Read depth.** Claims checked: the statement and Definition 3 were read
-clause by clause on the page images of pp. 3--4. The proof is a direct
-translation of definitions and was read.
+**Read depth.** Proof verified. Step 2 of the
+[[../wiki/problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/report|review]]
+checks the coloring correspondence on pp. 3–4 for every cardinal, including
+the empty palette. The
+[[../wiki/problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/grade|grade]]
+confirms the equivalence and its use in Proposition 5.
 
 ## Proof pointer
 
@@ -45,9 +48,7 @@ Definitions only.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0638/_index|Problem 638]]: recasts the
-  problem's triangle-forcing condition as a chromatic-number condition on
-  $T(G)$; it is the translation through which the note's claimed
-  counterexample
-  ([[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/main_theorem_1|Main Theorem 1]]) concludes, and it says nothing about
-  the problem by itself.
+- [[../wiki/problems/ramsey_theory/E0638/_index|Problem 638]].
+  [[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/main_theorem_1|Main Theorem 1]]
+  uses the equivalence to rule out every infinite palette once $T(G)$
+  has finite chromatic number.

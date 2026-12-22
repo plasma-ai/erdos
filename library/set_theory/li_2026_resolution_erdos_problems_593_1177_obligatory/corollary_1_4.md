@@ -2,12 +2,11 @@
 name: set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/corollary_1_4
 title: "Corollary 1.4 (p. 2): the three assertions of Problem 1177 have truth values yes, no, yes"
 desc: |
-  Li's claimed answers to the three assertions of Erdős Problem 1177 in its
-  exact-chromatic-number form: a small witness exists, two nonempty classes
-  can be disjoint, and nonemptiness at one uncountable cardinal gives it at
-  all of them.
+  Li proves the size bound and the transfer between uncountable
+  chromatic numbers in Problem 1177 and gives two nonempty avoidance
+  classes with empty intersection.
 created: 2026-10-08T17:32:32Z
-updated: 2026-10-08T17:32:32Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
@@ -34,12 +33,12 @@ triple systems:
 For (2) one may take $G$ to be two triples sharing a pair and $H$ the loose
 7-cycle $C_7^{(3)}$, the private-vertex expansion of the graph cycle $C_7$.
 
-The paper notes (p. 2) that the 1999 booklet phrased the first two
-assertions for uncountably chromatic systems, and that the exact version
-proved here implies those versions.
-
-The paper is a v1 preprint and the result is the author's claim; it has
-not been refereed.
+The 1999 booklet, item 7.94 (p. 14), asks the first two questions for
+arbitrary uncountable chromatic number. For the first apply (3) to
+obtain a witness at $\aleph_1$ and then apply (1). For the second,
+disjointness at $\aleph_1$ alone would leave other cardinals open.
+The proof of (2) rules out a common witness at every uncountable
+chromatic number.
 
 ## Proof pointer
 
@@ -62,10 +61,11 @@ disjoint. (3) is
 
 ## Read depth
 
-Claims checked: the definition of $F_G(\kappa)$, Corollary 1.4 and its
-restatement as Corollary 7.2 were read clause by clause on the printed
-pages; the proof was read but not checked, and the Hajnal--Komjáth theorem
-was not read in its source. Nothing here is independently reviewed.
+Proof verified for all three parts, their witnesses and the booklet
+formulation in the
+[[../wiki/problems/set_theory/E1177/claims/evidence/verify/whole_claim/_index|graded review for Problem 1177]].
+The reviewed deduction uses Petkov's proof of the intrinsic criterion.
+The cycle theorem was checked at statement level in Reiher's survey.
 
 ## Dependencies
 
@@ -73,8 +73,10 @@ was not read in its source. Nothing here is independently reviewed.
 [[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/theorem_1_2|Theorem 1.2]]
 and
 [[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/corollary_1_3|Corollary 1.3]]
-of the same paper; external input named by the paper: Hajnal and Komjáth,
-Obligatory subsystems of triple systems, Acta Math. Hungar. 119 (2008).
+of the same paper. The last step of (2) uses
+[[graph_coloring/reiher_2024_graphs_large_girth/linearly_obligatory_cycles|Hajnal and Komjáth's theorem as stated by Reiher]],
+§3.7, pp. 42–43. At $n=7$ it forces the entire expansion with fourteen
+distinct vertices.
 
 **Source.** Eric Li, A Resolution of Erdős Problems 593 and 1177:
 Obligatory Triple Systems and Exact Spectra, arXiv:2606.24882v1
@@ -83,8 +85,7 @@ Obligatory Triple Systems and Exact Spectra, arXiv:2606.24882v1
 
 ## Bears on
 
-- [[../wiki/problems/set_theory/E1177/_index|Problem 1177]]: the corollary
-  claims erdosproblems.com's three assertions, in their exact-chromatic-number
-  form, are true, false and true respectively. The claim page
+- [[../wiki/problems/set_theory/E1177/_index|Problem 1177]]. The corollary
+  answers the three assertions yes, no and yes. The claim page
   [[../wiki/problems/set_theory/E1177/claims/2026_06_23_li|Li's exact spectra]]
-  records it as a claim on the problem.
+  records the scope of the written proof.

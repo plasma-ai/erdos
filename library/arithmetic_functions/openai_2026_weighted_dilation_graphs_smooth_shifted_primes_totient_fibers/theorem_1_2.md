@@ -2,14 +2,11 @@
 name: arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_2
 title: "Theorem 1.2: x^(1-o(1)) primes p in (2x,5x] with P^+(p-1) ≤ x^δ"
 desc: |
-  The claimed count of smooth shifted primes: for every fixed δ in (0,1/4) at
-  least x^(1-o(1)) primes p in (2x,5x] have p-1 free of prime factors above
-  x^δ, which the manuscript derives from a weighted-dilation-graph
-  transference theorem, a Type II estimate and a sieve on primes 2u+1; the
-  input to Theorem 1.1 and the claimed resolution of the smooth-predecessor
-  conjecture, unverified here.
+  For every fixed $\delta>0$, at least $x^{1-o(1)}$ primes $p$ in
+  $(2x,5x]$ have no prime factor of $p-1$ above $x^\delta$. This is
+  the arithmetic input to OpenAI's proof of Theorem 1.1.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-22T04:03:00Z
 ---
 
 ***
@@ -25,115 +22,134 @@ $$
 
 where the $o(1)$ may depend on $\delta$ (display (1.1), p. 1).
 
-The manuscript draws three consequences in the same paragraph: for each
-$\varepsilon>0$, infinitely many primes $p$ satisfy
-$P^+(p-1)\le p^\varepsilon$, which it says "resolves the smooth-predecessor
-conjecture positively"; the count extends to every fixed $\delta>0$, since
-for $\delta\ge1/4$ the bound at a smaller exponent applies; and no
-uniformity as $\delta\to0$ is asserted or needed for Theorem 1.1. The
-manuscript contrasts the bound with the Dickman-law prediction of a positive
-proportion of such primes, which it does not claim.
+In other words, for each $\nu>0$ the count is at least $x^{1-\nu}$
+for all sufficiently large real $x$. The threshold may depend on
+$\delta$ and $\nu$. Using a smaller exponent extends the count to
+every fixed $\delta>0$. Since $p>2x$, for every $\varepsilon>0$
+there are infinitely many primes with $P^+(p-1)\le p^\varepsilon$.
+There is no uniform assertion as $\delta\to0$ and no conclusion
+about a positive limiting proportion.
 
-**Source.** OpenAI, *Weighted dilation graphs, smooth shifted primes and
-totient fibers*, release folder
-`Weighted-Dilation-Graphs-Smooth-Shifted-Primes-and-Totient-Fibers-September-24-2026`;
-TeX `sections/00-introduction.tex`, label `thm:smooth`, lines 38--46 (PDF
-p. 1); proof in `sections/06-prime-extraction.tex` (PDF pp. 53--65) resting
-on Sections 3--6 (PDF pp. 10--53). The card records the release's
-attestations; no refereed publication, arXiv version or independent review is
-recorded.
+**Source.** OpenAI,
+[[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|Weighted dilation graphs, smooth shifted primes and totient fibers]],
+24 September 2026, p. 1, (1.1) and the following paragraph
+(`sections/00-introduction.tex`, lines 38–53). Figure 1 on p. 4 gives
+the order of implication. Section 7, pp. 53–65, proves the count using
+the results of §§2–6, pp. 4–53.
 
-**Read depth.** Claims checked: the statement and its consequences paragraph
-were read clause by clause in the TeX source, and the statements of the
-intermediate results it rests on (Theorems 3.5, 4.1, 5.1 and 6.1,
-Propositions 7.1 and 7.2, Lemmas 7.3 and 7.4) were read as statements. The
-proofs (Sections 3--7, about 55 pages) were read for their structure only and
-no step was checked. Nothing here is independently reviewed.
+**Read status.** Proof verified for Theorem 1.2. The
+[[../wiki/problems/arithmetic_functions/E0821/claims/evidence/verify/whole_claim/report|independent review]]
+and
+[[../wiki/problems/arithmetic_functions/E0821/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 UTC cover the full analytic deduction and the
+consequences above. The outside estimates were checked at statement
+and application level in the editions identified below.
 
-## Proof pointer
+## Proof sketch
 
-Section 7 (pp. 53--65), with $0<\delta<1/4$ fixed. Primes are sought among
-$N_u=2u+1$ for $u$ carrying a nonnegative weight $A(u)=a_Q(u_*)W_1(u)$ that
-prescribes the factorization of $u$: $a_Q$ places $r_0$ ordered slots in
-each of geometric bands $Q_j=\{p:c_1s_j\le\log p\le c_2s_j\}$,
-$s_j=s'2^{-j}L$, with $c_1=1$, $c_2=6/5$ and $s'$ small enough that
-$c_2s'<\delta$, one designated slot in a fixed band $j_{**}$ holding instead
-a rough integer with $P^-(v)>W=\exp(\sqrt L)$; $W_1$ is the marked weight of
-Section 5 with $q=1/2$ and one mark per prime group, the P-groups being the
-primes with $\log p\in[c_3s_j,c_4s_j]$ ($c_3=3/2$, $c_4=9/5$) for every
-scale $j$ at which that interval lies inside $[L^{1/10},L^{1/5}]$ (small
-groups) or $[L^{3/10},L^{2/5}]$ (big groups), about $T$ groups of each
-kind. Every prime factor of a supported $u$ lies in $[L^{20},x^\delta]$.
-Proposition 7.1 gives the mass $X_A=\sum_uA(u)\Psi(u/x)\gg xL^{-C_A}$ and the
-pointwise bound $A(u)\le\exp(C\sqrt L)$ (a free prime in the largest band
-localizes the product near $x$ with probability of order $1/L$). Proposition
-7.2 gives Type I distribution of $N_u$ in progressions to odd squarefree
-moduli up to $x^{\vartheta}$, $\vartheta<1/2$, from the multiplicative large
-sieve (Theorem 2.3) and Siegel--Walfisz (Theorem 2.2). The block sieve
-(Lemma 2.9) removes prime factors of $N_u$ below $x^{b_1}$ and leaves mass
-about $\mathfrak S X_A e^{-\gamma_E}/(b_1L)$ (display (7.11)). Composites
-whose least prime factor $p$ lies in $(x^{b_1},x^{1/2-\kappa}]$ are
-subtracted bin by bin: Theorem 6.1 (Type II), fed by Lemma 7.3 (the test
-"rough above $x^\gamma$" minus its cell-constant proxy on $W$-rough integers
-satisfies the discrepancy hypothesis (5.4)), replaces the roughness test on
-$N_u/p$ by the proxy, whose size Lemma 7.4 bounds through Buchstab densities;
-the Buchstab identity
-$\int_{b_1}^{1/2}D_\alpha(1-\alpha)\,d\alpha/\alpha=D_{b_1}(1)-1$ and the
-sieve bound for $D_{b_1}(1)$ show the subtracted composite mass is at most
-the sieved mass minus about $(9/10)\,\mathfrak S X_A/L$ (a fixed mesh slack
-of $\mathfrak S X_A/(10L)$ is allowed), so for $b_1$ small enough at least
-$\mathfrak S X_A/(2L)$ remains on primes together with composites whose least
-prime factor exceeds $x^{1/2-\kappa}$ (display (7.22)). Those balanced
-composites have exactly two
-prime factors in $[x^{1/2-2\kappa},x^{1/2+2\kappa}]$; two applications of
-Theorem 6.1 replace both prime indicators by proxies, and a two-variable
-Brun--Hooley sieve over the lattice $mn\equiv1\pmod{D_1}$ bounds the result
-by $C_{\mathrm{bal}}(\kappa+1/L)X_A/L$ with $C_{\mathrm{bal}}$ independent
-of $\kappa$ (display (7.31)). Choosing $\kappa$ with
-$C_{\mathrm{bal}}\kappa<\mathfrak S/4$, then $b_1$, $j_{**}$, the Type II
-saving and finally the proxy cell precision $S$ (the order is listed on
-pp. 64--65), the mass on prime $N_u$ is $\gg X_A/L$; since $u\mapsto2u+1$ is
-injective and each summand is at most $\exp(O(\sqrt L))$, at least
-$xL^{-C_A-1}\exp(-O(\sqrt L))=x^{1-o(1)}$ distinct primes
-$p\in(2x,4x+1]$ arise, and $P^+(p-1)=\max(2,P^+(u))\le x^\delta$ because
-$c_2s'<\delta$ leaves room for the subpower group primes.
+**Candidates.** Write $L=\log x$, $T=\log L$ and $W=\exp(\sqrt L)$.
+Section 7 counts $N_u=2u+1$ with weight $A(u)\Psi(u/x)$ supported
+on $u$ near $x$. The weight $A(u)=a_Q(u_*)W_1(u)$ prescribes a
+factorization using primes in geometric bands, a factor with all
+prime divisors above $W$, and marked prime divisors in two separate
+ranges. The bands have logarithmic size $s_j=s'2^{-j}L$, with
+$s'=1/(r_0(c_1+c_2))$, $c_1=1$, $c_2=6/5$ and $c_2s'<\delta$.
+The marked groups have prime logarithms in $[L^{1/10},L^{1/5}]$ or
+$[L^{3/10},L^{2/5}]$. On the support every prime factor of $u$ lies
+in $[L^{20},x^\delta]$. A free prime in the largest band localizes
+the product near $x$. Proposition 7.1, (7.2)–(7.3), gives
 
-Theorem 6.1 itself rests on Theorem 5.1 (shifted correlations of
-multiplicatively invariant endpoints with a long rough factor and one
-discrepancy-bearing coefficient are $O(L^{-D_0})$), which rests on Theorem
-3.5 (transference from the independent-label operator to the physical
-divisibility graph) and Theorem 4.1 (small ideal norms by comparison kernels);
-Section 1.2 and the Section 5 and 6 closing remarks state the order in which
-the constants are fixed, the manuscript's answer to a circularity concern.
-The $\delta<1/4$ hypothesis is used through the endpoint form of Section 5,
-whose rough factor must lie in $[x^\tau,x^\eta]$ with $\eta<1/4$ (Lemma 5.4),
-and through $c_2s'<1/4$ in Section 6.
+$$
+X_A=\sum_u A(u)\Psi(u/x)\gg xL^{-C_A},\qquad
+A(u)\le\exp(C\sqrt L)\quad (u\asymp x).
+$$
+
+**Cancellation.** Theorem 3.5 transfers a norm bound on independent
+prime labels to an averaged return estimate for integers with marked
+divisors. A repeated prime on a walk incurs one reciprocal factor,
+even when its active visits are separated. The proof records its
+residue between visits and enforces distinct initial choices in
+(3.41)–(3.47). Corollary 3.11 gives a pairing bound. Theorem 4.1
+supplies the required norm estimate for a signed family of comparison
+operators, using interval groups of large primes. Theorem 5.1 combines
+the two results to bound shifted correlations. The comparison terms
+are treated separately by Fourier analysis and Mellin inversion.
+The discrepancy bound (5.4) is needed at low frequencies.
+
+Theorem 6.1 uses this cancellation in a Type II estimate for
+$mn=2u+1$. Splitting $u=eh$ and applying Cauchy–Schwarz gives two
+factorizations with common $e,n$. Off the diagonal they satisfy
+$m'-m=2ek$, $h'-h=kn$ and $mh'-m'h=k$. The shifted correlation
+then retains the original coefficient satisfying (5.4).
+The bounds on both coefficients precede the cell precision in §7.
+
+**Removing composites.** Proposition 7.2 controls the sum of the
+progression errors over odd squarefree moduli up to $x^\vartheta$,
+$\vartheta<1/2$. The block sieve of Lemma 2.9 gives (7.11) for
+$N_u$ free of prime divisors up to $x^{b_1}$. Next group the
+composites by their least prime factor up to $x^{1/2-\kappa}$.
+Lemmas 7.3–7.4 control the discrepancy and densities of the local
+averages used to replace the roughness test in each group. Theorem
+6.1 bounds the cost of the replacement. For Buchstab's rough-number
+densities $D_\gamma(w)$ in logarithmic coordinates (7.15), the identity
+
+$$
+\int_{b_1}^{1/2}D_\alpha(1-\alpha)\,\frac{d\alpha}{\alpha}
+=D_{b_1}(1)-1
+$$
+
+and the upper bound on $D_{b_1}(1)$ yield the subtraction in
+(7.21)–(7.22). For small enough $b_1$ the primes and remaining
+composites carry at least $\mathfrak S X_A/(2L)$, with
+$\mathfrak S=2\prod_{p\ge3}(1-(p-1)^{-2})>0$.
+
+The remaining composites each have two prime factors near $\sqrt x$,
+possibly equal. Two applications of Theorem 6.1 and a two-variable
+sieve give the bound
+$C_{\rm bal}(\kappa+1/L)X_A/L+o(X_A/L)$ in (7.31).
+The constant is independent of $\kappa$ and the later parameters.
+Thus one can first take $C_{\rm bal}\kappa<\mathfrak S/4$, then fix
+$b_1$, the band for the rough factor and the mesh. The Type II saving
+precedes the discrepancy target and the cell precision comes last
+(pp. 64–65).
+
+The positive mass $\gg X_A/L$ left on primes and the pointwise
+bound (7.2) give at least $xL^{-C_A-1}\exp(-O(\sqrt L))=x^{1-o(1)}$
+distinct primes. Indeed $u\mapsto 2u+1$ is injective. They lie in
+$(2x,4x+1]\subseteq(2x,5x]$ for large $x$ and
+$P^+(p-1)=\max(2,P^+(u))\le x^\delta$.
 
 ## Dependencies
 
-External results cited at statement level: Siegel--Walfisz, stated with
-constants that "need not be effective", and Mertens' estimates (Tao, 254A notes
-1 and 2, 2014); the multiplicative large sieve (Montgomery--Vaughan II, Theorem
-19.16) and the first- and second-derivative tests (Montgomery--Vaughan II,
-Corollary 16.6 and Theorem 16.7), both from an undated author-hosted draft the
-manuscript says it accessed on 13 September 2026; the Brun--Hooley sieve
-inequalities (Ford--Halberstam 2000, Lemma 1, reproved as Lemma 2.9); the
-Efron--Stein decomposition lemma (1981); Buchstab's identity (1937); the prime
-number theorem with arbitrary log-power error. Compared but not used:
-Friedlander--Iwaniec 1998, Matomäki--Radziwiłł 2016, Matomäki--Radziwiłł--Tao
-2016, Tao 2016, Helfgott--Radziwiłł 2021, Pilatte 2026, Soundararajan 2009,
-Montgomery--Vaughan 1974, Bharadwaj--Rodgers 2026, Granville 2008. None was
-checked here.
+The original editions of Montgomery and Vaughan [15] and Tao [21],
+[22] were outside the review. The
+[[../wiki/problems/arithmetic_functions/E0821/claims/evidence/verify/whole_claim/_index|review inputs]]
+identify the following alternative statements.
+
+- Benli et al., arXiv:2307.12859v1, p. 6, Lemma 3.1, gives the
+  log-weighted prime sum for reduced residue classes. Partial summation
+  gives Theorem 2.2 and the modulus-one prime number theorem.
+- Lichtman, arXiv:2202.02384v4, p. 6, (2.1) and the preceding sentence,
+  gives the Mertens product limit. Taking logarithms gives the
+  reciprocal-prime estimate needed in (2.2).
+- Li, arXiv:2606.24872v2, pp. 5–6, Theorem 2.6, gives the multiplicative
+  large sieve for a positive initial segment. Extending by zero suffices
+  for the two dyads in Proposition 7.2, p. 56. This checks the use of
+  Theorem 2.3 without establishing its full translated-interval form.
+- Granville and Ramaré, author preprint, p. 30, Lemma 8.4, and
+  Bergelson and Richter, arXiv:1611.08044v2, p. 9, Theorem 10, supply
+  the two derivative tests used on pp. 43–44. One can choose the sign
+  in the first test and halve the lower bound for strictness in the
+  second.
+
+The report checks the block sieve, orthogonal product projections
+and integral identity within the manuscript.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: the input
-  from which
-  [[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_1|Theorem 1.1]]
-  derives the claimed resolution; the problem page's references trace the
-  same route from Erdős 1935 through Baker--Harman and Lichtman, and the
-  claim is unverified here; the page's open status rests on acceptance
-  evidence, not on this page.
+- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]
+  follows via
+  [[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_1|Theorem 1.1]].
 - [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: background. The
   Alford--Granville--Pomerance count $C(x)\ge x^{EB}$ needs a positive
   proportion of primes $p\le x$ with $P^+(p-1)\le x^{1-E}$; this theorem
@@ -143,7 +159,5 @@ checked here.
 - [[arithmetic_functions/baker_1998_shifted_primes_without_large_prime_factors/_index|Baker and Harman 1998]]
   and
   [[arithmetic_functions/lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman 2022]]:
-  the theorem claims every fixed smoothness exponent against their $0.2961$
-  and $15/(32\sqrt e)$, with the count $x^{1-o(1)}$ in place of their
-  $x/(\log x)^C$ at a fixed exponent; a claimed extension of the exponent
-  range, not of the count, unverified here.
+  these fixed-exponent results use the stronger count $x/(\log x)^C$.
+  Theorem 1.2 extends the range of exponents with a weaker count.

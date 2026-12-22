@@ -3,7 +3,7 @@ name: additive_bases
 title: "Additive Bases and Sidon Sets"
 desc: "Sources filed under Additive Bases and Sidon Sets, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T05:02:36Z
 ---
 
 # Additive Bases and Sidon Sets
@@ -258,7 +258,7 @@ that the sharp threshold two would imply Hegyvári's conjecture on the
 floors of the doubling multiples of two reals (Problem 354); context
 only for Problem 354.
 
-[[additive_bases/fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/_index|fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/]]: Chengyi Fang's manuscript and Lean development claim an asymptotic
+[[additive_bases/fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/_index|fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/]]: Chengyi Fang's Lean development proves an asymptotic
 $c\log n$ for the ordered two-sum count through all integers, for any
 prescribed positive real $c$.
 
@@ -326,7 +326,7 @@ and number theory, with commentary and updates on those since solved.
 quantity rho(x), the least possible maximal representation count of a basis of
 [0,x], and computes its first values.
 
-[[additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/_index|guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/]]: Guillabert and Camelo claim an order-17 basis for which every infinite
+[[additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/_index|guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/]]: Guillabert and Camelo give an order-17 basis for which every infinite
 deletion prevents coverage even by sums of at most 18 terms.
 
 [[additive_bases/gus_2026_sidon_subset_asymptotic/_index|gus_2026_sidon_subset_asymptotic/]]: The solver gus claims a sequence of finite real sets in which the largest
@@ -362,15 +362,15 @@ first N squares, even when only sums of distinct elements are counted.
 O(N^{1/3}) elements, by a quadratic Sidon seed with periodically labeled
 anchors, and checks the bound with a Lean proof.
 
-[[additive_bases/howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/_index|howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/]]: Howe, Huffman, Kohlmeyer and Kruer claim a construction of two additive
-complements whose increasing enumerations have ratio tending to one and
-whose ordered representation counts are bounded by 47005.
+[[additive_bases/howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/_index|howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/]]: Howe, Huffman, Kohlmeyer and Kruer construct two additive complements
+whose increasing enumerations have ratio tending to one and whose
+ordered representation counts are bounded by 47005.
 
 [[additive_bases/howe_et_al_2026_elementary_proof_sharp_bound_quasi_sidon_sets/_index|howe_et_al_2026_elementary_proof_sharp_bound_quasi_sidon_sets/]]: Howe, Huffman, Kohlmeyer and Kruer claim the sharp asymptotic size of
 quasi-Sidon subsets of intervals in terms of the infimum of normalized
 convolution peaks over finite rational probability vectors.
 
-[[additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/_index|howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/]]: Howe, Huffman, Kohlmeyer and Kruer claim infinitely many strict decreases
+[[additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/_index|howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/]]: Howe, Huffman, Kohlmeyer and Kruer prove infinitely many strict decreases
 in the least threshold for sums of distinct positive powers as the degree
 increases by one. Their Lean argument uses a weaker estimate on primes
 than their written proof.
@@ -412,8 +412,8 @@ complete for every positive coefficient, so the pair and the irrational
 ratio play no role; a variant of the erdosproblems.com question, disputed as a
 misformalization.
 
-[[additive_bases/koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/_index|koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/]]: Koch claims bases of each order at least three with polynomially many
-representations whose subbases are exactly the cofinite subsets.
+[[additive_bases/koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/_index|koch_2026_polynomially_many_representations_additive_bases_without_minimal_subbases/]]: For each order $k\ge3$, Koch constructs a basis with polynomially many
+representations whose subbases are exactly its cofinite subsets.
 
 [[additive_bases/kohayakawa_2015_number_sidon_sets_sparse_random_set_integers/_index|kohayakawa_2015_number_sidon_sets_sparse_random_set_integers/]]: Bounds the number of Sidon subsets of an interval exponentially in its
 largest Sidon set and determines the size of the largest Sidon subset of a
@@ -689,6 +689,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_bases/E0530/_index|E0530]]
 - [[additive_combinatorics/tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/_index|tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search]]
   - [[../wiki/problems/additive_bases/E0152/_index|E0152]]
+- [[analysis/belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial/_index|belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial]]
+  - [[../wiki/problems/additive_bases/E0345/_index|E0345]]
 - [[discrete_geometry/epoch_ai_2026_lean_open_problems_results/_index|epoch_ai_2026_lean_open_problems_results]]
   - [[../wiki/problems/additive_bases/E0066/_index|E0066]]
   - [[../wiki/problems/additive_bases/E0773/_index|E0773]]
@@ -708,6 +710,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_bases/E0864/_index|E0864]]
   - [[../wiki/problems/additive_bases/E0868/_index|E0868]]
   - [[../wiki/problems/additive_bases/E0869/_index|E0869]]
+- [[integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/_index|fan_2025_maximal_order_shifted_prime_divisor_function]]
+  - [[../wiki/problems/additive_bases/E0345/_index|E0345]]
 - [[integer_sequences/szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds]]
   - [[../wiki/problems/additive_bases/E0343/_index|E0343]]
   - [[../wiki/problems/additive_bases/E0344/_index|E0344]]

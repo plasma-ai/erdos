@@ -5,7 +5,7 @@ desc: |
   The authors claim an order-17 basis containing zero with a distinct
   obstruction to 18-term representation for each nonzero element.
 created: 2026-12-20T02:33:19Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -31,4 +31,9 @@ uses the distinct integers to rule out infinite deletions in
 [[../wiki/problems/additive_bases/E0881/_index|Problem 881]].
 
 **Read status.** Claims checked on p. 2 on 2026-12-20. The proof was read
-in outline only.
+in outline only. The
+[[additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 2026-12-22 distinguishes this theorem from the registered targets.
+The order-17 target supplies $0\in A$ and coverage by $17A$. Its
+obstruction concerns infinite deletions, so it cannot be applied to
+$B=\{a\}$. Neither target states the existence of the distinct $n_a$.

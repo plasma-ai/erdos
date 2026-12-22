@@ -7,7 +7,7 @@ desc: |
   bound in Problem 1033.
 license: Apache-2.0
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 # Lean formalizations of the Aletheia and butterfly counterexamples
@@ -18,9 +18,11 @@ updated: 2026-12-20T02:30:32Z
 quarter of the squared order in edges and every triangle degree sum
 at most $978t$, refuting the proposed asymptotic lower bound.
 
-[[distance_problems/ukniusanqian_alt_2026_erdos654_lean/erdos_654|erdos_654]]: A formalization of the signed powers construction claims that for every
-$m\ge10$ there are $4m$ points with no four concyclic and fewer than $3m$
-distinct distances from each point.
+[[distance_problems/ukniusanqian_alt_2026_erdos654_lean/erdos_654|erdos_654]]: For every $m\ge10$ there are $4m$ points with no four concyclic and
+fewer than $3m$ distinct distances from each point, disproving the
+proposed asymptotic bound.
+
+[[distance_problems/ukniusanqian_alt_2026_erdos654_lean/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 654.
 
 ***
 
@@ -30,12 +32,16 @@ ukniusanqian-alt (GitHub handle), *erdos654-lean*, 2026,
 For #654 the repository formalizes the example from Feng et al.,
 [*Semi-Autonomous Mathematics Discovery with Gemini*](https://arxiv.org/abs/2601.22401),
 §3.1, Theorem 3. It uses signed powers of two and three on perpendicular
-axes. For every $m\ge10$ it claims a set of $4m$ points with no four
-concyclic in which each point determines fewer than $3m$ distances to the
-other points.
+axes. The
+[[distance_problems/ukniusanqian_alt_2026_erdos654_lean/erdos_654|two theorems on distances]]
+show that such examples exist for every $m\ge10$ with $4m$ points,
+no four concyclic and fewer than $3m$ distances from every point.
+This rules out the proposed lower bound of $(1-o(1))n$.
 The README attributes the formalization to Claude Fable 5.1 under the
-repository owner's direction. For #1033 the repository formalizes a
-butterfly blow-up with circulant bipartite graphs. The README credits the
+repository owner's direction.
+
+For #1033 the repository formalizes a butterfly blow-up with circulant
+bipartite graphs. The README credits the
 Rickyc/ChatGPT construction and W. CvB's optimization. It claims graphs
 on $n=668t$ vertices for each integer $t\ge1$, with more than $n^2/4$
 edges and degree sum $978t$ on every triangle. This would refute the
@@ -45,12 +51,23 @@ Palomar published version 1 of both registrations on 2026-11-03
 ([#654](https://palomar-registry.org/entry?id=PALOMAR-2026-11-03-000009&version=1),
 [#1033](https://palomar-registry.org/entry?id=PALOMAR-2026-11-03-000006&version=1)).
 
-**License.** Apache-2.0 in the repository's `LICENSE`, read on 20 December
-2026. No file of this source is held.
+**Held source.** The
+[archive](evidence/assets/erdos_654_formalization.tar.gz) contains the
+entire registered tree at `3146ec1b4c120e366c10bbb92dec8de596cd7aa1`.
+The [replay script](evidence/util/replay.sh) fetches the dependencies
+and checks the two targets for Problem 654 offline.
 
-**Read status.** Claims checked against `Challenge.lean` and
-`Challenge1033.lean`. The construction and proof outlines were read in
-the README. The Lean proofs were not verified here.
+**License.** Apache-2.0 in the repository's `LICENSE`, read on 20 December
+2026. The archive retains the license and the credit to Formal Conjectures
+for the statement definitions.
+
+**Read status.** Proof verified for both Problem 654 targets by the
+[[distance_problems/ukniusanqian_alt_2026_erdos654_lean/evidence/verify/replay_receipt|kernel replay]]
+and
+[[distance_problems/ukniusanqian_alt_2026_erdos654_lean/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026. These checks cover only Problem 654. For Problem
+1033 the claim was checked against `Challenge1033.lean` and the
+construction and proof outline were read in the README.
 
 **Bears on.** [[../wiki/problems/distance_problems/E0654/_index|#654]]
 and [[../wiki/problems/extremal_graph_theory/E1033/_index|#1033]].

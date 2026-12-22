@@ -9,8 +9,9 @@ tags:
 - Probability
 status: claimed
 claim: proved
+erdosproblems_label: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 1166
@@ -40,21 +41,22 @@ $$
 
 almost surely, for all but finitely many $n$?
 
-**Formulation.** The random walk is discrete-time symmetric nearest-neighbor
-simple random walk, with independent increments uniform on
-$(\pm1,0),(0,\pm1)$, as in every result below. The poser's statement, *Some
-of Paul's favorite problems* (1999), Problem 6.78, printed p. 12, takes the
-walk from the setup on printed p. 11, which says only "a random walk on
-$\mathbb{Z}^2$".
+**Formulation.** The reading adopted here is discrete-time symmetric
+nearest-neighbor simple random walk, with independent increments uniform
+on $(\pm1,0),(0,\pm1)$. The poser's statement, *Some of Paul's favorite
+problems* (1999), Problem 6.78, printed p. 12, takes the walk from the setup
+on printed p. 11, which says only "a random walk on $\mathbb{Z}^2$".
+Bloom's appeal to [[problems/analysis/E1165/_index|Problem 1165]] supports
+the simple-walk reading, but the intended law remains uncertain. The bound
+fails for general walks. With independent steps equally likely to go east
+or north, the sum of the coordinates increases at every step, so all $n+1$
+visited sites tie at time $n$.
 
-**Status.** [[problems/analysis/E1166/claims/2026_01_23_bloom|Bloom]]
-claims an almost-sure $O((\log n)^2)$ bound from the eventual bound of
-three favorites of Hao, Li, Okada and Zheng and the Erdős–Taylor estimate.
-[[problems/analysis/E1166/claims/2026_08_23_alexeev|Boris Alexeev's Lean proof]]
-claims the same upper bound.
-[[problems/analysis/E1166/claims/2026_11_27_bessa|Pedro Bessa]] claims
-an eventual bound of $(\log n)^5$ without the three-site theorem.
-Bloom's two inputs give the more precise upper limit
+**Status.** For simple symmetric walk the answer is yes.
+[[problems/analysis/E1166/claims/2026_01_23_bloom|Bloom]] deduces an
+almost-sure $O((\log n)^2)$ bound from the eventual bound of three
+simultaneous favorites of Hao, Li, Okada and Zheng and the Erdős–Taylor
+upper bound on maximum local time. Together they give, almost surely,
 
 $$
 \limsup_{n\to\infty}
@@ -62,9 +64,11 @@ $$
 \le\frac3\pi.
 $$
 
-This is an upper bound only. The attribution to Tóth on erdosproblems.com
-through Problem 1165 concerns the wrong walk. Hao–Li–Okada–Zheng,
-Theorem 1.1, supplies the three-site bound in the plane.
+Since $3/\pi<1$, the exponent $2$ works for all sufficiently large $n$.
+The bound on the limit superior need not be sharp. The attribution to
+Tóth on erdosproblems.com through Problem 1165 concerns the walk on
+$\mathbb Z$. Hao–Li–Okada–Zheng, Theorem 1.1, supplies the three-site
+bound in the plane.
 
 **Source.** [erdosproblems.com/1166](https://www.erdosproblems.com/1166),
 accessed 2026-09-05. Cite as: T. F. Bloom, Erdős Problem #1166,
@@ -97,11 +101,13 @@ targets `Erdos1166.erdos_1166` directly.
 ## Current assessment
 
 Favorite sets grow by inclusion while the maximum visit count stays
-fixed. Bloom uses an eventual bound of three sites per level. Bessa's
+fixed. Bloom uses an eventual bound of three sites per level.
+[[problems/analysis/E1166/claims/2026_08_23_alexeev|Boris Alexeev]] claims
+a Lean proof of the $O((\log n)^2)$ bound for the union.
+[[problems/analysis/E1166/claims/2026_11_27_bessa|Pedro Bessa]] claims
+an eventual bound of $(\log n)^5$ without the three-site theorem. His
 argument allows the number of favorites to grow linearly with the level
-and still gives a fixed power of $\log n$ after summing. It uses both
-sides of the Erdős–Taylor estimate, where Bloom needs only the upper
-bound.
+and uses both sides of the Erdős–Taylor estimate.
 
 The corollary and essential Hao argument are written in full below and
 in the linked library pages. The deduction does not use the stronger
@@ -142,9 +148,9 @@ where $T_n=\max_x f_n(x)$.
 
 The
 [[../library/analysis/erdos_1960_problems_concerning_structure_random_walk_paths/planar_maximum_multiplicity|Erdős–Taylor upper bound]]
-gives $\limsup T_n/(\log n)^2\le1/\pi$ almost surely, proving the
-claim. The corollary and the essential same-paper chain for the Hao input
-are written in full. The latter uses the proved parity-specific,
+gives $\limsup T_n/(\log n)^2\le1/\pi$ almost surely, proving the bound
+for this walk. The corollary and the essential same-paper chain for the Hao
+input are written in full. The latter uses the proved parity-specific,
 favorite-location-weighted screening estimate; it does not assume the
 stronger printed conditional display (4.35), which remains uncertified
 as explained in the linked source results.

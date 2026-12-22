@@ -2,10 +2,10 @@
 name: integer_sequences/dumbjack_2026_erdos_145_lean/moments_converge
 title: Erdos145Registry.moments_converge
 desc: |
-  The registered Lean statement asserts a finite limit for every
-  normalized power sum of gaps between consecutive squarefree integers.
+  The normalized sum of powers of consecutive squarefree gaps has a
+  finite limit for each nonnegative real exponent.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 ***
@@ -31,8 +31,15 @@ statement has no abc hypothesis.
 [[integer_sequences/dumbjack_2026_erdos_145_lean/_index|card]] records the
 maintainer's attribution and the version registered at Palomar.
 
-**Read status.** Claims checked on 2026-12-20 in the theorem and its
-abc bridge. No proof was verified or replayed here.
+**Read status.** Proof verified for the registered theorem. On 2026-12-22
+Plasma AI rebuilt the Lean `v4.36.0` source. Comparator accepted the
+solution against `Challenge.lean` and the
+[[integer_sequences/dumbjack_2026_erdos_145_lean/evidence/verify/replay_receipt|kernel replay]]
+checked the full dependency closure. The
+[[integer_sequences/dumbjack_2026_erdos_145_lean/evidence/verify/statement_fidelity/grade|graded statement review]]
+of that day confirms that the cutoff includes the last gap beginning
+at or below $x$ and the divisor is the real number $x$. The conclusion
+gives no formula for $\beta$ or uniform rate in $\alpha$.
 
 ## Proof pointer
 
@@ -45,6 +52,14 @@ for pairwise coprime positive integers $a+b=c$ and every $\epsilon>0$.
 The bridge enlarges the constant to at least one and passes from a strict bound
 to a weak one. This supplies the premise of `erdos145_exact_statement_of_ABC`,
 the development's formulation of Granville's implication.
+
+In `Analysis/RealMoment.lean`, `squarefree_real_moment_of_ABC` bounds
+the weight $h^\alpha$ of a positive gap by $h^k$ for an integer $k>\alpha$
+and proves convergence of the average over the first $n$ gaps. In
+`Analysis/Erdos145Final.lean`, `cutoffMomentNat_tendsto` multiplies this
+average by the proportion of squarefree numbers up to an integer cutoff.
+For real $x$, `erdos145_of_ABC` uses the cutoff $\lfloor x\rfloor$ and
+the factor $\lfloor x\rfloor/x\to1$.
 
 ## Bears on
 

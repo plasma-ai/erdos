@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 172, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # problems/ramsey_theory/E0172/claims
@@ -15,8 +15,8 @@ updated: 2026-12-05T02:20:28Z
 that every two-coloring of the positive integers has distinct $x,y$ with $x$,
 $y$, $x+y$ and $xy$ in one color. This is the case of two colors and $|A|=2$.
 
-[[problems/ramsey_theory/E0172/claims/2026_10_06_openai|2026_10_06_openai]]: The OpenAI release's preprint of 23 September 2026 claims the full statement,
-that every finite coloring of the positive integers has $m$ distinct integers
-whose nonempty subset sums and products all lie in one color.
+[[problems/ramsey_theory/E0172/claims/2026_10_06_openai|2026_10_06_openai]]: OpenAI proved that every finite coloring of the positive integers
+admits sets of every finite size whose nonempty subset sums and
+products all have one color. Yao Xu formalized this conclusion.
 
 ***

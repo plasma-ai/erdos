@@ -9,10 +9,11 @@ desc: |
 tags:
 - Number theory
 - Primitive sets
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 # Problem 486
@@ -39,10 +40,12 @@ $$
 
 exists?
 
-**Status.** Wang and OpenAI Codex claim counterexamples with fixed
-residue sets for which the logarithmic averages have different lower and
-upper limits. Davenport and Erdős's theorem on sets of multiples gives
-a positive answer when $X_n=\{0\}$ for every $n\in A$.
+**Status.** No.
+[[problems/divisors/E0486/claims/2026_07_16_wang|Shouqiao Wang]]
+constructed a single fixed system for which the lower and upper
+logarithmic densities differ by at least $19/200$. Davenport and
+Erdős's theorem on sets of multiples gives a positive answer when
+$X_n=\{0\}$ for every $n\in A$.
 
 **Source.** [erdosproblems.com/486](https://www.erdosproblems.com/486), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #486,
@@ -74,38 +77,34 @@ covers the integer cutoff in formal-conjectures and the real cutoff above.
 
 ## Current assessment
 
-[[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/_index|Wang's manuscript]]
-claims lower logarithmic density at most $177/200$ and upper logarithmic
-density at least $49/50$. OpenAI Codex claims a lower limit of zero
-and an upper limit of at least $99/100$ using
+[[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/theorem_1_1|Wang's Theorem 1.1]]
+gives lower logarithmic density at most $177/200$ and upper logarithmic
+density at least $49/50$. The construction uses many residues per
+modulus, so it does not settle
+[[problems/integer_sequences/E0025/_index|Problem 25]], which allows
+only one. OpenAI Codex claims a lower limit of zero and an upper limit
+of at least $99/100$ for another fixed system using
 [[../library/divisors/openai_codex_2026_delayed_sieve_without_logarithmic_density/counterexample|deterministic weights]].
-Each construction would use a single fixed system for all cutoffs.
 
-The positive case $X_n=\{0\}$ for all $n\in A$, in which $B$ is the set of
-integers that are not proper multiples of a member of $A$, is settled by
-Davenport and Erdős's 1936 theorem that a set of multiples has a logarithmic
-density, together with Behrend's theorem for the primitive set by which the
-proper multiples differ from all multiples; it is recorded as an accepted
-partial claim with refereed evidence on its
-[[problems/divisors/E0486/claims/1936_01_01_davenport_erdos|claim page]],
-with the authors' elementary proof of 1951 as a second publication. Wang's
-construction uses many residues per modulus and lies outside this case.
-
-The comparison on 2026-12-20 covered the December Lean submission to the
-Justin Sun Prize and Wang's recorded claim. Neither construction has been
-independently verified here.
+If $X_n=\{0\}$ for all $n\in A$, the sieve removes the proper multiples
+of members of $A$. Davenport and Erdős proved in 1936 that the set of
+all multiples has a logarithmic density. The difference between these
+sets is primitive and has logarithmic density zero by Behrend's theorem.
+Davenport and Erdős gave an
+[[../library/divisors/davenport_1951_sequences_positive_integers/main_theorem|elementary proof]]
+of their theorem in 1951.
 
 ## Progress
 
-Wang's
-[[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/_index|proposed counterexample]]
-uses finite probabilistic deletion blocks. At each sufficiently large dyadic
-scale, many integers in a short interval are deleted by already-active moduli,
-while the completed periodic footprint of those residue classes is
-stretched-exponentially small. A gliding-hump construction places long runs of
-these blocks between recovery gaps to produce two distinct limiting
-regimes for the logarithmic averages. In Codex's construction, periodic
-weights control the cost of deleting whole intervals.
+Wang chooses a finite block of congruences at each sufficiently large
+scale $Q=2^j$. It excludes at least $3Q/8$ integers in
+$[11Q/10,19Q/10]$ by moduli already active there. Yet the fractions of
+a full period covered by the blocks are summable over $j$. Long runs
+of consecutive scales drive the logarithmic average down. In the gaps
+between runs the average recovers, since any finite collection of the
+chosen blocks leaves more than $99/100$ of each full period uncovered.
+All later moduli exceed the cutoff chosen for recovery, and no later
+block can add residues to an earlier modulus.
 
 ## Known Results
 
@@ -114,9 +113,9 @@ multiples of any sequence has a logarithmic density, so $B$ has one whenever
 $X_n=\{0\}$ for every $n\in A$; see the
 [[problems/divisors/E0486/claims/1936_01_01_davenport_erdos|claim page]].
 
-Claimed by Wang (2026, Theorem 1.1; unrefereed manuscript): there are fixed
-infinite $A\subseteq\mathbb N$ and fixed $X_n\subseteq\mathbb Z/n\mathbb Z$
-such that the associated survivor set $B$ satisfies
+Wang (2026, Theorem 1.1) constructs a fixed infinite $A\subseteq\mathbb N$
+and fixed $X_n\subseteq\mathbb Z/n\mathbb Z$ such that the associated
+survivor set $B$ satisfies
 
 $$
 \liminf_{x\to\infty}\frac1{\log x}
@@ -128,7 +127,7 @@ $$
   \sum_{\substack{m<x\\m\in B}}\frac1m.
 $$
 
-In particular, $B$ would have no logarithmic density.
+In particular, $B$ has no logarithmic density.
 
 OpenAI Codex (14 December 2026) claims that the lower limit can be $0$
 and the upper limit at least $99/100$ for the same choice of residues
@@ -149,5 +148,6 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/divisors/openai_codex_2026_delayed_sieve_without_logarithmic_density/counterexample|openai_codex_2026_delayed_sieve_without_logarithmic_density / counterexample]]
 - [[../library/integer_sequences/davenport_1936_sequences_positive_integers/_index|davenport_1936_sequences_positive_integers]]
 - [[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/_index|wang_2026_proposed_solution_erdos_problem_486]]
+- [[../library/integer_sequences/wang_2026_proposed_solution_erdos_problem_486/theorem_1_1|wang_2026_proposed_solution_erdos_problem_486 / theorem_1_1]]
 
 <!-- END problem library links -->

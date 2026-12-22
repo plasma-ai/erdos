@@ -2,16 +2,17 @@
 name: problems/unit_fractions/E0306
 title: Problem 306
 desc: |
-  Asks whether every positive rational with squarefree denominator is a sum of
-  distinct unit fractions whose denominators are each a product of two distinct
-  primes.
+  Shisheng Li proves that every positive rational with squarefree
+  denominator is a sum of distinct unit fractions whose denominators
+  are each a product of two different primes.
 tags:
 - Number theory
 - Unit fractions
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 # Problem 306
@@ -31,10 +32,11 @@ $$
 
 **Formulation.** The statement is erdosproblems.com's (page last edited 21 June
 2026). The denominators are semiprimes with two distinct prime factors (the
-formal file writes $\omega(n_i)=2$ and $\Omega(n_i)=2$), and $b$ squarefree
-is necessary, since a square factor of $b$ cannot divide a common
-denominator that is a product of distinct primes. The case $b=1$ (every
-natural number) is a special case; the erdosproblems.com commentary reports the
+formal file writes $\omega(n_i)=2$ and $\Omega(n_i)=2$). The reduced
+denominator must be squarefree because it divides the least common
+multiple of the $n_i$, which is squarefree. An unreduced denominator
+need not be squarefree, as $4/24=1/6$ shows. The case $b=1$ covers
+every positive integer. The erdosproblems.com commentary reports the
 analogous statement for denominators with three distinct prime factors,
 which is a different denominator class. The 1980 monograph (printed p. 38)
 records that the authors had proved, unpublished, the three-prime statement
@@ -45,29 +47,12 @@ however a proof of this result was never published", prove the
 natural-number case, and "conjecture that a similar result holds for
 $\omega=2$".
 
-**Status.** Claimed: two pending full claims, each on its own page, assert the
-whole statement. The first is
-[[problems/unit_fractions/E0306/claims/2026_06_19_tang|Tang's Lean proof]] of
-June 2026. This is a Lean development asserting the whole statement with two
-Rosser--Schoenfeld bounds taken as axioms, followed by a manuscript published in
-October 2026. The second is
-[[problems/unit_fractions/E0306/claims/2026_09_26_li|Li's elementary proof]] of
-September 2026, a preprint with a Lean formalization and the one full proof
-claim on the erdosproblems.com tab. Bloom's catalog labeled the problem OPEN
-(page last edited 21 June 2026), and the community database recorded it as open
-on 2026-10-07.
-
-A third page,
-[[problems/unit_fractions/E0306/claims/2026_06_13_li|Li's earlier preprint]] of
-June 2026, is a partial claim. It covers the case $b=1$ and every $a/b$ above an
-explicit threshold. Three further partial pages record the representations of
-$1$ by two-prime denominators that settle the instance $a/b=1$: Barbeau's of
-1977, Johnson's of 1978 and Watanabe's of 2020, each `claimed`. None of the six
-is refereed, independently reviewed or accepted by erdosproblems.com. This
-corpus has built none of the Lean developments. No refereed source proves the
-statement for any $a/b$ beyond finite examples for $a/b=1$. The refereed theorem
-on record is Butler, Erdős and Graham's Theorem 1, the natural-number case with
-three prime factors instead of two.
+**Status.** Yes.
+[[problems/unit_fractions/E0306/claims/2026_09_26_li|Shisheng Li]]
+proves the full statement in Theorem 1.1 of [Li26b]. He credits
+[[problems/unit_fractions/E0306/claims/2026_06_19_tang|Yuren Tang]]
+with the first proof and the circle-method framework. Li's construction
+uses a single bipartite graph of primes and a finite Fourier sum.
 
 **Source.** [erdosproblems.com/306](https://www.erdosproblems.com/306),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -119,10 +104,10 @@ https://www.erdosproblems.com/306, accessed 2026-09-18.
   p. 22. Claim page
   [[problems/unit_fractions/E0306/claims/2026_06_13_li|2026_06_13_li]].
 - [Li26b] Li, S., Unit fractions with semiprime denominators: an
-  elementary proof of Erdős Problem #306. arXiv:2609.32140v1 (26 September
-  2026), 13 pp., with a Lean 4 formalization as ancillary files and in the
-  repository `daizisheng/erdos-306`; preprint, no journal record. Cited
-  from its abstract and the repository's description; claim page
+  elementary proof of Erdős Problem #306.
+  [arXiv:2609.32140v1](https://arxiv.org/pdf/2609.32140v1)
+  (26 September 2026), 13 pp. Theorem 1.1, p. 1, and §§2–9, pp. 4–12.
+  Claim page
   [[problems/unit_fractions/E0306/claims/2026_09_26_li|2026_09_26_li]].
 - [Ta26] Tang, Y., A machine-checked proof of Erdős Problem 306 in Lean 4
   (v0.0.3). Zenodo, DOI 10.5281/zenodo.20767390 (published 19 June 2026;
@@ -160,9 +145,29 @@ none of the three developments.
 
 ## Current assessment
 
-**The question.** The erdosproblems.com statement above; OPEN; last edited 21
-June
-2026. The commentary records that the three-prime analogue holds for $b=1$
+**The two-prime theorem.** Li [Li26b, Theorem 3.1] first treats
+$0<\tau=a/b\le1/400$. For every sufficiently large integer $y$ depending
+on $b$, he finds a set of distinct products $vu$ of primes with
+$v\le2y^2<y^8<u\le y^9$ whose reciprocals sum to $\tau$. Taking a large
+prime $q\nmid ab$ makes $a/(bq)$ such a target for any positive $a/b$
+with $b$ squarefree. The freedom to choose $y$ gives $q$ representations
+with disjoint intervals for the larger prime. Adding them represents
+$a/b$ without repeating a denominator.
+
+For the small target, the primes $v$ include $2$, the prime divisors
+of $b$ and the primes in $(y^2,2y^2]$. Li chooses an initial segment of
+the primes $u$ in $(y^8,y^9]$ so that half the sum of all $1/(vu)$ is
+close to $\tau$ from below. Let $L$ be the product of all the primes
+on the two sides. In the Fourier sum for the proportion of subsets with
+reciprocal sum congruent to $\tau$ modulo one, frequencies $|h|\le y^7$
+contribute at least $1/L$. A divisor count and the Chinese remainder
+theorem bound the remaining contribution in absolute value by $1/(2L)$.
+Thus some subset works. Its sum lies between $0$ and $2\tau$, so the
+congruence forces equality.
+
+**Earlier discussion.** Bloom's catalog labeled the problem OPEN
+(page last edited 21 June 2026). The erdosproblems.com commentary
+records that the three-prime analogue holds for $b=1$
 by the theorem of Butler, Erdős and Graham [BEG15], a paper erdosproblems.com
 notes appeared nineteen years after Erdős's death and may be his last, and that
 several representations of $1$ with two-prime denominators are known,
@@ -228,8 +233,7 @@ $P\cap Q=\emptyset$ is forced and $1=\sum_{p\in P,q\in Q}1/(pq)$ is a
 representation of $1$ of this problem's form; no converse holds, and no such
 pair is known.
 
-**Claims (each on its own page; none accepted).** The standing derives
-from these pages, which hold the details of each posting.
+**Claims.** The individual pages give the details of each posting.
 
 - [[problems/unit_fractions/E0306/claims/1977_08_01_barbeau|Barbeau's 101-term representation of 1]]
   (partial, claimed): [Ba77] prints 101 distinct products of two distinct
@@ -251,12 +255,12 @@ from these pages, which hold the details of each posting.
   community database notes, is a formalization link on the page; this corpus
   has not built it.
 - [[problems/unit_fractions/E0306/claims/2026_06_13_li|Li's semiprime representations of integers and large rationals]]
-  (partial, claimed): [Li26] proves the case $b=1$ and every $a/b$ with $b$
+  (partial, claimed): [Li26] claims the case $b=1$ and every $a/b$ with $b$
   squarefree and $a/b\ge\min\{B_{N_b}/6,1/5\}$, where
   $B_N=\sum_{i<j\le N}1/(p_ip_j)$ and $N_b$ is the index of the largest
   prime factor of $b$, by adapting the induction of [BEG15]; its Section 9
   reduces the rationals below the threshold to a conjecture on the gap-free
-  floor of the semiprime subset-sum set. The preprint also proves the
+  floor of the semiprime subset-sum set. The preprint also claims the
   rational statement for denominators with exactly $k$ distinct prime
   factors for every $k\ge3$, a different denominator class. Provenance
   declared by the source: a human--AI collaboration with a Lean 4
@@ -268,23 +272,17 @@ from these pages, which hold the details of each posting.
   the discussion on 19 June 2026; the author's manuscript of August 2026
   was published in October 2026 with notice that the proof has since been
   simplified. This corpus has not built, read or audited it.
-- [[problems/unit_fractions/E0306/claims/2026_09_26_li|Li's elementary proof of the full statement]]
-  (full, claimed): [Li26b] asserts the whole statement by counting, through
-  a finite Fourier sum, the subgraphs of one complete bipartite graph of
-  primes whose reciprocal sum is congruent to $a/b$ modulo $1$, with only
-  Chebyshev-type bounds on primes as input; it credits [Ta26] with the
-  first proof and reuses its framework. The repository's Lean development
-  reports the three standard axioms for a theorem proving the
-  formal-conjectures proposition, which this corpus has not built. This is
-  the one full proof claim on the erdosproblems.com tab.
+- [[problems/unit_fractions/E0306/claims/2026_09_26_li|Li's September proof]]
+  (full, accepted) gives the two-prime theorem above. Its only estimates
+  for primes are the two Chebyshev-type bounds of [Li26b, Lemma 2.1].
 - Discussion, 25 February 2026: the compilation of examples credited to an
   AI model was folded into the erdosproblems.com commentary (Barbeau, Watanabe).
   It claims no result and has no page. Burshtein's constructions (2006, 2010)
   and OEIS A201650 are recorded only from that comment, with no source of
   theirs cited on this page, so they have no page.
 
-**Search scope.** The status rests on these routes; none found a refereed
-proof or an accepted resolution.
+**Search scope.** The following sources document the earlier work and
+the September preprint.
 
 - erdosproblems.com: problem page, discussion thread, empty proof-claim tab; the
   community database record; formal-conjectures `306.lean` at the pinned
@@ -306,28 +304,16 @@ proof or an accepted resolution.
   Society's archive copies of Eureka 3, no. 7 and Crux Mathematicorum 4,
   no. 7, the arXiv record of 2009.03275, the community database (with its
   formal-status note) and Ren's README at the pinned commit (2026-10-07).
+- The arXiv listing of [Li26b] on 22 December 2026 showed v1 only and no
+  journal reference. The proof is in §§2–9 of that version.
 
 Not searched: MathSciNet, zbMATH, Google Scholar full text, X. Not examined:
 Burshtein's papers, Guy's problem book (D11), the Lean sources of [Li26],
 [Ta26] and Ren.
 
-**Remaining gaps.** (1) Six claims, four partial (the three
-representations of $1$ and Li's June preprint) and two asserting the whole
-statement, with no refereed publication, independent review or erdosproblems.com
-acceptance, and three Lean developments, none built in this corpus. (2)
-The three-prime rational statement the monograph calls proved (unpublished)
-has no refereed proof; [Li26] claims one. (3) The representations of $1$ by
-Barbeau, Johnson and Watanabe are checked by exact arithmetic on this page,
-an author-recorded check; Burshtein's constructions are known only from the
-thread. (4) Nothing refereed addresses the two-prime statement beyond
-finite examples for $a/b=1$. There is no status-defining proof to compile.
-
-**Proof coverage.** Nothing here is accepted; the claimed standing rests on the
-two pending full claims. Butler, Erdős and Graham's Theorem 1 is recorded at
-statement level with its proof read for structure; the three representations
-of $1$ are finite identities checked by exact arithmetic; the three 2026 claims
-are recorded at the level of their statements, abstracts, declarations and
-release metadata. No proof has been rewritten or independently reviewed.
+**Scope.** The proof of [Li26b] settles the two-prime question. The
+three-prime rational statement in [ErGr80] is separate. Butler, Erdős and
+Graham [BEG15] prove the integer case and [Li26] claims the rational case.
 
 **Proof claims on erdosproblems.com (accessed 2026-10-06).** The
 erdosproblems.com proof-claims tab carries one full proof claim, submitted

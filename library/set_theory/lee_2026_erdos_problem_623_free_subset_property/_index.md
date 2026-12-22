@@ -66,13 +66,11 @@ two-stage generic extension in which Fr_omega(aleph_omega, omega) holds), then
 give the first equivalence of Theorem 1.1 (Corollary 5.3); the first of them,
 with Scott's theorem that a measurable cardinal implies V != L, shows that
 Fr_omega(aleph_omega, omega) and hence E623 fail in L, which gives the second
-(Corollary 5.4). For problem 623 the preprint claims independence from ZFC,
-relative to the consistency of a measurable cardinal, with the positive side
-having measurable-cardinal strength, which would confirm Erdős's own suggestion
-that the aleph_omega case might be undecidable.
+(Corollary 5.4). This gives independence from ZFC if ZFC with a measurable
+cardinal is consistent.
 
-Source: <https://github.com/lsngchl/Erdos623>. The copy's retrieval date was not
-recorded.
+Source:
+<https://github.com/lsngchl/Erdos623/blob/fabea68c8296ce1f538e88bf5c8d4a302dc39c32/main.pdf>.
 
 **Bears on.** [[../wiki/problems/set_theory/E0623/_index|#623]]:
 [[set_theory/lee_2026_erdos_problem_623_free_subset_property/theorem_1_1|Theorem 1.1]] states that ZFC plus a positive answer is
@@ -100,8 +98,15 @@ unrefereed, and the result is recorded as a claim on
   FS_1(aleph_omega, omega) <=> FS_omega(aleph_omega, omega) <=>
   Fr_omega(aleph_omega, omega).
 
-Read status: claims checked for the statements above, read clause by clause
-on the printed pages; the proofs were read but not checked.
+**Read status.** Proof verified for Theorem 1.1. The
+[[../wiki/problems/set_theory/E0623/claims/evidence/verify/whole_claim/report|independent review]]
+covers Propositions 2.2, 3.1 and 4.3, Corollary 5.1 and both consistency
+arguments in Corollaries 5.3 and 5.4. It uses Koepke's two theorems,
+Scott's theorem and Gödel's constructibility theorem as external results.
+The extracts were checked separately against pp. 1–6 of Lee's PDF and
+the definitions and theorem statements on pp. 1198, 1201 and 1204 of
+[[set_theory/koepke_1984_consistency_strength_free_subset_property_omega/_index|Koepke's paper]]
+on 22 December 2026 UTC.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

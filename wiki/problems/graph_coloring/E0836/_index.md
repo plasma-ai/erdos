@@ -4,18 +4,19 @@ title: Problem 836
 desc: |
   Asks whether an intersecting $r$-uniform hypergraph with chromatic number $3$
   must have $O(r^2)$ vertices, and whether two of its edges must meet in $\gg r$
-  vertices. Plasma AI's internal whole-statement reviews with separate passing grades support the negative vertex-count answer and the positive linear-intersection answer under the exact-chromatic formulation; both claims await the sign-off of Plasma AI.
+  vertices. Erdős and Lovász disprove the vertex bound. Price's argument
+  proves the intersection bound.
 tags:
 - Graph theory
 - Hypergraphs
 - Chromatic number
-status: claimed
+status: solved
 claim: answered
 parts:
 - vertex_count
 - linear_intersection
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Problem 836
@@ -55,10 +56,11 @@ $2$-colouring" and the convention that every vertex lies in an edge; if isolated
 vertices were allowed, adjoining isolates would trivially falsify the first
 question even under the exact chromatic-number hypothesis.
 
-**Status.** Erdős and Lovász give a construction with exponentially many
-incident vertices. Price claims a linear intersection bound. Xu claims both
-answers in Lean. Gupta and Koch claim sharper intersection bounds for odd
-$r\ge5$. Koch treats infinite families directly.
+**Status.** Erdős and Lovász disprove the quadratic bound by constructing
+examples with exponentially many incident vertices. Price's argument gives
+two distinct edges meeting in at least $\lfloor r/2\rfloor\ge r/3$ vertices.
+Xu claims both answers in Lean. Gupta and Koch claim sharper intersection
+bounds for odd $r\ge5$. Koch treats infinite families directly.
 
 **Source.** [erdosproblems.com/836](https://www.erdosproblems.com/836), accessed
 2026-09-07. Cite as: T. F. Bloom, Erdős Problem #836,
@@ -93,10 +95,14 @@ disproves the $O(r^2)$ proposal; this is the lower bound of their Theorem 8
 (printed p. 613), recorded on
 [[problems/graph_coloring/E0836/claims/1975_01_01_erdos_lovasz|their claim page]].
 The same source proves only the $r/\log r$ maximum-intersection lower bound
-below, which it credits to Shelah and the authors jointly. For the requested
-linear bound, a note that Liam Price posted in the erdosproblems.com thread on
-27 April 2026, produced with GPT-5.5 Pro, claims the answer yes: for exact
-$\chi(G)=3$ some two edges meet in at least $\lfloor r/2\rfloor$ vertices.
+below, which it credits to Shelah and the authors jointly.
+[[problems/graph_coloring/E0836/claims/2026_04_27_price|Liam Price's argument]],
+produced with GPT-5.5 Pro and posted in the erdosproblems.com thread on
+27 April 2026, gives the requested linear bound. By compactness it suffices
+to consider a finite family minimal under edge deletion among those with
+no proper $2$-coloring. A double count of intersections between edges
+forced by recoloring gives $r\le2t+1$, where $t$ is the largest
+intersection size of distinct edges.
 [[problems/graph_coloring/E0836/claims/2026_10_14_xu|Xu]] claims both
 answers and the finite bound $r\le2t+1$ for intersection cap $t$.
 [[problems/graph_coloring/E0836/claims/2026_11_24_gupta|Gupta]] claims
@@ -210,10 +216,10 @@ question on this page.
 ## Known Results
 
 - [[problems/graph_coloring/E0836/claims/2026_04_27_price|Price's linear-intersection bound]]:
-  the argument, graded sound by Plasma AI's internal review with its sign-off pending, gives distinct edges
-  meeting in at least $\lfloor r/2\rfloor\ge r/3$ vertices whenever the
-  intersecting $r$-uniform hypergraph is not $2$-colorable. It includes
-  infinite hypergraphs in classical set theory with choice.
+  two distinct edges meet in at least $\lfloor r/2\rfloor\ge r/3$ vertices
+  whenever the intersecting $r$-uniform hypergraph has no proper
+  $2$-coloring. This includes infinite hypergraphs in classical set
+  theory with choice.
 - [[../library/graph_coloring/erdos_1975_problems_results_3_chromatic_hypergraphs_related/_index|Erdős–Lovász §3(b)]]:
   an exact-$3$-chromatic intersecting construction with
   $2r-2+\frac12\binom{2r-2}{r-1}$ incident vertices, disproving the first

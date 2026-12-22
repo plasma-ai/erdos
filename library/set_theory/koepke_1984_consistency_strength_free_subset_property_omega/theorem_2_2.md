@@ -5,7 +5,7 @@ desc: |
   Koepke's lower bound: if Fr_ω(ω_ω, ω) holds, then some inner model has a
   measurable cardinal at most ω_ω.
 created: 2026-10-08T15:50:52Z
-updated: 2026-10-08T15:50:52Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -72,15 +72,10 @@ the same paper; outside it, the Dodd--Jensen covering theorem for $K$.
 
 ## Bears on
 
-- [[../wiki/problems/set_theory/E0623/_index|Problem 623]]: the theorem says
-  nothing about set mappings itself. It bears on the problem only through
-  the equivalence in ZFC of a positive answer with
-  $\mathrm{Fr}_\omega(\aleph_\omega,\omega)$ that Lee's unrefereed 2026 note
-  claims
-  ([[set_theory/lee_2026_erdos_problem_623_free_subset_property/_index|Lee card]];
-  claim page
-  [[../wiki/problems/set_theory/E0623/claims/2026_06_04_lee|Lee's independence result]]).
-  Granting the direction from a positive answer to
-  $\mathrm{Fr}_\omega(\aleph_\omega,\omega)$, Theorem 2.2 gives that a
-  positive answer implies an inner model with a measurable cardinal at most
-  $\omega_\omega$; this page does not check that direction.
+- [[../wiki/problems/set_theory/E0623/_index|Problem 623]]: by
+  [[set_theory/lee_2026_erdos_problem_623_free_subset_property/corollary_5_1|Lee's Corollary 5.1]],
+  a positive answer implies $\mathrm{Fr}_\omega(\aleph_\omega,\omega)$
+  in ZFC. Theorem 2.2 then gives an inner model with a measurable
+  cardinal at most $\omega_\omega$. This supplies the lower bound in
+  [[../wiki/problems/set_theory/E0623/claims/2026_06_04_lee|Lee's independence result]]
+  and rules out a positive answer in $L$ by Scott's theorem.

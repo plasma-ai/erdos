@@ -2,15 +2,16 @@
 name: problems/unit_fractions/E0327/claims/2026_07_29_della_pietra
 title: "Della Pietra: a positive-density gain over the odd numbers"
 desc: |
-  A full, AI-assisted claim of 29 July 2026 by Donald Della Pietra that sets
-  with $a+b\nmid ab$ for all distinct members can exceed the odd numbers by a
-  positive proportion of $N$. It also reproves the answer to the second question
-  and is not accepted.
+  Donald Della Pietra beats the odd numbers by a positive proportion
+  of $N$ for the first condition and recovers Sawin's linear lower
+  bound for the second. Both hold for every sufficiently large $N$.
 authors:
 - Donald Della Pietra
-status: claimed
+status: accepted
 claim: answered
 scope: full
+evidence:
+- reviewed
 published: 2026-07-29
 submitted: 2026-07-29
 links:
@@ -33,41 +34,22 @@ links:
   kind: code
   date: 2026-07-29
 created: 2026-10-07T08:27:02Z
-updated: 2026-10-08T03:54:38Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 ***
 
-**Claim.** Theorem 1.1 of Donald Della Pietra's manuscript, *A
-positive-density improvement over the odd numbers in Erdős Problem 327*
-(version 1 of 29 July 2026, 14 pages, the release PDF linked above; the
-revised version of 30 July 2026, 15 pages, at the repository head linked
-above; Theorem 1.1 is on p. 1 of both): there are absolute constants
-$\varepsilon>0$ and $N_0$ such that for every $N\ge N_0$ some
-$A\subseteq\{1,\ldots,N\}$ has $|A|\ge(\frac12+\varepsilon)N$ and
-$a+b\nmid ab$ for all distinct $a,b\in A$. In the notation of
-[[problems/unit_fractions/E0327/_index|Problem 327]], $f_1(N)\ge(\frac12+\varepsilon)N$
-for large $N$, a positive answer to the first question: such a set can
-exceed the odd numbers by a positive proportion of $N$. The claimant's notes
-add that the manuscript also proves, independently of
-[[problems/unit_fractions/E0327/claims/2026_07_16_sawin|Sawin's preprint]],
-that sets with $a+b\nmid2ab$ for all distinct members can have positive
-density, the negative answer to the second question, so the claim is filed
-as covering the whole problem. Its method, as the summary describes it:
-begin with nearly all odd integers and adjoin the doubles of a set of
-positive density whose members are admissible for the doubled condition and
-are selected by their number of prime factors; budgets on the prime-factor
-count centered at its typical value, together with an upper-bound sieve over
-three linear forms, show that the members lost to conflicts between an odd
-and an even element are fewer than the even elements gained. The claim value
-is recorded as answered because the two questions receive opposite answers,
-yes and no, so neither a proof nor a disproof describes the whole. A
-companion manuscript at the repository head, *Admissibility variants of
-Erdős Problem 327: the multipliers $k\ge2$* (16 pages, linked above),
-claims
-$f_k(N)\ge(\frac12+\varepsilon_k)N$ for odd $k$ and $f_k(N)\ge c_kN$ for all
-$k$, and says the method does not give $f_2(N)\ge(\frac12+\varepsilon)N$;
-it is described on the problem page and is not a separate claim about it.
+**Claim.** Let $f_k(N)$ be the largest size of a subset of
+$\{1,\ldots,N\}$ in which $a+b\nmid kab$ for all distinct members
+$a,b$. Donald Della Pietra proves that some absolute constants
+$\varepsilon,c>0$ satisfy
+
+$$
+f_1(N)\ge(1/2+\varepsilon)N,\qquad f_2(N)\ge cN
+$$
+
+for all sufficiently large integers $N$. The first answer to
+[[problems/unit_fractions/E0327/_index|Problem 327]] is yes. The second is no.
 
 **Submission note.** Posted to erdosproblems.com as a proof claim by Donald
 Della Pietra (account dondellapietra) on 29 July 2026, giving "GPT 5.6 Sol" as
@@ -92,32 +74,76 @@ the AI used:
 > numerical verifier, and recorded certificate. This problem was solved using
 > GPT 5.6 Sol.
 
-**Provenance.** The claim was submitted to the erdosproblems.com proof-claim tab
-on 29 July 2026 as a full claim, declaring the AI system GPT 5.6 Sol, by the
-human submitter, who is the claimant. The release `proof-claim-v1` of the
-repository `donalddellapietra/erdos-327-proof`, published the same day at
-the release commit linked above, holds version 1 of the manuscript and the
-Lean 4 and Mathlib development, built against that version, as a zip
-archive; the companion is not in it. The repository head (commits of
-29 and 30 July 2026) holds the revised manuscript, which the problem page
-cites as [DP26a], and the companion. The revised manuscript's p. 14 lists
-two corrections relative to version 1, says that the Lean development was
-not rebuilt for the revised text, and discloses that AI systems took part
-in the data analysis, the reference search, adversarial audits of the proof,
-independent reconstruction of intermediate estimates, the formalization and
-the proofreading; version 1 has no errata section. The claimant's notes
-name the combined Lean theorem
-`Erdos327.Analytic.erdos327FullConclusion_unconditional`, say that the
-pinned development builds with no `sorry`, no project-local axiom and no
-unsafe declaration, and that its three public theorems use only the
-standard axioms, and describe a numerical verifier and a recorded
-certificate in the release. This corpus has not built or audited the Lean
-archive, so it gives no `formalized` evidence.
+**Covers.** The first bound gives at least $\varepsilon N-1/2$
+more members than the $\lceil N/2\rceil$ odd integers. This is a
+comparison of sizes. The second bound rules out $f_2(N)=o(N)$ and
+recovers the conclusion previously claimed in
+[[problems/unit_fractions/E0327/claims/2026_07_16_sawin|Will Sawin's preprint]].
+The sets can depend on $N$. Neither bound asserts a single infinite
+set of positive density or determines the optimal constant.
 
-**Standing.** Claimed. The erdosproblems.com label was OPEN and its commentary
-does not mention the claim; the tab carries its standing notice that listing a
-claim implies no examination, and no comment stands under the claim. There is no
-arXiv or journal version, and no independent review was found on 2026-09-17. In
-a comment under Sawin's claim on 29 July 2026, before filing their own, the
-claimant said they were formalizing a solution to the full problem. The
-problem's standing, claimed, derives from this pending full claim.
+**Depends on.** In the revision of 30 July 2026,
+[[../library/unit_fractions/della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/corollary_4_3|Corollary 4.3]]
+proves the second bound. The proof gives a set in $[N/2,N]$ free
+of small prime factors and with controlled counts of larger ones.
+[[../library/unit_fractions/della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/theorem_1_2|Theorem 1.2]]
+uses these properties to add its doubles to enough odd integers
+to beat $N$ by a positive proportion in $[1,2N]$.
+[[../library/unit_fractions/della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/theorem_1_1|Theorem 1.1]]
+then gives the first bound for both parities of the endpoint.
+The argument follows Sawin's ordering of pairs but derives its own
+estimates.
+
+**Analytic inputs.** The review checks a direct derivation of
+Proposition 2.1 in place of the book citation. For
+[[../library/unit_fractions/breteche_tenenbaum_2024_mean_values_arithmetic_functions_application_sums_powers/theorem_3_1|de la Bretèche and Tenenbaum's Theorem 3.1]]
+it checks the statement and hypotheses in arXiv:2403.19320v6 and
+their application to the actual boxes. It also proves the needed
+bounds by a second sieve argument. The proof of that external theorem
+was outside scope.
+
+**Acceptance.** Plasma AI accepted both written answers on
+22 December 2026 UTC under the project owner's authorization for
+independently reviewed written proofs. An independent mathematical
+reviewer (GPT-6) reported
+[[../library/unit_fractions/della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/evidence/verify/whole_claim/review|refutation-failed for each answer]].
+A distinct mathematical grader (GPT-6) gave each verdict a
+[[../library/unit_fractions/della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/evidence/verify/whole_claim/grade|grade of PASS]].
+Both worked in fresh contexts. The
+[[../library/unit_fractions/della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/evidence/verify/whole_claim/_index|review record]]
+identifies the mathematical text, the two errata on p. 14 and the
+independent exact calculation of the five strict margins in Table 1.
+
+The second erratum gives an incorrect reason for weakening (14).
+In the mixed coordinates $x=2u+w>w$, so $w$ cannot have a prime
+factor above $x$. The stronger equality holds and implies the
+inequality used. The review also checks that the lower block cutoff
+is imposed before the ranges are enlarged. The calculations in the
+author's supplement were read as text. The review relies on its
+own arithmetic and analytic checks.
+
+**Dating and credits.** The first release of 29 July 2026 has
+14 pages. Della Pietra announced work on the full problem in a
+comment under Sawin's claim before submitting his own that day.
+The [[../library/unit_fractions/della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/_index|15-page revision]]
+of 30 July retains Theorem 1.1 on p. 1 and
+gives Corollary 4.3 on p. 8. On p. 14 Della Pietra credits AI
+assistance with data analysis, searches, proof audits, reconstruction
+of estimates, formalization and proofreading. He attributes the
+strategy, parameter choice, argument and manuscript to himself.
+
+**Formalization.** The author reports a Lean 4.33.0-rc1 build with
+Mathlib for the first release. Section 8 names
+`Erdos327.Analytic.erdos327FullConclusion_unconditional` and
+reports only `propext`, `Classical.choice` and `Quot.sound` for the
+three public declarations. Page 14 says the Lean development was
+not rebuilt for the revision. The written review excludes that
+development, the first edition and the companion manuscript on
+other multipliers.
+
+**Search scope.** The 17 September 2026 search covered the problem
+page, discussion and proof claims, the community database, Formal
+Conjectures, the arXiv listings and abstract searches, Semantic
+Scholar citations of Sawin's preprint, the OEIS and GitHub records.
+It included the sources listed on the problem page. It found no
+refereed answer and omitted MathSciNet, zbMATH, Google Scholar and X.

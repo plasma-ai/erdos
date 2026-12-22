@@ -46,7 +46,17 @@ surveys the surrounding partition relations.
 
 Source: <https://arxiv.org/abs/1801.00238v1>.
 
-**Bears on.** [[../wiki/problems/set_theory/E1171/_index|#1171]]
+**Read status for Problem 597.** Claims checked for the restatement of
+[[set_theory/baumgartner_1989_remarks_partition_ordinals/main_theorem|Baumgartner's theorem]]
+on p. 5 of v1 and its reference [989Ba] on p. 25. The
+[[../wiki/problems/set_theory/E0597/claims/evidence/verify/whole_claim/report|review]]
+of 22 December 2026 used the implication from $\mathrm{MA}_{\aleph_1}$
+to $\omega_1\omega\to(\omega_1\omega,n)^2$ for all natural $n$.
+The original chapter, its numbering and its proof were outside the
+review.
+
+**Bears on.** [[../wiki/problems/set_theory/E0597/_index|#597]] and
+[[../wiki/problems/set_theory/E1171/_index|#1171]].
 
 **Results.**
 

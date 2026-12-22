@@ -2,22 +2,24 @@
 name: problems/set_systems/E0624
 title: Problem 624
 desc: |
-  Asks to prove that $H(n)-\log_2 n\to\infty$, where $H(n)$ is the least size
-  such that some map from the subsets of an $n$-element set $X$ to $X$ sends the
-  subsets of every set that large onto $X$.
+  For maps from the subsets of an $n$-element set to its points, the least
+  covering threshold satisfies $H(n)<\log_2 n+B$ for some fixed $B$ and
+  arbitrarily large $n$.
 tags:
 - Combinatorics
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 # Problem 624
 
 [[problems/set_systems/_index|..]]
 
-[[problems/set_systems/E0624/claims/_index|claims/]]: The 1 claim page of Problem 624, one per claimant's result; the problem's standing derives from them.
+[[problems/set_systems/E0624/claims/_index|claims/]]: The 2 claim pages of Problem 624, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -35,10 +37,11 @@ $$
 H(n)-\log_2 n \to \infty.
 $$
 
-**Status.**
-[[problems/set_systems/E0624/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim that $H(n)\le\log_2 n+1317$ for all sufficiently large $n$, which
-would disprove the proposed divergence.
+**Status.** The proposed divergence is false.
+[[problems/set_systems/E0624/claims/2026_12_07_chen|Ying Chen's Lean proof]]
+uses the method of Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam
+Kruer. For the least possible threshold $H(n)$, the gap $H(n)-\log_2 n$
+stays below a fixed constant for arbitrarily large $n$.
 
 **Source.** [erdosproblems.com/624](https://www.erdosproblems.com/624), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #624,
@@ -51,10 +54,21 @@ https://www.erdosproblems.com/624.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/624.lean).
-The four authors give Lean developments for both conventions below.
-Ying Chen gives a separate formalization of the unrestricted disproof.
+[[../library/set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/erdos_624|Chen's theorem]]
+disproves the limit for unrestricted maps. Howe, Huffman, Kohlmeyer and
+Kruer give separate Lean developments for both conventions below.
 
 ## Current assessment
+
+The Statement allows any threshold that works. For $n>0$ the least one
+exists, since sending each singleton to its point suffices at threshold
+$n$. The choice of threshold matters. The gap diverges for the choice
+$n$ but fails to diverge for the minimum.
+
+Chen adapts the four authors' coloring by ratios over finite fields,
+then assigns colors to a reserved family of subsets to supply missing
+values. Chen states $H(2^{8k})\le8k+31$ for $k\ge30$. The theorem
+disproving the limit specifies neither a sequence nor a constant.
 
 The [[research/methods/finite_set_thresholds|cube-counting argument]] proves
 $H(2^h)\ge h+1$ for $h\ge2$, and hence $H(n)>\log_2n$ for $n\ge3$.
@@ -65,7 +79,7 @@ prove the gap diverges. The
 of Howe, Huffman, Kohlmeyer and Kruer claims $H(2^{100k})\le100k+1217$
 for every $k\ge2000$. Restricting to $n$ points from the next such
 power of two and mapping the palette onto those points gives the
-claimed bound for all large $n$.
+claimed bound $H(n)\le\log_2 n+1317$ for all large $n$.
 
 Their paper calls this unrestricted threshold $H_0(n)$. The Erdős–Hajnal
 convention requires $f(A)\in X\setminus A$ for proper subsets of $X$.
@@ -75,11 +89,6 @@ bounds the cost of the restriction by one. To preserve a witness for
 color $c$ in a set of size at least $H_0(n)+1$, first look for it after
 deleting $c$. Changing the forbidden images leaves this witness intact.
 The paper therefore claims a gap of at most $1318$ for that convention.
-
-Chen's adaptation claims $H(2^{8k})\le8k+31$ for $k\ge30$ in the
-notation of the Statement. The sources examined include the prize
-submission, Conjectures.io, both Lean repositories, the manuscript and
-Palomar. No outside proof was independently reviewed or replayed here.
 
 <!-- BEGIN problem library links -->
 

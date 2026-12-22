@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 1182, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # problems/ramsey_theory/E1182/claims
@@ -39,7 +39,7 @@ asserts $F(n)\ge n+\lfloor(n-1)/6\rfloor$ for $n\ge4$ and $F(n)\le5.03n$ for
 large $n$. These unreviewed bounds would improve the constants $17/15$ and
 $50$.
 
-[[problems/ramsey_theory/E1182/claims/2026_11_28_liesegang|2026_11_28_liesegang]]: Liesegang claims a Lean proof that $f(n)=\Theta(n^{3/2}\sqrt{\log n})$
+[[problems/ramsey_theory/E1182/claims/2026_11_28_liesegang|2026_11_28_liesegang]]: Liesegang proves in Lean that $f(n)=\Theta(n^{3/2}\sqrt{\log n})$
 and $F(n)=\Theta(n)$, so $F(n)/n$ does not tend to infinity.
 
 ***

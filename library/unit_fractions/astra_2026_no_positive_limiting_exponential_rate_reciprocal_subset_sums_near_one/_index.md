@@ -7,18 +7,17 @@ desc: |
   no finite positive limit.
 license: unstated
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # No positive limiting exponential rate for reciprocal subset sums near one
 
 [[unit_fractions/_index|..]]
 
-[[unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/lemma_1|lemma_1]]: The preprint claims a height bound for sets of primes at which an integer
-vector is proportional modulo the prime to a vector from a fixed finite set.
+[[unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/lemma_1|lemma_1]]: A height bound controls primes at which the minors of an integer
+vector and a label from a fixed finite set vanish modulo the prime.
 
-[[unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/theorem_1|theorem_1]]: The preprint rules out a positive finite limit for $-\log\delta(N)/N$ as its
-main claim.
+[[unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/theorem_1|theorem_1]]: Astra claims that $-\log\delta(N)/N$ has no finite positive limit.
 
 ***
 
@@ -41,12 +40,21 @@ to derive
 [[unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/lemma_1|a height bound for integer vectors]].
 Clearing denominators of the approximation errors puts the numerators on
 a grid to which the bound applies. This limits the number of distinct
-large values of the negative logarithm of the error, giving the proposed
+large values of the negative logarithm of the error. Conditional on
+the determinant estimate this gives the
 [[unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/theorem_1|negative answer]].
 
-**Read status.** Claims checked. The two printed statements, selected
-steps of Sections 2–5 and the corresponding Lean declarations were read.
-No proof was verified.
+**Read status.** Proof verified for the written deduction in
+[Sections 1–5](https://github.com/BarkaszPeter/erdos-311-reciprocal-subset-sums/blob/dd85cc9aa52f145de0e5efd5ffa2861b935c76a7/paper/reciprocal-gap.md#L11-L97)
+from the
+[[number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_311_tower_condition_5|external determinant inequality]]
+of Alpöge, an anonymous collaborator and Claude. This external input
+is taken at **claims checked** depth. The
+[[../wiki/problems/unit_fractions/E0311/claims/evidence/verify/whole_claim/_index|whole review]]
+and [[../wiki/problems/unit_fractions/E0311/claims/evidence/verify/rational_specialization/_index|focused review]]
+of 22 December 2026 have separate passing grades. The latter checks
+the imported meanings and rational specialization. These reviews do
+not verify the external proof or any Lean development.
 
 **Bears on.**
 

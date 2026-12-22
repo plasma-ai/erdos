@@ -2,15 +2,16 @@
 name: problems/distance_problems/E0212
 title: Problem 212
 desc: |
-  Asks whether the plane contains a dense set of points all of whose pairwise
-  distances are rational.
+  No dense subset of the Euclidean plane has all pairwise distances
+  rational.
 tags:
 - Geometry
 - Distances
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # Problem 212
@@ -24,11 +25,12 @@ updated: 2026-12-20T02:40:53Z
 **Statement.** Is there a dense subset of $\mathbb{R}^2$ such that all pairwise
 distances are rational?
 
-**Status.** Peilin Liu and Aryan Desai claim that every planar
-rational-distance set is nowhere dense. Max Guillabert and An Xiru
-claim Lean proofs of the negative answer. Andrew V. Sutherland claims
-it follows from a bound in the Alpöge–Anonymous–Claude Lean development.
-These results rely on unrefereed work in arithmetic geometry.
+**Status.** No.
+[[problems/distance_problems/E0212/claims/2026_12_13_guillabert|Max Guillabert's Lean formalization]]
+rules out a dense set with all pairwise distances rational. It adapts
+Pasten's argument using OpenAI's joint radical bound and Belyi polynomial
+theorem. Peilin Liu and Aryan Desai claim the stronger conclusion that
+every planar rational-distance set is nowhere dense.
 
 **Source.** [erdosproblems.com/212](https://www.erdosproblems.com/212), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #212,
@@ -48,25 +50,28 @@ https://www.erdosproblems.com/212.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/212.lean).
-[[problems/distance_problems/E0212/claims/2026_12_13_guillabert|Guillabert]]
-and [[problems/distance_problems/E0212/claims/2026_12_13_an|An]]
-state its negation in Lean with the plane modeled by $\mathbb C$.
-[[problems/distance_problems/E0212/claims/2026_12_16_alpoge_claude_sutherland|Sutherland]]
-uses the equivalent Wikipedia Erdős–Ulam statement in Formal Conjectures.
+[[../library/distance_problems/guillabert_2026_erdos_problem_212_no_dense_rational_distance_set/not_erdos_212|Guillabert's theorem]]
+proves its negation with the plane modeled by $\mathbb C$.
+[[problems/distance_problems/E0212/claims/2026_12_13_an|An Xiru]]
+claims a Lean proof of the same statement.
+[[problems/distance_problems/E0212/claims/2026_12_16_alpoge_claude_sutherland|Andrew V. Sutherland]]
+claims the Alpöge–Anonymous–Claude bound below implies the negation of
+the equivalent Wikipedia Erdős–Ulam statement in Formal Conjectures.
 
 ## Current assessment
 
-The main distinction is between an infinite rational-distance set and
-a dense one. A line contains infinite examples. The December 2026
-arguments would force every infinite example onto a line or circle up
-to finitely many points, or rule out density directly. A bound for
-[[problems/distance_problems/E0213/_index|Problem 213]] would also
-exclude density by the argument below.
+The set $\{(q,0):q\in\mathbb Q\}$ is infinite and has rational
+distances, but its closure is only the horizontal axis.
+Guillabert's argument uses density in the whole plane. After a similarity
+moves two points of a hypothetical dense set to $0$ and $1$, its points
+lie in one quadratic field and the pairs $(z,\bar z)$ are Zariski dense.
+The squared distances to five fixed points give a height bound outside
+a proper algebraic subset. Northcott's theorem leaves only finitely many
+pairs outside that subset, contradicting Zariski density.
 
-The 20 December 2026 search covered the cited notes, preprints, Lean
-sources, Palomar and the erdosproblems.ai discussion. The reading
-covered statements and selected proof steps. No new proof was verified
-or replayed here.
+The theorem rules out density without classifying infinite examples.
+A bound for [[problems/distance_problems/E0213/_index|Problem 213]]
+would also exclude density by the argument below.
 
 ## Known Results
 
@@ -77,8 +82,7 @@ give conditional negative answers under Bombieri–Lang for surfaces.
 [[problems/distance_problems/E0212/claims/2026_12_12_liu|Liu]]
 claims nowhere density for distances in any finitely generated real
 field. His six-point construction uses OpenAI's strong Bombieri–Lang
-result. Guillabert uses a joint radical bound from OpenAI in Pasten's
-reduction. An formalizes the six-point argument.
+result. An's formalization follows Liu's six-point argument.
 [[problems/distance_problems/E0212/claims/2026_12_13_desai|Desai]]
 claims containment in a proper algebraic hypersurface in every dimension
 at least two.

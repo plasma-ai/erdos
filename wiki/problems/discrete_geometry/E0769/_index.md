@@ -8,11 +8,11 @@ desc: |
 tags:
 - Number theory
 - Geometry
-status: claimed
+status: solved
 claim: disproved
 parts: [n_to_n]
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T07:57:11Z
+updated: 2026-12-22T02:57:02Z
 ---
 
 # Problem 769
@@ -28,22 +28,14 @@ $n$-dimensional unit cube can be decomposed into $k$ homothetic $n$-dimensional
 cubes. Give good bounds for $c(n)$ - in particular, is it true that $c(n) \gg
 n^n$?
 
-**Formulation.** The second question is the part `n_to_n`. The first asks for good bounds with no target rather than a definite
-question, so it is open-ended: it is not a part, and it never blocks the standing.
+**Formulation.** The second question is the part `n_to_n`. The first is an
+open-ended request for good bounds.
 
-**Status.** Claimed: four pending partial claims answer the definite part,
-whether $c(n)\gg n^n$, in the negative, and the open-ended request for good
-bounds does not block the standing. The erdosproblems.com page labeled the
-problem OPEN (page last edited 1 October 2025). Its proof-claims tab
-carries two partial proof claims: Jeffrey Zeng's listing of 24 July 2026 and
-Samuel Korsky's manuscript of 5 August 2026. A third partial claim is not on the
-tab. It is the Lean disproof of the $n^n$ bound, which Star Fleet Math lists
-with a report dated 14 July 2026 and which the formal-conjectures catalog links.
-Each of the three is recorded on its own page under
-[[problems/discrete_geometry/E0769/claims/_index|claims]] without being adopted.
-A fourth, Plasma AI's own, is not on the tab either; it is recorded on
-[[problems/discrete_geometry/E0769/claims/2026_10_19_plasma_ai|its claim page]].
-The standing in the frontmatter is derived from the claim pages.
+**Status.** The proposed lower bound $c(n)\gg n^n$ is false. Star Fleet
+Math, Jeffrey Zeng and Samuel Korsky each claimed this answer.
+[[problems/discrete_geometry/E0769/claims/2026_10_19_plasma_ai|Plasma AI]]
+proved that $c(n)/n^n\to0$ through odd dimensions. The order of growth
+remains open.
 
 **Source.** [erdosproblems.com/769](https://www.erdosproblems.com/769), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #769,
@@ -71,13 +63,13 @@ links that proof.
 
 ## Current assessment
 
-- **Question and standing.** The erdosproblems.com formulation above asks for
-  the order of $c(n)$, the least $k_0$ such that the unit $n$-cube splits into
-  $k$ homothetic cubes for every $k\ge k_0$, and in particular whether
-  $c(n)\gg n^n$. Three pending partial claims settle the particular question,
-  the definite part, each giving a negative answer, so the problem is claimed;
-  the open-ended request for good bounds does not block the standing.
-  The earliest is
+- **The uniform lower bound.** For odd $n\ge3$ set
+  $M=\lfloor\sqrt{3n}\rfloor+1$. Plasma AI proved that every integer
+  $k\ge1+(2^n-2)(M^n-1)$ occurs as the number of cubes in a dissection.
+  Thus $c(n)/n^n\le(2M/n)^n\to0$ through odd dimensions. For any $C>0$
+  there are arbitrarily large odd $n$ with $c(n)<Cn^n$. This leaves open
+  whether $\log c(n)/(n\log n)$ has a limit.
+- **Earlier claims.** The earliest of three claims of the same answer is
   [[problems/discrete_geometry/E0769/claims/2026_07_14_snyder|Star Fleet Math's Lean development]],
   dated 14 July 2026, whose theorem states that no absolute constant bounds
   $c(n)/n^n$ below, through the threshold $n\,2^n\lceil49n/100\rceil^n+2$ for
@@ -91,9 +83,9 @@ links that proof.
   $L$-functions, which is a theorem
   ([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
   Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), and
-  $c(n)\ge((1-1/\log_23)n-\log_2n-O(1))2^n$ for even $n$. Each claim gives
-  $c(n)=o(n^n)$ along the odd integers, so if any one holds the uniform bound
-  $c(n)\gg n^n$ fails; none is reviewed; Zeng and Korsky call theirs partial,
+  $c(n)\ge((1-1/\log_23)n-\log_2n-O(1))2^n$ for even $n$. Each claim
+  gives $c(n)=o(n^n)$ along the odd integers. The three claims remain
+  unreviewed. Zeng and Korsky call theirs partial,
   and the lean-proofs index calls Star Fleet Math's partial, though Star Fleet
   Math's own report calls it a negative resolution. None improves the upper
   bound in the case $n+1$ prime, where Erdős expected $c(n)>n^n$ and where the
@@ -145,9 +137,11 @@ links that proof.
   Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
   the half-plane adds nothing to Korsky's argument; the item is background
   here and gives no claim page.
-- **Status search.** The erdosproblems.com page and proof-claims tab, the
-  formal-conjectures catalog and the community database (which lists the
-  problem as formalized) are the sources of the claims above. No broader
+- **Status search.** Bloom's catalog labeled the problem OPEN (page last
+  edited 1 October 2025). The erdosproblems.com proof-claims tab lists
+  Zeng's claim of 24 July 2026 and Korsky's of 5 August 2026. The
+  formal-conjectures catalog links Star Fleet Math's Lean proof. The
+  community database lists the problem as formalized. No broader
   literature search is recorded.
 - **Proof coverage and review.** The $h(n)$ step of Zeng's argument, the
   bounds on the collective gcd threshold, has an author-recorded own-words
@@ -159,12 +153,14 @@ links that proof.
 
 ## Route analysis
 
-The [[research/geometric_configuration_interfaces/cube_dissections|cube
-dissection by numerical semigroups]] account records the following scope. The
-author-recorded L28 gives every cube count above $1+(2^d-2)(M^d-1)$ under its
-gcd-one hypothesis, which it proves for odd $d$ with
-$M=\lfloor\sqrt{3d}\rfloor+1$. This gives $c(d)=o(d^d)$ along odd dimensions,
-leaving the full growth order unresolved.
+In [[theory/discrete_geometry/L28_cube_refinement_threshold/_index|L28]],
+dividing one tile into $j^n$ equal cubes adds $j^n-1$ cubes. If these
+increments for $2\le j\le M$ have gcd one, they reach every residue
+modulo $2^n-1$. A shortest path takes at most $2^n-2$ steps, each
+adding at most $M^n-1$ cubes. Further subdivisions with $j=2$ then
+fill every count from $1+(2^n-2)(M^n-1)$ onward. The
+[[research/geometric_configuration_interfaces/cube_dissections|research note]]
+explains why the same small grids fail when $n+1$ is prime.
 
 <!-- BEGIN problem library links -->
 

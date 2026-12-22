@@ -1,19 +1,21 @@
 ---
 name: set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4
 desc: |
-  Chen formalizes the unrestricted set-mapping disproof with different
-  parameters, claiming a gap of at most $31$ on powers $2^{8k}$.
+  Ying Chen formalizes the disproof of divergence for unrestricted maps
+  by the method of Howe, Huffman, Kohlmeyer and Kruer.
 license: Apache-2.0
 created: 2026-12-20T02:33:19Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-21T22:27:08Z
 ---
 
 # set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4
 
 [[set_systems/_index|..]]
 
-[[set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/erdos_624|erdos_624]]: The theorem states that $H(n)-\log_2 n$ does not tend to infinity,
-using $H(2^{8k})\le8k+31$ for $k\ge30$.
+[[set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/erdos_624|erdos_624]]: For the least unrestricted covering threshold, $H(n)-\log_2 n$ does
+not tend to infinity.
+
+[[set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 624.
 
 ***
 
@@ -32,13 +34,21 @@ the coloring. Chen credits the argument to them. The metadata name
 `gemini-3.1-pro` with Antigravity for the Lean work and report review
 by Chen.
 
-**License.** Apache 2.0 in `LICENSE` and the header of `Solution.lean`,
-read 2026-12-20. No file is held.
+**Held source.** The
+[archive](evidence/assets/erdos_624_formalization.tar.gz) contains the
+entire tree at the registered commit, with no omissions. The repository's
+`LICENSE` and the header of `Solution.lean` give Apache 2.0, read
+2026-12-21. The [replay script](evidence/util/replay.sh) fetches the
+pinned dependencies and checks the proof offline.
 
 **Read status.** Claims checked in the Lean statements. The README,
-metadata and final proof steps were read for the method and scope. No
-build or replay here.
+metadata and final proof steps were read for the method and scope. The
+[[set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/evidence/verify/replay_receipt|kernel replay]]
+and
+[[set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 2026-12-21 establish the negation of the proposed limit. The explicit
+bound on powers of two has no separate statement review.
 
-**Bears on.** The unrestricted negation in
-[[../wiki/problems/set_systems/E0624/_index|Problem 624]] follows in the
-development from a subsequence alone.
+**Bears on.** The theorem disproves
+[[../wiki/problems/set_systems/E0624/_index|Problem 624]] for unrestricted
+maps on all subsets.

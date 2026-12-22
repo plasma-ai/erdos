@@ -6,10 +6,11 @@ desc: |
   whether the $n$th gap can stay below $n$.
 tags:
 - Additive combinatorics
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # Problem 876
@@ -50,13 +51,14 @@ $\sum_{n\in A}1/n$ over all such sets, which the commentary raises from
 [Er75b] and [Er77c], is a related question outside the statement. The
 counting function is written $A(x)=|A\cap[1,x]|$.
 
-**Status.** Liam Price claims that for every infinite sum-free sequence,
-$\limsup(a_{n+1}-a_n)/n=\infty$. This would rule out gaps eventually
-below $n$. Samuel Korsky claims a criterion for gaps $O(nF(n))$ when
-$F\ge1$ is nondecreasing and slowly varying. Such a sequence would exist
-exactly when $\int^\infty dx/(xF(x))$ converges. With the extra condition
-of infinitely many bounded gaps, Korsky claims the least exponent in
-an upper bound $O(n^c)$ is $(1+\sqrt{13})/2$.
+**Status.** No sequence has $\Delta_n=a_{n+1}-a_n<n$ eventually.
+In fact $\limsup_n\Delta_n/n=\infty$, although unit gaps can recur.
+[[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|Samuel Korsky]]
+proves that for nondecreasing slowly varying $F\ge1$ a sequence
+with $\Delta_n=O(nF(n))$ exists exactly when
+$\int^\infty dx/(xF(x))$ converges. In that case one can attain
+$\Delta_n\asymp nF(n)$. If bounded gaps must recur, the least
+exponent $c$ allowing $\Delta_n=O(n^c)$ is $(1+\sqrt{13})/2$.
 
 The refereed sources give the following. Erdős (1962, Theorems I--III and the
 construction) shows that a sum-free set has density zero, $\sum1/a_i<103$ and
@@ -73,10 +75,6 @@ not held). None of these decides the gap questions. erdosproblems.com's
 near-linear gap statement $a_{n+1}-a_n<n^{1+o(1)}$ (Graham, as reported by
 Erdős 1998) and the $a_n\sim n^{3+o(1)}$ construction (Deshouillers, Erdős and
 Melfi 1999) rest on papers not held and are reported from erdosproblems.com.
-
-The specific inequality already fails at $n=1$, since the first gap is
-a positive integer. The substantive question is whether it could hold
-for all sufficiently large $n$.
 
 **Source.** [erdosproblems.com/876](https://www.erdosproblems.com/876),
 accessed 2026-09-18: the problem page (OPEN, with
@@ -238,7 +236,7 @@ exponent $1/2+o(1)$ is a paraphrase of this family. Read depth: claims checked
 for Theorems 2 and 3 and the construction; the proof of Theorem 3 from Theorem 2
 read, the rest for structure.
 
-**Gaps (the questions; nothing settled).** The density statements bound
+**Gaps and density.** The density statements bound
 the gaps only on average: from the construction, $a_m\ll m^2(\log m)^{1+2\varepsilon}$
 along its elements (an inversion made on this page), and from Theorem 3, no
 sum-free set can keep $A(n)$ above $403\sqrt{n\log n}$ for all large $n$.
@@ -254,22 +252,25 @@ $b_1<b_2<\ldots$ with $kB(x)<c_1x$ whenever $b_1+\cdots+b_k\le x$ there is a
 sum-free sequence with $a_r<c_2b_r$ for all $r$, is an early form of the gap
 question; Erdős writes there that he expects a negative answer.
 
-**The gap claims.** Write $\Delta_n=a_{n+1}-a_n$.
+**Gap bounds.** Write $\Delta_n=a_{n+1}-a_n$.
 
 - [[problems/additive_combinatorics/E0876/claims/2026_07_18_price|Price's claim]]
   of 18 July 2026 uses Fan's Corollary 1.2 [Fa26] to rule out a uniform
   bound $\Delta_n=O(n)$. Leung's argument for the weaker conclusion
   that $\Delta_n<n$ fails infinitely often also uses methods of Fan.
-- [[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|Korsky's claim]]
+- [[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|Korsky's proof]]
   of 22 September includes Price's conclusion by taking $F=1$ in
   [[../library/additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_1|Theorem 1.1]].
   Its divergent case uses the completeness theorem of Bergelson and
-  Simmons. It would even rule out $O(n\log n)$ gaps. In the convergent
-  case a rotation construction would give $\Delta_n\asymp nF(n)$,
+  Simmons. It even rules out $O(n\log n)$ gaps. In the convergent
+  case a rotation construction gives $\Delta_n\asymp nF(n)$,
   for example with $F(n)=(\log n)^{1+\epsilon}$ for any $\epsilon>0$.
   For gaps that are bounded infinitely often,
   [[../library/additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/theorem_1_2|Theorem 1.2]]
-  claims a sharp power bound attained with infinitely many gaps of one.
+  gives the sharp exponent. The
+  [[problems/additive_combinatorics/E0876/claims/evidence/verify/whole_claim/report|review]]
+  covers every prescribed nonempty finite set of integers as a
+  recurring pattern of consecutive terms up to translation.
 - The thread, 23 June 2026, a comment by Korsky: a sketch of a log-free
   form of Theorem 3, $\liminf_{x\to\infty}A(x)/\sqrt x\le C$ for an
   absolute $C$, obtained by inserting Theorem 1.9 of a Conlon--Fox--Pham
@@ -306,9 +307,8 @@ The formal-conjectures file, read 20 December 2026, cites Levine and
 O'Sullivan and Abbott via [DEM99, p. 50] for the bounds $2.064<R<4$
 on the reciprocal-sum supremum $R$. These are second-hand here.
 
-The comparison on 20 December also covered Korsky's Hexagon v1 and the
-three Lean developments above at statement depth. It did not verify the
-proofs or replay Lean. Price's manuscript remains unread. The proofs of
+The three Lean developments above were read at statement depth on
+20 December 2026 and were not replayed. Price's manuscript remains unread. The proofs of
 Theorems I–III of [Er62c] and Theorem 2 of [LuSc00] were read for
 structure only.
 

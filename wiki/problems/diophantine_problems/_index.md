@@ -7,7 +7,7 @@ desc: |
   powerful and squarefree numbers, sums of k-th powers, products of
   consecutive integers, and base and digit representations.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-21T04:32:30Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # Diophantine Problems and Powers
@@ -20,10 +20,10 @@ $a^kb^lc^m$, none dividing another. Erdős also suggested the weaker hypothesis
 that $a,b,c$ have no common factor, under which the answer is no, as $6$, $10$
 and $15$ show.
 
-[[problems/diophantine_problems/E0124/_index|E0124/]]: Asks whether, for
-integers $3\le d_1<\cdots<d_r$ with $\sum_i 1/(d_i-1)\ge1$, every large integer
-is a sum of one number from each $P(d_i,0)$, the set of sums of distinct powers
-of $d_i$.
+[[problems/diophantine_problems/E0124/_index|E0124/]]: For $3\le d_1<\cdots<d_r$
+with $\sum_i 1/(d_i-1)\ge1$, labeled powers represent every nonnegative integer.
+With joint gcd one, they represent all sufficiently large integers after any
+fixed finite deletion.
 
 [[problems/diophantine_problems/E0125/_index|E0125/]]: Asks whether $A+B$ has
 positive lower density, where $A$ and $B$ are the integers whose only digits are
@@ -45,14 +45,14 @@ uncountably many such sums.
 growth of the number of ways to write $n$ as a sum of $k$ many $k$th powers, and
 whether it exceeds $n^c$ for some fixed $c>0$ and infinitely many $n$.
 
-[[problems/diophantine_problems/E0323/_index|E0323/]]: Asks whether
-$f_{k,k}(x)\gg_\epsilon x^{1-\epsilon}$ and, for $m<k$, whether $f_{k,m}(x)\gg
-x^{m/k}$, where $f_{k,m}(x)$ counts the integers up to $x$ that are sums of $m$
-nonnegative $k$th powers.
+[[problems/diophantine_problems/E0323/_index|E0323/]]: Peilin Liu proves both
+lower bounds for the number of distinct sums of $m$ nonnegative $k$th powers up
+to $x$. For fixed $1\le m<k$ the count has order $x^{m/k}$. For $m=k$ it is
+$\gg_{k,\epsilon}x^{1-\epsilon}$ for every $\epsilon>0$.
 
-[[problems/diophantine_problems/E0324/_index|E0324/]]: Asks whether some
-polynomial $f\in\mathbb{Z}[x]$ makes all the sums $f(a)+f(b)$, with $a<b$
-nonnegative integers, distinct.
+[[problems/diophantine_problems/E0324/_index|E0324/]]: For some
+$f\in\mathbb{Z}[x]$, the sums $f(a)+f(b)$ are distinct over all pairs of
+nonnegative integers $a<b$.
 
 [[problems/diophantine_problems/E0325/_index|E0325/]]: Asks whether, for
 $k\ge3$, the number of integers up to $x$ that are sums of three nonnegative
@@ -154,10 +154,9 @@ $0\le b<p$.
 integer $N\ge2$ is a ratio $\prod_{i=1}^k(m+i)/\prod_{i=1}^k(n+i)$ of products
 of $k$ consecutive integers, for some $k\ge2$ and $m\ge n+k$.
 
-[[problems/diophantine_problems/E0782/_index|E0782/]]: Asks whether the squares
-contain arbitrarily long quasi-progressions, with all gaps between $d$ and $d+C$
-for a fixed $C$, and arbitrarily large cubes
-$a+\{\sum_i\epsilon_ib_i:\epsilon_i\in\{0,1\}\}$.
+[[problems/diophantine_problems/E0782/_index|E0782/]]: Increasing
+quasi-progressions of squares have bounded length for each fixed gap diameter.
+Hilbert cubes of squares have bounded size.
 
 [[problems/diophantine_problems/E0829/_index|E0829/]]: Asks whether the number
 of ways to write $n$ as a sum of two cubes is at most $(\log n)^{O(1)}$.
@@ -184,21 +183,21 @@ $r$, there is a $k$ such that the product of all integers in any $r$ disjoint
 intervals of consecutive integers, each of length at least $k$, is never a
 perfect power.
 
-[[problems/diophantine_problems/E0931/_index|E0931/]]: Asks whether, for
-$k_1\geq k_2\geq 3$, only finitely many disjoint blocks of $k_1$ and $k_2$
-consecutive integers have products with the same prime factors.
+[[problems/diophantine_problems/E0931/_index|E0931/]]: For fixed $k_1\ge
+k_2\ge3$, Peilin Liu claims finiteness for disjoint blocks with the same prime
+divisors, using a height inequality stated in an unrefereed preprint by OpenAI.
 
 [[problems/diophantine_problems/E0933/_index|E0933/]]: Asks whether the largest
 divisor of $n(n+1)$ built only from the primes 2 and 3 exceeds every fixed
 multiple of $n\log n$ for suitable $n$.
 
-[[problems/diophantine_problems/E0935/_index|E0935/]]: Asks whether the powerful
-part of $n(n+1)\cdots(n+\ell)$ is below $n^{2+\epsilon}$ for every $\epsilon>0$
-once $n$ is large and, for $\ell\geq 2$, whether its ratio to $n^2$ is unbounded
-and whether its ratio to $n^{\ell+1}$ tends to zero.
+[[problems/diophantine_problems/E0935/_index|E0935/]]: For fixed $\ell\ge1$ the
+powerful part of $n(n+1)\cdots(n+\ell)$ is eventually below $n^{2+\epsilon}$ for
+each $\epsilon>0$. For fixed $\ell\ge2$ its ratio to $n^2$ has infinite limsup
+and its ratio to $n^{\ell+1}$ tends to zero.
 
-[[problems/diophantine_problems/E0936/_index|E0936/]]: Asks whether $2^n\pm 1$
-and $n!\pm 1$ are powerful numbers for only finitely many $n$.
+[[problems/diophantine_problems/E0936/_index|E0936/]]: For all sufficiently
+large $n$, none of $2^n+1$, $2^n-1$, $n!+1$ and $n!-1$ is powerful.
 
 [[problems/diophantine_problems/E0937/_index|E0937/]]: Asks whether there are
 infinitely many four-term arithmetic progressions of pairwise coprime powerful
@@ -266,10 +265,10 @@ $cx/\sqrt{\log x}$ for some $c>0$.
 2$, every large integer is the sum of at most $r+1$ numbers divisible by the
 $r$th power of each of their prime factors.
 
-[[problems/diophantine_problems/E1110/_index|E1110/]]: Asks, for coprime
-$p>q\geq 2$ with $\{p,q\}\neq\{2,3\}$, about the density of integers that are
-not sums of numbers $p^kq^l$, none dividing another, and whether infinitely many
-coprime such integers exist.
+[[problems/diophantine_problems/E1110/_index|E1110/]]: For coprime $p>q\ge2$
+other than $(3,2)$, Cresswell determines the density of integers that are not
+sums of pairwise nondividing terms $p^kq^l$ and proves that infinitely many such
+integers are pairwise coprime.
 
 [[problems/diophantine_problems/E1140/_index|E1140/]]: Asks whether infinitely
 many $n$ make $n-2x^2$ prime for every $x$ with $2x^2<n$.

@@ -3,21 +3,24 @@ name: problems/ramsey_theory/E0569
 title: Problem 569
 desc: |
   Asks for the least constant $c_k$ such that $R(C_{2k+1},H)\le c_km$ for every
-  graph $H$ with $m$ edges and no isolated vertices.
+  graph $H$ with $m$ edges and no isolated vertices. Mira Leung proves
+  the value $c_k=2k+1$ given by Cambie and Freschi.
 tags:
 - Graph theory
 - Ramsey theory
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:30:28Z
+updated: 2026-12-22T00:51:06Z
 ---
 
 # Problem 569
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0569/claims/_index|claims/]]: The 3 claim pages of Problem 569, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0569/claims/_index|claims/]]: The 4 claim pages of Problem 569, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -29,10 +32,12 @@ $$
 
 for any graph $H$ on $m$ edges without isolated vertices?
 
-**Status.**
+**Status.** The best constant is $c_k=2k+1$ for every $k\ge1$.
+[[problems/ramsey_theory/E0569/claims/2026_12_01_leung|Mira Leung]]
+proved this in Lean. The one-edge graph attains the bound.
 [[problems/ramsey_theory/E0569/claims/2026_06_09_cambie_freschi|Cambie and Freschi]]
-claim $c_k=2k+1$ for every $k\ge1$. Three Lean developments claim
-the same coefficient. The objections below concern the written proof.
+gave this answer in a preprint whose stronger bound for cycles of
+all lengths is disputed.
 The triangle case $c_1=3$ follows from $R(C_3,K_2)=3$ and the bound
 $R(C_3,H)\le 2m+1$ proved independently by
 [[problems/ramsey_theory/E0569/claims/1993_07_01_sidorenko|Sidorenko]]
@@ -56,7 +61,19 @@ states a least element. The account jackanderson123456 supplies another
 
 ## Current assessment
 
-The $k=1$ case is settled independently of the disputed preprint.
+Leung's theorem gives the infimum of the admissible positive coefficients
+as $2k+1$. The set is nonempty since in Lean the infimum of the empty
+set of reals is zero. For $m>0$, the ratio $R(C_{2k+1},H)/m$ is a lower
+bound for the set of admissible coefficients and hence is at most its
+infimum. The only eligible graph with $m=0$ has no vertices and embeds
+already at order zero. Thus $2k+1$ itself works for every eligible $H$.
+
+For $H=K_2$ one has $R(C_\ell,K_2)=\ell$ for every $\ell\ge3$. Below
+$\ell$ vertices an all-red coloring avoids both a red $C_\ell$ and a
+blue edge. At order $\ell$, any coloring with no blue edge is entirely
+red and contains $C_\ell$. Thus $H=K_2$ attains the ratio $2k+1$.
+
+The case $k=1$ also follows from the classical triangle bound.
 [[../library/ramsey_theory/goddard_1994_upper_bound_ramsey_numbers_triangle_graph/main_theorem|Goddard--Kleitman's theorem]]
 (p. 1 of the author manuscript) gives
 $R(C_3,H)\leq2m+1\leq3m$ for every $m\geq1$ and every eligible $H$.
@@ -69,21 +86,9 @@ $$
 R(C_\ell,H)\leq(\ell-1)m+1\leq\ell m.
 $$
 
-For $k\geq2$, if this theorem holds, putting $\ell=2k+1$ gives
-$c_k\leq2k+1$. Unconditionally, $K_2$ is an eligible one-edge graph and
-$R(C_\ell,K_2)=\ell$: below $\ell$ vertices a red
-$C_\ell$ is impossible, while on $\ell$ vertices any coloring with no blue
-edge is entirely red and contains $C_\ell$. Hence every admissible universal
-coefficient is at least $2k+1$. Together with the claimed upper bound, this
-would give
-
-$$
-c_k=2k+1
-$$
-
-for every $k\geq2$. This implication determines the coefficient over all
-eligible targets if the theorem is confirmed; it does not assert equality in
-the theorem's sharper bound for each individual $H$.
+For $\ell=2k+1$ the second bound gives the optimal coefficient. The
+first bound would improve the estimate for each $m>1$ by $m-1$.
+Leung's theorem specifies only the coefficient and concerns odd cycles.
 
 The proof of Theorem 3 is not self-contained. Its case $\ell=3$, and its
 last step for every $\ell\geq7$ (the bound $R(C_\ell,C_3)\leq2\ell+1$),
@@ -115,8 +120,8 @@ are recorded on
 [entry](https://github.com/teorth/erdosproblems/blob/5308c57c700559416b9f205df274b136784203e7/data/problems.yaml#L9320-L9334),
 on the same day, likewise carried the label open.
 
-The three Lean developments address the same coefficient.
-In particular the
+The three Lean developments address the same coefficient. Leung treats
+the five-cycle directly by a second-neighborhood argument. The
 [[../library/analysis/plby_2026_lean_proofs/erdos_569_cycle_bound|additive bound in Alexeev's repository]]
 uses its own four-cycle and longer-cycle results, including the five-cycle
 case for which the preprint cites Jayawardene's thesis.
@@ -138,8 +143,7 @@ publication record, and arXiv supplied no journal reference. This bounded
 search does not establish that no publication or additional review exists.
 The theorem, endpoint and start of its proof were checked on pp. 1--2; the
 classical triangle theorem, historical question and two contextual results
-below were checked at their cited pages. The Lean targets and final steps
-were read on 2026-12-20. No proof was checked in full or replayed here.
+below were checked at their cited pages.
 
 ## Progress
 
@@ -152,27 +156,26 @@ r(C_{2k+1},H_n)\leq c(2k+1)n.
 $$
 
 Here size $n$ means $n$ edges. For a fixed $k$, the two notations satisfy
-$c_k=c(2k+1)$; the claimed modern answer corresponds to the normalized value
-$c=1$. The 1993 question is historical attribution, not a premise for the
-standing recorded above.
+$c_k=c(2k+1)$, so the optimal normalized value is $c=1$.
 
 Two early-2026 papers gave sharper asymptotic information in restricted
 regimes. Cambie, Freschi, Morawski, Petrova, and Pokrovskiy obtained an exact
 eventual bound for fixed odd cycle lengths at least seven. Hng, Ji, and
 Lamaison bounded a fixed odd cycle against a graph in terms of both its edge
-and vertex counts. Cambie and Freschi's June preprint then supplied the
-claimed all-length, all-positive-$m$ theorem that would determine the universal
-coefficient. The three formalizations also cover the one-edge endpoint.
+and vertex counts. Cambie and Freschi's June preprint states a bound for
+every cycle length and every positive $m$. Leung proves the resulting
+coefficient for odd cycles, including the one-edge endpoint.
 
 ## Known Results
+
+- [[problems/ramsey_theory/E0569/claims/2026_12_01_leung|Leung's Lean theorem]]
+  gives $R(C_{2k+1},H)\le(2k+1)m$ for every $k\ge1$, with equality when
+  $H=K_2$.
 
 - [[../library/ramsey_theory/cambie_2026_general_bound_r_c_k_h/theorem_3|Cambie--Freschi Theorem 3]], p. 1 of
   arXiv:2606.11174v1, claims
   $R(C_\ell,H)\leq(\ell-1)m+1\leq\ell m$ for every $\ell\geq3$ and every
-  positive $m$, with no size restriction relating $\ell$ and $m$. Together
-  with $H=K_2$, it would give the exact answer above. The
-  [[problems/ramsey_theory/E0569/claims/2026_06_09_cambie_freschi|three Lean developments]]
-  all claim this answer for every $k\ge1$.
+  positive $m$, with no size restriction relating $\ell$ and $m$.
 
 - [[../library/ramsey_theory/cambie_2026_ramsey_number_cycle_versus_graph_given/theorem_3|Cambie--Freschi--Morawski--Petrova--Pokrovskiy Theorem 3]],
   p. 2 of arXiv:2601.10238v1, proves that for every fixed odd

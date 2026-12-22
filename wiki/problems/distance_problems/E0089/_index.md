@@ -2,8 +2,8 @@
 name: problems/distance_problems/E0089
 title: Problem 89
 desc: |
-  Asks whether every set of $n$ distinct points in the plane determines
-  $\gg n/\sqrt{\log n}$ distinct distances.
+  Asks whether every set of $n\ge2$ distinct points in the Euclidean plane
+  determines $\gg n/\sqrt{\log n}$ distinct positive distances.
 tags:
 - Geometry
 - Distances
@@ -11,7 +11,7 @@ status: claimed
 claim: proved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 89
@@ -28,7 +28,9 @@ $\gg n/\sqrt{\log n}$ many distinct distances?
 
 **Status.** Guth and Katz proved a lower bound of order $n/\log n$.
 [[problems/distance_problems/E0089/claims/2026_12_18_price|Liam Price]]
-claims the full bound, which would match the square grid up to a constant.
+claims the conjectured bound for every $n\ge2$ with an absolute constant.
+Price credits GPT-6.3 Astra with the result and manuscript and
+takes responsibility for correctness.
 
 **Source.** [erdosproblems.com/89](https://www.erdosproblems.com/89), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #89,
@@ -53,17 +55,18 @@ https://www.erdosproblems.com/89.
   [[problems/distance_problems/E0089/claims/2020_02_09_aksoy_yazici|withdrew a claim]]
   of the conjectured order in 2020 because a proof used in
   [[../library/distance_problems/aksoy_yazici_2020_erdos_distance_problem_r_d/theorem_1_1|Theorem 1.1]]
-  was incorrect. In December 2026 Price's
+  was incorrect. Price's December 2026
   [[../library/distance_problems/price_2026_proof_planar_erdos_distinct_distances_conjecture/theorem_1_1|Theorem 1.1]]
-  claimed the same bound. The argument seeks a large subset with controlled
-  coordinates in a number field, then counts segments subject to congruence
-  conditions.
+  states the bound. Price uses repeated lengths to restrict the
+  coordinates of a large subset, then a sieve on the resulting number
+  field to limit how many selected segments can have the same length.
 - **Known results.** The $\sqrt n\times\sqrt n$ integer grid determines
-  $O(n/\sqrt{\log n})$ distinct distances, so the bound asked for would be
-  best possible. Guth and Katz [GuKa15],
+  $O(n/\sqrt{\log n})$ distinct distances for square $n$, matching
+  the conjectured lower bound up to a constant. Guth and Katz [GuKa15],
   [[../library/distance_problems/guth_2015_erdos_distinct_distance_problem_plane/theorem_1_1|Theorem 1.1]],
   proved that every $n$-point planar set determines $\gg n/\log n$ distinct
-  distances, which leaves a factor of $\sqrt{\log n}$. erdosproblems.com records
+  distances. Price's bound would gain a factor of $\sqrt{\log n}$.
+  erdosproblems.com records
   stronger forms, that a single point determines $\gg n/\sqrt{\log n}$
   distinct distances, that $\gg n$ points do, or Erdős's 1975 conjecture
   [Er75f], printed in Section 1 of the survey carded at
@@ -93,9 +96,16 @@ https://www.erdosproblems.com/89.
   here and gives no claim page.
 - **Status search and proof coverage.** The sources considered include the
   erdosproblems.com page and its proof claims, the erdosproblems.ai
-  discussion, the arXiv versions of Aksoy Yazici's paper and Hexagon
-  2612.03581v1. The preprint statements and their main reductions were
-  read. Neither proof was independently verified here.
+  discussion, the arXiv versions of Aksoy Yazici's paper and
+  [Hexagon 2612.03581v1](https://hexagonmath.org/pdf/2612.03581v1).
+  The [[problems/distance_problems/E0089/claims/evidence/verify/whole_claim/report|independent written review]]
+  and [[problems/distance_problems/E0089/claims/evidence/verify/whole_claim/grade|grade]]
+  of 22 December 2026 cover the reduction and all four assertions.
+  The [[problems/distance_problems/E0089/claims/evidence/verify/whole_claim/_index|review record]]
+  leaves one estimate to check in both uses of Section 22. For nonzero
+  projections the saving in (22.10) must hold uniformly as the field
+  degree grows. The grid example, higher dimensions and other preprints
+  were outside the review.
 
 ## Route analysis
 

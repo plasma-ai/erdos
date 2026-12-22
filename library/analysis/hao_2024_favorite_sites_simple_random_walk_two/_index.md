@@ -149,7 +149,8 @@ often. This gives the probability values in
 [[../wiki/problems/analysis/E1165/_index|Problem 1165]]. The
 [[analysis/hao_2024_favorite_sites_simple_random_walk_two/favorite_union_corollary|favorite-union corollary]]
 combines its eventual upper bound with Erdős–Taylor's maximum-local-time
-bound to settle [[../wiki/problems/analysis/E1166/_index|Problem 1166]], with union size
+bound to settle [[../wiki/problems/analysis/E1166/_index|Problem 1166]]
+for simple symmetric walk, with union size
 $O((\log n)^2)$ and upper limit constant at most $3/\pi$. The latter
 is an upper bound, not a sharpness assertion for the union.
 

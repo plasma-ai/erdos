@@ -2,10 +2,10 @@
 name: graph_coloring/phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/corollary_1_2
 title: Corollary 1.2 on the odd-cycle threshold
 desc: |
-  The authors claim that among integers $k\ge3$ only $k=3$ admits a
-  threshold forcing an odd cycle that spans a graph needing $k$ colors.
+  Among integers $k\ge3$ only $k=3$ admits a threshold forcing an odd
+  cycle whose vertices span a graph needing at least $k$ colors.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -25,9 +25,14 @@ with $N=\max(3,M)$, $t=1$ and $g=3$. At $k=3$, use nonbipartiteness
 and the example $K_2$. The Lean theorem `Erdos640.not_erdos_640` takes
 $k=4$, while `Erdos640.erdos_640_iff_eq_three` states the dichotomy.
 
-**Read status.** Claims checked. The statement, its deduction in section 5
-and the corresponding Lean declarations were read on 20 December 2026.
-The underlying proof was not verified or built.
+**Read status.** Proof verified in Lean for the existence of a threshold
+exactly when $k=3$. The
+[[graph_coloring/phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/evidence/verify/replay_receipt|kernel replay]]
+and
+[[graph_coloring/phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 cover the two declarations above. Neither states
+the least value of $M$. The corollary, its deduction in section 5 and
+the corresponding Lean declarations were read on 20 December 2026.
 
 **Bears on.** Finite counterexamples suffice for the negative answer to
 [[../wiki/problems/graph_coloring/E0640/_index|Problem 640]].

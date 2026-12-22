@@ -7,7 +7,7 @@ desc: |
   correction.
 license: Apache-2.0
 created: 2026-12-17T09:35:54Z
-updated: 2026-12-21T04:25:52Z
+updated: 2026-12-21T18:55:27Z
 ---
 
 # Exact values for forbidden subset sums
@@ -108,8 +108,9 @@ for the `vosper-theorem` proofs.
 **Read status.** Claims checked. The 14 statements and their definitions
 were read against the result pages. See the graded
 [[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/statement_fidelity/_index|statement review]].
-No independent proof replay receipt is filed here. The paper's arguments
-require their own assessment.
+The [[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/replay_receipt|replay receipt]]
+records the rebuild, Comparator check and kernel replay of the 14
+targets. The paper's arguments require their own assessment.
 
 ## Bears on
 

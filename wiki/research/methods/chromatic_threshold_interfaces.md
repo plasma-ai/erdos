@@ -3,7 +3,7 @@ name: research/methods/chromatic_threshold_interfaces
 title: Interfaces between chromatic thresholds
 desc: Exact path, cochromatic and inverse-extremum reductions, with counterexamples to dropping parity, local cardinality, or anti-concentration hypotheses.
 created: 2026-10-14T12:38:34Z
-updated: 2026-10-14T12:38:34Z
+updated: 2026-12-22T08:54:46Z
 ---
 
 ***
@@ -183,10 +183,10 @@ $r$: even two distances can have an arbitrarily large ratio.
 
 ## Interval width and concentration on a few values
 
-For [[problems/graph_coloring/E1156/_index|Problem 1156]], an interval
-anti-concentration theorem does not automatically bound the mass of an
-arbitrary set of a fixed number of values. Let an integer random variable
-$X_n$ give equal mass to $a_n$ and $a_n+D_n$, where
+For [[problems/graph_coloring/E1156/_index|Problem 1156]], a lower bound
+on the width of intervals carrying probability tending to one need not
+bound the mass of an arbitrary fixed number of values. Let an integer
+random variable $X_n$ give equal mass to $a_n$ and $a_n+D_n$, where
 $D_n=\lfloor\sqrt n/(\log n)^2\rfloor$. Any deterministic interval
 whose mass tends to one must eventually contain both atoms, so its width
 is at least $D_n>n^c$ for each fixed $c<1/2$. Yet all mass lies on
@@ -197,8 +197,15 @@ of a random graph. Making the variable degenerate on odd $n$ separately
 shows why an infinitely-often interval theorem does not give an
 every-large-$n$ assertion.
 
-The next useful bound must control arbitrary fixed-size sets of values,
-or give the required strict probability at every sufficiently large order.
+The [[../library/graph_coloring/chan_2026_zigzag_conjecture_chromatic_number/theorem_1|lower bound in Chan's revision]]
+of the [[problems/graph_coloring/E1156/claims/2026_12_15_chatgpt_chan|paper by ChatGPT and Chan]]
+gives a sequence of radii $r_n\to\infty$ for which the largest mass of
+any interval of radius $r_n$ tends to zero. A union of $C$ such intervals
+covers any $C$ points. For fixed $C$ the mass of the union tends to zero.
+Taking $C=1$ gives the strict half bound for every center at all
+sufficiently large orders. The separate
+[[problems/graph_coloring/E1156/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|November claim]]
+would give the same deductions.
 
 ## Local obstructions to common amplification arguments
 

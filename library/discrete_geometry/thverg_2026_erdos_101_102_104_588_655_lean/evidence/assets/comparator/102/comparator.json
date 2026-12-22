@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Checks.Challenge102",
+  "solution_module": "Proofs.Erdos102",
+  "theorem_names": [
+    "OMA.solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

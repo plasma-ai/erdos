@@ -2,10 +2,10 @@
 name: polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/theorem_1_1
 title: Theorem 1.1 on the upper and lower envelopes
 desc: |
-  Høystad claims a deterministic positive lower limit on the explicit
+  Høystad proves a deterministic positive lower limit on the explicit
   scale $\sqrt n\exp(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3})$.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T03:05:59Z
 ---
 
 ***
@@ -27,7 +27,7 @@ M_n(t)=\max_{x\in[-1,1]}\left|\sum_{k=1}^n(-1)^{b_k(t)}x^k\right|,
 \psi(n)=\sqrt n\exp(-a_*(\log\log n)^{1/3}).
 $$
 
-The author claims that there are constants $0<c\le K_*\le C<\infty$
+There are constants $0<c\le K_*\le C<\infty$
 such that for Lebesgue-almost every $t$, simultaneously,
 
 $$
@@ -47,12 +47,20 @@ $M_n$ by a bounded amount, so the proof applies Kolmogorov's zero–one law
 to obtain a deterministic value. The upper envelope uses Abel summation
 and the law of the iterated logarithm for the ordinary and alternating walks.
 
-**Read status.** Claims checked. The printed statement, Lean definitions
-and statements and selected proof steps, including those in
-`ExactConstant.lean`, were read. No proof was verified here.
+**Read status.** Proof verified for all the displayed conclusions.
+Plasma AI rebuilt the Lean `v4.35.0` source on 2026-12-22. Comparator
+accepted the solution and the
+[[polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/evidence/verify/replay_receipt|kernel replay]]
+checked all nine registered targets. The
+[[polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/evidence/verify/statement_fidelity/grade|graded statement review]]
+confirms that `erdos524_exactConstant` fixes $K_*$ before the choice of
+$t$. Intersecting its full-measure set with those of
+`erdos524_theta1_bounds` and `erdos524_lowerEnvelope` gives all three
+limits and both frequency bounds together. The printed statement and
+selected proof steps, including those in `ExactConstant.lean`, were read.
 
 ## Bears on
 
 - [[../wiki/problems/polynomials/E0524/_index|Problem 524]] uses these
-  same signs and starting index. The middle limit would refine the
+  same signs and starting index. The middle limit refines the
   logarithmic estimate by controlling the multiplicative factor.

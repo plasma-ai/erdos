@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 701, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:36:08Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T02:57:02Z
 ---
 
 # problems/set_systems/E0701/claims
@@ -34,9 +34,12 @@ full generality, which implies Kleitman's and Chvátal's conjectures,
 sharpening the analysis of Chang, Liu and Liu. It was found with GPT-6 Astra
 and is not refereed.
 
-[[problems/set_systems/E0701/claims/2026_09_23_ellis_filmus_friedgut|2026_09_23_ellis_filmus_friedgut]]: Ellis, Filmus and Friedgut's September 2026 note claims a two-page spectral
-proof of Chvátal's conjecture, a spectral proof of Kleitman's conjecture and a
-projection-packing strengthening. It was found with ChatGPT-6 Astra and is not
-refereed.
+[[problems/set_systems/E0701/claims/2026_09_23_ellis_filmus_friedgut|2026_09_23_ellis_filmus_friedgut]]: Ellis, Filmus and Friedgut prove that in a downset on a finite nonempty
+ground set, some star attains the maximum size of an intersecting subfamily.
+Their spectral proof uses the Boolean Fourier transform.
+
+[[problems/set_systems/E0701/claims/evidence/_index|evidence/]]: Evidence for Problem 701. The proof covers the finite modified statement
+with a nonempty ambient set. Intersections include each member paired with
+itself.
 
 ***

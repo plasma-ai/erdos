@@ -2,16 +2,17 @@
 name: problems/additive_bases/E0326
 title: Problem 326
 desc: |
-  Asks whether some minimal basis of order $2$, with elements $a_1<a_2<\cdots$,
-  has $a_k/k^2$ tending to a nonzero constant; a 2026 proof claim is pending.
-  Erdős first asked this for any basis of order $2$, which Cassels answered yes.
+  Aron Bhalla constructs a minimal asymptotic basis of order $2$ with
+  $A(x)=C\sqrt x+O(1)$ for some $C>0$. Its elements in increasing order
+  satisfy $a_k/k^2\to C^{-2}$, contrary to Erdős and Graham's conjecture.
 tags:
 - Number theory
 - Additive bases
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-22T03:53:37Z
 ---
 
 # Problem 326
@@ -58,17 +59,12 @@ that question, so it answers a variant, and
 [[problems/additive_bases/E0326/claims/2026_04_16_chojecki|its claim page]]
 records it as rejected.
 
-**Status.** Aron Bhalla's manuscript of 20 May 2026, revised on 14 June 2026
-[Bh26], claims the answer yes, against the conjecture of Erdős and Graham: its
-Theorem 1.1 asserts a minimal asymptotic basis of order $2$ with
-$A(x)=C\sqrt x+O(1)$, so that $a_k/k^2\to C^{-2}$. The manuscript is
-unrefereed, and the author reports a Lean formalization of almost 15,000
-lines; the claim is recorded on
-[[problems/additive_bases/E0326/claims/2026_05_20_bhalla|its claim page]].
-No refereed work answers the question, and Bloom's catalog labeled it OPEN
-until erdosproblems.com stopped showing labels on 6 October 2026. Erdős's
-original question, for a basis that need not be minimal, was answered yes by
-Cassels in 1957.
+**Status.** Yes.
+[[problems/additive_bases/E0326/claims/2026_05_20_bhalla|Aron Bhalla]]
+constructs a minimal asymptotic basis of order $2$ with
+$A(x)=C\sqrt x+O(1)$ for some $C>0$ [Bh26, Theorem 1.1]. Its limit
+$c=C^{-2}>0$ disproves the conjecture of Erdős and Graham. Cassels
+answered the earlier question without minimality in 1957.
 
 **Source.** [erdosproblems.com/326](https://www.erdosproblems.com/326), accessed
 2026-12-05: the problem page (last edited 17 April 2026; header key
@@ -164,41 +160,27 @@ minimal bases as block-structured and oscillating [Bh26]. Cassels's theorem
 answers Erdős's original question, a variant that the Statement sets aside;
 it was never submitted as a claim and has no claim page.
 
-**The claimed answer.** Aron Bhalla's manuscript [Bh26], posted to the
-erdosproblems.com thread on 20 May 2026 and revised on 14 June 2026, claims
-the answer yes. Its
+**Bhalla's construction.** In the revision of 14 June 2026 [Bh26],
 [[../library/additive_bases/bhalla_2026_regularly_thin_minimal_asymptotic_basis_order/theorem_1_1|Theorem 1.1]]
-(p. 1) states that for some constant $C>0$, which the abstract says may be any
-sufficiently large one, there is a minimal asymptotic basis $A$ of order $2$
-with $A(x)=C\sqrt x+O(1)$. Since $A(a_k)=k$, this gives
-$\sqrt{a_k}=(k+O(1))/C$, so $a_k/k^2\to C^{-2}$. The construction runs in
-epochs. In epoch $j$ an earlier element $a_j$ is chosen by a schedule that
-returns to every element infinitely often, and a large integer $X_j$ is
-reserved as its private witness. Blocks of new elements cover the next range
-of sums without representing $X_j$; then $X_j-a_j$ is added, so that
-$X_j=a_j+(X_j-a_j)$ is the only representation of $X_j$; and each large shell
-$[r^2,(r+1)^2)$ below $X_j$ is filled to exactly
-$\lfloor C(r+1)\rfloor-\lfloor Cr\rfloor$ elements. No element up to $X_j$ is
-added later, so that representation stays unique. Each element is thereby
-needed for infinitely many sums, which gives minimality, and the exact shell
-counts give the counting function (Sections 7 and 8, pp. 12-17). The weight
-of the argument is in the finite lemmas: a block lemma that covers an interval
-while avoiding protected sums (Lemma 3.2, p. 5), a boundary seam (Lemma 4.1,
-p. 7) and a bound on the number of elements the blocks force into each shell
-(Lemma 6.3, p. 11). If Theorem 1.1 holds, it disproves the conjecture of Erdős
-and Graham.
+(p. 1) gives the stronger bounded error in the counting function. The
+basis $A$ is the union of the finite sets built in successive epochs
+(Sections 7 and 8, pp. 12–17). In epoch $j$ choose an earlier element
+$u$ and reserve a large square $X_j$ for it. Blocks of new elements
+cover the next interval of sums except $X_j$ (Lemma 3.2). Two sets
+on opposite sides of $X_j$ cover the join near $2X_j$ (Lemma 4.1).
+After the lower set goes in, adding $X_j-u$ gives $X_j$ its only
+unordered representation. All further additions preserve it. Every
+element serves as $u$ infinitely often, so deleting even one element
+leaves infinitely many large sums uncovered.
 
-The manuscript is unrefereed. On 21 May 2026 Nat Sothanaphan wrote in the
-thread that a "standard check" claimed a few minor issues, which the author
-says the revision of 14 June fixes. On 15 June 2026 the erdosproblems.com
-curator wrote that the exposition is hard to follow and that it is hard to see
-where the set $A$ is defined, adding that this is not a criticism of the
-correctness of the proof; the author replied that the manuscript was being
-rewritten from scratch. No rewritten version was found in the search below.
-The author also reports a Lean formalization of almost 15,000 lines, posted
-in the thread as a web-editor link on 14 June 2026. The claim, its submission
-and its provenance are recorded on
-[[problems/additive_bases/E0326/claims/2026_05_20_bhalla|its claim page]].
+The blocks force only a bounded number of points into each square shell
+(Lemma 6.3). This leaves room to fill each sufficiently large shell
+$[r^2,(r+1)^2)$ to exactly $\lfloor C(r+1)\rfloor-\lfloor Cr\rfloor$
+points while preserving the unique representation (Lemma 5.3).
+Summing over the complete shells and counting at most $\lceil C\rceil$
+points of the last shell gives $A(x)=C\sqrt x+O(1)$. Hence
+$k=A(a_k)=C\sqrt{a_k}+O(1)$ and $a_k=C^{-2}k^2+O(k)$. The ratio
+limit alone would not give the bounded counting error.
 
 **The variant.** Chojecki's note [Ch26] answers no the wording the problem had
 on erdosproblems.com until April 2026, Erdős and Graham's alternative
@@ -208,13 +190,9 @@ sub-basis has $b_k/k^2\to0$
 p. 2). Its basis has $a_k/k^2\to0$, and it says nothing about minimal bases
 with a nonzero limit.
 
-**What remains open.** On refereed work the question is open. The only
-claimed answer is Bhalla's manuscript, whose acceptance would need a referee's
-or an independent check of its finite lemmas and of the epoch bookkeeping, or
-a build and audit of the Lean development against the Statement. The
-manuscript treats order $2$ only; it states that the minimal-bases literature
-raises the same question for order $h$, a minimal asymptotic basis with
-$a_k\sim ck^h$, and does not address $h\ge3$.
+**Scope.** The proof gives one positive limit for order $2$. It does
+not address the analogous question about $a_k\sim ck^h$ for minimal
+asymptotic bases of order $h\ge3$ [Bh26, p. 1].
 
 **Search and read depth.** The status search of 2026-12-05 covered
 erdosproblems.com's pages for the problem (problem page, thread and
@@ -229,10 +207,11 @@ search. MathSciNet, Google Scholar and X were not searched, and Semantic
 Scholar refused the query with a rate-limit error. Read depth: [ErGr80]
 pp. 47-48 on the page images; [Na10] Theorems 1 and 8 checked clause by
 clause, with the deduction of Theorem 8 read and the proofs of Theorems 5 and
-7 not checked; [Bh26] Theorem 1.1 and Sections 1, 7 and 8 read, with the
-proofs of its lemmas not checked; [Ch26] read in full, its short proofs read
-through. Cassels's paper and the Lean development were not read. Nothing on
-this page is independently reviewed.
+7 not checked. The short proofs in [Ch26] were read through. The full
+written proof of [Bh26, Theorem 1.1] was checked with the integer
+choices and probability bounds recorded on
+[[problems/additive_bases/E0326/claims/2026_05_20_bhalla|the claim page]].
+Cassels's paper and the reported Lean development were not read.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

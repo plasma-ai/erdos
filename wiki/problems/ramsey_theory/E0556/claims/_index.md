@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 556, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/ramsey_theory/E0556/claims
@@ -28,8 +28,8 @@ holds with room to spare for every sufficiently large even $n$.
 Ramsey number of long odd cycles for every fixed $k$. Its case $k=3$ is
 $R_3(C_n)=4n-3$ for all large odd $n$, the problem's bound with equality.
 
-[[problems/ramsey_theory/E0556/claims/2026_12_14_vinnor|2026_12_14_vinnor]]: The account vinnor claims a proof for all cycle lengths $n\ge4$,
-including the orders below the thresholds in the asymptotic results.
+[[problems/ramsey_theory/E0556/claims/2026_12_14_vinnor|2026_12_14_vinnor]]: The Lean proof published by vinnor gives $R_3(C_n)\le4n-3$ for every
+$n\ge4$, including the lengths below the asymptotic thresholds.
 
 [[problems/ramsey_theory/E0556/claims/2026_12_16_russell|2026_12_16_russell]]: Russell claims $R_3(C_n)\le4n-3$ for every $n\ge4$ and equality for
 every odd $n\ge5$.

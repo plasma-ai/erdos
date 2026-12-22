@@ -2,12 +2,13 @@
 name: problems/group_theory/E1160
 title: Problem 1160
 desc: |
-  Asks whether the number $g(n)$ of groups of order $n$ satisfies
-  $g(n)\leq g(2^m)$ whenever $n\leq 2^m$.
+  For every integer $m\ge0$, the number of isomorphism classes of
+  groups of order $n$ attains its maximum over $1\le n\le 2^m$ at $2^m$.
 tags:
 - Group theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -23,12 +24,10 @@ updated: 2026-12-21T04:32:30Z
 **Statement.** Let $g(n)$ denote the number of groups of order $n$. If $n\leq
 2^m$ then $g(n)\leq g(2^m)$.
 
-**Status.** Claimed. After the partial result attributed to
-[[problems/group_theory/E1160/claims/2003_01_01_pantelidakis|Pantelidakis]] for odd orders,
-[[problems/group_theory/E1160/claims/2026_12_05_guillabert_camelo|Guillabert and Camelo]],
-[[problems/group_theory/E1160/claims/2026_12_06_heugh|Heugh]],
-[[problems/group_theory/E1160/claims/2026_12_16_meng|Meng]] and
-[[problems/group_theory/E1160/claims/2026_12_17_plasma_ai|Plasma AI]] each claim a proof for all exponents.
+**Status.** [[problems/group_theory/E1160/claims/2026_12_06_heugh|Aydin Heugh]]
+proves the inequality for every integer $m\ge0$ and $1\le n\le2^m$,
+counting groups up to isomorphism. At $m=0$ the only group is the
+trivial group. If order zero is allowed, $g(0)=0$.
 
 **Source.** [erdosproblems.com/1160](https://www.erdosproblems.com/1160),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1160,
@@ -49,18 +48,34 @@ claimed.
 
 ## Current assessment
 
-The earliest full claim located is Guillabert and Camelo's posting of
-5 December 2026. It includes strict inequality for $m\ge2$ and
-$1\le n<2^m$. Heugh's first public release on 6 December claims the
-weak inequality. On 16 December Meng claimed the stronger strict sum
-bound from $m=7$ and deduced the pointwise comparison at all exponents.
-Meng also gives a correction to the converse in Guillabert and Camelo's
-Lemma 3.3. These arguments have not been independently checked here.
+Heugh's [version 5](https://doi.org/10.5281/zenodo.24912759) reduces
+the target to the smallest $m$ with $n\le2^m$. Taking the direct
+product with a group of order two preserves distinct isomorphism
+classes, so the counts at powers of two never decrease.
+For $n=2^a q$ with $q>1$ odd, the target order is
+$2^{a+\lceil\log_2 q\rceil}$. Heugh counts central extensions at
+that order. Weighting the possible kernels keeps the total contribution
+of any one group at most one, even when it has several quotient types.
+Estimates for quadratic forms and finite computations complete the
+comparison. This proves the weak pointwise bound. Strictness below
+the endpoint and a bound on the sum are separate questions.
 
-Plasma AI's [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/written_proof|paper]]
-of 17 December gives a separate computer-assisted argument for the
-pointwise inequality, strict in the same range as Guillabert and
-Camelo's. It uses the classification of finite simple groups and
+[[problems/group_theory/E1160/claims/2026_12_05_guillabert_camelo|Guillabert and Camelo]]
+posted the earliest full claim located, on 5 December 2026.
+It includes strict inequality for $m\ge2$
+and $1\le n<2^m$. Heugh's first public release was on 6 December.
+On 16 December [[problems/group_theory/E1160/claims/2026_12_16_meng|Meng]]
+claimed the stronger strict sum bound from $m=7$ and deduced the
+pointwise comparison at all exponents. Meng also gives a correction
+to the converse in Guillabert and Camelo's Lemma 3.3. These two
+strict claims remain unverified here.
+
+In a [[../library/group_theory/plasma_ai_2026_group_counts_below_powers_of_two/written_proof|paper]]
+of 17 December,
+[[problems/group_theory/E1160/claims/2026_12_17_plasma_ai|Plasma AI]]
+gives a separate computer-assisted argument for the pointwise
+inequality, strict in the same range as Guillabert and Camelo's.
+It uses the classification of finite simple groups and
 presentation estimates from version 3 of Li and Qiao's unrefereed
 preprint. The Lean comparison for all orders from $m=35740$ assumes
 two facts about simple groups. The all-exponent theorem assumes four

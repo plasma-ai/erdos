@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/set_theory/E1171/claims
@@ -31,7 +31,9 @@ every finite $k$ from Martin's axiom for $\aleph_1$ dense sets, by a
 color-reduction lemma. It was filed on erdosproblems.com as a partial claim,
 then withdrawn by its author.
 
-[[problems/set_theory/E1171/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|2026_11_18_howe_huffman_kohlmeyer_kruer]]: The authors claim the partition relation for every finite $k$ in ZFC.
+[[problems/set_theory/E1171/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|2026_11_18_howe_huffman_kohlmeyer_kruer]]: The authors prove the partition relation for every finite $k$ in ZFC.
 Chan Tin Ping gives a Lean development using a direct argument.
+
+[[problems/set_theory/E1171/claims/evidence/_index|evidence/]]: Written evidence for the full ZFC claim on Problem 1171.
 
 ***

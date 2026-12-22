@@ -2,16 +2,17 @@
 name: problems/integer_sequences/E0796
 title: Problem 796
 desc: |
-  Asks whether $g_3(n)=n\log\log n/\log n+(c+o(1))n/\log n$ for some constant
-  $c$, where $g_k(n)$ is the size of the largest $A\subseteq\{1,\ldots,n\}$ in
-  which every number has fewer than $k$ representations $a_1a_2$ with $a_1<a_2$
-  in $A$.
+  Gajjala proves $g_3(n)=n\log\log n/\log n+(c+o(1))n/\log n$ for
+  some real $c$. Here $g_3(n)$ is the maximum size of a subset of
+  $\{1,\ldots,n\}$ in which every product has at most two representations
+  by strictly increasing pairs.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T04:58:01Z
 ---
 
 # Problem 796
@@ -36,8 +37,9 @@ for some constant $c$?
 
 **Formulation.** The erdosproblems.com wording as accessed 2026-09-18 (page last
 edited 16 January 2026). A representation is an unordered pair $a_1<a_2$ of
-distinct members with $a_1a_2=m$; squares $a^2$ are not representations. In
-Erdős's 1964 paper the threshold $u_l(n)$ is the least $t$ such that every
+distinct members with $a_1a_2=m$; squares $a^2$ are not representations.
+This excludes the pair $(a,a)$. Distinct factors of a square still count.
+In Erdős's 1964 paper the threshold $u_l(n)$ is the least $t$ such that every
 $t$-set in $[1,n]$ has some $m$ with at least $l$ solutions of $m=b_ib_j$, so
 $g_k(n)=u_k(n)-1$ whenever the two ways of counting representations agree; the
 1964 page does not say whether $i=j$ is allowed. The erdosproblems.com
@@ -51,27 +53,12 @@ those bounds, and so the question, with the denominator $(\log n)^2$ in the
 second term; erdosproblems.com prints $\log n$, reading the printed $(\log n)^2$
 as a typo repeated through the display. Both printed forms are recorded below.
 
-**Status.** Claimed: two pending full claims, described below, assert that the
-second-order constant $c$ exists, which would answer the question yes. The
-erdosproblems.com label was OPEN (page last edited 16 January 2026; proof-claim
-tab accessed 2026-10-06). Nothing is accepted. The asymptotic
-$g_3(n)=(1+o(1))n\log\log n/\log n$ is known (Erdős 1964, Theorem 3). In 1969
-Erdős stated, without proof, second-order bounds with the denominator
-$(\log n)^2$. In 1964 he remarked, without proof, that the second term is
-$O(n/(\log n)^{1+c})$. A 2026 forum construction (Tang) gives
-$g_3(n)\ge n\log\log n/\log n+(M+1+o(1))n/\log n$, with $M$ the Meissel--Mertens
-constant. If correct, it refutes both printed second-order claims. The
-erdosproblems.com maintainer reads Erdős's 1964 proof as giving an upper bound
-with second term $O(n/\log n)$. Two full-proof claims of 15 July 2026 are on the
-erdosproblems.com proof-claim tab:
-[[problems/integer_sequences/E0796/claims/2026_07_15_gajjala|Gajjala]] and
-[[problems/integer_sequences/E0796/claims/2026_07_15_snyder|Snyder]], both
-pending. Each declares the use of a GPT 5.6 model and each has a Lean
-development. The formal-conjectures collection marks one of these developments
-as a formal proof. No refereed publication or independent review of either claim
-was found in the search whose scope the Current assessment records. This
-negative finding on acceptance is bounded by that search and is not a
-certificate of openness.
+**Status.** Yes.
+[[problems/integer_sequences/E0796/claims/2026_07_15_gajjala|Rishikesh Gajjala]]
+proved that the error after subtracting $n\log\log n/\log n$,
+divided by $n/\log n$, converges to a real constant. This establishes
+existence. The formula and bounds Gajjala claims for the constant
+go beyond the question.
 
 **Source.** [erdosproblems.com/796](https://www.erdosproblems.com/796),
 accessed 2026-09-18T05:33Z: the problem page (labeled OPEN, with the
@@ -114,38 +101,41 @@ accessed 2026-09-18.
   Manuscript and Lean development in the
   [repository rishigajjala/erdos-796-lean](https://github.com/rishigajjala/erdos-796-lean/tree/37f72e245ffec2bc31326d2388547f05ab02f13c),
   linked at its commit of 15 July 2026 and linked from the proof-claim tab;
-  the README, `Erdos796/Statement.lean` and `AUDIT.md` are cited below. A
-  proof claim, not a refereed source.
+  see the
+  [[../library/integer_sequences/gajjala_2026_erdos_multiplicative_representation_problem/_index|source card]]
+  and
+  [[../library/integer_sequences/gajjala_2026_erdos_multiplicative_representation_problem/erdos_problem_796|existence theorem]].
 
-**Formalization.** Statement only. The file
-[`ErdosProblems/796.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/796.lean)
-of formal-conjectures (Apache License 2.0) at the commit linked (its main branch
-on 2026-09-18) defines `repCount A m` as the number of pairs `a.1 < a.2` in `A`
-with product `m`, `g k n` as the largest size of a subset of `Finset.Icc 1 n`
-with every `repCount` below `k`, and (lines 47--48)
-`noncomputable def normalizedError (n : ℕ) : ℝ := ((g 3 n : ℝ) - (n : ℝ) * Real.log (Real.log n) / Real.log n) / ((n : ℝ) / Real.log n)`,
-and declares `erdos_796 : answer(True) ↔ ∃ c : ℝ, Tendsto normalizedError atTop (𝓝 c)`
-under `category research solved` with proof `sorry` and a `formal_proof`
-attribute naming the file `Research/CanonicalTail.lean` of an `erdos-796`
-development in
-[williamjblair/lean-proofs](https://github.com/williamjblair/lean-proofs/tree/4f915a323443bfb1709a6805a013812016dca88a),
-linked at the commit the attribute names; its docstring says "The answer is
-yes: the rescaled error `normalizedError` converges." The collection's
-category and attribute record one of the July 2026 proof claims, while the
-erdosproblems.com label was OPEN; the disagreement is recorded under
-"Formalization and the proof claims" below. The community database (read
-2026-09-18) lists the problem open as of its entry's last update of 31 August
-2025, which does not date any change of state, with the statement formalized
-since 7 August 2026, `formal_status` unformalized and no formal proof; the
-erdosproblems.com indicator records a formalized statement. This corpus has
-built or kernel-checked none of this Lean.
+**Formalization.** Gajjala's Lean 4.30.0 theorem
+`Erdos796.erdosProblem796` gives the existential statement.
+The
+[`ErdosProblems/796.lean` file](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/796.lean)
+in formal-conjectures, read 18 September 2026, uses the same strict
+pair convention. Its `research solved` category differed from the
+OPEN label in Bloom's catalog. Its `formal_proof` attribute points
+to a different development, described on
+[[problems/integer_sequences/E0796/claims/2026_07_15_snyder|Snyder's page]].
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation).** The statement above;
-OPEN, with the erdosproblems.com note that no finite computation resolves it,
-last edited 16 January 2026; source key [Er69, p. 80]. The commentary, in
-summary:
+**The second-order term.** Erdős's leading asymptotic allows an error
+larger than $n/\log n$. Gajjala [Ga26] proves the stronger conclusion
+
+$$
+\lim_{n\to\infty}
+\frac{g_3(n)-n\log\log n/\log n}{n/\log n}=c
+$$
+
+for some real $c$. Since the denominator is positive for $n>1$, this
+is equivalent to the expansion in the question. Gajjala combines a
+count of primes and semiprimes with a structural reduction that
+expresses the remaining contribution through an optimization over
+families of cofactors. Convergence of this contribution at the same
+scale yields the limit. The printed 1969 bounds would force $c=0$
+under the same convention. Existence alone does not decide those bounds.
+
+**The historical question.** The erdosproblems.com commentary records
+the following account.
 Erdős [Er64d] proved that if $2^{r-1}<k\le2^r$ then
 $g_k(n)\sim(\log\log n)^{r-1}n/((r-1)!\log n)$, the asymptotic count of
 the integers up to $n$ with $r$ distinct prime factors; Erdős discussed
@@ -168,9 +158,9 @@ formulation is implicit, Erdős remarking only that it is unclear whether
 the bound he could prove can be sharpened; the maintainer's reply of the
 same day that $g_k$ in the second part was a typo for $g_3$ and that
 Erdős never posed this explicitly as a problem; a comment of 9 January
-2026 (the account Quanyu Tang) linking a note proving
+2026 (the account Quanyu Tang) linking a note claiming
 $g_3(n)\ge n\log\log n/\log n+(M+1+o(1))n/\log n$ with $M$ the
-Meissel--Mertens constant, which excludes every asymptotic with
+Meissel--Mertens constant, which would exclude every asymptotic with
 $(\log n)^2$ in the second term, posing the revised question whether
 $g_3(n)\le n\log\log n/\log n+cn/\log n$, and reporting that [Er64d] yields
 an upper bound with second term $O(n/(\log n)^{1+\delta})$; and the
@@ -214,8 +204,7 @@ key as unlocated.
 $g_3(n)=(1+o(1))n\log\log n/\log n$ rests on
 [[../library/integer_sequences/erdos_1964_multiplicative_representation_integers/theorem_3|Theorem 3]]
 of [Er64d] (claims checked; the proof on pp. 255--261 unverified).
-No published source proves a second-order asymptotic or even a two-sided
-second-order bound: Erdős's
+Erdős's
 [[../library/integer_sequences/erdos_1969_applications_graph_theory_number_theory/inequality_10|display (10)]]
 is "without proof", and his p. 261 remark is a claim of what "could be"
 proved. The two printed claims are consistent with each other: display (10)
@@ -225,82 +214,20 @@ refuted, if Tang's Proposition 2.1 is
 right, by $g_3(n)\ge n\log\log n/\log n+(M+1+o(1))n/\log n$, since the
 products of two primes alone already contribute a second term of order
 $n/\log n$; the erdosproblems.com page adopts this reading and prints $\log n$
-in the question. This page records the printed forms and erdosproblems.com's
-reading as erdosproblems.com's; the constant $c$, if it exists, is bounded below
-by $M+1$ along Tang's construction (unverified) and the upper side rests on the
-maintainer's reading of Erdős's proof, also unverified. An observation of
-this page: the question as printed by erdosproblems.com asks whether
-$(g_3(n)-n\log\log n/\log n)/(n/\log n)$ converges, which is exactly the
-formal-conjectures statement; a two-sided bound with distinct constants
-would leave the question open.
+in the question. If Tang's bound holds, taking the limit gives
+$c\ge M+1$. The maintainer reads Erdős's upper bound as giving an
+error of order $O(n/\log n)$. Even two-sided bounds on this scale
+with distinct constants would not imply convergence.
 
-**Formalization and the proof claims.** The proof-claim tab lists two
-full claims of 15 July 2026, neither examined by erdosproblems.com, which
-labeled the problem OPEN (page last edited 16 January 2026); each has a claim
-page, and the problem's standing is `claimed` through them:
-
-- The account rishikeshgajjala (erdosproblems.com names Rishikesh Gajjala),
-  declaring the use of GPT 5.6 Sol
-  ([[problems/integer_sequences/E0796/claims/2026_07_15_gajjala|claim page]]):
-  a constant $c$ between $1$ and $15$ exists, by Erdős's 1964 techniques
-  carried one order deeper through an optimization over families of
-  cofactors, starting from Tang's note; a paper PDF and the repository
-  `rishigajjala/erdos-796-lean` ([Ga26], at its commit of 15 July 2026;
-  Apache License 2.0).
-  Its README states
-  the main formal theorem as
-  $g_3(n)=n\log\log n/\log n+(1+M+\Gamma+o(1))\,n/\log n$, with $M$ the
-  Meissel--Mertens constant and $\Gamma$ "the variational constant defined
-  by the compatible-cofactor problem", and the bounds $4/15\le\Gamma<13$,
-  $M<933/1000$, $1+M+\Gamma<15$; `Erdos796/Statement.lean` encodes the
-  problem as `∃ c : ℝ, HasSecondOrderConstant c`, convergence of
-  `((g3 n : ℝ) - leadingTerm n) / secondOrderScale n` to `c`; `AUDIT.md`
-  records a release audit of seven theorems with `#print axioms` reporting
-  `propext`, `Classical.choice`, `Quot.sound`, a build with `--trust=0`,
-  the rejection of `sorry`, custom axioms and `native_decide`, and the
-  dependency on an external Lean project on the prime number theorem. The
-  development is unbuilt in this corpus and the manuscript's proof
-  unverified.
-- The account coffeewithcolin (erdosproblems.com names Colin Snyder), declaring
-  the use of GPT 5.6 in a custom harness
-  ([[problems/integer_sequences/E0796/claims/2026_07_15_snyder|claim page]]):
-  the constant $c$ exists and is the Mertens constant added to the limit of
-  an explicit variational sequence, proved in Lean 4 over Mathlib with the
-  three standard axioms reported by the kernel; the solution page (accessed
-  2026-10-07) heads its report "accepted 2026-07-14", names no human
-  author, and states the theorem, the two gate lemmas and the axiom audit;
-  nothing on this page rests on the contents of the downloadable archive.
-  The formal-conjectures file's `formal_proof` attribute names a re-hosted
-  build of this development in `williamjblair/lean-proofs` at the commit
-  the claim page links (committer date 2026-07-30). The basis for the
-  match: that repository's `proofs.yaml` at the same commit lists problem
-  796 with the source Star Fleet Math and the author Colin Snyder, the file
-  `starfleet/erdos-796/Research/CanonicalTail.lean`, the theorem
-  `Erdos796.erdos796_statement`, and the note that the PrimeNumberTheoremAnd
-  project was substituted for the vendored copy omitted from the Star Fleet
-  bundle; the formal-conjectures commit that added the attribute (7 August
-  2026) is titled as adding Star Fleet Math formal-proof links. In the
-  development, `Research/Basic.lean` defines `Statement : Prop`, that
-  `normalizedError` converges to some real $c$ (its docstring calls it a
-  faithful formalization of the affirmative answer), and
-  `Research/CanonicalTail.lean` proves `theorem erdos796_statement : Statement`
-  from two gate theorems of the development; `Audit.lean` prints the axioms of
-  `Erdos796.erdos796_statement`. None of the
-  development's 44 Lean files declares an `axiom` or contains `sorry`; ten
-  proofs in five modules use `native_decide`; the development imports
-  Mathlib and an external Lean project on the prime number theorem. Whether
-  the `native_decide` proofs enter the final theorem's dependency cone (the
-  claim text says they do not) is unverified, since this corpus has not
-  built the development.
-
-No comparison of the two claims' constants, $1+M+\Gamma$ and the Mertens
-constant plus the limit of a variational sequence, is recorded. The
-formal-conjectures collection's `research solved` category for this problem,
-with its `formal_proof` attribute, disagrees with erdosproblems.com's OPEN
-label; this page follows erdosproblems.com and records the disagreement. Tang's
-note ([Ta26]) states Proposition 2.1 as stated above and, in its concluding
-remarks, records the p. 261 remark of [Er64d] and conjectures
-$g_3(n)\le n\log\log n/\log n+cn/\log n$.
+**The value of the constant.** Gajjala's README gives $c=1+M+\Gamma$
+with $\Gamma$ defined by an optimization over compatible cofactors.
+It claims $4/15\le\Gamma<13$, $M<933/1000$ and $1+M+\Gamma<15$.
+Gajjala's forum submission places $c$ between $1$ and $15$.
+[[problems/integer_sequences/E0796/claims/2026_07_15_snyder|Colin Snyder]]
+also claims existence and writes $c$ as the Mertens constant plus
+the limit of a variational sequence. Neither expression follows from
+the existence statement alone. No comparison of the two expressions
+is recorded. The two submissions date to 15 July 2026.
 
 **Search scope.** The routes below, as they stood on 2026-09-18, showed no
 refereed publication or independent review of either claim, no published
@@ -310,9 +237,9 @@ second-order asymptotic and not the passage erdosproblems.com attributes to
 - erdosproblems.com: problem page, discussion thread and proof-claim tab as
   accessed 2026-09-18; formal-conjectures `796.lean` at the commit linked above;
   the community database, read 2026-09-18.
-- The three repositories at the commits linked above: Tang's note (TeX
-  source), Gajjala's README, `Statement.lean` and `AUDIT.md`, and the 44
-  files of the `williamjblair/lean-proofs` development.
+- Tang's note (TeX source), Gajjala's README, `Statement.lean` and
+  `AUDIT.md`, and the 44 files of the `williamjblair/lean-proofs`
+  development linked on Snyder's page.
 - arXiv: the API query `abs:"multiplicative representation" OR abs:"multiplicative representations"`
   sorted by date (25 records, none on this problem; the phrase is common
   in other fields, so this zero is weak).
@@ -322,18 +249,11 @@ second-order asymptotic and not the passage erdosproblems.com attributes to
 Not searched: MathSciNet, zbMATH, Google Scholar, X. Unverified: the
 manuscripts of the two proof claims; the proof of [Er64d]'s Theorem 3.
 
-**Remaining gaps.** (1) No refereed source proves or refutes a second-order
-asymptotic for $g_3(n)$; the two July 2026 proof claims with Lean developments
-are pending claims with their own pages, reviewed by no one outside their
-authors, and the formal-conjectures collection's category disagrees with the
-erdosproblems.com label. (2) Erdős's two printed second-order claims (1964,
-1969), the second a sharpening of the first, are both contradicted by Tang's
-construction if it is right; erdosproblems.com's reading of the 1969
-denominators as a typo is recorded as erdosproblems.com's. (3) The passage
-erdosproblems.com attributes to [Er69b] was not found in the paper; that card's
-row for this problem records this. (4) The convention question (whether Erdős's
-$g(m)$ counts $i=j$) is not settled by [Er64d] or [Er69] and does not affect the
-leading term.
+**Historical conventions.** Neither [Er64d] nor [Er69] settles
+whether Erdős counted $i=j$. The formulation above fixes this by
+requiring $a_1<a_2$. The source of the reference to [Er69b] remains
+unclear.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -348,5 +268,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1969_applications_graph_theory_number_theory/_index|erdos_1969_applications_graph_theory_number_theory]]
 - [[../library/integer_sequences/erdos_1969_applications_graph_theory_number_theory/equation_9|erdos_1969_applications_graph_theory_number_theory / equation_9]]
 - [[../library/integer_sequences/erdos_1969_applications_graph_theory_number_theory/inequality_10|erdos_1969_applications_graph_theory_number_theory / inequality_10]]
+- [[../library/integer_sequences/gajjala_2026_erdos_multiplicative_representation_problem/_index|gajjala_2026_erdos_multiplicative_representation_problem]]
+- [[../library/integer_sequences/gajjala_2026_erdos_multiplicative_representation_problem/erdos_problem_796|gajjala_2026_erdos_multiplicative_representation_problem / erdos_problem_796]]
 
 <!-- END problem library links -->

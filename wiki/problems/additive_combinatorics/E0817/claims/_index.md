@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 817, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # problems/additive_combinatorics/E0817/claims
@@ -24,7 +24,8 @@ erdosproblems.com thread.
 
 [[problems/additive_combinatorics/E0817/claims/2026_09_05_costa|2026_09_05_costa]]: Simone Costa's preprint of 2026-09-05, developed with ChatGPT (OpenAI, GPT-5.6
 Sol), proves that $\liminf g_3(n)/3^n=0$, so the displayed question of Problem
-817 has a negative answer. It is on the erdosproblems.com tab, so its status
-is claimed.
+817 has a negative answer. The open-ended estimate remains unresolved.
+
+[[problems/additive_combinatorics/E0817/claims/evidence/_index|evidence/]]: Written proof evidence for Costa's result on Problem 817.
 
 ***

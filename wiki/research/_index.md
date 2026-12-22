@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T05:59:37Z
-updated: 2026-12-17T19:45:43Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # research
@@ -74,7 +74,9 @@ omega_1 squared under Martin's axiom; the ZFC question stays open.
 
 [[research/erdos_1219/_index|erdos_1219/]]: Author-recorded reconstruction of Shelah's Canonization Lemma 1.1, Theorem 1.2 and Corollary 1.3, which prove Problem 1219; the status is unchanged.
 
-[[research/erdos_1221/_index|erdos_1221/]]: Consecutive-gap source reconstructions and complete local proofs over all sequences, with independently graded ratio, one-sided and whole-conclusion warrants for the supplied mean-normalized question; catalog acceptance remains pending.
+[[research/erdos_1221/_index|erdos_1221/]]: Consecutive-gap source reconstructions and the reviewed completion of
+Korsky's argument for all sequences. The three mean-normalized divergences
+follow with ratio coefficient $1/200$.
 
 [[research/erdos_132/_index|erdos_132/]]: Finite cases and geometric reductions for rare distances; the unrestricted questions remain open.
 
@@ -129,7 +131,8 @@ online three-game constructions outside the middle class. A fixed-prefix
 obstruction forces a separated host for disjoint-leaf pattern colorings.
 Middle strategies and the three-summand extension remain open.
 
-[[research/erdos_617/_index|erdos_617/]]: Structural reductions for multicolor independent-set bounds; the unrestricted case remains open.
+[[research/erdos_617/_index|erdos_617/]]: Structural reductions for multicolor independent-set bounds. A separate
+proof settles the unrestricted case.
 
 [[research/erdos_644/_index|erdos_644/]]: Restricted seven-edge transversal bounds and obstructions; both unrestricted assertions remain open.
 

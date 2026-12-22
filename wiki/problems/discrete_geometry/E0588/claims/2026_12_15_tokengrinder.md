@@ -2,12 +2,14 @@
 name: problems/discrete_geometry/E0588/claims/2026_12_15_tokengrinder
 title: Tokengrinder's extension of the four-point argument
 desc: |
-  Tokengrinder claims a Lean proof of the subquadratic bound for each
+  Tokengrinder gives a Lean proof of the subquadratic bound for each
   fixed $k\ge4$ by extending Epoch AI's argument for $k=4$.
 authors: []
-status: claimed
+status: accepted
 claim: proved
 scope: full
+evidence:
+- formalized
 published: 2026-12-15
 submitted: 2026-12-18
 links:
@@ -23,12 +25,12 @@ links:
   kind: record
   date: 2026-12-18
 created: 2026-12-20T02:34:48Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 ***
 
-**Claim.** Tokengrinder claims that, for each fixed $k\ge4$, the maximum
+**Claim.** Tokengrinder proves that, for each fixed $k\ge4$, the maximum
 number of lines containing exactly $k$ of $n$ planar points, with no
 $k+1$ collinear, is $o(n^2)$. Since the cap makes every line through at
 least $k$ points contain exactly $k$, this is
@@ -63,7 +65,20 @@ repository became public is unknown. The
 gives 18 December as the registration day, used here for submission.
 It gives no separate submission time.
 
-**Standing.** Claimed. Palomar's mechanical report of 15 December records
-a pass with `propext`, `Classical.choice` and `Quot.sound` permitted.
-It reports that con-ron accepted 86,086 declarations and Nanoda also
-accepted the export. The proof was not built or replayed here.
+**Standing.** Accepted by Plasma AI on 2026-12-21. Plasma AI rebuilt
+the archived source offline with Lean `v4.35.0-rc2`. Comparator accepted
+`Erdos588.erdos_588` against `Challenge.lean`. The
+[[../library/discrete_geometry/tokengrinder_2026_erdos_588/evidence/verify/replay_receipt|replay receipt]]
+records the kernel replay of all 87,779 constants in the proof's
+dependency closure into an empty environment. The only axioms were
+`propext`, `Classical.choice` and `Quot.sound`. The target type matched
+the challenge and all 3,630 constants in the statement passed
+comparison.
+
+A fresh GPT-6 reviewer
+[[../library/discrete_geometry/tokengrinder_2026_erdos_588/evidence/verify/statement_fidelity/report|tried to refute the statement match]]
+(**refutation-failed**). A distinct GPT-6 grader in a fresh context
+[[../library/discrete_geometry/tokengrinder_2026_erdos_588/evidence/verify/statement_fidelity/grade|passed that review]]
+on 2026-12-21. The statement suffices for each fixed $k\ge4$. The
+review used the definitions in the challenge. It did not check the
+linked definitions file or the identification with Problem 101.

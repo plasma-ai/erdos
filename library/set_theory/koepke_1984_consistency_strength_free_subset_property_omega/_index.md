@@ -59,10 +59,10 @@ Source:
   omega) implies the problem's positive answer, by coding a set mapping as
   countably many functions (an observation recorded on the Theorem 4.4 page),
   so by Theorem 4.4 a positive answer holds in a forcing extension of a model
-  with a measurable cardinal. Theorem 2.2 bears on the problem only through
-  the converse direction, from a positive answer to Fr_omega(aleph_omega,
-  omega), which Lee's unrefereed 2026 note claims and which this card does not
-  check.
+  with a measurable cardinal.
+  [[set_theory/lee_2026_erdos_problem_623_free_subset_property/corollary_5_1|Lee's Corollary 5.1]]
+  gives the converse implication in ZFC, so Theorem 2.2 gives an inner
+  model with a measurable cardinal from a positive answer.
 
 **Results.**
 

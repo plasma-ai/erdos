@@ -6,7 +6,7 @@ desc: |
   fixed R > 0, so S(x) is not asymptotic to cx for any c > 0, proved through
   the bound S(x) >> x (log x)^(3 kappa - 5) of (9.3) for each fixed kappa > 0.
 created: 2026-10-08T17:41:31Z
-updated: 2026-10-08T17:41:31Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 ***
@@ -37,32 +37,39 @@ Theorem 1.1 holds for it as well.
 
 ## Proof pointer
 
-Section 9 (p. 22). Each core $(u,v)$ from
+Section 9 (p. 22). Each core $(u,v)$ constructed in the proof of
 [[arithmetic_functions/li_2026_resolution_erdos_problem_1061_sum_divisors/theorem_1_3|Theorem 1.3]],
 with $h=u+v$, gives the ordered solution $(3600u,3600v)$, and so does
 $(3600gu,3600gv)$ for every $g$ coprime to $\operatorname{rad}(3600uvh)$,
 since $\sigma(g)$ then factors out of all three divisor sums. The prime
-divisors of $3600uvh$ are $2,3,5,31,127$ and six primes, so a positive
-proportion of all $g\le X$ qualify, and the multiplier families of distinct
-coprime cores are disjoint (compare greatest common divisors). Summing over
-geometrically spaced scales $Y_j$ between $x^{1/2}$ and a constant multiple of
-$x$, with $Q_j=Z_j=\lfloor\frac13(\log Y_j)^\kappa\rfloor$ in Theorem 1.3,
-each of the $\asymp\log x$ scales contributes
-$\gg_\kappa x(\log Y_j)^{3\kappa-6}$ ordered solutions, which gives (9.3).
+divisors of $3600uvh$ are $2,3,5,31,127$ and the six distinct primes in the
+construction. Inclusion-exclusion thus gives at least $2^{-11}X-2^{11}$
+eligible multipliers up to $X$, uniformly in the core. The greatest common
+divisor of the resulting pair is $3600g$, which recovers the multiplier
+and then the ordered core.
+
+Take $X_0=2^{23}$, so that at least $2^{-12}X$ multipliers qualify
+whenever $X\ge X_0$. Choose $Y_j=\chi^j$ with $\chi>1/c_0$ and
+$x^{1/2}\le Y_j\le x/(3600X_0)$. The intervals $[c_0Y_j,Y_j]$ for $h$
+are disjoint. With $Q_j=Z_j=\lfloor\frac13(\log Y_j)^\kappa\rfloor$ and
+$X=x/(3600Y_j)$, each of the $\asymp\log x$ scales contributes
+$\gg_\kappa x(\log Y_j)^{3\kappa-6}$ ordered solutions. This gives (9.3).
 
 ## Read depth
 
-Claims checked: Theorem 1.1, the setting, (9.3) and the Section 9 deduction
-from Theorem 1.3 were read clause by clause on the page images of the print.
-The proof of Theorem 1.3, on which the theorem rests, was not checked. Nothing
-here is independently reviewed, and the preprint is unrefereed.
+Proof verified on the combined argument. The
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/report|whole-proof review]]
+and its
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/grade|grade]]
+cover Theorem 1.1 (p. 1), the construction in Theorem 1.3, (9.3)
+and the limit (§§9–10). The construction uses the separate derivation
+of the prime estimate described on the core theorem's page.
 
 ## Dependencies
 
-[[arithmetic_functions/li_2026_resolution_erdos_problem_1061_sum_divisors/theorem_1_3|Theorem 1.3]],
-and through it the paper's one external input, Bienvenu's uniform
-higher-dimensional Siegel-Walfisz theorem (the paper's reference [1],
-Proposition 2.1).
+The proof uses the prime factorization of the cores constructed for
+[[arithmetic_functions/li_2026_resolution_erdos_problem_1061_sum_divisors/theorem_1_3|Theorem 1.3]].
+It supplies the uniform bound on the number of prime divisors above.
 
 **Source.** Eric Li, A resolution of Erdős Problem 1061 on the
 sum-of-divisors function, arXiv preprint (2026), arXiv:2606.25849; the
@@ -74,6 +81,5 @@ edition read is named on the
 - [[../wiki/problems/arithmetic_functions/E1061/_index|Problem 1061]]: the
   problem asks how many solutions of $\sigma(a)+\sigma(b)=\sigma(a+b)$ have
   $a+b\le x$, and whether the count is $\sim cx$ for some $c>0$. Theorem 1.1
-  asserts that the count exceeds $x(\log x)^R$ for every fixed $R>0$, which,
-  if the theorem holds, answers the second question no. It gives a lower bound
-  only and does not determine the order of growth.
+  answers the latter question no. Its lower bound settles Guy's dichotomy
+  while leaving the exact order of growth open.

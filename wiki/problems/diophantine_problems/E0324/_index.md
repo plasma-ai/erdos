@@ -2,17 +2,17 @@
 name: problems/diophantine_problems/E0324
 title: Problem 324
 desc: |
-  Asks whether some polynomial $f\in\mathbb{Z}[x]$ makes all the sums
-  $f(a)+f(b)$, with $a<b$ nonnegative integers, distinct.
+  For some $f\in\mathbb{Z}[x]$, the sums $f(a)+f(b)$ are distinct
+  over all pairs of nonnegative integers $a<b$.
 tags:
 - Number theory
 - Powers
 - Sidon sets
-status: claimed
+status: solved
 claim: proved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # Problem 324
@@ -27,11 +27,11 @@ standing derives from them.
 **Statement.** Does there exist a polynomial $f(x)\in\mathbb{Z}[x]$ such that
 all the sums $f(a)+f(b)$ with $a<b$ nonnegative integers are distinct?
 
-**Status.** Peilin Liu and Pinxian Bie claim that $(MX+1)^9$ works for
-all sufficiently large integers $M$. Max Guillabert claims that a large
-odd power of $X+1$ works. Vincent Stark claims that $(MX+1)^8$ works for
-all but finitely many primes $M$. Grzegorz Roguski also claims a
-degree-nine construction. Dubickas and Novikas exclude cubics.
+**Status.** Yes.
+[[problems/diophantine_problems/E0324/claims/2026_12_12_guillabert|Max Guillabert's Lean proof]]
+shows that some integer polynomial has distinct sums on all pairs
+$0\le a<b$.
+Dubickas and Novikas exclude cubics.
 
 **Source.** [erdosproblems.com/324](https://www.erdosproblems.com/324), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #324,
@@ -52,34 +52,39 @@ https://www.erdosproblems.com/324.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/324.lean).
-Guillabert and Roguski each state the affirmative answer in Lean with no
-hypothesis. The Roguski version registered by Palomar separately assumes
-sharp higher abc.
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_324_lean/erdos_324|Guillabert's theorem]]
+proves existence without hypotheses. Grzegorz Roguski's Lean release
+also states the unconditional result. His version registered by Palomar
+assumes sharp higher abc.
 
 ## Current assessment
 
-[[problems/diophantine_problems/E0324/claims/2026_12_12_liu|Liu]]
-and [[problems/diophantine_problems/E0324/claims/2026_12_12_bie|Bie]]
-claim that restricting the bases of ninth powers to one progression rules
-out nontrivial equal sums. Liu uses strong Bombieri–Lang on diagonal
-hypersurfaces and a Wronskian argument to control exceptional curves.
+Guillabert's theorem gives one polynomial for all pairs, including
+comparisons between pairs that share an entry. It specifies neither the
+polynomial nor its degree. Guillabert describes a construction using
+$(X+1)^n$ for one large odd $n$. A collision would give a sum of four
+signed powers equal to zero with no two terms canceling. Guillabert
+uses a height estimate from OpenAI's Vojta development to bound the
+exponent in such a collision independently of the two pairs.
+
+[[problems/diophantine_problems/E0324/claims/2026_12_12_liu|Peilin Liu]]
+and [[problems/diophantine_problems/E0324/claims/2026_12_12_bie|Pinxian Bie]]
+claim that $(MX+1)^9$ works for all sufficiently large integers $M$.
+Liu uses strong Bombieri–Lang on diagonal hypersurfaces and a Wronskian
+argument to control exceptional curves.
 Bie claims an explicit step $M=U_{541}$, where $U_0=1000$ and
 $U_{j+1}=4^{U_j}$, from an integer Jacobian estimate.
 
-[[problems/diophantine_problems/E0324/claims/2026_12_12_guillabert|Guillabert]]
-uses a four-term height inequality to claim a bound on the exponent in
-any collision of shifted odd powers.
-[[problems/diophantine_problems/E0324/claims/2026_12_14_stark|Stark]]
+[[problems/diophantine_problems/E0324/claims/2026_12_14_stark|Vincent Stark]]
 claims that almost all prime steps work for each fixed degree at least
 eight, using a meromorphic function theorem of Ng and Yeung for degree
 eight. [[problems/diophantine_problems/E0324/claims/2026_12_14_roguski|Roguski]]
 claims all sufficiently large steps work at each fixed degree at least
 nine. Both arguments use sharp higher abc.
 
-The five arguments rely on unrefereed results in OpenAI's mathematics
-release. The December postings and Palomar entries cited here were read
-for their statements and proof outlines on 2026-12-20. The proofs have
-not been verified here.
+All five arguments draw on unrefereed results in OpenAI's mathematics
+release. Guillabert's development includes the Lean proof of the
+four-term bound it uses.
 
 ## Known Results
 

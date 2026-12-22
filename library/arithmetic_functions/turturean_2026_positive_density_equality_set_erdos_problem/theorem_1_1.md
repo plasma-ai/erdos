@@ -6,7 +6,7 @@ desc: |
   sufficiently large x, at least cx integers n up to x have the least prime
   congruent to one modulo n equal to the least m with n dividing phi(m).
 created: 2026-10-08T17:37:10Z
-updated: 2026-10-08T17:37:10Z
+updated: 2026-12-22T05:47:29Z
 ---
 
 ***
@@ -61,11 +61,53 @@ and Proposition 4.4 of the same paper, with the analytic inputs named above.
 
 ## Read depth
 
-Claims checked: the statement and notation on pp. 1--2, and the assembly of
-the proof on pp. 56--57, were read on the printed pages. Lemma 4.2 and
-Proposition 4.4 were checked line by line. The analytic estimates of
-Sections 5--9 and the appendices were followed for structure only and were
-not verified. Nothing here is independently reviewed.
+Proof verified with the following correction in the
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/report|independent review]],
+confirmed by the
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/grade|separate grade]]
+of 22 December 2026 UTC. The review covers the mathematical argument
+through §11 and Appendices A–C. It relies on Theorem 2 of Fan and
+Pomerance, [arXiv:2401.10427v5](https://arxiv.org/abs/2401.10427v5),
+p. 5, and the maximal Bombieri–Vinogradov theorem on p. 3 of
+[Vaughan's November 2005 notes](https://personal.science.psu.edu/rcv4/Bombieri.pdf)
+at statement depth. The review derives the weighted tail estimate and
+the uniform sieve bounds, including the squarefree error terms and the
+local factors at primes dividing leading coefficients.
+
+## Correction to (5.37)
+
+The bound on p. 31 is false as printed. For $X<e\le2X$ the sum in
+(5.31) runs up to $(\log e)^\delta$. The upper limit $(\log X)^\delta$
+in (5.37) misses terms, including $k=4$ at $X=256$, $e=307$, $K=3$,
+$\delta=4/5$. The review shows the same defect on arbitrarily large
+dyadic intervals and proves the following replacement.
+
+Take $\log 2<\alpha<1$ and $(\log 2)/\alpha<\delta<1$ as in (5.33).
+Fix $1<A_1<2$ close enough to one for (5.35) to hold. Put
+$L=\log\log X$, $U_X=(\log(2X))^\delta$. Use Lemma 5.11 with
+any fixed $\delta'\in(\delta,1)$, so its range contains $k\le U_X$
+eventually. Together with the normal-set estimate of Lemma 5.9,
+including a last interval ending at $S<2X$, this bounds the interval's
+contribution to the weighted mean in (5.41) by
+
+$$
+\ll \frac{L^{O(1)}}{(\log X)^3}
+\left(\sum_{K<k\le U_X} k^{-\alpha}h(k)\right)
+\sum_{\substack{r,j\ge0\\r+j\le A_1L+O(1)}}
+\frac{(L+C)^{r+j}}{r!\,j!}.
+$$
+
+Here $h$ is the weight of Lemma 5.10. Its mean bound gives
+$O(U_X^{1-\alpha})$ for the first sum. For the second, put
+$v=A_1/2<1$ and majorize the cutoff by $v^{r+j-A_1L-O(1)}$.
+Summing the exponential series gives $O((\log X)^{2-c(A_1)})$,
+where $c(a)=2-a+a\log(a/2)$. By (5.35),
+$c(A_1)>\delta(1-\alpha)$. This yields (5.40), with a bound
+$O((\log X)^{-1-\epsilon})$ for some fixed $\epsilon>0$ uniformly
+in $K$ and $S$. Only intervals with $2X>\exp(K^{1/\delta})$ can
+contribute. Their sum tends to zero as $K\to\infty$, proving (5.41).
+The review applies Markov's inequality on the normal set after
+controlling its complement.
 
 ## Bears on
 

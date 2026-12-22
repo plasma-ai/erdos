@@ -1,0 +1,30 @@
+JSP-000694 / Erdős Problem #838 — Lean 4 Formalization
+
+Copyright 2026 Qin Zhao (Drag0ndddd1118)
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Mathematical solution reference:
+- Will Howe (H0W4RD-dev), Grant Huffman (Ghuffy1), Jensen Kohlmeyer (JENW1N),
+  and Liam Kruer (lkruer),
+  "The minimum number of convex subsets of a planar point set",
+  Version 1, 12 December 2026.
+  Source: https://github.com/Ghuffy1/erdos-838
+  Pinned commit: 8021edaff518f9d24e28f163fb4a5e6ed8c9c44e
+  TheJustinSunPrize/awards PR: https://github.com/TheJustinSunPrize/awards/pull/5771
+
+Prior results cited in the mathematical manuscript:
+- C. Davis, "Counting chains improves the lower bound in the Erdős–Hammer problem",
+  Theorem 1, 11 December 2026.
+- Y. Hu, G. Shao, and G. Shen, "A new upper bound for the Erdős–Szekeres conjecture",
+  arXiv:2611.29344v4 (2026).
+- I. Csiszár, J. Körner, L. Lovász, K. Marton, and G. Simonyi,
+  "Entropy splitting for antiblocking corners and perfect graphs",
+  Combinatorica 10 (1990), 27–40.
+
+Third-party statement definitions:
+- FormalConjectures/ErdosProblems/838.lean
+- FormalConjecturesForMathlib/Geometry/2d.lean
+- FormalConjecturesForMathlib/Data/Set/Triplewise.lean
+  Source: https://github.com/google-deepmind/formal-conjectures
+  Authors: The Formal Conjectures Authors
+  License: Apache License, Version 2.0

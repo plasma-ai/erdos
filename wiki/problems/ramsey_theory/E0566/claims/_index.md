@@ -1,10 +1,12 @@
 ---
 name: problems/ramsey_theory/E0566/claims
-desc: The 4 claim pages of Problem 566, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 5 claim pages of Problem 566, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T00:51:06Z
 ---
 
 # problems/ramsey_theory/E0566/claims
@@ -29,5 +31,9 @@ question.
 [[problems/ramsey_theory/E0566/claims/2026_11_11_howe_et_al|2026_11_11_howe_et_al]]: Howe, Huffman, Kohlmeyer and Kruer claim a fixed bipartite graph
 satisfying the local edge condition for which clique targets give
 an unbounded ratio of the Ramsey number to the target edge count.
+
+[[problems/ramsey_theory/E0566/claims/2026_12_01_howe_huffman_kohlmeyer_kruer_leung|2026_12_01_howe_huffman_kohlmeyer_kruer_leung]]: Howe, Huffman, Kohlmeyer and Kruer's Lean disproof, ported by Mira
+Leung, gives a fixed graph satisfying the local sparsity condition
+for which the ratio $R(G,H)/e(H)$ is unbounded.
 
 ***

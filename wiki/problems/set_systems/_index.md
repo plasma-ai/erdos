@@ -7,7 +7,7 @@ desc: |
   Latin squares and finite projective planes, together with the general
   combinatorics problems erdosproblems.com tags no more finely.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # Set Systems, Designs and Hypergraphs
@@ -47,10 +47,9 @@ another.
 doubly stochastic matrix has a permutation along which the product of the
 entries is at least $n^{-n}$.
 
-[[problems/set_systems/E0624/_index|E0624/]]: Asks to prove that $H(n)-\log_2
-n\to\infty$, where $H(n)$ is the least size such that some map from the subsets
-of an $n$-element set $X$ to $X$ sends the subsets of every set that large onto
-$X$.
+[[problems/set_systems/E0624/_index|E0624/]]: For maps from the subsets of an
+$n$-element set to its points, the least covering threshold satisfies
+$H(n)<\log_2 n+B$ for some fixed $B$ and arbitrarily large $n$.
 
 [[problems/set_systems/E0643/_index|E0643/]]: Asks to estimate how many edges
 force a $t$-uniform hypergraph on $n$ vertices to have four edges $A,B,C,D$ with
@@ -71,9 +70,9 @@ $C$ and all large $n$, there is a pairwise balanced design on $\{1,\ldots,n\}$
 (a family of sets in which every pair of distinct elements lies in exactly one
 set) whose sets all have more than $n^{1/2}-C$ elements.
 
-[[problems/set_systems/E0701/_index|E0701/]]: Asks whether a family of sets
-closed under taking subsets always has an element contained in as many members
-as its largest intersecting subfamily has sets.
+[[problems/set_systems/E0701/_index|E0701/]]: Chvátal's conjecture asks whether
+some star is a largest intersecting subfamily of a family closed under taking
+subsets. Ellis, Filmus and Friedgut prove this for finite nonempty ground sets.
 
 [[problems/set_systems/E0702/_index|E0702/]]: Asks whether, for $k\ge4$ and $n$
 large in terms of $k$, more $k$-subsets of $\{1,\ldots,n\}$ than those through a
@@ -123,10 +122,9 @@ vertex-disjoint edges.
 hypergraph on $n$ vertices can have at least $n-O(1)$ different sizes of maximal
 complete subgraphs.
 
-[[problems/set_systems/E0776/_index|E0776/]]: Asks how large $n$ must be, as a
-function of $r$, for some antichain of subsets of $\{1,\ldots,n\}$ that uses
-each occurring size at least $r$ times to have $n-3$ distinct sizes; three
-claims are pending, none accepted.
+[[problems/set_systems/E0776/_index|E0776/]]: For $r\ge378$ the least cutoff
+beyond which an antichain on $n$ points can occupy $n-3$ sizes with at least $r$
+sets per occupied size is $2r+5$.
 
 [[problems/set_systems/E0834/_index|E0834/]]: Asks whether there is a
 $3$-critical $3$-uniform hypergraph in which every vertex has degree at least
@@ -184,10 +182,10 @@ $\mathcal{F}$ of at most $c2^n$ sets of size $n$ with union $X$ and $n$ large,
 there are $\gg_c 2^{\lvert X\rvert}$ sets $B\subset X$ that meet every member of
 $\mathcal{F}$ but contain none.
 
-[[problems/set_systems/E1075/_index|E1075/]]: Asks whether each $r\ge3$ has some
-$c_r>r^{-r}$ such that, for every $\epsilon>0$ and large $n$, every $r$-uniform
-hypergraph on $n$ vertices with at least $(1+\epsilon)(n/r)^r$ edges has
-subgraphs on $m\to\infty$ vertices with at least $c_rm^r$ edges.
+[[problems/set_systems/E1075/_index|E1075/]]: Counterexamples at every $r\ge5$
+disprove the proposed improvement over $c_r=r^{-r}$ for dense $r$-uniform
+hypergraphs. In normalized density, $r!/r^r$ is the smallest non-jump for each
+such $r$.
 
 [[problems/set_systems/E1076/_index|E1076/]]: Asks whether, for $k\ge5$, the
 most edges of a $3$-uniform hypergraph on $n$ vertices with no $j$ vertices

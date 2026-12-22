@@ -6,7 +6,7 @@ desc: |
   and edge counts, cycles and girth, degree and subgraph-counting conditions,
   planarity, and structural questions such as the Erdos-Hajnal conjecture.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -62,9 +62,10 @@ large graph of average degree at least $c$ has a cycle whose length lies in $A$.
 which every subgraph on $n$ vertices has an independent set of size at least
 $(n-k)/2$ becomes bipartite after deleting $O_k(1)$ vertices.
 
-[[problems/extremal_graph_theory/E0081/_index|E0081/]]: Asks whether the edges
-of every chordal graph on $n$ vertices can be partitioned into $n^2/6+O(n)$
-cliques.
+[[problems/extremal_graph_theory/E0081/_index|E0081/]]: Every chordal graph on
+$n$ vertices admits an edge partition into at most $n^2/6+O(n)$ cliques of order
+at most four. For all sufficiently large $n$ the exact maximum clique partition
+number is $\lfloor n(n+1)/6\rfloor$.
 
 [[problems/extremal_graph_theory/E0082/_index|E0082/]]: Asks whether $F(n)/\log
 n\to\infty$, where $F(n)$ is the size of the largest regular induced subgraph
@@ -181,8 +182,9 @@ and $k=5$ and open for every other $k$.
 
 [[problems/extremal_graph_theory/E0573/_index|E0573/]]: Asks whether
 $\mathrm{ex}(n;\{C_3,C_4\})$, the most edges of a graph on $n$ vertices with no
-triangle and no four-cycle, is asymptotic to $(n/2)^{3/2}$. Two constructions
-claim a fixed proportional excess over this estimate.
+triangle and no four-cycle, is asymptotic to $(n/2)^{3/2}$. Leung's
+formalization of the construction of Howe, Huffman, Kohlmeyer and Kruer
+disproves this asymptotic.
 
 [[problems/extremal_graph_theory/E0574/_index|E0574/]]: Asks whether, for every
 $k\ge2$, the most edges of a graph on $n$ vertices with no cycle of length
@@ -248,22 +250,17 @@ $e(n,r+1)-e(n,r)\to\infty$ and $e(n,r+1)/e(n,r)\to1$.
 on $n$ vertices with more than $n^2/4$ edges has at least $2n^2/9$ edges that
 lie in a $C_5$.
 
-[[problems/extremal_graph_theory/E0610/_index|E0610/]]: Asks for estimates of
-the clique transversal number of an $n$-vertex graph. Claimed: erdosproblems.com
-labels it PROVED (LEAN) on the Joret–Micek–Reed–Smid clique-coloring bound,
-which would give the answer $n-\Theta(\sqrt{n\log n})$, but the published proof
-of that bound has a gap.
+[[problems/extremal_graph_theory/E0610/_index|E0610/]]: The claimed maximum
+clique transversal number $n-\Theta(\sqrt{n\log n})$ depends on a
+clique-coloring bound whose published proof has a gap.
 
-[[problems/extremal_graph_theory/E0611/_index|E0611/]]: Asks whether large
-maximal cliques force small transversals. Cinna Davis claims linear
-counterexamples for every fixed $0<c<1$ and a linear threshold $k_c(n)$ for
-every such $c$.
+[[problems/extremal_graph_theory/E0611/_index|E0611/]]: For each fixed $0<c<1$,
+maximal cliques of size at least $cn$ can require a linear transversal. The
+threshold $k_c(n)$ is linear too.
 
-[[problems/extremal_graph_theory/E0612/_index|E0612/]]: Asks whether the two
-Erdős–Pach–Pollack–Tuza diameter bounds hold for connected graphs with no
-$K_{2r}$ (part (i)) or no $K_{2r+1}$ (part (ii)). Part (i) is refuted in a
-refereed paper; part (ii) is proved at $r=1$, and pending claims refute it for
-some larger $r$.
+[[problems/extremal_graph_theory/E0612/_index|E0612/]]: Both
+Erdős–Pach–Pollack–Tuza diameter bounds fail for connected clique-free graphs,
+even with the prescribed divisibility conditions.
 
 [[problems/extremal_graph_theory/E0614/_index|E0614/]]: Asks for the fewest
 edges in a graph on $n$ vertices in which every set of $k+2$ vertices induces a
@@ -273,9 +270,8 @@ subgraph of maximum degree at least $k$.
 $t$ on the covering number of an $r$-uniform hypergraph, $r\ge3$, in which every
 subhypergraph on at most $3r-3$ vertices has covering number at most $1$.
 
-[[problems/extremal_graph_theory/E0617/_index|E0617/]]: Asks whether every
-$r$-coloring of the edges of $K_{r^2+1}$, for $r\ge3$, has $r+1$ vertices whose
-induced $K_{r+1}$ misses a color.
+[[problems/extremal_graph_theory/E0617/_index|E0617/]]: The balanced coloring
+conjecture holds for every integer $r\ge3$.
 
 [[problems/extremal_graph_theory/E0618/_index|E0618/]]: Asks whether every
 triangle-free graph with maximum degree $o(n^{1/2})$ can be given diameter $2$,
@@ -290,8 +286,8 @@ $(1-c)n$ edges.
 
 [[problems/extremal_graph_theory/E0620/_index|E0620/]]: Asks how large a
 triangle-free induced subgraph every $K_4$-free graph on $n$ vertices must
-contain (the Erdős–Rogers problem). The refereed record gives the answer up to a
-logarithmic factor, and a 2026 preprint claims it is of order $\sqrt{n\log n}$.
+contain (the Erdős–Rogers problem). Mira Leung proves in Lean that the answer
+has order $\sqrt{n\log n}$.
 
 [[problems/extremal_graph_theory/E0621/_index|E0621/]]: Asks whether, in every
 graph on $n$ vertices, the largest edge set containing at most one edge of each
@@ -306,10 +302,9 @@ spanned by a cycle; proved, and the limiting constant is $1/2$.
 function $f$ such that every finite graph with chromatic number at least $f(k)$
 has $k$ edge-disjoint cycles on the same vertex set, for every $k$.
 
-[[problems/extremal_graph_theory/E0642/_index|E0642/]]: Asks whether a graph on
-$n$ vertices in which every cycle has more vertices than chords must have at
-most a constant times $n$ edges. Three works claim that the ratio of edges to
-vertices can grow without bound.
+[[problems/extremal_graph_theory/E0642/_index|E0642/]]: Among graphs on $n$
+vertices in which every cycle has more vertices than chords, the maximum ratio
+of edges to vertices tends to infinity.
 
 [[problems/extremal_graph_theory/E0666/_index|E0666/]]: Asks whether, for every
 $\epsilon>0$ and all large $n$, every subgraph of the hypercube $Q_n$ with at
@@ -344,10 +339,10 @@ constant $C$ such that every graph on $n$ vertices with at least $Cr^2n$ edges
 contains a subdivision of $K_r$. This conjecture of Erdős, Hajnal and Mader was
 proved by Bollobás and Thomason and by Komlós and Szemerédi.
 
-[[problems/extremal_graph_theory/E0742/_index|E0742/]]: Asks whether a graph on
-$n$ vertices with diameter $2$, in which deleting any edge raises the diameter,
-has at most $n^2/4$ edges. Füredi proved this for all large $n$. Two claims
-cover every $n$.
+[[problems/extremal_graph_theory/E0742/_index|E0742/]]: A graph on $n$ vertices
+with diameter $2$ in which deleting any edge raises the diameter has at most
+$\lfloor n^2/4\rfloor$ edges. Only the balanced complete bipartite graph attains
+this bound.
 
 [[problems/extremal_graph_theory/E0743/_index|E0743/]]: Asks whether $K_n$ can
 always be written as the edge-disjoint union of given trees $T_2,\ldots,T_n$,
@@ -435,15 +430,15 @@ $n$, a graph with $n$ vertices, $2n-2$ edges and no proper induced subgraph of
 minimum degree $3$ contains $C_k$ for each fixed $k$. False at $k=23$ (Narins,
 Pokrovskiy and Szabó), true for $k\le6$, open for even $k$.
 
-[[problems/extremal_graph_theory/E0816/_index|E0816/]]: Asks whether a graph
-with $2n+1$ vertices and $n^2+n+1$ edges has two vertices of equal degree joined
-by a path of length $3$, corrected to $n\ge2$ since $n=1$ (the triangle) fails.
-Proved for $n\ge600$ by Chen and Ma; claimed for every $n\ge2$ by Liu and Zeng.
+[[problems/extremal_graph_theory/E0816/_index|E0816/]]: For $n\ge2$, does every
+graph with $2n+1$ vertices and $n^2+n+1$ edges have two vertices of equal degree
+joined by a path of length three? Liu and Zeng prove that it does and identify
+the unique extremal graph.
 
-[[problems/extremal_graph_theory/E0883/_index|E0883/]]: Asks whether a set
-$A\subseteq\{1,\ldots,n\}$ above the triangle threshold of the coprime graph
-forces all odd cycles up to length $n/3+1$ and, for large $n$, complete
-$(1,\ell,\ell)$ tripartite subgraphs. Sárközy settled the second in 1999.
+[[problems/extremal_graph_theory/E0883/_index|E0883/]]: Above the triangle
+threshold the coprime graph contains every odd cycle up to length $n/3+1$ for
+every $n$. For each fixed $\ell\ge1$ it also contains $K(1,\ell,\ell)$ for all
+sufficiently large $n$.
 
 [[problems/extremal_graph_theory/E0900/_index|E0900/]]: Asks whether the uniform
 random graph with $n$ vertices and $cn$ edges, $c>1/2$, almost surely has a path
@@ -538,11 +533,10 @@ $\binom{n-k-1}{2}+\binom{k+2}{2}+1$ edges to force a cycle on $n-k$ of the $n$
 vertices. Settled by Woodall's 1972 Corollary 11.1, which covers every
 $n\ge2k+3$ and the smaller $n$ too.
 
-[[problems/extremal_graph_theory/E1016/_index|E1016/]]: Asks to estimate $h(n)$,
-the fewest edges beyond $n$ that an $n$-vertex graph needs to have cycles of
-every length from $3$ to $n$. It is known that $h(n)\ge\log_2(n-1)-1$, Bondy
-claimed an upper bound of $\log_2n$ plus an iterated logarithm, and a 2026 proof
-claim is pending.
+[[problems/extremal_graph_theory/E1016/_index|E1016/]]: KNT proves that the
+minimum number of edges in an $n$-vertex graph containing cycles of every length
+from $3$ to $n$ is $n+\log_2n+\log_*n+O(1)$. In particular the proposed lower
+bound holds.
 
 [[problems/extremal_graph_theory/E1017/_index|E1017/]]: Asks to estimate the
 number of edge-disjoint complete graphs needed to partition the edges of a graph
@@ -622,10 +616,10 @@ n^{2/3}\rfloor$ vertices and at least $cn$ edges contain a $C_6$. Disproved by
 the superlinear $C_6$-free constructions erdosproblems.com credits, whose papers
 are not held.
 
-[[problems/extremal_graph_theory/E1111/_index|E1111/]]: Asks whether bounded
-clique number and large chromatic number force two anticomplete vertex sets,
-both of large chromatic number. This is the El-Zahar–Erdős problem. Two
-preprints claim counterexamples for $t=3$ and $c=7$.
+[[problems/extremal_graph_theory/E1111/_index|E1111/]]: The El-Zahar–Erdős
+conjecture is false. For some fixed $t,c$, graphs with clique number below $t$
+can have arbitrarily large chromatic number while every anticomplete pair has a
+side of chromatic number below $c$.
 
 [[problems/extremal_graph_theory/E1155/_index|E1155/]]: Asks for the typical
 structure of the graph left by removing uniformly random triangles from $K_n$

@@ -7,10 +7,11 @@ desc: |
   $\sum_{n\le x}t_{k+1}(n)=o\bigl(\sum_{n\le x}t_k(n)\bigr)$ for $k\ge2$.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # Problem 394
@@ -41,12 +42,15 @@ $$
 \sum_{n\leq x}t_{k+1}(n) =o\left(\sum_{n\leq x}t_k(n)\right)?
 $$
 
-**Status.** Claimed.
-[[problems/diophantine_problems/E0394/claims/2026_07_15_snyder|Colin Snyder]]
-and
+**Formulation.** The starting point $m$ is a positive integer. The length
+$k$ is fixed as $x\to\infty$.
+
+**Status.** Both answers are yes.
 [[problems/diophantine_problems/E0394/claims/2026_12_12_koch|Bennet Luis Koch]]
-each claim both answers are yes. Snyder gives $c=1/2048$ and Koch claims
-the optimal exponent is $1/2$.
+proved that the largest possible $c$ is $1/2$ and that the ratio of the
+two sums in the second question has order $(\log x)^{-1/(k(k+1))}$.
+[[problems/diophantine_problems/E0394/claims/2026_07_15_snyder|Colin Snyder]]
+earlier claimed both answers with $c=1/2048$.
 
 **Source.** [erdosproblems.com/394](https://www.erdosproblems.com/394), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #394,
@@ -76,55 +80,45 @@ on that argument alone.
 
 ## Current assessment
 
-The standing judges the erdosproblems.com formulation of 2026-09-04 above: two
-questions about the averages of $t_k(n)$, the least positive $m$ with
-$n\mid m(m+1)\cdots(m+k-1)$. Erdős and Graham [ErGr80] record Erdős's conjecture
-that the sum of $t_2$ is $o(x^2)$, which Erdős and Hall [ErHa78] proved in the
-form $\sum_{n\le x}t_2(n)\ll x^2\log\log\log x/\log\log x$; Erdős and Hall also
-conjectured that the sum is $\ll x^2/(\log x)^c$ for some fixed $c>0$, adding
-that any fixed $c<\log2$ is likely to do (p. 481), and since $t_2(p)=p-1$ for a
-prime $p$ the sum is trivially $\gg x^2/\log x$. They further note
+Write $S_k(x)=\sum_{n\le x}t_k(n)$. Erdős and Graham [ErGr80] record
+Erdős's conjecture that $S_2(x)=o(x^2)$. Erdős and Hall [ErHa78] proved
+$S_2(x)\ll x^2\log\log\log x/\log\log x$ and asked for a saving of a
+fixed power of $\log x$. They suggested that any fixed $c<\log 2$ might
+work (p. 481). Since $t_2(p)=p-1$ for a prime $p$, the primes alone give
+$S_2(x)\gg x^2/\log x$. They further note
 $t_{n-1}(n!)=2$ and $t_{n-2}(n!)\ll n$, sharp for $n=2^r$, and ask about
 $t_{n-3}(n!)$ and whether $t_k(n!)<t_{k-1}(n!)-1$ for all $1\le k<n$ holds for
 infinitely many $n$, as it does for $n=10$ by their work with Selfridge. The
 erdosproblems.com curator moved the problem from solved to open on 2025-10-28
 after locating the Erdős–Hall reference, by the discussion thread.
 
-Snyder's claim of 2026-07-15 gives $c=1/2048$ and the little-o relation for
+On 15 July 2026 Snyder claimed $c=1/2048$ and the little-o relation for
 every fixed $k\ge2$. Snyder reports that the
 [[problems/diophantine_problems/E0394/claims/2026_07_15_snyder|Lean proof]]
 uses only the standard axioms.
-Pickhardt's partial claim of 2026-07-22, written with the Omniscience Research
-Agent (called the Paratelligent Research Agent on the paper), claims to prove
-$\sum_{n\le x}t_2(n)\gg x^2/((\log x)^{1/2}\log\log x)$, which would leave no
-exponent above $1/2$ possible in the first question and would contradict Erdős
-and Hall's remark that any fixed $c<\log2$ is likely to do, for every $c$ in
-$(1/2,\log2)$, though not their conjecture that some $c>0$ works; it is Theorem
-1.5 of the
+
+Theorem 1.5 of Pickhardt's
 [paper](https://paratelligent.com/research/papers/erdos-problem-394-and-the-average-order-of-t-2-a-counterexample-6CWZNbA5)
-dated 2026-07-22, posted as a
+of 22 July 2026 with the Omniscience Research Agent (called the
+Paratelligent Research Agent on the paper) claims
+$S_2(x)\gg x^2/(\sqrt{\log x}\log\log x)$. This
 [partial proof claim](https://www.erdosproblems.com/forum/thread/394/proof-claims#proof-claim-123)
-on 2026-07-23. It only limits the admissible exponents and settles no instance
-of either question (the first asks only for some $c>0$, and the paper does not
-treat the second), so it has no claim page; it is unrefereed and unreviewed. The
-bound is compatible with Snyder's claim.
+of 23 July would rule out every $c>1/2$ but gives no saving in the
+upper bound and does not address the second question.
 
 Koch's
-[[problems/diophantine_problems/E0394/claims/2026_12_12_koch|December 2026 claim]]
-would sharpen Pickhardt's lower bound by a factor of $\log\log x$ and match
-it with an upper bound of the same order. It would also quantify Snyder's
-little-o relation for every fixed $k\ge2$.
-
-The search covered the erdosproblems.com discussion and claims, Snyder's
-write-up and Lean archive, the formal-conjectures file and its history,
-Pickhardt's manuscript and, on 2026-12-20, Koch's preprint and Leung's
-variant. No proof was independently reviewed here.
+[[problems/diophantine_problems/E0394/claims/2026_12_12_koch|December 2026 theorem]]
+improves the proposed lower bound by a factor of $\log\log x$ and
+matches it with an upper bound. In fact
+$S_2(x)/(x^2/(\log x)^c)\asymp(\log x)^{c-1/2}$. Thus the bound holds
+at $c=1/2$ and fails throughout $(1/2,\log 2)$, while the little-o
+variant already fails at $1/2$.
 
 ## Known Results
 
-Writing $S_k(x)=\sum_{n\le x}t_k(n)$, Koch's
+Koch's
 [[../library/diophantine_problems/koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers/theorem_1|Theorem 1]]
-claims $S_k(x)\asymp_k x^2(\log x)^{1/k-1}$ for each fixed $k\ge2$, hence
+gives $S_k(x)\asymp_k x^2(\log x)^{1/k-1}$ for each fixed $k\ge2$, hence
 $S_{k+1}(x)/S_k(x)\asymp_k(\log x)^{-1/(k(k+1))}$. The upper bound uses a
 fourth moment over prime residue classes. The lower bound counts products of
 a squarefree integer and a large prime. The theorem gives no limiting
@@ -137,6 +131,7 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/diophantine_problems/koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers/_index|koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers]]
+- [[../library/diophantine_problems/koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers/theorem_1|koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers / theorem_1]]
 - [[../library/divisors/erdos_1978_unconventional_problems_divisors_integers/_index|erdos_1978_unconventional_problems_divisors_integers]]
 - [[../library/divisors/erdos_1978_unconventional_problems_divisors_integers/theorem_3|erdos_1978_unconventional_problems_divisors_integers / theorem_3]]
 

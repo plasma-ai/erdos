@@ -7,7 +7,7 @@ desc: |
   differences are almost distinct, and complete sequences whose subset sums
   represent every large integer.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-12T00:09:36Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # Additive Bases and Sidon Sets
@@ -90,9 +90,9 @@ $\epsilon>0$, every Sidon set $A\subset\{1,\ldots,N\}$ extends by elements above
 $N$ to a Sidon set of size at least $(1-\epsilon)M^{1/2}$ in some
 $\{1,\ldots,M\}$.
 
-[[problems/additive_bases/E0066/_index|E0066/]]: Asks whether some
-$A\subseteq\mathbb{N}$ has its number of representations $1_A\ast 1_A(n)$,
-divided by $\log n$, tending to a nonzero limit.
+[[problems/additive_bases/E0066/_index|E0066/]]: For each real $c>0$ there is an
+infinite set $A$ of positive integers with $(1_A\ast 1_A)(n)\sim c\log n$
+through all integers.
 
 [[problems/additive_bases/E0152/_index|E0152/]]: Asks whether, for every $M$,
 each sufficiently large finite Sidon set $A$ has at least $M$ sums $a\in A+A$
@@ -129,10 +129,10 @@ with $a\in A$.
 of $\{1,\ldots,N\}$ whose triple sums $a+b+c$ are all distinct has size
 asymptotic to $N^{1/3}$.
 
-[[problems/additive_bases/E0326/_index|E0326/]]: Asks whether some minimal basis
-of order $2$, with elements $a_1<a_2<\cdots$, has $a_k/k^2$ tending to a nonzero
-constant; a 2026 proof claim is pending. Erdős first asked this for any basis of
-order $2$, which Cassels answered yes.
+[[problems/additive_bases/E0326/_index|E0326/]]: Aron Bhalla constructs a
+minimal asymptotic basis of order $2$ with $A(x)=C\sqrt x+O(1)$ for some $C>0$.
+Its elements in increasing order satisfy $a_k/k^2\to C^{-2}$, contrary to Erdős
+and Graham's conjecture.
 
 [[problems/additive_bases/E0330/_index|E0330/]]: Asks whether some minimal basis
 of positive density has, for each element $n$, a positive upper density of
@@ -143,8 +143,8 @@ $A\subseteq\mathbb{N}$ of density zero lies in $B+B$ for some set $B$ with
 $\lvert B\cap\{1,\ldots,N\}\rvert=o(N^{1/2})$.
 
 [[problems/additive_bases/E0336/_index|E0336/]]: Asks for $\lim_r h(r)/r^2$,
-where $h(r)$ is the largest finite exact order of an additive basis of order
-$r$.
+where $h(r)$ is the largest finite exact order of an additive basis of order at
+most $r$.
 
 [[problems/additive_bases/E0337/_index|E0337/]]: Asks whether every additive
 basis $A$ of density zero has $\lvert (A+A)\cap\{1,\ldots,N\}\rvert/\lvert
@@ -173,9 +173,9 @@ sufficiently large constant $c$, every set of integers with at least $cN^{1/2}$
 elements up to $N$, for every $N$, has subset sums containing an infinite
 arithmetic progression.
 
-[[problems/additive_bases/E0345/_index|E0345/]]: Asks whether infinitely many
-$k$ make the completeness threshold of the $k$th powers larger than that of the
-$(k+1)$th powers, $T(n^k)>T(n^{k+1})$.
+[[problems/additive_bases/E0345/_index|E0345/]]: Howe, Huffman, Kohlmeyer and
+Kruer prove that the completeness threshold for sums of distinct positive powers
+decreases strictly from degree $k$ to $k+1$ for infinitely many $k$.
 
 [[problems/additive_bases/E0346/_index|E0346/]]: Asks whether a sequence that
 stays complete after any finite deletion but never after an infinite one, with
@@ -220,9 +220,9 @@ pairwise sums, guaranteed inside every set of $N$ reals.
 set of integers can be extended to a perfect difference set modulo $p^2+p+1$ for
 some prime $p$.
 
-[[problems/additive_bases/E0757/_index|E0757/]]: Asks for the best constant $c$
-such that $n$ reals whose every four-element subset $B$ has $\lvert
-B-B\rvert\ge11$ contain a Sidon set of size $cn$.
+[[problems/additive_bases/E0757/_index|E0757/]]: The best constant is $5/9$. If
+every four-element subset $B$ of a set of $n$ reals has $\lvert B-B\rvert\ge11$,
+the set has a Sidon subset of size at least $5n/9$.
 
 [[problems/additive_bases/E0772/_index|E0772/]]: Asks whether
 $H_k(n)/n^{1/2}\to\infty$, where $H_k(n)$ is the size of the largest Sidon set
@@ -233,9 +233,9 @@ representations as a sum of two elements.
 largest Sidon subset of the squares $\{1,2^2,\ldots,N^2\}$, and whether it is
 $N^{1-o(1)}$.
 
-[[problems/additive_bases/E0840/_index|E0840/]]: Asks how fast the largest
-quasi-Sidon subset of $\{1,\ldots,N\}$ grows, where $A$ is quasi-Sidon if
-$\lvert A+A\rvert=(1+o(1))\binom{\lvert A\rvert}{2}$.
+[[problems/additive_bases/E0840/_index|E0840/]]: The optimal size coefficient
+for quasi-Sidon families in $[1,N]$ is $\sqrt{2/C}$, where $C$ is the infimum of
+the convolution peaks of probability densities on the unit interval.
 
 [[problems/additive_bases/E0861/_index|E0861/]]: Asks how the number of Sidon
 subsets of $\{1,\ldots,N\}$ compares with $2^{f(N)}$, where $f(N)$ is the size
@@ -262,9 +262,10 @@ such basis.
 disjoint additive bases of order $2$ must contain a minimal additive basis of
 order $2$.
 
-[[problems/additive_bases/E0870/_index|E0870/]]: Asks whether, for $k\ge3$,
-representation counts $r(n)\ge c\log n$ with a suitable constant $c$ force an
-additive basis of order $k$ to contain a minimal one.
+[[problems/additive_bases/E0870/_index|E0870/]]: For $k\ge3$, does a lower bound
+of $c(k)\log n$ on the number of representations by at most $k$ terms force a
+minimal subbasis? Koch gives counterexamples with polynomially many
+representations.
 
 [[problems/additive_bases/E0871/_index|E0871/]]: Asks whether an additive basis
 $A$ of order $2$ with $1_A\ast 1_A(n)\to\infty$ can be split into two disjoint

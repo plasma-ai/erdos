@@ -1,9 +1,12 @@
 ---
 name: problems/discrepancy/E0176/evidence/verify/kitamura
 title: Whole-proof record for the two discrepancy bounds
-desc: A distinct PASS grade covers nine precise conclusions from the Kitamura argument, including polynomial bounds, finite minima and exponential consequences; catalog acceptance remains pending.
+desc: |
+  A distinct passing grade covers nine conclusions from Kitamura's
+  arguments, including the polynomial bounds, finite minima and
+  exponential consequences.
 created: 2026-10-15T23:59:17Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # Whole-proof record for the two discrepancy bounds
@@ -32,11 +35,11 @@ at least $\ell$ in every sign coloring. The reviewed scope is:
 - $N(1,2)$ does not exist, whereas $N(1,1)=1$.
 - $N(k,2)\le16^k$ for $k\ge2$, and $N(k,\sqrt k)\le64^k$ for $k\ge1$.
 
-The two source claim pages remain pending catalog acceptance:
+The two claim pages record acceptance of the written arguments for
 [[problems/discrepancy/E0176/claims/2026_06_21_kitamura|the target 2]] and
 [[problems/discrepancy/E0176/claims/2026_06_23_kitamura|the square-root target]].
 The `ell_ck` question and Erdős–Graham's strict variant are outside this
-nine-conclusion examination. It supplies no new whole-catalog decision.
+nine-conclusion examination.
 
 ## Argument and evidence
 
@@ -51,15 +54,18 @@ and partition inclusion-exclusion or a balanced four-block recurrence.
 The latter's mathematical reductions are part of the report, not inferred
 from matching output. The exponential consequences pay for every base case.
 
-All exact code, inputs and witnesses are retained under [the assessed subject and inputs](../../assets/kitamura/reviewed/subject/manifest.json).
-From `evidence/assets/kitamura/reviewed/`, run `rerun.py --output` with an explicit disposable
-output path through the prepared Python environment, as the report's
-Reproduction section specifies. It freshly executes both routes and three
-false-minimum controls under optimization, compares all 28 rows representing
-17,421 sign colorings, and confirms the 17 frozen runtime imports. A failed
-control, count, witness or import check is a nonzero result. The source Lean
-files are static proof-reading material; no Lean command is part of this
-reproduction.
+The [subject manifest](../../assets/kitamura/reviewed/subject/manifest.json)
+lists the inputs. The
+[independent check](../../assets/kitamura/reviewed/finite/independent.py)
+needs only the Python standard library. From
+`evidence/assets/kitamura/reviewed/` use the direct command in the
+[report's Reproduction section](report.md#reproduction) to recompute the
+28 rows representing 17,421 sign colorings. The negative input there must
+exit with status 1 under optimization, rejecting all three false minima.
+The combined driver `rerun.py` also checks the original enumeration and
+the 17 runtime imports. Its reproduction instructions are historical
+because the runtime copy described below is omitted. Neither computation
+executes Lean.
 
 ## Qualifications and retained subject
 

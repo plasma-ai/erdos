@@ -4,11 +4,11 @@ title: "Liu: Number theory notes and Lean proofs"
 desc: |
   Peilin Liu's notes and Lean developments claim bounds for divisors in
   short intervals, powerful parts of consecutive integers and squarefree
-  gaps. Other notes concern rational and integral distances, sums of powers
-  and Sidon sets.
+  gaps. Liu proves both lower bounds for sums of like powers in Lean.
+  Other notes concern rational and integral distances and Sidon sets.
 license: unstated
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-21T04:14:37Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # Liu: Number theory notes and Lean proofs
@@ -39,12 +39,12 @@ on a line and no four on a circle have uniformly bounded size.
 each point sees at most $r$ square classes and every line and circle
 misses enough points.
 
-[[number_theory/liu_2026_number_theory_notes/erdos_323|erdos_323]]: Liu claims a near-linear lower bound for the number of distinct sums of
-$k$ nonnegative $k$th powers up to $x$ and an asymptotic formula when
-there are fewer summands.
+[[number_theory/liu_2026_number_theory_notes/erdos_323|erdos_323]]: Liu's note states a near-linear lower bound for distinct sums of $k$
+nonnegative $k$th powers and claims an asymptotic formula when there
+are fewer summands. The formula remains unverified.
 
-[[number_theory/liu_2026_number_theory_notes/erdos_323_lean|erdos_323_lean]]: Liu's Lean theorem states both lower bounds on the number of distinct
-sums of nonnegative powers, using a sieve and a multiplicity bound.
+[[number_theory/liu_2026_number_theory_notes/erdos_323_lean|erdos_323_lean]]: Liu proves both lower bounds for distinct sums of nonnegative
+powers with fixed parameters, using a sieve and a multiplicity bound.
 
 [[number_theory/liu_2026_number_theory_notes/erdos_324|erdos_324]]: Liu claims that each fixed $d\ge9$ admits one threshold for the step
 that works for all positive multiples of $d$ and all unit classes.
@@ -59,8 +59,8 @@ of the powerful parts of any fixed number of consecutive integers.
 [[number_theory/liu_2026_number_theory_notes/erdos_367_parts_ii|erdos_367_parts_ii]]: Peilin Liu's Lean argument for the failure of the quadratic bound uses
 triples with arbitrarily high powers of five dividing the middle term.
 
-[[number_theory/liu_2026_number_theory_notes/erdos_757|erdos_757]]: Liu claims the optimal Sidon proportion is $5/9$ in finite real sets
-where every four points determine at least five positive distances.
+[[number_theory/liu_2026_number_theory_notes/erdos_757|erdos_757]]: Liu proves that the optimal Sidon proportion is $5/9$ in finite real
+sets where every four points determine at least five positive distances.
 
 [[number_theory/liu_2026_number_theory_notes/erdos_782|erdos_782]]: Liu states explicit bounds in terms of a uniform genus-two point
 bound for quasi-progressions and Hilbert cubes of integer squares.
@@ -92,13 +92,15 @@ interval of relative length $n^{-\delta}$.
 [[number_theory/liu_2026_number_theory_notes/erdos_887|erdos_887]]: Liu claims an absolute divisor bound in every fixed fourth-root window
 once $n$ is at least the eighth power of the coefficient.
 
-[[number_theory/liu_2026_number_theory_notes/erdos_931|erdos_931]]: Liu claims finiteness of the pairs of disjoint blocks of lengths
-$k\ge\ell\ge3$, in that order, whose products have the same prime divisors.
+[[number_theory/liu_2026_number_theory_notes/erdos_931|erdos_931]]: Assuming OpenAI's stated height inequality, Liu derives finiteness for
+disjoint blocks of fixed lengths $k\ge\ell\ge3$ in that order with
+the same prime divisors.
 
-[[number_theory/liu_2026_number_theory_notes/erdos_931_power_separation|erdos_931_power_separation]]: Liu claims that for fixed ordered lengths the start of the second block
-eventually exceeds a fixed power greater than one of the first index.
+[[number_theory/liu_2026_number_theory_notes/erdos_931_power_separation|erdos_931_power_separation]]: Assuming OpenAI's stated height inequality, Liu shows that for fixed
+ordered lengths the second index eventually exceeds a fixed power
+greater than one of the first.
 
-[[number_theory/liu_2026_number_theory_notes/erdos_931_proposition|erdos_931_proposition]]: Liu claims that two complex polynomials of equal degree and ordered
+[[number_theory/liu_2026_number_theory_notes/erdos_931_proposition|erdos_931_proposition]]: Liu proves that two complex polynomials of equal degree and ordered
 leading coefficients must be affinely related if the preimages of two
 integer intervals differ by at most one point.
 
@@ -127,6 +129,8 @@ $N$ by two positive powerful summands for every $\varepsilon>0$.
 [[number_theory/liu_2026_number_theory_notes/erdos_943_theorem_1|erdos_943_theorem_1]]: Liu claims a uniform bound on representations of $N$ as a sum of two
 powerful integers for which the product of the squarefree parts away
 from $N$ exceeds $N^\delta$.
+
+[[number_theory/liu_2026_number_theory_notes/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 323.
 
 ***
 
@@ -190,18 +194,26 @@ inequality for disjoint blocks with the same prime divisors in
 [[../wiki/problems/diophantine_problems/E0931/_index|#931]] and strong
 Bombieri–Lang to construct a Sidon polynomial in
 [[../wiki/problems/diophantine_problems/E0324/_index|#324]].
-The note on sums of like powers also uses strong Bombieri–Lang. It claims
-both lower bounds in [[../wiki/problems/diophantine_problems/E0323/_index|#323]]
-and an asymptotic formula when the number of summands is less than the
-exponent. The separate
+
+**Sums of like powers.** Liu's
+[[number_theory/liu_2026_number_theory_notes/erdos_323|written Theorem 2]]
+uses strong Bombieri–Lang. It claims both lower bounds in
+[[../wiki/problems/diophantine_problems/E0323/_index|#323]]
+and an asymptotic formula when the number of summands is less than
+the exponent. The separate
 [Erdos323 development](https://github.com/peilinliu66-dev/number-theory-notes/tree/4806cba98f15e64781335a06422da12e14761411/Erdos323)
-states the two lower bounds and credits OpenAI Dot with additional
-formalization.
+proves
+[[number_theory/liu_2026_number_theory_notes/erdos_323_lean|both lower bounds]]
+for fixed parameters by a sieve and a bound on multiplicities. Its
+README credits Liu with the mathematics and Lean groundwork and OpenAI
+Dot with additional formalization.
 
 **Sidon subsets.** For [[../wiki/problems/additive_bases/E0757/_index|#757]],
-*Five ninths for Sidon subsets of $(4,5)$-sets* claims the sharp proportion
-$5/9$ by bounding the size of a transversal of the three-term progressions.
-Theorem 1 is the same in
+*Five ninths for Sidon subsets of $(4,5)$-sets* proves the sharp proportion
+$5/9$. Liu bounds the size of a transversal of the three-term progressions
+and verifies the anonymous construction for sharpness in §16.
+[[number_theory/liu_2026_number_theory_notes/erdos_757|Theorem 1]]
+has the same statement in
 [version 1](https://github.com/peilinliu66-dev/number-theory-notes/blob/db012ce289bc6803402d1827601ba7cb976285fb/JSP-000621.pdf)
 of 14 December and version 3 of 15 December. In version 3 the test for
 marked edges in §8 allows the degree-three point to be the center of $F$,
@@ -210,14 +222,53 @@ a case addressed in §14. The separate
 credits Open Problems Lab with the upper bound and the transfer from
 transversals to Sidon subsets.
 
+**Held source.** The
+[archive](evidence/assets/erdos_323_formalization.tar.gz) contains all
+58 files of `Erdos323/` at the linked 15 December 2026 revision
+`4806cba98f15e64781335a06422da12e14761411`. It excludes the notes
+and the other projects. The
+[[number_theory/liu_2026_number_theory_notes/evidence/_index|reproduction instructions]]
+specify the 762 imported modules fetched separately from
+[OpenAI's Lean library](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI).
+
 **License.** The notes state no license, and GitHub's record of the
 collection names none. The companion repository and the two separate Lean
-projects each carry the Apache License 2.0 in their own `LICENSE` file.
-The terms were read on 2026-12-20. No file of this source is held.
+projects each carry the Apache License 2.0 in their own `LICENSE` file
+(read 20 December 2026). For the held archive, `Erdos323/LICENSE` gives
+Apache-2.0 for that project alone. The archive retains
+`LICENSE-FormalConjectures` and the notices for the
+[adapted statement](https://github.com/google-deepmind/formal-conjectures/blob/40e7c98697de6f66b8cbdbf641749ab39ed9c152/FormalConjectures/ErdosProblems/323.lean).
+Both that license and
+[OpenAI's Lean license](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/LICENSE)
+give Apache-2.0 (read 22 December 2026).
 
-**Read status.** The passages read on 2026-12-20 cover the notes' main
+**Reading.** The passages read on 2026-12-20 cover the notes' main
 statements and their citations, the Lean READMEs and selected declarations.
 For JSP-000621 the reading covered pages 1 and 20 of version 1 and pages 1,
 20, 33 and 39–40 of version 3, as well as the version 3 TeX source. The
-result pages give the scope of each statement check. No proof was verified
-here and no Lean development was built or replayed.
+result pages give the scope of each statement check.
+
+**Read status.** Proof verified for `JSP269.erdos_323` by the
+[[number_theory/liu_2026_number_theory_notes/evidence/verify/replay_receipt|kernel replay]]
+on Lean `v4.34.1` and the
+[[number_theory/liu_2026_number_theory_notes/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026. These checks cover both lower bounds for fixed
+parameters. They do not establish the manuscript's stronger asymptotic
+or decide the density-zero variant.
+
+Proof verified for Problem 757 in version 3 of 15 December 2026 by the
+[[../wiki/problems/additive_bases/E0757/claims/evidence/verify/whole_claim/grade|graded review]]
+of 22 December 2026. It covers both directions of Theorem 1 and the
+transversal bound in Theorem 2. The reading included pp. 1–41 apart
+from the acknowledgement on p. 40. The
+[[../wiki/problems/additive_bases/E0757/claims/evidence/verify/whole_claim/_index|independent checker]]
+reproduces the finite calculations. Liu's program was read as text only.
+The review excludes version 1 and the Lean development.
+
+For Problem 931 the
+[[../wiki/problems/diophantine_problems/E0931/claims/evidence/verify/whole_claim/grade|graded review]]
+of 22 December 2026 verifies the argument for ordered lengths assuming
+OpenAI's unrefereed Theorem A on heights. It covers version 1, including
+power separation and the finite calculations in Appendices A–D. The
+review checks the statement and application of Theorem A. Its proof is
+outside the review.

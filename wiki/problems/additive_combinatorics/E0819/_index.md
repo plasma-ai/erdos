@@ -2,15 +2,15 @@
 name: problems/additive_combinatorics/E0819
 title: Problem 819
 desc: |
-  Estimates the maximum number of distinct sums in $[1,N]$ from
-  $\lfloor\sqrt N\rfloor$ elements of that interval. Three claims give
-  the leading term $N/2$.
+  The maximum number of distinct sums in $[1,N]$ from
+  $\lfloor\sqrt N\rfloor$ elements of that interval is asymptotic to $N/2$.
 tags:
 - Additive combinatorics
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # Problem 819
@@ -40,9 +40,11 @@ removing $o(N^{1/2})$ elements from a set of $O(N^{1/2})$ loses $o(N)$
 sums (a one-line step made here). [Er91] is not held, so the problem's
 original wording is known here only as erdosproblems.com states it.
 
-**Status.** Cinna Davis claims $f(N)\sim N/2$. Discovery Lab and the team
-of Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer also claim
-this asymptotic. It would attain the counting bound to leading order.
+**Status.** [[problems/additive_combinatorics/E0819/claims/2026_12_11_davis|Cinna Davis]]
+proves $f(N)\sim N/2$ through all positive integers, attaining the
+counting bound to leading order. Discovery Lab and the team of Will
+Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer also claim
+this asymptotic.
 Erdős and Freud proved a lower bound of $(3/8-o(1))N$. Pikhurko's
 Lemma 12 implies $(11/24-o(1))N$, and Yu Leon Liu claims a lower
 constant of $(16\sqrt2-17)/12\approx0.469$.
@@ -109,15 +111,19 @@ also points to a
 
 **The leading term.** For $k=\lfloor\sqrt N\rfloor$, the
 $\binom{k+1}2$ unordered pairs, including doubles, give the upper
-bound $N/2+O(\sqrt N)$. The December claims would lose only $o(N)$
-to collisions and sums above $N$.
+bound $N/2+O(\sqrt N)$. Davis's
+[[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819_realization|construction with one cell]]
+gives a quasi-Sidon set of $a\sim\sqrt{2M}$ points in $[1,M]$ for
+every large $M$, with $|A+A|\sim a^2/2$. Take $M=\lfloor N/2\rfloor$.
+All sums fit the cutoff, including $N$ when $N$ is even. Then
+$a\sim\sqrt N$. Adding points within $[1,M]$ preserves all sums.
+Deleting $o(\sqrt N)$ points loses at most $o(N)$ sums. Thus the
+[[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819|adjustment to the required size]]
+gives the matching lower bound. The general construction also gives
+the lower bound for [[problems/additive_bases/E0840/_index|Problem 840]].
 
-- [[problems/additive_combinatorics/E0819/claims/2026_12_11_davis|Cinna Davis]]
-  claims a
-  [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819|quasi-Sidon set]]
-  of $(\sqrt2+o(1))\sqrt M$ elements in
-  $[1,M]$. For $M=\lfloor N/2\rfloor$ all the sums fit, and changing
-  the size by $o(\sqrt N)$ costs only $o(N)$ sums.
+**Other approaches.**
+
 - [[problems/additive_combinatorics/E0819/claims/2026_12_12_discovery_lab|Discovery Lab]]
   claims a
   [[../library/additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/theorem_1_1|construction]]
@@ -185,8 +191,8 @@ paper, and its reflected set $X=A\cup(n-A)$ (p. 2105) is the paper's
 construction. An observation made here from that equivalence: [Pi06]'s
 quasi-Sidon bound $(1.863\ldots+o(1))n^{1/2}$ lowers the coefficient of
 (37) to a value above $\sqrt2\approx1.414$, so by the paper's sentence it
-does not improve the upper bound of Proposition 1. Nothing here is
-independently reviewed.
+does not improve the upper bound of Proposition 1. The independent
+review of Davis's proof does not assess this historical comparison.
 
 **The 2026 thread claim.** [Liu26], Theorem 3
 (p. 1): "$\liminf_{N\to\infty}f(N)/N\ge(16\sqrt2-17)/12\approx0.4690$",
@@ -228,9 +234,10 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Er91].
 
 The further sources read on 20 December 2026 were Davis's announcement
 and manuscript, the manuscripts and Lean statements of Discovery Lab
-and Howe and coauthors, and the latter's prize submission. The proofs
-of the sharp asymptotic have not been independently checked here.
-Neither Lean development was built or replayed here.
+and Howe and coauthors, and the latter's prize submission. The
+[[problems/additive_combinatorics/E0819/claims/evidence/verify/whole_claim/_index|independent assessment]]
+covers Davis's written argument. The other two December claims and
+both Lean developments are outside its scope.
 
 ## Limits of the available transfer
 
@@ -267,6 +274,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/pikhurko_2006_dense_edge_magic_graphs_thin_additive/lemma_12|pikhurko_2006_dense_edge_magic_graphs_thin_additive / lemma_12]]
 - [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
 - [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819|davis_2026_solved_conjectures / erdos_819]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819_realization|davis_2026_solved_conjectures / erdos_819_realization]]
 - [[../library/additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/_index|discovery_lab_2026_asymptotic_solution_erdos_problem_819]]
 - [[../library/additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/proposition_2_2|discovery_lab_2026_asymptotic_solution_erdos_problem_819 / proposition_2_2]]
 - [[../library/additive_combinatorics/discovery_lab_2026_asymptotic_solution_erdos_problem_819/theorem_1_1|discovery_lab_2026_asymptotic_solution_erdos_problem_819 / theorem_1_1]]

@@ -2,17 +2,18 @@
 name: problems/divisors/E1054
 title: Problem 1054
 desc: |
-  Asks whether $f(n)=o(n)$, or whether this holds only for almost all $n$ and
-  $\limsup f(n)/n=\infty$, where $f(n)$ is the least $m$ such that $n$ is the
-  sum of the $k$ smallest divisors of $m$ for some $k$.
+  Let $f(n)$ be the least $m$ whose $k$ smallest divisors sum to $n$ for
+  some $k\ge1$. The ratio $f(n)/n$ has infinite limsup on every set of
+  natural density one.
 tags:
 - Number theory
 - Divisors
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 parts: [i, ii, iii]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # Problem 1054
@@ -35,22 +36,21 @@ two. erdosproblems.com kept the problem OPEN after crediting Tao's disproof of
 $f(n)=o(n)$, and
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1054.lean)
 states three parts: (i) is $f(n)=o(n)$? (ii) is $f(n)=o(n)$ along a set of
-density one? (iii) is $\limsup f(n)/n=\infty$, stated there along a set of
-density one? This page follows that three-part reading, with parts i, ii and
-iii. Read as one question, the second sentence is answered no by Tao's bound
-alone, since $f(n)=o(n)$ fails along every set of density one. $f(n)$ is
-undefined at $n=2$ and $n=5$; formal-conjectures gives it the value $0$ there. A
-forum post by jif of 16 April 2026, with a verifier repository, argues that $f$
-is defined at every other $n$, using explicit constants of Helfgott and of
-Rosser and Schoenfeld.
+density one? (iii) is $\limsup f(n)/n=\infty$? This page follows that
+three-part reading. The second sentence read as a conjunction is false
+because the almost-all assertion fails.
 
-**Status.** Claimed: two pending full claims, the manuscript of Chae, Fraiture,
-Hou, Kovač, Kudeba, Shakov and Vidal and Linmiao Xu's Lean development, claim
-the answers no, no and yes to the three parts. Bloom's catalog labeled the
-problem OPEN (page last edited 6 December 2025). The erdosproblems.com
-commentary credits Tao, in comments first posted under Problem 468, with
-disproving the strong claim $f(n)=o(n)$. Tao did so by showing that the $n$ with
-$f(n)\le\delta n$ have upper density $\ll\delta^2$.
+The minimum is over positive integers $m$ and the divisors are positive.
+The formalization assigns $f(n)=0$ where no representation exists, in
+particular at $2$ and $5$. A forum post by jif of 16 April 2026, with a
+verifier repository, argues that $f$ is defined at every other positive
+$n$, using explicit constants of Helfgott and of Rosser and Schoenfeld.
+
+**Status.** The answers are no, no and yes.
+[[problems/divisors/E1054/claims/2026_10_05_xu|Linmiao Xu]]
+proves that $f(n)/n$ has infinite limsup on every set of natural
+density one. Thus $f(n)=o(n)$ fails even after removing any set of
+density zero.
 
 **Source.** [erdosproblems.com/1054](https://www.erdosproblems.com/1054),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1054,
@@ -66,31 +66,60 @@ https://www.erdosproblems.com/1054.
   $n\le28$. Library home:
   [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]].
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1054.lean).
+**Formalization.** The statements are in
+[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1054.lean).
+In [[../library/divisors/xu_2026_erdos_1054_lean/_index|Xu's Lean proof]]
+the numbered answer to (iii) names a density-one set but takes the
+limsup over all natural numbers. A
+[[../library/divisors/xu_2026_erdos_1054_lean/limsup_on_every_density_one|separate theorem]]
+takes the limsup within every such set.
 
 ## Current assessment
 
-The problem is claimed solved: parts (i) and (ii) are answered no and part (iii)
-yes, by two pending full claims, and no claim is accepted. Tao's comment, moved
-to this thread on 1 November 2025, shows that the $n$ with $f(n)\le\delta n$
-have upper density $\ll\delta^2$; this rules out $f(n)=o(n)$ along every set of
-density one, so it already answers parts (i) and (ii) no. It is a thread
-comment, not a dated manuscript, and has no page of its own.
-[[problems/divisors/E1054/claims/2026_05_11_kovac|Kovač's note]] of May 2026
-strengthens the bound to $\exp(-e^{(1/\delta)^c})$ uniformly in $X$.
+For each real $A\ge1$, Xu gives a
+[[../library/divisors/xu_2026_erdos_1054_lean/quantitative_odd_sharp_second_moment_logarithmic_endpoint|lower density bound]]
+of $c/[A^3(1+\log A)^4]$ for the odd $n$ with $f(n)>An$, with one
+absolute $c>0$. This density is measured among all integers. Deleting
+$o(X)$ odd integers through $X$ preserves the bound. Thus every set of
+density one contains arbitrarily large represented inputs with ratio
+above any given threshold. This argument needs no classification of
+the unrepresented inputs.
 
-[[problems/divisors/E1054/claims/2026_06_22_principia_math|Principia Math's
-write-up]] of June 2026 proves that the $n$ with $f(n)>An$ have positive lower
-density for every $A$, answering part (iii) yes, with a Lean formalization made
-unconditional in July 2026.
-[[problems/divisors/E1054/claims/2026_10_03_chae_fraiture_hou_kovac_kudeba_shakov_vidal|The
-collaboration paper]] of Chae, Fraiture, Hou, Kovač, Kudeba, Shakov and Vidal,
-dated 2 October 2026, proves all three parts together with representability of
-every $n\ne2,5$, and Principia Math's Lean of it covers 33 of its 37 results.
-[[problems/divisors/E1054/claims/2026_10_05_xu|Xu's Lean development]],
-registered in the Palomar registry on 5 October 2026, independently proves the
-three formal-conjectures statements with the same answers.
+Xu adapts the sieve and the almost-all binary Goldbach argument from
+[[problems/divisors/E1054/claims/2026_06_22_principia_math|Principia Math]].
+Almost every odd $n$ has the form $1+p+q$ for distinct primes $p<q$,
+so the first three divisors of $pq$ represent it. To rule out smaller
+moduli $m\le An$ on a set of positive lower density, Xu groups representations
+by the cofactor $m/d$ of the last divisor $d$ used. The sieve handles
+small cofactors and a second moment estimate controls large ones.
+
+In the other direction, Xu proves that $f(n)/n$ has
+[[../library/divisors/xu_2026_erdos_1054_lean/frequently_represented_small_ratio|liminf zero]]
+on represented inputs. The
+[[../library/divisors/xu_2026_erdos_1054_lean/small_ratio_count_le_cubic|cubic bound]]
+limits the number of $n\le X$ with $0<f(n)\le\delta n$ to
+$O(\delta^3 X)$ uniformly in $\delta>0$ and $X$.
+
+## Known Results
+
+The erdosproblems.com commentary credits
+[Tao's comment of 1 November 2025](https://www.erdosproblems.com/forum/thread/1054#post-1636),
+first posted under Problem 468, with disproving $f(n)=o(n)$. His upper
+density bound $\ll\delta^2$ for represented $n$ with $f(n)\le\delta n$
+addresses parts (i) and (ii).
+[[problems/divisors/E1054/claims/2026_05_11_kovac|Kovač's note]] of May 2026
+claims a bound $\ll\exp(-e^{(1/\delta)^c})$ for the proportion through
+$X$, uniformly in $X$ for sufficiently small $\delta>0$.
+
+[[problems/divisors/E1054/claims/2026_06_22_principia_math|Principia Math's write-up]]
+of June 2026 claims positive lower density of the $n$ with $f(n)>An$
+for every fixed $A\ge1$. Anton Shakov reported an unconditional Lean
+proof in July.
+[[problems/divisors/E1054/claims/2026_10_03_chae_fraiture_hou_kovac_kudeba_shakov_vidal|The manuscript]]
+of Chae, Fraiture, Hou, Kovač, Kudeba, Shakov and Vidal, dated 2 October
+2026, claims all three answers and representability of every positive
+$n\ne2,5$. The accompanying Lean project's README reports proofs of
+33 of the 37 results.
 
 Liam Price posted, on 10 May 2026, two Overleaf write-ups produced by GPT-5.5
 Pro giving the bounds $O(\delta^3)$ and then $O_k(\delta^k)$; they are undated
@@ -99,16 +128,10 @@ page. A compilation of the thread's proofs that a user generated with ChatGPT
 5.5 on 24 June 2026 is disclaimed by its poster as a working base, not a claim,
 and has no page.
 
-## Known Results
-
 The community's AI-contributions wiki (data to 30 June 2026) lists only the
 partial Lean result of 22 and 23 June 2026, recorded on
 [[problems/divisors/E1054/claims/2026_06_22_principia_math|Principia Math's
-claim page]]. The Palomar registry replays a registered proof in the Lean kernel
-and compares it with a challenge statement; its own description says that it
-certifies neither novelty nor the match between the formal and informal
-statements and is not peer review. No refereed version, erdosproblems.com
-acceptance or independent review of any of the claims is recorded.
+claim page]].
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -116,6 +139,12 @@ acceptance or independent review of any of the claims is recorded.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/divisors/xu_2026_erdos_1054_lean/_index|xu_2026_erdos_1054_lean]]
+- [[../library/divisors/xu_2026_erdos_1054_lean/cofactor_two_lower_density_eq_even_aliquot|xu_2026_erdos_1054_lean / cofactor_two_lower_density_eq_even_aliquot]]
+- [[../library/divisors/xu_2026_erdos_1054_lean/frequently_represented_small_ratio|xu_2026_erdos_1054_lean / frequently_represented_small_ratio]]
+- [[../library/divisors/xu_2026_erdos_1054_lean/limsup_on_every_density_one|xu_2026_erdos_1054_lean / limsup_on_every_density_one]]
+- [[../library/divisors/xu_2026_erdos_1054_lean/quantitative_odd_sharp_second_moment_logarithmic_endpoint|xu_2026_erdos_1054_lean / quantitative_odd_sharp_second_moment_logarithmic_endpoint]]
+- [[../library/divisors/xu_2026_erdos_1054_lean/small_ratio_count_le_cubic|xu_2026_erdos_1054_lean / small_ratio_count_le_cubic]]
 - [[../library/number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
 
 <!-- END problem library links -->

@@ -2,13 +2,11 @@
 name: factorials_binomials/guillabert_2026_crx_erdos_373/erdos_373
 title: "erdos_373: n! = a_1!...a_k! has only finitely many solutions"
 desc: |
-  A Lean theorem with no hypothesis, in the Formal Conjectures form, that
-  n! = a_1!...a_k! with n - 1 > a_1 >= ... >= a_k >= 2 has only finitely many
-  solutions, derived from OpenAI's Lean abc theorem in its constant form. The
-  default branch lacks two OpenAI modules the proof imports; the second branch
-  has them. Read as text and not built here.
+  Guillabert proves in Lean that $n!=a_1!\cdots a_k!$ with
+  $n-1>a_1\ge\cdots\ge a_k\ge2$ has only finitely many solutions across
+  all lengths $k$.
 created: 2026-12-19T00:25:48Z
-updated: 2026-12-19T23:34:02Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -38,24 +36,25 @@ first entry is less than $n-1$, with truncated subtraction and the first entry
 of the empty list taken as $0$. The empty list would need $n\le1$, where the
 condition on the first entry fails; so the elements of `S` are exactly the
 solutions, and `S.Finite` is the statement of
-[[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]]. Formal
-Conjectures marks the theorem research open.
+[[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]]. The
+list length records $k$ and its product retains repeated factors.
 
 **Source.** `Challenge.lean`, `Solution.lean` and `Derivations.lean` of the
-repository max-otc/crx-erdos-373, the same at commit
-`4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557` of the default branch and commit
-`bac5a8b7c870c7a12cd328f52ecdd5ce203100dd` of the second branch; the
-[[factorials_binomials/guillabert_2026_crx_erdos_373/_index|card]] gives the
-commits, their pins and what each tree holds of OpenAI's development.
+[[factorials_binomials/guillabert_2026_crx_erdos_373/_index|registered revision]]
+of `max-otc/crx-erdos-373`, dated 12 December 2026. The card compares the
+two branches and identifies the port of OpenAI's abc proof.
 
-**Read status.** Claims checked: the set and the statement were read clause by
-clause at both commits and compared with the file
+**Read status.** Proof verified for `Erdos373.erdos_373`. The
+[[factorials_binomials/guillabert_2026_crx_erdos_373/evidence/verify/replay_receipt|kernel replay]]
+and
+[[factorials_binomials/guillabert_2026_crx_erdos_373/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 establish the full finiteness statement.
+The set and theorem were also compared with the file
 `FormalConjectures/ErdosProblems/373.lean` of Formal Conjectures as read on
 2026-12-18, where they are the same text. The hypothesis of
 `erdos_373_of_abc` was compared with
 `OAI.NumberTheory.ABC.abc.variants.lt_constant_mul` at the openai/math merge
-`0a7d702ba75db81ba09de7600adeefcd637588c1`. Nothing was built here and no step
-of the proof was checked.
+`0a7d702ba75db81ba09de7600adeefcd637588c1`.
 
 ## Proof pointer
 
@@ -88,9 +87,9 @@ $d\ge2$, and $Q=a_2!\cdots a_k!=(a+1)\cdots(a+d)$:
 - The exponent of $2$ in $Q$ is at most $d+\log_2a+1$, while
   $\log m!\le v_2(m!)(\log b-\tfrac12)$ for $2\le m\le b$ once
   $b\ge4096^{4097}$; with $Q\ge(a+1)^d$ this gives $d\le4(\log a)^2$.
-- Abc on $x+1=x+1$ for the $d-1$ consecutive pairs in $(a,n]$, multiplied
-  together, with $\prod\operatorname{rad}(a+i)$ dividing the product of the
-  primes up to $b$ times $d!$, gives
+- Apply abc to $(x,1,x+1)$ for each $a<x<n$ and multiply the $d-1$
+  inequalities. Since $\prod_{i=1}^d\operatorname{rad}(a+i)$ divides the
+  product of the primes up to $b$ times $d!$, this gives
   $(d-1)\log a\le(d-1)\log K+4(b\log4+\log d!)$.
 - Since $b!$ divides $Q\le n^d$, the last three steps bound $\log a$
   (`final_bound`); if instead $b<4096^{4097}$, abc on $(n-1)+1=n$ bounds $n$.
@@ -113,11 +112,11 @@ them.
 - `OAI.NumberTheory.ABC.abc.variants.lt_constant_mul` of OpenAI's Lean
   development, beside the theorem of the result page
   [[diophantine_problems/openai_2026_abc_conjecture_lean/abc|abc]],
-  unrefereed, and with it the 507 modules of OpenAI's that the import closure
-  needs; the default branch holds 505 of them.
-- Mathlib, at the revision OpenAI pins on the default branch and at another
-  revision on the second, as the card says, for Bertrand's postulate and the
-  factorial bounds.
+  with the 507 OpenAI modules in its import closure. The registered tree
+  adapts four of them to Mathlib changes. The kernel replay covers the
+  dependencies of the finiteness proof in that tree.
+- Mathlib, at the revision in the registered tree's `lake-manifest.json`,
+  for Bertrand's postulate and the factorial bounds.
 - Helpers adapted from the repository synsis/CanonLeanBridge, as the file
   says.
 - The README credits the implication to F. Luca (2007)
@@ -127,7 +126,6 @@ them.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]]: the
-  problem's finiteness statement with no hypothesis, resting on OpenAI's
-  unrefereed Lean proof of abc. It gives no bound on the solutions, and the
-  tree on the default branch does not build as published.
+- [[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]].
+  The theorem proves finiteness with no hypothesis. It gives neither
+  an explicit bound on $n$ nor a list of the solutions.

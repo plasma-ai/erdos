@@ -2,18 +2,16 @@
 name: problems/arithmetic_functions/E0824
 title: Problem 824
 desc: |
-  Asks whether the number $h(x)$ of coprime pairs $a<b<x$ with
-  $\sigma(a)=\sigma(b)$ satisfies $h(x)>x^{2-o(1)}$. An AI-assisted write-up of
-  August 2026 claims $h(x)>x^{\gamma}$ for every $\gamma<13/8$, and a draft of
-  October 2026 claims the answer yes under a hypothesis on primes $p$ with
-  $p+1$ free of large prime factors. A Lean development of October 2026 claims
-  the answer yes unconditionally.
+  The number $h(x)$ of coprime pairs $1\le a<b<x$ with equal divisor
+  sums exceeds $x^{2-\varepsilon}$ for each $\varepsilon>0$ and all
+  sufficiently large $x$. Yao Xu proves the bound in Lean.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Problem 824
@@ -37,21 +35,12 @@ $h(x)<x^2$, so this asks whether $h$ grows with exponent $2$. Since $h(x)$
 depends only on the integers below $x$, $h(x)=h(\lceil x\rceil)$, and a bound
 for natural $x$ gives the same bound for real $x$.
 
-**Status.** Claimed: Yao Xu's Lean development claims the answer yes with no
-hypothesis
-([[problems/arithmetic_functions/E0824/claims/2026_10_14_xu|Yao Xu 2026]]).
-It formalizes the argument of Shisheng Li and Zhong Zhuang's preprint
-[LiZh26], which derives the bound from a supply of primes $p$ whose
-successor $p+1$ has no large prime factor, and their rerun, for such primes,
-of the argument of an unrefereed OpenAI manuscript [OpenAI26]; Li and Zhuang
-themselves claim the answer only conditionally on that manuscript
-([[problems/arithmetic_functions/E0824/claims/2026_10_07_li_zhuang|Li and Zhuang 2026]]).
-The best bound in the refereed literature is Pollack and Pomerance's
-[PoPo16]: more than $x^{1.4}$ coprime pairs $a<b\le x$ with
-$\sigma(a)=\sigma(b)$ for all large $x$, which answered Erdős's question
-[Er59c] whether the count grows faster than $x$. A write-up submitted to
-erdosproblems.com in August 2026 claims $h(x)>x^{\gamma}$ for every
-$\gamma<13/8$ [Cam26].
+**Status.** Yes.
+[[problems/arithmetic_functions/E0824/claims/2026_10_14_xu|Yao Xu's Lean proof]]
+gives the bound unconditionally. It formalizes Shisheng Li and Zhong
+Zhuang's reduction to a count of primes $p$ with no large prime factor
+of $p+1$. Xu proves the required count using their adaptation of
+OpenAI's weighted dilation graph argument.
 
 **Source.** [erdosproblems.com/824](https://www.erdosproblems.com/824), accessed
 2026-12-05: the problem page (last edited 28 September 2025; source keys
@@ -112,9 +101,11 @@ https://www.erdosproblems.com/824, accessed 2026-12-05.
   [[../library/arithmetic_functions/li_zhuang_2026_coprime_pairs_equal_sum_divisors_assuming_smooth_shifted_primes/theorem_1_4|Theorem 1.4]].
 - [Xu26] Xu, Y., `equal-divisor-sums-lean4`, a Lean development, tag v1.0.0
   (14 October 2026); theorem `Erdos824.erdos_824` in
-  [Erdos824/Theorem.lean](https://github.com/cadamcat/equal-divisor-sums-lean4/blob/6280393739de142f3c54160ce7083110ed55f194/Erdos824/Theorem.lean#L17).
-  Recorded on
-  [[problems/arithmetic_functions/E0824/claims/2026_10_14_xu|its claim page]].
+  [Erdos824/Theorem.lean](https://github.com/cadamcat/equal-divisor-sums-lean4/blob/6280393739de142f3c54160ce7083110ed55f194/Erdos824/Theorem.lean#L17-L19).
+  Library
+  [[../library/arithmetic_functions/xu_2026_equal_divisor_sums_lean_4/_index|source card]]
+  and
+  [[../library/arithmetic_functions/xu_2026_equal_divisor_sums_lean_4/erdos_824|divisor-sum theorem]].
 - [Cam26] *Partial Result for Erdős Problem #824* (August 2026), an
   eleven-page write-up with no author line in the GitHub repository
   `LeanMeanBean/Erdos-824`, submitted to erdosproblems.com by Cam on 28 August
@@ -128,15 +119,18 @@ https://www.erdosproblems.com/824, accessed 2026-12-05.
   Sequences (18 October 2026): $h(n)$, with a b-file for $n\le10000$; the
   first nonzero term is $h(12)=1$, from $\sigma(6)=\sigma(11)=12$.
 
-**Formalization.** The
+**Formalization.** Xu's `Erdos824.erdos_824` proves the lower bound
+for every positive real $\varepsilon$ and all sufficiently large natural
+$x$. The separate Lean proof by
+[[problems/arithmetic_functions/E0824/claims/2026_10_07_li_zhuang|Li and Zhuang]]
+assumes a supply of primes with smooth successors. The
 [formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/824.lean),
 read on 2026-12-05, states `Erdos824.erdos_824` for natural $x$ in the
-reading above, tags it research solved and links Yao Xu's theorem as its
-formal proof, keeping its own proof `sorry`; the tag follows pull request
-7315, merged on 20 October 2026, and is not a review. The same file states
+reading above, tags it research solved and links Xu's theorem as its
+formal proof. Its own proof is `sorry`. The tag follows pull request
+7315, merged on 20 October 2026. The same file states
 $h(x)/x\to\infty$ as a solved variant and the squarefree variant below as
-open. The Lean developments of Li and Zhuang and of Yao Xu are described on
-their claim pages.
+open.
 
 ## Current assessment
 
@@ -154,28 +148,39 @@ proper unitary divisors $u$ of $a$ and $v$ of $b$ have
 $\sigma(u)=\sigma(v)$. Bloom's catalog labeled the problem OPEN until
 erdosproblems.com stopped showing labels on 6 October 2026.
 
-**What is proved.** Pollack and Pomerance [PoPo16, §6] proved, following an
-idea of Erdős, that the coprime pairs $a<b\le x$ with $\sigma(a)=\sigma(b)$
-number more than $x^{1.4}$ for all large $x$. Products of distinct primes
-$p$ whose successor $p+1$ has only small prime factors have smooth values of
-$\sigma$; there are few smooth integers, so many products share a value, and
-dividing a pair by its common factor leaves a coprime pair with equal
-$\sigma$, because the products are squarefree. If $y^\theta/(\log y)^{O(1)}$
-primes $p\le y^\theta$ have $P^+(p+1)\le y$, where $P^+$ is the largest prime
-factor, the argument gives $x^{(2-\varepsilon)(1-1/\theta)+o(1)}$ pairs for
-every $\varepsilon>0$; Baker and Harman's theorem [BaHa98] supplies $\theta$
-slightly above $3.377$. The argument answers the question yes once $\theta$
-can be taken arbitrarily large, that is, once for every fixed $\delta>0$
-there are $y^{1-o(1)}$ primes $p\le y$ with $P^+(p+1)\le y^\delta$, as Tao
-noted in the thread [Tao25]. That every fixed $\delta>0$ admits infinitely
-many such primes is a conjecture of Erdős; the best fixed exponent in the
-literature is Lichtman's $15/(32\sqrt e)=0.2843\ldots$ for fixed nonzero
-shifts [Li22, Theorem 1.1], an arXiv preprint. No bound above $x^{1.4}$
-appears in refereed work found by the search below.
+**The cutoff.** Xu counts each increasing pair once. The threshold
+may depend on $\varepsilon$. For real $x>1$ take $n=\lceil x\rceil$
+and $u=\min(\varepsilon,1)$. For integer $b$, $b<x$ holds exactly
+when $b<n$. Applying the theorem at $u$ gives, for all large $x$,
 
-**Claimed progress.** Three works claim more. None is refereed; Plasma AI's
-checks, described at the end of this section, cover parts of the second but
-not the premise on which its answer yes rests.
+$$
+h(x)=h(n)>n^{2-u}\ge x^{2-u}\ge x^{2-\varepsilon}.
+$$
+
+Here $2-u>0$, so rounding up works even when $2-\varepsilon<0$.
+Together with $h(x)<x^2$, this gives $\log h(x)/\log x\to2$.
+
+**The counting method.** Following an idea of Erdős, Pollack and
+Pomerance [PoPo16, §6] proved that the coprime pairs $a<b\le x$ with
+$\sigma(a)=\sigma(b)$ number more than $x^{1.4}$ for all large $x$.
+This gives $h(x)>(x-1)^{1.4}$ at the strict cutoff. They form products
+of distinct primes $p$ for which $p+1$ has only small prime factors.
+Few divisor sums are then possible, so many products share a sum.
+Since the products are squarefree, dividing a pair by its greatest
+common divisor preserves equality of the sums.
+
+Write $P^+(m)$ for the largest prime factor of $m$. If
+$y^\theta/(\log y)^{O(1)}$ primes $p\le y^\theta$ have $P^+(p+1)\le y$,
+the argument gives $x^{(2-\varepsilon)(1-1/\theta)+o(1)}$ pairs for
+every $\varepsilon>0$. Baker and Harman [BaHa98] supply $\theta$
+slightly above $3.377$. For fixed nonzero shifts Lichtman states a
+bound for every smoothness exponent above $15/(32\sqrt e)=0.2843\ldots$
+[Li22, Theorem 1.1]. As Tao noted in the thread [Tao25], it suffices
+that for every fixed $\delta>0$ there are $y^{1-o(1)}$ primes $p\le y$
+with $P^+(p+1)\le y^\delta$. The search below found no refereed
+exponent above $1.4$ for the pair count.
+
+**Approaches to the lower bound.**
 
 - The write-up [Cam26], submitted to the proof-claims tab on 28 August 2026
   by Cam, using GPT 5.6 high, claims $h(x)>x^\gamma$ for every fixed
@@ -188,41 +193,31 @@ not the premise on which its answer yes rests.
   $\sigma=\bigl(\prod m\bigr)\cdot D$ with $D$ smooth, so only $D$ must
   collide. The exponent is $1$ plus Pascadi's $5/8$. The tab had no
   comments when it was frozen.
-- Li and Zhuang [LiZh26] state Hypothesis $\mathrm A^+$: for every
-  $0<\delta<1/4$ and $\eta>0$, every large real $y$ has at least
+- Li and Zhuang's Hypothesis $\mathrm A^+$ [LiZh26] requires that for
+  each $0<\delta<1/4$ and $\eta>0$, every large real $y$ have at least
   $y^{1-\eta}$ primes $p\le5y$ with $P^+(p+1)\le y^\delta$. Their Theorem
   1.3 derives $h(x)>x^{2-\varepsilon}$ from $\mathrm A^+$, with squarefree
   pairs, by the argument of [PoPo16, §6] with the smoothness exponent sent
-  to zero; they report a Lean proof of the bound for natural $x$. Their
+  to zero. They report a Lean proof of the bound for natural $x$. Their
   Theorem 1.4 says that if OpenAI's argument for its count of primes with
   $P^+(p-1)\le x^\delta$ [OpenAI26, Theorem 1.2] is correct, the same
   argument rerun for primes $2u-1$ in place of $2u+1$ gives $x^{1-o(1)}$
   primes $p\in(2x-2,5x]$ with $P^+(p+1)\le x^\delta$ for every fixed
-  $0<\delta<1/4$, hence $\mathrm A^+$. The manuscript's theorem as stated
-  concerns $p-1$; the transfer is a rerun of its proof, of which the authors
-  say they rechecked the two sections the sign affects and not the three
-  that carry its new transference and shift-cancellation method. The
-  manuscript, which claims the answer to Problem 821, is AI-generated and
-  has no outside review known. On its own this claim is conditional.
-- Yao Xu's development [Xu26], posted on 14 October 2026, states
-  $h(x)>x^{2-\varepsilon}$ for every $\varepsilon>0$ and all large natural
-  $x$, with no hypothesis. It ports Li and Zhuang's Lean proof of Theorem 1.3
-  and formalizes their Theorem 1.4, taking the modules of the manuscript's
-  argument that do not involve the sign from Yao Xu's own formalization of
-  that manuscript; so it claims a formal proof of $\mathrm A^+$ as well. It
-  credits the mathematics to Li and Zhuang and to the manuscript and claims
-  only the formalization. Its verification record reports a build, the
-  standard axioms, a kernel replay and a comparison with a challenge
-  statement; this repository has not rebuilt it or audited its statement.
+  $0<\delta<1/4$, hence $\mathrm A^+$. Li and Zhuang say they checked
+  the two sections affected by the sign change. They did not check the
+  three sections on transference and shift cancellation. The
+  [[problems/arithmetic_functions/E0821/claims/2026_10_06_openai|result on Problem 821]]
+  supplies a count for $p-1$. That count alone does not imply
+  $\mathrm A^+$.
+- Xu [Xu26] ports the conditional argument and proves the required
+  estimate for $p+1$ in the same development. He reuses the parts of
+  his work on Problem 821 that are independent of the sign and proves
+  the estimates that change when $p=2u-1$. This makes the final
+  bound unconditional.
 
-**What remains open.** Unconditionally and on refereed work, the exponent of
-$h$ is known to lie between $1.4$ and $2$. The answer yes rests on the
-smooth-successor supply $\mathrm A^+$, and so on the OpenAI manuscript's
-argument, unless Yao Xu's formal proof is confirmed. The same constructions
-give squarefree pairs, so each claim would also bear on the squarefree
-variant; Li and Zhuang's Lean proof and the Lean statement above do not
-include the squarefree condition, and formal-conjectures lists that variant
-as open.
+**Variants.** The product construction uses squarefree numbers. Xu's
+theorem counts all eligible coprime pairs. Its statement covers neither
+the squarefree variant nor Weisenberg's unitary-divisor variant.
 
 **Search and coverage.** The status search of 2026-12-05 covered the
 erdosproblems.com problem, thread and proof-claims pages saved that day; the
@@ -232,11 +227,15 @@ for the problem and for primes with smooth $p+1$; the Semantic Scholar list
 of works citing [PoPo16]; the formal-conjectures file; OEIS A401252; and the
 GitHub records of [Cam26], [Xu26], Li and Zhuang's repository and Yao Xu's
 pull request to the Justin Sun Prize awards repository (open). MathSciNet,
-zbMATH Open, Google Scholar and X were not searched. Read depth: [Er59c] p.
-172, [LiZh26] and [Cam26] were read whole, with the proofs of Theorem 1.3
-and of the 13/8 bound followed step by step but not verified; [PoPo16, §6],
-[OpenAI26] and [Li22] are at the claims-checked depth their library pages
-record; [Pa25, Theorem 1.3] was read as a statement. Plasma AI's research
+zbMATH Open, Google Scholar and X were not searched. That search covered
+[Er59c] p. 172 and the full texts of [LiZh26] and [Cam26]. The proofs
+of Theorem 1.3 and of the $13/8$ bound were read step by step without
+independent verification. The search checked the claims in [PoPo16, §6],
+[OpenAI26] and [Li22] and the statement of [Pa25, Theorem 1.3]. The
+[[../library/arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_2|proof of the predecessor count]]
+has a separate review under Problem 821.
+
+**Conditional work.** Plasma AI's research
 notes on [[research/erdos_824/_index|this route]] write out Li and Zhuang's
 reduction and the rerun for primes $2u-1$, deriving $\mathrm A^+$ from the
 manuscript's shift-cancellation theorem, taken uniformly for the endpoints
@@ -247,7 +246,9 @@ the reduction included, and the
 [[research/smooth_successor_estimates/evidence/verify/elementary_estimates/_index|elementary estimates]]
 at their stated scopes; the
 [[research/erdos_824_uniformity/evidence/verify/endpoint_cancellation/_index|review of the shift-cancellation premise]]
-is void. The answer yes is therefore not checked here.
+is void. Xu's proof supplies its own estimates independently of
+those reviews.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -265,6 +266,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers]]
 - [[../library/arithmetic_functions/pollack_2016_problems_erdos_sum_divisors_function/_index|pollack_2016_problems_erdos_sum_divisors_function]]
 - [[../library/arithmetic_functions/pollack_2016_problems_erdos_sum_divisors_function/theorem_p24|pollack_2016_problems_erdos_sum_divisors_function / theorem_p24]]
+- [[../library/arithmetic_functions/xu_2026_equal_divisor_sums_lean_4/_index|xu_2026_equal_divisor_sums_lean_4]]
+- [[../library/arithmetic_functions/xu_2026_equal_divisor_sums_lean_4/erdos_824|xu_2026_equal_divisor_sums_lean_4 / erdos_824]]
+- [[../library/arithmetic_functions/xu_2026_equal_divisor_sums_lean_4/evidence/verify/statement_fidelity/erdos_824/_index|xu_2026_equal_divisor_sums_lean_4 / evidence/verify/statement_fidelity/erdos_824/_index]]
 - [[../library/number_theory/erdos_1974_remarks_problems_number_theory/_index|erdos_1974_remarks_problems_number_theory]]
 
 <!-- END problem library links -->

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos776.Uniform.LowerWindow.PhaseAssembly",
+  "theorem_names": [
+    "Erdos776.Uniform.isErdosThreshold_of_ge_378",
+    "Erdos776.Uniform.extremalOccupiedLevels_eq_middle_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

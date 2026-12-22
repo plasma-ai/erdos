@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 302, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:47:56Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # problems/unit_fractions/E0302/claims
@@ -31,5 +31,9 @@ $\limsup f(N)/N\le140803024/163562355$.
 [[problems/unit_fractions/E0302/claims/2026_09_25_kitamura|2026_09_25_kitamura]]: An AI-assisted Lean 4 development of 25 September 2026 by Kenta Kitamura
 declares $\limsup f(N)/N\le0.8461739827964010$ for Problem 302. The route is a
 priority recurrence over smooth blocks with kernel-checked certificates.
+
+[[problems/unit_fractions/E0302/claims/evidence/_index|evidence/]]: Evidence for Problem 302. The construction gives a lower density bound of
+five eighths and rules out half-density. It does not give the exact optimal
+density.
 
 ***

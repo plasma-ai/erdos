@@ -6,7 +6,7 @@ desc: |
   an infinite pairwise coprime family of locally represented exceptions
   to the density classification.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 ***
@@ -46,9 +46,20 @@ large numbers in $R$ congruent to $n$ modulo that modulus.
 `local_density`, `discrepancy`, `rebox` for the exponent bounds,
 `Erdos1110.complete_23` and `families`.
 
-**Read status.** Claims checked against the combined statement. Its
-final proof steps were read. The Palomar record for the density theorem
-does not cover this declaration. No build or replay was made here.
+**Read status.** Claims checked against the combined statement in
+`Companion.lean`. Its final proof steps were read. The Palomar record
+for the density theorem does not cover this declaration.
+
+**Formalization.** On 22 December 2026 Plasma AI rebuilt `Companion.lean`
+on Lean 4.36.0. Comparator accepted `ErdosLewin.full_problem` against the
+[corpus statement](evidence/assets/comparator/Challenge.lean), which
+imports only Mathlib. The
+[[diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/replay_receipt_2|kernel replay]]
+checked all 42,188 constants in the proof's dependency closure and
+compared 1,523 constants in the statement. The
+[[diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/statement_fidelity_2/grade|graded statement review]]
+covers the whole Statement above, including the finite test, the two
+local density formulas and the family for every $D>0$.
 
 **Bears on.**
 

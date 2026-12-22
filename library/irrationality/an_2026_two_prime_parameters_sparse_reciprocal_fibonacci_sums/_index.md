@@ -2,23 +2,23 @@
 name: irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums
 title: Two prime parameters for sparse reciprocal Fibonacci sums
 desc: |
-  Xiru An claims irrationality under any fixed multiplicative gap greater than
+  Xiru An proves irrationality under any fixed multiplicative gap greater than
   one between consecutive Fibonacci indices. The paper also classifies the sums
   in $\mathbb Q(\sqrt5)$.
 license: unstated
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T02:19:40Z
 ---
 
 # Two prime parameters for sparse reciprocal Fibonacci sums
 
 [[irrationality/_index|..]]
 
-[[irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_1|theorem_1]]: An claims that $\sum_i1/F_{n_i}$ is irrational for every positive integer
-sequence with $n_{i+1}\ge c n_i$ for some fixed $c>1$.
+[[irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_1|theorem_1]]: An proves that $\sum_i1/F_{n_i}$ is irrational for every infinite sequence
+of positive integers with $n_{i+1}\ge c n_i$ for some fixed $c>1$.
 
-[[irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_2|theorem_2]]: An claims a classification of the sparse sums in $\mathbb Q(\sqrt5)$ by finite
-unions of doubling orbits.
+[[irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/theorem_2|theorem_2]]: An characterizes the sparse sums in $\mathbb Q(\sqrt5)$ by finitely many
+disjoint doubling orbits and a finite set of remaining indices.
 
 ***
 
@@ -39,8 +39,14 @@ has a Lean counterpart. The
 goes further than the formal proof. Section 5 credits OpenAI Codex with
 the arguments, implementation and manuscript under An's direction.
 
-**Read status.** Claims checked. Both printed statements, selected proof
-steps and the main Lean declarations were read. No proof was verified.
+**Read status.** Proof verified for Theorems 1 and 2 in the written
+argument. The
+[[../wiki/problems/irrationality/E0267/claims/evidence/verify/whole_claim/report|independent review]]
+covered the definitions and argument in §§1–4 of
+[`paper/Erdos267.tex`](https://github.com/dawncx0825/jsp-000230-erdos-267/blob/9d132a24bbcba79abcd94dad715edd1ee8cae14c/paper/Erdos267.tex),
+lines 6–17, 35–44, 47–49 and 54–250. The extracts were checked separately
+against the manuscript on pp. 1–4 on 22 December 2026 UTC. The main Lean
+declarations were read without a build or replay.
 
 **Bears on.**
 

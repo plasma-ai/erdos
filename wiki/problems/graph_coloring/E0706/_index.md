@@ -8,17 +8,19 @@ desc: |
 tags:
 - Graph theory
 - Chromatic number
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T00:51:06Z
 ---
 
 # Problem 706
 
 [[problems/graph_coloring/_index|..]]
 
-[[problems/graph_coloring/E0706/claims/_index|claims/]]: The 3 claim pages of Problem 706, one per claimant's result; the problem's standing derives from them.
+[[problems/graph_coloring/E0706/claims/_index|claims/]]: The 4 claim pages of Problem 706, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -29,49 +31,13 @@ and only if their distance is a member of $A$, then $\chi(G)\leq L(r)$.
 
 Estimate $L(r)$. In particular, is it true that $L(r)\leq r^{O(1)}$?
 
-**Status.** Claimed: two pending full claims, described below, answer the
-polynomial question no. Bloom's catalog labeled the problem OPEN, and the
-erdosproblems.com page, as cached on 5 September 2026, listed no proof
-claim. The Statement asks two questions. "Estimate $L(r)$" names no target,
-so it is open-ended and does not decide the standing; what is known about
-it is recorded below. "Is it true that $L(r)\le r^{O(1)}$?" is a yes-or-no
-question, and a claim that answers it is a full claim.
-
-Three claim pages record claims that the answer is no, each through a lower
-bound on $L(r)$ exponential in $r$. They are listed here in the order of
-their dates, and each page says what kind of record its date comes from.
-Carson Crocker's note, first posted on Zenodo on 10 October 2026 by
-Zenodo's record, states, on the condition of Theorem 2.3 of OpenAI's
-manuscript *The Euclidean plane is not five-colorable*, that some sets of
-$m$ distances need at least $4.04^m$ colors in the plane; it names Erdős's
-polynomial question and not the problem's number, and as a conditional
-claim it does not enter the standing
-([[problems/graph_coloring/E0706/claims/2026_10_10_crocker|claim page]]).
-Sergi Galán's manuscript names Problem #706 and states
-$4.0485^r<L(r)\le7^r$, in files dated 10 and 11 October 2026 by GitHub's
-records, which are not records of publication. Its claim page is dated 4
-November 2026 by the earliest public record found that cites it, a prize
-submission by Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer,
-who credit the negative answer to Galán, built on OpenAI's rigidity theorem
-and transfer, and state $2^r\le L(r)\le7^r$ and the negation of the
-formal-conjectures statement with a Lean proof not built here; the same
-page records that proof
-([[problems/graph_coloring/E0706/claims/2026_11_04_galan|claim page]]).
-Henry Bass's repository euclidean-chromatic-transfer states
-$L(r)\ge1+\frac{22}{15}(2.5^r-1)$ with explicit distances, in a manuscript
-dated 14 October 2026 by GitHub's records, and the negation of the
-formal-conjectures statement with a Lean proof not built here, in a file
-dated 16 November 2026. Its claim page is dated 15 November 2026, the
-earliest day on which a public record found shows the repository cited in
-public, and that record does not quote the README's row on this problem
-([[problems/graph_coloring/E0706/claims/2026_11_15_bass|claim page]]).
-All three rest on Theorem 2.3 of OpenAI's manuscript, a rigidity theorem
-for rotation-invariant measures on the characters of the algebraic plane;
-Crocker states his result on that condition, and Galán and Bass state
-theirs without one, saying that OpenAI formalized the theorem in Lean. None
-is refereed, and nothing in them was checked or built here. With two
-pending full claims that the answer is no, the standing derived from the
-claim pages is claimed, with the claim disproved.
+**Status.** No. For every natural $C$ there are arbitrarily large $r$
+with $L(r)>r^C$.
+[[problems/graph_coloring/E0706/claims/2026_12_06_leung|Mira Leung]]
+formalized the argument of Howe, Huffman, Kohlmeyer and Kruer. They credit
+[[problems/graph_coloring/E0706/claims/2026_11_04_galan|Sergi Galán]]
+with the negative answer. The theorem rules out a polynomial bound
+without specifying the growth rate of $L(r)$.
 
 **Source.** [erdosproblems.com/706](https://www.erdosproblems.com/706), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #706,
@@ -87,43 +53,58 @@ plane and every set $A$ of $r$ positive reals give a graph on $P$, joining
 two distinct points whose distance lies in $A$, of chromatic number at most
 $r^C$. Its docstring reads $L(r)\le r^{O(1)}$ that way and notes that small
 $r$ must be excluded, since $L(1)\ge5$. It is tagged as an open research
-question, its proof is `sorry`, and "Estimate $L(r)$" is not formalized. A
-proof of its negation answers the question no. Four Lean developments
-state that negation. Howe, Huffman, Kohlmeyer and Kruer, Mira Leung and
-the account KirAnRumyantsev1 are credited on
+question, its proof is `sorry`, and "Estimate $L(r)$" is not formalized.
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_706|Leung's Lean theorem]]
+negates the polynomial bound. Two other developments, by Howe, Huffman,
+Kohlmeyer and Kruer and by the account KirAnRumyantsev1, state that
+negation, as recorded on
 [[problems/graph_coloring/E0706/claims/2026_11_04_galan|Galán's claim page]].
-Bass states it as `OAI.Soifer.erdos706_original_negative`. None was built
-here. The erdosproblems.com page, as cached on 5 September 2026, showed
-no formalized statement.
+[[problems/graph_coloring/E0706/claims/2026_11_15_bass|Bass]]
+states it as `OAI.Soifer.erdos706_original_negative`. The erdosproblems.com
+page, as cached on 5 September 2026, showed no formalized statement.
 
 ## Current assessment
 
-A direct square-grid product coloring gives $r+1\le L(r)\le16^r$;
-the construction and the collinear clique lower bound are in the
-[[research/methods/chromatic_threshold_interfaces|distance-coloring analysis]].
-The upper bound proves finiteness for fixed $r$ but remains exponential,
-so it does not answer the polynomial question. This elementary author
-argument is not a claim of a best bound or a broader literature survey.
+Take $L(r)$ to be the least common upper bound. Leung's theorem gives,
+for every natural $C$ and every cutoff $R$, some $r\ge R$ and a finite
+distance graph requiring more than $r^C$ colors. This also defeats any
+bound $Kr^\alpha$ with fixed $K>0$ by choosing $C>\alpha$ and then $R$
+large enough that $R^{C-\alpha}>K$. The theorem allows the distances
+and point set to depend on $C$ and $R$. It does not give an exponential
+lower bound or witnesses for every large $r$.
 
-On the estimate, the claims recorded above, none checked here, would give
-for every $r\ge1$ sets of $r$ integer distances with widely separated
-ratios, how widely not being made explicit, that need more than $4.0485^r$
-colors (Galán, and Bass with $4.0486^r$; Crocker's $4.04^r$ on his
-condition), and at least $6\cdot4.0486^{r-1}$ colors (Galán's version 8);
-the explicit distances $1,4096,\ldots,4096^{r-1}$, which need at least
-$1+\frac{22}{15}(2.5^r-1)$ colors (Bass), and $1,q,\ldots,q^{r-1}$ for every
-integer $q\ge10^{34}$, which need more than $3.89911^r$ colors (the
-manuscript of Howe, Huffman, Kohlmeyer and Kruer, as a refinement whose
-priority it leaves open); and, in the Lean proofs, the lower bounds $2^r$
-(Howe, Huffman, Kohlmeyer and Kruer) and $\frac49(3/2)^r$ (Bass). Galán's
-manuscript states the base $2$ too, for $r$ algebraic distances whose
-consecutive ratios exceed an effective threshold, from Theorem 5.1 of de
-Oliveira Filho and Vallentin, in the proof of its Corollary 6 (p. 9;
-Corollary 5, p. 5, in version 3). The upper
-bound $L(r)\le7^r$, from products of $r$ hexagonal $7$-colorings, each
-scaled to one distance, is older: the erdosproblems.com thread records it,
-and Crocker's note reports it from Naslund. Galán's manuscript states it
-too, and Howe, Huffman, Kohlmeyer and Kruer state it with a Lean proof.
+The broader request to estimate $L(r)$ names no target. A direct
+square-grid product coloring gives $r+1\le L(r)\le16^r$. The
+construction and the collinear clique lower bound are in the
+[[research/methods/chromatic_threshold_interfaces|distance-coloring analysis]].
+
+Several manuscripts claim exponential lower bounds for every $r\ge1$.
+They use Theorem 2.3 of OpenAI's *The Euclidean plane is not
+five-colorable*, a rigidity theorem for rotation-invariant measures
+on the characters of the algebraic plane.
+[[problems/graph_coloring/E0706/claims/2026_10_10_crocker|Carson Crocker]]
+states his bound conditionally on that theorem. Galán and
+[[problems/graph_coloring/E0706/claims/2026_11_15_bass|Henry Bass]]
+state their results unconditionally, citing OpenAI's Lean proof.
+
+For suitable sets of $r$ integer distances with large consecutive
+ratios, Crocker claims at least $4.04^r$ colors, Galán more than
+$4.0485^r$ and Bass more than $4.0486^r$. Galán's version 8 also claims
+at least $6\cdot4.0486^{r-1}$ colors. For the explicit distances
+$1,4096,\ldots,4096^{r-1}$ Bass claims at least
+$1+\frac{22}{15}(2.5^r-1)$ colors. Howe, Huffman, Kohlmeyer and Kruer
+claim more than $3.89911^r$ colors for $1,q,\ldots,q^{r-1}$ for every
+integer $q\ge10^{34}$, a refinement whose priority they leave open.
+Their Lean development states the lower bound $2^r$ and Bass's states
+$\frac49(3/2)^r$. Galán's manuscript states the base $2$ too, for
+$r$ algebraic distances whose consecutive ratios exceed an effective
+threshold, from Theorem 5.1 of de Oliveira Filho and Vallentin, in the
+proof of its Corollary 6 (p. 9, Corollary 5, p. 5, in version 3).
+The upper bound $L(r)\le7^r$, from products of $r$ hexagonal
+$7$-colorings, each scaled to one distance, is older. The erdosproblems.com
+thread records it, and Crocker's note reports it from Naslund. Galán's
+manuscript states it too, and Howe, Huffman, Kohlmeyer and Kruer state it
+with a Lean proof.
 
 Two other results bear on the question without answering it for the plane.
 Boris Bukh's *Measurable sets with excluded distances*, which the claimants
@@ -188,7 +169,8 @@ does not show that no other claim exists.
 
 The statements in Leung's Palomar submission and in the Left to Solve
 submission were read on 20 December 2026. Both concern the polynomial
-question. Neither states Galán's quantitative lower bound.
+question. Neither target states Galán's quantitative lower bound.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material

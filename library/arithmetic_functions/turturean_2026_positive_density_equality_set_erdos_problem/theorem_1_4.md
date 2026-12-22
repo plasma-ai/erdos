@@ -7,7 +7,7 @@ desc: |
   with m_n = p, the prime 8l+1 having this property whenever l, 2l+1 and
   8l+1 are all prime.
 created: 2026-10-08T17:27:21Z
-updated: 2026-10-08T17:27:21Z
+updated: 2026-12-22T05:47:29Z
 ---
 
 ***
@@ -64,11 +64,14 @@ of the same paper, with Lemma 3.1 and Corollary 3.2.
 
 ## Read depth
 
-Proof verified on the printed pages: Definition 1.3, Theorem 1.4, Lemmas
-2.1--2.3, Lemma 3.1, Corollary 3.2 and the admissibility check of
-Section 3.3 were read clause by clause and each step of their proofs was
-checked. The theorem is conditional on Dickson's conjecture for the stated
-triple. Nothing here is independently reviewed.
+Proof verified for Definition 1.3, Lemmas 2.1–2.3, Lemma 3.1,
+Corollary 3.2 and the implication in Theorem 1.4. The
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/report|independent review]]
+and [[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 UTC check the per-triple assertion, including
+$\ell=2$, and admissibility. The inference of infinitude assumes
+Dickson's conjecture for the triple. It is independent of the
+correction to (5.37).
 
 ## Bears on
 

@@ -2,15 +2,17 @@
 name: problems/additive_bases/E0840
 title: Problem 840
 desc: |
-  Asks how fast the largest quasi-Sidon subset of $\{1,\ldots,N\}$ grows, where
-  $A$ is quasi-Sidon if $\lvert A+A\rvert=(1+o(1))\binom{\lvert A\rvert}{2}$.
+  The optimal size coefficient for quasi-Sidon families in $[1,N]$
+  is $\sqrt{2/C}$, where $C$ is the infimum of the convolution peaks
+  of probability densities on the unit interval.
 tags:
 - Additive combinatorics
 - Sidon sets
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # Problem 840
@@ -31,12 +33,14 @@ $$
 
 How does $f(N)$ grow?
 
-**Status.** [[problems/additive_bases/E0840/claims/2026_12_11_davis|Davis]]
-and
+**Status.** [[problems/additive_bases/E0840/claims/2026_12_11_davis|Cinna Davis]]
+proves that the sharp coefficient of $\sqrt N$ for growing
+quasi-Sidon families is $\sqrt{2/C}$. Here $C$ is the infimum
+of $\|\rho*\rho\|_\infty$ over probability densities on $[0,1]$
+extended by zero, using the essential supremum.
 [[problems/additive_bases/E0840/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim $f(N)=(\sqrt{2/C}+o(1))\sqrt N$, where $C$ is the infimum of
-$\|\rho*\rho\|_\infty$ over probability densities on $[0,1]$ extended by
-zero. They leave the numerical value of $C$ open.
+claim the same coefficient. Its numerical evaluation is a separate
+question.
 
 **Source.** [erdosproblems.com/840](https://www.erdosproblems.com/840), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #840,
@@ -66,10 +70,28 @@ statements of attainment and of the upper bound for all families.
 
 ## Current assessment
 
-The $o(1)$ condition concerns families $A_N$ of growing size. A sharp answer
-bounds $\limsup |A_N|/\sqrt N$ for each such family and realizes the same
-coefficient as a limit along all $N$. Both claims give these conclusions.
-The coefficient is specified by a separate optimization problem.
+The $o(1)$ condition concerns families $A_N$ with $n=|A_N|\to\infty$.
+Then $\binom n2\sim n^2/2$, and the sumset includes doubles.
+Every such quasi-Sidon family satisfies
+$\limsup |A_N|/\sqrt N\le\sqrt{2/C}$. One family realizes this
+coefficient as a limit along all large $N$. The condition alone
+does not define an extremal set for an isolated value of $N$.
+
+For the [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_840|upper bound]],
+keep one unordered pair per sum. This loses $o(n^2)$ ordered pairs.
+At a positive subsequential limit $c$ of $n/\sqrt N$, a weak limit
+of the empirical measures on the scaled points has convolution
+square dominated by $(2/c^2)\,dx$. Smoothing and rescaling give
+$C\le2/c^2$ even when the limiting measure is singular.
+
+For attainment, Davis's
+[[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819_realization|construction for finite probability vectors]]
+gives coefficient $\sqrt{2/(B\|w*w\|_\infty)}$ for each fixed vector
+$w$ of length $B$. Taking $B=1$ in half the interval suffices for
+[[problems/additive_combinatorics/E0819/_index|Problem 819]]. Here one takes a
+sequence of vectors with $B\|w*w\|_\infty$ approaching $C$ and
+switches to each new vector only once both the size and the number
+of sums are accurate at every later length.
 
 Davis uses densities. Howe and coauthors use rational probability vectors
 $w$ of length $B$ and the infimum of $B\|w*w\|_\infty$ for discrete
@@ -79,8 +101,9 @@ peak. Davis's note describes approximation in the other direction by
 smoothing, rescaling and taking cell averages. At each fixed width the
 peak is continuous in the weights, so rational approximation suffices.
 
-The comparison covers the two written claims and concluding Lean statements,
-without independent proof review, replay or a comprehensive search.
+The [[problems/additive_combinatorics/E0819/claims/evidence/verify/whole_claim/_index|independent assessment]]
+covers Davis's written proof. The comparison with Howe and coauthors
+and the Lean statements are outside its scope.
 
 ## Known Results
 
@@ -92,7 +115,7 @@ which gives the upper coefficient
 $(1/4+1/(\pi+2)^2)^{-1/2}=1.863\ldots$.
 
 [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_840|Davis's construction]]
-claims to attain the autoconvolution upper bound, which the online edition
+attains the autoconvolution upper bound, which the online edition
 also attributes to Jamar Johnson.
 [[../library/additive_bases/howe_et_al_2026_elementary_proof_sharp_bound_quasi_sidon_sets/theorem_1|Theorem 1 of Howe and coauthors]]
 uses a discrete construction with blocks of digits.
@@ -117,6 +140,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/pikhurko_2006_dense_edge_magic_graphs_thin_additive/theorem_8|pikhurko_2006_dense_edge_magic_graphs_thin_additive / theorem_8]]
 - [[../library/additive_bases/sarkozy_1997_additive_representation_functions/_index|sarkozy_1997_additive_representation_functions]]
 - [[../library/additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
+- [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_819_realization|davis_2026_solved_conjectures / erdos_819_realization]]
 - [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_840|davis_2026_solved_conjectures / erdos_840]]
 
 <!-- END problem library links -->

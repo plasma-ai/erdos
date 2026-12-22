@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 260, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:51:25Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/irrationality/E0260/claims
@@ -15,8 +15,11 @@ updated: 2026-10-11T22:24:14Z
 irrational for every increasing integer sequence whose consecutive gaps tend
 to infinity. These sequences form a class of instances of the question.
 
-[[problems/irrationality/E0260/claims/2026_06_23_wang_grau_ribas|2026_06_23_wang_grau_ribas]]: Wang and Grau Ribas's 2026 preprint (later versions by Wang alone) claims that
-an infinite set $S$ with $\sum_{n\in S}n/2^n$ rational has positive density on
-every large dyadic block, so that Problem 260's series is irrational.
+[[problems/irrationality/E0260/claims/2026_06_23_wang_grau_ribas|2026_06_23_wang_grau_ribas]]: Han Wang's v3 proof establishes the density bound first stated with
+José María Grau Ribas. It gives irrationality for every strictly
+increasing sequence of positive integers with $a_n/n\to\infty$.
+
+[[problems/irrationality/E0260/claims/evidence/_index|evidence/]]: Evidence for the positive dyadic density theorem and its consequence
+for Problem 260.
 
 ***

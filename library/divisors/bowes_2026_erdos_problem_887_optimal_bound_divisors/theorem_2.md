@@ -5,7 +5,7 @@ desc: |
   Bowes claims finiteness for monic rational quadratics of nonzero
   discriminant taking integral square values at six fixed rationals.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T03:05:59Z
 ---
 
 ***
@@ -29,7 +29,13 @@ unrefereed strong Bombieri–Lang theorem. In Lean, `upstreamStrongBL` uses
 
 **Read status.** Claims checked. Read the statement, the application to
 integral sections in Section 6 and the Lean conclusion on 2026-12-20.
-The geometric argument and its inputs were not verified.
+The
+[[divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/evidence/verify/replay_receipt|kernel replay]]
+of 2026-12-22 covers the dependencies of the three divisor bounds.
+`Erdos887Verification.six_polynomials` is a separate declaration.
+The three targets omit this statement and the
+[[divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/evidence/verify/statement_fidelity/grade|graded statement review]]
+does not cover it.
 
 **Bears on.** This supplies the
 [[divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/theorem_1|upper bound in Theorem 1]]

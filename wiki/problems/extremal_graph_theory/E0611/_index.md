@@ -2,15 +2,15 @@
 name: problems/extremal_graph_theory/E0611
 title: Problem 611
 desc: |
-  Asks whether large maximal cliques force small transversals. Cinna Davis
-  claims linear counterexamples for every fixed $0<c<1$ and a linear
-  threshold $k_c(n)$ for every such $c$.
+  For each fixed $0<c<1$, maximal cliques of size at least $cn$ can
+  require a linear transversal. The threshold $k_c(n)$ is linear too.
 tags:
 - Graph theory
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 611
@@ -33,11 +33,11 @@ Similarly, estimate for $c>0$ the minimal $k_c(n)$ such that if every maximal
 clique in $G$ has at least $k_c(n)$ vertices then $\tau(G)<(1-c)n$.
 
 **Formulation.** The erdosproblems.com wording as accessed 2026-09-19 (no
-last-edited date shown). A maximal clique is what the 1992 paper calls a clique,
-"a complete subgraph maximal under inclusion and having at least two vertices"
-(p. 279); under the hypotheses here every maximal clique has at least two
-vertices anyway, so $\tau(G)$ is the paper's $\tau_C(G)$, and $n$ is the number
-of vertices. There are two questions, both specializations of the paper's
+last-edited date shown). Here $n$ is the number of vertices. We follow the
+1992 paper, which calls a clique "a complete subgraph maximal under inclusion
+and having at least two vertices" (p. 279). Thus $\tau(G)$ is the paper's
+$\tau_C(G)$. The distinction at isolated vertices is discussed below.
+There are two questions, both specializations of the paper's
 Problem 2, quoted from [EGT92], p. 280: "Suppose that each clique of $G$ has at
 least $k=k(n)$ vertices. Which value of $k(n)$ insures that $\tau_C(G)$ is less
 than $n-cn$ (for some absolute constant $c$), or is $o(n)$ or $O(n^\alpha)$ for
@@ -49,19 +49,17 @@ $n-cn$ clause, as a function of $n$ for fixed $c$. The graphs problem collection
 page erdosproblems.com links states the first question in the same words with
 Erdős's 1994 collection as its source.
 
-**Status.**
+**Status.** No.
 [[problems/extremal_graph_theory/E0611/claims/2026_12_11_davis|Cinna Davis]]
-claims a negative answer. For each $0<c<1$ and every sufficiently large
-$n$, the claimed examples have all maximal cliques of size at least $cn$
-and $\tau(G)\ge\delta_c n$ for a constant $\delta_c>0$. Davis also claims
-$k_c(n)=\Theta_c(n)$, leaving the sharp constant open.
+gives examples for each fixed $0<c<1$ and every sufficiently large $n$
+with all maximal cliques of size at least $cn$ and $\tau(G)\ge\delta_c n$
+for a constant $\delta_c>0$. For the second question Davis proves
+$k_c(n)=\Theta_c(n)$ for every fixed $0<c<1$. The sharp constant remains
+open.
 
 **Source.** [erdosproblems.com/611](https://www.erdosproblems.com/611),
-accessed 2026-09-19: the problem page (OPEN,
-the erdosproblems.com label for a statement that no finite computation can
-settle; no last-edited date shown; source keys [EGT92], [Er94], [Er99];
-commentary citing Problem 610 and the graphs problem collection's entry), its
-empty discussion thread and its empty proof-claim tab. Cite as: T. F. Bloom,
+accessed 2026-09-19. The page cites [EGT92], [Er94], [Er99], Problem 610
+and the graphs problem collection's entry. Cite as: T. F. Bloom,
 Erdős Problem #611, https://www.erdosproblems.com/611, accessed 2026-09-19.
 
 **References.**
@@ -124,9 +122,9 @@ Erdős Problem #611, https://www.erdosproblems.com/611, accessed 2026-09-19.
   [[../library/extremal_graph_theory/cooper_et_al_2016_optimal_size_clique_transversals_chordal_graphs/_index|cooper_et_al_2016_optimal_size_clique_transversals_chordal_graphs]].
 
 **Formalization.**
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/611.lean)
-states both questions. The Lean project maintained by Hong Haomiao claims
-both answers in
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/2c4d229408b25c2df6e2ac43e42d3b95bfbf8d8a/FormalConjectures/ErdosProblems/611.lean)
+states both questions. The Lean project maintained by Hong Haomiao proves
+the negative answer and the threshold estimate for $0<c<1$ in
 [[../library/extremal_graph_theory/hong_2026_erdos_611_lean/erdos_611_all_targets|JSP496.erdos_611_all_targets]].
 
 ## Current assessment
@@ -145,9 +143,32 @@ The
 uses a feature of the first construction at $c=1/2$. The complement of the
 clique example has a bounded number of independent parts. Davis arranges
 copies on a fixed hypergraph to obtain other examples with all maximal
-cliques of size at least $\epsilon_c n$ but $\tau(G)>(1-c)n$. This would
-rule out every sublinear threshold. The linear upper bound follows already
+cliques of size at least $\epsilon_c n$ but $\tau(G)>(1-c)n$. This
+rules out every sublinear threshold. The linear upper bound follows already
 from Erdős, Gallai and Tuza.
+
+**Isolated vertices.** The Lean size condition counts singleton maximal
+cliques, while its transversal number ignores them. The paper omits them
+from both tests. The two size conditions differ on a triangle with one
+isolated vertex. They give the same threshold for $n>0$ and $0<c<1$.
+Indeed, in any counterexample under the paper's convention there is an
+edge. Delete all $r$ isolated vertices and replace a remaining vertex $v$
+by a clique of $r+1$ vertices with the same outside neighbors as $v$.
+Every maximal clique meeting this block contains it, and those avoiding
+it are unchanged. Thus no clique counted by the paper shrinks. A
+transversal can replace $v$ by any one copy, and conversely can replace
+all selected copies by $v$. The new graph has the same order and
+transversal number and satisfies the Lean size test. The reverse
+implication is immediate. The same argument transfers the first question.
+
+**Boundary cases.** For $c=1$, only a complete graph or an edgeless graph
+can satisfy the paper's size condition in the first question. For $c>1$
+only the edgeless graph can. All have $\tau(G)\le1$. In the second
+question, for $c\ge1$ and $n>0$, the edgeless graph passes every size
+test under the paper's convention but fails $\tau(G)<(1-c)n$. There is
+no such threshold. Under the Lean size test the complete graph defeats
+every $k\le n$ and $n+1$ works vacuously. These cases lie outside the
+formal growth estimate.
 
 **The question (erdosproblems.com formulation of 2026-09-19).** The
 commentary attributes the problem to Erdős, Gallai and Tuza
@@ -157,9 +178,8 @@ $\tau(G)\le n-(kn)^{1/2}$ when every clique has at least $k$ vertices; it
 credits Bollobás and Erdős with $\tau(G)=1$ once every maximal clique has at
 least $n+3-2\sqrt n$ vertices, a threshold it calls best possible; and it
 points to Problem 610 and to the graphs problem collection's entry. The
-thread and the proof-claim tab are empty; the community database record says
-open. Two erdosproblems.com-versus-source details, recorded as commentary items
-and not affecting the standing: erdosproblems.com's clique size of at least $k$
+thread and proof-claim tab were empty on 19 September 2026. Two details
+differ from the cited sources. The erdosproblems.com size of at least $k$
 is the paper's "more than $k$ vertices" with the hypothesis $n\ge k+2$ and the
 $5$-cycle exception (Theorem 2, below), and erdosproblems.com's $n+3-2\sqrt n$
 is printed in the paper as $n+3-\lceil2\sqrt n\rceil$.
@@ -271,10 +291,9 @@ equals $\tau(G)$ whenever every maximal clique has at least two vertices.
   Proposition 9; for chordal $G$ with $r(G)\ge cn\ge4$ this is below $(1-c)n$
   when $c\le5/7$, a constant fraction and no sublinear bound.
 
-**Search scope.** The two statements and proof outlines in Davis's
-collection, the announcement in issue 830 and the Lean targets and final
-declarations were read on 2026-12-20. Neither proof was verified here.
-The earlier search covered the following sources.
+**Search scope.** The search covered the two statements and proof outlines
+in Davis's collection, the announcement in issue 830, the Lean targets
+and final declarations and the following sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab,
   accessed 2026-09-19; the formal-conjectures repository (main, 2026-09-19; no
@@ -305,9 +324,9 @@ The two consequences of Theorem 2 above are elementary and unreviewed.
 ## Known results
 
 - [[problems/extremal_graph_theory/E0611/claims/2026_12_11_davis|Davis (2026)]]
-  claims that graphs with all maximal cliques of size at least $cn$ can
-  require a linear transversal and that $k_c(n)=\Theta_c(n)$ for each
-  fixed $0<c<1$.
+  gives graphs with all maximal cliques of size at least $cn$ that require
+  a linear transversal, and proves $k_c(n)=\Theta_c(n)$ for each fixed
+  $0<c<1$.
 - [[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/problem_2|Erdős--Gallai--Tuza 1992, Problem 2]]:
   the question in the paper's words, with its remark (p. 280) that "no upper
   bounds on $k(n)$ are known as sufficient conditions insuring a small

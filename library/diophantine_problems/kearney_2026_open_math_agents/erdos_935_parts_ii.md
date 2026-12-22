@@ -3,9 +3,9 @@ name: diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_ii
 title: "Erdos935.erdos_935.parts.ii: Kearney's port of Veljjanoski's proof"
 desc: |
   Kearney adapts Veljjanoski's Lean proof of the infinite limsup for
-  every block of at least three consecutive integers.
+  every fixed block length of at least three.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -21,7 +21,7 @@ Steven Kearney, with OpenAI Codex,
 Apache-2.0 for the package. The release's `Pell-LICENSE` gives MIT for
 Daniel Veljjanoski's proof.
 
-For every integer $\ell\ge2$ and real $C$, Kearney states that
+For every integer $\ell\ge2$ and real $C$, Kearney proves that
 $Q_2(n(n+1)\cdots(n+\ell))>Cn^2$ for arbitrarily large positive integers
 $n$, where $Q_2$ denotes the largest powerful divisor.
 
@@ -35,9 +35,13 @@ Then $8y^2\,3^{k+1}$ is a powerful divisor of the first three factors.
 Cubing $x+y\sqrt8$ repeatedly provides arbitrarily large $k$. This part
 does not use abc.
 
-**Read status.** Claims checked. The statements and the Pell construction
-in the package were read on 2026-12-20. No proof was rebuilt or verified
-here.
+**Read status.** Proof verified for part (ii) in `palomar935`. The
+statements and the Pell construction were read on 2026-12-20. The
+[[diophantine_problems/kearney_2026_open_math_agents/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 covers Kearney's adaptation. The
+[[diophantine_problems/kearney_2026_open_math_agents/evidence/verify/statement_fidelity/grade|graded statement review]]
+checks that exceeding each bound arbitrarily far out is equivalent to
+infinite limsup.
 
 ## Bears on
 

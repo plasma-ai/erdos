@@ -4,14 +4,16 @@ title: Problem 143
 desc: |
   Asks whether a countably infinite set $A\subset(1,\infty)$ with
   $\lvert kx-y\rvert\ge1$ for all distinct $x,y\in A$ and all integers $k\ge1$
-  must be sparse.
+  must be sparse. Its logarithmic density is zero, but even a rational
+  set can have divergent $\sum_{x\in A}1/(x\log x)$.
 tags:
 - Primitive sets
-status: claimed
+status: solved
 claim: answered
 parts: [convergence, log_density]
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Problem 143
@@ -53,11 +55,12 @@ outright by Besicovitch's sets (see The logarithmic-density theorem below), so
 that reading adds no open question. The page's parts are `convergence`, the
 first displayed assertion, and `log_density`, the second.
 
-**Status.** Claimed: Koukoulopoulos, Lamzouri and Lichtman's preprint claims the
-$o(\log n)$ bound, and Apicella's manuscript claims a set for which
-$\sum_{x\in A}1/(x\log x)$ diverges; both are pending partial claims. The
-erdosproblems.com label was OPEN (page last edited 24 April 2026; its
-proof-claims tab carries one claim, listed there as full).
+**Status.** No to convergence, yes to the $o(\log n)$ bound.
+[[problems/divisors/E0143/claims/2026_10_02_apicella|Mattia Apicella]]
+constructs a rational set for which $\sum_{x\in A}1/(x\log x)$ diverges.
+[[problems/divisors/E0143/claims/2025_02_13_koukoulopoulos_lamzouri_lichtman|Koukoulopoulos, Lamzouri and Lichtman]]
+prove that every set satisfying the hypothesis has zero upper logarithmic
+density.
 
 **Source.** [erdosproblems.com/143](https://www.erdosproblems.com/143), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #143,
@@ -94,9 +97,9 @@ in two parts, `erdos_143.parts.i`, the vanishing of the lower asymptotic
 density, and `erdos_143.parts.ii`, the convergence of $\sum 1/(x\log x)$,
 both `research open` in the file at the linked commit of 18 September 2026
 (accessed 2026-10-07); the $o(\log n)$ assertion is left there as a comment. The
-Lean project of the pending claim, which proves the negation of the
-convergence part for an explicit rational set, is linked from its claim page;
-this corpus has not built it.
+[[problems/divisors/E0143/claims/2026_10_02_apicella|claim page for Apicella]]
+links his Lean project for the rational counterexample. It has not been
+built or audited here.
 
 ## Current assessment
 
@@ -119,41 +122,47 @@ $\lvert A\cap[1,x]\rvert/x\to0$ when $A$ is linearly independent over
 $\mathbb{Q}$, and in later papers asked for quantitative forms, down to
 Behrend's rate.
 
-**The logarithmic-density theorem.** The pending partial claim
-[[problems/divisors/E0143/claims/2025_02_13_koukoulopoulos_lamzouri_lichtman|the
-logarithmic-density theorem]] of Koukoulopoulos, Lamzouri and Lichtman (2025)
-gives the second estimate for every set satisfying the hypothesis, and with it
-$\liminf\lvert A\cap[1,x]\rvert/x=0$; the erdosproblems.com remarks credit the
-paper with this partial resolution. The full density need not tend to $0$
-without Haight's hypothesis: a primitive set of integers above $1$ satisfies the
-hypothesis, and Besicovitch (Math. Ann. 110 (1934), 336--341) constructed
+**The logarithmic-density theorem.** In
+[[../library/divisors/koukoulopoulos_2025_erdos_s_integer_dilation_approximation_problem/theorem_1|Theorem 1]]
+of [KLL25], Koukoulopoulos, Lamzouri and Lichtman show that if a discrete set of
+positive reals has positive upper logarithmic density, then for every
+$\varepsilon>0$ there are distinct $\alpha,\beta$ in the set and a
+positive integer $n$ with $\lvert n\alpha-\beta\rvert<\varepsilon$. Here $k=1$
+makes $A$ discrete and tolerance $1$ is forbidden. Thus
+
+$$
+\limsup_{x\to\infty}\frac1{\log x}
+\sum_{a\in A\cap[1,x]}\frac1a=0.
+$$
+
+The strict cutoff in the question only decreases the sum. Partial
+summation also gives $\liminf_{x\to\infty}\lvert A\cap[1,x]\rvert/x=0$,
+since a positive lower density would force reciprocal mass of order
+$\log x$. The full density need not tend to $0$ without Haight's
+linear independence hypothesis. Every primitive set of integers above
+$1$ satisfies the spacing condition. Besicovitch (Math. Ann. 110
+(1934), 336--341) constructed
 primitive sets of upper density above $1/2-\epsilon$ for every $\epsilon>0$, as
 the Koukoulopoulos--Lamzouri--Lichtman introduction and Erdős's note [Er35]
 recall.
 
-**The rational counterexample.** The pending partial claim
-[[problems/divisors/E0143/claims/2026_10_02_apicella|Apicella's rational
-counterexample]] (a manuscript of 2 October 2026 with a Lean project, posted as
-a forum proof claim on 2026-10-03, with no reviewer recorded) asserts that the
-first sense fails: an explicit countable set of rationals in $[2,\infty)$
-satisfies the hypothesis while $\sum 1/(a\log a)$ diverges. The forum lists it
-as a full proof claim, and on the thread the author asked what was thought
-missing for a full solution; this page records it as the claim that settles the
-convergence part. If it stands, the two displayed assertions have opposite
-answers, so a set satisfying the hypothesis can be far denser than a primitive
-set of integers in the sense of the first sum while still obeying the
-logarithmic estimate, and the problem's headline question has a yes in the
-logarithmic sense and a no in the convergence sense. With the two displayed
-assertions as the page's parts, the two pending partial claims together settle
-both, so the derived standing is `claimed` with claim `answered`; it becomes
-`solved` only when both claims are accepted.
+**The rational counterexample.**
+[[problems/divisors/E0143/claims/2026_10_02_apicella|Apicella's Theorem 1.2]]
+gives a countably infinite $A\subset\mathbb Q\cap[2,\infty)$ with no
+finite accumulation point. Each member has the form $m+\eta$ for an
+integer $m$ and $0<\eta\le m^{-12}/2$. Apicella selects finite primitive
+sets of integers in allowed residue classes and shifts their multiples
+slightly to the right. The choice of shift preserves the required gap
+for both orders of each pair and every multiplier. After $R$ rounds
+the finite set $F_R$ has
 
-**Scope of this assessment.** Search scope: the problem page and its
-proof-claims thread. This page rests on Apicella's theorem, construction outline
-and verification section, not on the rest of its manuscript, and its Lean
-project is not built here; for the Koukoulopoulos--Lamzouri--Lichtman paper it
-rests on the library card and the arXiv record. No independent review of either
-argument is recorded.
+$$
+\sum_{a\in F_R}\frac{1}{a\log a}\ge \frac{R}{576}.
+$$
+
+Each round keeps every earlier point. The sum therefore diverges on
+their union, even though this same set obeys the $o(\log n)$ bound.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material

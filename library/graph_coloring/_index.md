@@ -3,7 +3,7 @@ name: graph_coloring
 title: "Graph Coloring"
 desc: "Sources filed under Graph Coloring, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T09:29:22Z
 ---
 
 # Graph Coloring
@@ -83,8 +83,11 @@ k-colorable, and applies this to independent sets in relations.
 [[graph_coloring/bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs/_index|bucic_2020_intersection_spectrum_3_chromatic_intersecting_hypergraphs/]]: Bucić, Glock, and Sudakov lower-bound the number of distinct intersection
 sizes, with the exact arXiv artifact distinguished from the publication.
 
-[[graph_coloring/chen_2026_formalized_disproof_erdos_problem_740_lean_4/_index|chen_2026_formalized_disproof_erdos_problem_740_lean_4/]]: Ying Chen formalizes Land's counterexample using a graph of injective
-sequences ordered by extension.
+[[graph_coloring/chan_2026_zigzag_conjecture_chromatic_number/_index|chan_2026_zigzag_conjecture_chromatic_number/]]: Chan claims both bounds in the Zigzag Conjecture for the chromatic
+number of $G(n,1/2)$, revising the QRS paper by ChatGPT and Chan.
+
+[[graph_coloring/chen_2026_formalized_disproof_erdos_problem_740_lean_4/_index|chen_2026_formalized_disproof_erdos_problem_740_lean_4/]]: Ying Chen formalizes the negative answer to Problem 740 by Johan Land's
+method of ordering injective sequences by extension.
 
 [[graph_coloring/cherkashin_2020_regular_behavior_maximal_hypergraph_chromatic_number/_index|cherkashin_2020_regular_behavior_maximal_hypergraph_chromatic_number/]]: Proves Alon's conjecture that m(n,r)/r^n converges for each fixed n, where
 m(n,r) is the least edge count of a non-r-colorable n-uniform hypergraph.
@@ -246,17 +249,17 @@ Gimbel.
 families whose large sets span boundedly many points, verifying it up to ten
 such points.
 
-[[graph_coloring/hodor_et_al_2026_proof_gyarfas_sumner_conjecture/_index|hodor_et_al_2026_proof_gyarfas_sumner_conjecture/]]: Hodor, Illingworth, Micek and Steiner claim a uniform chromatic bound
+[[graph_coloring/hodor_et_al_2026_proof_gyarfas_sumner_conjecture/_index|hodor_et_al_2026_proof_gyarfas_sumner_conjecture/]]: Hodor, Illingworth, Micek and Steiner prove a uniform chromatic bound
 for finite graphs of bounded clique number excluding a fixed induced tree.
 
-[[graph_coloring/hong_2026_erdos_problem_738_de_bruijn_erdos_compactness_bridge/_index|hong_2026_erdos_problem_738_de_bruijn_erdos_compactness_bridge/]]: Hong's development applies the finite Gyárfás–Sumner claim and coloring
+[[graph_coloring/hong_2026_erdos_problem_738_de_bruijn_erdos_compactness_bridge/_index|hong_2026_erdos_problem_738_de_bruijn_erdos_compactness_bridge/]]: Hong's development applies the finite Gyárfás–Sumner theorem and coloring
 compactness to triangle-free graphs of infinite chromatic number.
 
 [[graph_coloring/howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph/_index|howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph/]]: Howe, Huffman, Kohlmeyer and Kruer claim vanishing interval probabilities
-for the ordinary chromatic number of $G(n,1/2)$ on every scale $n^d$ with
-$0<d<1/4$.
+for the chromatic number of $G(n,1/2)$ on every scale $n^d$ with
+$0<d<1/4$, but the conditional mean on p. 9 is incorrect.
 
-[[graph_coloring/howe_et_al_2026_zfc_counterexample_taylor_conjecture_finite_subgraphs/_index|howe_et_al_2026_zfc_counterexample_taylor_conjecture_finite_subgraphs/]]: Howe, Huffman, Kohlmeyer and Kruer claim a graph of chromatic number
+[[graph_coloring/howe_et_al_2026_zfc_counterexample_taylor_conjecture_finite_subgraphs/_index|howe_et_al_2026_zfc_counterexample_taylor_conjecture_finite_subgraphs/]]: Howe, Huffman, Kohlmeyer and Kruer construct a graph of chromatic number
 $\aleph_1$ such that every graph whose finite subgraphs occur in it
 has chromatic number at most the continuum.
 
@@ -342,8 +345,9 @@ k=6,7,8.
 [[graph_coloring/petkov_2026_full_sequence_chromatic_cochromatic_gap/_index|petkov_2026_full_sequence_chromatic_cochromatic_gap/]]: Proves an explicit n/(log n)^3 lower bound for the gap along all integers,
 with public kernel verification reported for the uniform theorem.
 
-[[graph_coloring/phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/_index|phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/]]: Phal and Gemini claim finite graphs of arbitrarily large chromatic number
-in which the vertices of every cycle induce a $3$-colorable graph.
+[[graph_coloring/phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/_index|phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/]]: Phal and Gemini prove that finite graphs can have arbitrarily large
+chromatic number while the vertices of every odd cycle induce a
+$3$-colorable graph.
 
 [[graph_coloring/radhakrishnan_2000_improved_bounds_algorithms_hypergraph_coloring/_index|radhakrishnan_2000_improved_bounds_algorithms_hypergraph_coloring/]]: Proves that for large n every n-uniform hypergraph with at most
 0.7 sqrt(n/ln n) 2^n edges is two-colorable, with fast algorithms finding
@@ -403,6 +407,7 @@ Explicit links to this subject's problems support these cross-references.
 - [[additive_combinatorics/davis_2026_solved_conjectures/_index|davis_2026_solved_conjectures]]
   - [[../wiki/problems/graph_coloring/E0075/_index|E0075]]
   - [[../wiki/problems/graph_coloring/E0917/_index|E0917]]
+  - [[../wiki/problems/graph_coloring/E1032/_index|E1032]]
 - [[discrete_geometry/alexeev_2026_short_proofs_combinatorics_probability_number_theory/_index|alexeev_2026_short_proofs_combinatorics_probability_number_theory]]
   - [[../wiki/problems/graph_coloring/E1091/_index|E1091]]
 - [[discrete_geometry/erdos_1981_applications_graph_theory_combinatorial_methods_number/_index|erdos_1981_applications_graph_theory_combinatorial_methods_number]]

@@ -2,10 +2,10 @@
 name: additive_bases/fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/theorem_1
 title: "Theorem 1: a prescribed positive logarithmic limit"
 desc: |
-  Fang claims that for any $c>0$ one infinite set of positive integers
+  Fang proves that for any $c>0$ one infinite set of positive integers
   has ordered two-sum count asymptotic to $c\log n$ for all large $n$.
 created: 2026-12-20T02:33:19Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T03:05:59Z
 ---
 
 ***
@@ -30,20 +30,38 @@ contributions. The main term comes from convolving the weight
 $w(x)=\sqrt{c\log(2+x)/(\pi x)}$ with itself. Its leading coefficient uses
 $\int_0^1(t(1-t))^{-1/2}\,dt=\pi$.
 
-**Lean statement.** In the registered MathLab source, `Erdos66.lean` derives
+**Lean proof.** In the registered MathLab source, `Erdos66.lean` derives
 `prescribed_ordered` from `grids`, `Experiment.limit` and `Experiment.far`.
 The construction in Appendix A.4, p. 20, takes an ultrafilter limit of
-finite choices. Each error bound concerns only a finite prefix. In
-`FormalConjectures/ErdosProblems/66.lean`, `Erdos66.prescribed_sumRep`
-states this same limit with infinitude and positivity explicit. The file
-identifies the indicator convolution with the ordered count and takes $c=1$
-to conclude `Erdos66.erdos_66`.
+finite choices. In `Compact.lean`, `prefix_compactness` passes each error
+bound to the limit because it concerns only a finite prefix.
 
-**Read status.** Claims checked on 2026-12-20. The statement was checked
-against p. 1, with the outline, Section 8 and parts of Appendix A read for the
-argument. The count definitions, final declarations and selected steps in
-`Construction.lean` and `ExperimentLimit.lean` were read. The estimates
-were not verified and the development was not built or replayed here.
+The six registered theorems belong to the namespace `Erdos66`.
+In `Erdos66.lean`, `prescribed_ncard` gives the limit above with
+infinitude explicit. In `FormalConjectures/ErdosProblems/66.lean`,
+`sumRep_eq_ncard` identifies the indicator convolution with $r_A(n)$
+for every set of naturals and every natural $n$, including zero.
+Only $n+1$ ordered pairs can contribute. Thus `prescribed_sumRep`
+gives the same prescribed limit for the convolution. Its specialization
+at $c=1$ proves `erdos_66`, which asks only for some nonzero limit.
+
+The remaining targets in `Erdos66.lean` give any prescribed positive
+limit for unordered pairs. Write $D_A(n)=1$ if $n=2a$ for some $a\in A$
+and $D_A(n)=0$ otherwise. The count in `prescribed_unordered`, for
+$a\le b$, is $(r_A(n)+D_A(n))/2$. The count in `prescribed_strict`,
+for $a<b$, is $(r_A(n)-D_A(n))/2$. Each assertion allows its own set of
+positive integers. The ordered result at $2c$ gives either limit $c$.
+
+**Read status.** Proof verified for all six Lean targets. On 2026-12-22
+Plasma AI rebuilt the registered source on Lean `v4.35.0`. Comparator
+accepted the solution against `Challenge.lean` and the
+[[additive_bases/fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/evidence/verify/replay_receipt|kernel replay]]
+checked each theorem's full dependency closure. The
+[[additive_bases/fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/evidence/verify/statement_fidelity/grade|graded statement review]]
+confirms that both prescribed ordered limits cover Theorem 1. The paper's
+statement was checked against p. 1, with the outline, Section 8 and parts
+of Appendix A read for the argument. The separate almost sure proof in
+the main text was not verified.
 
 **Bears on.**
 

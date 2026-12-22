@@ -2,11 +2,10 @@
 name: set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/theorem_1_2
 title: "Theorem 1.2 (p. 2): for every uncountable kappa a linear triple system of chromatic number exactly kappa, with at most 2^(2^mu) vertices when kappa = mu^+"
 desc: |
-  Li's claimed exact linear calibration: every uncountable cardinal kappa is
-  the chromatic number of some linear triple system, and when kappa is the
-  successor of mu the system can be taken with at most 2^(2^mu) vertices.
+  Li constructs a linear triple system of each uncountable chromatic
+  number, with at most $2^{2^\mu}$ vertices for chromatic number $\mu^+$.
 created: 2026-10-08T17:32:36Z
-updated: 2026-10-08T17:32:36Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
@@ -17,16 +16,13 @@ Chromatic number is the weak chromatic number (no monochromatic edge), and
 a triple system is linear when two distinct edges share at most one vertex
 (pp. 3--4). The argument is in ZFC.
 
-**Theorem 1.2** (p. 2, quoted). "For every uncountable cardinal $\kappa$
-there is a linear triple system $L_\kappa$ with $\chi(L_\kappa)=\kappa$. If
-$\kappa=\mu^+$, then $L_\kappa$ may be chosen with
-$|V(L_\kappa)|\leq 2^{2^\mu}$."
+**Theorem 1.2** (p. 2). There is a linear triple system of weak
+chromatic number exactly $\kappa$ for each uncountable cardinal
+$\kappa$. When $\kappa=\mu^+$ one can achieve this on at most
+$2^{2^\mu}$ vertices.
 
 In the body the successor case is Theorem 6.14 (p. 19), for $\kappa=\mu^+$
 with $\mu$ infinite, and the general case is Corollary 6.16 (p. 19).
-
-The paper is a v1 preprint and the result is the author's claim; it has
-not been refereed.
 
 ## Proof pointer
 
@@ -40,8 +36,9 @@ monotonicity (Lemma 6.2, p. 15) gives the property for fewer than $\kappa$
 colours. A transfinite recursion over $R$ levels of size $\Lambda$
 (Lemma 6.9, p. 17) installs many
 disjoint labelled copies of this graph for every admissible reservoir of
-earlier vertices and adds triples joining each labelled edge to an apex in
-the reservoir set of its label. Lemma 6.10 (p. 17) proves linearity,
+earlier vertices. For each edge whose label has a nonempty reservoir
+set, the construction joins the edge to an apex in that set. Within
+one copy the apexes are distinct. Lemma 6.10 (p. 17) proves linearity,
 Lemma 6.11 (p. 18) gives a colouring with $\kappa$ colours, and
 Lemmas 6.12 and 6.13 (pp. 18--19) show that a colouring with fewer than
 $\kappa$ colours leaves a monochromatic triple. The vertex count is
@@ -49,17 +46,32 @@ $R\cdot\Lambda=2^{2^\mu}$. For a limit $\kappa$, Corollary 6.16 takes the
 disjoint union of the systems $L_{\kappa_i}$ over uncountable successor
 cardinals $\kappa_i$ cofinal in $\kappa$ (Lemma 6.7, p. 16).
 
+**The use of Lemma 6.12.** A large color class $C_a$ has at least
+$\rho$ vertices. Lemma 6.12 states $X_{i_a}\subseteq C_a$ for the
+label assigned to each such class. That inclusion allows the empty set,
+in which case the construction gives no apex for the label. The proof
+on pp. 18–19 chooses $\rho$ points of $C_a$ outside one fixed rank
+color class for each large $a$. Lemma 6.13 uses those very witnesses.
+On the chosen copy every color is large, and one color $a$ sees an
+edge of every label. The edge of label $i_a$ then has its apex in
+$C_a$, giving a monochromatic triple.
+
 ## Read depth
 
-Claims checked: Theorem 1.2, Theorem 6.14 and Corollary 6.16 were read
-clause by clause on the printed pages. The construction and its lemmas were
-read but not checked, and the Erdős--Galvin--Hajnal input was not read in
-its source. Nothing here is independently reviewed.
+Proof verified for Theorem 1.2 through Theorem 6.14 and Corollary 6.16
+in the
+[[../wiki/problems/set_theory/E1177/claims/evidence/verify/whole_claim/_index|graded review for Problem 1177]].
+The review uses the proof of Lemma 6.12 as specified above. It checks
+the statement and application of the external labeling theorem.
 
 ## Dependencies
 
-External input named by the paper: Erdős, Galvin and Hajnal (1975),
-Definition 6.2 and Corollary 9.7 (property $P$ for $GS_2(\rho)$).
+Erdős, Galvin and Hajnal (1975),
+[[set_theory/erdos_1975_set_systems_having_large_chromatic_number/corollary_9_7|Corollary 9.7]],
+give property $P$ for $GS_n(\rho)$ for $1\le n<\omega$. Li's Appendix
+A.3 gives the narrower range $1<n<\omega$. Both cover $n=2$. For
+$0<\theta\le\mu$ one has $(2^\mu)^\theta=2^\mu$, so the threshold
+$\delta(\rho)$ is at least $\mu^+$, with equality allowed (p. 16).
 
 **Source.** Eric Li, A Resolution of Erdős Problems 593 and 1177:
 Obligatory Triple Systems and Exact Spectra, arXiv:2606.24882v1

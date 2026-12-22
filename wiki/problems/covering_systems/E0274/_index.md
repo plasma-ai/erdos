@@ -9,8 +9,9 @@ tags:
 - Covering systems
 status: claimed
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T07:29:40Z
 ---
 
 # Problem 274
@@ -57,6 +58,9 @@ subgroups.
 [[problems/covering_systems/E0274/claims/2026_12_16_heugh|Aydin Heugh]]
 claims a negative answer for all groups. His public announcement states
 the conclusion and two bounds, but access to the proof is restricted.
+[[problems/covering_systems/E0274/claims/2026_10_02_menon|Murali Menon's accepted partial result]]
+gives a negative answer for every solvable group. It leaves the
+general claim pending.
 
 **Source.** [erdosproblems.com/274](https://www.erdosproblems.com/274), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #274,
@@ -77,6 +81,9 @@ https://www.erdosproblems.com/274.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/274.lean).
+Menon's
+[[../library/group_theory/menon_2026_herzog_schonheim_solvable_groups/solvable_groups|two Lean theorems]]
+cover the index and cardinality statements for solvable groups.
 Heugh describes a partial Lean formalization in the restricted archive.
 
 ## Current assessment
@@ -135,24 +142,26 @@ a formalization of the abelian case of
 [[problems/covering_systems/E0274/claims/1986_09_01_berger_felzenbaum_fraenkel|Berger, Felzenbaum and Fraenkel's theorem]];
 conjectures.io keeps a live bounty whose one partial contribution of 19
 September 2026 says the general conjecture remains open, and it has no claim
-page because it asserts no new result. A machine-checked, unrefereed partial
-result is the Palomar registry entry `PALOMAR-2026-10-02-000004` (registered
-2 October 2026), Murali Menon's Lean 4 proof of the formal-conjectures statement
-with the hypothesis that $G$ is solvable added, finite or infinite $G$,
-developed with Claude and OpenAI Codex models; it is recorded as claimed on
-[[problems/covering_systems/E0274/claims/2026_10_02_menon|its claim page]].
-Its only review is automated, no human expert has reviewed it, its informal
-write-up is not public, and the only earlier solvable-case claim
-(arXiv:1901.10131) was withdrawn in 2019. This is a different work from the
-[[../library/group_theory/menon_2026_two_questions_g_harmonic_tuples/_index|coset-partition note]]
-on $A_5$. The Lean proof was neither built nor examined here.
+page because it asserts no new result.
+
+Murali Menon registered
+[[../library/group_theory/menon_2026_herzog_schonheim_solvable_groups/_index|his Lean 4 formalization]]
+with Palomar on 2 October 2026. It proves both conclusions for
+finite and infinite solvable groups. Menon credits Claude and
+OpenAI Codex with assistance. Plasma AI accepted the
+[[problems/covering_systems/E0274/claims/2026_10_02_menon|solvable case]]
+after [[../library/group_theory/menon_2026_herzog_schonheim_solvable_groups/evidence/verify/replay_receipt|kernel replay]]
+and a [[../library/group_theory/menon_2026_herzog_schonheim_solvable_groups/evidence/verify/statement_fidelity/grade|graded statement review]].
+The earlier solvable-case claim arXiv:1901.10131 was withdrawn
+in 2019. Menon's [[../library/group_theory/menon_2026_two_questions_g_harmonic_tuples/_index|note on $A_5$]]
+is a different work.
 
 For non-solvable groups,
 [[problems/covering_systems/E0274/claims/2026_12_04_le|Nguyen Vu Le's preprint]]
 claims the repeated-index conclusion through order $40319$ without assuming
 Menon's solvable case. The proof uses a finite computation and is only
-partly formalized. If both claims hold, a finite counterexample must be
-non-solvable and have order at least $40320$.
+partly formalized. If Le's claim holds, a finite counterexample
+must have order at least $40320$.
 
 Heugh's announcement places no restriction on group order or cell count.
 The search covered the sources cited here, including the public Zenodo
@@ -160,9 +169,10 @@ record on 20 December 2026. The proof files could not be read.
 
 ## Known Results
 
-By Margolis and Schnabel's Theorem A, a finite counterexample needs order
-at least $1440$. It must have at least eight cells, or at least eighteen
-if Itabe's bound holds.
+By Menon's result any finite counterexample must be nonsolvable.
+Margolis and Schnabel's Theorem A requires order at least $1440$.
+A counterexample must have at least eight cells, or at least
+eighteen if Itabe's bound holds.
 
 The author-recorded [[research/covering_prime_interfaces/finite_certificates|finite-certificate comparison]] specifies the relevant periodic or finite-set test and the additional condition needed for the full question. It supplies no new witness or resolution.
 
@@ -234,6 +244,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/group_theory/korec_znam_1977_disjoint_covering_groups_cosets/theorem_5|korec_znam_1977_disjoint_covering_groups_cosets / theorem_5]]
 - [[../library/group_theory/korec_znam_1977_disjoint_covering_groups_cosets/theorem_6|korec_znam_1977_disjoint_covering_groups_cosets / theorem_6]]
 - [[../library/group_theory/lettl_sun_2008_covers_abelian_groups_cosets/_index|lettl_sun_2008_covers_abelian_groups_cosets]]
+- [[../library/group_theory/menon_2026_herzog_schonheim_solvable_groups/_index|menon_2026_herzog_schonheim_solvable_groups]]
+- [[../library/group_theory/menon_2026_herzog_schonheim_solvable_groups/solvable_groups|menon_2026_herzog_schonheim_solvable_groups / solvable_groups]]
 - [[../library/group_theory/menon_2026_two_questions_g_harmonic_tuples/_index|menon_2026_two_questions_g_harmonic_tuples]]
 - [[../library/group_theory/sun_1990_finite_coverings_groups/_index|sun_1990_finite_coverings_groups]]
 - [[../library/group_theory/sun_1990_finite_coverings_groups/corollary_2|sun_1990_finite_coverings_groups / corollary_2]]

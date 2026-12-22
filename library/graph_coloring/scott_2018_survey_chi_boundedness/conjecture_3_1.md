@@ -6,7 +6,7 @@ desc: |
   the class of graphs with no induced copy of H has chromatic number bounded
   by a function of clique number; the survey records it as open for trees.
 created: 2026-10-08T17:04:21Z
-updated: 2026-10-08T17:04:21Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 ***
@@ -64,4 +64,6 @@ independently reviewed.
   Conversely, the problem's assertion for a tree $T$ gives the triangle-free
   case of the conjecture for $T$, since disjoint unions of finite
   triangle-free $T$-free graphs of growing chromatic number would form a
-  counterexample. The conjecture is open, so this settles nothing.
+  counterexample. The
+  [[graph_coloring/hodor_et_al_2026_proof_gyarfas_sumner_conjecture/gyarfas_sumner|finite theorem of Hodor, Illingworth, Micek and Steiner]]
+  supplies the bound for every finite tree.

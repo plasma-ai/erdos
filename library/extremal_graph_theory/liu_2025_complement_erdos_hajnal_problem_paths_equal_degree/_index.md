@@ -42,15 +42,25 @@ page equal to printed page. Provenance: 145,075 bytes, retrieved from arXiv
 non-exclusive distribution license (arXiv:2505.00523), every other right
 reserved.
 
-Read status: claims checked for the abstract, Problem 1.1 with its
-attribution, Theorems 1.2 and 1.3 (p. 1), Theorems 1.4 and 1.5 (p. 2), and
-the concluding remarks with Conjecture 4.1, Problem 4.2 and the reference
-list (p. 10), read clause by clause in the text layer and, for pp. 1--2, on
-the page images; the proofs (Section 2, pp. 2--6; Section 3, pp. 6--9; the
-appendix's proof of Lemma 3.3, pp. 10--14) were read for their structure
-only and not checked. Result pages:
-[[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_3|theorem_1_3]] and
-[[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_5|theorem_1_5]].
+**Read status.** Proof verified with local corrections for
+[[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_3|Theorem 1.3]].
+The
+[[../wiki/problems/extremal_graph_theory/E0816/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+and its
+[[../wiki/problems/extremal_graph_theory/E0816/claims/evidence/verify/whole_claim/grade|independent grade]]
+cover Problem 1.1, Theorem 1.3, the notation and all of §2 through
+the top of p. 6 of [v2](https://arxiv.org/pdf/2505.00523v2), including
+the two inputs from Chen and Ma. The result page gives the corrections
+to the counts, the small-case hypotheses and the $n=5$ estimate.
+
+Claims checked for the abstract, the attribution of Problem 1.1,
+Theorems 1.2 and 1.3 (p. 1), Theorems 1.4 and
+[[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_5|1.5]]
+(p. 2), and the concluding remarks with Conjecture 4.1, Problem 4.2
+and references (p. 10). These were read clause by clause in the text
+layer and on the page images for pp. 1–2. The even-order proof in §3
+(pp. 6–9) and the proof of Lemma 3.3 in the appendix (pp. 10–14) were
+read for structure only.
 
 ## Contents
 
@@ -88,22 +98,16 @@ only and not checked. Result pages:
 
 ## Compiled scope
 
-Statements at claims-checked depth for pp. 1--2 and 10; the proofs were read
-for structure only and nothing here is independently reviewed. A preprint with no journal
-record found; its results are recorded with that qualification.
-
-**Bears on.** [[../wiki/problems/extremal_graph_theory/E0816/_index|#816]]:
+**Bears on.** [[../wiki/problems/extremal_graph_theory/E0816/_index|#816]].
+Problem 1.1 gives the question with exactly $n^2+n+1$ edges and traces
+it to the Kalamazoo paper.
 [[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_3|Theorem 1.3]]
-(p. 1 = PDF p. 1, page image) states the modified Statement's answer for
-every $n\ge2$, in the strong form that $K_{n,n+1}$ is the unique extremal
-graph, covering the range $2\le n\le599$ left by Chen and Ma's Theorem 2
-(quoted here as Theorem 1.2); Problem 1.1 poses the erdosproblems.com question,
-with exactly $n^2+n+1$ edges, in different words and traces it to the Kalamazoo
-paper; a preprint result whose proof was not checked here, recorded with that
-qualification. The paper says nothing about $n=1$, where the page's
-literal-wording check lives.
+(p. 1) proves the modified Statement for every $n\ge2$ and identifies
+$K_{n,n+1}$ as the unique extremal graph. This includes the range
+$2\le n\le599$ outside Chen and Ma's Theorem 2, quoted as Theorem 1.2.
+The paper says nothing about $n=1$.
 [[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_5|Theorem 1.5]]
-(p. 2) concerns graphs on $2n$ vertices and is not the problem's statement.
+(p. 2) concerns graphs on $2n$ vertices and lies outside the question.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

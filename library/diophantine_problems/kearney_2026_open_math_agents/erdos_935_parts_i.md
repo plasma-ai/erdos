@@ -2,10 +2,10 @@
 name: diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_i
 title: "Erdos935.erdos_935.parts.i: a polynomial construction"
 desc: |
-  Kearney claims the eventual $n^{2+\varepsilon}$ bound using polynomials
+  Kearney proves the eventual $n^{2+\varepsilon}$ bound using polynomials
   with prescribed roots and an abc estimate for a fixed difference.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -20,7 +20,7 @@ Steven Kearney, with OpenAI Codex,
 `Solution.lean`, `Erdos935.erdos_935.parts.i`. The registry records
 Apache-2.0 for the package.
 
-For every real $\varepsilon>0$ and integer $\ell\ge1$, Kearney states that
+For every real $\varepsilon>0$ and integer $\ell\ge1$, Kearney proves that
 $Q_2(M)<n^{2+\varepsilon}$ for all sufficiently large integers $n$, where
 $M=n(n+1)\cdots(n+\ell)$ and $Q_2$ retains each full prime power of
 exponent at least two.
@@ -35,7 +35,7 @@ $$
 P(P-k)\mid\left(T\prod_{i=0}^{\ell}(X+i)\right)^m.
 $$
 
-`E935.shift` uses
+`E935.shift` uses the package's port of
 [[diophantine_problems/openai_2026_abc_conjecture_lean/abc|OpenAI's uniform-constant abc theorem]]
 at the fixed difference $k$. Applying this at $P(n)$, `transfer` obtains
 $n^D\ll(\operatorname{rad}(M)n^t)^{1+\delta}$ for every $\delta>0$.
@@ -43,9 +43,15 @@ Here the radical is the product of the distinct prime factors. `finish`
 uses $Q_2(M)\operatorname{rad}(M)^2\le M^2$ and takes $\delta$ small
 enough for the desired exponent.
 
-**Read status.** Claims checked. Both statements, the definition of
-`Erdos367.B`, the release outline and the cited steps in `Solution.lean`
-were read on 2026-12-20. The proofs and imports were not verified here.
+**Read status.** Proof verified for part (i) in `palomar935`. Both
+statements, the definition of `Erdos367.B`, the release outline and the
+cited steps in `Solution.lean` were read on 2026-12-20. The
+[[diophantine_problems/kearney_2026_open_math_agents/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 includes the proof of abc used by `Results.abcBound`.
+The
+[[diophantine_problems/kearney_2026_open_math_agents/evidence/verify/statement_fidelity/grade|graded statement review]]
+checks the strict bound with a threshold depending on $\varepsilon$
+and $\ell$.
 
 ## Bears on
 

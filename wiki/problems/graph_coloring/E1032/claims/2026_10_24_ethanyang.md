@@ -1,13 +1,12 @@
 ---
 name: problems/graph_coloring/E1032/claims/2026_10_24_ethanyang
-title: EthanYang's Lean proof that 4-critical graphs have minimum degree o(n)
+title: Ethan Yang's Conjectures.io submission on four-critical graphs
 desc: |
-  A Lean proof submitted to the bounty site Conjectures.io under the handle
-  EthanYang, verified and certified by Conjectures.io as its record states,
-  claims that every $4$-chromatic critical graph on $n$ vertices has minimum
-  degree $o(n)$, so the answer is no. It has not been replayed here, and the
-  claim is pending.
-authors: []
+  Ethan Yang's Lean submission to Conjectures.io claims a negative
+  answer. Conjectures.io reports verification and certification.
+  The submission remains pending here.
+authors:
+- Ethan Yang
 status: claimed
 claim: disproved
 scope: full
@@ -23,8 +22,16 @@ links:
 - url: https://conjectures.io/results/e76a593e-d1f7-4946-b724-a86f2b8ec5f8/solution/download
   kind: formalization
   date: 2026-10-26
+- url: https://github.com/ethn-y/erdos-1032/blob/2349e96aaf0e7e1cb1c1780e79df27e521c659b1/paper/Erdos-1032-Sparse-Coloring-Certificates.pdf
+  kind: preprint
+  date: 2026-11-28
+- url: https://github.com/ethn-y/erdos-1032/blob/2349e96aaf0e7e1cb1c1780e79df27e521c659b1/Erdos1032.lean
+  kind: formalization
+  date: 2026-11-28
+- url: https://github.com/ethn-y/erdos-1032
+  kind: code
 created: 2026-11-25T07:21:00Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 ***
@@ -91,13 +98,24 @@ reading of $\gg n$; its `IsKCritical` also asks that deleting any vertex lower
 the chromatic number, so its existence statement implies Conjectures.io's, and
 the refutation of Conjectures.io's statement refutes it too.
 
-**Claimant and postings.** The record credits the handle EthanYang, and no real
-name tied to it is public, so no author is listed. The Lean file names no
-author and declares no AI system; its section comments name source modules
-`Replay/Core.lean` to `Replay/Target.lean` and say that the shared source "is
-maintained by the lead". No write-up, repository or prize submission of the
-result was found on GitHub, Hexagon or the Justin Sun Prize awards repository,
-searched on 2026-11-25, so the record is the only posting.
+**Claimant and postings.** The record credits the handle EthanYang.
+The [author's README](https://github.com/ethn-y/erdos-1032/blob/30d2f072d1ddc611818a0ac16781d85c8996094a/README.md)
+names Ethan Yang and links the same
+[verification record](https://conjectures.io/results/e76a593e-d1f7-4946-b724-a86f2b8ec5f8).
+The submitted Lean file names no author and declares no AI system.
+Its section comments name source modules `Replay/Core.lean` to
+`Replay/Target.lean` and say that the shared source "is maintained
+by the lead".
+
+**Dating.** The Conjectures.io record dates the result to
+24 October 2026. Yang's
+[28 November commit](https://github.com/ethn-y/erdos-1032/tree/2349e96aaf0e7e1cb1c1780e79df27e521c659b1)
+includes his manuscript *Sparse certificates for non-three-colorability
+and the minimum degree of critical graphs* and a standalone Lean proof.
+The [standalone file](https://github.com/ethn-y/erdos-1032/blob/30d2f072d1ddc611818a0ac16781d85c8996094a/Erdos1032.lean)
+examined on 22 December 2026 has 81,846 bytes, imports `Statement`
+and ends with `Erdos1032.target`. The submitted file has 81,868 bytes,
+no imports and target `Bounty.target`.
 
 **Depends on.** No page of this wiki. The file has no import statement and,
 read as text, declares no axiom; its inputs are Lean core, Mathlib and
@@ -131,3 +149,7 @@ beyond those three, and a check that the target is the Statement answered no.
 There is no refereed publication. Bloom's catalog labeled the problem OPEN, and
 its erdosproblems.com proof-claims tab was frozen on 6 October 2026, before the
 submission.
+
+The [[problems/graph_coloring/E1032/claims/2026_12_21_davis|separate proof in Davis's collection]]
+settles the question. Its replay covers only the collection's
+quantitative bound. This submission remains pending.

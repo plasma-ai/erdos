@@ -6,7 +6,7 @@ desc: |
   planar points with integral pairwise distances, no three on a line
   and no four on a circle.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T03:53:47Z
 ---
 
 ***
@@ -26,15 +26,17 @@ without any hypothesis.
 
 ## Proof pointer
 
-In `Plane.lean` the proof specializes
-[[distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/rational_bound|the rational-distance bound]]
-by casting integers to rationals. This gives `integral_bound`, hence
-`eventually_impossible` with a threshold $N$. Taking $n=\max(N,4)$
+By
+[[distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/eventually_impossible|Erdos213.eventually_impossible]],
+some $N$ satisfies $\neg P(n)$ for every $n\ge N$. Taking $n=\max(N,4)$
 contradicts existence for every $n\ge4$.
 
-**Read status.** Claims checked against `Plane.lean` and the expanded
-statement in `Verify213.lean` on 2026-12-20. The deduction from the
-rational case was read. No proof was verified or replayed here.
+**Read status.** Proof verified for `Erdos213.erdos_213`. The
+[[distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 covers the full deduction. The
+[[distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/evidence/verify/statement_fidelity/grade|graded statement review]]
+of that day confirms the scope of the negation and its agreement
+with the universal question.
 
 **Bears on.**
 

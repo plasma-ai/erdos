@@ -8,10 +8,10 @@ desc: |
 tags:
 - Number theory
 - Factorials
-status: claimed
+status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-22T05:19:28Z
 ---
 
 # Problem 390
@@ -42,8 +42,7 @@ logarithm is natural: [EGS82] writes $\ln$, and every constant below is for
 the natural logarithm. For $n\le2$ no product of integers greater than $n$
 equals $n!$, so $f(n)$ is defined for $n\ge3$.
 
-**Status.** Shouqiao Wang's manuscript of July 2026 [Wan26] claims the answer
-yes, with
+**Status.** Yes. Shouqiao Wang [Wan26, Theorem 1.1] proves the formula with
 
 $$
 c=C_0=\frac{\sum_{r=1}^{13}\frac{1}{(r+1)(2r+1)}}{\sum_{p\le23}\frac{1}{p-1}}
@@ -57,9 +56,8 @@ Its lower bound is the thirteen-layer argument of Samuel Mausberg's note of
 May 2026 [Mau26], written with GPT-5.5 Pro, which states that
 $\liminf_{n\to\infty}(f(n)-2n)\log n/n\ge C_0$
 ([[problems/factorials_binomials/E0390/claims/2026_05_02_mausberg|claim page]]);
-its upper bound, a construction filling most of its 117 pages, is new. Neither
-work is refereed, and this repository has not checked either proof. Before
-them, Erdős, Guy and Selfridge [EGS82, Theorem 3] stated that $f(n)-2n$ has
+Wang supplies the matching upper bound. Erdős, Guy and Selfridge
+[EGS82, Theorem 3] stated that $f(n)-2n$ has
 exact order $n/\log n$
 ([[problems/factorials_binomials/E0390/claims/1982_01_01_erdos_guy_selfridge|claim page]]):
 their proof gives a lower constant arbitrarily close to $1/9$ and the upper
@@ -188,10 +186,10 @@ suits this particular cut and is no claim of global optimality. A commenter
 in the thread reported on 3 May 2026 that a standard check had found no
 issues.
 
-**The claimed answer.** Wang's manuscript [Wan26] was posted in the author's
+**The exact constant.** Wang's manuscript [Wan26] was posted in the author's
 GitHub repository on 18 July 2026, revised on 19 and 22 July, and submitted
 as a proof claim on erdosproblems.com on 19 July 2026. Its Theorem 1.1 (p. 3)
-claims that $f(n)=2n+C_0n/\log n+o(n/\log n)$. Its lower bound, Lemma 3.2
+proves that $f(n)=2n+C_0n/\log n+o(n/\log n)$. Its lower bound, Lemma 3.2
 (p. 10), is Mausberg's argument, after Lemma 3.1 (p. 9), which rules out
 every $M\le2n$ for large $n$; Theorem 1 of [EGS82] states this for $n>239$.
 Its upper bound, Theorem 10.3 (p. 115), states that for fixed $c>C_0$ and
@@ -205,18 +203,17 @@ fractionally, with smooth-number estimates and a Poisson–Dickman model, and
 turns the result into a set of distinct integers by local switches and a final
 rounding step. Appendix A (p. 116) says that the script checks the
 certificate's finitely many rational claims and none of the analytic steps.
-The manuscript says that the solution was found by GPT-5.6. Since the claimed
-constant is the thirteen-layer bound itself, the claim implies that this cut
-is sharp, which Mausberg's note leaves open. The external Lean development
-under Formalization above is meant to prove the same theorem; this repository
-has not built it.
+The manuscript says that the solution was found by GPT-5.6. The matching upper
+bound shows that Mausberg's thirteen-layer obstruction is sharp.
+The separate Lean development concerns the same theorem.
 
-**Remaining gaps.** Whether the limit exists, and whether it equals $C_0$,
-rests on the upper bound of [Wan26] and its Lean development, neither checked
-here. Without them, the sources state the order of magnitude, with
-$\liminf(f(n)-2n)\log n/n\ge C_0$ from [Mau26] and
-$\limsup(f(n)-2n)\log n/n\le1.7$ from [EGS82]; the search found no other
-improvement of either constant.
+**Reading the construction.** The fraction in (1.1) begins
+$0.15516494697830187268\ldots$. The longer decimal printed there
+has an incorrect final digit. At the first five scales the donors
+are $8,10,13,17,23$ from §5.2. The reference in §5.5 to (5.4)
+cannot apply at every scale. For $Q=16/3$ that interval contains
+no integer, but the prescribed $8$ satisfies $4Q/3<u\le3Q/2$,
+which puts the prime interval inside the required marker interval.
 
 **Search scope and read depth.** The status search of 2026-12-05 covered the
 erdosproblems.com problem page, thread and proof-claims tab as saved that day
@@ -233,8 +230,9 @@ MathSciNet, Google Scholar, Semantic Scholar (rate-limited), X. Read depth:
 p. 244 clause by clause, and the proof of Theorem 3 for its structure and
 constants, with p. 256 on the page image; [Mau26] and [Tao25] in full; of
 [Wan26], the statements of Theorem 1.1, Lemmas 1.2, 3.1 and 3.2, Theorem 10.3
-and Appendix A, not their proofs. No proof is independently reviewed in this
-repository.
+and Appendix A. The independent review of 22 December 2026 covers
+the full written argument and finite allocation, as detailed on
+[[problems/factorials_binomials/E0390/claims/2026_07_18_wang|Wang's claim page]].
 <!-- BEGIN problem library links -->
 
 ## Linked library material

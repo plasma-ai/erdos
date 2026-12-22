@@ -6,7 +6,7 @@ desc: |
   with a separation clause: for every r-coloring of the positive integers and
   every m there is an m-element set with FS(A) and FP(A) in one color.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-22T05:33:55Z
 ---
 
 ***
@@ -59,15 +59,16 @@ display `eq:separated-elements`), PDF p. 2; the deduction from the two
 principles is in `sections/02_framework.tex` lines 289--385 (PDF pp. 9--10).
 Read in the TeX source. The card records the provenance and
 the release's own attestations; no refereed publication, arXiv version or
-independent review is recorded here.
+independent review of the written proof is recorded here.
 
 **Read depth.** Claims checked: the definitions, the statement and the
 separation display were read clause by clause in the TeX source; the
 statements of Principles 2.3 and 2.4, Lemma 2.5 and Definitions 2.1--2.2 on
 which the deduction rests were read clause by clause as well. The deduction
 (pp. 9--10) and the proofs of the two principles (Sections 3--8, pp. 11--68)
-were read for their structure only; no step was checked. Nothing here is
-independently reviewed.
+were read for structure only. The separate
+[[ramsey_theory/xu_2026_hindman_sums_products_lean_4/hindman_finite_sums_products|Lean proof by Yao Xu]]
+verifies the common-color conclusion. Its statement omits (1.1).
 
 ## Proof pointer
 
@@ -161,16 +162,12 @@ Sections 5 and 4 of Alweiss's paper over $\mathbb{Q}$.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: this theorem is a
-  claimed affirmative answer to the whole problem, which asks for arbitrarily
-  large finite $A$ with all sums and products of distinct elements in one
-  color; the problem page records the question as open, with the case
-  $n=2$ for two colors, the pattern $\{x,x+y,xy\}$ and the rational analog
-  as the strongest results it lists. The claim is unverified here and the
-  page's status rests on acceptance evidence.
-- [[ramsey_theory/alweiss_2023_monochromatic_sums_products_over/conjecture_1_1|Alweiss, Conjecture 1.1]]:
-  the same statement, recorded there as open; the manuscript claims to prove
-  it.
-- [[ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/question_3_3|Hindman 1980, Question 3.3]]:
-  the case $m=k$ is a claimed affirmative answer to the question as posed
-  there.
+- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]] asks for the
+  common-color conclusion alone. The
+  [[../wiki/problems/ramsey_theory/E0172/claims/2026_10_06_openai|accepted claim]]
+  gives a witness for each finite size without any requirement on
+  the gaps between successive elements.
+- [[ramsey_theory/alweiss_2023_monochromatic_sums_products_over/conjecture_1_1|Alweiss, Conjecture 1.1]]
+  follows by taking $m=n$ for each $n\ge2$.
+- [[ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/question_3_3|Hindman 1980, Question 3.3]]
+  follows by taking $m=k$.

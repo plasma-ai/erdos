@@ -1,22 +1,18 @@
 ---
 name: ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/main_theorem_1
-title: "Main Theorem 1 (claimed): hereditary classes that are triangle-Ramsey for every finite number of colors but for no infinite cardinal"
+title: "Main Theorem 1: ordinary and induced hereditary counterexamples"
 desc: |
-  A forum-posted note claims two classes of finite graphs, one hereditary
-  under ordinary and one under induced subgraphs, each containing n-color
-  triangle-Ramsey graphs for every n, while no graph whose age (induced age,
-  for the induced class) lies in the class is triangle-Ramsey for an
-  infinite number of colors.
+  For each of the two subgraph relations there is a hereditary class
+  containing triangle-Ramsey graphs for every positive finite number of
+  colors. Every graph whose corresponding age lies in the class admits
+  an edge coloring with finitely many colors and no monochromatic triangle.
 created: 2026-10-08T15:32:56Z
-updated: 2026-10-08T15:32:56Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
 
 ## Statement
-
-This page records a claim: the statement of an unrefereed note whose proof
-has not been independently reviewed or checked here.
 
 Conventions (pp. 1--2). Graphs are simple, and a copy or subgraph is an
 ordinary (not necessarily induced) one unless stated otherwise. For a cardinal
@@ -56,9 +52,13 @@ on p. 2, Propositions 14 (p. 8) and 18 (p. 10). The version read, the revised
 note, is identified on the
 [[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/_index|source card]].
 
-**Read depth.** Claims checked: the statement and the conventions of
-pp. 1--2 were read clause by clause on the page images. The proofs were read
-for structure and not checked.
+**Read depth.** Proof verified. The
+[[../wiki/problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/report|review]]
+and
+[[../wiki/problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/grade|grade]]
+cover both classes and the application to Problem 638. The readers checked
+the statements and applications of the sparse Ramsey theorem and product
+compactness without checking the proofs of those external results.
 
 ## Proof pointer
 
@@ -84,16 +84,18 @@ $\kappa$ is infinite, $\chi(T(G))\le\kappa$, and
 
 ## Dependencies
 
-[[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/theorem_2|Theorem 2]] (the external input, through Proposition 5),
+[[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/theorem_2|Theorem 2]]
+(the sparse Ramsey input, through Proposition 5),
 [[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/lemma_4|Lemma 4]],
 [[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/proposition_9|Proposition 9]], and Lemmas 10--13 and 15--17 of the
-same paper.
+same paper. Lemma 12 uses
+[Tychonov's theorem](https://stacks.math.columbia.edu/tag/08ZU)
+for the product of copies of a finite discrete palette indexed by the
+vertices of the hypergraph. Each hyperedge is finite, so the condition
+that it use more than one color is closed.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0638/_index|Problem 638]]: the ordinary
-  part, if correct, answers no to the problem page's modified Statement,
-  which asks the question for families closed under taking subgraphs; the
-  induced part concerns the induced-subgraph variant that the problem page
-  records in its Formulation. The problem page records the note as a claim on
-  its claim page; nothing here reviews the proof.
+- [[../wiki/problems/ramsey_theory/E0638/_index|Problem 638]]. The ordinary
+  class disproves the modified Statement. The induced class answers the
+  separate variant in the problem's Formulation.

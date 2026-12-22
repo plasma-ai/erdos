@@ -2,24 +2,24 @@
 name: problems/graph_coloring/E1156
 title: Problem 1156
 desc: |
-  Asks whether the chromatic number of a random graph on $n$ vertices, each edge
-  present independently with probability $1/2$, is almost surely concentrated on
-  boundedly many values, and whether it is within a slowly growing $\omega(n)$
-  of any given $f(n)$ with probability below $1/2$.
+  For the chromatic number of $G(n,1/2)$, any fixed number of values
+  carries vanishing probability. So does any interval of radius $n^d$
+  for fixed $0<d<1/4$, uniformly over its center.
 tags:
 - Graph theory
 - Chromatic number
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T08:53:35Z
 ---
 
 # Problem 1156
 
 [[problems/graph_coloring/_index|..]]
 
-[[problems/graph_coloring/E1156/claims/_index|claims/]]: The 3 claim pages of Problem 1156, one per claimant's result; the problem's standing derives from them.
+[[problems/graph_coloring/E1156/claims/_index|claims/]]: The 4 claim pages of Problem 1156, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -44,10 +44,12 @@ separated ones. The formulation in the 1992 appendix to Alon and Spencer's
 of bounded length. The second question requires the strict probability
 bound at every sufficiently large $n$.
 
-**Status.** Heckel and then Heckel and Riordan ruled out concentration on
-boundedly many consecutive values. Howe, Huffman, Kohlmeyer and Kruer claim
-that even a bounded number of arbitrary values captures vanishing mass and
-that the second question has a positive answer.
+**Status.** No to the first question and yes to the second.
+The lower bound in Chan's revision of the paper by
+[[problems/graph_coloring/E1156/claims/2026_12_15_chatgpt_chan|ChatGPT and Chan]]
+implies that any fixed number of values carries vanishing probability,
+however widely separated. For fixed $0<d<1/4$, even the most probable
+interval of radius $n^d$ has probability tending to zero.
 
 **Source.** [erdosproblems.com/1156](https://www.erdosproblems.com/1156),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1156,
@@ -68,7 +70,13 @@ https://www.erdosproblems.com/1156.
 - [ShSp87] Shamir, E. and Spencer, J., Sharp concentration of the chromatic
   number on random graphs $G_{n,p}$. Combinatorica (1987), 121-129.
 
-**Formalization.** None recorded.
+**Formalization.** [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1156.lean)
+states both questions with proof placeholders. Separately,
+[QRS](https://github.com/ChanTinPing/QRS/blob/9c3b4b25c7747c0ae102302ed40efbe4feb8f6d3/lean/lean-4.34.1/proofs/zigzag/ZigzagConjecture10.lean)
+gives a Lean proof claim for the Zigzag Conjecture. The
+[[problems/graph_coloring/E1156/claims/2026_12_15_chatgpt_chan|claim page]]
+identifies the lower bound used here. Both answers rest on the written
+proof alone.
 
 ## Current assessment
 
@@ -92,18 +100,34 @@ fixed edge probability $p\in(0,1)$, the accepted partial claim on
 In particular $\chi(G)$ is not concentrated on one value. These results
 allow separated values and give long intervals only for infinitely many $n$.
 
-[[problems/graph_coloring/E1156/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim that for any fixed $0<d<1/4$ even the most probable interval of radius
-$n^d$ has probability tending to zero along the full sequence of orders.
-A set of $C$ values lies in the union of $C$ such intervals, and the second
-question's intervals fit inside one for $\omega(n)\le n^d$.
+Chan's [[../library/graph_coloring/chan_2026_zigzag_conjecture_chromatic_number/theorem_1|Theorem 1 (B)]]
+establishes the lower bound on concentration width in the
+[[../library/graph_coloring/heckel_2023_how_does_chromatic_number_random_graph/conjecture_10|Zigzag Conjecture]].
+For any fixed $\varepsilon>0$, the largest mass of an interval of
+length $n^{\lambda(n)-\varepsilon}$ tends to zero. Since
+$\lambda(n)\ge 1/4$, taking $0<\varepsilon<1/4-d$ allows the length
+$2n^d$ at all large orders. A union of $C$ such intervals covers any
+$C$ values. For any $\omega(n)\to\infty$ eventually at most $n^d$,
+one such interval covers the open interval about $f(n)$ in the second
+question. Its probability is eventually strictly below $1/2$.
 
-Search scope: the erdosproblems.com problem page (last edited 27 January 2026),
-its discussion thread, the community database (no formalized statement),
-formal-conjectures (no file for Problem 1156) and arXiv, accessed 2026-10-07,
-and the erdosproblems.com proof-claims tab (no proof claim). The reading of
-20 December 2026 covered the Hexagon theorem and its application to the
-two questions, without a review of the proof.
+[[problems/graph_coloring/E1156/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+proposed the bound for intervals of radius $n^d$ in November. The
+[[problems/graph_coloring/E1156/claims/evidence/verify/whole_claim/report|review]]
+and [[problems/graph_coloring/E1156/claims/evidence/verify/whole_claim/grade|independent confirmation]]
+show that on p. 9 their conditional mean omits the cost of excluding
+new independent sets formed by extending a color class. This makes the
+normalization of the second moment too large at the $1/3$ transition.
+
+Chan uses their weighted matching sum and supplies the comparisons
+with the chromatic number in Parts V–XI, accounting for extensions
+in Part V. The two answers above use the December proof.
+
+The search covered the erdosproblems.com page, discussion and proof-claims
+tab on 7 October 2026. The December readings included the two Hexagon
+papers, the QRS paper and supplement, the community database, Formal
+Conjectures, arXiv, Palomar and the erdosproblems.ai discussion through
+22 December 2026.
 
 ## Scoped deduction
 
@@ -121,6 +145,8 @@ claimed law for the random graph.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/graph_coloring/chan_2026_zigzag_conjecture_chromatic_number/_index|chan_2026_zigzag_conjecture_chromatic_number]]
+- [[../library/graph_coloring/chan_2026_zigzag_conjecture_chromatic_number/theorem_1|chan_2026_zigzag_conjecture_chromatic_number / theorem_1]]
 - [[../library/graph_coloring/heckel_2021_non_concentration_chromatic_number_random_graph/_index|heckel_2021_non_concentration_chromatic_number_random_graph]]
 - [[../library/graph_coloring/heckel_2021_non_concentration_chromatic_number_random_graph/conjecture_p12|heckel_2021_non_concentration_chromatic_number_random_graph / conjecture_p12]]
 - [[../library/graph_coloring/heckel_2021_non_concentration_chromatic_number_random_graph/corollary_p12|heckel_2021_non_concentration_chromatic_number_random_graph / corollary_p12]]
@@ -132,6 +158,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/graph_coloring/heckel_2023_how_does_chromatic_number_random_graph/theorem_6|heckel_2023_how_does_chromatic_number_random_graph / theorem_6]]
 - [[../library/graph_coloring/heckel_2023_how_does_chromatic_number_random_graph/theorem_8|heckel_2023_how_does_chromatic_number_random_graph / theorem_8]]
 - [[../library/graph_coloring/howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph/_index|howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph]]
+- [[../library/graph_coloring/howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph/theorem_1_1|howe_et_al_2026_anti_concentration_chromatic_number_dense_random_graph / theorem_1_1]]
 - [[../library/graph_coloring/scott_2008_concentration_chromatic_number_random_graphs/_index|scott_2008_concentration_chromatic_number_random_graphs]]
 - [[../library/graph_coloring/scott_2008_concentration_chromatic_number_random_graphs/lemma_2|scott_2008_concentration_chromatic_number_random_graphs / lemma_2]]
 - [[../library/graph_coloring/scott_2008_concentration_chromatic_number_random_graphs/theorem_1|scott_2008_concentration_chromatic_number_random_graphs / theorem_1]]

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-20T02:34:48Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # problems/discrete_geometry/E0101/claims
@@ -30,7 +30,7 @@ exactly four points in the absence of five collinear points.
 [[problems/discrete_geometry/E0101/claims/2026_12_13_thrubwell|2026_12_13_thrubwell]]: Nempnett Thrubwell claims that for each fixed upper bound on the number
 of points on a line, the number of collinear quadruples is subquadratic.
 
-[[problems/discrete_geometry/E0101/claims/2026_12_15_tokengrinder|2026_12_15_tokengrinder]]: Tokengrinder claims the bound on four-point lines as the case k = 4
+[[problems/discrete_geometry/E0101/claims/2026_12_15_tokengrinder|2026_12_15_tokengrinder]]: Tokengrinder proves the bound on four-point lines as the case k = 4
 of a theorem for every fixed k at least four.
 
 ***

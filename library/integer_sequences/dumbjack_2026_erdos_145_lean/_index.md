@@ -1,20 +1,22 @@
 ---
 name: integer_sequences/dumbjack_2026_erdos_145_lean
 desc: |
-  The Lean repository posted by dumbjack states convergence of every
+  The Lean proof posted by dumbjack establishes convergence of every
   nonnegative squarefree gap moment by combining Granville's implication
   with OpenAI's Lean abc theorem.
 license: Apache-2.0
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 # integer_sequences/dumbjack_2026_erdos_145_lean
 
 [[integer_sequences/_index|..]]
 
-[[integer_sequences/dumbjack_2026_erdos_145_lean/moments_converge|moments_converge]]: The registered Lean statement asserts a finite limit for every
-normalized power sum of gaps between consecutive squarefree integers.
+[[integer_sequences/dumbjack_2026_erdos_145_lean/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 145.
+
+[[integer_sequences/dumbjack_2026_erdos_145_lean/moments_converge|moments_converge]]: The normalized sum of powers of consecutive squarefree gaps has a
+finite limit for each nonnegative real exponent.
 
 ***
 
@@ -31,18 +33,26 @@ personal authorship of both.
 **Result.**
 [[integer_sequences/dumbjack_2026_erdos_145_lean/moments_converge|Erdos145Registry.moments_converge]]
 uses `erdos145_unconditional` from `Analysis/OpenAIABCBridge.lean`.
-The metadata reports changes for Lean 4.36.0 in 34 of 507 imported
-OpenAI modules, and lists `propext`, `Classical.choice` and `Quot.sound`
-as the axioms.
+The development formalizes Granville's implication from abc and uses
+the abc bound of OpenAI and its contributors. The metadata report
+changes for Lean 4.36.0 in 34 of the 507 imported OpenAI modules.
 
-**License.** The registered edition's `LICENSE` and `formalization.yaml`
-give Apache-2.0 for the project, read 2026-12-20. The README leaves the
-terms of imported code in force. No file of this source is held.
+**Held source.** The
+[archive](evidence/assets/erdos_145_formalization.tar.gz) contains the
+entire registered tree, including the imported modules. The registered
+edition's `LICENSE` and `formalization.yaml` give Apache-2.0 for the
+project, read 2026-12-20. The README leaves the terms of imported code
+in force. The [replay script](evidence/util/replay.sh) fetches the
+pinned dependencies and checks the proof offline.
 
-**Read status.** Claims checked on 2026-12-20 in `Solution.lean` and the
-abc bridge. Neither the development nor its inputs were built or verified.
+**Read status.** Proof verified for the registered theorem. The
+[[integer_sequences/dumbjack_2026_erdos_145_lean/evidence/verify/replay_receipt|kernel replay]]
+and
+[[integer_sequences/dumbjack_2026_erdos_145_lean/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 2026-12-22 establish convergence for every nonnegative real exponent
+without an abc hypothesis.
 
 **Bears on.**
 
 - [[../wiki/problems/integer_sequences/E0145/_index|Problem 145]] asks
-  for the asserted limit for every nonnegative real exponent.
+  for exactly this convergence.

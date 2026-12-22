@@ -3,7 +3,7 @@ name: diophantine_problems
 title: "Diophantine Problems and Powers"
 desc: "Sources filed under Diophantine Problems and Powers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-21T04:14:37Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # Diophantine Problems and Powers
@@ -17,14 +17,13 @@ translates of the 3-adic Cantor set via finite automata.
 the same prime divisors. The paper and Lean proof use Liu's strategy and
 finite data with a different reduction to rational functions.
 
-[[diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/_index|an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/]]: An claims that no product of four or more consecutive terms of a positive
-arithmetic progression with positive step coprime to the first term is
-a perfect power. A supplement follows a second proof in Lean.
+[[diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/_index|an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/]]: An claims to exclude perfect powers as products of at least four terms
+of a positive arithmetic progression with positive step coprime
+to the first term. A supplement describes a separate Lean proof.
 
 [[diophantine_problems/an_2026_powerful_products_consecutive_integers/_index|an_2026_powerful_products_consecutive_integers/]]: An claims that every product of at least three consecutive positive
-integers has a prime factor of multiplicity one. A companion manuscript
-follows the Lean development, which treats lengths 13 through 17 by a
-different argument.
+integers has a prime factor of multiplicity one, using spectral height
+inequalities and finite searches.
 
 [[diophantine_problems/an_2026_powerful_sums_erdos_problem_939/_index|an_2026_powerful_sums_erdos_problem_939/]]: Xiru An claims an existence classification for Problem 939 and a lower
 bound for the number of distinct sums in prescribed residue classes.
@@ -134,9 +133,9 @@ by sums of pairwise nondividing products of powers of two coprime bases.
 infinitely many pairwise coprime exceptions to exact representation
 that pass the test for each incomplete pair.
 
-[[diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/_index|cresswell_2026_natural_densities_sums_divisibility_antichains/]]: Ben Cresswell's Lean project claims the exact densities of antichain
-sums and a pairwise coprime family of exceptions passing every
-congruence test outside $\{2,3\}$.
+[[diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/_index|cresswell_2026_natural_densities_sums_divisibility_antichains/]]: Ben Cresswell's Lean proof gives the exact densities of antichain
+sums and an infinite pairwise coprime family of exceptions passing
+every congruence test outside $\{2,3\}$.
 
 [[diophantine_problems/crowdmath_2020_applications_abc_conjecture_powerful_numbers/_index|crowdmath_2020_applications_abc_conjecture_powerful_numbers/]]: Derives from the abc conjecture several finiteness results about powerful
 numbers, answering four questions of Cushing and Pascoe.
@@ -226,15 +225,16 @@ arbitrarily long gaps, with explicit gap lengths below N.
 [[diophantine_problems/guillabert_2026_crx_erdos_935/_index|guillabert_2026_crx_erdos_935/]]: Max Guillabert claims Lean proofs of the eventual upper bound and the
 limit in Problem 935 from OpenAI's Lean abc theorem.
 
-[[diophantine_problems/guillabert_2026_erdos_problem_324_lean/_index|guillabert_2026_erdos_problem_324_lean/]]: Max Guillabert claims that a sufficiently large odd power of $X+1$
-works, using a four-term theorem from OpenAI's Vojta development.
+[[diophantine_problems/guillabert_2026_erdos_problem_324_lean/_index|guillabert_2026_erdos_problem_324_lean/]]: Max Guillabert proves the existence of an integer polynomial with
+distinct pair sums using a four-term theorem from OpenAI's Vojta
+development.
 
-[[diophantine_problems/guillabert_2026_erdos_problem_782_ii/_index|guillabert_2026_erdos_problem_782_ii/]]: Max Guillabert's Lean development claims a bound on the dimension
+[[diophantine_problems/guillabert_2026_erdos_problem_782_ii/_index|guillabert_2026_erdos_problem_782_ii/]]: Max Guillabert's Lean development bounds the dimension
 of Hilbert cubes of squares with nonzero integer generators from a
 bound on rectangles of square sums.
 
-[[diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/_index|guillabert_2026_erdos_problem_936_four_variants/]]: Max Guillabert's Lean development claims all four finiteness statements
-of Problem 936 from the constant form of abc in OpenAI's development.
+[[diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/_index|guillabert_2026_erdos_problem_936_four_variants/]]: Max Guillabert proves all four finiteness statements of Problem 936
+in Lean using the constant form of abc from OpenAI's development.
 
 [[diophantine_problems/gyory_2004_diophantine_equation/_index|gyory_2004_diophantine_equation/]]: States perfect-power exclusions for four or five positive terms in a
 primitive arithmetic progression, with a later proof correction and
@@ -269,9 +269,9 @@ mod p, for p not dividing a, with m and n at most 2 p^(3/4) log p.
 [[diophantine_problems/hong_2026_erdos_939_lean/_index|hong_2026_erdos_939_lean/]]: Hong Haomiao's Lean development claims a finite sieve proof that no two
 coprime positive 4-full integers have 4-full sum.
 
-[[diophantine_problems/howe_et_al_2026_sums_distinct_powers_after_finite_deletion/_index|howe_et_al_2026_sums_distinct_powers_after_finite_deletion/]]: Howe, Huffman, Kohlmeyer and Kruer claim eventual completeness after any
-finite deletion of labeled powers for bases of gcd one and reciprocal sum
-at least one.
+[[diophantine_problems/howe_et_al_2026_sums_distinct_powers_after_finite_deletion/_index|howe_et_al_2026_sums_distinct_powers_after_finite_deletion/]]: Howe, Huffman, Kohlmeyer and Kruer prove eventual completeness
+after finite deletion of labeled powers for bases with joint
+gcd one and reciprocal sum at least one.
 
 [[diophantine_problems/hoystad_2026_effective_granville_ridout_roth_inequalities/_index|hoystad_2026_effective_granville_ridout_roth_inequalities/]]: Sigurd Høystad claims an explicit bound on the radical of a squarefree
 binary form at coprime arguments. Its additive error is uniform in the
@@ -284,13 +284,13 @@ them by p when n is a power of a prime p.
 [[diophantine_problems/kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases/_index|kamegai_2026_pairwise_coprime_nonrepresentable_integers_two_coprime_bases/]]: Tadayoshi Kamegai claims pairwise coprime families of non-representable
 integers for the three pairs of bases left by Yu and Chen.
 
-[[diophantine_problems/kearney_2026_open_math_agents/_index|kearney_2026_open_math_agents/]]: Lean developments claiming bounds on powerful parts of consecutive
-products and finiteness for powerful neighbors of powers of two and
-factorials.
+[[diophantine_problems/kearney_2026_open_math_agents/_index|kearney_2026_open_math_agents/]]: Kearney proves all three assertions on powerful parts of consecutive
+products in Lean. He also claims finiteness for powerful neighbors of
+powers of two and factorials.
 
-[[diophantine_problems/koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers/_index|koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers/]]: Koch claims the order of the sum of the least positive starting points of
-divisible products of each fixed length $k\ge2$, with a logarithmic saving
-of exponent $1-1/k$.
+[[diophantine_problems/koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers/_index|koch_2026_average_order_least_starting_point_divisible_product_consecutive_integers/]]: Koch determines the order of the sum of the least positive starting
+points of divisible products of each fixed length $k\ge2$, with a
+logarithmic saving of exponent $1-1/k$.
 
 [[diophantine_problems/kulkarni_2005_class_diophantine_equations_involving_bernoulli_polynomials/_index|kulkarni_2005_class_diophantine_equations_involving_bernoulli_polynomials/]]: Shows equations relating Bernoulli polynomials to the products
 x(x+1)...(x+n-1) have finitely many bounded-denominator rational solutions
@@ -451,9 +451,9 @@ effectively finite.
 
 [[diophantine_problems/ulas_2013_note_erdos_straus_erdos_graham/_index|ulas_2013_note_erdos_straus_erdos_graham/]]: Recasts the Erdős–Straus and Erdős–Graham divisibility questions (Problems 389 and 396) as base-p digit-sum inequalities, reports least solutions for small cases from computer searches and proves some infinitude results; Schinzel's appendix treats arithmetic-progression analogues.
 
-[[diophantine_problems/van_rijn_2026_erdos_problem_943_asymptotics_square_full_triples/_index|van_rijn_2026_erdos_problem_943_asymptotics_square_full_triples/]]: Roy van Rijn claims a uniform bound of $O_\varepsilon(X^\varepsilon)$
-for the number of ordered pairs of positive powerful integers at most
-$X$ with prescribed positive sum or difference.
+[[diophantine_problems/van_rijn_2026_erdos_problem_943_asymptotics_square_full_triples/_index|van_rijn_2026_erdos_problem_943_asymptotics_square_full_triples/]]: Roy van Rijn proves the $n^{o(1)}$ upper bound for sums of two
+powerful numbers in Lean. His manuscript also claims a uniform
+bound for differences.
 
 [[diophantine_problems/veljjanoski_2026_erdos_935_powerful_parts_products_consecutive_integers/_index|veljjanoski_2026_erdos_935_powerful_parts_products_consecutive_integers/]]: Daniel Veljjanoski claims a Lean proof of the infinite limsup in Problem
 935 by cubing solutions of a Pell equation.
@@ -491,8 +491,12 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/diophantine_problems/E0125/_index|E0125]]
 - [[arithmetic_functions/erdos_1979_unconventional_problems_number_theory/_index|erdos_1979_unconventional_problems_number_theory]]
   - [[../wiki/problems/diophantine_problems/E0676/_index|E0676]]
+- [[discrete_geometry/gerver_1979_certain_sequences_lattice_points/_index|gerver_1979_certain_sequences_lattice_points]]
+  - [[../wiki/problems/diophantine_problems/E0782/_index|E0782]]
 - [[distance_problems/feng_2026_semi_autonomous_mathematics_discovery_gemini_case/_index|feng_2026_semi_autonomous_mathematics_discovery_gemini_case]]
   - [[../wiki/problems/diophantine_problems/E0935/_index|E0935]]
+- [[distance_problems/solymosi_2010_question_erdos_ulam/_index|solymosi_2010_question_erdos_ulam]]
+  - [[../wiki/problems/diophantine_problems/E0782/_index|E0782]]
 - [[divisors/erdos_1978_unconventional_problems_divisors_integers/_index|erdos_1978_unconventional_problems_divisors_integers]]
   - [[../wiki/problems/diophantine_problems/E0394/_index|E0394]]
 - [[extremal_graph_theory/erdos_1992_my_favourite_problems_various_branches_combinatorics/_index|erdos_1992_my_favourite_problems_various_branches_combinatorics]]

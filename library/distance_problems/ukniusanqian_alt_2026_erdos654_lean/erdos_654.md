@@ -2,11 +2,11 @@
 name: distance_problems/ukniusanqian_alt_2026_erdos654_lean/erdos_654
 title: The Aletheia counterexample in Lean
 desc: |
-  A formalization of the signed powers construction claims that for every
-  $m\ge10$ there are $4m$ points with no four concyclic and fewer than $3m$
-  distinct distances from each point.
+  For every $m\ge10$ there are $4m$ points with no four concyclic and
+  fewer than $3m$ distinct distances from each point, disproving the
+  proposed asymptotic bound.
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -36,7 +36,12 @@ of the two intercepts on each axis would have to agree for four concyclic
 points, contrary to parity. Reflection pairs the $2m$ sites on the opposite
 axis into $m$ pairs at equal distances from the pin.
 
-**Read status.** Claims checked on 20 December 2026. Read the challenge,
-the submission's credits, the README's argument, the registry abstract
-and the definitions, distance count and concluding proofs in
-`JspLean/Erdos654.lean`. The development was not verified or replayed here.
+**Read status.** Proof verified for both targets. On 22 December 2026
+Plasma AI rebuilt the registered development with Lean 4.35.0. Comparator
+accepted `Solution.lean` against `Challenge.lean`, and the
+[[distance_problems/ukniusanqian_alt_2026_erdos654_lean/evidence/verify/replay_receipt|kernel replay]]
+checked each full dependency closure. The
+[[distance_problems/ukniusanqian_alt_2026_erdos654_lean/evidence/verify/statement_fidelity/grade|graded statement review]]
+covers the existence bound and the negative answer to the first
+question. The targets specify no coordinates. The construction in the
+proof uses exponents $1,\ldots,m$, while Feng et al. use $10,\ldots,m+9$.

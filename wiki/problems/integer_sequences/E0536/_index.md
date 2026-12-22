@@ -8,7 +8,7 @@ desc: |
   whether $f(N)=o(N)$.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
 parts: [density]
 created: 2026-09-04T09:17:27Z
@@ -49,11 +49,14 @@ no $k$ of which have pairwise the same least common multiple. The
 formal-conjectures file encodes the density form only. The second question is the part `density`. The first asks for an estimate
 of $f(N)$ with no target rather than a definite question, so it is open-ended: it is not a part, and it never blocks the standing.
 
-**Status.**
-[[problems/integer_sequences/E0536/claims/2026_07_14_wang|Wang]]
-and [[problems/integer_sequences/E0536/claims/2026_12_13_wijaya|Wijaya]]
-claim that $f(N)=o(N)$. Both address the density question. The order of
-growth remains undetermined.
+**Status.** Yes, $f(N)=o(N)$.
+[[problems/integer_sequences/E0536/claims/2026_07_14_wang|Shouqiao Wang's proof]]
+settles the density question. In particular every set of positive
+upper natural density contains three distinct integers with equal
+pairwise least common multiples. The order of growth of $f(N)$ remains
+undetermined.
+[[problems/integer_sequences/E0536/claims/2026_12_13_wijaya|Wijaya's claim]]
+on the density question is pending.
 
 The other results in hand are as follows. Abbott and Gardner proved the lower
 bound $f(N)>(1-\varepsilon)N\log\log N/\log N$
@@ -128,10 +131,10 @@ Erdős Problem #536, https://www.erdosproblems.com/536, accessed 2026-09-18.
 - [Wa26] Wang, S., A Proposed Complete Solution to Erdős Problem 536.
   Manuscript, 33 pages, hosted at github.com/ShouqiaoW/erdos (file
   `536/paper.pdf`, last changed in the commit of 22 July 2026). Theorem 1.1
-  and Lemma 2.1, pp. 1--2;
-  Proposition 3.1, pp. 3--4. Library home:
+  and Lemma 2.1, pp. 1--2, proof through §8 on p. 32 and
+  Appendix A, pp. 32--33. Library home:
   [[../library/integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/_index|wang_2026_proposed_complete_solution_erdos_problem_536]];
-  claim page
+  result page
   [[../library/integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|theorem_1_1]].
 
 **Formalization.** The
@@ -300,37 +303,46 @@ $$
 
 which for $P=\{2,3\}$ recovers $5/6$. The comment identifies this reduction
 with the finite-prime envelope of [Wa26] (Proposition 3.1 in the version of
-22 July 2026; the comment cites it as Proposition 2.5, so another version
-of the manuscript exists). The two Lean repositories (head commits of 22
+22 July 2026, cited in the comment as Proposition 2.5). The two Lean
+repositories (head commits of 22
 June 2026 and 17 August 2026) have not been built by the corpus. The comments
 of 8 May and 7 September 2026 have no claim page: each is a thread comment that
 links no dated manuscript, and the Lean reported on 7 September covers only the
 reduction, not the two bounds. All of these are forum claims with dates; none
 is refereed, and none changes the label.
 
-**The $o(N)$ claim of Wang.**
+**Wang's density theorem.**
 [[../library/integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|Theorem 1.1 of [Wa26]]]
-(p. 1): $f(N)=o(N)$ as $N\to\infty$; the claim page is
-[[problems/integer_sequences/E0536/claims/2026_07_14_wang|2026_07_14_wang]].
-The claim settles the part `density`, the definite part, so the derived
-standing is claimed; the open-ended question does not block the
-standing. The manuscript's route, in its own words: equal pairwise least
-common multiples have the pair-product form $txy,txz,tyz$ with $x,y,z$
-pairwise coprime (Lemma 2.1, p. 2, with a short valuation proof); "positive
-density $\Rightarrow$ a finite-prime envelope $\Rightarrow$ a squarefree
-moving-prefix capacity $\Rightarrow$ balanced pair-product cubes $\Rightarrow$
-a cap-set saving" (display (1.2)),
-with the external inputs prime-number estimates, the Brun–Titchmarsh inequality
-and the Ellenberg–Gijswijt cap-set bound (Propositions 2.2 and 2.3), a companion
-exact-arithmetic verifier for the finite checks (Appendix A), and the proof
-completed in Section 8 (p. 32). The finite-prime envelope (Proposition 3.1, pp.
-3--4) is the elementary reduction of the forum's 7 September 2026 comment, which
-treats it as agreeing with its own computation. Acceptance: none. The
-erdosproblems.com label was OPEN and its commentary, last edited before the
-claim, does not mention it; the tab warns that an entry there is no guarantee of
-correctness and that nobody connected with erdosproblems.com need have examined
-it; no arXiv version, refereed publication, independent review or written
-dispute was found (search scope below). The tab's four comments, accessed
+(p. 1) gives $f(N)=o(N)$ as $N\to\infty$. This settles `density`,
+the only definite part of the Statement. The
+[[problems/integer_sequences/E0536/claims/2026_07_14_wang|claim page]]
+records Plasma AI's acceptance on the
+[[problems/integer_sequences/E0536/claims/evidence/verify/whole_claim/report|written review]]
+and its
+[[problems/integer_sequences/E0536/claims/evidence/verify/whole_claim/grade|grade]].
+
+Lemma 2.1 on p. 2 writes each forbidden triple as $txy,txz,tyz$ with
+$x,y,z$ pairwise coprime. Proposition 3.1 on pp. 3–4 bounds the density
+using only a finite set of primes. This is the reduction identified
+in the forum comment of 7 September 2026. Removing prime factors of
+exponent one gives a problem on squarefree supports. Wang arranges
+these supports in ternary cubes so that every affine line gives a
+forbidden triple. The Ellenberg–Gijswijt cap-set bound controls the
+fraction of the cube that a safe family can occupy. Sections 4–8
+transfer that bound to the integers. The proof keeps the products
+close enough to use one cutoff for all the words of a cube and
+averages over disjoint prime bands to control the change in their
+distribution. The review checks these steps through p. 32 and
+derives the required finite comparisons independently of the code
+described in Appendix A.
+
+**Wang's submission.** The erdosproblems.com label was OPEN when read
+on 18 September 2026. Its commentary predates the submission. The tab
+warns that an entry there is no guarantee of correctness and that nobody
+connected with erdosproblems.com need have examined it. The source
+searches in September and October found no arXiv version, refereed
+publication, independent review or written dispute of Wang's argument.
+The tab's four comments, accessed
 2026-10-06: a reader's remark of 14 July 2026 that the manuscript answers only
 the second part of the question and leaves the estimate of $f(N)$ open; the
 author's reply the same day that they had taken $f(N)=o(N)$ for the whole
@@ -344,9 +356,7 @@ AI model (GPT-5.6 Sol); the manuscript carries no statement about AI use; its
 title page gives the author's two affiliations, Columbia University and
 Multiscalar Intelligence; the repository holds the manuscript's source, a Lean
 directory and the verifier (at the head commit of 2 August 2026; nothing built
-or run). Read depth: Lemma 2.1 with its proof; the statements of Theorem 1.1 and
-Propositions 2.2, 2.3 and 3.1; Sections 4--8 are outside this page's basis, and
-nothing is independently reviewed. The thread comment of 7 December 2025 that
+or run). The thread comment of 7 December 2025 that
 the probabilistic method may settle the density-near-one case is a remark
 without an argument.
 
@@ -358,7 +368,11 @@ density bound, provided balanced cubes cover a specified distribution on
 divisors. Wijaya claims to supply the cover by a second-moment estimate
 and a tensor product construction.
 
-**Search scope.** The December 2026 paper source, Lean statements and
+**Search scope.** The written review of 22 December 2026 covers
+[Wa26], pp. 1–33. The
+[[problems/integer_sequences/E0536/claims/evidence/verify/whole_claim/_index|reading record]]
+identifies the external statements, proof checks and limits.
+Wijaya's December 2026 paper source, Lean statements and
 submission records were read on 20 December 2026, without a rebuild or
 independent proof check. The earlier searches below found no refereed
 proof or disproof of $f(N)=o(N)$.
@@ -386,7 +400,7 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X; the two forum Lean
 repositories beyond their head commits. Not held: the Bényi–Nagy paper on
 $\Gamma$-free matrices cited in the thread.
 
-**Remaining gaps.** Neither density claim determines the order of $f(N)$.
+**Remaining gaps.** The order of growth of $f(N)$ remains open.
 The forum bounds from $5/6$ down to $0.7845$ rest on comments and unbuilt
 repositories. The commentary's [Er62] citation for the four-element
 result was not confirmed in the paper. Theorem 1 of [Er70] is compiled

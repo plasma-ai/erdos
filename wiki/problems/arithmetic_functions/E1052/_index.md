@@ -6,10 +6,11 @@ desc: |
   integers $n$ equal to the sum of their proper divisors $d$ with $(d,n/d)=1$.
 tags:
 - Number theory
-status: claimed
-claim: proved
+status: open
+claim: none
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T05:21:07Z
 ---
 
 # Problem 1052
@@ -27,8 +28,15 @@ divisors (aside from $n$ itself).
 
 Are there only finitely many unitary perfect numbers?
 
-**Status.** [[problems/arithmetic_functions/E1052/claims/2026_01_27_zhou|Zhou]]
-claims that the five known examples are all the unitary perfect numbers.
+**Status.** Open. The
+[[problems/arithmetic_functions/E1052/claims/2026_01_27_zhou|proposed proof by Ziko Zhou]]
+was rejected because the valuation bound in Remark 6.2 of the
+[27 January 2026 manuscript](https://doi.org/10.5281/zenodo.18385521)
+is false. The [[problems/arithmetic_functions/E1052/claims/evidence/verify/whole_claim/report|written review]]
+and [[problems/arithmetic_functions/E1052/claims/evidence/verify/whole_claim/grade|independent confirmation]]
+of 22 December 2026 verify the five known examples. Whether those
+examples exhaust the solutions, or even whether the set is finite,
+remains unresolved.
 
 **Source.** [erdosproblems.com/1052](https://www.erdosproblems.com/1052),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1052,
@@ -59,18 +67,30 @@ n=2^a\prod_i p_i^{e_i},\qquad p_i\text{ odd},
 $$
 
 comparison of $2$-adic valuations yields $\sum_i v_2(p_i^{e_i}+1)=a+1$. The
-number of odd prime factors is therefore at most $a+1$, which is not a uniform
-bound because $a$ is unbounded.
+number of distinct odd prime factors is therefore at most $a+1$.
+This estimate alone gives no upper bound on $a$.
 
-Zhou claims to exclude every $a\ge19$ and to classify the smaller cases.
-The argument for large $a$ needs to show that the conditions on the odd
-prime powers cannot all hold at once. Section 3 refers to Step H, which
-discusses shared prime divisors and ends by asserting the exclusion.
+For fixed $a$, there are only finitely many possibilities. Fix
+the number of odd prime powers and list them in increasing order.
+If $\ell>0$ powers remain and their factors $1+1/p_i^{e_i}$ must
+have product $T$, then $T>1$. The smallest remaining power $u$
+satisfies $T\le(1+1/u)^\ell$. Hence
+$u\le1/(T^{1/\ell}-1)$, leaving finitely many choices at each
+of finitely many steps. A bound on the possible values of $a$
+would therefore suffice for finiteness.
 
-The parity argument above is direct. The reading covered Zhou's English
-statements and selected proof steps, Maciejewski's version 2 argument at
-Proposition 1 and his version 3 abstract. No full proof or computation was
-independently checked.
+Zhou claims to exclude every $a\ge19$ and to classify the smaller
+cases. At $a=19$, the
+[[../library/arithmetic_functions/zhou_2026_finiteness_unitary_perfect_numbers/theorem_1|counterexample to the valuation bound]]
+gives 15 in place of the asserted maximum of 6. A second test
+attains the required 20 but fails the odd part of the equation.
+It supplies no new solution. Step H of Section 3 also fails to
+justify reducing shared prime factors to the coprime case.
+The [[problems/arithmetic_functions/E1052/claims/evidence/verify/whole_claim/report|review]]
+checks each proposed range and finds no uniform bound on $a$.
+It concerns Zhou's English manuscript only. The separate reading
+of Maciejewski's work covered Proposition 1 in version 2 and the
+abstract of version 3.
 
 ## Known Results
 

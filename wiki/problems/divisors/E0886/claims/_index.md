@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 886, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # problems/divisors/E0886/claims
@@ -15,7 +15,7 @@ updated: 2026-12-20T02:37:39Z
 $[\sqrt n,\sqrt n+cn^{1/4}]$. This answers the question yes for every
 $\epsilon\ge1/4$.
 
-[[problems/divisors/E0886/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert claims a bound for every $\epsilon>0$ using OpenAI's
+[[problems/divisors/E0886/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert proves a bound for every $\epsilon>0$ using OpenAI's
 joint radical bound and interpolation on a set of divisor ratios.
 
 [[problems/divisors/E0886/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims a bound depending only on $\epsilon$ for all positive

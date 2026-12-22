@@ -3,7 +3,7 @@ name: group_theory
 title: "Group Theory"
 desc: "Sources filed under Group Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T07:29:50Z
 ---
 
 # Group Theory
@@ -58,8 +58,9 @@ using prime-factorization bounds and intersecting support hypergraphs.
 abelian groups and proves the inverse conjecture for finite cyclic groups,
 finite abelian p-groups, and finite abelian groups of rank two.
 
-[[group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/_index|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/]]: The account haoruilee gives a Lean development of Lecomte's sharp
-growth estimate for the Abelian covering number.
+[[group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/_index|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/]]: The account haoruilee formalizes Guillaume Lecomte's estimate for
+Abelian covers in Lean. The proof gives the exponential base $\sqrt2$
+for all groups, finite or infinite.
 
 [[group_theory/itabe_2026_herzog_schonheim_conjecture_coset_partitions_at_most_seventeen_cells/_index|itabe_2026_herzog_schonheim_conjecture_coset_partitions_at_most_seventeen_cells/]]: An unreviewed computer-assisted proof candidate, with a complete retained
 Lean 4 release, claiming that any counterexample requires at least eighteen
@@ -82,6 +83,10 @@ the size of a pairwise noncommuting set and classifies the maximizers.
 
 [[group_theory/lettl_sun_2008_covers_abelian_groups_cosets/_index|lettl_sun_2008_covers_abelian_groups_cosets/]]: Records Lettl and Sun's index and Mycielski-function bounds for exact and
 minimal multiple covers of abelian groups by cosets.
+
+[[group_theory/menon_2026_herzog_schonheim_solvable_groups/_index|menon_2026_herzog_schonheim_solvable_groups/]]: Murali Menon's Lean proof that in any finite partition of a solvable
+group into at least two left cosets, two parts have equal subgroup
+indices and two have equal cardinalities.
 
 [[group_theory/menon_2026_two_questions_g_harmonic_tuples/_index|menon_2026_two_questions_g_harmonic_tuples/]]: Gives an explicit non-integer-harmonic coset partition of A5, with repeated
 indices, and rules out a proposed five-subgroup counterexample pattern.

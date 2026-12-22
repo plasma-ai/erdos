@@ -1,13 +1,17 @@
 ---
 name: problems/analysis/E1221
 title: Problem 1221
-desc: "Korsky claims all three mean-normalized consecutive-gap divergences. The local tier-1 completion extends his approach to repeated points; acceptance of his full claim remains pending."
+desc: |
+  Korsky's argument with Plasma AI's technical completion proves all three
+  mean-normalized consecutive-gap divergences for sequences allowing repeated
+  points. The ratio bound is $r(\mu_r-1)\ge(\log r)/200$ for all large $r$.
 tags:
 - Analysis
 status: claimed
 claim: proved
+erdosproblems_label: open
 created: 2026-09-28T03:26:53Z
-updated: 2026-10-22T19:30:36Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 1221
@@ -114,8 +118,8 @@ give exactly the bounded lower bounds
 $\Lambda_r-r\ge\tfrac12-\tfrac1{12r}+O(r^{-2})$,
 $r-\lambda_r\ge\tfrac12-\tfrac5{12r}+O(r^{-2})$ and $r(\mu_r-1)\ge1$ that the
 conjecture says can be improved to growth. With the printed normalization,
-(3.3) would already prove the first part, and the second part would be false,
-so the posers' words are true only of the normalized form. The form is the one
+(3.3) would already prove the first part, and the second part would be false.
+The analogy supports the mean-normalized reading. This is the form
 Korsky [Ko26b, p. 2] prints when restating the conjecture of [dBEr49, p.
 17], $\bar A_r-r\to\infty$, $r-\underline A_r\to\infty$, $r(\mu_r-1)\to\infty$,
 apart from the hypotheses of Korsky's theorem (its constants are taken over
@@ -155,29 +159,16 @@ sources. The all-sequence local bounds recorded below do not require that
 equality: bounds universal over all sequences also hold on the distinct-point
 subclass.
 
-**Status.** Claimed, by
-[[problems/analysis/E1221/claims/2026_09_08_korsky|Korsky's full claim]]
-for the mean-normalized modified Statement. His preprint [Ko26b]
-(arXiv:2609.07196v2, 9 September 2026) claims all three divergences for
-sequences of distinct points and is registered on erdosproblems.com as a full
-proof claim (submitted 2026-09-08). The claimed resolution is credited to
-Korsky; the extension to coincident points is a technical completion of his
-approach.
-
-The local completion by Plasma AI is recorded in
-[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]],
-composing the all-sequence ratio and one-sided bounds of L163 and L164.
-It proves all three divergences over all sequences, with ratio coefficient
-$1/200$ rather than the source's $1/100$. Each input has a separate
-whole-statement examination and passing grade. The conjunction and its exact
-match to the supplied modified formulation have an independent examination
-with verdict **refutation-failed** and a distinct whole-contract **PASS**
-grade, examined on 2026-10-16 UTC. These warrant tier 1 for the local
-completion, not acceptance of the exact source theorem.
-
-The erdosproblems.com label at the dated source check was OPEN. The dated
-source searches below found no external acceptance of Korsky's exact claim.
-The preprint remains unrefereed, and acceptance of the full claim is pending.
+**Status.** The intended normalization remains uncertain. As printed,
+the answer is no since $r(1-\lambda_r)\to-\infty$. All three expressions
+in the modified Statement tend to positive infinity.
+[[problems/analysis/E1221/claims/2026_09_08_korsky|Korsky's argument]],
+with Plasma AI's technical completion for coincident points, gives
+$\Lambda_r-r\ge c\sqrt{\log r}$, $r-\lambda_r\ge c\sqrt{\log r}$ and
+$r(\mu_r-1)\ge(\log r)/200$ for some absolute $c>0$ and all sufficiently
+large $r$. The ratio bound holds under either reading. Korsky's preprint
+[Ko26b] treats distinct points and claims a stronger ratio coefficient of
+$1/100$.
 
 **Source.** [erdosproblems.com/1221](https://www.erdosproblems.com/1221),
 accessed 2026-09-27: the problem page (OPEN, with the erdosproblems.com note
@@ -243,9 +234,9 @@ problems pages, read 2026-09-27).
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-27).** The statement
-above, OPEN, last edited 7 September 2026, source key [dBEr49, p. 6], with the
-erdosproblems.com note that the original source is ambiguous. The commentary
+**The question (erdosproblems.com formulation of 2026-09-27).** Bloom's
+catalog labeled the problem OPEN and noted that the original source was
+ambiguous. The commentary
 quotes the $r=1$ values $\Lambda_1=1/\log2$, $\lambda_1=1/\log4$, $\mu_1=2$ with
 the witness $a_k=\log_2(2k-1)$, and the three bounds
 $\Lambda_r\ge1/\log(1+1/r)$, $\lambda_r\le\frac r{r+1}/\log(1+1/r)$,
@@ -257,8 +248,23 @@ $\Lambda_r-r$, $r-\lambda_r$ and $r(\mu_r-1)$ all tend to infinity, the form
 $r(\mu_r-1)\to\infty$, a corrected paraphrase rather than the note's wording)
 and issue 414 of the community database proposes (a missing factor of $r$).
 
-**Supported status and best progress.** For the modified Statement nothing
-refereed goes beyond [dBEr49]: $\Lambda_r-r\ge\tfrac12+o(1)$
+**The three divergences.** Korsky compares counts in short arcs at nearby
+insertion times by moving $kr$ places forward and backward in cyclic order.
+Plasma AI's completion counts labels, so coincident terms remain distinct
+in these comparisons. Real lifts distinguish a span of zero from a full
+turn. A zero minimum gives ratio $+\infty$. A finite-list discrepancy
+bound forces the ratio estimate, while the mean-span identity and planar
+$L^1$ discrepancy force the two one-sided estimates separately.
+
+The [combined proof](../../../theory/analysis/L165_consecutive_gap_growth_conjunction/_proof.md)
+takes the limits in $n$ for each sequence before taking extrema. In
+particular, $\limsup_n(r-nm_r)=r-\liminf_n nm_r$ gives the required upper
+bound on each lower limit, hence on their supremum $\lambda_r$. All three
+bounds hold with a common absolute threshold in $r$. The deviations need
+not occur at the same times.
+
+**Earlier bounds.** The refereed results in [dBEr49] give
+$\Lambda_r-r\ge\tfrac12+o(1)$
 ([[../library/analysis/debruijn_erdos_1949_sequences_points_circle/inequality_3_3|Section 3]]),
 $r-\lambda_r\ge\tfrac12+o(1)$
 ([[../library/analysis/debruijn_erdos_1949_sequences_points_circle/inequality_4_3|(4.3)]]),
@@ -275,20 +281,17 @@ so $\mu_r-1$ can grow at most like $\log r/r$, and the third expression
 $r(\mu_r-1)$ at most like $\log r$; small-$r$ upper bounds on
 $\inf_a\mu_r(a)$ in [Be26] (abstract only).
 
-**The claim.**
+**Korsky's distinct-point theorem.**
 [[../library/analysis/korsky_2026_resolution_debruijn_erdos_consecutive_gap_problem/theorem_1_1|Theorem 1.1 of Ko26b]]
 claims absolute constants $c>0$ and $r_0$ such that for $r\ge r_0$ and every
 sequence of distinct points on the circle,
 $\limsup_n(nM_n^{(r)}-r)\ge c\sqrt{\log r}$,
 $\limsup_n(r-nm_n^{(r)})\ge c\sqrt{\log r}$ and
 $\limsup_nM_n^{(r)}/m_n^{(r)}\ge1+\log r/(100r)$, hence all three parts of the
-modified Statement for sequences of distinct points, with $\mu_r-1$ of exact
-order $\log r/r$ together with [ClSt25]. Method as the paper outlines it:
-comparison of interval counts at nearby insertion times through forward and
-backward cyclic walks; a finite-prefix form of Schmidt's discrepancy theorem
-derived from Larcher's proof for the ratio; Halász's planar $L^1$ discrepancy
-theorem for the two one-sided bounds. Version 1 (7 September 2026) proved the
-ratio part only; version 2 added the two one-sided parts. It is registered on
+modified Statement for sequences of distinct points. Its ratio estimate
+uses a finite-prefix form of Schmidt's discrepancy theorem derived from
+Larcher's proof. Version 1 (7 September 2026) claimed the ratio part only.
+Version 2 added the two one-sided parts. It is registered on
 erdosproblems.com as a full proof claim (2026-09-08), with the author's note
 that the document was posted in a preliminary form ahead of the preprint; the
 paper's acknowledgments (p. 15) state that GPT Astra was used to complete, audit
@@ -297,19 +300,12 @@ erdosproblems.com proof-claim tab registers the claim as made using GPT Astra,
 and in the thread the author attributes the two one-sided bounds to the system,
 built on the ratio work. The two erdosproblems.com comments (10 September 2026)
 concern the speed of posting and the attribution of the AI's role, not the
-mathematics. Acceptance: none found (unrefereed; no journal reference; Crossref
-finds no published version; erdosproblems.com OPEN; community database open on
-2026-09-18; no independent review found in that search; no citing evaluation
-located). The source theorem treats the distinct-point family (Formulation).
-The claim page
-[[problems/analysis/E1221/claims/2026_09_08_korsky|Korsky 2026]] records his
-pending full claim to the intended problem, with the local extension to all
-sequences documented as a technical completion. The local proofs establish
-ratio coefficient $1/200$ and have their own warrants.
+mathematics. The searches below found no external acceptance of the exact
+source theorem.
 
 **Reconstructions.** The proofs of the three 1949 bounds, of the
 fixed-$r$ improvement [Ko26a], of the upper bound [ClSt25] and of the
-claimed resolution [Ko26b], each with the reading of the ambiguous
+distinct-point argument [Ko26b], each with the reading of the ambiguous
 statement it addresses and with its imported inputs labeled, are
 reconstructed in [[research/erdos_1221/_index|the Problem 1221 research folder]].
 Its earlier focused reviews cover the deductions at their stated imported
@@ -319,12 +315,11 @@ finite-list discrepancy proof, is
 The complete two one-sided chains, including a written-out planar $L^1$
 proof, are
 [[theory/analysis/L164_all_sequence_span_deviations/_index|L164]] at tier 1.
-Each has a whole-statement examination and distinct passing grade, with exact
-subjects and independence qualifications. Their conjunction is
-[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]] at
-tier 1. Its whole-conclusion examination has verdict **refutation-failed**
-for the supplied modified Statement, accepted by the [distinct whole-contract grade](../../../theory/analysis/L165_consecutive_gap_growth_conjunction/evidence/verify/whole_statement/grade.md)
-on 2026-10-16 UTC.
+Their conjunction
+[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]]
+proves the modified Statement. The
+[[problems/analysis/E1221/claims/2026_09_08_korsky|claim page]]
+records the separate examinations of the two proofs and their composition.
 
 **Search scope.** erdosproblems.com (page, LaTeX source, history, discussion
 thread, proof-claims tab and its comments, the bibliography entry dBEr49, the
@@ -347,11 +342,7 @@ Scholar, X. Outside the search: the full texts of 2607.00775 and 2605.29166
 (abstracts only), the Brethouwer thesis, van Aardenne-Ehrenfest 1945/46, the
 author's earlier potential-function manuscript on Google Drive.
 
-**Remaining gaps.** Catalog acceptance of the proposed full conclusion is
-pending. L165's own whole-conclusion examination and passing grade include
-the exact match to the supplied mean-normalized question, beyond the
-separate warrants for its two native premises. The original-publication fidelity of
-the complete local chains was outside those examinations. Korsky's stronger
+**Remaining gaps.** Korsky's stronger
 coefficient $1/100$ still depends on an unchecked optimized finite-list input;
 the local coefficient $1/200$ avoids that input. Equality of the constants over
 all sequences and distinct-point sequences remains unsettled and is unnecessary
@@ -416,8 +407,8 @@ of at most $1.755$ for distinct points, fixed $r$ only, known from its abstract.
   $\limsup_n(r-nm_n^{(r)})\ge c\sqrt{\log r}$ and
   $\limsup_nM_n^{(r)}/m_n^{(r)}\ge1+\log r/(100r)$; a claimed proof of all
   three parts of the modified Statement for distinct points, registered on
-  erdosproblems.com as a full proof claim (2026-09-08), with no acceptance
-  evidence
+  erdosproblems.com as a full proof claim (2026-09-08). The stronger
+  coefficient $1/100$ remains unverified
   ([[../library/analysis/korsky_2026_resolution_debruijn_erdos_consecutive_gap_problem/theorem_1_1|result page]];
   [[problems/analysis/E1221/claims/2026_09_08_korsky|claim page]]).
 - [Be26] (abstract only; lead): explicit upper bounds on $\inf_a\mu_r(a)$
@@ -429,8 +420,7 @@ of at most $1.755$ for distinct points, fixed $r$ only, known from its abstract.
   at least $c\sqrt{\log r}$ and ratio limsup at least
   $1+\log r/(200r)$. Their combined conclusion and extremum consequences are
   [[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]]
-  (tier 1), with its own passing whole-conclusion grade for the supplied
-  modified formulation and a pending full catalog claim.
+  (tier 1), which gives all three divergences in the modified Statement.
 
 **Finite-prefix source interface.**
 [[research/erdos_1221/larcher_finite_prefix_interface|The Larcher interface note]]
@@ -441,9 +431,9 @@ outside the complete local reproof. The
 instead supplies the ratio chain in L163, and the
 [[research/erdos_1221/halasz_planar_l1_bound|written-out planar proof]]
 supplies the one-sided chain in L164. Each complete chain includes repeated
-points and its own independent warrant. The conjunction and its supplied
-problem-formulation comparison have their own whole-conclusion examination
-and distinct passing grade; catalog acceptance remains pending.
+points and its own independent warrant. The
+[whole-conclusion grade](../../../theory/analysis/L165_consecutive_gap_growth_conjunction/evidence/verify/whole_statement/grade.md)
+covers their composition and its match to the modified Statement.
 
 <!-- BEGIN problem library links -->
 

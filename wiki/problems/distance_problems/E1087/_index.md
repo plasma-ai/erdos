@@ -2,16 +2,17 @@
 name: problems/distance_problems/E1087
 title: Problem 1087
 desc: |
-  Asks to estimate the largest number of four-point subsets with two pairs at
-  equal distance among $n$ points in the plane, and whether it is at most
-  $n^{3+o(1)}$.
+  Howe, Huffman, Kohlmeyer and Kruer prove that the maximum number of
+  four-point subsets with a repeated distance among $n$ points in the
+  plane is $n^{3+o(1)}$.
 tags:
 - Geometry
 - Distances
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # Problem 1087
@@ -28,12 +29,12 @@ $\mathbb{R}^2$ contains at most $f(n)$ many sets of four points which are
 'degenerate' in the sense that some pair are the same distance apart. Estimate
 $f(n)$ - in particular, is it true that $f(n)\leq n^{3+o(1)}$?
 
-**Status.** Claimed.
+**Status.**
 [[problems/distance_problems/E1087/claims/2026_12_12_howe_et_al|Howe, Huffman, Kohlmeyer and Kruer]]
-and the
-[[problems/distance_problems/E1087/claims/2026_12_12_gus|account gus]]
-claim the upper bound $f(n)\le n^{3+o(1)}$. Both count repetitions
-between segments sharing an endpoint as well as between disjoint segments.
+prove $f(n)=n^{3+o(1)}$. For every $\varepsilon>0$ they obtain
+$f(n)<n^{3+\varepsilon}$ for all sufficiently large $n$. Each qualifying
+four-set counts once. The two equal-length segments may share an
+endpoint or have four distinct endpoints.
 
 **Source.** [erdosproblems.com/1087](https://www.erdosproblems.com/1087),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1087,
@@ -48,15 +49,22 @@ https://www.erdosproblems.com/1087.
 [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9c07ad104a66d835e6318480010d5c17f940adec/FormalConjectures/ErdosProblems/1087.lean)
 is a target of
 [[../library/distance_problems/howe_et_al_2026_repeated_distances_planar_four_point_sets/theorem_1|the four authors' Lean development]].
-Conjectures.io reports a Lean proof by gus of its
+The [[problems/distance_problems/E1087/claims/2026_12_12_gus|account gus]]
+also claims a Lean proof. Conjectures.io reports verification of its
 [[../library/distance_problems/conjectures_io_2026_erdos_purdy_degenerate_quadruples/bounty_target|corresponding target]].
 Neither development was replayed here.
 
 ## Current assessment
 
-Both claims would answer the definite question about the exponent. With
-the grid lower bound they would give $\log f(n)/\log n\to3$. The finer
-estimate remains open, in particular whether $f(n)\ll n^3\log n$.
+The answer to the exponent question is yes. Howe, Huffman, Kohlmeyer
+and Kruer group isosceles triples by the circle about the apex through
+the other two points. They also group the same triples by the
+perpendicular bisector of the base. Once they fix that line, they
+can sample the apex and one base endpoint independently. In
+[[../library/distance_problems/howe_et_al_2026_repeated_distances_planar_four_point_sets/theorem_1|Theorem 1]]
+they combine their upper bound with the grid lower bound
+$f(n)\gg n^3\log n$ to obtain $\log f(n)/\log n\to3$. Their argument
+leaves open whether $f(n)\ll n^3\log n$.
 
 ## Known Results
 
@@ -67,10 +75,13 @@ gives the grid argument and relates $f(n)$ to the maximum $M(n)$ of the
 number of triples $(x,\{y,z\})$ of distinct points with $|x-y|=|x-z|$.
 Their
 [[../library/distance_problems/howe_et_al_2026_repeated_distances_planar_four_point_sets/theorem_2|Theorem 2]]
-claims $M(n)\ll_\varepsilon n^{2+\varepsilon}$ for every $\varepsilon>0$,
-including collinear triples. Their upper bound for $f(n)$ also controls
-disjoint equal segments by Cauchy–Schwarz. The Conjectures.io review
-describes a reduction to isosceles triples as well.
+gives $M(n)\ll_\varepsilon n^{2+\varepsilon}$ for every $\varepsilon>0$,
+including collinear triples. Each triple extends to $n-3$ four-sets
+when $n\ge4$, and each four-set contains at most twelve marked triples.
+For disjoint equal segments Cauchy–Schwarz gives an upper bound of
+$n(2M(n)+n(n-1))$ for the number of four-sets they determine. Using
+the triple estimate with $\varepsilon/2$ leaves a factor of
+$n^{\varepsilon/2}$ to absorb the constant strictly.
 
 ## Route analysis
 

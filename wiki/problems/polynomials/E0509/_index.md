@@ -2,16 +2,17 @@
 name: problems/polynomials/E0509
 title: Problem 509
 desc: |
-  Asks whether, for every monic nonconstant $f\in\mathbb{C}[z]$, the set
-  $\{z:\lvert f(z)\rvert\le 1\}$ can be covered by circles whose radii sum to at
-  most $2$.
+  For a monic complex polynomial $f$ of degree $n\ge1$, at most $n$ closed
+  disks of total radius at most $2$ cover $\{z:|f(z)|\le1\}$. No smaller
+  constant works for all degrees.
 tags:
 - Analysis
 - Polynomials
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 509
@@ -32,10 +33,19 @@ $$
 
 be covered by a set of circles the sum of whose radii is $\leq 2$?
 
-**Status.** Claimed. Leo Gao claims that at most $\deg f$ closed disks of
-total radius at most $2$ suffice. Zhu Jiaqi claims the same disk count with
-total radius strictly less than $2$. Both claims cover disconnected sets.
-Pommerenke proved the connected case.
+**Formulation.** A circle here means a closed disk of positive radius.
+This agrees with Pommerenke's containment for the connected case
+([Po61], p. 107) and with the formal-conjectures statement below.
+If only circumferences counted, even $f(z)=z$ would fail. For each
+integer $m\ge1$, at most $2m$ radii can be at least $1/m$, so the
+family is countable. Each circumference meets $[-1,1]$ in at most two
+points, leaving some of the unit disk uncovered.
+
+**Status.** Yes.
+[[problems/polynomials/E0509/claims/2026_12_16_gao|Leo Gao]]
+proved that at most $\deg f$ closed disks of total radius at most $2$
+suffice, even when the set is disconnected. The constant $2$ is best
+possible uniformly over all degrees.
 
 **Source.** [erdosproblems.com/509](https://www.erdosproblems.com/509), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #509,
@@ -89,16 +99,18 @@ https://www.erdosproblems.com/509.
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/509.lean);
 at that commit the file states the question and three solved variants
 (Cartan's bound, Pommerenke's bound and the connected case) without proofs.
-The Lean developments of
-[[problems/polynomials/E0509/claims/2026_12_16_gao|Gao]] and
-[[problems/polynomials/E0509/claims/2026_12_17_zhu|Zhu]] state full
-covering results.
+Gao's Lean proof gives both the
+[[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_finite|finite cover]]
+and
+[[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_sharp|uniform sharpness]].
+[[problems/polynomials/E0509/claims/2026_12_17_zhu|Zhu Jiaqi's separate development]]
+states a strict bound.
 
 ## Current assessment
 
-Here a circle denotes a closed disk. Cartan's lemma covers $\{|f|\le1\}$
-by disks whose radii sum to at most $2e$. Pommerenke [Po60] lowers that
-constant to $2.59$ (Satz 3, also cited by Eremenko and Hayman in 1999).
+Cartan's lemma covers $\{|f|\le1\}$ by disks whose radii sum to at most
+$2e$. Pommerenke [Po60] lowers that constant to $2.59$ (Satz 3, also
+cited by Eremenko and Hayman in 1999).
 The question asks for the sum $2$. Pommerenke [Po59]
 proves that when the open set $\{|f|<1\}$ is connected, the lemniscate
 $|f|=1$ lies in the open disc of radius $2$ about the centroid of the zeros,
@@ -114,23 +126,20 @@ partial claim on
 answer is yes for degrees two through four, with a computer-assisted
 quartic case.
 
-[[problems/polynomials/E0509/claims/2026_12_16_gao|Gao]]
-(16 December 2026) claims the full result by splitting the lemniscate
-while controlling the sum of the capacities and then inducting on the
-distinct roots. [[problems/polynomials/E0509/claims/2026_12_17_zhu|Zhu]]
-(17 December 2026) claims a strict bound using projected measures,
-an energy comparison and induction on connected pieces. The strict
-bound for each polynomial is compatible with uniform sharpness. Both
-authors use polynomials whose lemniscates contain real segments of length
-arbitrarily close to $4$. Projecting the disks onto the line shows why
-no constant below $2$ would suffice for all degrees.
+Gao compares energies to split the lemniscate while controlling the
+sum of the capacities of the pieces. Induction on the number of
+distinct roots then gives the disk count. For sharpness, Gao constructs
+lemniscates containing real segments of length arbitrarily close to $4$.
+The projection of a disk of radius $r$ onto the real line has length
+$2r$, so no uniform bound below $2$ can work.
 
-Erdős asked the higher-dimensional generalization as Problem 4.23 of
-[Ha74]. The sources consulted include the erdosproblems.com page and
-proof claims, the formal-conjectures statement and the two Pommerenke
-papers in the library, supplemented on 2026-12-20 by the two Lean
-developments, Palomar records and the reports of Erdős Problem a Day.
-Neither development was built or independently verified here.
+[[problems/polynomials/E0509/claims/2026_12_17_zhu|Zhu Jiaqi]]
+claims a sum strictly below $2$ for each polynomial using projected
+measures, an energy comparison and induction on connected pieces.
+This is compatible with Gao's sharpness result, which allows the
+polynomial to depend on the proposed smaller bound.
+
+Erdős asked the higher-dimensional generalization as Problem 4.23 of [Ha74].
 
 ## Known Results
 
@@ -149,9 +158,9 @@ Neither development was built or independently verified here.
 - Claimed, not accepted: the answer yes for monic $f$ of degree two, three or
   four, on [[problems/polynomials/E0509/claims/2026_07_19_hong|Hong 2026]].
 - [[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_finite|Gao's theorem]]
-  claims a sum at most $2$ with at most $\deg f$ disks. The claimed
+  gives a sum at most $2$ with at most $\deg f$ disks. The
   [[../library/polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_sharp|sharpness]]
-  allows arbitrary families with summable radii.
+  holds even for arbitrary families with positive summable radii.
 - [[../library/polynomials/zhu_2026_formal_lean_proof_erdos_problem_509_monic_polynomial_sublevel_sets/erdos_509|Zhu's theorem]]
   claims a sum less than $2\varepsilon$ with at most $\deg f$ disks for
   $\{|f|\le\varepsilon^{\deg f}\}$, for every $\varepsilon>0$.

@@ -4,11 +4,12 @@ title: Problem 949
 desc: |
   Asks whether the complement of every sum-free set $S\subseteq\mathbb R$
   contains a set $A$ of size continuum with $A+A$ also outside $S$.
-  Ziyu Neroli claims independence from ZFC, assuming its consistency.
+  Assuming the consistency of ZFC, this assertion is independent of ZFC.
 tags:
 - Ramsey theory
-status: claimed
+status: solved
 claim: independent
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -42,13 +43,12 @@ present one, which that $S$ does not refute ($A=[0,1/2)$ works for it). The
 erdosproblems.com commentary calls $S$ Sidon when the sums $a+b$ with $a,b\in S$
 are distinct apart from $a+b=b+a$.
 
-**Status.**
+**Status.** Assuming ZFC is consistent, the statement is independent
+of ZFC.
 [[problems/ramsey_theory/E0949/claims/2026_12_13_neroli|Ziyu Neroli]]
-claims that if ZFC is consistent, the answer is independent of ZFC.
-[[problems/ramsey_theory/E0949/claims/2026_11_27_davis|Cinna Davis]]
-and [[problems/ramsey_theory/E0949/claims/2026_11_30_dominik_o22|Dominik-O22]]
-claim a positive answer for a regular continuum. Neroli claims a
-counterexample in a forcing extension with $\mathfrak c=\aleph_{\omega_1}$.
+gives the positive argument for a regular continuum and constructs
+a model with $\mathfrak c=\aleph_{\omega_1}$ and a symmetric
+sum-free counterexample. Both sumsets allow equal summands.
 
 **Source.** [erdosproblems.com/949](https://www.erdosproblems.com/949),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -86,20 +86,31 @@ The file itself has not been built here.
 
 ## Current assessment
 
-**The independence claim.** Write $\Phi$ for the Statement. If the
-continuum is regular, the
-[[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_949|argument of Davis]]
-and
-[[../library/ramsey_theory/dominik_o22_2026_erdos_949_regular_continuum/erdos_949_of_is_regular|that of Dominik-O22]]
-would each give $\Phi$. In particular this would give $\Phi$ in the
-constructible universe, where the continuum is $\aleph_1$.
-[[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/theorem_6_1|Neroli's Theorem 6.1]]
-claims the opposite answer in a forcing extension where the continuum
-is singular. The construction uses a symmetric sum-free subset of a
-rational vector space and transfers it to the reals by a linear
-isomorphism.
-[[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/corollary_8_1|Corollary 8.1]]
-combines the two directions.
+**Independence.** Write $\Phi$ for the Statement. By
+[[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/corollary_8_1|Neroli's Corollary 8.1]],
+if ZFC is consistent then so are both $\mathrm{ZFC}+\Phi$ and
+$\mathrm{ZFC}+\neg\Phi$. Thus ZFC proves neither answer under this
+assumption. No measurability or definability restriction is imposed
+on $S$.
+
+**Regular continuum.**
+[[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/theorem_7_3|Theorem 7.3]]
+proves $\Phi$ whenever $\mathfrak c$ is regular. Neroli credits
+[[../library/ramsey_theory/dominik_o22_2026_erdos_949_regular_continuum/erdos_949_of_is_regular|Dominik-O22]]
+for this argument. The generalized continuum hypothesis gives a
+regular continuum $\aleph_1$, so its consistency relative to ZFC
+suffices for this direction.
+
+**A singular continuum.**
+[[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/theorem_6_1|Theorem 6.1]]
+starts from the generalized continuum hypothesis and gives a forcing
+extension with $\mathfrak c=\aleph_{\omega_1}$ and a sum-free
+$S=-S\subseteq\mathbb R$ meeting $A\cup(A+A)$ for every set $A$ of
+size $\mathfrak c$. The proof constructs the set in a rational vector
+space and transfers it to the reals by a linear isomorphism. This
+establishes the consistency of a counterexample at one singular
+continuum. It gives no general implication from singularity to
+a negative answer.
 
 **The question (erdosproblems.com formulation, accessed 2026-09-18).** The
 statement above; OPEN, with the erdosproblems.com note that no finite
@@ -220,10 +231,16 @@ page links the pull request that carries AlphaProof's own version. Not held:
 [Er77c], of which the library holds no copy; the Mycielski theorem invoked in
 the thread is not identified to a paper.
 
-**Proof coverage.** The statements, selected proof steps and the Lean
-targets for regularity and independence were read on 2026-12-20.
-The forcing and regularity arguments were not independently verified
-here. No Lean code was built or replayed here.
+**Proof coverage.** The
+[[problems/ramsey_theory/E0949/claims/evidence/verify/whole_claim/_index|independent review and grade]]
+cover the written proof in
+[Neroli's December 2026 paper](https://doi.org/10.5281/zenodo.25158089),
+including the preparatory forcing and the regular case as presented
+there. The review checks the passage to relative consistency using
+finite fragments of ZFC. It relies on standard forcing, reflection
+and collapse results and the consistency of the generalized continuum
+hypothesis relative to ZFC. The other claim pages retain their own
+standing. No Lean code was built or replayed here.
 
 ## Known Results
 
@@ -234,8 +251,8 @@ here. No Lean code was built or replayed here.
   claim that regularity of the continuum suffices without any extra
   hypothesis on $S$.
 - [[problems/ramsey_theory/E0949/claims/2026_12_13_neroli|Neroli]]
-  combines the regular case with a claimed forcing construction to
-  conclude independence.
+  proves independence assuming ZFC is consistent. The negative
+  model has a symmetric counterexample and $\mathfrak c=\aleph_{\omega_1}$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -247,5 +264,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]
 - [[../library/ramsey_theory/dominik_o22_2026_erdos_949_regular_continuum/_index|dominik_o22_2026_erdos_949_regular_continuum]]
 - [[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/_index|neroli_2026_sum_free_sets_size_continuum]]
+- [[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/corollary_8_1|neroli_2026_sum_free_sets_size_continuum / corollary_8_1]]
+- [[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/theorem_2_2|neroli_2026_sum_free_sets_size_continuum / theorem_2_2]]
+- [[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/theorem_6_1|neroli_2026_sum_free_sets_size_continuum / theorem_6_1]]
+- [[../library/ramsey_theory/neroli_2026_sum_free_sets_size_continuum/theorem_7_3|neroli_2026_sum_free_sets_size_continuum / theorem_7_3]]
 
 <!-- END problem library links -->

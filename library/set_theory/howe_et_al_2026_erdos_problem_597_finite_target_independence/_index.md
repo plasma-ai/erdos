@@ -2,26 +2,27 @@
 name: set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence
 title: Erdős problem 597 and finite-target independence
 desc: |
-  Howe, Huffman, Kohlmeyer and Kruer claim a ZFC counterexample for an
-  uncountable target and independence from ZFC for finite targets.
+  Howe, Huffman, Kohlmeyer and Kruer give a ZFC counterexample for an
+  uncountable target. Assuming consistency of ZFC, they prove independence
+  for the universal finite assertion and for one fixed finite graph.
 license: reserved
 created: 2026-12-20T02:33:19Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T05:02:36Z
 ---
 
 # Erdős problem 597 and finite-target independence
 
 [[set_theory/_index|..]]
 
-[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/corollary_1_3|corollary_1_3]]: The paper claims relative independence both for the universal finite
-assertion and for a single fixed finite graph.
+[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/corollary_1_3|corollary_1_3]]: Assuming consistency of ZFC, the universal finite assertion and the
+assertion for a single fixed finite graph are each independent of ZFC.
 
-[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/theorem_1_1|theorem_1_1]]: The authors claim a connected bipartite counterexample on aleph-one
-vertices with diameter at most three and no infinite biclique.
+[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/theorem_1_1|theorem_1_1]]: A connected bipartite graph on $\aleph_1$ vertices with diameter at
+most three and no $K_{\aleph_0,\aleph_0}$ gives a counterexample in ZFC.
 
-[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/theorem_1_2|theorem_1_2]]: The authors claim failure at one fixed finite target under the continuum
-hypothesis and success at every finite target under Martin's axiom for
-aleph-one dense sets.
+[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/theorem_1_2|theorem_1_2]]: The relation fails for one fixed finite $K_4$-free graph under the
+continuum hypothesis and holds for every finite graph under Martin's
+axiom for $\aleph_1$ dense sets.
 
 ***
 
@@ -47,6 +48,14 @@ axiom for $\aleph_1$ dense sets.
 [[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/corollary_1_3|Corollary 1.3]]
 draws the independence conclusions.
 
-**Read status.** Claims checked against §1 of the TeX manuscript. The
-proof of Theorem 1.1, parts of the finite argument and the Lean endpoints
-were read. No verification or build was made here.
+**Read status.** Proof verified for Theorems 1.1 and 1.2 and Corollary
+1.3 in §§1–7 of the 12 November manuscript by the
+[[../wiki/problems/set_theory/E0597/claims/evidence/verify/whole_claim/report|independent review]]
+and
+[[../wiki/problems/set_theory/E0597/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026. The finite ordering argument is proved in §6.
+The external partition theorem was checked as stated by Chen, Garti
+and Weinert, and the relative consistency statements in Neeman's notes.
+The review excludes their proofs. The Lean endpoints were read on
+20 December 2026 without a build or audit. The Hexagon edition was
+outside the review.

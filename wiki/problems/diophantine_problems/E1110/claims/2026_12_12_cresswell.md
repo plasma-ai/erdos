@@ -2,14 +2,16 @@
 name: problems/diophantine_problems/E1110/claims/2026_12_12_cresswell
 title: Cresswell's densities and coprime exceptions for all pairs
 desc: |
-  Ben Cresswell claims exact natural densities for all pairs of bases and
-  infinitely many pairwise coprime positive exceptions that pass every
-  congruence test for each pair except $\{2,3\}$.
+  Ben Cresswell's Lean proof gives exact natural densities for all coprime
+  bases greater than one and infinitely many pairwise coprime exceptions
+  passing every congruence test for each pair except $\{2,3\}$.
 authors:
 - Ben Cresswell
-status: claimed
+status: accepted
 claim: answered
 scope: full
+evidence:
+- formalized
 published: 2026-12-12
 submitted: 2026-12-12
 links:
@@ -41,7 +43,7 @@ links:
   kind: record
   date: 2026-12-15
 created: 2026-12-20T02:40:53Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 ***
@@ -82,9 +84,15 @@ both readings of coprimality. Cresswell credits Yu and Chen and
 with the earlier coprime families. The additional condition is local
 representation for every modulus.
 
-**Depends on.** The
+**Depends on.** Cresswell's
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/full_problem|ErdosLewin.full_problem]]
+in `Companion.lean` includes the two density limits and proves the
+existence of the family for every $D>0$. The proof uses no earlier
+claim as a hypothesis.
+
+**Preprints.** The
 [[../library/diophantine_problems/cresswell_2026_density_sums_divisibility_antichains/theorem|density theorem]]
-would refute Yu and Chen's Conjecture 1.5 for all five pairs where they
+refutes Yu and Chen's Conjecture 1.5 for all five pairs where they
 predicted zero represented density. The companion's
 [[../library/diophantine_problems/cresswell_2026_local_global_representation_divisibility_antichains/theorem_1|Theorem 1]]
 gives a finite test for local representation of numbers prime to $pq$.
@@ -101,11 +109,13 @@ Anthropic Claude (Opus and Sonnet) with mathematical assistance.
 
 **Formalization.** Palomar reports a comparator check of
 [[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/densities|ErdosLewin.densities]]
-on 12 December 2026 using `con-ron` and `nanoda`. The permitted axioms
-were `propext`, `Classical.choice` and `Quot.sound`. Its automated
-review was neutral. The combined theorem
-[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/full_problem|ErdosLewin.full_problem]],
-which includes the coprime family, lies outside that check.
+on Lean 4.36.0 on 12 December 2026 using `con-ron` and `nanoda`.
+Its automated review was neutral. On 22 December 2026 Plasma AI's
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/replay_receipt|replay of the registered target]]
+and
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/statement_fidelity/grade|graded statement review]]
+established the density result alone. That target omits the coprime
+family and the congruence property.
 
 **Dating.** Both Diderot postings, the two printed dates and the Zenodo
 deposit give 12 December 2026. The initial commit `4c889214` and the
@@ -113,6 +123,22 @@ registered revision differ only in `formalization.yaml`. The commit
 time alone does not date publication. Palomar registered the work on
 15 December.
 
-**Standing.** Claimed. The project reports no external peer review. The
-theorem statements and selected proof steps were read here, without an
-independent proof review or a replay of the Lean development.
+**Acceptance.** Formalized. On 22 December 2026 Plasma AI rebuilt
+`Companion.lean` from the same registered revision on Lean 4.36.0.
+Comparator accepted `ErdosLewin.full_problem` against a separate
+statement written from Mathlib alone. The
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/replay_receipt_2|replay receipt]]
+records the kernel replay of all 42,188 constants in the proof's
+dependency closure into an empty environment. The only axioms were
+`propext`, `Classical.choice` and `Quot.sound`. The target type matched
+and all 1,523 constants in the statement passed comparison.
+
+An independent GPT-6 reviewer
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/statement_fidelity_2/report|found the combined statement faithful]]
+to both result pages and sufficient for the entire Claim above
+(**refutation-failed**). A distinct GPT-6 grader
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/evidence/verify/statement_fidelity_2/grade|passed the review]]
+on 22 December 2026. Both worked in fresh contexts. With $D=1$ the
+same family answers both readings of the second question. Acceptance
+covers the Lean proof. The written proofs in the two preprints have
+had no independent review here.

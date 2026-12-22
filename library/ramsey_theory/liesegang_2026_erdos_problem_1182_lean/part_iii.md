@@ -2,9 +2,9 @@
 name: ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_iii
 title: Erdos1182.erdos_1182.parts.iii
 desc: |
-  Liesegang claims that $F(n)/n$ does not tend to infinity.
+  Liesegang proves that $F(n)/n$ does not tend to infinity.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -22,8 +22,13 @@ threshold, the ratio $F(n)/n$ does not tend to $+\infty$.
 eventual bound $F(n)/n\le513$ from the proof of
 [[ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_ii|the linear order]].
 
-**Read status.** Claims checked. The theorem and definitions were read,
-with the final steps. The proof was not rebuilt or replayed.
+**Read status.** Proof verified by
+[[ramsey_theory/liesegang_2026_erdos_problem_1182_lean/evidence/verify/replay_receipt|kernel replay]]
+on 22 December 2026. The
+[[ramsey_theory/liesegang_2026_erdos_problem_1182_lean/evidence/verify/statement_fidelity/grade|graded statement review]]
+confirms the negated limit. Part (iii) alone says that for some real
+$M$ there are arbitrarily large $n$ with $F(n)/n<M$. It leaves open
+whether the ratio has a finite limit.
 
 **Bears on.** Part (iii) concerns the universal threshold of
 [[../wiki/problems/ramsey_theory/E1182/_index|Problem 1182]].

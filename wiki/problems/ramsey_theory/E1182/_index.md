@@ -4,15 +4,16 @@ title: Problem 1182
 desc: |
   Asks how many edges some or every connected graph on $n$ vertices
   can have while retaining Ramsey number $2n-1$ against a triangle.
-  The universal threshold is linear. Two claims would give the order
-  of the largest example.
+  The maximum edge count is $\Theta(n^{3/2}\sqrt{\log n})$ and the
+  universal threshold is $\Theta(n)$.
 tags:
 - Graph theory
 - Ramsey theory
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 1182
@@ -56,25 +57,20 @@ held). Chvátal's bound has no claim page: the 1980 bound $(17n+1)/15$ supersede
 it for every $n\ge4$, and for $n\le3$ the 1980 table gives the exact values, so
 it settles nothing the 1980 page does not.
 
-**Status.** The answer to the closing question is no.
-[[problems/ramsey_theory/E1182/claims/2007_03_21_nikiforov_rousseau|Nikiforov and Rousseau]]
-give counterexamples with $50n$ edges for all sufficiently large $n$.
-Together with the lower bounds of
+**Status.**
+[[problems/ramsey_theory/E1182/claims/2026_11_28_liesegang|Liesegang]]
+proves in Lean that
+
+$$
+f(n)=\Theta(n^{3/2}\sqrt{\log n}),\qquad F(n)=\Theta(n).
+$$
+
+Liesegang adapts
+[[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Gu's triangle-free process argument]]
+to obtain an upper bound on $f$ matching the lower bound of
 [[problems/ramsey_theory/E1182/claims/1980_01_01_burr_erdos_faudree_rousseau_schelp|Burr, Erdős, Faudree, Rousseau and Schelp]]
-and the consequence of
-[[problems/ramsey_theory/E1182/claims/2007_06_27_sudakov|Sudakov's theorem]]
-for $f$, the published bounds give
-
-$$
-\frac{17n+1}{15}\le F(n)<50n,\qquad
-An^{3/2}\sqrt{\log n}<f(n)\le Bn^{3/2}\log n
-$$
-
-for some $A,B>0$ and all sufficiently large $n$. Thus $F(n)=\Theta(n)$.
-[[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Gu]]
-and [[problems/ramsey_theory/E1182/claims/2026_11_28_liesegang|Liesegang]]
-each claim $f(n)=\Theta(n^{3/2}\sqrt{\log n})$, which would close the
-remaining factor of $\sqrt{\log n}$.
+up to a constant factor. The linear upper bound on $F$ rules out
+$F(n)/n\to\infty$.
 
 **Source.** [erdosproblems.com/1182](https://www.erdosproblems.com/1182),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -150,12 +146,19 @@ accessed 2026-09-18.
 The tree theorem and $F(n)\ge n-1$ link to
 [Skyler Niedzielski's registration](https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000011&version=1).
 Gu's own formalization assumes the concentration estimates specified on
-p. 10 of the Hexagon version. No Lean development was built here.
+p. 10 of the Hexagon version. Liesegang proves the estimates needed for
+the upper bound on $f$ within the Lean development.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-18T10:39Z).** The
-statement above; OPEN; last edited 11 April 2026. The commentary attributes the
+**The question.** Both estimates are orders of magnitude, as in Erdős's
+1978 discussion below. In defining $F(n)$ one restricts the threshold
+to at most $\binom n2$. This gives $F(1)=0$ and $F(2)=1$. For $n\ge3$
+the red cycle on $2n-1$ vertices has no triangle and its complement
+contains no $K_n$, so the restriction is automatic.
+
+**The erdosproblems.com formulation of 2026-09-18T10:39Z.** Bloom's
+catalog labeled the problem OPEN. The commentary attributes the
 problem to Burr, Erdős, Faudree, Rousseau and Schelp, records $f(n)\ge F(n)$,
 $R(K_3,G)\ge2n-1$ for connected $G$ and $F(n)\ge n-1$ from Chvátal's theorem,
 quotes [BEFRS80]'s $\frac{17n+1}{15}\le F(n)\le(\frac{27}4+o(1))n(\log n)^2$
@@ -205,8 +208,9 @@ and Spencer's lower bound $r(K_3,K_t)\ge(1/27-o(1))(t/\ln t)^2$
 of [Sp77], printed p. 72; the paper credits the order to Erdős and the constant
 is its own). The site's $(27/4+o(1))$ is the same upper bound.
 
+[[problems/ramsey_theory/E1182/claims/2007_03_21_nikiforov_rousseau|Nikiforov and Rousseau's]]
 [[../library/ramsey_theory/nikiforov_rousseau_2009_ramsey_goodness_beyond/theorem_5_1|Theorem 5.1]]
-of [NR09] implies the linear bound. Almost all connected 100-regular
+in [NR09] implies the linear bound. Almost all connected 100-regular
 graphs $G$ of order $n$ have $R(K_3,G)>2n-1$. Each has $50n$ edges, so
 $F(n)\le50n-1$ for all large $n$. The paper proves non-goodness using
 the expansion of random regular graphs and a balanced blow-up of $C_5$.
@@ -241,12 +245,11 @@ for $s=3$). With $s=3$ the exponent is $2/3$: a connected $n$-vertex $G$ with
 $f(n)$ edges and $R(K_3,G)=2n-1$ satisfies $c(f(n)/\log f(n))^{2/3}\le2n-1$, so
 $f(n)\le Cn^{3/2}\log f(n)\le 2Cn^{3/2}\log n$, that is $f(n)=O(n^{3/2}\log n)$
 (a one-line deduction made here from the stated theorem). Against the 1980 lower
-bound $An^{3/2}(\log n)^{1/2}$ the remaining gap is a factor $(\log n)^{1/2}$;
-the bound is recorded on
-[[problems/ramsey_theory/E1182/claims/2007_06_27_sudakov|its claim page]] as an
-accepted partial claim on the refereed publication. Erdős's 1978 bounds ($cn\log
-n/\log\log n$ and $n^{5/3+\varepsilon}$) are weaker on the lower side and equal
-on the upper side up to the logarithm.
+bound $An^{3/2}(\log n)^{1/2}$,
+[[problems/ramsey_theory/E1182/claims/2007_06_27_sudakov|Sudakov's bound]]
+leaves a factor $\sqrt{\log n}$ that Liesegang removes.
+Erdős's 1978 bounds ($cn\log n/\log\log n$ and $n^{5/3+\varepsilon}$)
+are weaker than the two bounds of [BEFRS80].
 
 **Small values.** Table I of [BEFRS80] (printed p. 194): for $n=2,3,4,5,6$,
 $F(n)=1,2,5,7,8$ and $f(n)=1,2,5,8,12$, erdosproblems.com's values. The paper
@@ -277,25 +280,29 @@ fails for almost every $d$-regular graph once $d$ is large enough in terms
 of $G$) refute three goodness conjectures of Burr and of Burr and Erdős and are the
 context of the paper's bound, not this problem.
 
-**Claims for both orders.** On 10 September 2026
+**The order of $f$.** On 10 September 2026
 [[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Qiyuan Gu]]
 submitted a proof claim to erdosproblems.com. The Hexagon version of
 7 December gives the claimed estimate for $f$ in
 [[../library/ramsey_theory/gu_2026_minimum_ramsey_numbers_graphs_prescribed_number_edges/corollary_6|Corollary 6]].
 The argument takes the order of $F$ from the literature. For $f$ it uses
-a lower bound on the least $R(K_3,G)$ over graphs $G$ with $m$ edges,
-of order $m^{2/3}/(\log m)^{1/3}$.
+Gu's claimed lower bound of order $m^{2/3}/(\log m)^{1/3}$ on the least
+$R(K_3,G)$ over graphs $G$ with $m$ edges.
 
-[[problems/ramsey_theory/E1182/claims/2026_11_28_liesegang|Liesegang's November claim]]
-also uses the triangle-free process to bound
+[[problems/ramsey_theory/E1182/claims/2026_11_28_liesegang|Liesegang]]
+adapts the triangle-free process argument of the September preprint to bound
 [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_i|the maximum]].
-The README credits the September argument and reports formal proofs of
-the concentration estimates. The registration also covers
+Fix a sufficiently large constant $C$. For all large $n$, every
+$n$-vertex graph with at least $Cn^{3/2}\sqrt{\log n}$ edges contains
+a dense subgraph of controlled maximum degree. The process produces a
+triangle-free red graph on $2n-1$ vertices sharing an edge with every
+copy of that subgraph. Its blue complement cannot contain the original
+graph. This proves the upper bound for $f$ without assuming Gu's
+general estimate. A separate construction with a blow-up of $C_5$
+gives a linear upper bound for
 [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_ii|the universal threshold]]
-and
+and hence
 [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_iii|the negative answer]].
-Palomar records a mechanical check on 28 November. The README reports
-that the mathematics had no human review.
 
 **Unreviewed partial claim (September 2026).** The tab also carries a
 partial claim by Pravar Kataria, submitted 29 September 2026 with a note
@@ -342,10 +349,9 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X, Semantic Scholar. Not held:
 [Cl77], [FRS], Chvátal's tree theorem, [Su07], [BBH98], the Zenodo manuscript of
 the proof claim.
 
-**Remaining gaps.** The leading constant for $F(n)$ is unknown.
-The published estimates here leave a factor $\sqrt{\log n}$ for $f(n)$.
-Neither claimed resolution of this gap has been independently verified
-here. Sudakov's bound was read in the abstract, and the statement of
+**Remaining gaps.** The two orders of magnitude give no leading constants
+and do not decide whether $F(n)/n$ has a limit.
+Sudakov's bound was read in the abstract, and the statement of
 [NR09] in both arXiv versions. Theorem 3 of [BEFRS80] has no proof in
 that paper. The small values for $n=5,6$ rest on papers not held.
 

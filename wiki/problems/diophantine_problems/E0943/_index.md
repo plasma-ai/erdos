@@ -7,8 +7,9 @@ desc: |
 tags:
 - Number theory
 - Powerful numbers
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -31,10 +32,10 @@ $$
 
 for every $n$?
 
-**Status.** Peilin Liu, the solver Slide4Carla, Roy van Rijn and Chey
-Loveday each claim the upper bound. For every $\varepsilon>0$ they claim
-that the number of ordered representations is at most $n^\varepsilon$
-for all sufficiently large $n$.
+**Status.** Yes.
+[[problems/diophantine_problems/E0943/claims/2026_12_13_van_rijn|Roy van Rijn]]
+proved that for every $\varepsilon>0$ and all sufficiently large $n$,
+at most $n^\varepsilon$ ordered pairs of powerful numbers have sum $n$.
 
 **Source.** [erdosproblems.com/943](https://www.erdosproblems.com/943), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #943,
@@ -42,7 +43,9 @@ https://www.erdosproblems.com/943.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/943.lean).
-Liu, van Rijn and Loveday give Lean developments of this statement.
+[[../library/diophantine_problems/van_rijn_2026_erdos_problem_943_asymptotics_square_full_triples/erdos_943|Van Rijn's Lean theorem]]
+proves this upper bound, including the pairs with a zero summand.
+Peilin Liu and Chey Loveday also give Lean developments.
 Conjectures.io reports a Lean proof by Slide4Carla.
 
 ## Current assessment
@@ -54,17 +57,15 @@ otherwise. A bound of $O_\varepsilon(n^\varepsilon)$ for every
 $\varepsilon>0$ gives the stated eventual bound even with these two
 extra pairs, by using $\varepsilon/2$ and absorbing the constant.
 
-Liu and van Rijn use height estimates on tuples of representations.
-The estimates count primes dividing the target only once across the
-tuple. This lets the authors bound the number of representations with
-large squarefree factors. Loveday uses a higher-dimensional abc estimate
-to treat arbitrary positive weights. All three arguments invoke
-unrefereed results from OpenAI's work on Vojta's conjecture.
-
-The assessment covers the cited manuscripts, Lean statements and
-verification reports through 20 December 2026. The four proofs of the
-upper bound have not been independently checked here. The Conjectures.io
-record for Slide4Carla gives the target and the check but no proof text.
+Van Rijn divides each positive pair by its greatest common divisor $g$
+and writes the reduced entries as $Dx^2,Ez^2$ with $D,E$ squarefree.
+For large $DE$ he applies OpenAI's joint radical bound to tuples of
+representations. It counts each prime dividing the target only once
+across the tuple. For small $DE$ he fixes $g,D,E$ and groups solutions
+of $Dx^2+Ez^2=n/g$ by a divisor of $n/g$ and the sizes of $x^2,z^2$.
+For two solutions in one group, $2(xz'-x'z)$ is a multiple of $n/g$
+of absolute value less than $n/g$. Hence the two solutions have the
+same ratio $x/z$ and must coincide.
 
 ## Known Results
 
@@ -80,16 +81,24 @@ locates the loss when the squarefree cube factors vary.
 On 12 December 2026,
 [[problems/diophantine_problems/E0943/claims/2026_12_12_liu|Liu]]
 claimed $O_\varepsilon(n^\varepsilon)$ without any coprimality
-restriction. Conjectures.io dates its check of
+restriction. His argument uses height estimates on tuples of
+representations from OpenAI's work on Vojta's conjecture.
+Conjectures.io dates its check of
 [[problems/diophantine_problems/E0943/claims/2026_12_13_slide4carla|Slide4Carla's proof]]
-to 13 December. In a manuscript posted that day,
-[[problems/diophantine_problems/E0943/claims/2026_12_13_van_rijn|van Rijn]]
-claims $O_\varepsilon(X^\varepsilon)$ ordered pairs $a,b\le X$ of
-positive powerful integers with $a+b=n$ or $a-b=n$, uniformly for
-$X\ge2$ and $1\le n\le2X$. In a preprint of 14 December,
+to 13 December. Its record gives no proof text.
+
+Van Rijn's
+[[../library/diophantine_problems/van_rijn_2026_erdos_problem_943_asymptotics_square_full_triples/theorem_1_1|Theorem 1.1]]
+of 13 December claims a bound of $O_\varepsilon(X^\varepsilon)$ for
+the number of ordered pairs of positive powerful integers $a,b\le X$
+with $a+b=n$ or $a-b=n$, uniformly for $X\ge2$ and $1\le n\le2X$.
+The registered theorem concerns sums alone.
+
+In a preprint of 14 December,
 [[problems/diophantine_problems/E0943/claims/2026_12_14_loveday|Loveday]]
 claims at most $n^\varepsilon$ ordered pairs with $ua+vb=n$ for all
-large $n$, uniformly over all positive integer weights $u,v$.
+large $n$, uniformly over all positive integer weights $u,v$, using
+OpenAI's higher-dimensional abc estimate.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

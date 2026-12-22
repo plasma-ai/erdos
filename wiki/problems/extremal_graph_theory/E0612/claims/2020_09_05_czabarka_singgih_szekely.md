@@ -24,7 +24,7 @@ links:
 - url: https://doi.org/10.1016/j.jctb.2021.06.001
   kind: paper
 created: 2026-10-07T06:57:36Z
-updated: 2026-10-07T21:55:41Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 ***
@@ -50,15 +50,15 @@ problem.
 **Covers.** Part (i), in full: it is a conjunction over all $r\ge2$ and all
 admissible $\delta$, so a single false instance refutes it, and this page
 settles it negatively. Part (ii), the question for $K_{2r+1}$-free graphs, is
-untouched by this construction and stays open on the problem page.
+untouched by this construction. Chen and Chen refute it separately.
 
 **Acceptance.** The counterexample paper is refereed: J. Combin. Theory Ser. B
 151 (2021), 38--45, issued November 2021. Czabarka, Smith and Székely restate
 the counterexample and its open window on p. 2 of their refereed paper in J.
 Graph Theory 102 (2023), 262--270. erdosproblems.com's own commentary records
 this paper as a disproof for the case of $K_{2r}$-free graphs, that is, of part
-(i). The erdosproblems.com label stayed OPEN, which the problem page reads as
-leaving part (ii) open. The theorem is stated from the preprint. The published
+(i). The erdosproblems.com label was OPEN on 17 September 2026.
+The theorem is stated from the preprint. The published
 article is not held, so its theorem numbering is unchecked. The proof is not
 independently checked in this corpus. The source card is
 [[../library/extremal_graph_theory/czabarka_2021_counterexamples_conjecture_erdos_pach_pollack_tuza/_index|czabarka_2021_counterexamples_conjecture_erdos_pach_pollack_tuza]].

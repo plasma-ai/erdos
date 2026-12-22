@@ -6,12 +6,15 @@ desc: |
   for the two-prime running-lcm deduction; the source proof is not audited.
 license: reserved
 created: 2026-10-14T16:55:00Z
-updated: 2026-10-18T02:32:00Z
+updated: 2026-12-22T06:38:41Z
 ---
 
 # Bugeaud and Laurent: values of Hecke–Mahler series
 
 [[irrationality/_index|..]]
+
+[[irrationality/bugeaud_2022_transcendence_continued_fraction_hecke_mahler/theorem_1_1|theorem_1_1]]: For an irrational slope in the unit interval the theorem gives
+transcendence at nonzero algebraic arguments in the stated range.
 
 ***
 
@@ -20,12 +23,10 @@ values of Hecke-Mahler series*,
 [arXiv:2203.12901v1](https://arxiv.org/abs/2203.12901v1), submitted 24 March
 2022, 29 pages.
 
-Theorem 1.1 and the defining series were inspected in the arXiv version.
-For irrational $0<\theta<1$, $0\le\rho<1$, and nonzero algebraic
-$\alpha,\beta$ with $|\beta|<1$ and
-$|\beta\alpha^\theta|<1$, it gives transcendence of the
-Hecke–Mahler value $F_{\theta,\rho}(\beta,\alpha)$.
-The source proof has not been audited here.
+**Read status.** Claims checked. The definition on p. 2 and the
+Hecke–Mahler value clause of
+[[irrationality/bugeaud_2022_transcendence_continued_fraction_hecke_mahler/theorem_1_1|Theorem 1.1]]
+on p. 3 of v1 were checked against the print. The proof was not reviewed.
 
 The arXiv record, retrieved 2026-10-14, specifies
 [arXiv's non-exclusive distribution license](https://arxiv.org/licenses/nonexclusive-distrib/1.0/),
@@ -36,6 +37,9 @@ transcription is provided under these terms.
 for distinct primes $p<q$, the choices
 $\theta=\log p/\log q$, $\rho=0$, $\beta=1/p$ and $\alpha=1/q$
 meet these hypotheses. The
+[[../wiki/problems/irrationality/E0269/claims/2026_06_26_fan|review of Steve Fan's proof]]
+uses the theorem at those parameters to justify the transcendence input.
+The separate
 [[../wiki/research/smooth_lcm_series/_index|two-prime running-lcm deduction]]
 expresses each factor as a rational affine function of the Hecke–Mahler
 value and the full sum as a nonconstant rational quadratic in that value.

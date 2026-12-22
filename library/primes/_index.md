@@ -3,7 +3,7 @@ name: primes
 title: "Primes"
 desc: "Sources filed under Primes, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # Primes
@@ -185,6 +185,11 @@ of (Z/qZ)^* and for the least prime in a coset of H, among them the least
 prime in a progression a mod q at most (phi(q) log q)^2 for q > 3, and
 explicit bounds for L(1, chi) and class numbers.
 
+[[primes/land_2026_proposed_solution_erdos_problem_1059_prime_avoidance_sparse_set_shifts/_index|land_2026_proposed_solution_erdos_problem_1059_prime_avoidance_sparse_set_shifts/]]: For any prescribed $o(\log X)$ distinct integer shifts in
+$[1,X]$, Johan Land finds a prime in $(2X,3X]$ giving only
+composite differences for large $X$. Taking factorials as the
+shifts answers Erdős Problem 1059.
+
 [[primes/lau_2024_prime_residue_patterns/_index|lau_2024_prime_residue_patterns/]]: Lau obtains families of residue patterns recurring among consecutive
 primes for squarefree moduli, using a modified sieve and an Erdős–Rankin
 construction; the statements retain their existence quantifiers.
@@ -194,15 +199,18 @@ prime factors decrease: at most about 2 sqrt(x)/log x unconditionally,
 and of order at least sqrt(x)/(log x)^2 under a Cramér-type prime gap
 conjecture.
 
-[[primes/lee_2026_erdos_problem_1139_unbounded_gaps/_index|lee_2026_erdos_problem_1139_unbounded_gaps/]]: Bruce Lee's Lean development claims an infinite limsup for the gaps
-between consecutive integers with at most two prime factors, divided by
-the logarithm of the index. It uses a sieve and the Chinese remainder
-theorem.
+[[primes/lee_2026_erdos_problem_1139_unbounded_gaps/_index|lee_2026_erdos_problem_1139_unbounded_gaps/]]: Bruce Lee's Lean proof gives an infinite limsup for the gaps between
+consecutive positive integers with at most two prime factors counted
+with multiplicity, divided by the logarithm of the index.
 
 [[primes/leung_2024_moments_primes_progressions_large_modulus/_index|leung_2024_moments_primes_progressions_large_modulus/]]: Shows, under a uniform q-variant of the prime k-tuple conjecture, that the
 prime counts in the reduced classes mod q are asymptotically Gaussian or
 Poisson as the class varies, and that the least prime of a class, scaled by
 phi(q) log q, is exponentially distributed.
+
+[[primes/li_2026_infinite_paths_composite_restricted_visible_lattice/_index|li_2026_infinite_paths_composite_restricted_visible_lattice/]]: Alex Chengyu Li constructs an infinite simple path of coprime
+pairs with both coordinates above one, at least one composite
+and $x_t/y_t\to\alpha$ for almost every $\alpha\in(4/3,5/3)$.
 
 [[primes/lixiang90_2026_jsp_375_selberg_semiprimes/_index|lixiang90_2026_jsp_375_selberg_semiprimes/]]: A Lean submission by lixiang90 claims that the weighted composite sum
 in Problem 462 is bounded below in every sufficiently large window
@@ -402,6 +410,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/primes/E1143/_index|E1143]]
 - [[extremal_graph_theory/leung_2026_formal_conjectures_proofs/_index|leung_2026_formal_conjectures_proofs]]
   - [[../wiki/problems/primes/E1201/_index|E1201]]
+- [[factorials_binomials/dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|dusart_2010_estimates_some_functions_over_primes_without_r_h]]
+  - [[../wiki/problems/primes/E1201/_index|E1201]]
 - [[integer_sequences/banks_2014_consecutive_primes_tuples/_index|banks_2014_consecutive_primes_tuples]]
   - [[../wiki/problems/primes/E0006/_index|E0006]]
 - [[integer_sequences/erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]
@@ -427,6 +437,7 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/primes/E0428/_index|E0428]]
   - [[../wiki/problems/primes/E0458/_index|E0458]]
   - [[../wiki/problems/primes/E0461/_index|E0461]]
+  - [[../wiki/problems/primes/E0462/_index|E0462]]
 - [[number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
   - [[../wiki/problems/primes/E1200/_index|E1200]]
   - [[../wiki/problems/primes/E1201/_index|E1201]]

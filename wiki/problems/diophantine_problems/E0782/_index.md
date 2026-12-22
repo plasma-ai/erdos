@@ -2,19 +2,18 @@
 name: problems/diophantine_problems/E0782
 title: Problem 782
 desc: |
-  Asks whether the squares contain arbitrarily long quasi-progressions, with all
-  gaps between $d$ and $d+C$ for a fixed $C$, and arbitrarily large cubes
-  $a+\{\sum_i\epsilon_ib_i:\epsilon_i\in\{0,1\}\}$.
+  Increasing quasi-progressions of squares have bounded length for each
+  fixed gap diameter. Hilbert cubes of squares have bounded size.
 tags:
 - Number theory
 parts:
 - i
 - ii
-status: claimed
+status: solved
 claim: disproved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # Problem 782
@@ -23,6 +22,9 @@ updated: 2026-12-20T02:40:53Z
 
 [[problems/diophantine_problems/E0782/claims/_index|claims/]]: The 5 claim pages of Problem 782, one per claimant's result. The problem's
 standing derives from them.
+
+[[problems/diophantine_problems/E0782/evidence/_index|evidence/]]: Evidence for Problem 782. The deduction concerns part (i) in the modified
+question, with a positive integer step.
 
 ***
 
@@ -63,18 +65,19 @@ replaces "for some $d$" by "for some $d\geq1$"; nothing else changes. The
 evidence is the setting of the source: Brown, Erdős and Freedman [BEF90, p. 2]
 define quasi-progressions for increasing sequences $x_1<\cdots<x_k$
 ([[../library/additive_combinatorics/brown_1990_quasi_progressions_descending_waves/definition_p2|their definitions]]).
-Requiring $d\geq1$ makes the sequence increase, and for squares it gives the
-same answer as Brown, Erdős and Freedman's increasing sequences: an increasing
-sequence of squares with $d\le0$ has every gap at most $C$, which only finitely
-many squares allow, so such sequences have bounded length. The
+For integer squares, requiring $d\ge1$ is equivalent to strict increase
+with the largest and smallest gaps differing by at most $C$. In one
+direction take $d$ to be the smallest actual gap, a positive integer
+for $k\ge2$. In the other, all gaps lie in $[d,d+C]$ and are positive.
+There is no gap condition for $k=1$. The
 formal-conjectures statement of the first question also takes $d\ge1$. The cube
 question is unchanged.
 
-**Status.** Kenta Kitamura claims that square quasi-progressions have
-bounded length for each fixed gap diameter. Chea Luke Berg and Peilin Liu
-also claim this bound. Liu and Max Guillabert claim that cubes of squares
-have bounded dimension even with repeated nonzero generators. These would
-give two negative answers to the modified Statement.
+**Status.** Both questions in the modified Statement have negative answers.
+Kenta Kitamura proved that each fixed gap diameter bounds the length
+of a square quasi-progression. Max Guillabert proved that cubes of
+squares have bounded dimension even with repeated nonzero generators.
+Peilin Liu had already claimed the cube bound in a note on both questions.
 
 **Source.** [erdosproblems.com/782](https://www.erdosproblems.com/782), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #782,
@@ -99,27 +102,41 @@ covers only part (ii).
 
 The positive lower gap in part (i) excludes constant sequences.
 [[problems/diophantine_problems/E0782/claims/2026_11_18_kitamura|Kitamura]]
-uses Gerver and Ramsey's theorem on collinear points in lattice walks and
-Faltings's theorem.
-[[problems/diophantine_problems/E0782/claims/2026_12_10_berg|Berg]]
-also uses collinearity and Faltings's theorem. Both claim a bound depending
-on $C$ alone.
+subtracts the smallest gap $D$ times the index from each square. In a
+final block of $N+1$ terms, where $N$ depends only on $C$,
+[[../library/discrete_geometry/gerver_1979_certain_sequences_lattice_points/theorem_1|Gerver and Ramsey's theorem]]
+gives six collinear points of the resulting lattice walk. The six squares
+have the form $X+qh_j$ with $q>0$ rational and integer offsets
+$0=h_1<\cdots<h_6\le N$. Only finitely many offset tuples occur.
+The product of the six squares makes $X/q$ the first coordinate of a
+rational point on a
+[[../library/distance_problems/solymosi_2010_question_erdos_ulam/genus_p7|genus-two curve]]
+$y^2=\prod_{j=1}^6(t+h_j)$.
+[[../library/distance_problems/solymosi_2010_question_erdos_ulam/theorem_faltings|Faltings's theorem]]
+bounds $X/q$ over this finite family. If $m$ terms precede the block,
+then $mD\le X$ and $q\le D+C$, so $m\le(1+C)X/q$. This bounds the length.
 
+For part (ii),
+[[problems/diophantine_problems/E0782/claims/2026_12_13_guillabert|Guillabert]]
+uses a bound $B$ on $\min(|X|,|Y|)$ for finite integer sets whose sumset
+consists of squares. His
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_782_ii/not_erdos_782_ii|Lean proof]]
+splits $2B$ nonzero generators into two groups of $B$. Each group gives
+at least $B+1$ distinct subset sums, since each new generator extends
+one end of the range. Adding the base to one set gives a contradiction.
+Zero generators can be deleted without changing the vertex set.
+
+## Known Results
+
+[[problems/diophantine_problems/E0782/claims/2026_12_10_berg|Chea Luke Berg]]
+also claims the length bound by collinearity and Faltings's theorem.
 [[problems/diophantine_problems/E0782/claims/2026_12_12_liu|Liu]]
 claims both answers from a bound on the number of starts of five square
 translates with prescribed offsets. He obtains the bound from uniformity
 for genus-two curves, using OpenAI's unrefereed strong Bombieri–Lang
 result. His Lean argument instead claims that whenever $X+Y$ consists
 of squares, one of the two integer sets has bounded size.
-[[problems/diophantine_problems/E0782/claims/2026_12_13_guillabert|Guillabert]]
-claims the same obstruction and applies it to part (ii) by splitting
-the generators in two. Both developments use OpenAI's Vojta work.
-
-The December preprints, Lean statements and Palomar records cited here
-were read on 2026-12-20. The arguments have not been independently
-verified here.
-
-## Known Results
+Both his Lean argument and Guillabert's use OpenAI's Vojta work.
 
 [[problems/diophantine_problems/E0782/claims/2006_08_03_cilleruelo_granville|Cilleruelo and Granville]]
 give a conditional answer via Bombieri–Lang.
@@ -161,6 +178,10 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/diophantine_problems/cilleruelo_2007_lattice_points_circles_squares_arithmetic_progressions/conjecture_6|cilleruelo_2007_lattice_points_circles_squares_arithmetic_progressions / conjecture_6]]
 - [[../library/diophantine_problems/guillabert_2026_erdos_problem_782_ii/_index|guillabert_2026_erdos_problem_782_ii]]
 - [[../library/diophantine_problems/guillabert_2026_erdos_problem_782_ii/not_erdos_782_ii|guillabert_2026_erdos_problem_782_ii / not_erdos_782_ii]]
+- [[../library/discrete_geometry/gerver_1979_certain_sequences_lattice_points/theorem_1|gerver_1979_certain_sequences_lattice_points / theorem_1]]
+- [[../library/distance_problems/solymosi_2010_question_erdos_ulam/_index|solymosi_2010_question_erdos_ulam]]
+- [[../library/distance_problems/solymosi_2010_question_erdos_ulam/genus_p7|solymosi_2010_question_erdos_ulam / genus_p7]]
+- [[../library/distance_problems/solymosi_2010_question_erdos_ulam/theorem_faltings|solymosi_2010_question_erdos_ulam / theorem_faltings]]
 - [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
 - [[../library/number_theory/liu_2026_number_theory_notes/erdos_782|liu_2026_number_theory_notes / erdos_782]]
 - [[../library/number_theory/liu_2026_number_theory_notes/erdos_782_lean|liu_2026_number_theory_notes / erdos_782_lean]]

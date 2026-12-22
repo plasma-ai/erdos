@@ -2,15 +2,17 @@
 name: problems/divisors/E0887
 title: Problem 887
 desc: |
-  Asks whether there is an absolute constant $K$ such that, for every $C>0$,
-  every large $n$ has at most $K$ divisors in $(n^{1/2},n^{1/2}+Cn^{1/4})$.
+  For each fixed $C>0$ all sufficiently large $n$ have at most five
+  divisors in $(\sqrt n,\sqrt n+Cn^{1/4})$. Five is the least bound
+  uniform in $C$.
 tags:
 - Number theory
 - Divisors
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:05:49Z
 ---
 
 # Problem 887
@@ -25,16 +27,10 @@ updated: 2026-12-20T02:37:39Z
 $n$ is sufficiently large then $n$ has at most $K$ divisors in
 $(n^{1/2},n^{1/2}+C n^{1/4})$.
 
-**Status.** [[problems/divisors/E0887/claims/2026_06_11_koch|Jarek Koch]]
-claims that $K=4$ works.
-[[problems/divisors/E0887/claims/2026_12_12_liu|Peilin Liu]] and
-[[problems/divisors/E0887/claims/2026_12_12_guillabert|Max Guillabert]]
-claim an absolute bound.
-[[problems/divisors/E0887/claims/2026_12_13_bowes|Christopher Bowes]] and
-[[problems/divisors/E0887/claims/2026_12_14_teruhashisama|Teruhashisama]]
-claim that the least such bound is five, in conflict with Koch's value.
-[[problems/divisors/E0887/claims/2026_12_16_radomskii|Artyom Radomskii's divisor estimate]]
-would also give an absolute bound.
+**Status.** Yes.
+[[problems/divisors/E0887/claims/2026_12_13_bowes|Christopher Bowes]]
+proves that $K=5$ works for every $C>0$, with the threshold for $n$
+depending on $C$. No smaller absolute bound works.
 
 **Source.** [erdosproblems.com/887](https://www.erdosproblems.com/887), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #887,
@@ -48,19 +44,49 @@ https://www.erdosproblems.com/887.
 - [ErRo97] Erdős, Paul and Rosenfeld, Moshe, The factor-difference set of
   integers. Acta Arith. (1997), 353-359.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/887.lean).
-Part (ii) asks the question here. Liu and Guillabert state the existence
-claim in Lean. The developments of Bowes and Teruhashisama also state
-sharpness at five. Koch's Lean result assumes a reconstruction hypothesis.
+**Formalization.** Part (ii) of
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9ffa7bd5a460631db90ce965bf3121f3d66d31fb/FormalConjectures/ErdosProblems/887.lean)
+asks the question here.
+[[../library/divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/_index|Bowes's Lean proof]]
+gives five in part (i), proves existence in part (ii) and proves
+leastness separately in `Erdos887.sharp`.
+[[problems/divisors/E0887/claims/2026_12_12_liu|Peilin Liu]] and
+[[problems/divisors/E0887/claims/2026_12_12_guillabert|Max Guillabert]]
+state existence in Lean. Teruhashisama also states sharpness at five.
+Koch's Lean result assumes a reconstruction hypothesis.
 
 ## Current assessment
 
-The claims agree on existence. They differ over the least possible $K$.
-[[../library/divisors/koch_2026_eventual_four_divisor_bound_erdos_problem_887/corollary_1_2|Koch's Corollary 1.2]]
-claims to exclude five divisors for large $n$ by analyzing the ten ratios
-of five divisors. A single fixed $C$ with arbitrarily large five-divisor
-examples would contradict that claim.
+Put $s=\lfloor2\sqrt n\rfloor$. For each divisor $d$ in the interval let
+$a=d+n/d-s$. The integers $a$ increase strictly with $d$ and lie in
+$(0,C^2+1)$ since $d+n/d-2\sqrt n=(d-\sqrt n)^2/d<C^2$.
+Six divisors would give six distinct arguments at which
+$(T+s)^2-4n$ takes square values $(d-n/d)^2$.
+[[../library/divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/theorem_1|Bowes's proof]]
+uses OpenAI's strong Bombieri–Lang theorem for integral sections to
+show that for any six distinct fixed offsets there are
+[[../library/divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/theorem_2|only finitely many such quadratics]].
+There are only finitely many choices of the six offsets for each $C$.
+The discriminant $16n$ determines $n$, so only finitely many $n$ can
+have six or more divisors in the interval.
+
+Bowes uses a Pell family to rule out $K=4$. Thus for some fixed $C_0>0$
+arbitrarily large $n$ have exactly five divisors in the interval. This
+contradicts
+[[problems/divisors/E0887/claims/2026_06_11_koch|Jarek Koch's claimed bound of four]].
+His
+[[../library/divisors/koch_2026_eventual_four_divisor_bound_erdos_problem_887/corollary_1_2|Corollary 1.2]]
+seeks to exclude five divisors by analyzing their ten pairwise ratios.
+Bowes's manuscript makes the stronger claim that
+for every $C>2\sqrt3$ infinitely many nonsquares attain five. The three
+registered theorems do not specify this range or require nonsquares.
+
+[[problems/divisors/E0887/claims/2026_12_14_teruhashisama|Teruhashisama]]
+also claims that five is the least uniform bound. The
+[[../library/divisors/teruhashisama_2026_five_divisors_near_square_root/theorem|upper bound argument]]
+uses the offsets to apply a truncated Vojta inequality on a surface
+and studies the exceptional curves. Teruhashisama credits m-czech for
+the lower bound.
 
 For existence, any one exponent $0<\epsilon<1/4$ in
 [[problems/divisors/E0886/_index|Problem 886]] suffices.
@@ -69,24 +95,11 @@ takes $\epsilon=1/8$, since $Cn^{1/4}\le n^{3/8}$ for $n\ge C^8$.
 [[../library/divisors/guillabert_2026_crx_erdos_887/erdos_887_parts_ii|Guillabert]]
 uses $\epsilon=1/5$ and $n\ge C^{20}$ in addition to the threshold of
 his divisor estimate. Liu's fixed-exponent argument also applies to
-[[../library/divisors/radomskii_2026_lattice_points_short_arcs_divisors_short_intervals/corollary_1_3|Radomskii's Corollary 1.3]].
+the
+[[problems/divisors/E0887/claims/2026_12_16_radomskii|divisor estimate claimed by Artyom Radomskii]]
+in
+[[../library/divisors/radomskii_2026_lattice_points_short_arcs_divisors_short_intervals/corollary_1_3|Corollary 1.3]].
 All three estimates use OpenAI's unrefereed work on Vojta's conjecture.
-
-For the value of $K$,
-[[../library/divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/theorem_1|Bowes]]
-and
-[[../library/divisors/teruhashisama_2026_five_divisors_near_square_root/theorem|Teruhashisama]]
-use the bounded integer offsets among the sums $d+n/d$. Bowes invokes
-strong Bombieri–Lang for integral sections to bound the number of monic
-quadratics of nonzero discriminant taking integer square values at six
-fixed offsets. Teruhashisama applies a truncated Vojta inequality on a
-surface and studies the exceptional curves. Both inputs are from OpenAI's
-unrefereed work. Bowes claims that infinitely many nonsquares attain five
-for every $C>2\sqrt3$. Teruhashisama credits m-czech for the lower bound.
-
-The review covered these statements, the main reductions in the notes
-and preprints and the relevant Lean conclusions. No proof was independently
-verified or built here.
 
 ## Known results
 
@@ -127,8 +140,8 @@ eventually covers any fixed $C$.
 The latter statement requires $N=(A-a)(A+b)$ with $0\le a\le b\le\exp((\log
 N)^{2/7})$. A factor merely within $O(N^{1/4})$ of $\sqrt N$ does not supply
 those much smaller offsets. These author specializations preserve the source
-hypotheses and do not prove a bound for all $N$. The general bounds claimed
-above impose no such small-offset restriction.
+hypotheses and do not prove a bound for all $N$. Bowes's bound imposes
+no such small-offset restriction.
 
 <!-- BEGIN problem library links -->
 

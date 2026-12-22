@@ -7,26 +7,43 @@ desc: |
   singleton-residue Problem 25.
 license: MIT
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-07T20:33:22Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # Wang: A Proposed Solution to Erdős Problem 486
 
 [[integer_sequences/_index|..]]
 
+[[integer_sequences/wang_2026_proposed_solution_erdos_problem_486/theorem_1_1|theorem_1_1]]: Wang constructs one fixed system of delayed congruences whose survivors have
+lower logarithmic density at most 177/200 and upper logarithmic density at
+least 49/50.
+
 ***
 
-Shouqiao Wang, "A Proposed Solution to Erdős Problem 486," preprint, 2026.
-Source: <https://github.com/ShouqiaoW/erdos/tree/main/486>. The retained
-[folder-name PDF](wang_2026_proposed_solution_erdos_problem_486.pdf) is the
-10-page preprint from that repository; its version date is not recorded. A
-Markdown reading copy sits beside it. The file prints no notice of its own on
-pp. 1--2 or 9--10; the repository holding it, whose folder 486 holds this
-preprint, carries a LICENSE file that GitHub shows as "MIT license", the MIT
-License for the repository as a whole (https://github.com/ShouqiaoW/erdos, read
-2026-10-02), and whether the author meant it to cover the manuscript text is not
-stated. The abstract presents the manuscript as a proposed solution and says
-that GPT-5.6 found it.
+Shouqiao Wang, *A Proposed Solution to Erdős Problem 486*, ten-page
+preprint. The
+[first posting](https://github.com/ShouqiaoW/erdos/blob/7487292a3a67df0caf1d81729856d287d5897708/486/paper.pdf)
+of 16 July 2026 already states both bounds on p. 1. The
+[retained PDF](wang_2026_proposed_solution_erdos_problem_486.pdf)
+matches the
+[22 July revision](https://github.com/ShouqiaoW/erdos/blob/1b1acc32a856fa94a598b5c1bb0ae29c8086714d/486/paper.pdf)
+byte for byte. A Markdown reading copy sits beside it. The abstract
+credits GPT-5.6 with finding the solution. The
+[repository license](https://github.com/ShouqiaoW/erdos/blob/d28713ac8245ca86a686b8c67370a8d19d81b242/LICENSE)
+is MIT, copyright 2026 Shouqiao Wang (read 22 December 2026 UTC).
+The manuscript carries no separate notice and its coverage by the
+repository license is not specified separately.
+
+**Read status.** Proof verified for
+[[integer_sequences/wang_2026_proposed_solution_erdos_problem_486/theorem_1_1|Theorem 1.1]].
+The
+[[../wiki/problems/divisors/E0486/claims/evidence/verify/whole_claim/report|review]]
+and
+[[../wiki/problems/divisors/E0486/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 UTC cover Lemma 2.1, Lemmas 3.1–3.4 and the
+construction in §4. The statement, proof and scope were checked against
+pp. 1–10 of the 22 July PDF. The external results were used at statement
+level. The review gives no conclusion for the singleton problem.
 
 ## Overview
 

@@ -6,7 +6,7 @@ desc: |
   Lean formalization, with a conditional reduction for the full comparison.
 license: Apache-2.0
 created: 2026-12-17T08:50:21Z
-updated: 2026-12-20T02:20:52Z
+updated: 2026-12-22T04:33:25Z
 ---
 
 # Group counts below powers of two
@@ -86,14 +86,15 @@ and `formalization.yaml`.
   an explicit threshold. [Tetrick and Flock](https://github.com/manintheandes/erdos-1160-sum/tree/14f67e5137c1195e29519fb540ad6125e7b765ea) and, separately,
   [`siddsrini`](https://github.com/siddsrini/erdos-1160-sum-lean/tree/f333f523d493cc61393019abc6c068bf61324d08) formalized the eventual weak cumulative inequality
   in Lean.
-- **All exponents.** [Guillabert and Camelo](https://github.com/max-otc/crx-erdos-1160/blob/55adde401cba48c5834bb3d6121f05151de1561f/paper/erdos-1160.pdf) and [Heugh](https://doi.org/10.5281/zenodo.24885397)
+- **All exponents.** [Guillabert and Camelo](https://github.com/max-otc/crx-erdos-1160/blob/55adde401cba48c5834bb3d6121f05151de1561f/paper/erdos-1160.pdf) and [Heugh](https://doi.org/10.5281/zenodo.24912759)
   give separate computer-assisted arguments for the pointwise inequality
   at every exponent.
   [Meng](https://github.com/sezryo/open-math-agents/blob/80a2aba1d7f5941071e5945885733ecc55c67743/paper/Meng-Dyadic-Groups.pdf) argues for the strict cumulative inequality from $m=7$
   and uses the small cases to deduce the pointwise comparison for all
-  exponents. Plasma AI has not independently verified these three
-  manuscripts in full. It states that its written proof is independent
-  of all three.
+  exponents. Plasma AI accepted Heugh's written proof in version 5
+  for the weak pointwise inequality. The other two manuscripts have
+  not been independently verified here in full. Plasma AI states
+  that its written proof is independent of all three.
 - **Lean sources.** `Challenge.lean` copies the definition of $g$ from
   [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1160.lean). The prescribed Sylow modules adapt
   [Dolcruz's theorem](https://github.com/lefttosolve2/open-math-agents/blob/bdd399ae9a0f63504cc1d82c6154ea4a1460efb3/proofs/Erdos1160.erdos_1160.variants.sum.R3.H1.R1.H3.R3.H1.lean), with chief-series counting by `nathanrblum-lab`

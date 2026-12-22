@@ -7,7 +7,7 @@ desc: |
   with c_0 Y <= u+v <= Y that satisfy the divisor-sum identity after
   multiplication by 3600 but not before, uniformly in polylogarithmic Q and Z.
 created: 2026-10-08T17:41:31Z
-updated: 2026-10-08T17:41:31Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 ***
@@ -67,8 +67,8 @@ $$
 then $a=Kp_1p_2$ and $b=Mp_3p_4$ have $a+b=Np_5p_6$ and
 $\sigma(a)+\sigma(b)=\sigma(a+b)$.
 
-**Why 3600 is needed** (p. 21). For such a core, with $h=u+v$, the paper
-computes the discrepancy (8.13)
+**The discrepancy before scaling** (p. 21). For such a core, with
+$h=u+v$, the paper computes the discrepancy (8.13)
 
 $$
 \sigma(u)+\sigma(v)-\sigma(h)=-\tfrac{88}{5}p_3p_4-\tfrac{416}{5}p_5p_6
@@ -77,7 +77,10 @@ $$
 
 which is negative on the region used, while Section 2 gives
 $\sigma(3600u)+\sigma(3600v)=\sigma(3600h)$. The paper says this clause is not
-needed for the lower bound on $S(x)$.
+needed for the lower bound on $S(x)$. The two quadratic terms have combined
+magnitude $\gg Z^3T^2$, whereas the other terms are $O(Z^2T)$. Take
+$ZT$ strictly above the fixed threshold in (8.14), possible uniformly
+by Lemma 8.1. No minimality of the multiplier 3600 is asserted.
 
 ## Proof pointer
 
@@ -88,26 +91,60 @@ linear forms in two variables (3.2)-(3.7, p. 4). The paper computes the exact
 index of the integral points on each plane (Lemma 4.2, p. 6), sieves the
 parameters (Lemma 5.1 and Proposition 5.3), checks local admissibility
 (Section 6), and applies its specialization of Bienvenu's theorem
-(Propositions 7.1 and 7.2) to get $\gg_\kappa T^2/(q^2(\log T)^6)$ prime points
-on each retained plane. Section 8 sums over the planes, discards coordinate
-collisions and plane overlaps, and divides by the at most $8$ orderings within
-the three prime pairs to reach the count (8.11), p. 21.
+(Propositions 7.1 and 7.2). For each fixed $\tau>0$ and all sufficiently
+large $T$, each retained plane with $q,Z\le(\log T)^\tau$ contributes
+$\gg_\tau T^2/(q^2(\log T)^6)$ points with distinct prime coordinates.
+Proposition 7.2 removes the fifteen collision lines on p. 18 at a cost
+of $O(T)$ points per plane.
+
+Section 8 takes $T^2=Y/(C_hZ^3)$ and $\tau=\kappa+1$. The resulting
+prime count is uniform since $\log T\sim\frac12\log Y$ throughout the
+range. Two distinct planes meet in at most one point. In (7.9) and (8.8)
+the excess $m-1$ is summed over points of positive multiplicity $m$.
+Removing overlaps costs a proportion
+$O_\kappa((\log Y)^{13\kappa+6}/Y)$. The three products
+$u/15,v/31,(u+v)/508$ determine the three unordered prime pairs,
+so division by $8$ suffices to reach (8.11), p. 21.
 
 ## Read depth
 
-Claims checked: Theorem 1.3, the Section 2 reduction and the core discrepancy
-(8.12)-(8.13) were read clause by clause on the page images of the print. The
-lattice, sieve and prime-point arguments of Sections 4 to 8 were not checked,
-nor was the specialization of Bienvenu's theorem. Nothing here is
-independently reviewed, and the preprint is unrefereed.
+Proof verified with a separate reconstruction of the six-form estimate.
+The
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/report|whole-proof review]]
+and its
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/grade|grade]]
+cover the statement in the supplied p. 2 source excerpts, §§2–8
+and Appendix A, including the lattice, sieve, local tests, uniform
+prime estimate, removal of overlaps and discrepancy before scaling.
+The absolute shell constant is independent of $\kappa$. The heights
+$Q$ and $Z$ vary independently within their ranges.
 
 ## Dependencies
 
-External input named by the paper: Bienvenu's prime-supported uniform
-higher-dimensional Siegel-Walfisz theorem (the paper's reference [1],
-Proposition 2.1), resting on the Green-Tao linear-forms method and the
-Möbius-nilsequence and inverse-theorem machinery; the paper states and proves
-the specialization it uses in Section 7.
+Li uses [Bienvenu, Proposition 2.1](https://doi.org/10.4064/aa8600-10-2016),
+p. 84, with $(d,t)=(2,6)$. The printed statement gives precisely the
+uniform relative error needed in (7.8). The proof's (5.9), p. 94, only
+treats reduced offsets on initial intervals. The
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/_index|translation examples]]
+explain why restricting a longer prefix to the translated interval
+requires another estimate. The review gives no verdict on the full
+theorem or on the case of dimension or form count one included in
+Li's general wording of Proposition 7.1.
+
+Plasma AI's
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/six_forms/_index|separate reconstruction]]
+proves the six-form case using the actual integral offsets, including
+the constants in the divisor estimates. Its
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/six_forms/report|focused review]]
+and
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/six_forms/grade|grade]]
+check the deduction and its application to one retained plane.
+The two external inputs are Green, Tao and Ziegler's inverse theorem
+for the interval $U^5$ norm and Green and Tao's Möbius orthogonality
+theorem for linear nilsequences. The
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/_index|source record]]
+identifies the checked statements, companion definitions and corrections.
+The reviews do not supply complete proofs of those two inputs.
 
 **Source.** Eric Li, A resolution of Erdős Problem 1061 on the
 sum-of-divisors function, arXiv preprint (2026), arXiv:2606.25849; the

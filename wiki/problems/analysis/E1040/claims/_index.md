@@ -4,7 +4,7 @@ desc: The 9 claim pages of Problem 1040, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T02:57:02Z
 ---
 
 # problems/analysis/E1040/claims
@@ -41,10 +41,9 @@ polynomials with zeros in it whose unit lemniscates have arbitrarily small
 area, and hence that every closed infinite set of transfinite diameter at
 least one has minimal area zero.
 
-[[problems/analysis/E1040/claims/2026_09_06_gessel|2026_09_06_gessel]]: Gessel claims that for every closed infinite set of transfinite diameter at
-least one, the areas of $\{|p|<1\}$ over monic polynomials $p$ with all roots
-in the set have infimum zero. The Lean proof was checked by an outside
-verifier but not built here.
+[[problems/analysis/E1040/claims/2026_09_06_gessel|2026_09_06_gessel]]: For every closed infinite set of transfinite diameter at least one, the
+areas of $\{|p|<1\}$ over monic polynomials of positive degree with all
+roots in the set have infimum zero.
 
 [[problems/analysis/E1040/claims/2026_09_06_kitamura|2026_09_06_kitamura]]: Kitamura's independent Lean 4 development claims to prove that a closed
 infinite set whose finite Fekete diameters have infimum at least one has
@@ -55,5 +54,8 @@ is not formalized.
 one admits monic polynomials with all roots in it whose unit lemniscates have
 arbitrarily small area. The author ran the Lean proof, which is not built
 here.
+
+[[problems/analysis/E1040/claims/evidence/_index|evidence/]]: Evidence for Problem 1040. The proof covers the vanishing conclusion even at
+diameter one. It uses a reconstruction of the argument.
 
 ***

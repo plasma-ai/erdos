@@ -7,10 +7,11 @@ desc: |
 tags:
 - Number theory
 - Complete sequences
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:25Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # Problem 348
@@ -39,13 +40,13 @@ of it;
 [[problems/additive_bases/E0348/claims/2025_09_06_van_doorn|its claim page]]
 records it as rejected, answering a variant.
 
-**Status.** Claimed, against the erdosproblems.com label OPEN (accessed
-2026-10-06). One pending full claim is recorded,
-[[problems/additive_bases/E0348/claims/2026_09_09_geneson|Geneson's
-classification of deletion thresholds]], and the frontmatter standing,
-`claimed`/`answered`, follows from it. The claim is a 2026 preprint stating that
-the pairs asked for are exactly those with $m\in\{0,1\}$. The erdosproblems.com
-remarks record the case $m=2$, $n=3$ as unknown.
+**Status.** Exactly the pairs $(0,n)$ with $n\ge1$ and $(1,n)$ with
+$n\ge2$.
+[[problems/additive_bases/E0348/claims/2026_09_09_geneson|Jesse Geneson]]
+proves that if every two-term deletion preserves completeness, then some
+deletion of each prescribed finite size preserves it. This rules out
+every $m\ge2$, including the case $(2,3)$ listed as unknown in the
+erdosproblems.com remarks (accessed 2026-10-06).
 
 **Source.** [erdosproblems.com/348](https://www.erdosproblems.com/348), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #348,
@@ -56,13 +57,30 @@ https://www.erdosproblems.com/348.
 
 ## Current assessment
 
-Bloom's catalog labeled Problem 348 OPEN (accessed 2026-10-06). The frontmatter
-standing, `claimed`/`answered`, is derived from the one claim page below:
-Geneson's 2026 preprint asserts the full classification, exactly $m\le1$, and no
-acceptance of it is recorded. The Progress note records author-recorded
-transfers from research folders and is not independently reviewed. This page
-records no literature search beyond the erdosproblems.com thread and the
-preprint's card and no independent assessment of proof coverage.
+The powers of $2$ give $m=0$. Deleting $2^j$ loses the residue class
+$2^j$ modulo $2^{j+1}$. The Fibonacci sequence $1,1,2,3,\ldots$ gives
+$m=1$. After any one deletion, each remaining term is at most one plus
+the total of the preceding terms, so every nonnegative integer is still
+represented. Deleting $F_i,F_j$ with $i<j$ leaves $F_{j+2t+1}-1$ missing
+for every integer $t\ge0$. Further deletions cannot restore any of
+these sums.
+
+Suppose every deletion of $m\ge2$ terms preserves completeness. Extend
+any pair of occurrences to a deletion of size $m$ and then restore the
+extra terms. Every pair deletion thus preserves completeness. The key
+step in
+[[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_1|Geneson's Theorem 1]]
+is that for positive terms, any finite deletion preserving completeness
+can then be enlarged by one occurrence while keeping completeness.
+Iterating gives a deletion of size $n$ that preserves completeness,
+contrary to the requirement on every such deletion.
+
+A bounded nondecreasing complete sequence has a positive constant tail
+from which any finite number of terms can be discarded. In the unbounded
+case there are only finitely many nonpositive terms. Dropping zeros and
+replacing negative terms by their magnitudes translates the sum set by
+a constant for each fixed deletion of nonzero terms. Thus the positive
+case suffices even when the original sequence contains negative terms.
 
 ## Progress
 
@@ -73,20 +91,15 @@ recorded on its library card, linked below.
 
 ## Known Results
 
-One pending full claim. Jesse Geneson's preprint (arXiv:2609.25107, 2026-09-20;
-its earlier ResearchGate note was submitted to the erdosproblems.com
-proof-claims thread on 2026-09-09) claims that the pairs asked for are exactly
-those with $m\in\{0,1\}$, reading completeness in the eventual sense with
-repeated values allowed: every two-term deletion preserving completeness forces
-some deletion of every finite size to preserve it, so no $m\ge2$ works, while
-the powers of $2$ and the Fibonacci sequence give $m=0$ and $m=1$. The claim
-page
-[[problems/additive_bases/E0348/claims/2026_09_09_geneson|Geneson's classification]]
-records the statement, the author's disclosure of machine assistance,
-erdosproblems.com's OPEN label, and a third-party Lean proof of the deletion
-lemma only; the preprint's card and its Theorem 1 page are the library links
-below. The reading adopted, and van Doorn's strong-sense exclusion of $m\ge2$
-that the erdosproblems.com remarks record, are stated in the Formulation above.
+Geneson's Theorem 2 in
+[[../library/additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/_index|arXiv:2609.25107v1]]
+gives the interval of sums used in the extension step. Let $S_j$ be the
+sum of the first $j$ terms of a nondecreasing sequence of positive
+integers $(b_i)$. Suppose its finite sums contain every integer from
+some integer $T\ge1$ onward and $S_j-b_{j+1}\to\infty$. Then for every
+sufficiently large $N$ the first $N$ terms alone represent all integers
+in $[T,S_N-T]$. The same $T$ works for all these prefixes, even when
+values repeat.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

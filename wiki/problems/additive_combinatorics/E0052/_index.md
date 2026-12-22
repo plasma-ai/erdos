@@ -2,16 +2,16 @@
 name: problems/additive_combinatorics/E0052
 title: Problem 52
 desc: |
-  Asks whether every finite set $A$ of integers has
-  $\max(\lvert A+A\rvert,\lvert AA\rvert)\gg_\epsilon\lvert A\rvert^{2-\epsilon}$
-  for every $\epsilon>0$.
+  For every $\epsilon>0$ and every nonempty finite set $A$ of integers,
+  $\max(|A+A|,|AA|)\gg_\epsilon |A|^{2-\epsilon}$.
 tags:
 - Number theory
 - Additive combinatorics
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T03:05:49Z
 ---
 
 # Problem 52
@@ -29,10 +29,11 @@ $$
 \max( \lvert A+A\rvert,\lvert AA\rvert)\gg_\epsilon \lvert A\rvert^{2-\epsilon}?
 $$
 
-**Status.** Alpöge, an anonymous collaborator and Claude claim a
-sum-product theorem over number fields of bounded degree that implies
-the integer estimate. The account jxzd123452 claims a second Lean
-proof over the integers.
+**Status.** Yes. The
+[[problems/additive_combinatorics/E0052/claims/2026_12_14_jxzd123452|Lean proof]]
+posted by Xihe Qiu gives the bound for every nonempty finite set of
+integers. For each $\epsilon>0$ one positive constant $C_\epsilon$ works for
+all such sets, including those with zero or negative elements.
 
 **Source.** [erdosproblems.com/52](https://www.erdosproblems.com/52), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #52,
@@ -57,44 +58,45 @@ https://www.erdosproblems.com/52.
 
 **Formalization.** The
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/52.lean)
-takes $0<\epsilon<1$ and allows the empty set. Sanjay Keerthan reports
-a Lean derivation from the number-field theorem in Andrew Sutherland's
-edition. The jxzd123452 development states the estimate both in this
-range and for every $\epsilon>0$ on nonempty sets.
+and Qiu's
+[[../library/additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/integer_sum_product|registered theorem]]
+both take $0<\epsilon<1$ and allow the empty set. Qiu also states a
+[[../library/additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/sum_product_all_positive|nonempty-set version]]
+for every $\epsilon>0$. Sanjay Keerthan reports a separate Lean derivation
+from the number-field theorem in Andrew Sutherland's edition.
 
 ## Current assessment
 
-For nonempty sets the range $0<\epsilon<1$ suffices. For $\epsilon\ge1$
-a translate of $A$ inside $A+A$ gives $|A+A|\ge|A|\ge|A|^{2-\epsilon}$.
-The asymptotic question needs no convention for $0^0$.
+Qiu's proof combines entropy and sampling estimates with a covering
+argument for rational tuples and a cancellation estimate for Laurent
+polynomials. The latter uses logarithmic Jacobian bounds from OpenAI's
+Lean development of Vojta's conjecture.
 
-The
+The range $0<\epsilon<1$ suffices. For $\epsilon\ge1$ and $b\in A$,
+the translate $A+b$ lies in $A+A$, so $|A+A|\ge|A|\ge|A|^{2-\epsilon}$.
+This gives constant one for every nonempty $A$ in that range. The
+asymptotic question needs no convention for $0^0$ when $A$ is empty.
+
+Alpöge, an anonymous collaborator and Claude claim a
 [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_52|number-field estimate]]
-would apply to the image of $A$ in $\mathbb Q$ with degree bound one
-and two terms. The other proof uses a
-[[../library/additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/integer_sum_product|covering argument]]
-with arithmetic estimates from OpenAI's Vojta development. Neither
-statement concerns arbitrary real sets.
+that would apply to the image of $A$ in $\mathbb Q$ with degree bound
+one and two terms.
 
-Clearing denominators is an exact transfer for a finite rational set $A$: if
-$qA\subset\mathbb Z$ and $q\ne0$, then $|qA+qA|=|A+A|$ and $|(qA)(qA)|=|AA|$.
-The construction in
+The integer theorem also gives the estimate for rational sets. For a
+nonempty finite $A\subset\mathbb Q$ choose a positive common denominator
+$q$. Then $qA\subset\mathbb Z$, $|qA|=|A|$, $|qA+qA|=|A+A|$ and
+$|(qA)(qA)|=|AA|$. The construction in
 [[../library/additive_combinatorics/bloom_2026_sum_product_conjecture_is_false_real/_index|Bloom–Sawin–Schildkraut–Zhelezov,
 Theorem 1.2]] instead lies in rings of integers of totally real number fields
 of growing degree.
 
-A field of degree greater than one over $\mathbb Q$ has no embedding into
-$\mathbb Q$ fixing $\mathbb Q$: the image of an irrational element would be a
-rational root of its irreducible minimal polynomial. Rational approximation
-need not preserve exact product coincidences. This rules out that proposed
-clearing-denominator argument, not every possible finite encoding. A rational
-family, or a separately proved exact collision-preserving map, remains
-necessary. The construction theorem was read at statement depth, without
-auditing its proof.
-
-The December statement files, final Lean declarations, Keerthan's
-specialization and the Palomar record were read on 2026-12-20. No
-independent proof review or Lean replay was made here.
+A number field of degree greater than one cannot embed into $\mathbb Q$.
+The image of an irrational element would be a rational root of its
+irreducible minimal polynomial. Rational approximation need not preserve
+exact product coincidences. In fact, the rational bound rules out any
+transfer preserving the three cardinalities for arbitrarily large examples
+with $\max(|A+A|,|AA|)\le |A|^{2-c}$ for a fixed $c>0$. Taking
+$\epsilon=c/2$ would give $|A|^{c/2}\le1/C_{c/2}$.
 
 ## Known Results
 
@@ -103,9 +105,10 @@ independent proof review or Lean replay was made here.
 - The
   [[problems/additive_combinatorics/E0052/claims/2026_12_07_alpoge_claude|Alpöge–Anonymous–Claude announcement]]
   of 7 December 2026 claims the estimate for all fixed degree bounds.
-  Keerthan's 17 December formalization gives the integer specialization.
-- [[problems/additive_combinatorics/E0052/claims/2026_12_14_jxzd123452|The jxzd123452 development]]
-  claims the integer bound for every positive loss on nonempty sets.
+  Keerthan's 17 December formalization specializes it to the integers.
+- [[problems/additive_combinatorics/E0052/claims/2026_12_14_jxzd123452|Qiu's proof]]
+  of 14 December 2026 gives the integer bound for every positive loss
+  on nonempty sets.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

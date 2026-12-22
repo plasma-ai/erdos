@@ -2,15 +2,16 @@
 name: problems/discrete_geometry/E0102
 title: Problem 102
 desc: |
-  Asks how many collinear points are forced when $n$ points in the plane
-  determine at least $cn^2$ lines with more than three points each, and whether
-  this number $h_c(n)$ tends to infinity for fixed $c>0$.
+  For fixed $c>0$, at least $cn^2$ lines through four or more of $n$
+  planar points force the maximum number of collinear points to tend
+  to infinity. The rate remains open.
 tags:
 - Geometry
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # Problem 102
@@ -27,10 +28,14 @@ $\mathbb{R}^2$ such that there are $\geq cn^2$ lines each containing more than
 three points, there must be some line containing $h_c(n)$ many points. Estimate
 $h_c(n)$. Is it true that, for fixed $c>0$, we have $h_c(n)\to \infty$?
 
-**Status.** JenW1N and the Planar incidence project claim that
-$h_c(n)\to\infty$ for each fixed $c>0$. A bound claimed by Nempnett
-Thrubwell on collinear four-tuples would imply the same conclusion.
-The rate of divergence remains open.
+**Convention.** Take $h_c(n)$ to be the largest guaranteed lower bound
+on the number of points on some line. This is the minimum of the maximum
+collinearity over all qualifying sets, with value $\infty$ if none exist.
+
+**Status.** Yes. The
+[[problems/discrete_geometry/E0102/claims/2026_12_12_planar_incidence_project|Planar incidence project]]
+proved that $h_c(n)\to\infty$ for each fixed $c>0$. The rate of
+divergence remains open.
 
 **Source.** [erdosproblems.com/102](https://www.erdosproblems.com/102), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #102,
@@ -41,16 +46,20 @@ https://www.erdosproblems.com/102.
 - [Er95] Erdős, Paul, Some of my favourite problems in number theory,
   combinatorics, and geometry. Resenhas (1995), 165-186.
 
-**Formalization.** The
+**Formalization.** ThVerg's
+[[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_102|Lean proof]]
+establishes the
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/102.lean)
-takes $h_c(n)$ to be the minimum of the maximum collinearity over the
-sets in the Statement, with value $\infty$ for an empty family. Both
+in the real affine plane.
 [[../library/discrete_geometry/jenw1n_2026_lean_proof_erdos_problem_102/target|JenW1N's reported target]]
-and
-[[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_102|ThVerg's Lean theorem]]
-state the divergence.
+states the same divergence.
 
 ## Current assessment
+
+For each $c>0$ and each natural number $M$, the Planar incidence project
+gives a threshold $N(c,M)$ beyond which every qualifying set has at
+least $M$ points on one line. The threshold is uniform over the point
+sets. The theorem gives no explicit bound on it.
 
 For $n\ge1$, fewer than $n^2/12$ lines can contain at least four points.
 Each such line accounts for at least six pairs and no pair lies on two
@@ -64,27 +73,24 @@ such lines for some $c>0$. Conversely, if the bound holds for every $K$,
 then the density condition eventually forces more than $K$ points on a
 line for every fixed $K$.
 
-The claimed bounds thus also give
+The bound for fixed $K$ thus also gives
 [[problems/discrete_geometry/E0101/_index|the case of no five collinear]]
 and the bound on
 [[problems/discrete_geometry/E0588/_index|lines containing exactly $K$ points]].
-They give no explicit rate for $h_c(n)$. The statements, public reviews
-and selected proof steps listed below were read on 20 December 2026.
-No broader search for the optimal rate or verification of the proofs was
-made.
 
 ## Known results
 
 - [[../library/discrete_geometry/currier_2025_more_pointsets_many_rich_lines/theorem_1_3|Currier's Theorem 1.3]]
-  gives real product sets with quadratically many lines through at least
-  four points and maximum collinearity of order $\sqrt n$.
+  describes real product sets with quadratically many lines through
+  at least four points and maximum collinearity of order $\sqrt n$.
 - [[problems/discrete_geometry/E0102/claims/2026_12_12_jenw1n|JenW1N]]
   claims the bound for each fixed cap. The Conjectures.io review describes
   a dual construction and an obstruction over a number field.
-- [[problems/discrete_geometry/E0102/claims/2026_12_12_planar_incidence_project|The Planar incidence project]]
-  claims the bound in the projective plane. Its argument uses cross-ratios
-  of four points and a bound on restricted sumsets.
-- [[problems/discrete_geometry/E0102/claims/2026_12_13_thrubwell|Thrubwell]]
+- The Planar incidence project's
+  [[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/theorem_1_1|manuscript]]
+  states the bound in the real projective plane. Its argument uses
+  cross-ratios of four points and a bound on restricted sumsets.
+- [[problems/discrete_geometry/E0102/claims/2026_12_13_thrubwell|Nempnett Thrubwell]]
   claims that the number of collinear four-tuples is $o_K(n^2)$ under the
   same cap. Each counted line contains a different four-tuple.
 

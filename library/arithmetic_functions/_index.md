@@ -3,7 +3,7 @@ name: arithmetic_functions
 title: "Arithmetic Functions"
 desc: "Sources filed under Arithmetic Functions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-21T04:14:37Z
+updated: 2026-12-22T09:29:22Z
 ---
 
 # Arithmetic Functions
@@ -209,7 +209,11 @@ prime-sum hypothesis, including an unconditional specialization to n^2+1.
 [[arithmetic_functions/grytczuk_2001_conjecture_erdos_concerning_inequalities_euler_totient/_index|grytczuk_2001_conjecture_erdos_concerning_inequalities_euler_totient/]]: Shows phi(n) > phi(n - phi(n)) holds for a set of lower density at least
 0.54 and that the reverse inequality holds infinitely often with a gap.
 
-[[arithmetic_functions/guillabert_2026_erdos_problem_367/_index|guillabert_2026_erdos_problem_367/]]: Max Guillabert claims the first bound in Lean from OpenAI's abc theorem.
+[[arithmetic_functions/gu_2026_almost_everywhere_monotone_additive_functions/_index|gu_2026_almost_everywhere_monotone_additive_functions/]]: For a real additive function, natural density zero of strict
+decreases forces exact equality with a nonnegative multiple of
+the logarithm. The proof uses clipped values and short averages.
+
+[[arithmetic_functions/guillabert_2026_erdos_problem_367/_index|guillabert_2026_erdos_problem_367/]]: Max Guillabert proves the first bound in Lean from OpenAI's abc theorem.
 A separate development gives the failure of the quadratic bound by cubing
 solutions of a Pell equation.
 
@@ -222,6 +226,10 @@ of order exp(s^{1/4}/log s) solutions with all prime factors of ac in S.
 [[arithmetic_functions/harper_2013_bounds_suprema_gaussian_processes_omega_results/_index|harper_2013_bounds_suprema_gaussian_processes_omega_results/]]: Gives explicit non-asymptotic lower bounds for Gaussian suprema tails and
 deduces new omega results for a random multiplicative function's partial
 sums.
+
+[[arithmetic_functions/hoystad_2026_erdos_1144_almost_sure_positive_unboundedness/_index|hoystad_2026_erdos_1144_almost_sure_positive_unboundedness/]]: Høystad proves in Lean that the normalized partial sums of a random
+completely multiplicative sign function almost surely have infinite
+positive limsup.
 
 [[arithmetic_functions/hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/_index|hoystad_2026_erdos_367_explicit_radical_bound_consecutive_products/]]: Sigurd Høystad claims an explicit lower bound for the radical of a
 product of consecutive integers and an upper bound for the product of
@@ -270,8 +278,8 @@ for Euler's totient, a residue-class tool for Problem 955.
 [[arithmetic_functions/li_2026_rank_amplification_shifted_equal_values_euler_totient_function/_index|li_2026_rank_amplification_shifted_equal_values_euler_totient_function/]]: Gives a moving-rank decomposition for shifted equal totients and a sharper
 upper bound for the number of consecutive equal-totient solutions.
 
-[[arithmetic_functions/li_2026_resolution_erdos_problem_1061_sum_divisors/_index|li_2026_resolution_erdos_problem_1061_sum_divisors/]]: Claims a resolution of Erdős Problem 1061, showing the count of pairs with
-sigma(a)+sigma(b)=sigma(a+b) exceeds x times any fixed power of log x.
+[[arithmetic_functions/li_2026_resolution_erdos_problem_1061_sum_divisors/_index|li_2026_resolution_erdos_problem_1061_sum_divisors/]]: Li proves that the count of pairs with $\sigma(a)+\sigma(b)=\sigma(a+b)$
+and $a+b\le x$ grows faster than $x$ times any fixed power of $\log x$.
 
 [[arithmetic_functions/li_2026_square_annular_dynamics_coalescence_frontiers_n/_index|li_2026_square_annular_dynamics_coalescence_frontiers_n/]]: Recasts the Erdos-Graham coalescence question for iterates of n plus the
 divisor count as synchronization of finite square-annular transfer maps.
@@ -324,7 +332,7 @@ kernel, that any two positive integers below 10^8 have a common iterate
 under n + tau(n), with Lean proofs of elementary facts from Li's
 reformulation of Problem 414.
 
-[[arithmetic_functions/nashar_2026_erdos_problem_415_complete_lean_4_formalization/_index|nashar_2026_erdos_problem_415_complete_lean_4_formalization/]]: Nashar's Lean development claims the two-term threshold for strict totient
+[[arithmetic_functions/nashar_2026_erdos_problem_415_complete_lean_4_formalization/_index|nashar_2026_erdos_problem_415_complete_lean_4_formalization/]]: Nashar's Lean development proves the two-term threshold for strict totient
 patterns, the counterexample at $826$ and the length-two density comparison.
 
 [[arithmetic_functions/ono_2000_distribution_partition_function_modulo_m/_index|ono_2000_distribution_partition_function_modulo_m/]]: Proves that for every prime m at least 5 a positive proportion of primes l
@@ -361,13 +369,10 @@ in (p-1)/2 with a parity-twisted Type II estimate; it names no Erdős
 problem, and the release's Artin-conjecture manuscript cites its Lemmas 3.1
 and 3.3.
 
-[[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/]]: A 68-page manuscript claiming Erdős's conjecture on the largest totient
-fibers, $g(n)>n^{1-\varepsilon}$ for infinitely many $n$, by a
-product-and-pigeonhole step from a claimed count of $x^{1-o(1)}$ primes
-$p\in(2x,5x]$ with $P^+(p-1)\le x^\delta$ for fixed $\delta>0$, itself from
-a transference theorem for weighted dilation graphs, a Type II estimate and
-a sieve; bears on Problem 821, on Problem 824 through a draft that reruns it
-with a change of sign, and, as background, on Problem 1057.
+[[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/]]: OpenAI proves Erdős's conjecture on the largest totient fibers. For
+every fixed $\delta>0$ it counts at least $x^{1-o(1)}$ primes in
+$(2x,5x]$ with $P^+(p-1)\le x^\delta$. Products of these primes
+give the totient multiplicities of Problem 821.
 
 [[arithmetic_functions/pascadi_2026_large_sieve_exceptional_maass_greatest_prime_factor/_index|pascadi_2026_large_sieve_exceptional_maass_greatest_prime_factor/]]: Proves large sieve inequalities for exceptional Maass forms with
 exponential-phase and dispersion coefficients, and from them an
@@ -487,18 +492,24 @@ of n, has normal order log log n.
 [[arithmetic_functions/troupe_2020_divisor_sums_representable_as_sum_two/_index|troupe_2020_divisor_sums_representable_as_sum_two/]]: Shows the count of n up to x with s(n) a sum of two squares has order x/(log
 x)^{1/2}, the order of the count of n up to x that are sums of two squares.
 
-[[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/_index|turturean_2026_positive_density_equality_set_erdos_problem/]]: Proves a positive-density set of integers where the least prime congruent to
-one modulo n equals the least integer whose totient is divisible by n.
+[[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/_index|turturean_2026_positive_density_equality_set_erdos_problem/]]: With the correction to (5.37), Turturean proves positive lower density
+for equality of the two minima in Problem 456. The uniqueness result
+assumes Dickson’s conjecture for infinitude.
 
 [[arithmetic_functions/wang_crapis_2026_complete_answer_erdos_problem_690/_index|wang_crapis_2026_complete_answer_erdos_problem_690/]]: Compiles the all-k non-unimodality route for Problem 690 with explicit
 external premises and forty-two pending finite certificates.
+
+[[arithmetic_functions/xu_2026_equal_divisor_sums_lean_4/_index|xu_2026_equal_divisor_sums_lean_4/]]: Yao Xu proves in Lean that the number of coprime pairs $1\le a<b<x$
+with equal divisor sums exceeds $x^{2-\varepsilon}$ for every fixed
+$\varepsilon>0$ and all sufficiently large $x$.
 
 [[arithmetic_functions/zeraoulia_2026_fixed_scale_limit_points_distinct_totients/_index|zeraoulia_2026_fixed_scale_limit_points_distinct_totients/]]: Self-published July 2026 preprint claiming, for each fixed c>1, that c is a
 subsequential limit of V(cn)/V(n) and that the cluster set of V(cx)/V(x) is
 a closed interval containing c; explicitly not a proof of the limit.
 
-[[arithmetic_functions/zhou_2026_finiteness_unitary_perfect_numbers/_index|zhou_2026_finiteness_unitary_perfect_numbers/]]: Zhou claims that the five known unitary perfect numbers exhaust the
-solutions, by separating the possible powers of two in a solution.
+[[arithmetic_functions/zhou_2026_finiteness_unitary_perfect_numbers/_index|zhou_2026_finiteness_unitary_perfect_numbers/]]: Zhou claims that the five known unitary perfect numbers exhaust
+the solutions. The proof fails to bound the powers of two
+that can occur.
 
 ***
 
@@ -551,6 +562,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E0821/_index|E0821]]
 - [[integer_sequences/ford_2010_prime_chains_pratt_trees/_index|ford_2010_prime_chains_pratt_trees]]
   - [[../wiki/problems/arithmetic_functions/E0408/_index|E0408]]
+- [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/_index|polymath_2014_variants_selberg_sieve_bounded_intervals_containing]]
+  - [[../wiki/problems/arithmetic_functions/E0456/_index|E0456]]
 - [[integer_sequences/pomerance_1989_two_methods_elementary_analytic_number_theory/_index|pomerance_1989_two_methods_elementary_analytic_number_theory]]
   - [[../wiki/problems/arithmetic_functions/E0821/_index|E0821]]
 - [[number_theory/bloom_2026_erdos_problems_openai_proofs/_index|bloom_2026_erdos_problems_openai_proofs]]
@@ -615,6 +628,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/arithmetic_functions/E0690/_index|E0690]]
 - [[primes/erdos_1976_problems_results_consecutive_integers/_index|erdos_1976_problems_results_consecutive_integers]]
   - [[../wiki/problems/arithmetic_functions/E0334/_index|E0334]]
+- [[primes/maynard_2015_small_gaps_between_primes/_index|maynard_2015_small_gaps_between_primes]]
+  - [[../wiki/problems/arithmetic_functions/E0456/_index|E0456]]
 - [[primes/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8]]
   - [[../wiki/problems/arithmetic_functions/E0408/_index|E0408]]
 - [[primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|pollack_et_al_2013_sets_monotonicity_euler_totient_function]]

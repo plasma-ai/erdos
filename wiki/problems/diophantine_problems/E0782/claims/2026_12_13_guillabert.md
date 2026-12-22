@@ -2,15 +2,17 @@
 name: problems/diophantine_problems/E0782/claims/2026_12_13_guillabert
 title: Guillabert's negative answer on Hilbert cubes
 desc: |
-  Max Guillabert claims in Lean that the squares cannot contain
+  Max Guillabert proves in Lean that the squares cannot contain
   Hilbert cubes with nonzero generators of every dimension.
 authors:
 - Max Guillabert
-status: claimed
+status: accepted
 claim: disproved
 scope: partial
 settles:
 - ii
+evidence:
+- formalized
 published: 2026-12-13
 submitted: 2026-12-16
 links:
@@ -30,12 +32,12 @@ links:
   kind: record
   date: 2026-12-18
 created: 2026-12-20T02:40:53Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 ***
 
-**Claim.** Max Guillabert claims that Hilbert cubes of integer squares
+**Claim.** Max Guillabert proves that Hilbert cubes of integer squares
 with nonzero integer generators have bounded dimension. This bounds their
 cardinality too, since $d$ generators yield at most $2^d$ vertices.
 
@@ -88,15 +90,36 @@ uses a bound for rectangles of square sums derived from OpenAI's
 unrefereed Vojta development. The author credits Claude and GPT with
 writing the Lean proof.
 
-**Dating.** GitHub records the push of the first hypothesis-free version
-at 01:38 UTC on 13 December 2026, after
+**Dating.** The README gives 12 December 2026. GitHub's
+[public events](https://api.github.com/repos/max-otc/crx-erdos-782/events),
+read on 20 December 2026, record the push of the first hypothesis-free
+version at 01:38 UTC on 13 December 2026, after
 [[problems/diophantine_problems/E0782/claims/2026_12_12_liu|Liu's note]].
 
-**Standing.** Claimed. Palomar reports verification by `con-ron` and
-`nanoda` on 16 December 2026 at 07:17 UTC.
+**Outside checks.** Palomar reports verification by `con-ron` and
+`nanoda` on Lean `v4.35.0-rc2` on 16 December 2026 at 07:17 UTC.
 [Papex Labs](https://papex.org/ai-claims/ac1ebe1d/lean-proof-of-a-negative-answer-to-part-ii-of-erdos-problem-782)
 [reports](https://github.com/max-otc/crx-erdos-782/issues/1) a replay on
 16 December and a statement match against the development's own
 `Challenge.lean`. That comparison does not check fidelity to the original
-question. The statement and records were read on 2026-12-20. The proof
-has not been rebuilt, replayed or verified here.
+question. The statement and records were read on 2026-12-20.
+
+**Acceptance.** Formalized. On 22 December 2026 Plasma AI rebuilt
+version 2 offline on Lean `v4.35.0-rc2`. Comparator accepted
+`Erdos782.not_erdos_782_ii` against `Challenge.lean`. The
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_782_ii/evidence/verify/replay_receipt|replay receipt]]
+records the kernel replay of all 103,753 constants in the proof's
+dependency closure from an empty environment. The only axioms were
+`propext`, `Classical.choice` and `Quot.sound`. The type matched the
+challenge and all 397 constants in the statement passed comparison.
+
+A fresh GPT-6 reviewer found
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_782_ii/evidence/verify/statement_fidelity/report|the statement faithful]]
+to part (ii) (**refutation-failed**). A distinct GPT-6 grader working in
+a fresh context
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_782_ii/evidence/verify/statement_fidelity/grade|passed the review]]
+on 22 December 2026. A cube of dimension at least $D$ restricts to one
+of dimension $D$ by setting the other coefficients to zero. Thus one
+forbidden dimension bounds all dimensions with nonzero generators.
+Deleting zero generators preserves the vertex set, so the cardinality
+bound holds without that restriction. The checks cover part (ii) alone.

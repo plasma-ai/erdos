@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # problems/diophantine_problems/E1110/claims
@@ -29,8 +29,8 @@ a Lean reduction.
 [[problems/diophantine_problems/E1110/claims/2026_12_03_takeyama|2026_12_03_takeyama]]: Keito Takeyama claims an infinite pairwise coprime set of positive
 non-representable integers for each coprime $p>q\ge2$ other than $(3,2)$.
 
-[[problems/diophantine_problems/E1110/claims/2026_12_12_cresswell|2026_12_12_cresswell]]: Ben Cresswell claims exact natural densities for all pairs of bases and
-infinitely many pairwise coprime positive exceptions that pass every
-congruence test for each pair except $\{2,3\}$.
+[[problems/diophantine_problems/E1110/claims/2026_12_12_cresswell|2026_12_12_cresswell]]: Ben Cresswell's Lean proof gives exact natural densities for all coprime
+bases greater than one and infinitely many pairwise coprime exceptions
+passing every congruence test for each pair except $\{2,3\}$.
 
 ***

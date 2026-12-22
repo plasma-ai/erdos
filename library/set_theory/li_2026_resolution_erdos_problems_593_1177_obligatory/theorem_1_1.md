@@ -8,7 +8,7 @@ desc: |
   systems whose Levi graph has a bridge at every hyperedge-node and whose
   Berge cycles are all even.
 created: 2026-10-08T17:32:32Z
-updated: 2026-10-08T17:32:32Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
@@ -89,11 +89,15 @@ Theorem 2.3, p. 5) it excludes an odd Berge cycle through Lemma 4.2 (p. 6).
 
 ## Read depth
 
-Claims checked: the definitions, Theorem 1.1 and its restatement as
-Theorem 5.7, Proposition 5.4 and Corollaries 5.8 and 5.9 were read clause by
-clause on the printed pages. The proofs were read but not checked; the
-imported theorems (Erdős--Hajnal--Rothschild, Erdős--Hajnal, Reiher) were
-not read in their sources. Nothing here is independently reviewed.
+Proof partially verified. The definitions, Theorems 1.1 and 5.7,
+Proposition 5.4 and Corollaries 5.8 and 5.9 were checked against the
+printed pages. The
+[[../wiki/problems/set_theory/E1177/claims/evidence/verify/whole_claim/_index|graded review for Problem 1177]]
+checks the lift and bridge arguments, Proposition 5.4 and Corollary 5.8.
+It uses
+[[set_theory/petkov_2026_classification_obligatory_triple_systems/is_obligatory_iff_isolated_reduction_intrinsic|Petkov's intrinsic criterion]]
+for the equivalence of (i) and (iii). It does not verify Li's proof
+of that equivalence or the proof of Corollary 5.9.
 
 ## Dependencies
 

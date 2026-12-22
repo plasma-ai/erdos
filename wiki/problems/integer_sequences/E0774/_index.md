@@ -2,15 +2,16 @@
 name: problems/integer_sequences/E0774
 title: Problem 774
 desc: |
-  Asks whether every infinite set of natural numbers whose finite subsets each
-  contain a dissociated subset (one with distinct subset sums) of proportional
-  size is a finite union of dissociated sets.
+  Kruer and Kohlmeyer proved that every proportionately dissociated set of
+  natural numbers is a finite union of dissociated sets, with a bound on
+  the number of pieces depending only on the extraction fraction.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:53:37Z
 ---
 
 # Problem 774
@@ -32,9 +33,10 @@ dissociated if every finite $B\subset A$ contains a dissociated set of size $\gg
 Is every proportionately dissociated set the union of a finite number of
 dissociated sets?
 
-**Status.** Kruer and Kohlmeyer and, separately, Yu claim an affirmative
-answer. Both claim a bound depending only on the extraction fraction.
-Yu's bound for the integers is linear in its reciprocal.
+**Status.** Yes. Kruer and Kohlmeyer (JenW1N) proved that for each
+$c>0$ one finite number of colors suffices for every $A$ with extraction
+fraction $c$, finite or infinite. Each color class is dissociated. Yu
+separately claims an explicit bound linear in $1/c$ over the integers.
 
 **Source.** [erdosproblems.com/774](https://www.erdosproblems.com/774), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #774,
@@ -52,24 +54,43 @@ https://www.erdosproblems.com/774.
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/774.lean).
 [[problems/integer_sequences/E0774/claims/2026_12_12_kruer_kohlmeyer|Kruer and Kohlmeyer]]
-claim a proof in Lean.
+proved both the finite union and the uniform coloring bound in Lean.
 
 ## Current assessment
 
-Pisier's arithmetic characterization identifies proportionate dissociation
-with harmonic-analysis Sidonicity, so the question is equivalently whether
-every Sidon subset of the positive integers is a finite union of
-quasi-independent sets. See
-[[../library/analysis/pisier_1983_arithmetic_characterizations_sidon_sets/_index|Pisier 1983]].
+The same constant $c>0$ must work for every finite $B\subseteq A$,
+with a dissociated $D\subseteq B$ of size at least $c|B|$. Taking
+$B=\{0\}$ excludes $0$ from $A$, since the singleton and the empty set
+have the same sum. A union of $k\ge1$ dissociated sets satisfies the
+condition with $c=1/k$ by taking the largest intersection with $B$.
+The question of
+[[../library/additive_bases/alon_1985_application_graph_theory_additive_number_theory/problem_p203|Alon and Erdős]]
+asks for the converse.
 
-Both claims of 12 December 2026 proceed through uniform bounds for finite
-sets and compactness. Kruer and Kohlmeyer use weighted extraction to obtain
-a finite coloring. [[problems/integer_sequences/E0774/claims/2026_12_12_yu|Yu]]
-claims a partition into at most $4m\,2^{5m}$ dissociated sets in any
-abelian group for extraction fraction $\delta$ and
-$m=\lceil32/\delta\rceil$, and at most $2^{336}/\delta$ sets over
-$\mathbb Z$. The assessment covers these statements and the works below
-through 20 December 2026. Neither new proof was independently checked here.
+[[../library/integer_sequences/kruer_kohlmeyer_2026_erdos_problem_774/erdos774_uniform|Kruer and Kohlmeyer's theorem]]
+gives a bound $k(c)$ before one chooses $A$. A collision of subset
+sums is a nontrivial relation with coefficients in $\{-1,0,1\}$ after
+canceling the common terms. If no uniform bound existed, compactness
+would give finite sets requiring arbitrarily many colors to avoid such
+relations in each color. The proof uses weighted extraction and products
+to build an auxiliary finite family contradicting a two-color estimate.
+Thus a uniform bound exists. The color classes restricted to $A$ give
+the desired union.
+
+[[../library/analysis/pisier_1983_arithmetic_characterizations_sidon_sets/theorem_2|Pisier's Theorem 2]]
+identifies the extraction condition on positive integers with Sidonicity
+in the sense of harmonic analysis. Thus every such Sidon set is a finite
+union of quasi-independent sets.
+
+In a separate preprint of 12 December 2026,
+[[problems/integer_sequences/E0774/claims/2026_12_12_yu|Yi Yu]] claims
+two explicit bounds for extraction fraction $0<\delta\le1$.
+[[../library/integer_sequences/yu_2026_proportionately_dissociated_sets/theorem_1|Theorem 1]]
+claims that at most $4m\,2^{5m}$ dissociated classes suffice in any
+abelian group, where $m=\lceil32/\delta\rceil$.
+[[../library/integer_sequences/yu_2026_proportionately_dissociated_sets/theorem_2|Theorem 2]]
+claims the bound $2^{336}/\delta$ over the integers. The Lean theorem
+gives no such explicit bound.
 
 ## Known Results
 
@@ -90,19 +111,16 @@ $\mathbb Z$; see
 and
 [[../library/analysis/lewko_2026_sidon_decomposition_problem_abelian_groups_bounded_torsion/_index|Lewko 2026]].
 
-Grow--Whicher's 15-element example shows that extraction constant $1/2$ does
-not force a cover by two dissociated classes. The same paper proves the useful
-finite-to-infinite reduction: over the integers, the covering question is
-equivalent to a uniform finite covering question (its Problem 2). A negative
-solution would therefore follow from finite integer sets with one uniform
-proportional extraction constant and unbounded dissociated covering number,
-which rapid dilation assembles without cross-block signed relations.
-Harrison--Ramsey later prove finite-determination results of the same kind for
-bounded-coefficient independence and for Sidon sets of bounded Sidon constant.
-No such uniform family is known; see
-[[../library/analysis/grow_whicher_1984_finite_unions_quasi_independent_sets/_index|Grow--Whicher 1984]]
-and
-[[../library/analysis/harrison_ramsey_1996_partitioning_sidon_sets_quasi_independent_sets/_index|Harrison--Ramsey 1996]].
+Grow and Whicher's
+[[../library/analysis/grow_whicher_1984_finite_unions_quasi_independent_sets/proposition_p490|15-element example]]
+shows that $k(1/2)$ must be at least three. Their
+[[../library/analysis/grow_whicher_1984_finite_unions_quasi_independent_sets/equivalence_p491|finite-to-infinite reduction]]
+proves that over the integers the covering question is equivalent to a
+uniform finite covering question. Rapid dilation keeps signed relations
+in different finite blocks from interfering.
+[[../library/analysis/harrison_ramsey_1996_partitioning_sidon_sets_quasi_independent_sets/_index|Harrison and Ramsey]]
+prove finite-determination results of the same kind for bounded-coefficient
+independence and for Sidon sets of bounded Sidon constant.
 
 The repository's own research on this problem
 ([[research/erdos_774/_index|research guide]]) has machine-checked the
@@ -119,14 +137,14 @@ here and not as claims on the problem.
 ## Research
 
 [[research/erdos_774/_index|Research guide for Problem 774]]
-records the current arguments, their scope, and the remaining gap.
+records attempts to construct sets requiring arbitrarily many colors.
 
 The [[research/dissociated_covering_attack/_index|finite covering attack]]
 isolates an integral-versus-fractional covering gap and gives a finite
 three-class obstruction, together with qualified extraction results for
-tensor configurations at tier 0. Unbounded integral covering with one
-hereditary extraction constant remains unproved, so these results do not
-resolve the integer question.
+tensor configurations at tier 0. The uniform coloring theorem rules out
+unbounded covering numbers for sets of natural numbers at any fixed
+positive extraction fraction.
 
 <!-- BEGIN problem library links -->
 

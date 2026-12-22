@@ -2,9 +2,9 @@
 name: problems/factorials_binomials/E0396/claims/2026_04_03_dehorty_kesarwani
 title: The joint witness for k = 14
 desc: |
-  The term $a(14)=359503904702190$ of the OEIS entry A375077, credited to Justin
-  Dehorty and Sharvil Kesarwani, is the least $n$ with
-  $n(n-1)\cdots(n-14)\mid\binom{2n}{n}$. So $k=14$ has the answer yes.
+  OEIS A375077 credits Justin Dehorty and Sharvil Kesarwani with
+  $a(14)=359503904702190$. This witness has been checked. Its
+  minimality remains unverified here.
 authors:
 - Justin Dehorty
 - Sharvil Kesarwani
@@ -24,7 +24,7 @@ links:
   kind: discussion
   date: 2026-04-04
 created: 2026-10-07T19:40:10Z
-updated: 2026-10-08T03:54:06Z
+updated: 2026-12-22T06:44:10Z
 ---
 
 ***
@@ -72,7 +72,16 @@ explicit witness.
 
 **Depends on.** No page of this wiki.
 
-**Standing.** The entry is an edited database record and the thread posts
-unrefereed announcements; the erdosproblems.com commentary on a problem it
-labeled OPEN points to the entry without accepting a result. The claim stays
-claimed.
+**Standing.** Claimed. Plasma AI verified divisibility for this witness
+on 22 December 2026. In section VI of the
+[[problems/factorials_binomials/E0396/claims/evidence/verify/finite_terms/report|independent review]],
+the mathematical reviewer (GPT-6) found **refutation-failed** for
+divisibility alone. A distinct grader (GPT-6) gave
+[[problems/factorials_binomials/E0396/claims/evidence/verify/finite_terms/grade|PASS]]
+for that scope. Both worked in fresh contexts and checked the full
+product at the listed endpoint in the unchanged Claim excerpt.
+
+For $k=14$ the fifteen factors require eleven factors of $3$
+against twelve available. The check covers all $56$ distinct
+primes in the product. It does not establish minimality or resolve
+priority.

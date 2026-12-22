@@ -7,10 +7,11 @@ desc: |
   $n\equiv7\pmod{25}$.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: decidable
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T06:38:29Z
 ---
 
 # Problem 848
@@ -25,37 +26,22 @@ updated: 2026-12-04T06:18:38Z
 that $ab+1$ is never squarefree (for all $a,b\in A$) achieved by taking those
 $n\equiv 7\pmod{25}$?
 
-**Status.** Claimed: two pending full claims, described below, assert that the
-class $7\bmod25$ attains the maximum for every $N$, the maximum being
-$\lfloor(N+18)/25\rfloor$. The erdosproblems.com label was DECIDABLE (page last
-edited 6 December 2025; proof-claim tab accessed 2026-10-06). The label means
-that erdosproblems.com counts the problem as resolved except for a finite check.
+**Status.** Yes. For every positive integer $N$, the maximum is
+$\lfloor(N+18)/25\rfloor$, attained by the class $7\bmod25$. The
+condition includes $a=b$. Plasma AI accepted the
+[[problems/integer_sequences/E0848/claims/2026_07_28_pitchford|determination published by Ian Pitchford]]
+on the basis of a graded written review. The proof uses two finite
+coloring certificates and a uniform bound. It does not assert uniqueness.
 
-The accepted partial claim
-[[problems/integer_sequences/E0848/claims/2025_10_19_sawhney|Sawhney]] is a note
-that the erdosproblems.com curator, Thomas Bloom, credits in the commentary. Its
-Section 4 names ChatGPT 5 Pro as having assisted the proof. It proves that for
-all sufficiently large $N$ the class $7\bmod25$ attains the maximum, with a
-stability statement. It leaves the finite range of small $N$ unchecked and
-unquantified. The pending partial claim
-[[problems/integer_sequences/E0848/claims/2026_03_23_sothanaphan|Sothanaphan 2026]]
-makes the threshold explicit: the class attains the maximum for every
-$N\ge2.64\cdot10^{17}$. It is a note posted in the discussion thread on 23 March
-2026 and produced, as it declares, with GPT-5.2 Thinking and GPT-5.4 Thinking.
-
-Two full claims assert the exact maximum $\lfloor(N+18)/25\rfloor$ for every
-$N\ge1$. The first is
-[[problems/integer_sequences/E0848/claims/2026_07_28_pitchford|Pitchford 2026]],
-a candidate computer-assisted determination published on Zenodo on 28 July 2026,
-with OpenAI Codex as its reported author and Ian Pitchford as its publisher. It
-works by certificates and exact-rational envelope arguments up to Sothanaphan's
-threshold. The second is
-[[problems/integer_sequences/E0848/claims/2026_07_30_li|Li 2026]], released on
-30 July 2026 and submitted to the erdosproblems.com proof-claim tab on 16
-August 2026. Its tools line names OpenAI ChatGPT 5.5, OpenAI ChatGPT 5.6 and a
-proof-engineering system of the author's own, and it comes with a Lean 4
-project. erdosproblems.com has acted on none of the three, no referee or named
-expert has examined them, and nothing was built or audited here.
+The erdosproblems.com label was DECIDABLE on 6 October 2026. The
+curator credited
+[[problems/integer_sequences/E0848/claims/2025_10_19_sawhney|Sawhney's result]]
+for all sufficiently large $N$, leaving a finite check. Sawhney
+also proved stability and credited ChatGPT 5 Pro with assistance.
+[[problems/integer_sequences/E0848/claims/2026_03_23_sothanaphan|Sothanaphan's explicit threshold]]
+of $2.64\cdot10^{17}$ and
+[[problems/integer_sequences/E0848/claims/2026_07_30_li|Li's separate full claim]]
+remain pending.
 
 The erdosproblems.com commentary also records the bound
 $\lvert A\rvert\le(0.108\ldots+o(1))N$ sent by van Doorn. It comes from the fact
@@ -78,26 +64,51 @@ the file `formal/lean/Erdos/848.lean` of the repository
 `The-Obstacle-Is-The-Way/erdos-banger` at a commit of 31 January 2026,
 whose header says it formalizes Sawhney's asymptotic theorem; that file is
 linked from Sawhney's claim page. Li's Lean 4 project is linked from their
-claim page. Nothing was built or audited here.
+claim page. The written review certifies no formal proof.
 
 ## Current assessment
 
-The Statement is read for every $N\ge1$, as the erdosproblems.com label, which
-leaves a finite check of the small sizes, reads it. Search scope: the
-erdosproblems.com problem page, commentary and proof-claim tab; the statement,
-remark and section outline of Sawhney's note, the discussion thread (48 comments
-on 2026-10-07), the comments on the proof-claim tab, the first page of
-Sothanaphan's note, the Zenodo record and README of Pitchford's repository and
-the release list of Li's repository. Not part of that basis: Sawhney's proof,
-Sothanaphan's proof, the two full claims' manuscripts and Li's Lean project; no
-literature search beyond erdosproblems.com was made. The question is settled for
-all sufficiently large $N$ by the accepted partial claim, which gives no
-explicit threshold, so what remains on erdosproblems.com's account is a finite
-check of the small sizes; the pending partial claim puts the threshold at
-$2.64\cdot10^{17}$, and the two pending full claims assert that check closed
-with the exact value $\lfloor(N+18)/25\rfloor$ for every $N\ge1$, by different
-routes. The answer to the question is yes if either full claim stands, and yes
-for all large $N$ on the accepted evidence.
+The class $7\bmod25$ works because $7^2+1=50$ is divisible by $25$.
+The class $18\bmod25$ works too. It ties whenever
+$\lfloor(N+7)/25\rfloor=\lfloor(N+18)/25\rfloor$.
+
+For the upper bound, every member $a$ must have $a^2+1$ divisible
+by a prime square. For $N<7$ there are no such integers. For
+$1\le i\le4000000$ the
+[finite argument](claims/evidence/assets/whole_claim/derivation.md)
+partitions these candidates through $25i+6$ into $i$ classes.
+Within each class, distinct $a,b$ have $ab+1$ squarefree. At most
+one member of an admissible set can come from each class. This
+proves the bound for every $25i-18\le N\le25i+6$.
+
+For $N\ge10^8$ the same derivation separates the two classes
+$7,18\bmod25$ from the remaining elements. It counts small prime
+squares by congruences and bounds large ones by counting the
+complementary factors. Except when the set lies in a single
+principal class, the resulting six bounds give $|A|<N/25$.
+The two arguments overlap on seven integers.
+
+The [July release](https://doi.org/10.5281/zenodo.21647629)
+credits OpenAI Codex and names Ian Pitchford as project leader.
+Plasma AI used GPT-6 to write the uniform proof and check the
+colorings independently. The
+[[problems/integer_sequences/E0848/claims/evidence/verify/whole_claim/report|review]]
+and [[problems/integer_sequences/E0848/claims/evidence/verify/whole_claim/grade|grade]]
+also examine the release's structural estimates and Sothanaphan's
+threshold argument. The review identifies errors and gives corrected
+arguments for the bounds in use. The direct proof avoids these steps.
+
+The earlier source survey covered the catalog, its commentary and
+proof claims, the 48 thread comments through 7 October 2026,
+Sawhney's statement, remark and proof outline, Sothanaphan's
+announcement, the Zenodo record and repository for the July
+determination and Li's releases. The
+[[problems/integer_sequences/E0848/claims/evidence/verify/whole_claim/_index|written examination]]
+covers the July paper's §§1.1–1.7 and the mathematical supplements
+identified there. Li released an alternative determination on
+30 July and submitted it on 16 August 2026. Li credits OpenAI
+ChatGPT 5.5 and 5.6 and a separate proof-engineering system.
+The review does not assess Li's manuscript or Lean project.
 
 **The thread (to 2026-10-07).** Oldest first: comments of 29 August 2025
 on the density bound (the accounts DesmondWeisenberg and Woett, improving

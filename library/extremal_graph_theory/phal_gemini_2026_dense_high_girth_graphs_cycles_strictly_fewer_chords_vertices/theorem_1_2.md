@@ -6,7 +6,7 @@ desc: |
   a large side of prescribed degree, distinct neighborhoods on that side
   and fewer chords than vertices on each cycle.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -29,7 +29,10 @@ local sparsity parameters to exclude cycles of length at most
 $\max(g_0,4)$. Two equal neighborhoods in $B$ would give a four-cycle.
 
 **Read status.** Claims checked against p. 2. The introduction and final
-deduction were read for structure, without checking the induction.
+deduction were read for structure, without checking the written induction.
+The Lean statements checked for
+[[extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/theorem_1_1|Theorem 1.1]]
+give no conditions on bipartition sizes, degrees, neighborhoods or girth.
 
 **Bears on.** With $r|B|$ edges, these graphs would give ratios of edges
 to vertices at least $rR/(R+1)$ in

@@ -2,15 +2,16 @@
 name: problems/arithmetic_functions/E0415
 title: Problem 415
 desc: |
-  Asks whether the largest $k$ such that every ordering pattern of $k$
-  consecutive values of $\phi$ occurs below $n$ is $(c+o(1))\log\log\log n$, and
-  whether the decreasing pattern always fails first.
+  The threshold for all strict totient patterns satisfies
+  $F(n)=o(\log\log\log n)$. At $826$ a decreasing block of length four
+  occurs but an increasing one does not. Tied pairs have density zero.
 tags:
 - Number theory
 status: claimed
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:38:19Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 415
@@ -38,26 +39,27 @@ $$
 Is it true that the 'natural' ordering which mimics what happens to
 $\phi(1),\ldots,\phi(k)$ is the most likely to appear?
 
-**Formulation.** The constant $c$ in the first question is read as positive,
-as Erdős and Graham read it: on p. 82 of [ErGr80] they assert that all
-permutations occur for $k<c_1\log\log\log n$ but not for
-$k>c_2\log\log\log n$, and erdosproblems.com reads the question the same way
-when it answers it in the negative. If $c=0$ were allowed, the literal answer
-would be yes, vacuously, since $F(n)=o(\log\log\log n)$. An ordering pattern of
-length $k$ is one of the $k!$ strict orderings of $k$ distinct values, which
-the count $k!$ in the statement presupposes; erdosproblems.com records that
-[ErGr80] does not say whether equality is allowed, and that the third question
-only makes sense when it is. That question concerns the order type of
-$\phi(1),\ldots,\phi(k)$, which has ties ($\phi(1)=\phi(2)=1$), so it is read
-with weak orderings, and "most likely" is read as the largest asymptotic
-density, following the remark on the same page of [ErGr80] that every
-permutation has a density.
+**Formulation.** Take $c>0$ in the first question. This follows the
+reading at erdosproblems.com and the proposed positive lower and upper
+bounds of order $\log\log\log n$ on p. 82 of [ErGr80]. If $c=0$ is
+allowed, the displayed formula holds because $F(n)=o(\log\log\log n)$.
 
-**Status.** Pollack, Pomerance and Treviño's bound for decreasing blocks
-rules out every $c>0$.
-[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|Chojecki]]
-claims the sharp asymptotic for all strict patterns and negative answers to
-both remaining questions.
+The count $k!$ in the first two questions calls for strict orderings
+of distinct values. As Desmond Weisenberg observed, the natural order
+in the last question has a tie since $\phi(1)=\phi(2)=1$. Erdős and
+Graham discuss the densities of permutations on p. 82 of [ErGr80]
+without saying whether to preserve ties in the natural order or break
+them to obtain a permutation. Read "most likely" as having the largest
+asymptotic density among patterns of the same length.
+
+**Status.** Pollack, Pomerance and Treviño's bound for decreasing
+blocks rules out every $c>0$ in the first question.
+[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|Przemek Chojecki]]
+gives the sharp asymptotic for all strict patterns and a counterexample
+at $826$ to the decreasing pattern failing first. His comparison at
+length two, using Erdős's work on consecutive totients, answers the
+third question negatively for weak orders. The permutation reading
+remains unresolved.
 
 **Source.** [erdosproblems.com/415](https://www.erdosproblems.com/415), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #415,
@@ -73,61 +75,68 @@ https://www.erdosproblems.com/415.
 - [PPT13] Pollack, Paul and Pomerance, Carl and Treviño, Enrique, Sets of
   monotonicity for Euler's totient function. Ramanujan J. (2013), 379-398.
 
-**Formalization.** Midhat Nashar's
+**Formalization.** Midhat Nashar proves the first two answers and the
+weak-order comparison in
+[`Erdos415.erdos_415_complete`](https://github.com/midhatn/jsp-000342-erdos415-lean/blob/97ec99b1de98660944c625dbc999b3eb895364a8/Erdos415.lean#L81-L119).
+The
 [[../library/arithmetic_functions/nashar_2026_erdos_problem_415_complete_lean_4_formalization/erdos_415_complete|combined Lean theorem]]
-states all three answers, using weak orders for the last.
+also gives the second term for $F(n)$ and the longest decreasing run.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation, 2026-09-04).** Whether $F(n)$,
-the largest $k$ such that every one of the $k!$ ordering patterns occurs among
-$k$ consecutive totient values below $n$, is $(c+o(1))\log\log\log n$ for a
-constant $c$, read as $c>0$; whether the decreasing pattern is always the
-first to fail; and whether the natural ordering of $\phi(1),\ldots,\phi(k)$
-is the most likely, read with ties and as the largest density
-(Formulation). Bloom's catalog labeled the problem OPEN (page last edited 28 May
-2026).
+**Growth.** Write $L_j$ for the $j$-fold iterated natural logarithm
+of $n$ and $D(n)$ for the length of the longest strictly decreasing
+block ending by $n$. The decreasing pattern of length $F(n)$ must occur,
+so $F(n)\le D(n)$. The
+[[problems/arithmetic_functions/E0415/claims/2012_09_19_pollack_pomerance_trevino|Pollack–Pomerance–Treviño estimate]]
+gives $D(n)\sim L_3/L_6$. Hence $F(n)/L_3\to0$.
 
-**The first question.** Theorem 1.5 of [PPT13] gives the longest monotone
-run of consecutive totients below $x$ the length
-$(1+o(1))\log_3x/\log_6x$, so $F(n)=o(\log_3n)$ and the answer is no for
-every $c>0$: the accepted partial claim on
-[[problems/arithmetic_functions/E0415/claims/2012_09_19_pollack_pomerance_trevino|the Pollack–Pomerance–Treviño page]],
-refereed in the Ramanujan Journal. The erdosproblems.com credit is commentary on
-a problem it labeled OPEN, so it is not `reviewed` evidence.
+Chojecki adapts their construction to prescribe the ranks in any order.
+For $H\in\{F,D\}$, as $n\to\infty$,
 
-**The three answers.** Chojecki's manuscript of 13 July 2026, posted on
-the discussion thread as the full solution after a circulation draft of 18
-April 2026, claims three negative answers: the exact
-asymptotic $\log_3x/\log_6x+(\alpha-\gamma+o(1))\log_3x/(\log_6x)^2$ for the
-strict threshold, the counterexample $F_{\mathrm{str}}(826)=3$ with the
-decreasing pattern of length four present below $826$ and nine of the
-twenty-four patterns absent, and density $0$ for the tied natural ordering
-of length two against $1/2$ for each strict ordering. Both notes were
-written with OpenAI models, named on
-[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|the Chojecki page]].
+$$
+H(n)=\frac{L_3}{L_6}
++(\alpha-\gamma+o(1))\frac{L_3}{L_6^2},
+$$
 
-**Search scope.** The erdosproblems.com page, forum and proof-claims tab,
-both notes, the author manuscript of [PPT13], p. 82 of [ErGr80] and
-Nashar's Lean statement and prize submission were consulted. The Lean
-development was not built here and no proof was independently assessed.
+where $\gamma$ is Euler's constant and
+$e^\alpha=\prod_{p\text{ prime}}(1-1/p)^{-1/p}$. Every fixed strict
+pattern occurs infinitely often.
+
+**First missing pattern.** A shorter pattern extends to a longer one
+by appending higher ranks. Taking the prefix of a realizing block then
+recovers the shorter pattern. Thus the first length missing any pattern
+is $F(n)+1$. At $n=826$ all six strict patterns of length three occur.
+A strictly decreasing block of length four occurs, but no strictly
+increasing block of that length does. Thus $F(826)=3$ and the decreasing
+pattern is present at the first incomplete length.
+
+**Most frequent pattern.** At length two the natural weak order is
+equality. Among adjacent totients the tie has density zero, while
+increase and decrease each have density $1/2$. Either strict order
+therefore occurs more frequently. Density zero alone says nothing
+about whether infinitely many ties occur.
+
+Breaking ties leaves both densities at $1/2$, since it changes only
+a set of density zero. Both permutations then tie for first place.
+Neither choice of the natural permutation gives a counterexample at
+length two.
 
 ## Known Results
 
-Theorem 1.5 of [PPT13], recorded as a statement on
-[[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|its primes card]],
-gives the longest run of consecutive integers in $[1,x]$ on which $\phi$ is
-nonincreasing the length $\log_3x/\log_6x+O(\log_3x/(\log_6x)^2)$; since $F(n)$
-requires the strictly decreasing pattern of length $F(n)$ to occur,
-$F(n)\le(1+o(1))\log_3n/\log_6n=o(\log_3n)$, a negative answer to the first
-question for every $c>0$ (see Formulation), which the erdosproblems.com page
-(last edited 28 May 2026) records; the collision bounds reconstructed for
-Problem 49 control only distinctness of consecutive totients, not their order
-([[research/erdos_49/connections|connections page]]). The bound
-$F(n)\asymp\log\log\log n$, which [ErGr80] attributes to [Er36b], does not
-appear there: the erdosproblems.com commentary records that [Er36b] shows only
-that $\phi(m)<\phi(m+1)$ and $\phi(m)>\phi(m+1)$ each hold for $\sim n/2$ of the
-$m\le n$, and its lower half is false by [PPT13].
+The bound $F(n)\asymp\log\log\log n$ attributed in [ErGr80] to [Er36b]
+does not appear there. Erdős's
+[[../library/arithmetic_functions/erdos_1936_problem_chowla_related_problems/theorem_p534|consequence on p. 534]]
+states the density $1/2$ for $\phi(m)<\phi(m+1)$. Nashar proves both
+strict densities and the zero density of ties in Lean.
+
+[[../library/primes/pollack_et_al_2013_sets_monotonicity_euler_totient_function/_index|Theorem 1.5]]
+of [PPT13] gives the estimate for nonincreasing and nondecreasing blocks.
+Remark 8.1 observes that the construction gives strictly monotone
+blocks, so the estimate applies to $D(n)$. This rules out the proposed
+lower bound for $F(n)$. The
+[[research/erdos_49/connections|collision bounds for Problem 49]]
+control distinctness alone and do not prescribe the order of the values.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

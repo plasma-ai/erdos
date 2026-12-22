@@ -2,10 +2,10 @@
 name: distance_problems/guillabert_2026_erdos_problem_212_no_dense_rational_distance_set/not_erdos_212
 title: "Erdos212.not_erdos_212"
 desc: |
-  Guillabert's Lean theorem states that no dense subset of the complex
+  Guillabert's Lean theorem proves that no dense subset of the complex
   plane has rational distances between all distinct pairs of points.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 ***
@@ -35,8 +35,17 @@ there by Northcott's theorem, contradicting density.
 
 **Read status.** Claims checked on 2026-12-20 against the challenge,
 solution and Formal Conjectures statement. The proof outline and parts
-of the geometric reduction were read. No proof was verified or replayed
-here.
+of the geometric reduction were read.
+
+**Standing.** Accepted as formalized. On 2026-12-22 Plasma AI rebuilt
+the registered Lean `v4.35.0-rc2` development. Comparator accepted the
+solution and the
+[[distance_problems/guillabert_2026_erdos_problem_212_no_dense_rational_distance_set/evidence/verify/replay_receipt|kernel replay]]
+checked the theorem's entire dependency closure. The
+[[distance_problems/guillabert_2026_erdos_problem_212_no_dense_rational_distance_set/evidence/verify/statement_fidelity/grade|graded statement review]]
+covers the full negative answer under the Euclidean metric. The review
+used the challenge itself and did not compare the separate Formal
+Conjectures file.
 
 **Bears on.**
 

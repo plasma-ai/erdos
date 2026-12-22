@@ -1,12 +1,12 @@
 ---
 name: integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1
-title: "Theorem 1.1 (claimed): f(N) = o(N) for sets with no three distinct elements of equal pairwise least common multiples"
+title: "Theorem 1.1: f(N) = o(N) for sets with no three distinct elements of equal pairwise least common multiples"
 desc: |
-  The manuscript's claim that every set of positive upper density contains
-  an lcm triangle, with its pair-product lemma and its own proof outline; an
-  unreviewed claim, not an accepted result.
+  Wang's density theorem and pair-product lemma. Every set of positive
+  upper natural density contains three distinct integers with equal
+  pairwise least common multiples.
 created: 2026-09-18T06:20:00Z
-updated: 2026-10-07T20:53:40Z
+updated: 2026-12-22T05:02:36Z
 ---
 
 ***
@@ -40,34 +40,38 @@ $A,B,C$ equal $M$; putting $x=L/c$, $y=L/b$, $z=L/a$ and $t=abc/L^2$ gives
 common multiples are three prime supports with equal pairwise unions, "the
 bridge between the integer problem and the set systems used below".
 
-**Standing.** A claim, not an accepted result. The manuscript is hosted on
-GitHub and was submitted to the erdosproblems.com proof-claim tab on 14 July
-2026, where the tab labels it a partial proof claim; the erdosproblems.com label
-for Problem 536 was OPEN and its commentary does not mention the manuscript. The
+**Standing.** Plasma AI accepted the written proof of the
+[[../wiki/problems/integer_sequences/E0536/claims/2026_07_14_wang|density claim]].
+The manuscript is hosted on GitHub and was submitted to the
+erdosproblems.com proof-claim tab on 14 July 2026. The tab labels it
+a partial proof claim. The order of growth of $f(N)$ remains open. The
 tab's submission declares that the claim was produced using an AI model (GPT-5.6
 Sol); the manuscript carries no statement about AI use, and its title page gives
 the author's affiliations as Columbia University and Multiscalar Intelligence.
 
 **Source.** S. Wang, *A Proposed Complete Solution to Erdős Problem 536*,
-manuscript, 33 pages, `536/paper.pdf` in the repository
-`github.com/ShouqiaoW/erdos` (identical bytes to the retained PDF; the file
-was last changed in the repository's commit of 22 July 2026, and the head
-commit on 2026-09-18 was `d28713ac` of 2 August 2026). Theorem 1.1 and the
-proof strategy on p. 1, Lemma 2.1 on p. 2, Propositions 2.2 and 2.3 on
-p. 3, Proposition 3.1 on pp. 3--4, the completion of the proof on p. 32,
-Appendix A on pp. 32--33, references on p. 33; read in the text layer,
-pp. 1--4 and 32 also on the page images (the text layer garbles the factor
-$3^H$ in (2.6)). The finite-prime envelope is Proposition 3.1 in
-this version; an erdosproblems.com comment of 7 September 2026 cites it as
-Proposition 2.5, so another version of the manuscript exists (the repository
-holds the source `paper.tex`, not read).
+manuscript, 33 pages. The
+[[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/_index|source card]]
+identifies the 22 July text at the revision of 2 August 2026.
+Theorem 1.1 and the proof strategy are on p. 1, Lemma 2.1 on p. 2,
+Propositions 2.2 and 2.3 on p. 3, Proposition 3.1 on pp. 3–4 and the
+completion of the proof on p. 32. Appendix A and the references are on
+pp. 32–33. These passages were read in the text layer, pp. 1–4 and 32
+also on the page images (the text layer garbles the factor $3^H$ in
+(2.6)). The finite-prime envelope is Proposition 3.1 in this version.
+An erdosproblems.com comment of 7 September 2026 cites it as Proposition
+2.5. The repository holds the source `paper.tex`, not read.
 
-**Read depth.** Claims checked: Theorem 1.1, Lemma 2.1 (whose half-page
-proof was read in full), Propositions 2.2, 2.3 and 3.1 were read clause by
-clause in the text layer and on the page images; Sections 4--8, the core
-of the argument, were not read. Nothing here is independently reviewed; the
-argument is the candidate this compilation names on Problem 536 for an
-independent whole-argument review.
+**Read depth.** Proof verified for Theorem 1.1, including Lemma 2.1,
+the reductions in §3, the common cutoff in §4, the two moment estimates
+and their use in §§7–8. The
+[[../wiki/problems/integer_sequences/E0536/claims/evidence/verify/whole_claim/report|independent review]]
+and
+[[../wiki/problems/integer_sequences/E0536/claims/evidence/verify/whole_claim/grade|grade]]
+cover pp. 1–33. They check the finite comparisons directly, including
+the mark counts for arbitrary lengths and the strict exponent
+inequalities. The companion verifier was read as text only. The
+review does not certify execution or the Lean development.
 
 ## Proof pointer
 
@@ -104,18 +108,60 @@ verifies the hypotheses of its Corollary 3.3 and concludes $f(N)=o(N)$
 (p. 32). Appendix A describes a companion exact-arithmetic Python verifier
 for the finite algebraic and combinatorial checks (not run here).
 
+The profile in §6 is needed even when both colorings put all their
+marks on one line. For $\lambda=(1-\vartheta)\log T$ it forces at least
+$a\lambda$ primes in the common root, where $a=23/25$ and
+$\vartheta=1/200$. The rank-one contribution gains a factor
+$3^{-a\lambda}=o(w)$ since $a(1-\vartheta)\log3>1$ and
+$w=\eta/T$ with $\eta\to0$ and $\log(1/\eta)=o(\log T)$ as in (5.5).
+The first pivot gives the other factor of order $w$. The proof of
+Corollary 6.5 uses $X_h$ on p. 27 for a missing set of primes and
+on p. 28 for the sum of their weights. The interval condition is on
+the sum.
+
+The application of Proposition 7.1 uses disjoint bands across all
+groups. Sampling on different bands within a group is independent
+conditional on its active index. On p. 31 the ambient law is the
+reference product measure. Equation (7.5) gives the actual density
+relative to it by averaging over the $M$ possible active bands.
+With $K$ from (6.35), the review bounds the normalized squarefree
+capacity in (8.7) by
+
+$$
+3\kappa_{\rm cap}^{H}+\tfrac12H\sqrt{K/M}
++\tfrac{11}{2}H\eta_y,\qquad \eta_y=1/\log\log y.
+$$
+
+Choose $H$ first, then $M$, then take $y$ sufficiently large.
+For each such fixed $y$, Propositions 3.1 and 3.2 bound the limsup
+of $f(N)/N$ by this expression plus $\sum_{n>\log y}n^{-2}$. The
+tail tends to zero, giving the conclusion of Corollary 3.3.
+
 ## Dependencies
 
-The Ellenberg–Gijswijt cap-set theorem (Ann. of Math. 185 (2017), 339--343;
-not held), classical prime-number estimates and the Brun–Titchmarsh
-inequality (cited to Montgomery–Vaughan and Iwaniec–Kowalski; not held);
-external premises at statement level, none checked here.
+The
+[[../wiki/problems/integer_sequences/E0536/claims/evidence/verify/whole_claim/_index|reading record]]
+identifies the editions used for the two propositions on p. 3.
+
+- Proposition 2.2. The review derives (2.2)–(2.4) by partial summation
+  from [Johnston and Yang](https://arxiv.org/pdf/2204.01980v2),
+  Corollary 1.3, (1.6), pp. 1–2. For (2.5) it checks the statement
+  of Montgomery and Vaughan with modulus one and constant two in
+  [Yamada](https://arxiv.org/pdf/2312.16090v1), p. 1, (1) and the
+  attribution after (2). These are statement checks only. The local
+  upper bound of Lemma 5.1 also follows from (2.2) with endpoint
+  atoms included.
+- Proposition 2.3. The review verifies the required specialization of
+  [Ellenberg and Gijswijt](https://arxiv.org/pdf/1605.09223v1),
+  Theorem 4, pp. 1–3. All three coefficients are one over
+  $\mathbb F_3$. Taking $t=1/2$ in the monomial bound gives
+  $\kappa_{\rm cap}^3=343/432<1$.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0536/_index|Problem 536]]: the claimed answer to
-  the erdosproblems.com question "is it true that $f(N)=o(N)$?", recorded on the
-  page as an unreviewed claim with provenance; the erdosproblems.com label
-  stayed OPEN. Lemma 2.1 is the normal form of an lcm triangle used throughout
+- For [[../wiki/problems/integer_sequences/E0536/_index|Problem 536]],
+  Theorem 1.1 answers the density question. A set avoiding the triple
+  has at most $f(N)$ members up to $N$, so its upper natural density
+  is zero. Lemma 2.1 is the normal form of an lcm triangle used throughout
   the erdosproblems.com thread, and Proposition 3.1 is the reduction behind the
   thread's computer-assisted upper bounds of 2026.

@@ -2,16 +2,16 @@
 name: problems/divisors/E0885
 title: Problem 885
 desc: |
-  Asks whether, for every $k\ge1$, there are integers $N_1<\cdots<N_k$ whose
-  factor difference sets $D(N)=\{\lvert a-b\rvert : N=ab\}$ share at least $k$
-  common values.
+  For all sufficiently large $k$, no $k$ distinct positive integers
+  have $k$ common factor differences.
 tags:
 - Number theory
 - Divisors
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # Problem 885
@@ -36,11 +36,13 @@ $$
 \lvert \cap_i D(N_i)\rvert \geq k?
 $$
 
-**Status.** [[problems/divisors/E0885/claims/2026_12_12_liu|Peilin Liu]]
-and [[problems/divisors/E0885/claims/2026_12_13_guillabert|Max Guillabert]]
-claim that the answer is no for all sufficiently large $k$. Liu claims an
-absolute bound on the number of common differences of any three distinct
-positive integers. The answer is yes for $k\le4$.
+**Status.** No.
+[[problems/divisors/E0885/claims/2026_12_13_guillabert|Max Guillabert's Lean proof]]
+shows that some $k\ge1$ admits no such set of integers. The answer is
+yes for $k\le4$. The proof leaves $k=5$ unresolved.
+[[problems/divisors/E0885/claims/2026_12_12_liu|Peilin Liu]]
+claims an absolute bound on the number of common differences of any
+three distinct positive integers.
 
 **Source.** [erdosproblems.com/885](https://www.erdosproblems.com/885), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #885,
@@ -59,12 +61,27 @@ https://www.erdosproblems.com/885.
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/70b0d55f6bf429102b019349fcfb6c4e3aafe197/FormalConjectures/ErdosProblems/885.lean).
 The file proves `erdos_885.variants.k_eq_4` by an explicit witness, while
 `erdos_885`, `erdos_885.variants.k_eq_2` and `erdos_885.variants.k_eq_3` are
-stated with proof `sorry`. The separate Lean developments of Liu and
-Guillabert both state the negation of `erdos_885`.
+stated with proof `sorry`. Version 2 of Guillabert's development proves
+the negation of `erdos_885` without a hypothesis. Liu's separate Lean
+development states the same negation.
 
 ## Current assessment
 
+If $k$ integers share $k$ differences, any $j$ of those integers share
+at least $j$ differences for $1\le j\le k$. Failure at one size thus
+implies failure at every larger size. Guillabert's theorem gives no
+numerical cutoff.
+
 For each common difference $d$ the numbers $d^2+4N_i$ are all squares.
+[[../library/divisors/guillabert_2026_crx_erdos_885/not_erdos_885|Guillabert's argument]]
+uses OpenAI's integer Jacobian bound to obtain a nonzero polynomial
+that vanishes on every five-by-five grid of rational square differences.
+With $k$ common differences, one can choose each of the five row
+coordinates from the $k$ values $-4N_i$ and each of the five column
+coordinates from the $k$ values $d^2$, allowing repetitions.
+If $k$ exceeded the degree of the polynomial, interpolation in each
+variable would force it to vanish identically.
+
 [[../library/number_theory/liu_2026_number_theory_notes/erdos_885_theorem_1|Liu's bound for triples]]
 uses the genus-two curve $Y^2=\prod_{i=1}^3(T^2+4N_i)$. Each common
 difference gives a rational point with $T=d$. Liu invokes OpenAI's
@@ -72,16 +89,9 @@ unrefereed strong Bombieri–Lang theorem and the uniformity theorem of
 Caporaso, Harris and Mazur to claim an absolute bound $M$ on the number of
 common differences. This would rule out every $k>\max(2,M)$.
 
-[[../library/divisors/guillabert_2026_crx_erdos_885/not_erdos_885|Guillabert's argument]]
-uses a polynomial constraint on five-by-five grids of rational square
-differences.
 [[../library/number_theory/liu_2026_number_theory_notes/erdos_885|Liu's Lean argument]]
-treats rectangles of square sums. Both use estimates from OpenAI's
-unrefereed Vojta development. These arguments leave $k=5$ unresolved.
-
-The review of the December claims covered Liu's note, the Lean statements
-and their main reductions, and Guillabert's Palomar record. No proof was
-independently verified and no Lean development was built here.
+treats rectangles of square sums using a different estimate from
+OpenAI's Vojta development. It does not give the bound for triples.
 
 ## Known results
 

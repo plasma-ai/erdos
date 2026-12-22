@@ -33,14 +33,8 @@ links:
 - url: https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb/solution/download
   kind: formalization
   date: 2026-11-19
-- url: https://github.com/yingchen066/erdos-624-lean
-  kind: formalization
-  date: 2026-12-07
-- url: https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000016&version=1
-  kind: record
-  date: 2026-12-07
 created: 2026-11-25T07:21:00Z
-updated: 2026-11-25T09:29:52Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 ***
@@ -76,26 +70,6 @@ $H$ for the threshold using proper inputs mapped outside themselves,
 they state $H_0(n)\le\log_2 n+1317$ and $H(n)\le\log_2 n+1318$ for all
 sufficiently large $n$. The manuscript credits all authors equally and
 acknowledges assistance from OpenAI's AI systems.
-
-**Submission note.** The Palomar posting is a separate formalization by
-Ying Chen (account yingchen066), registered as PALOMAR-2026-12-07-000016,
-version 1, on 7 December 2026. Its abstract reads
-
-> Machine-checked Lean 4 (v4.36.0) + Mathlib formalization disproving Erdős
-> Problem 624. The compared theorem Erdos624Challenge.erdos_624 asserts the
-> exact negation of FormalConjectures.Erdos624.erdos_624
-> (FormalConjectures/ErdosProblems/624.lean). In Erdos624/, this negation is
-> proved by formalizing the November 2026 two-stage finite-field ratio-hashing
-> and repair method of Will Howe, Grant Huffman, Jensen Kohlmeyer, and Liam
-> Kruer ("A constant-gap bound for the Erdős–Hajnal set-mapping problem"),
-> sharpened on the dyadic subsequence n = 2^(8*k) over Ground k = GF(2^(4k)) ×
-> GF(2^(4k)) via purely finite-dimensional ZMod 2 linear algebra and pure-ℕ
-> union and Bernoulli bounds to establish H(2^(8*k)) ≤ 8*k + 31 for all k ≥ 30,
-> refuting H(n) - log₂(n) → ∞. This repository is an independent, streamlined
-> source-based Lean 4 (v4.36.0) Palomar-packaged formalization (the authors'
-> repository Ghuffy1/erdos624-jsp-submission and Jensen Kohlmeyer's
-> Conjectures.io submission already contain Lean 4 formalizations) and makes no
-> claim of mathematical originality.
 
 **Formal statement.** The task is Conjectures.io's counterexample task for the
 formal-conjectures declaration `Erdos624.erdos_624`
@@ -159,12 +133,12 @@ which Conjectures.io's task supplies.
 
 **Formalization.** In the authors' `JSP624.lean`, `jsp_000505_false`
 and `jsp_000505_original_false` state the two negations.
-`Erdos624/Bounds.lean` states the eventual upper bounds. Separately,
-[[../library/set_systems/chen_2026_formalized_disproof_erdos_problem_624_lean_4/erdos_624|Chen's Lean version]]
-claims the unrestricted negation via $H_0(2^{8k})\le8k+31$ for $k\ge30$,
-with no general-$n$ or outside-input result. Chen credits the four authors
-with the method. Chen's metadata report author review and assistance from
-`gemini-3.1-pro`. Neither development was built here.
+`Erdos624/Bounds.lean` states the eventual upper bounds. Plasma AI has
+not rebuilt the authors' development.
+[[problems/set_systems/E0624/claims/2026_12_07_chen|Ying Chen's separate Lean proof]]
+uses their method and establishes the unrestricted negation. Its registered
+statement leaves the explicit bounds and the outside-input convention
+untreated.
 
 **Standing.** Claimed. Conjectures.io's verification, review and certification
 are reported, not counted. Its Lean kernel verified the file on 16 November 2026
@@ -183,11 +157,10 @@ file that later passed; one advisory review had recommended denial. This corpus
 has not rebuilt the file or replayed it in the kernel and has not reviewed the
 argument; it has read the file as text, its header and final declarations, and
 its own search of the file found no `sorry`, `axiom` declaration,
-`native_decide`, `implemented_by`, `unsafe`, `set_option` or `import`. The claim
-would be accepted, as `formalized`, on this repository's rebuild of the file on
-its pinned toolchain, a kernel replay from an empty environment of every
-declaration `Bounty.target` depends on with no axioms beyond those three, and a
-check that the target is the negation of the Statement. There is no refereed
+`native_decide`, `implemented_by`, `unsafe`, `set_option` or `import`. Acceptance
+of `Bounty.target` would require its own rebuild, kernel replay and graded
+statement review. The quantitative bounds would require separate checks of
+the declarations stating them. There is no refereed
 publication. Bloom's catalog labeled the problem OPEN, and erdosproblems.com
 lists no proof claim for it, read 2026-11-25; its proof-claims tab was frozen on
 6 October 2026, before the result.

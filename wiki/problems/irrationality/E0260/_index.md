@@ -2,14 +2,15 @@
 name: problems/irrationality/E0260
 title: Problem 260
 desc: |
-  Asks whether $\sum_n a_n/2^{a_n}$ is irrational for every increasing sequence
-  $a_n$ with $a_n/n\to\infty$.
+  Han Wang proves that $\sum_n a_n/2^{a_n}$ is irrational for every
+  strictly increasing sequence of positive integers with $a_n/n\to\infty$.
 tags:
 - Irrationality
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # Problem 260
@@ -29,16 +30,46 @@ $$
 
 irrational?
 
-**Status.** Claimed: one pending full claim is recorded,
-[[problems/irrationality/E0260/claims/2026_06_23_wang_grau_ribas|Wang and Grau Ribas's positive-density theorem]].
-It is a 2026 preprint (later versions by Wang alone) with an author-built Lean
-development, and it states that the answer is yes. The erdosproblems.com label
-was OPEN (page last edited 2026-02-01). An accepted partial claim page records
-[[problems/irrationality/E0260/claims/1981_05_11_erdos|Erdős's 1981 theorem]]
-for the sequences whose consecutive gaps tend to infinity.
+**Statement (modified).** Let $a_1<a_2<\cdots$ be an increasing sequence
+of positive integers such that $a_n/n\to \infty$. Is the sum
+
+$$
+\sum_n \frac{a_n}{2^{a_n}}
+$$
+
+irrational?
+
+**Notes.** The erdosproblems.com wording omits the domain. Erdős works
+with integers in
+[[../library/irrationality/erdos_1981_sur_l_irrationalite_d_une_certaine/conjecture_p765|his 1981 note]],
+p. 765.
+Wang specifies positive integers in [Wa26], §1, p. 2. For a strictly
+increasing integer sequence one may discard finitely many nonpositive
+terms. This changes the sum by a rational number and preserves the
+growth hypothesis.
+
+For arbitrary real entries the answer would be no. As the
+[[problems/irrationality/E0260/claims/evidence/verify/whole_claim/report|review]]
+observes, choose $a_n>2$ so that
+
+$$
+a_n2^{-a_n}=2^{-(n+1)^2}-2^{-(n+2)^2}.
+$$
+
+The right side is positive and strictly decreasing to zero. Since
+$x2^{-x}$ decreases continuously to zero for $x\ge2$, this defines
+a strictly increasing sequence with $a_n>(n+1)^2$. The sum telescopes
+to $1/16$.
+
+**Status.** Yes for positive integers. In
+[[problems/irrationality/E0260/claims/2026_06_23_wang_grau_ribas|Han Wang's proof]],
+a rational sum would force the sequence to occupy a fixed positive
+proportion of $(2^L,2^{L+1}]$ for every sufficiently large positive
+integer $L$. The growth hypothesis rules this out.
 
 **Source.** [erdosproblems.com/260](https://www.erdosproblems.com/260), accessed
-2026-09-04. Cite as: T. F. Bloom, Erdős Problem #260,
+2026-09-04, when its label was OPEN (last edited 2026-02-01).
+Cite as: T. F. Bloom, Erdős Problem #260,
 https://www.erdosproblems.com/260.
 
 **References.**
@@ -51,28 +82,46 @@ https://www.erdosproblems.com/260.
   Geneva, 1980; p. 62.
 - [Va99] Various, Some of Paul's favorite problems. Booklet produced for the
   conference "Paul Erdős and his mathematics", Budapest, July 1999 (1999).
+- [Wa26] Wang, Han, *Positive dyadic density for rational weighted binary
+  expansions*, [arXiv:2606.24972v3](https://arxiv.org/pdf/2606.24972v3),
+  17 July 2026, Theorem 1.1 and Corollary 1.2, pp. 2–3.
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/260.lean).
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/fdd4ea2ba50f2282c67638611ed68034aa54980c/FormalConjectures/ErdosProblems/260.lean)
+links Wang's Lean development. The proof used here is the written one.
 
 ## Current assessment
 
-Bloom's catalog labeled Problem 260 OPEN (page accessed 2026-09-04; page last
-edited 2026-02-01). The frontmatter standing, `claimed`/`proved`, is derived
-from the pending full claim page: the 2026 preprint of Han Wang and Jose Maria
-Grau Ribas (later versions by Wang alone) asserts a positive answer through a
-density theorem, with an author-built Lean development that the
-formal-conjectures catalog cites, and nothing accepts it beyond that
-formal-conjectures tag. In the erdosproblems.com discussion thread, an audit of
-v1 posted on 2026-07-08 and made with GPT-5.5 Pro found that the preprint's
-Lemma B.6 does not support its Theorems 6.1 and 6.4. A second attempt of
-2026-07-11, with GPT-5.6 Sol Pro, did not complete the argument. On 2026-07-16
-Wang wrote there that v1 contained errors, corrected in the revised version that
-the Lean development formalizes. The comments on the proof claim itself discuss
-only the limsup question. Erdős's 1981 note proves the statement under the
-stronger hypothesis $a_{n+1}-a_n\to\infty$, which forces $a_n/n\to\infty$, so it
-settles those instances; it is the accepted partial claim on
-[[problems/irrationality/E0260/claims/1981_05_11_erdos|its claim page]]. The
+The integer question has a positive answer by
+[[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/corollary_1_2|Corollary 1.2]]
+of [Wa26].
+For an infinite set $S$ of positive integers, write
+$A_S(x)=\#(S\cap[1,x])$. Wang and José María Grau Ribas first stated
+the density bound. Wang proves it in
+[[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/theorem_1_1|Theorem 1.1]]
+of [Wa26].
+If $\sum_{a\in S}a2^{-a}$ is rational with reduced denominator $Q$,
+then for some $c_Q>0$ depending only on $Q$,
+
+$$
+A_S(2X)-A_S(X)\ge c_QX
+$$
+
+for every sufficiently large $X=2^L$, $L$ a positive integer.
+Rationality makes the scaled tails positive integers. A sparse block
+would force a large total excess of the spans of overlapping gap
+windows over a threshold. Counting the possible tail values for
+repeated gap patterns gives a contradictory upper bound after
+integrating over the threshold.
+
+Take $S=\{a_1,a_2,\ldots\}$. For $x\ge a_1$ put $n=A_S(x)$. Then
+$A_S(x)/x\le n/a_n\to0$, so $(X,2X]$ contains at most $A_S(2X)=o(X)$
+terms. This contradicts the density bound without any condition on
+individual gaps.
+
+[[problems/irrationality/E0260/claims/1981_05_11_erdos|Erdős's 1981 theorem]]
+proves the earlier special case $a_{n+1}-a_n\to\infty$, which implies
+$a_n/n\to\infty$ by averaging the gaps. The
 erdosproblems.com remarks also credit the same note with the case
 $a_n\gg n\sqrt{\log n\log\log n}$; the note does not contain that condition and
 says only that the case $a_n>cn\log n$ was known before (its reference [2]). The
@@ -81,45 +130,12 @@ keys for this problem: Erdős and Graham write that the sum "is known to be
 irrational under the stronger hypothesis that $a_n>cn\sqrt{\log n\log\log n}$",
 without a proof or a reference, and in the same paragraph that the case
 $a_{n+1}-a_n\to\infty$ "can be shown". The erdosproblems.com attribution of the
-condition to [Er81l] is mistaken, but the condition has a printed source. Search
-scope: the erdosproblems.com page and remarks (2026-09-04), its proof-claims
-thread (2026-10-06), its discussion thread, the formal-conjectures file
-(2026-10-05 and 2026-10-07) and the arXiv record of the preprint (2026-10-07);
-no wider literature search was made, and no assessment of proof coverage is
-recorded.
+condition to [Er81l] is mistaken, but the condition has a printed source.
 
-## Progress
-
-Erdős's note in the Comptes Rendus, issue of 11 May 1981, proves the case of
-gaps tending to infinity. Wang and Grau Ribas posted arXiv:2606.24972 v1 on
-2026-06-23; Wang's v2 and v3 followed on 2026-07-15 and 2026-07-17, Wang's
-proof claim on the erdosproblems.com proof-claims thread on 2026-07-17, and v4,
-retitled and generalized to polynomial weights and integer bases, on 2026-08-24.
-formal-conjectures tagged its statement `erdos_260` research solved on
-2026-09-21, citing the paper and Wang's Lean file.
-
-## Known Results
-
-One pending full claim. The preprint arXiv:2606.24972 (v1 2026-06-23, by Han
-Wang and Jose Maria Grau Ribas; v4 of 2026-08-24, by Wang alone, retitled
-"Sparse Polynomial-Weighted Expansions" and generalized to polynomial weights
-and integer bases) claims that a rational $\sum_{n\in S}n/2^n$ over an infinite
-$S$ forces $S$ to have positive density on every large dyadic block, so that
-$a_n/n\to\infty$ makes the series irrational and the answer is yes. The claim
-page
-[[problems/irrationality/E0260/claims/2026_06_23_wang_grau_ribas|Wang and Grau Ribas's positive-density theorem]]
-records the statement, Wang's disclosure of machine assistance, the Lean
-development (pinned, not built here), the formal-conjectures tag of 2026-09-21
-that marks the formal-conjectures statement `research solved` with a link to
-that development, the audit of v1 posted in the erdosproblems.com discussion
-thread on 2026-07-08 and Wang's statement there that the revised version
-corrects v1's errors, and erdosproblems.com's OPEN label (page last edited
-2026-02-01). The frontmatter stays short of `solved` under the anatomy's
-acceptance rule: a formal-conjectures tag links a formal proof without
-refereeing it, and no refereed version, named review or documented acceptance
-was found. One accepted partial claim,
-[[problems/irrationality/E0260/claims/1981_05_11_erdos|Erdős's 1981 theorem]],
-settles the sequences whose gaps tend to infinity.
+The density theorem leaves open whether a rational sum is possible
+with unbounded consecutive gaps. The
+[[problems/irrationality/E0260/claims/2026_06_23_wang_grau_ribas|claim page]]
+records the proof coverage and the objection to the first version.
 
 <!-- BEGIN problem library links -->
 
@@ -137,5 +153,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/irrationality/erdos_1981_sur_l_irrationalite_d_une_certaine/conjecture_p765|erdos_1981_sur_l_irrationalite_d_une_certaine / conjecture_p765]]
 - [[../library/irrationality/erdos_1981_sur_l_irrationalite_d_une_certaine/theorem_p765|erdos_1981_sur_l_irrationalite_d_une_certaine / theorem_p765]]
 - [[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/_index|wang_2026_positive_dyadic_density_rational_weighted_binary]]
+- [[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/corollary_1_2|wang_2026_positive_dyadic_density_rational_weighted_binary / corollary_1_2]]
+- [[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/theorem_1_1|wang_2026_positive_dyadic_density_rational_weighted_binary / theorem_1_1]]
 
 <!-- END problem library links -->

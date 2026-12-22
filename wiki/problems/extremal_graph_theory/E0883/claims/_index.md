@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # problems/extremal_graph_theory/E0883/claims
@@ -17,10 +17,9 @@ updated: 2026-12-20T02:39:15Z
 the triangle threshold contains every odd cycle of length up to $2cn+1$, for
 some unspecified $c>0$. This is a weaker form of the first question.
 
-[[problems/extremal_graph_theory/E0883/claims/1999_05_01_sarkozy|1999_05_01_sarkozy]]: Theorem 1 of Sárközy (Discrete Math. 1999) shows that for large $n$, the
-coprime graph of any set above the triangle threshold contains a complete
-$K(1,\ell,\ell)$ subgraph with $\ell$ of order $\log n/\log\log\log n$. This
-answers the second question.
+[[problems/extremal_graph_theory/E0883/claims/1999_05_01_sarkozy|1999_05_01_sarkozy]]: Sárközy proves the second part with the two larger classes of order
+$\log n/\log\log\log n$. Hamilton proves the fixed-size conclusion
+in Lean.
 
 [[problems/extremal_graph_theory/E0883/claims/2026_07_27_della_pietra|2026_07_27_della_pietra]]: Della Pietra's manuscript and Lean development claim the first question of
 Problem 883 for all sufficiently large $n$: a set above the triangle threshold
@@ -35,8 +34,8 @@ for every $n$, using an analytic argument for $n\ge200000$ and finite
 certificates below that. The claim does not address the second question and is
 unreviewed.
 
-[[problems/extremal_graph_theory/E0883/claims/2026_10_12_jentges|2026_10_12_jentges]]: Cecil Jentges claims all the required odd cycle lengths for every $n$,
-using a weighted matching argument and finite certificates.
+[[problems/extremal_graph_theory/E0883/claims/2026_10_12_jentges|2026_10_12_jentges]]: Jentges's ordered matching method gives all required odd cycle
+lengths for every $n$. Hamilton proves the result in Lean.
 
 [[problems/extremal_graph_theory/E0883/claims/2026_12_06_zaileron|2026_12_06_zaileron]]: The account zaileron claims a Lean proof of the first question for
 every $n$ through Left to Solve.

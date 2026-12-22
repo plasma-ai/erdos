@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 267, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:51:25Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # problems/irrationality/E0267/claims
@@ -35,7 +35,10 @@ site and the problem's proof-claims thread, claims that $\sum_k1/F_{n_k}$ is
 irrational for every index sequence with ratios $n_{k+1}/n_k$ at least some
 $c>1$.
 
-[[problems/irrationality/E0267/claims/2026_12_17_an|2026_12_17_an]]: Xiru An claims an alternative proof, with Lean files, of irrationality for
-every fixed ratio bound $c>1$.
+[[problems/irrationality/E0267/claims/2026_12_17_an|2026_12_17_an]]: Xiru An proves irrationality for every fixed ratio bound $c>1$ using
+two auxiliary primes and sums over doubling orbits.
+
+[[problems/irrationality/E0267/claims/evidence/_index|evidence/]]: Evidence for Problem 267. Theorem 1 applies to every fixed ratio greater
+than one.
 
 ***

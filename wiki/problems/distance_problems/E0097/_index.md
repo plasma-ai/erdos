@@ -9,10 +9,11 @@ tags:
 - Geometry
 - Distances
 - Convexity
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: falsifiable
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Problem 97
@@ -39,16 +40,12 @@ erdosproblems.com states the problem with four, and that question sets the
 standing. The general form, in which some fixed $k$ replaces four, is discussed
 with the claims under Current assessment.
 
-**Status.** Claimed: two pending full claims, described below, assert that some
-convex polygon has at least four other vertices at distance one from each of its
-vertices, which would answer the question no. The erdosproblems.com label was
-FALSIFIABLE, as its export of 2026-09-04 records it, and its page was last
-edited 27 October 2025. The erdosproblems.com proof-claims tab carries one full
-proof claim: the manuscript of Liam Kruer, Jensen Kohlmeyer and Liam Price of 13
-September 2026. It is recorded on
-[[problems/distance_problems/E0097/claims/2026_09_13_kruer_kohlmeyer_price|its claim page]]
-without being adopted. The project's deduction of a counterexample from the
-accepted disproof of Problem 96 is recorded on [[problems/distance_problems/E0097/claims/2026_10_14_plasma_ai|its claim page]] as a pending full claim: Plasma AI's internal review finds that it holds, and an outside sign-off is pending.
+**Status.** No. For every integer $k\ge2$ there is a convex polygon in
+which each vertex has at least $k$ others at distance one. Taking $k=4$
+refutes the Statement.
+[[problems/distance_problems/E0097/claims/2026_10_14_plasma_ai|Plasma AI]]
+deduces this from Liam Kruer and Jensen Kohlmeyer's disproof of
+[[problems/distance_problems/E0096/_index|Problem 96]].
 
 **Source.** [erdosproblems.com/97](https://www.erdosproblems.com/97), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #97,
@@ -70,41 +67,26 @@ https://www.erdosproblems.com/97.
 
 ## Current assessment
 
-**Question and standing.** The erdosproblems.com formulation above asks whether
-every convex polygon has a vertex from which no four other vertices are
-equidistant, the distance allowed to depend on the vertex. Bloom's catalog
-labeled it falsifiable: one convex polygon in which every vertex has four other
-vertices at a common distance from it would refute it, a finite check once the
-polygon is given, and that is a note on an open question, not a claim. Two full
-claims assert exactly such polygons. The first,
-[[problems/distance_problems/E0097/claims/2026_09_13_kruer_kohlmeyer_price|Kruer, Kohlmeyer and Price's manuscript]],
-constructs, for every large $n$, $n$ points in strictly convex position each
-with at least $(\frac14-o(1))\log_2\log_2n$ others at distance exactly one, with
-a counterexample of at most $3432\cdot2^{36036}$ vertices, and refutes as well
-the general form in which some fixed $k$ replaces four. The manuscript is
-unrefereed and unreviewed, this corpus has not built its Lean file, and the
-erdosproblems.com export of 2026-09-04 labeled the problem "FALSIFIABLE" with no
-acceptance recorded, so the claim is pending. The second is the project's
-deduction from the accepted disproof of Problem 96, described below, reviewed internally by Plasma AI with an outside sign-off pending. The frontmatter standing is claimed through both.
+The erdosproblems.com remarks observe that a positive answer would give
+at most $3n$ unit pairs among $n$ points in convex position. In fact,
+[[problems/distance_problems/E0096/claims/2026_09_10_kruer_kohlmeyer|Kruer and Kohlmeyer]]
+proved that the ratio of unit pairs to points is unbounded even in
+strictly convex position. Fix $k\ge2$ and start with a set where the ratio
+exceeds $k-1$. Repeatedly delete a point with at most $k-1$ remaining
+neighbors at distance one. Each deletion removes at most $k-1$ pairs, so
+the process cannot empty the set. Every survivor is a vertex of the
+convex hull and has at least $k$ other survivors at distance one. The
+Statement allows the common distance to depend on the vertex, but this
+polygon uses the same distance throughout.
 
-The erdosproblems.com remarks tie this problem to
-[[problems/distance_problems/E0096/_index|Problem 96]]: a positive answer here
-for $k+1$ equidistant vertices gives, by induction, at most $kn$ unit distances
-among $n$ points in convex position. By the contrapositive, the accepted
-disproof of Problem 96 by Kruer and Kohlmeyer on
-[[problems/distance_problems/E0096/claims/2026_09_10_kruer_kohlmeyer|its claim page]]
-yields a counterexample here: their construction with $d=13$ has more than three
-unit pairs per point, and deleting points with at most three others at distance
-one leaves a nonempty set in strictly convex position in which every point has
-at least four. Kruer and Kohlmeyer's explanation does not state this
-consequence, so the deduction is the project's claim, written out in full on
-[[problems/distance_problems/E0097/claims/2026_10_14_plasma_ai|its claim page]]
-and reviewed internally by Plasma AI, with an outside sign-off pending; Kruer, Kohlmeyer and Price state that
-strictly convex sets with arbitrarily large minimum unit-distance degree exist
-exactly when the ratio of unit pairs to points is unbounded over strictly convex
-sets (Lemma 4.1 and Remark 4.5 of their manuscript); since this problem lets the
-common distance vary with the vertex, only the direction from Problem 96 to this
-problem follows.
+The
+[[problems/distance_problems/E0097/claims/2026_09_13_kruer_kohlmeyer_price|manuscript of Kruer, Kohlmeyer and Price]]
+of 13 September 2026 states the deletion argument in Lemma 4.1 and Remark
+4.5. It claims a stronger construction for every large $n$, with $n$
+points in strictly convex position each having at least
+$(\frac14-o(1))\log_2\log_2 n$ others at distance one. It also claims a
+counterexample with at most $3432\cdot2^{36036}$ vertices. The deduction
+from Problem 96 gives existence without a size bound.
 
 The three-neighbor example below is distinct from the four-neighbor question
 and supplies no proof or disproof of this erdosproblems.com statement. Small
@@ -130,9 +112,7 @@ reported the proof closed apart from a shared-radius pair residual, and a later
 edit qualified that report and marked the linked gist out of date, as retained
 in the
 [[../library/distance_problems/mysticflounder_2026_shared_radius_residual/mysticflounder_2026_shared_radius_residual|complete post 7604]].
-None of these posts supplies a completed proof. The record is the linked
-transcription of post 7604 (account mysticflounder, 14 July 2026); no accepted
-resolution follows. See the
+None of these posts supplies a completed proof. See the
 [[../library/distance_problems/mysticflounder_2026_shared_radius_residual/_index|source provenance and limits]].
 
 ## Known Results

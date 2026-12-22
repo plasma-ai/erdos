@@ -2,13 +2,15 @@
 name: problems/diophantine_problems/E0936/claims/2026_12_12_guillabert
 title: Guillabert's Lean proof from the constant form of abc
 desc: |
-  Max Guillabert claims finiteness for all four sequences in Problem 936
+  Max Guillabert proves finiteness for all four sequences in Problem 936
   using OpenAI's Lean development of abc.
 authors:
 - Max Guillabert
-status: claimed
+status: accepted
 claim: proved
 scope: full
+evidence:
+- formalized
 published: 2026-12-12
 submitted: 2026-12-12
 links:
@@ -25,15 +27,15 @@ links:
   kind: record
   date: 2026-12-15
 created: 2026-12-20T02:40:53Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 ***
 
-**Claim.** Max Guillabert claims an affirmative answer to
+**Claim.** Max Guillabert proves an affirmative answer to
 [[problems/diophantine_problems/E0936/_index|Problem 936]].
-Each of $2^n+1$, $2^n-1$, $n!+1$ and $n!-1$ is claimed to have a prime
-divisor of multiplicity one for all sufficiently large $n$.
+Each of $2^n+1$, $2^n-1$, $n!+1$ and $n!-1$ has a prime divisor of
+multiplicity one for all sufficiently large $n$.
 
 **Submission note.** The [workflow](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49039270681)
 for submission `4c9fcnntya98` began on 12 December 2026 at 23:17 UTC.
@@ -50,19 +52,51 @@ the maintainer and gives no account. Its abstract reads
 > input is the abc theorem of openai/math (commit 0a7d702, 12 December 2026), in
 > its constant form.
 
+**Covers.** Each theorem gives a threshold for one sequence. The
+maximum of the four thresholds works for every sequence. The prime
+may vary with the sequence and the index. The theorems give no numerical
+cutoff or list of exceptions.
+
 **Depends on.** Guillabert's
 [[../library/diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/erdos_936|four Lean theorems]]
-apply
-[[../library/diophantine_problems/openai_2026_abc_conjecture_lean/abc|the constant form of abc]]
-from OpenAI's unrefereed development. Version 2 leaves no abc hypothesis.
-The file `formalization.yaml` credits Claude with the proofs and Lean
-development and Codex and Claude with the ports.
+apply the implications in `Derivations.lean` to
+`OAI.NumberTheory.ABC.abc.variants.lt_constant_mul`, the
+[[../library/diophantine_problems/openai_2026_abc_conjecture_lean/abc|constant form of abc]].
+The registered tree includes a port of OpenAI's proof, so the four
+final statements have no abc hypothesis.
 
-**Dating.** The author dates the version with no abc premise to 12
-December 2026 in the README. The commits and Palomar's check are dated
-that day, but do not establish the time of publication.
+**Attribution.** The registered `formalization.yaml` names Max Guillabert
+as author and maintainer. It credits Claude models with the proofs and
+Lean development in a research process run by CRX, Codex with the port
+to Lean `v4.34.1` and Claude with the port to Lean `v4.35.0-rc2`.
 
-**Standing.** Claimed. Palomar reports verification by `con-ron` and
-`nanoda` on 12 December 2026. Its review of 13 December notes changes
-for toolchain compatibility in the copy of OpenAI's code. The development
-was not built or replayed here.
+**Dating.** The README dates the implication from abc to 8 December
+2026 and the unconditional result to 12 December. GitHub's
+[activity log](https://api.github.com/repos/max-otc/crx-erdos-936/activity)
+and [public events](https://api.github.com/repos/max-otc/crx-erdos-936/events),
+read on 22 December 2026, record a public push of the registered
+revision to `palomar-v2` at 22:48 UTC on 12 December.
+
+**Formalization.** Palomar reports verification by `con-ron` and
+`nanoda` on 12 December 2026 with Lean `v4.35.0-rc2`. Its automated
+review of 13 December was neutral and noted toolchain compatibility
+edits in the copy of OpenAI's code.
+
+**Acceptance.** Formalized. On 2026-12-22 Plasma AI rebuilt the registered
+source offline on Lean `v4.35.0-rc2`. Comparator accepted all four
+theorems against `Challenge.lean`. The
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/evidence/verify/replay_receipt|replay receipt]]
+records the kernel replay of each proof's entire dependency closure
+from an empty environment. The only axioms were `propext`,
+`Classical.choice` and `Quot.sound`. Each type matched the challenge.
+All 492 constants in each power statement and all 495 in each factorial
+statement passed comparison.
+
+A fresh GPT-6 reviewer found
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/evidence/verify/statement_fidelity/report|all four statements faithful]]
+to the full question (**refutation-failed** for each). A distinct GPT-6
+grader working in a fresh context
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/evidence/verify/statement_fidelity/grade|passed the review]]
+on 2026-12-22. The replay includes the dependencies from the port of
+OpenAI's proof. The statement review covers the four finiteness results
+and gives no separate verdict on abc.

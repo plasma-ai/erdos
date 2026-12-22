@@ -4,12 +4,14 @@ title: Problem 911
 desc: |
   Asks whether the size Ramsey number of every graph with $n$ vertices and
   $e\ge Cn$ edges exceeds $f(C)e$ for some $f$ growing faster than linearly.
-  Howe, Huffman, Kohlmeyer and Kruer claim an affirmative answer.
+  Leung's formalization of Howe, Huffman, Kohlmeyer and Kruer's theorem
+  gives an affirmative answer.
 tags:
 - Graph theory
 - Ramsey theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -48,10 +50,10 @@ erdosproblems.com form. Since $\hat R(G)\ge e$ trivially, the question asks
 whether the ratio $\hat R(G)/e$ must exceed any linear function of the average
 degree once that degree is large, uniformly over all graphs.
 
-**Status.**
-[[problems/ramsey_theory/E0911/claims/2026_11_06_howe_et_al|Howe, Huffman, Kohlmeyer and Kruer]]
-claim an affirmative answer for every graph of positive order, with no
-restriction on degrees or the number of connected components.
+**Status.** Yes. Mira Leung formalized
+[[problems/ramsey_theory/E0911/claims/2026_11_06_howe_et_al|the theorem of Howe, Huffman, Kohlmeyer and Kruer]]
+in Lean. The bound holds uniformly for graphs of positive order, with no
+restriction on the degree distribution or the number of components.
 
 **Source.** [erdosproblems.com/911](https://www.erdosproblems.com/911),
 accessed 2026-09-18: the problem page (OPEN; no last-edited date; source key
@@ -82,22 +84,25 @@ is `Erdos911.erdos_911_full_proof`. The file links
 
 ## Current assessment
 
-**The claimed bound.**
+**The uniform bound.**
 [[../library/ramsey_theory/howe_et_al_2026_size_ramsey_numbers_high_average_degree/theorem_1_1|Theorem 1.1]]
 of Howe, Huffman, Kohlmeyer and Kruer treats the question uniformly in
-$G$. For any fixed multiplier $M>0$, they claim that $\hat R(G)>MCe(G)$
-for all sufficiently large $C$ and all $G$ with $e(G)\ge Cv(G)>0$.
+$G$. For any fixed multiplier $M>0$, one has $\hat R(G)>MCe(G)$ for all
+sufficiently large $C$ and all $G$ with $e(G)\ge Cv(G)>0$. The theorem
+does not specify a rate of growth for $f(C)/C$.
 Their argument reduces the degree range, extracts a locally sparse target
 and combines estimates over degree intervals. Positive order is implicit
-in Erdős's use of $e/n$.
+in Erdős's use of $e/n$. At order zero the requested strict inequality
+would read $0>0$.
 
-**The question (erdosproblems.com formulation, accessed 2026-09-18).** The
-statement above; status OPEN; no commentary. The thread has three comments of 22
-and 23 October 2025: a reader could not find the problem in the cited reference,
-then located it on the reference's page 78, among the additions at the end of
-the paper, and the erdosproblems.com maintainer added the page number. There are
-no proof claims. The community database record says open and not formalized
-(record last updated 31 August 2025).
+**The question (erdosproblems.com formulation, accessed 2026-09-18).**
+Bloom's catalog labeled the problem OPEN and gave no commentary.
+The thread has three comments of 22 and 23 October 2025. A reader could
+not find the problem in the cited reference, then located it on page 78
+among the additions at the end of the paper. The erdosproblems.com
+maintainer added the page number. There are no proof claims. The community
+database record of 31 August 2025 listed the problem as open and
+unformalized.
 
 **Origin.** [Er82e], printed p. 78. A paragraph on the paper's last page
 explains that a meeting on combinatorial analysis in Eger, Hungary, allowed
@@ -163,16 +168,12 @@ Not searched: MathSciNet, Google Scholar, X, and the 1987 note "Remarks on
 the size Ramsey number of graphs" that the citation index lists without an
 identifier.
 
-**Proof coverage.** The statement of Theorem 1.1, parts of its final
-deduction and the Lean targets were read on 2026-12-20. The proof has
-not been independently verified here.
-
 ## Known Results
 
 [[../library/ramsey_theory/erdos_1978_size_ramsey_number/theorem_6|Erdős, Faudree, Rousseau and Schelp]]
 give bounds for complete bipartite graphs with one part fixed. The
-[[problems/ramsey_theory/E0911/claims/2026_11_06_howe_et_al|November 2026 claim]]
-would give the required growth for every graph of high density.
+[[problems/ramsey_theory/E0911/claims/2026_11_06_howe_et_al|theorem formalized by Leung]]
+gives the required growth for every graph of high density.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

@@ -2,16 +2,17 @@
 name: problems/additive_combinatorics/E0272
 title: Problem 272
 desc: |
-  Asks for the largest number of subsets of $\{1,\ldots,N\}$ whose pairwise
-  intersections are all non-empty arithmetic progressions. Jain and
-  O’Keefe claim the exact value for every positive $N$.
+  Jain and O’Keefe each claim that the largest family of distinct subsets
+  of $\{1,\ldots,N\}$ with pairwise nonempty arithmetic progression
+  intersections has $\binom N2+\lceil N/4\rceil$ members.
 tags:
 - Additive combinatorics
 - Arithmetic progressions
 status: claimed
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 272
@@ -31,15 +32,17 @@ Graham, Simonovits and Sós, Szabó, Yang and the formal-conjectures statement
 count them. Read as Bloom's catalog words it, the question allows repeats, and
 then no largest $t$ exists (take every $A_i=\{1\}$).
 
-**Status.** Jain and O’Keefe each claim that Szabó's construction is
-optimal for every positive integer $N$, giving
+**Status.** [[problems/additive_combinatorics/E0272/claims/2026_12_14_okeefe|Devin O’Keefe]]
+claims that Szabó’s construction is optimal for every positive integer
+$N$, giving
 
 $$
 t(N)=\binom N2+\left\lceil N/4\right\rceil .
 $$
 
-Kruer and Kohlmeyer's Lean proof establishes the linear-error estimate
-$t(N)=N^2/2+O(N)$.
+[[problems/additive_combinatorics/E0272/claims/2026_12_14_jain|Samyak Jain]]
+claims the same formula by a separate argument. Kruer and Kohlmeyer’s
+Lean proof gives the linear-error estimate $t(N)=N^2/2+O(N)$.
 
 **Source.** [erdosproblems.com/272](https://www.erdosproblems.com/272), accessed
 2026-09-04; on 2026-09-28 the page showed the label OPEN, which
@@ -83,113 +86,66 @@ $N\ge300$ and separate calculations for $21\le N\le299$.
 
 ## Current assessment
 
-The
-[[research/arithmetic_construction_interfaces/progression_transfers|common-point
-interface]] isolates the step from the common-point upper bound
-to the unrestricted exact value. In particular, the additional hypotheses in
-the $N\ge10000$ structural results do not give a finite complement below that
-threshold; a private triple cannot simply replace a larger member while
-preserving nonempty intersections.
+Distinctness is essential. Repeating a singleton gives no finite
+maximum. For distinct sets the main difficulty is to bound a family
+with no point in every member.
+[[../library/additive_combinatorics/okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/theorem_1_1|O’Keefe’s Theorem 1.1]]
+states the same bound whether or not the members have a common point.
+His formula agrees with the one above since
+$1+\lfloor(N-1)/4\rfloor=\lceil N/4\rceil$.
 
-The erdosproblems.com formulation asks for the exact largest $t=t(N)$ for each
-$N\geq1$; on 2026-09-28 the page showed the label OPEN, which erdosproblems.com
-explains as not settled by any finite computation, seven comments from August
-and September 2025 (among them the computations of $t(N)$ for $N\leq9$ described
-under Progress) and no proof claim.
+For the lower bound, take all sets of at most three elements through
+$c=\lceil N/2\rceil$. They give $1+\binom N2$ members. For each
+$1\le d\le\lfloor(N-1)/4\rfloor$, add the progression
+$\{c-2d,c-d,c,c+d,c+2d\}$ and its two consecutive four-term
+subprogressions. Remove the triples $\{c-2d,c,c+d\}$ and
+$\{c-d,c,c+2d\}$. These are exactly the triples through $c$ inside
+the five terms that fail to be progressions. Two new progressions
+meet in a progression through $c$ with step the least common
+multiple of their steps.
+The greatest common divisor of the differences in each inserted or
+deleted set recovers $d$. The gain is therefore one member per $d$,
+giving [[problems/additive_combinatorics/E0272/claims/1999_07_01_szabo|Szabó’s construction]].
 
-The preprints [Ja26] and [OK26] claim the matching upper bound without any
-common-point hypothesis. Jain counts triples occurring in only one
-member and uses the smallest sizes of sets avoiding individual points.
-O’Keefe also counts such triples, splitting families by the existence of
-a pair of points meeting every member and by the minimum member size.
-For positive $N$, $\lceil N/4\rceil=1+\lfloor(N-1)/4\rfloor$, so the
-formulas agree.
+For the upper bound, a triple inside two members forces both to
+contain the shortest arithmetic progression containing the triple.
+Indeed, their intersection is itself a progression. Its step divides
+both successive gaps of the triple and hence their greatest common
+divisor, the step of the shortest progression. Thus if a member
+contains the triple but omits a point of that progression, no other
+member can contain the triple. O’Keefe counts such triples across
+the family. He separates families met by a pair of points and
+families containing a three-element set, then splits the remaining
+cases by the size of a smallest member.
+The finite checks include inequalities on ranges of parameters.
+The proof uses uniform estimates to extend them to arbitrarily large $N$.
 
-Best known progress. [Sz99] gives $t(N)=N^2/2+O(N^{5/3}(\log N)^3)$ and
-$t(N)\geq\binom N2+\lfloor(N-1)/4\rfloor+1$. Yang (arXiv:2607.23004,
-unrefereed preprint, 2026;
-[[../library/additive_combinatorics/yang_2026_exact_values_exact_upper_bounds_families_integers_arithmetic_progression_intersections_erdos_problem_272/_index|card]])
-reports $t(N)$ exactly for $3\leq N\leq12$ by computation and claims the upper
-bound $\binom N2+1+\lfloor(N-1)/4\rfloor$ for every family with a common
-element, reducing Yang's sharpened conjecture to Szabó's kernel question. A Lean
-proof accepted by the bounty site Conjectures.io (record
-`c3277f4a-d573-42a9-bfca-e45fb2cb39ff`; Conjectures.io's Lean kernel verified
-it on 9 September 2026, its review approved it on 11 September 2026 under its
-policy v2, it certified the record on 14 September 2026 and paid the bounty;
-solver shown as JenW1N;
-[[../library/additive_combinatorics/jenw1n_2026_erdos_problem_272_szabo_strong/_index|card]];
-claim page
-[[problems/additive_combinatorics/E0272/claims/2026_09_09_jenw1n|JenW1N 2026]])
-proves $t(N)=N^2/2+O(N)$, the affirmative answer to Szabó's linear-error
-question, the second of the two questions in Section 6 of the 1999 paper.
+The [[research/arithmetic_construction_interfaces/progression_transfers|limits of the common-point argument]]
+matter here. Yang states structural results for $N\ge10000$ that require
+every member of size at least four to be a progression. A triple belonging
+to only one member cannot simply replace that member, since it might
+miss another. The claimed upper bound and Szabó’s construction together
+would show that **some** extremal family has a common point. Szabó’s
+question whether **every** extremal family has one is a different
+assertion.
 
-The formal statement it verified is the formal-conjectures catalog's
-`Erdos272.erdos_272.variants.szabo_strong`
-(`FormalConjectures/ErdosProblems/272.lean` at the formal-conjectures commit the
-bounty task pinned): with `IsArithInterSet N A` requiring
-$A\subseteq\mathcal P(\{1,\ldots,N\})$ and every pair of distinct members to
-intersect in a set that `IsAPOfLength l` for some $l>0$ (the formal-conjectures
-catalog's shared definition: exactly $l$ elements of the form $a+nd$, $n<l$, so
-nonempty, with one- and two-element sets counted as progressions, as
-erdosproblems.com's own $\binom N2+1$ example presumes), and
-`maxArithInterCard N` the attained supremum of $|A|$, the statement is
-$t(N)-N^2/2=O(N)$ read clause for clause. This is a bound on the Statement's
-own quantity $t(N)$: it improves Szabó's error term to linear but gives
-neither the exact value nor the kernel conjecture; the bounty site's review note
-itself says that the approval concerns only the unrestricted linear-error
-asymptotic and asserts neither an exact extremal formula nor that every extremal
-family has a common element.
+[[problems/additive_combinatorics/E0272/claims/2026_12_14_jain|Jain’s preprint]]
+also counts triples occurring in just one member and uses the
+smallest sizes of sets avoiding individual points. Jain claims the
+same formula by this route.
 
-The accepted file proves
-`theorem target : fcTypeOfName% "Erdos272.erdos_272.variants.szabo_strong"`
-(its final theorem) from a lower bound $\binom N2+1$ and an upper bound
-$\binom N2+22051N$ for all large $N$, the latter by reducing any family with at
-least $N^2/2$ members, at a loss of at most $2048N$ members, to a family with a
-common point or with a long common interval core, each bounded by
-$\binom N2+O(N)$ by private-witness and progression-matching counts.
+[[problems/additive_combinatorics/E0272/claims/2026_09_09_jenw1n|Liam Kruer and Jensen Kohlmeyer]]
+proved the earlier linear-error estimate in Lean. Their maximum is
+over the same families, with singletons and pairs allowed as
+intersections. The error bound is two-sided, with subtraction in the
+reals. It answers the second question of [Sz99, §6].
 
-Conjectures.io's certification is reported, not counted: its verification report
-records a static scan (no imports, axiom declarations, `sorry`, `native_decide`
-or unsafe options), "Statement unchanged", permitted axioms `propext`,
-`Quot.sound`, `Classical.choice`, "Lean kernel accepted" and a fresh isolated
-replay on 10 September 2026, with the second kernel not run, so that the verdict
-rests on one kernel implementation, and the review describes itself as a
-decision on eligibility that does not vouch for originality; on 2026-09-27 there
-was no refereed publication, no write-up, no erdosproblems.com acceptance and no
-formal-conjectures catalog agreement (the erdosproblems.com forum carried no
-proof claim, and the formal-conjectures catalog labeled the variant
-`research open`).
-
-Acceptance rests on this corpus's rebuild of the proof file, unchanged, on the
-repository's pinned toolchain (Lean v4.34.1), its kernel replay of everything
-the target depends on with only `propext`, `Classical.choice` and `Quot.sound`,
-and a graded fresh-context review of 2026-11-29 that found the target to be the
-variant, as the claim page records. The file's target, header and the reduction
-chain named above agree with Conjectures.io's statement; the 12,791-line file
-contains no `sorry`, `axiom`, `native_decide`, `unsafe`, `implemented_by`,
-`extern`, `partial`, `opaque`, `set_option` or `import`; its header declares no
-author and no AI system, and one comment says a lemma comes
-"from the third supplied proof". The formal-conjectures commit the bounty task
-pinned was not reachable in the formal-conjectures repository on 2026-09-27; the
-default branch's `szabo_strong` statement is identical, and the replay
-reproduced the pinned commit, which Conjectures.io builds from a public
-formal-conjectures commit and an audit patch.
-
-Search scope, 2026-09-27 and 2026-09-28: erdosproblems.com (the page, its
-discussion thread and its proof-claims thread), the community database,
-conjectures.io (results listing, the record, its solution page and Lean
-download, the problem page and the papers directory), the conjectures-io task
-and contribution repositories, the formal-conjectures catalog (`272.lean`, its
-history, PR #5807 and issue #5632) and arXiv (searches for "Erdős Problem 272"
-and "arithmetic progression intersections": only Yang's preprint, v1 of
-2026-07-25). The two preprints and their publication records below were
-read on 2026-12-20 at statement and proof-outline depth. No proof of the
-exact formula was independently verified here.
-
-**Provenance of the proof file.** Conjectures.io serves the file at
-https://conjectures.io/results/c3277f4a-d573-42a9-bfca-e45fb2cb39ff/solution/download
-(600,125 bytes, 12,791 lines, read 2026-09-28); this corpus rebuilt and replayed
-it.
+The search covered erdosproblems.com, the community database,
+Conjectures.io, formal-conjectures, arXiv and the two December preprints.
+The review checked O’Keefe’s reduction to finite bounds. All 13 stages
+of the calculation passed. It remains to check that the programs used
+the complete lists of exceptional shapes and all intermediate ranks in
+the upper bound. The review did not cover Jain’s argument.
 
 ## Progress
 
@@ -205,7 +161,7 @@ for $10\leq N\leq14$; Yang's unrefereed preprint of 2026 reports the same values
 and adds $N=10,11,12$ (code unavailable). All these values match Szabó's
 lower bound $\binom N2+1+\lfloor(N-1)/4\rfloor$. Yang claims that bound is
 exact for families with a common element and conjectures it for every $N$.
-Jain and O’Keefe each claim the unrestricted formula. The thread
+O’Keefe’s Theorem 1.1 states the unrestricted formula. The thread
 computations have no claim page, since they are thread posts and not a dated
 manuscript; Yang's are recorded on
 [[problems/additive_combinatorics/E0272/claims/2026_07_25_yang|a claim page]].
@@ -238,37 +194,31 @@ manuscript; Yang's are recorded on
   [[../library/additive_combinatorics/yang_2026_exact_values_exact_upper_bounds_families_integers_arithmetic_progression_intersections_erdos_problem_272/_index|card]];
   claim page
   [[problems/additive_combinatorics/E0272/claims/2026_07_25_yang|Yang 2026]]):
-  $t(N)=4,7,12,17,23,30,39,48,58,69$ for $N=3,\ldots,12$ by exhaustive
+  reports $t(N)=4,7,12,17,23,30,39,48,58,69$ for $N=3,\ldots,12$ by exhaustive
   computation (code unavailable; the values for $N\leq9$ had been posted on the
   erdosproblems.com discussion thread in August 2025), so Szabó's bound is exact
-  there; Theorem 1.4: every family with a common element has at most
-  $\binom N2+1+\lfloor(N-1)/4\rfloor$ members; Conjecture 1.3: equality for
-  every $N$; Section 7: structural constraints on a putative non-starred
+  there. Theorem 1.4 states that every family with a common element has at most
+  $\binom N2+1+\lfloor(N-1)/4\rfloor$ members. Conjecture 1.3 predicts equality
+  for every $N$. Section 7 gives structural constraints on a putative non-starred
   extremal family.
-- Conjectures.io-accepted Lean proof (record
-  `c3277f4a-d573-42a9-bfca-e45fb2cb39ff`; verified 2026-09-09, approved
-  2026-09-11, certified 2026-09-14; solver shown as JenW1N;
+- Kruer and Kohlmeyer (Lean proof on Conjectures.io under JenW1N,
   [[../library/additive_combinatorics/jenw1n_2026_erdos_problem_272_szabo_strong/_index|card]];
   claim page
   [[problems/additive_combinatorics/E0272/claims/2026_09_09_jenw1n|JenW1N 2026]]):
-  $t(N)=N^2/2+O(N)$, answering Szabó's linear-error question (the second of
-  the two questions in Section 6 of the paper) affirmatively and improving the
-  error term to linear. Route in the file: lower bound $\binom N2+1$ (from
-  $\{1\}$ and all two- and three-element sets containing $1$); for
-  $N\geq N_0$ any admissible
+  $t(N)=N^2/2+O(N)$. The singleton $\{1\}$ and all two- and
+  three-element sets containing 1 give the lower bound $\binom N2+1$.
+  For $N\geq N_0$ any admissible
   family with at least $N^2/2$ members reduces, losing at most $2048N$ members,
   to one with a common point (at most $\binom N2+20001N$ members) or with a
   long common interval core (at most $\binom N2+20003N$), so
   $t(N)\leq\binom N2+22051N$ for $N\geq N_0$ (big-O constant $30000$ as
-  Conjectures.io's record quotes it). Scope: linear-error asymptotic only; not
-  the exact value, not the kernel conjecture; Conjectures.io-accepted, no
-  refereed publication, no erdosproblems.com or formal-conjectures acceptance;
-  accepted here on this corpus's kernel replay of the file.
-- [[problems/additive_combinatorics/E0272/claims/2026_12_14_jain|Jain]]
-  and [[problems/additive_combinatorics/E0272/claims/2026_12_14_okeefe|O’Keefe]]
-  each claim $t(N)=\binom N2+\lceil N/4\rceil$ for every $N\ge1$.
-  Both preprints appeared on 14 December 2026 and use computer-assisted
-  proofs.
+  Conjectures.io’s record quotes it).
+- [[problems/additive_combinatorics/E0272/claims/2026_12_14_jain|Jain]] [Ja26]
+  claims the unrestricted maximum, with Lean proofs reported for
+  $N\le20$ and $N\ge300$ and separate computations in between.
+- [[problems/additive_combinatorics/E0272/claims/2026_12_14_okeefe|O’Keefe]] [OK26]
+  claims $t(N)=\binom N2+\lceil N/4\rceil$ for every $N\ge1$.
+  Both preprints appeared on 14 December 2026.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

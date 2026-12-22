@@ -2,18 +2,19 @@
 name: problems/divisors/E0018
 title: Problem 18
 desc: |
-  Asks how small $h(m)$ can be, the number of distinct divisors of a practical
-  number $m$ that always suffice to write each smaller integer as a sum,
-  especially for $m=n!$. JenW1N proved $h(n!)<n^{o(1)}$. Three November
-  2026 submissions claim polylogarithmic bounds on $h(n!)$.
+  Every integer from $1$ to $n!$ is a sum of at most
+  $C(\log n)^3\log\log(n+16)$ distinct positive divisors of $n!$ for
+  an absolute $C$ and all $n\ge2$. This answers all three questions
+  about the number of divisors needed.
 tags:
 - Number theory
 - Divisors
 - Factorials
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # Problem 18
@@ -37,14 +38,14 @@ $$
 
 Is it true that $h(n!)<n^{o(1)}$? Or perhaps even $h(n!)<(\log n)^{O(1)}$?
 
-**Status.** [[problems/divisors/E0018/claims/2026_09_16_jenw1n|JenW1N]]
-proved $h(n!)<n^{o(1)}$. Price and, separately, van Doorn and GPT-6
-Astra Pro claim $h(m)\ll(\log\log m)^2$ for infinitely many practical
-$m$. Howe, Huffman, Kohlmeyer and Kruer claim $h(n!)\ll(\log n)^9$.
-The accounts vinnor and DarkWingMcQuack claim stronger bounds, the
-sharpest being vinnor's $h(n!)\ll(\log n)^3\log\log(n+16)$.
-Each factorial bound of polylogarithmic order would answer all three
-questions affirmatively.
+**Status.** Yes to all three questions. The account
+[[problems/divisors/E0018/claims/2026_11_26_vinnor|vinnor]]
+proves $h(n!)\ll(\log n)^3\log\log(n+16)$. The factorials themselves
+give infinitely many practical $m$ with $h(m)<(\log\log m)^4$.
+[[problems/divisors/E0018/claims/2026_09_16_jenw1n|Kruer and Kohlmeyer (JenW1N)]]
+proved $h(n!)<n^{o(1)}$ earlier. Howe, Huffman, Kohlmeyer and Kruer
+made the first claim of a polylogarithmic factorial bound, with
+exponent nine.
 
 **Source.** [erdosproblems.com/18](https://www.erdosproblems.com/18), accessed
 2026-09-27 (OPEN; last edited 11 April 2026; Comments (7); Proof claims (3): the
@@ -107,11 +108,31 @@ Part (a) has an author-side Lean formalization,
 [outside build record](https://isitsolved.com/lean/receipts/5b50ade54562)
 of 29 November 2026 reports a Lean deduction with copied definitions.
 Howe and coauthors give Lean statements for all three parts, also with
-copied definitions. The development by vinnor states a bound directly
-for each target sum. DarkWingMcQuack's Lean submission imports
-formal-conjectures and addresses `erdos_18c`.
+copied definitions. In Lean the account vinnor proves two bounds
+directly for each target sum,
+[[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/erdos18_alpha5|the fifth-power bound]]
+and
+[[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/theorem_1_1|the prime-field bound]].
+The deductions for $h$ are given below. DarkWingMcQuack's Lean
+submission imports formal-conjectures and addresses `erdos_18c`.
 
 ## Current assessment
+
+**All three questions.** For each $n\ge2$ and $1\le t\le n!$,
+vinnor constructs a set of positive divisors of $n!$ with sum $t$.
+The set may depend on $t$. Taking the maximum of the minimum sizes
+over the targets gives
+
+$$
+h(n!)\le C(\log n)^3\log\log(n+16)=o((\log n)^4).
+$$
+
+Thus $h(n!)<(\log n)^4$ for all sufficiently large $n$, giving (c).
+Every fixed power of $\log n$ is $o(n^\varepsilon)$ for every
+$\varepsilon>0$, giving (b). The representations prove practicality.
+Since $2^{n-1}\le n!\le n^n$, we have $\log\log(n!)\sim\log n$.
+Hence $h(m)<(\log\log m)^4$ for all sufficiently large factorials
+$m=n!$, giving (a).
 
 **The question.** The erdosproblems.com formulation (accessed 2026-09-27; last
 edited 11 April 2026) defines $h(m)$ for practical $m$ and asks three things:
@@ -172,10 +193,10 @@ publication exists, and the erdosproblems.com curator's post of 27 September
 The result is recorded as an accepted partial claim on
 [[problems/divisors/E0018/claims/2026_09_16_jenw1n|its claim page]].
 
-**Part (a): the van Doorn claim.** Two proof claims, both answering
-only the first question (erdosproblems.com headed both as proof claims); the van
-Doorn claim is graded sound by Plasma AI's internal review and stays claimed
-until Plasma AI signs off. (i) Price, 24 July 2026 (made with GPT-5.6 Sol Pro,
+**Part (a) with a quadratic bound.** Price and, separately, van Doorn
+and GPT-6 Astra Pro claim a stronger estimate for infinitely many
+practical numbers, without requiring them to be factorials.
+(i) Price, 24 July 2026 (made with GPT-5.6 Sol Pro,
 as the claim states): $h(n)\ll(\log\log n)^2$ for infinitely many practical $n$;
 the write-up sits behind an Overleaf read link whose text this corpus does not
 have; per the comment of 6 August 2026 the argument rests on Bourgain's
@@ -212,21 +233,21 @@ partial claims covering the first question only.
 of 1 November 2026. They use harmonic shifts to combine short sums of
 divisors modulo powers of two. On 26 November
 [[problems/divisors/E0018/claims/2026_11_26_vinnor|vinnor]]
-claimed a fifth-power bound and on 27 November a sharper one by working
-in a product of prime fields. Also on 27 November
+posted a proof of $h(n!)\ll(\log n)^5$ and on 27 November the sharper
+bound above. The sharper proof represents digits by matching residues
+in a product of prime fields. Each digit costs
+$O((\log n)^2\log\log(n+16))$ summands. A mixed-radix expansion uses
+$O(\log n)$ digits and a final quotient handled by recursion.
+Also on 27 November
 [[problems/divisors/E0018/claims/2026_11_27_darkwingmcquack|DarkWingMcQuack]]
 claimed a fifth-power estimate using shifted families of binary digits.
-Each would imply (b), since every fixed power of $\log n$ grows more
-slowly than $n^\varepsilon$ for every $\varepsilon>0$. Each would imply
-(a) along $m=n!$, since factorials are practical and
-$\log\log(n!)\sim\log n$.
 
-Upper bounds: $h(n!)<n$ (the erdosproblems.com remark, attributed by Hughes to
-[ErGr80], pp. 37--38), $h(n!)\ll_\eta n/(\log n)^{1/2-\eta}$ ([TeYo90], Lemma 4;
-[Yo95]) and $h(n!)\le(2\log2+o(1))\,n/\log n$
+The bound in (b) improves the earlier estimates $h(n!)<n$ (the
+erdosproblems.com remark, attributed by Hughes to [ErGr80], pp. 37--38),
+$h(n!)\ll_\eta n/(\log n)^{1/2-\eta}$ ([TeYo90], Lemma 4, and [Yo95])
+and $h(n!)\le(2\log2+o(1))\,n/\log n$
 ([[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/theorem_1|Hughes, Theorem 1]],
-version 1, 9 September 2026), all superseded as bounds by the $n^{o(1)}$ of
-part (b), accepted by Conjectures.io; the lower bound $h(n!)\gg(\log n)^2$
+version 1, 9 September 2026). The lower bound $h(n!)\gg(\log n)^2$
 ([[../library/divisors/hughes_2026_sums_distinct_divisors_factorials/remark_6|Hughes, Remark 6]])
 shows that any answer to (c) has exponent at least $2$.
 
@@ -280,8 +301,10 @@ open; no Palomar entry and no conjectures.io task existed for parts (a) or (c).
 
 **November submissions.** The comparison on 2026-12-20 covered the
 Justin Sun Prize and LeftToSolve submissions, the two GitHub projects,
-the Hexagon abstracts and the outside build record for part (a). None
-of the November Lean arguments was built or verified here.
+the Hexagon abstracts and the outside build record for part (a). The
+[[problems/divisors/E0018/claims/2026_11_26_vinnor|claim page for vinnor]]
+records the checks of both quantitative Lean theorems. The proofs
+by Howe and coauthors and by DarkWingMcQuack remain unverified here.
 
 **Proof coverage.** Author-recorded reconstructions of Hughes's Theorem 1 and
 Remark 6 and of the van Doorn note's chain from Lemma 3.1 to Theorem 1.1 (the
@@ -295,12 +318,11 @@ applied, and every argument sound as reconstructed, the later van Doorn steps
 taking the earlier ones as claimed inputs. These internal reviews assign no
 tier. The six van Doorn reviews together cover the note's proof of Theorem 1.1,
 every step graded sound; van Doorn's claim stays claimed until Plasma AI signs
-off. The part-(b) statement rests on this corpus's rebuild of the Conjectures.io
-file on the repository's pinned toolchain (Lean v4.34.1) and its kernel replay
-of the target from an empty environment, with Conjectures.io's kernel check and
-review reported, not counted; the part-(a) claim has Plasma AI's internal
-review, its sign-off pending. The local criterion and counting obstruction for
-part (c) are author-recorded, outside those reviews' scope. The folder's
+off. Plasma AI rebuilt JenW1N's proof of part (b) on Lean v4.34.1
+and replayed the target in the kernel from an empty environment.
+Acceptance is independent of Conjectures.io's check and review.
+The local criterion and counting obstruction for part (c) are
+author-recorded, outside those reviews' scope. The folder's
 [[research/erdos_18/connections|connections page]] holds author-recorded
 research on carrying the reconstructed mechanisms to Problems 304, 293 and 1099
 and on the limits of the note's extension step; it is not a claim. The route
@@ -343,11 +365,12 @@ whose hypothesis no result proves and no claim settles.
   ([[../library/divisors/doorn_2026_practical_numbers_egyptian_fractions/theorem_1_3|Theorem 1.3]],
   Problem 293); the erdosproblems.com proof-claims tabs of 304 and 293 were
   empty on 2026-09-27.
-- Part (c), claimed. On 1 November 2026
+- Part (c) and its consequences for (a) and (b). On 1 November 2026
   [[../library/divisors/howe_et_al_2026_harmonic_dyadic_shifts_short_sums_factorial_divisors/theorem_1|Howe and coauthors]]
-  claimed $h(n!)\ll(\log n)^9$. The account
-  [[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/theorem_1_1|vinnor]]
-  claimed $h(n!)\ll(\log n)^5$ on 26 November and
+  claimed $h(n!)\ll(\log n)^9$. The account vinnor proved
+  [[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/erdos18_alpha5|a fifth-power bound]]
+  on 26 November and
+  [[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/theorem_1_1|the sharper bound]]
   $h(n!)\ll(\log n)^3\log\log(n+16)$ on 27 November.
   [[../library/divisors/darkwingmcquack_2026_short_sums_distinct_divisors_factorial/factorial_fifth|DarkWingMcQuack]]
   also claimed $h(n!)\ll(\log n)^5$ on 27 November.
@@ -397,5 +420,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/divisors/jenw1n_2026_lean_proof_erdos_problem_18b/target|jenw1n_2026_lean_proof_erdos_problem_18b / target]]
 - [[../library/divisors/price_2026_sparse_divisor_sums/_index|price_2026_sparse_divisor_sums]]
 - [[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/_index|vinnor_2026_elementary_carry_free_proof_erdos_18]]
+- [[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/erdos18_alpha5|vinnor_2026_elementary_carry_free_proof_erdos_18 / erdos18_alpha5]]
+- [[../library/divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/theorem_1_1|vinnor_2026_elementary_carry_free_proof_erdos_18 / theorem_1_1]]
 
 <!-- END problem library links -->

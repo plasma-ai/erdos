@@ -6,7 +6,7 @@ desc: |
   two cells some cell contains B+B for an infinite set B, the statement of
   Problem 1199; a claim page, the argument unchecked here.
 created: 2026-09-18T06:05:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-22T00:51:15Z
 ---
 
 ***
@@ -63,9 +63,7 @@ ultrafilters collected in Section 2. None of these was checked here; the
 
 - [[../wiki/problems/ramsey_theory/E1199/_index|Problem 1199]]: the claimed statement is
   the erdosproblems.com question verbatim (a 2-coloring of $\mathbb N$, an
-  infinite $A$ with all of $A+A$ one color). The page records it as a pending
-  full claim on its own claim page, from which the problem's standing
-  (`claimed`, `proved`) is derived; on 2026-09-18 the erdosproblems.com label
-  was OPEN, the community database recorded the problem open, the
-  formal-conjectures statement was `research open`, and no acceptance evidence
-  for this preprint was found.
+  infinite $A$ with all of $A+A$ one color). The
+  [[../wiki/problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|claim]]
+  is accepted on Leung's verified formalization. The preprint's proof
+  has not been checked here.

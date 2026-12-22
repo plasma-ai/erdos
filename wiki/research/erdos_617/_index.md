@@ -1,11 +1,13 @@
 ---
 name: research/erdos_617
 title: Multicolor independent-set bounds
-desc: "Structural reductions for multicolor independent-set bounds; the unrestricted case remains open."
+desc: |
+  Structural reductions for multicolor independent-set bounds. A separate
+  proof settles the unrestricted case.
 tags: []
 sources: []
 created: 2026-09-21T23:10:24Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # Multicolor independent-set bounds
@@ -121,17 +123,14 @@ claims.
 
 ## Where things stand
 
-**Unresolved.** The cases $r=3,4$ are established (Erdős and Gyárfás 1999;
-$r=3$ first by Chung and Liu 1978). The cases $5\le r\le11$ are only
-claimed, in unrefereed 2026 preprints and artifacts with no review that
-counts as acceptance
-([Problem 617](../../problems/extremal_graph_theory/E0617/_index.md)). The
-results in this folder treat $r\ge12$ as the remaining range, so a proof
-completed through them would still leave $5\le r\le11$ resting on those
-pending claims. The latest attempt produced a parameter-uniform conditional
-clique-completion theorem, but no universal proof, counterexample, or new
-unrestricted infinite family of positive cases. The results below retain
-their stated additional hypotheses; they are not a solution.
+**Solved.** [Howe, Huffman, Kohlmeyer and Kruer](../../problems/extremal_graph_theory/E0617/claims/2026_12_17_howe_huffman_kohlmeyer_kruer.md)
+proved [Problem 617](../../problems/extremal_graph_theory/E0617/_index.md)
+for every $r\ge3$. Chung and Liu proved the case $r=3$ in 1978. Erdős
+and Gyárfás proved the cases $r=3,4$ in 1999.
+
+The approaches in this folder treat $r\ge12$ and would require separate
+arguments for $5\le r\le11$. They include a parameter-uniform conditional
+clique-completion theorem. The gaps below concern these approaches alone.
 
 ### Established core reductions
 

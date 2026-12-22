@@ -6,7 +6,7 @@ desc: |
   maximum for all sufficiently large targets and a separate recurrence
   computes $f_c(n)$ for every target, with $f_c(0)=0$ by convention.
 created: 2026-12-17T09:35:54Z
-updated: 2026-12-18T02:47:52Z
+updated: 2026-12-21T18:55:27Z
 ---
 
 ***
@@ -92,7 +92,8 @@ decide when the eventual formula starts to hold.
 **Read status.** Claims checked. The statements and definitions were
 read against the held source. See the graded
 [[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/statement_fidelity/_index|statement review]].
-No replay receipt is filed here.
+The [[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/replay_receipt|replay receipt]]
+records the Comparator check and kernel replay of the Lean targets.
 
 **Bears on.**
 

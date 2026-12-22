@@ -1,10 +1,13 @@
 ---
 name: research/erdos_1221/all_sequence_composition
 title: "The three consecutive-gap growth bounds over all sequences: the composed argument"
-desc: "The composed all-sequence consecutive-gap argument, with independently graded ratio, one-sided and whole-conclusion warrants; the mean-normalized catalog claim remains pending."
+desc: |
+  The complete argument for all three mean-normalized divergences,
+  including coincident points, with separate graded reviews of the
+  ratio bound, the two one-sided bounds and their conjunction.
 problems: [1221]
 created: 2026-10-15T07:30:49Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 [[research/erdos_1221/_index|..]]
@@ -21,9 +24,9 @@ Their conjunction is
 recorded by Plasma AI at tier 1 on its own whole-conclusion examination and
 [distinct passing grade](../../theory/analysis/L165_consecutive_gap_growth_conjunction/evidence/verify/whole_statement/grade.md),
 examined on 2026-10-16 UTC. The accepted verdict is **refutation-failed** for
-the complete conjunction and supplied mean-normalized formulation. Catalog
-acceptance remains pending. The examination does not certify the original
-publications or their historical interpretation.
+the complete conjunction and supplied mean-normalized formulation.
+The examination does not certify the original publications or their
+historical interpretation.
 The span-to-count mechanism and both closing arguments
 are S. Korsky's, from the unrefereed preprint arXiv:2609.07196v2, which
 states its theorem for sequences of distinct points; they are reconstructed on
@@ -290,8 +293,7 @@ bounds for $r\ge r_0$.
   quantifiers, separate limits, extremum directions, and exact match to the
   supplied mean-normalized statement, with verdict refutation-failed. Its
   distinct whole-contract grade is **PASS** for that entire scope. The
-  conjunction's warrant is separate from the two input grades; catalog
-  acceptance is still pending.
+  conjunction's warrant is separate from the two input grades.
 - **Constants.** $c$ is absolute but very small and is not computed; $r_0$ is
   very large, since the ratio part already needs $(\log r)/200\ge1$. The
   coefficient $1/200$ comes from the constant of Proposition FP. Korsky's
@@ -302,9 +304,9 @@ bounds for $r\ge r_0$.
   derives a uniform qualitative finite-list bound from compactness and
   Schmidt's countability corollary. Used in place of Proposition FP, it gives
   $r(\mu_r-1)\to\infty$ without a rate.
-- **Standing of the problem.** The
-  [[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|proposed full conclusion]]
-  has its independent whole-conclusion warrant at tier 1. The problem page
-  carries a pending full claim for the modified Statement and records no
-  accepted solution. The printed first two expressions and the normalization
-  issue remain explicitly distinguished on the problem page.
+- **Standing of the problem.**
+  [[problems/analysis/E1221/claims/2026_09_08_korsky|Korsky's argument with this technical completion]]
+  proves the modified Statement with ratio coefficient $1/200$. The full claim
+  remains pending because the intended normalization is uncertain. The problem
+  page distinguishes the printed first two expressions from their
+  mean-normalized forms.

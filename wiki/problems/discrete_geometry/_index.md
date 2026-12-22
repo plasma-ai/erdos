@@ -7,7 +7,7 @@ desc: |
   Euclidean Ramsey theory and the colorings of the plane and of R^n descended
   from the Hadwiger-Nelson problem.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # Discrete and Convex Geometry
@@ -18,14 +18,13 @@ updated: 2026-12-20T02:34:48Z
 the plane, no five on a line, determine only $o(n^2)$ lines containing exactly
 four of them.
 
-[[problems/discrete_geometry/E0102/_index|E0102/]]: Asks how many collinear
-points are forced when $n$ points in the plane determine at least $cn^2$ lines
-with more than three points each, and whether this number $h_c(n)$ tends to
-infinity for fixed $c>0$.
+[[problems/discrete_geometry/E0102/_index|E0102/]]: For fixed $c>0$, at least
+$cn^2$ lines through four or more of $n$ planar points force the maximum number
+of collinear points to tend to infinity. The rate remains open.
 
-[[problems/discrete_geometry/E0104/_index|E0104/]]: Asks whether $n$ points in
-the plane lie on only $o(n^2)$ distinct unit circles that each contain at least
-three of them.
+[[problems/discrete_geometry/E0104/_index|E0104/]]: The maximum number of
+distinct unit circles through at least three of $n$ points in the plane is
+$o(n^2)$.
 
 [[problems/discrete_geometry/E0105/_index|E0105/]]: Asks whether disjoint plane
 sets $A$ and $B$ of $n$ and $n-3$ points, with $A$ not all collinear, always
@@ -87,8 +86,8 @@ points in $\mathbb{R}^d$ must include three that determine an obtuse angle.
 
 [[problems/discrete_geometry/E0352/_index|E0352/]]: Asks whether some $c>0$
 makes every measurable set $A\subseteq\mathbb{R}^2$ of measure at least $c$
-contain the vertices of a triangle of area $1$. The accounts humanfia and
-yxchen-leo claim affirmative answers, the latter with $c=74$.
+contain the vertices of a triangle of area $1$. The proof by yxchen-leo gives
+$c=74$.
 
 [[problems/discrete_geometry/E0353/_index|E0353/]]: Asks whether a measurable
 set of infinite measure in the plane must contain the vertices of an isosceles
@@ -102,10 +101,10 @@ determining an angle of at least $\alpha_n$.
 diameter $1$ in $\mathbb{R}^n$ is the union of at most $n+1$ sets of smaller
 diameter.
 
-[[problems/discrete_geometry/E0506/_index|E0506/]]: Asks for the least number of
-circles determined by $n$ points in the plane, not all on one circle or one line
-(Elliott's reading). Purdy and Smith's correction settles every $n>393$, and a
-2026 claim giving every value is pending.
+[[problems/discrete_geometry/E0506/_index|E0506/]]: Wrona gives the minimum
+number of circles determined by $n\ge4$ points that are neither collinear nor
+concyclic. It is $1+\binom{n-1}{2}-\lfloor(n-1)/2\rfloor$ except at $n=6,7,8$,
+where it is $8,11,17$ respectively.
 
 [[problems/discrete_geometry/E0507/_index|E0507/]]: Asks to estimate the
 smallest area $\alpha(n)$ such that every set of $n$ points in the unit disk
@@ -192,10 +191,9 @@ circles of distinct radii.
 number of distinct radii among circles through three of $n$ points in the plane,
 with no three collinear and no four concyclic.
 
-[[problems/discrete_geometry/E0838/_index|E0838/]]: Asks to estimate the least
-number $f(n)$ of distinct convex subsets determined by $n$ points in the plane
-with no three collinear, and in particular whether $\log f(n)/(\log n)^2$ tends
-to a constant.
+[[problems/discrete_geometry/E0838/_index|E0838/]]: For the minimum number
+$f(n)$ of subsets in convex position among $n$ points in the plane with no three
+collinear, $\log f(n)/(\log n)^2$ tends to a positive constant.
 
 [[problems/discrete_geometry/E0846/_index|E0846/]]: Asks whether an infinite
 plane set in which, for some fixed $\epsilon>0$, every $n$ of its points include
@@ -215,9 +213,10 @@ containing at least $k$ of $n$ points in the plane by $n^2/k^3$ for $k\le
 n^{1/2}$. The bound fails as worded at $k=1$, and Szemerédi and Trotter proved
 it for $2\le k\le n^{1/2}$.
 
-[[problems/discrete_geometry/E1070/_index|E1070/]]: Asks for estimates of the
-largest $f(n)$ such that any $n$ points in the plane include $f(n)$ points with
-no two at distance $1$, and whether $f(n)\ge n/4$.
+[[problems/discrete_geometry/E1070/_index|E1070/]]: Dúcz and Varga prove that
+for every sufficiently large $n$ some set of $n$ planar points has no subset of
+size at least $n/4$ avoiding unit distances. The sharp asymptotic bound remains
+open.
 
 [[problems/discrete_geometry/E1071/_index|E1071/]]: Asks whether a finite family
 of pairwise disjoint unit segments in the unit square can be maximal, so that no

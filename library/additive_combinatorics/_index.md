@@ -3,7 +3,7 @@ name: additive_combinatorics
 title: "Sumsets and Arithmetic Progressions"
 desc: "Sources filed under Sumsets and Arithmetic Progressions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # Sumsets and Arithmetic Progressions
@@ -333,6 +333,9 @@ arithmetic-progression conjecture behind Problem 272, quotes the
 partition/Hamming-distance lemma, and describes the kernel-system viewpoint
 used for weak intersection families.
 
+[[additive_combinatorics/firsching_2026_erdos_789_lean/_index|firsching_2026_erdos_789_lean/]]: Moritz Firsching proves Korsky's lower bound for Problem 789 in Lean.
+Equal sums of nonempty subsets must have equally many terms.
+
 [[additive_combinatorics/fox_2019_sets_without_term_progressions_can_have/_index|fox_2019_sets_without_term_progressions_can_have/]]: Shows a set of n integers free of k-term progressions can still contain
 almost n squared shorter progressions, answering a question of Erdős.
 
@@ -409,19 +412,23 @@ n-2 being Bode and Harborth's).
 [[additive_combinatorics/hosten_maclagan_2000_vertex_ideal_lattice/_index|hosten_maclagan_2000_vertex_ideal_lattice/]]: Encodes vertices of integer lattice fibers in a monomial ideal and bounds
 associated-prime codimension in terms of lattice rank.
 
-[[additive_combinatorics/howe_et_al_2026_periodic_summand_characterization_erdos_problem_335/_index|howe_et_al_2026_periodic_summand_characterization_erdos_problem_335/]]: Claims an unrestricted criterion for two positive-density sets to have
-sumset density equal to the sum of their densities.
+[[additive_combinatorics/howe_et_al_2026_periodic_summand_characterization_erdos_problem_335/_index|howe_et_al_2026_periodic_summand_characterization_erdos_problem_335/]]: Proposes a criterion for all positive-density pairs in Problem 335
+using a modular infimum and three alternatives.
 
 [[additive_combinatorics/howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud/_index|howe_et_al_2026_quasi_sidon_sets_truncated_sumset_problem_erdos_freud/]]: Howe, Huffman, Kohlmeyer and Kruer claim two proofs of the sharp
 asymptotic $N/2$ for Problem 819, one by arithmetic progressions and
 one by constructing large quasi-Sidon sets.
 
-[[additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/_index|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/]]: Claims sharp joint bounds for the growth and gaps of infinite admissible
+[[additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/_index|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/]]: Determines the joint growth and gap exponents of infinite admissible
 sequences, including the least gap exponent $(5+\sqrt{17})/2$.
 
 [[additive_combinatorics/huang_2026_autonomous_disproofs_sum_product_real/_index|huang_2026_autonomous_disproofs_sum_product_real/]]: Reports a GPT-5.5 Pro agent that reproved the known real-number disproof of
 the sum-product conjecture in seven of eight trials; holds the Zenodo
 deposit, not the arXiv edition, with explicit verification limits.
+
+[[additive_combinatorics/humanfia_2026_erdos_197/_index|humanfia_2026_erdos_197/]]: The written proof published by humanfia rules out two listings of
+complementary sets of positive integers that both avoid monotone
+three-term arithmetic progressions.
 
 [[additive_combinatorics/hunter_2025_lower_bounds_multicolor_van_der_waerden/_index|hunter_2025_lower_bounds_multicolor_van_der_waerden/]]: Gives an exponential improvement to lower bounds for diagonal van der
 Waerden numbers with at least five colors via a randomized blow-up
@@ -440,8 +447,8 @@ members, Szabó's linear-error asymptotic and not the exact value, with no
 refereed publication; the file was rebuilt and its target replayed in the
 kernel here.
 
-[[additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/_index|jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/]]: Claims the integer sum-product bound with exponent $2-\epsilon$
-using finite entropy estimates and arithmetic bounds.
+[[additive_combinatorics/jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/_index|jxzd123452_2026_erdos_szemeredi_sum_product_bound_finite_sets_integers/]]: The Lean proof posted by Xihe Qiu establishes the integer sum-product
+bound with exponent $2-\epsilon$ using entropy and arithmetic estimates.
 
 [[additive_combinatorics/kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem/_index|kasel_2026_structural_rigidity_erdos_graham_two_set_permutation_problem/]]: Proves that the union of the dyadic blocks (2^(k-1), 2^k] with k even has no
 enumeration free of monotone 3-term arithmetic progressions, so the dyadic
@@ -473,7 +480,7 @@ alpha to the sixth for translation-invariant relations.
 [[additive_combinatorics/korsky_2026_arithmetic_progression_free_subset_sum_sets/_index|korsky_2026_arithmetic_progression_free_subset_sum_sets/]]: Improves lower bounds for the least N whose n-element subsets have
 progression-free subset-sum sets, for three terms and general k.
 
-[[additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/_index|korsky_2026_integral_criterion_gaps_sum_free_sequences/]]: Samuel Korsky claims a test for eventual gap bounds of the form $O(nF(n))$
+[[additive_combinatorics/korsky_2026_integral_criterion_gaps_sum_free_sequences/_index|korsky_2026_integral_criterion_gaps_sum_free_sequences/]]: Samuel Korsky proves a test for eventual gap bounds of the form $O(nF(n))$
 and a sharp exponent for the case of infinitely many bounded gaps.
 
 [[additive_combinatorics/kozik_2016_improved_algorithms_colorings_simple_hypergraphs_applications/_index|kozik_2016_improved_algorithms_colorings_simple_hypergraphs_applications/]]: Shows simple n-uniform hypergraphs of maximum edge degree at most
@@ -485,6 +492,10 @@ shifted to contain the restricted sumset of an infinite subset.
 
 [[additive_combinatorics/kravitz_2024_rearranging_small_sets_distinct_partial_sums/_index|kravitz_2024_rearranging_small_sets_distinct_partial_sums/]]: Proves Graham's distinct-partial-sums conjecture for subsets of the nonzero
 residues modulo p of size at most log p over log log p.
+
+[[additive_combinatorics/left_to_solve_2026_erdos_790_lean/_index|left_to_solve_2026_erdos_790_lean/]]: Four Left to Solve submissions prove Korsky's lower bound and the
+upper bound of Choi, Komlós and Szemerédi for Problem 790 in Lean.
+They answer both subsidiary questions.
 
 [[additive_combinatorics/lemm_2015_new_counterexamples_sums_differences/_index|lemm_2015_new_counterexamples_sums_differences/]]: Builds counterexamples from non-uniform probability measures showing that
 the sums-differences statements SD(0,1,infinity; alpha) and
@@ -557,8 +568,8 @@ when k is 3^m or twice 3^m, and gives a table and a probabilistic
 heuristic suggesting growth of order n squared over log n for the other,
 irregular k.
 
-[[additive_combinatorics/okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/_index|okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/]]: Claims an exact formula for the largest family with arithmetic progression
-intersections for every size of ground set.
+[[additive_combinatorics/okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/_index|okeefe_2026_sharp_bound_families_arithmetic_progression_intersections/]]: Proposes the exact maximum for distinct subsets of consecutive integers
+with pairwise nonempty arithmetic progression intersections.
 
 [[additive_combinatorics/onn_2007_convex_discrete_optimization/_index|onn_2007_convex_discrete_optimization/]]: Onn's monograph on maximizing convex functions of linear forms over discrete
 sets, through edge-directions, Graver bases and n-fold integer programming,
@@ -588,7 +599,7 @@ induction on scales; it names no Erdős problem.
 [[additive_combinatorics/openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers/_index|openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers/]]: A release manuscript claiming W_r(k) > k^(c k floor(log_2 r)) with
 c = 10^(-5) for every r >= 2 and every k above one absolute threshold, by a
 randomly perturbed two-coloring of a cyclic group of prime-power order
-followed by a digit product; bears on Problems 138 and 169.
+followed by a digit product. The bound bears on Problems 138, 169 and 176.
 
 [[additive_combinatorics/openai_2026_quasipolynomial_bounds_arithmetic_progressions/_index|openai_2026_quasipolynomial_bounds_arithmetic_progressions/]]: Claims $r_k(N)\le C_kN\exp(-c_k(\log N)^{\varepsilon_k})$ for every fixed
 $k\ge3$ by a density increment on triangular polynomial cells, with the
@@ -709,8 +720,9 @@ and transfers finite-field sum-product bounds back to characteristic zero.
 [[additive_combinatorics/walker_2022_integer_sets_large_harmonic_sum_which/_index|walker_2022_integer_sets_large_harmonic_sum_which/]]: Uses digit-restricted Kempner sets to improve lower bounds on the largest
 harmonic sum of a set avoiding 4-term and 10-term progressions.
 
-[[additive_combinatorics/wang_2026_proposed_solution_erdos_problem_788/_index|wang_2026_proposed_solution_erdos_problem_788/]]: Claims matching square-root bounds for Choi's function on sum-avoiding
-subsets, giving the conjectured exponent one half.
+[[additive_combinatorics/wang_2026_proposed_solution_erdos_problem_788/_index|wang_2026_proposed_solution_erdos_problem_788/]]: Wang proves that the exponent of Choi's interval function is one
+half, with a quantitative upper bound and a lower bound of order
+$\sqrt{n\log n}$.
 
 [[additive_combinatorics/white_2022_erdos_minimum_overlap_problem/_index|white_2022_erdos_minimum_overlap_problem/]]: Raises the lower bound for the minimum overlap constant to 0.379005, close
 to the known upper bound 0.380927.
@@ -818,6 +830,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/additive_combinatorics/E0867/_index|E0867]]
 - [[integer_sequences/green_2004_cameron_erdos_conjecture/_index|green_2004_cameron_erdos_conjecture]]
   - [[../wiki/problems/additive_combinatorics/E0877/_index|E0877]]
+- [[integer_sequences/szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds]]
+  - [[../wiki/problems/additive_combinatorics/E0875/_index|E0875]]
 - [[number_theory/alexeev_2026_short_proofs_combinatorics_number_theory/_index|alexeev_2026_short_proofs_combinatorics_number_theory]]
   - [[../wiki/problems/additive_combinatorics/E0741/_index|E0741]]
 - [[number_theory/bloom_2026_erdos_problems_openai_proofs/_index|bloom_2026_erdos_problems_openai_proofs]]

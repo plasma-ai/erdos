@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 462, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-11-20T17:54:23Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # problems/primes/E0462/claims
@@ -29,6 +29,9 @@ Riemann hypothesis used in the paper.
 [[problems/primes/E0462/claims/2026_11_22_martins|2026_11_22_martins]]: Pedro Martins claims that the Riemann hypothesis gives a composite
 sum of at least $\min\{C/54,C^2/K\}$ for an absolute $K\ge1$ and
 every fixed $C>0$.
+
+[[problems/primes/E0462/claims/evidence/_index|evidence/]]: Evidence for Problem 462. The prime interval under RH suffices for the
+printed sum, which includes primes. No composite-only conclusion follows.
 
 ***
 

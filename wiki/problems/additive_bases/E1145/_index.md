@@ -8,10 +8,11 @@ desc: |
 tags:
 - Additive combinatorics
 - Additive bases
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Problem 1145
@@ -36,10 +37,11 @@ sufficiently large positive integer has such a representation, the
 representation count is unbounded; this reading is made here, not on
 erdosproblems.com.
 
-**Status.**
+**Status.** No.
 [[problems/additive_bases/E1145/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim a counterexample with at most $47005$ ordered representations of each
-integer and at least one for every integer from $16384$ onward.
+constructed two such sets with $|a_i-b_i|\le5\sqrt{b_i}$ for every
+$i\ge1$. Every integer from $16384$ onward has a representation,
+and no integer has more than $47005$ ordered representations.
 
 **Source.** [erdosproblems.com/1145](https://www.erdosproblems.com/1145),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1145,
@@ -53,19 +55,30 @@ states the counterexample in `Erdos1145.full_counterexample`.
 
 ## Current assessment
 
-The claimed construction gives $|a_i-b_i|\le5\sqrt{b_i}$, so the relative
-difference tends to zero. It controls sums between blocks at different
-scales by bounding how often earlier points occupy certain residue classes.
-This addresses the cross-terms left over in the argument below.
+The construction gives the three bounds for the same two infinite
+sets of positive integers. Since $b_i\ge i$,
+$|a_i/b_i-1|\le5/\sqrt i\to0$. Yet the upper limit of the ordered
+counts lies between $1$ and $47005$.
 
-The assessment covers the authors' manuscript and Lean statements, without
-independent proof review, replay or a comprehensive literature search.
+The key is to control sums from different blocks. A bound for
+each pair of blocks separately could grow after summing over all
+earlier blocks. Howe, Huffman, Kohlmeyer and Kruer bound the number
+of elements from the entire earlier union in each relevant residue
+class. For a fixed target, an element of a new block forces its
+earlier partner into one of at most three such classes.
+
+The construction also retains enough points to cover a full interval
+of sums at each scale. Within each block, the authors match nearby
+elements of the two sets. Counting the images and inverse images of
+the first $i$ elements gives the rank estimate even when the blocks
+overlap in range.
 
 ## Known Results
 
 [[../library/additive_bases/howe_et_al_2026_balanced_additive_complements_bounded_representation_functions/theorem_1_1|Theorem 1.1]]
-states the bounds for positive integers. The count includes every ordered
-pair, even when both summands belong to both sets.
+gives the counterexample. It counts every pair in $A\times B$, even
+when both summands belong to both sets. The construction does not
+settle the diagonal case $A=B$.
 
 ## Research
 
@@ -88,8 +101,8 @@ classification in
 [[../library/additive_bases/barany_et_al_2023_lagrange_like_spectrum_perfect_additive_complements/_index|Bárány
 and collaborators]] concerns unique representations. The existing research
 already separates constant and periodic representation functions from bounded,
-persistently varying ones. These source statements do not bridge the latter
-case. The proposed construction in Theorem 1.1 addresses it directly.
+persistently varying ones. The construction in Theorem 1.1 handles the
+latter case directly.
 
 <!-- BEGIN problem library links -->
 

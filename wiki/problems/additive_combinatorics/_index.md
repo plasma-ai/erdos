@@ -7,7 +7,7 @@ desc: |
   that force them (van der Waerden numbers), difference bases and perfect
   rulers, and sets with distinct subset sums.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Sumsets and Arithmetic Progressions
@@ -31,9 +31,8 @@ $a-b=x$ with $a\in A$ and $b\in B$.
 set $A$ can be an essential component, meaning that $d_s(A+B)>d_s(B)$ for every
 $B$ with $0<d_s(B)<1$, where $d_s$ is Schnirelmann density.
 
-[[problems/additive_combinatorics/E0052/_index|E0052/]]: Asks whether every
-finite set $A$ of integers has $\max(\lvert A+A\rvert,\lvert
-AA\rvert)\gg_\epsilon\lvert A\rvert^{2-\epsilon}$ for every $\epsilon>0$.
+[[problems/additive_combinatorics/E0052/_index|E0052/]]: For every $\epsilon>0$
+and every nonempty finite set $A$ of integers, $\max(|A+A|,|AA|)\gg_\epsilon |A|^{2-\epsilon}$.
 
 [[problems/additive_combinatorics/E0053/_index|E0053/]]: Asks whether, for every
 $k$, every large enough finite set $A$ of integers has at least $\lvert
@@ -121,9 +120,9 @@ permutation of the positive integers contains a monotone four-term arithmetic
 progression. A Lean-checked construction, certified by the bounty site
 Conjectures.io in September 2026, gives a permutation with none.
 
-[[problems/additive_combinatorics/E0197/_index|E0197/]]: Asks whether the
-positive integers can be split into two sets, each of which can be permuted to
-avoid monotone three-term arithmetic progressions.
+[[problems/additive_combinatorics/E0197/_index|E0197/]]: In every split of the
+positive integers into two sets, any choice of listings forces a monotone
+three-term arithmetic progression in at least one listing.
 
 [[problems/additive_combinatorics/E0198/_index|E0198/]]: Asks whether the
 complement of a set of integers with all pairwise sums distinct must contain an
@@ -152,10 +151,10 @@ $\limsup_{N\to\infty}|(A+A)\cap\{1,\ldots,N\}|/|A\cap\{1,\ldots,N\}|\ge 3$.
 description and the growth rate of the greedy sequence that starts with $0$ and
 $n$ and avoids three-term arithmetic progressions.
 
-[[problems/additive_combinatorics/E0272/_index|E0272/]]: Asks for the largest
-number of subsets of $\{1,\ldots,N\}$ whose pairwise intersections are all
-non-empty arithmetic progressions. Jain and O’Keefe claim the exact value for
-every positive $N$.
+[[problems/additive_combinatorics/E0272/_index|E0272/]]: Jain and O’Keefe each
+claim that the largest family of distinct subsets of $\{1,\ldots,N\}$ with
+pairwise nonempty arithmetic progression intersections has $\binom N2+\lceil
+N/4\rceil$ members.
 
 [[problems/additive_combinatorics/E0328/_index|E0328/]]: Asks whether a set in
 which each $n$ is a sum of two distinct elements at most $C$ times splits into
@@ -167,9 +166,9 @@ makes $C=2$ trivial.
 of integers whose counting functions are both $\gg N^{1/2}$ must share
 infinitely many equal nonzero differences.
 
-[[problems/additive_combinatorics/E0335/_index|E0335/]]: Asks for a
-characterization of the pairs of sets $A,B$ of integers with positive density
-such that $d(A+B)=d(A)+d(B)$.
+[[problems/additive_combinatorics/E0335/_index|E0335/]]: Howe, Huffman,
+Kohlmeyer and Kruer propose a characterization of equality of sumset densities
+by a modular infimum and three alternatives.
 
 [[problems/additive_combinatorics/E0350/_index|E0350/]]: Asks whether a finite
 set of integers with all subset sums distinct must have reciprocals summing to
@@ -229,20 +228,19 @@ of any $n$ real numbers can be chosen with no two distinct elements summing to
 one of the $n$ numbers (the Erdős–Moser function $g(n)$). Known bounds are
 $(\log n)^{1+c}\ll g(n)\ll\exp(O(\sqrt{\log n}))$ for some $c>0$.
 
-[[problems/additive_combinatorics/E0788/_index|E0788/]]: Asks for the least
-value, over $B\subset(2n,4n)$, of $|B|$ plus the size of a largest
-$C\subset(n,2n)$ whose sums of distinct pairs avoid $B$. Choi's interval
-function lies between $n^{1/2}$ and $n^{3/5+o(1)}$, and an unreviewed 2026 claim
-asserts the conjectured $n^{1/2+o(1)}$.
+[[problems/additive_combinatorics/E0788/_index|E0788/]]: Wang proved that Choi's
+interval function satisfies $f(n)=n^{1/2+o(1)}$ by constructing a set of sums
+that meets the distinct-pair sums of every sufficiently large subset of the
+interval.
 
-[[problems/additive_combinatorics/E0789/_index|E0789/]]: Estimates $h(n)$, the
-size of the largest subset guaranteed inside any $n$ integers in which equal
-sums of elements can occur only between equally many terms.
+[[problems/additive_combinatorics/E0789/_index|E0789/]]: The largest admissible
+subset guaranteed in every set of $n$ integers has size $h(n)=n^{1/2+o(1)}$.
+Korsky's lower bound and Straus's upper bound differ by a factor of order
+$\sqrt{\log n/\log\log n}$.
 
-[[problems/additive_combinatorics/E0790/_index|E0790/]]: Estimates $l(n)$, the
-size of the largest subset guaranteed inside any $n$ integers in which no
-element equals the sum of two or more other distinct elements. Korsky claims
-$l(n)\gg n/(\log n)^2$, which would exclude every fixed power saving.
+[[problems/additive_combinatorics/E0790/_index|E0790/]]: Every set of $n$
+integers has a sum-free subset of size $\gg n/(\log n)^2$. Thus $l(n)/\sqrt n$
+tends to infinity and no fixed $c>0$ gives $l(n)<n^{1-c}$ eventually.
 
 [[problems/additive_combinatorics/E0791/_index|E0791/]]: Estimates $g(n)$, the
 fewest elements of $\{0,\ldots,n\}$ whose pairwise sums cover $\{0,\ldots,n\}$
@@ -266,17 +264,16 @@ its edges must number nearly as many as the edges.
 
 [[problems/additive_combinatorics/E0817/_index|E0817/]]: Estimates $g_k(n)$, the
 least $N$ for which some $n$-element subset of $\{1,\ldots,N\}$ has a set of
-subset sums with no $k$-term progression, and asks whether $g_3(n)\gg3^n$. The
-estimate is open, and a 2026 preprint claims a negative answer to the $k=3$
-question.
+subset sums with no $k$-term progression, and asks whether $g_3(n)\gg3^n$. Costa
+disproves this lower bound. The estimate remains open.
 
 [[problems/additive_combinatorics/E0818/_index|E0818/]]: Asks whether a finite
 set $A$ of integers with $|A+A|\ll|A|$ must satisfy $|AA|\gg|A|^2/(\log|A|)^C$
 for some constant $C>0$.
 
-[[problems/additive_combinatorics/E0819/_index|E0819/]]: Estimates the maximum
-number of distinct sums in $[1,N]$ from $\lfloor\sqrt N\rfloor$ elements of that
-interval. Three claims give the leading term $N/2$.
+[[problems/additive_combinatorics/E0819/_index|E0819/]]: The maximum number of
+distinct sums in $[1,N]$ from $\lfloor\sqrt N\rfloor$ elements of that interval
+is asymptotic to $N/2$.
 
 [[problems/additive_combinatorics/E0847/_index|E0847/]]: Asks whether an
 infinite set of naturals must be a finite union of sets with no three-term

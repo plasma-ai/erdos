@@ -6,7 +6,7 @@ desc: |
   plus n edges other than the complete bipartite graph with parts n and n + 1
   has two vertices of the same degree joined by a path with three edges.
 created: 2026-09-18T16:00:00Z
-updated: 2026-10-08T15:02:18Z
+updated: 2026-12-22T04:15:29Z
 ---
 
 ***
@@ -50,9 +50,16 @@ compared, so whether the published constant is still $600$ is unknown here.
 The edition is identified in the
 [[extremal_graph_theory/chen_2025_problem_erdos_hajnal_paths_equal_degree/_index|source digest]].
 
-**Read depth.** Claims checked: Problem 1, Theorem 2, the two remarks and
-Theorem 3 were read clause by clause on the page images of pp. 1--2; the
-proof (Section 2) was read for its structure only.
+**Read depth.** Proof partially verified for Theorem 2. Problem 1,
+Theorem 2, the two remarks and Theorem 3 were checked clause by clause on
+the page images of pp. 1–2. The
+[[../wiki/problems/extremal_graph_theory/E0816/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+and its
+[[../wiki/problems/extremal_graph_theory/E0816/claims/evidence/verify/whole_claim/grade|independent grade]]
+verify the setup and the proofs of Lemmas 4 and 5 in
+[arXiv:2503.19569v1](https://arxiv.org/pdf/2503.19569v1), pp. 2–7.
+Theorem 2 was checked at statement level in that review. The remainder
+of its proof was read for structure only.
 
 ## Proof pointer
 
@@ -64,7 +71,22 @@ Lemma 5: $\beta\ge\Delta-1$ or $\Delta\le n+1$. Lemma 6:
 $\Delta<n+\sqrt{2n}+\frac32$. Lemma 7: at least $\frac n2+1$ vertices have
 pairwise distinct degrees. Lemma 8: $\Delta>\frac{17}{16}n$. Together
 $\frac{17}{16}n<n+\sqrt{2n}+\frac32$ forces $n\le558$, against $n\ge600$.
-Not reconstructed here.
+
+**Use by Liu and Zeng.** The proof of
+[[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_3|Theorem 1.3]]
+uses only Lemmas 4 and 5 from this paper. Lemma 4 follows from the path
+exclusion alone. Suppose $u\in N(v)$ has two neighbors in $N(v)$.
+Given $w\ne u$ in $N(v)$, choose such a neighbor $z$ different from
+$w$. The path $uzvw$ forces $d(u)\ne d(w)$.
+
+Chen and Ma assume $n\ge600$ in §2. The review checks the degree
+maximizations in the proof of Lemma 5 for every $n\ge5$. They require
+neither a triangle nor the exclusion of $K_{n,n+1}$. The smaller root
+comparison on p. 7 after (16) holds for $n\ge6$. At $n=5$, the
+smaller root $(87-\sqrt{249})/10$ lies between $71/10$ and 8.
+The integer degree $\Delta$ is therefore at most 7 in that subcase,
+which gives the strict inequality needed before (17). This extends
+Lemma 5 alone.
 
 ## Dependencies
 

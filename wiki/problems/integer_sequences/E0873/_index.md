@@ -2,13 +2,15 @@
 name: problems/integer_sequences/E0873
 title: Problem 873
 desc: |
-  Asks whether, for every $\epsilon>0$, there is a $k$ such that fewer than
-  $X^\epsilon$ blocks of $k$ consecutive terms of an increasing integer sequence
-  have least common multiple below $X$.
+  For each $\epsilon>0$, one block length $k$ works for every strictly
+  increasing sequence of positive integers and every real $X>0$. Fewer
+  than $X^\epsilon$ blocks of $k$ consecutive terms have least common
+  multiple below $X$.
 tags:
 - Number theory
 status: claimed
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -36,12 +38,18 @@ $$
 F(A,X,k)<X^\epsilon?
 $$
 
-**Status.**
+**Formulation.** We take $a_1>0$ and require the bound for every
+real $X>0$, as in the formal-conjectures statement below.
+Allowing $a_1=0$ would give a first block of least common multiple
+zero for every $k\ge1$, violating the strict bound at $X=1$. At $X=0$
+even an empty count would fail the strict bound.
+
+**Status.** For positive terms and all real $X>0$,
 [[problems/integer_sequences/E0873/claims/2026_12_12_liu|Peilin Liu]]
-claims that for every $\epsilon>0$ a single $k$ works for all strictly
-increasing sequences of positive integers and all real $X>0$. The account
-[[problems/integer_sequences/E0873/claims/2026_12_15_kahlio|kahlio]]
-also claims an affirmative answer, allowing $k$ to depend on $A$.
+proves the bound with $k$ depending only on $\epsilon$. Erdős
+[Er92c, pp. 47–48] says "integers" and leaves the range of $X$ implicit.
+If $\mathbb N$ includes zero, the answer depends on whether the bound
+must hold for every positive $X$ or only for sufficiently large $X$.
 
 **Source.** [erdosproblems.com/873](https://www.erdosproblems.com/873), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #873,
@@ -53,31 +61,50 @@ https://www.erdosproblems.com/873.
   Hardy-Ramanujan J. **15** (1992), 34–50. Library home:
   [[../library/integer_sequences/erdos_1992_my_forgotten_problems_number_theory/_index|erdos_1992_my_forgotten_problems_number_theory]].
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/873.lean).
-Liu gives a Lean development of the uniform bound and the corresponding
-statement with the sequence fixed. Conjectures.io records a Lean proof
-claim by kahlio for the latter statement.
+**Formalization.** The statement in
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/80b5e122847483703fb0590189ef3d101a9f1f76/FormalConjectures/ErdosProblems/873.lean)
+allows $k$ to depend on $A$. Liu derives this
+[[../library/integer_sequences/liu_2026_jsp_000737_lean/erdos_873|fixed-sequence statement]]
+from his uniform theorem in Lean. On Conjectures.io the account
+[[problems/integer_sequences/E0873/claims/2026_12_15_kahlio|kahlio]]
+also claims the fixed-sequence result.
 
 ## Current assessment
 
 Write $L_{i,k}$ for the least common multiple of the $k$ terms starting
-at $a_i$. Liu's
+at $a_i$. In Liu's
+[[../library/integer_sequences/liu_2026_jsp_000737_lean/uniform|uniform bound]],
+the key observation is that the terms of a block are distinct divisors
+of $L_{i,k}$. Put $\delta=\epsilon/4$. By a short-interval divisor bound
+that Liu derives from OpenAI's joint radical bound, some $r$ depending
+only on $\delta$ satisfies
+
+$$
+a_{i+r}>a_i(1+L_{i,k}^{-\delta})\qquad(k>r).
+$$
+
+If $L_{i,k}<X$, both terms are below $X$. Thus the increase of
+$\log\min(a_i,X)$ over these $r$ steps is at least $X^{-\delta}/2$.
+Summing the increases gives at most $r\log X$ by cancellation, so
+$F(A,X,k)\le 2rX^\delta\log X$ when $X>k$. Choose $k>r$ large enough
+that this is less than $X^\epsilon$ throughout that range. For
+$0<X\le k$ no block qualifies, since $L_{i,k}\ge a_{i+k-1}\ge k$.
+
+In a separate note Liu claims the stronger
 [[../library/number_theory/liu_2026_number_theory_notes/erdos_873_theorem_1|moment estimate]]
-claims that for each $s>0$ and all sufficiently large $k$,
+that for each $s>0$ and all sufficiently large $k$, uniformly in $A$,
+
 $$
 \sum_i L_{i,k}^{-s}\le C_s k^{-s/2}.
 $$
+
 Taking $s=\epsilon$ and making the right side less than one gives the
 strict bound since each counted block contributes more than $X^{-s}$.
-The estimate uses a bound for the number of divisors of an integer
-in a short interval. Liu derives that bound from OpenAI's unrefereed
-work on Vojta's conjecture.
+The Lean proof of the count does not require this moment estimate.
 
-The assessment covers the cited claims, Liu's note and Lean statements
-and the Conjectures.io record through 20 December 2026. Neither new proof
-was independently verified here. The source of kahlio's proof was not
-available in the record.
+If $a_1=0$, only the first block contains zero. Apply Liu's bound at
+$\epsilon/2$ to the positive tail. For the resulting $k$ we have
+$F(A,X,k)<1+X^{\epsilon/2}<X^\epsilon$ for all sufficiently large $X$.
 
 ## Known Results
 
@@ -108,6 +135,9 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/divisors/letendre_2025_divisors_integer_short_interval/proposition_1|letendre_2025_divisors_integer_short_interval / proposition_1]]
 - [[../library/integer_sequences/kahlio_2026_erdos_problem_873/_index|kahlio_2026_erdos_problem_873]]
 - [[../library/integer_sequences/kahlio_2026_erdos_problem_873/erdos_873|kahlio_2026_erdos_problem_873 / erdos_873]]
+- [[../library/integer_sequences/liu_2026_jsp_000737_lean/_index|liu_2026_jsp_000737_lean]]
+- [[../library/integer_sequences/liu_2026_jsp_000737_lean/erdos_873|liu_2026_jsp_000737_lean / erdos_873]]
+- [[../library/integer_sequences/liu_2026_jsp_000737_lean/uniform|liu_2026_jsp_000737_lean / uniform]]
 - [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
 - [[../library/number_theory/liu_2026_number_theory_notes/erdos_873|liu_2026_number_theory_notes / erdos_873]]
 - [[../library/number_theory/liu_2026_number_theory_notes/erdos_873_theorem_1|liu_2026_number_theory_notes / erdos_873_theorem_1]]

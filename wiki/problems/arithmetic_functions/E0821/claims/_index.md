@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 821, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # problems/arithmetic_functions/E0821/claims
@@ -19,8 +19,10 @@ the question for every $\epsilon\ge0.2961$.
 least $n^{0.7156}$ preimages under Euler's totient. This settles the question
 for every $\epsilon\ge0.2844$ and is erdosproblems.com's best known bound.
 
-[[problems/arithmetic_functions/E0821/claims/2026_10_06_openai|2026_10_06_openai]]: The OpenAI release claims that for every $\varepsilon>0$ infinitely many $n$
-have more than $n^{1-\varepsilon}$ preimages under Euler's totient. It derives
-this from a count of primes whose predecessor is $x^\delta$-smooth.
+[[problems/arithmetic_functions/E0821/claims/2026_10_06_openai|2026_10_06_openai]]: OpenAI proves that for every $\varepsilon>0$ infinitely many $n$
+have more than $n^{1-\varepsilon}$ preimages under Euler's totient.
+Plasma AI accepted the written proof, including its prime count.
+
+[[problems/arithmetic_functions/E0821/claims/evidence/_index|evidence/]]: Evidence for OpenAI's proof of Problem 821.
 
 ***

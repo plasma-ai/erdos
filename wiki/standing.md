@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T06:10:50Z
-updated: 2026-11-25T22:17:26Z
+updated: 2026-12-22T02:57:02Z
 ---
 
 # standing
@@ -30,7 +30,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L25 | [bipartite four choosability](theory/combinatorics/L25_bipartite_four_choosability/_index.md) | combinatorics | proved | 1 |  |
 | L26 | [design size multiplicity](theory/combinatorics/L26_design_size_multiplicity/_index.md) | combinatorics | proved | 0 |  |
 | L27 | [blocking set cap](theory/combinatorics/L27_blocking_set_cap/_index.md) | combinatorics | proved | 0 |  |
-| L28 | [cube refinement threshold](theory/discrete_geometry/L28_cube_refinement_threshold/_index.md) | discrete_geometry | proved | 0 |  |
+| L28 | [cube refinement threshold](theory/discrete_geometry/L28_cube_refinement_threshold/_index.md) | discrete_geometry | proved | 1 |  |
 | L29 | [repeated distance counting](theory/discrete_geometry/L29_repeated_distance_counting/_index.md) | discrete_geometry | proved | 0 |  |
 | L30 | [nine point distance rigidity](theory/discrete_geometry/L30_nine_point_distance_rigidity/_index.md) | discrete_geometry | proved | 0 |  |
 | L31 | [finite sidon prefix extension](theory/additive_combinatorics/L31_finite_sidon_prefix_extension/_index.md) | additive_combinatorics | proved | 0 |  |

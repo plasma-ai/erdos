@@ -1,21 +1,16 @@
 ---
 name: ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_3_2
-title: "Theorem 3.2 (claimed): for every large tree T, a graph on N = q(R(T,K_{m₁,m₂})−1)+m₁ vertices with no K_{m₁,…,m_{q+1}} in its complement and δN² edges above the Turán complement contains T"
+title: "Theorem 3.2. Embedding a large tree above the Turán complement density"
 desc: |
-  The off-Turan tree-embedding theorem of an unrefereed 2026 preprint, a tool
-  for its claimed proof of the Problem 550 inequality; recorded as an
-  author's claim, statement checked, proof not read.
+  With the forbidden multipartite graph absent from the complement,
+  a fixed positive density surplus at Li's host order forces the tree.
 created: 2026-10-08T15:32:02Z
-updated: 2026-10-08T15:32:02Z
+updated: 2026-12-22T05:43:51Z
 ---
 
 ***
 
 ## Statement
-
-This page records a claim: a statement of an arXiv preprint whose proof has
-not been refereed, independently reviewed or read here. The paper names it
-as one of the two theorems it proves itself (p. 2).
 
 **Theorem 3.2** (pp. 4--5; the paper's "Off-Turán embedding"). Fix an
 integer $q\ge2$ and integers $1\le m_1\le\dots\le m_{q+1}$, and write
@@ -41,38 +36,68 @@ $G_{\mathrm b}$ and no red $F$, the theorem yields a blue $T$ as soon as the
 blue graph has at least $\delta N^2$ more edges than the complement of the
 Turán graph.
 
-**Source.** E. Li, *A resolution of Erdős Problem 550 on tree versus complete
-multipartite Ramsey numbers*, arXiv:2606.23659v1 (22 June 2026), Theorem 3.2
-on pp. 4--5 (the label and the fixed parameters on p. 4, the rest of the statement on
-p. 5),
-read on the page images.
+**Source.** [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/_index|Eric Li, v1]],
+Theorem 3.2 on pp. 4–5. On p. 5 the complement bar over $G_{\mathrm b}$
+in the exclusion of $F$ matters. It can disappear in text extraction.
 
-**Read depth.** Claims checked for the statement, read clause by clause on
-the page images of pp. 2 and 4--5. The proof (pp. 5--8) was not read
-beyond the results it cites.
+**Read depth.** Proof partially verified in v1, pp. 5–8. The
+[[../wiki/problems/ramsey_theory/E0550/claims/evidence/verify/whole_claim/report|source review]]
+found a counterexample to
+[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/lemma_3_1|Lemma 3.1]],
+which p. 8 calls Theorem 3.1. The
+[[../wiki/problems/ramsey_theory/E0550/claims/evidence/verify/whole_claim_3/report|review of the combined proof]]
+and its [[../wiki/problems/ramsey_theory/E0550/claims/evidence/verify/whole_claim_3/grade|grade]]
+verify this theorem using Plasma AI's
+[restricted embedding](../../../wiki/problems/ramsey_theory/E0550/claims/evidence/assets/whole_claim/embedding.md)
+in its place.
 
-## Proof pointer
+## Proof sketch
 
-By the paper's outline, the proof applies Szemerédi's regularity lemma in
-the per-cluster form of Hladký and Piguet, uses the uniform asymptotic
-$R(T,Q)=(\chi(Q)-1)n+o(n)$ (Proposition 2.1, p. 3) to get $r=n+o(n)$, and
-embeds $T$ through Lemma 3.1 (pp. 3--4, a specialization of Hladký--Piguet
-Lemma 5.13); the complement hypothesis is used at the reduced-graph level
-(p. 3). The proof's first line cites "Theorem 2.1" (p. 5), where the
-statement it uses is Proposition 2.1. Corollary 3.3 (p. 8, "Near-Turán red
-density") is the consequence used in Section 6.
+Since $r=n+o(n)$, (4) gives average blue degree exceeding $n$ by
+a fixed positive fraction of $N$. Apply regularity with fixed
+parameters and keep only regular pairs of density at least $\eta$,
+where $\eta$ is small compared with $\delta$ and $1/e(F)$. There are
+boundedly many clusters of common size $s=\Theta(n)$.
+
+A large independent set of clusters in the reduced graph would
+contain $q+1$ clusters whose pairs are all regular, by Turán's
+bound on their regular pairs. Each such pair has blue density
+below $\eta$. Choosing the part vertices of $F$ at random in these
+clusters gives a red copy with positive probability. This uses the
+complement hypothesis. Consequently the many high-degree clusters
+include two adjacent ones, $X,Y$. A maximal matching off $X,Y$
+leaves few clusters uncovered. Each of $X,Y$ has average retained
+degree at least $n+78\eta N$ into the matched clusters.
+
+**Replacement for the last step.** For $\tau=\lfloor\sqrt s\rfloor$,
+the restricted argument constructs $O(n/\tau+1)=o(s)$ cut vertices.
+It arranges that each remaining subtree has at most $\tau$ vertices
+and meets at most two cuts. When there are two, they lie in the
+same bipartition class.
+Only then does it divide the matched clusters between the two
+families of subtrees.
+
+For either family, keep track of the smaller free count in each
+matched pair, weighted by the sum of the two densities to its cut
+cluster. Small batches are oriented to control imbalance. For large
+batches round orientations while controlling both root counts and
+vertex loads. There are boundedly many large batches, so cumulative
+rounding losses are $o(N)$. Reserving neighbors for roots and using
+regularity for descendants realizes the embedding. The surplus
+absorbs these losses uniformly over all tree shapes.
 
 ## Dependencies
 
-External, as the paper names them: Szemerédi's regularity lemma [14];
-Hladký and Piguet [9] (Theorem 5.11, Lemmas 5.3 and 5.13); the corollary
-following Theorem 2 of Erdős, Faudree, Rousseau and Schelp 1985 [6] through
-Proposition 2.1; Turán's theorem (named on p. 6, no reference). Same paper:
-Lemma 3.1.
+The
+[[ramsey_theory/erdos_1985_multipartite_graph_sparse_graph_ramsey_numbers/corollary_p316|uniform Ramsey estimate]]
+for $H$ and [Hladký and Piguet v5](https://arxiv.org/abs/0805.4834v5),
+Theorem 5.11 on p. 18 with one initial class, were checked at
+statement and application depth. The replacement constructs its
+own partition of the tree.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0550/_index|Problem 550]]: no direct
-  relation; the theorem is a step in the paper's claimed proof of
-  [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_1_1|Theorem 1.1]],
-  which states the problem's inequality.
+- [[../wiki/problems/ramsey_theory/E0550/_index|Problem 550]].
+  Taking the contrapositive for every $\delta>0$ gives Corollary 3.3
+  (p. 8), the red density bound used in §6 of the proof of
+  [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_1_1|Theorem 1.1]].

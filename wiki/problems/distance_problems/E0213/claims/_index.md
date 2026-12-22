@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 213, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T03:53:37Z
 ---
 
 # problems/distance_problems/E0213/claims
@@ -24,9 +24,9 @@ for every $n\le7$.
 conjecture implies a uniform bound on the size of rational distance sets in
 general position. Under that hypothesis, the answer is no for large $n$.
 
-[[problems/distance_problems/E0213/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims an absolute bound for the size of an integral
-distance set with no three points on a line and no four on a circle.
-His Lean development claims the same conclusion by a different argument.
+[[problems/distance_problems/E0213/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu proves in Lean that planar sets with integral pairwise
+distances, no three points on a line and no four on a circle have
+uniformly bounded size.
 
 [[problems/distance_problems/E0213/claims/2026_12_13_desai|2026_12_13_desai]]: Aryan Desai claims that a constant bounds the size of every planar
 set with rational distances, no three points on a line and no four

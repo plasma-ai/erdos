@@ -2,15 +2,16 @@
 name: problems/analysis/E0510
 title: Problem 510
 desc: |
-  Asks whether every set $A$ of $N$ positive integers has some $\theta$ with
-  $\sum_{n\in A}\cos(n\theta)<-cN^{1/2}$, for an absolute constant $c>0$. The
-  erdosproblems.com wording, over all integers, fails for sets containing $0$.
+  For each $c>0$ there are arbitrarily large finite sets $A$ of positive
+  integers with $\sum_{n\in A}\cos(n\theta)>-c\sqrt{|A|}$ for every
+  real $\theta$.
 tags:
 - Analysis
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 510
@@ -52,11 +53,11 @@ for a finite set of positive integers (abstract and Theorem 1.1). The
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/510.lean)
 takes $A\subset\mathbb N$ with $0\notin A$ and all sufficiently large $N$.
 
-**Status.** Astra 6.2 and Shengtong Zhang claim that for any prescribed
-$c>0$ there are arbitrarily large sets of positive integers whose cosine
-sum stays above $-c\sqrt N$ at every angle. This would disprove the
-modified Statement. Correia claims such sets at every sufficiently large
-size, with an explicit logarithmic saving.
+**Status.** No.
+[[problems/analysis/E0510/claims/2026_11_26_astra_6_2_zhang|Astra 6.2 and Shengtong Zhang]]
+disproved both formulations. For every $c>0$ and arbitrarily large
+$N$, some set of $N$ positive integers has cosine sum strictly above
+$-c\sqrt N$ at every angle.
 
 **Source.** [erdosproblems.com/510](https://www.erdosproblems.com/510), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #510,
@@ -79,27 +80,31 @@ https://www.erdosproblems.com/510.
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/510.lean)
 to
 [[problems/analysis/E0510/claims/2026_11_26_astra_6_2_zhang|Zhang's Lean development]].
-Its theorem `Erdos510.erdos_510` negates the bound for large $N$.
+The theorem
+[[../library/analysis/astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/erdos_510|Erdos510.erdos_510]]
+rules out a uniform constant even if the bound need hold only for
+sufficiently large $N$.
+The declaration `cosine_counterexample` gives the strict inequality in
+[[../library/analysis/astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/theorem_1|Theorem 1]].
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation).** Chowla's cosine problem:
-whether an absolute $c>0$ exists such that every finite $A\subset\mathbb Z$ of
-size $N$ has some $\theta$ with $\sum_{n\in A}\cos(n\theta)<-cN^{1/2}$. Bloom's
-catalog labeled the problem OPEN (page last edited 28 September 2025); the
-erdosproblems.com wording fails at the sets $\{0\}$ and $\{0,a\}$, as the Notes
-above record, and the modified Statement for sets of positive integers is the
-question the literature studies.
+**The question.** The erdosproblems.com wording already fails for
+$\{0\}$ and $\{0,a\}$, as the Notes explain. The modified Statement
+asks Chowla's cosine question for sets of positive integers.
 
-**The proposed disproofs.** For a set $A$ of $N$ positive integers write
+**The disproof.** For a set $A$ of $N$ positive integers write
 $m(A)=\min_\theta\sum_{n\in A}\cos(n\theta)$ and put
-$\lambda(N)=\inf_{|A|=N}(-m(A))$. The modified Statement would imply
+$\lambda(N)=\inf_{|A|=N}(-m(A))$. Each sum has mean zero over a period,
+so $\lambda(N)\ge0$. The modified Statement would imply
 $\lambda(N)\ge c\sqrt N$.
 [[problems/analysis/E0510/claims/2026_11_26_astra_6_2_zhang|Astra 6.2 and Zhang]]
-claim that $\lambda(N)/\sqrt N$ becomes arbitrarily small along a sequence.
-They use characters modulo a prime square to obtain a weighted sum, then
-round the weights to zero or one while controlling the error uniformly in
-the angle.
+proved that $\lambda(N)/\sqrt N$ tends to zero along a sequence of sizes
+tending to infinity. They use characters modulo a prime square to obtain
+a weighted sum, then round the weights to zero or one while controlling
+the error uniformly in the angle. The two Lean theorems give no rate of
+decay or guarantee of counterexamples at every sufficiently large size.
+
 [[problems/analysis/E0510/claims/2026_12_16_correia|Correia]]
 claims $\lambda(N)\le\sqrt N/(\log_2 N)^{2^{-35}}$ for all sufficiently
 large $N$ by combining disjoint dilates of such sets.
@@ -126,15 +131,6 @@ claims $\lambda(N)\ge (2N)^{1/4}/2048$ for every $N\ge1$. A
 [thread post of 26 August 2026](https://www.erdosproblems.com/forum/thread/510#post-8596)
 tabulates certified upper bounds on the extremal value $-\sup_A m(A)$ over
 sets of $n$ positive integers for $4\le n\le17$.
-
-**Search scope.** The erdosproblems.com page, its three comments and its empty
-proof-claims tab, the arXiv records of [Be25c] and [JMTZ25], the
-formal-conjectures statement file and the library cards of [Bo86], [Be25c]
-and [JMTZ25]; [Ru04] and [Er61] are cited from erdosproblems.com and the Rényi
-archive scan. The Palomar entry, Zhang's repository, Correia's Zenodo
-preprint and the community database were consulted on 2026-12-20. The
-disproofs were read for their statements and proof steps, without a proof
-check or Lean replay here.
 
 **A deduction and its scope.**
 [[research/erdos_510/positive_difference_normalization|Positive differences and the square-root scale]]

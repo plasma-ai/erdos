@@ -5,12 +5,16 @@ desc: |
   and Ramsey-theoretic constructions including the girth Ramsey theorem.
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-07T20:33:23Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # graph_coloring/reiher_2024_graphs_large_girth
 
 [[graph_coloring/_index|..]]
+
+[[graph_coloring/reiher_2024_graphs_large_girth/linearly_obligatory_cycles|linearly_obligatory_cycles]]: Hajnal and Komjáth force the loose cycle of length n in every linear
+triple system of uncountable chromatic number for n at least two
+outside the exceptions 2, 3 and 5.
 
 [[graph_coloring/reiher_2024_graphs_large_girth/theorem_3_17|theorem_3_17]]: Every graph of uncountable chromatic number contains K_{n, aleph_1} for
 each finite n.
@@ -56,13 +60,19 @@ not address graphs of chromatic number exactly $\aleph_0$.
 Source: <https://arxiv.org/abs/2403.13571v1>.
 
 **Bears on.** [[../wiki/problems/graph_coloring/E0063/_index|#63]]
+and [[../wiki/problems/set_theory/E1177/_index|#1177]]. For the latter,
+§3.7 gives the cycle theorem behind Li's counterexample.
 
-**Compiled result.**
+**Compiled results.**
 
 - [[graph_coloring/reiher_2024_graphs_large_girth/theorem_3_17|Theorem 3.17]]:
   uncountable chromatic number forces $K_{n,\aleph_1}$ for each finite $n$;
   the page gives the full closure-and-coloring proof and its precise scope for
   Problem 63.
+- [[graph_coloring/reiher_2024_graphs_large_girth/linearly_obligatory_cycles|Linearly obligatory cycles]]
+  (§3.7, p. 43). Reiher states Hajnal and Komjáth's theorem forcing
+  loose cycles of lengths other than 2, 3 and 5 in linear triple
+  systems of uncountable chromatic number.
 
 **Other results identified.**
 

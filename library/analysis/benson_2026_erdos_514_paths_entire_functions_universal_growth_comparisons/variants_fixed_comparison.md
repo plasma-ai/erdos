@@ -5,7 +5,7 @@ desc: |
   States that no single divergent function of the maximum modulus can be
   outgrown on some escaping path for every transcendental entire function.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 ***
@@ -23,7 +23,7 @@ $$
 $$
 
 There is no monotonicity assumption. The comparison precedes $f$, as in
-the `growth` part of
+the universal reading of the `growth` part of
 [[../wiki/problems/analysis/E0514/_index|Problem 514]].
 
 **Proof pointer.** `UpstreamSolution.lean` invokes

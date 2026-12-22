@@ -6,7 +6,7 @@ desc: |
   every r-coloring of [N] contains an m-element set of multiples of q whose
   subset sums and products lie in [N] and share one color; no estimate for N.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-22T05:33:55Z
 ---
 
 ***
@@ -39,9 +39,11 @@ card records the provenance and the release's attestations.
 
 **Read depth.** Claims checked: the statement was read clause by clause in
 the TeX source; the short proof was read for its structure and not checked.
-The corollary inherits the unverified standing of
+The [[ramsey_theory/xu_2026_hindman_sums_products_lean_4/hindman_finite_sums_products|verified Lean theorem]]
+covers the common-color conclusion of
 [[ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/theorem_1_1|Theorem 1.1]].
-Nothing here is independently reviewed.
+The finite interval, divisibility, separation and distinctness
+conditions here are outside its statement.
 
 ## Proof pointer
 
@@ -59,15 +61,11 @@ products, lies in some initial interval.
 ## Dependencies
 
 Theorem 1.1 and Corollary 1.2 of the manuscript, and the compactness
-(König's lemma) argument; no external result. Theorem 1.1 is unverified
-here.
+(König's lemma) argument. The separation and distinctness assertions
+remain unchecked here.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: a claimed finite form
-  of the problem's conclusion, asserting for each $r$ and $m$ a finite
-  threshold $N$ beyond which every $r$-coloring of $[N]$ already contains the
-  configuration; the problem page quotes the erdosproblems.com remark that the
-  problem "cannot be resolved with a finite computation", and this corollary
-  supplies existence of $N$ without any estimate. It rests on Theorem 1.1,
-  unverified here; the page's status rests on acceptance evidence.
+- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]] concerns colorings
+  of the positive integers. The manuscript states this stronger
+  finite-interval form without a numerical estimate for $N$.

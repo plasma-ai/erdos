@@ -7,7 +7,7 @@ desc: |
   narrowest admissible k-tuple.
 license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing
@@ -18,10 +18,16 @@ updated: 2026-10-14T01:26:18Z
 admissible k-tuple, improving the Eratosthenes bound (149) by log 2 times
 k; the second-order term erdosproblems.com records for Problem 1204.
 
+[[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/prime_number_theorem_p78|prime_number_theorem_p78]]: Polymath uses the prime number theorem in the form
+$\pi(x)=x/\log x+O(x/\log^2 x)$.
+
 [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/theorem_17|theorem_17]]: Exact values H(3) = 6, H(50) = 246, H(51) = 252, H(54) = 270, seven
 explicit upper bounds for k from 5,511 to 3,473,955,908, and
 H(k) <= k log k + k log log k - k + o(k) with effective o(k); H(k) is the
 A(k) of Problem 1204.
+
+[[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/theorem_23_vii|theorem_23_vii]]: D. H. J. Polymath gives the strict lower bound $M_{54}>4.00238$
+for the variational quotient on the standard simplex.
 
 [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/theorem_4|theorem_4]]: The Polymath8b bounds on H_m = liminf (p_{n+m} - p_n): H_1 <= 246 and
 explicit bounds for m = 2 to 5 unconditionally, H_m <= Cm exp((4 - 28/157)m),
@@ -47,7 +53,7 @@ is its. The second is arXiv v4 (80 pages; the stamp "arXiv:1407.4897v4 [math.NT]
 22 Dec 2014" on p. 1; a pdfTeX file dated 23 December 2014), the version read in
 full in a Markdown transcription; the transcription keeps its numbered sections,
 so a numbered locator such as "Sections 10.1--10.3" below is the arXiv
-numbering. The journal PDF and the arXiv version were not compared. The journal
+numbering. The journal PDF and the arXiv version were not compared in full. The journal
 PDF (polymath_2014_variants_selberg_sieve_bounded_intervals_containing.pdf)
 prints on its first page "© 2014 Polymath; licensee Springer. This is an Open
 Access article distributed under the terms of the Creative Commons Attribution
@@ -221,6 +227,15 @@ rediscovery and for the Hensley--Richards second-order term.
   (p. 10): the exact values $H(3)=6$, $H(50)=246$, $H(51)=252$,
   $H(54)=270$, seven explicit upper bounds on $H(k)$ and
   $H(k)\le k\log k+k\log\log k-k+o(k)$ with effective $o(k)$.
+- [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/theorem_23_vii|Theorem 23(vii)]]
+  gives $M_{54}>4.00238$ for the quotient in (31)–(33) on p. 14.
+  The numerical proof has not been checked here.
+- The [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/prime_number_theorem_p78|prime number theorem]]
+  in the unnumbered display immediately before (149) on p. 78 gives
+  $\pi(x)=x/\log x+O(x/\log^2 x)$. This and Theorem 23(vii) are
+  inputs to the sieve reconstruction for
+  [[../wiki/problems/arithmetic_functions/E0456/_index|Problem 456]].
+  Both statements were checked in the journal edition.
 - [[integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/inequality_150|Display (150)]]
   (p. 78): $H(k)\le k\log k+k\log\log k-(1+\log2)k+o(k)$, the
   Hensley--Richards sieve bound, with (149) the Eratosthenes bound

@@ -53,13 +53,20 @@ preprint page. Result pages:
 [[extremal_graph_theory/chen_2025_problem_erdos_hajnal_paths_equal_degree/theorem_12|theorem_12]] (p. 13) and
 [[extremal_graph_theory/chen_2025_problem_erdos_hajnal_paths_equal_degree/theorem_13|theorem_13]] (p. 14).
 
-Read status: claims checked for Problem 1 (p. 1), Theorem 2, the two
-remarks after it and Theorem 3 (p. 2), read clause by clause on the page images,
-and for Definition 1, Theorems 12 and 13, Conjecture 14 and Problem 15 (pp.
-13--15, text layer, then on the page images); the proof of Theorem 2 (Section 2,
-pp. 2--11) and the proof of Theorem 3 (Section 3, pp. 11--12) were read for
-their structure only, and the proofs of Theorems 12 and 13 (pp. 13--14) were
-read but not checked step by step.
+**Read status.** Proof partially verified for Theorem 2. The
+[[../wiki/problems/extremal_graph_theory/E0816/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+and its
+[[../wiki/problems/extremal_graph_theory/E0816/claims/evidence/verify/whole_claim/grade|independent grade]]
+check the setup and the proofs of Lemmas 4 and 5 on pp. 2–7 of
+[v1](https://arxiv.org/pdf/2503.19569v1). These supply the two
+lemmas used by Liu and Zeng. The rest of the proof of Theorem 2
+and the proof of Theorem 3 (§3, pp. 11–12) were read for structure only.
+
+Claims checked for Problem 1 (p. 1), Theorem 2, the two remarks after
+it and Theorem 3 (p. 2), read clause by clause on the page images,
+and for Definition 1, Theorems 12 and 13, Conjecture 14 and Problem 15
+(pp. 13–15, text layer and page images). The proofs of Theorems 12
+and 13 (pp. 13–14) were read without checking every step.
 
 The paper addresses the problem of Erdős and Hajnal from Erdős's Kalamazoo
 paper of 1991 (Problem 1, p. 1, quoted as "Is it true that every
@@ -81,12 +88,12 @@ contradiction, using Mantel's theorem to guarantee a triangle; the authors
 note (p. 11) that a more careful estimate would reduce $600$ to below $150$.
 Section 4 adds optimal results for equal-degree vertices joined by paths of
 length one or two and poses the generalization to paths of arbitrary length.
-This is exactly Problem 816, and the paper resolves it for $n\ge600$; the
-range $2\le n\le599$ is claimed by a 2025 preprint of Liu and Zeng
-(arXiv:2505.00523), not held, and at $n=1$ the erdosproblems.com wording fails,
-as the problem page records.
+Theorem 2 resolves Problem 816 for $n\ge600$.
+[[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_3|Liu and Zeng's Theorem 1.3]]
+extends the conclusion to all $n\ge2$. At $n=1$ the erdosproblems.com
+wording fails, as the problem page records.
 
-Source: <https://arxiv.org/abs/2503.19569>.
+Source: <https://arxiv.org/abs/2503.19569v1>.
 
 ## Contents
 
@@ -123,10 +130,9 @@ Source: <https://arxiv.org/abs/2503.19569>.
 
 ## Compiled scope
 
-Statements at claims-checked depth on pp. 1--2 and 13--15; the proof of
-Theorem 2 read for structure only. Nothing here is independently reviewed.
-Erdős's 1991 paper, the origin, is not held; its question appears here as
-this paper restates it.
+The check of Lemmas 4 and 5 includes the extension of Lemma 5
+to $n\ge5$ needed by Liu and Zeng. Theorem 2 itself is stated for
+$n\ge600$. Erdős's 1991 question appears here as this paper restates it.
 
 **Bears on.** [[../wiki/problems/extremal_graph_theory/E0816/_index|#816]]: for
 every $n\ge600$, Theorem 2 proves the problem's statement, in the stronger

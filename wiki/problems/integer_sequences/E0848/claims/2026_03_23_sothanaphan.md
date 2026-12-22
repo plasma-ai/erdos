@@ -4,8 +4,8 @@ title: Sothanaphan's explicit threshold 2.64e17 for the large-N result
 desc: |
   Sothanaphan's note of 23 March 2026, produced with GPT-5.2 Thinking and
   GPT-5.4 Thinking, claims that for every $N\ge2.64\cdot10^{17}$ the class
-  $7\bmod25$ attains the maximum, making Sawhney's threshold explicit. Nothing
-  in it is accepted.
+  $7\bmod25$ attains the maximum, making Sawhney's threshold explicit.
+  The note's separate claim remains pending.
 authors:
 - Nat Sothanaphan
 status: claimed
@@ -21,7 +21,7 @@ links:
   kind: preprint
   date: 2026-03-23
 created: 2026-10-07T11:01:32Z
-updated: 2026-10-08T00:36:27Z
+updated: 2026-12-22T06:38:29Z
 ---
 
 ***
@@ -51,8 +51,7 @@ $2.64\cdot10^{17}$, the last of a series of notes by the same author in the
 same thread: $N_0=\exp(1958)$ on 5 March 2026 and $\exp(1420)$ on 6 March
 2026 (GPT-5.2 Thinking, the second completed by GPT-5.4 Thinking),
 $7\cdot10^{17}$ on 21 March 2026 and $3.3\cdot10^{17}$ on 22 March 2026
-(GPT-5.4 Thinking). This page rests on the abstract, disclaimer,
-introduction and Theorem 1 on the note's first page; the proof was not read.
+(GPT-5.4 Thinking). Theorem 1 is on p. 2 of the note.
 
 **Submission note.** Posted to the erdosproblems.com forum by Nat Sothanaphan on
 23 March 2026:
@@ -71,14 +70,27 @@ introduction and Theorem 1 on the note's first page; the proof was not read.
 reduced to a finite check of the sizes $N<2.64\cdot10^{17}$; the threshold
 that the accepted partial claim
 [[problems/integer_sequences/E0848/claims/2025_10_19_sawhney|Sawhney]]
-leaves unspecified is made explicit. Not covered: the sizes below the
-threshold, which the two full claims
-[[problems/integer_sequences/E0848/claims/2026_07_28_pitchford|Pitchford 2026]]
-and [[problems/integer_sequences/E0848/claims/2026_07_30_li|Li 2026]]
-assert closed, the first of them by certificates and envelope arguments up
-to this threshold and then this note's theorem.
+leaves unspecified is made explicit. The note leaves the smaller
+sizes open. The
+[[problems/integer_sequences/E0848/claims/2026_07_28_pitchford|July release]]
+cites this theorem for the last range. The direct argument accepted
+for all $N$ is independent of this threshold.
+[[problems/integer_sequences/E0848/claims/2026_07_30_li|Li's separate full claim]]
+remains pending.
 
-**Acceptance.** None on record. The note was not submitted to the
+**Review coverage.** As part of the July determination's
+[[problems/integer_sequences/E0848/claims/evidence/verify/whole_claim/report|whole review]],
+the reviewer examined pp. 1–11 of the note and checked the argument
+in the range needed for Theorem 1. The
+[[problems/integer_sequences/E0848/claims/evidence/verify/whole_claim/grade|grade]]
+confirms this comparison. It uses positive representatives, integral
+cutoffs, the restricted support of the signed sum on p. 7 and
+admissibility in Corollary 2. The decreasing bound checked at the
+threshold would not by itself establish Corollary 1 below it.
+This examination supports the comparison. The separate claim has
+no independent acceptance decision.
+
+**Acceptance.** Pending. The note was not submitted to the
 erdosproblems.com proof-claim tab. The erdosproblems.com label was DECIDABLE for
 Sawhney's result (page last edited 6 December 2025, before the note), and the
 curator has not acted on the note. The thread's replies report attempts by other

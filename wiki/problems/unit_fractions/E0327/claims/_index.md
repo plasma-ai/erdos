@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 327, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:47:56Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/unit_fractions/E0327/claims
@@ -15,9 +15,8 @@ updated: 2026-10-11T22:24:14Z
 density in which no two distinct members $a,b$ have $a+b\mid2ab$. The claim, a
 negative answer to the second question, is unreviewed and pending.
 
-[[problems/unit_fractions/E0327/claims/2026_07_29_della_pietra|2026_07_29_della_pietra]]: A full, AI-assisted claim of 29 July 2026 by Donald Della Pietra that sets
-with $a+b\nmid ab$ for all distinct members can exceed the odd numbers by a
-positive proportion of $N$. It also reproves the answer to the second question
-and is not accepted.
+[[problems/unit_fractions/E0327/claims/2026_07_29_della_pietra|2026_07_29_della_pietra]]: Donald Della Pietra beats the odd numbers by a positive proportion
+of $N$ for the first condition and recovers Sawin's linear lower
+bound for the second. Both hold for every sufficiently large $N$.
 
 ***

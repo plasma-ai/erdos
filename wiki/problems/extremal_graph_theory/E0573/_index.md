@@ -4,21 +4,23 @@ title: Problem 573
 desc: |
   Asks whether $\mathrm{ex}(n;\{C_3,C_4\})$, the most edges of a graph on $n$
   vertices with no triangle and no four-cycle, is asymptotic to $(n/2)^{3/2}$.
-  Two constructions claim a fixed proportional excess over this estimate.
+  Leung's formalization of the construction of Howe, Huffman, Kohlmeyer and
+  Kruer disproves this asymptotic.
 tags:
 - Graph theory
 - Turán numbers
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-21T04:32:30Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # Problem 573
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E0573/claims/_index|claims/]]: The 2 claim pages of Problem 573, one per claimant's result. The problem's
+[[problems/extremal_graph_theory/E0573/claims/_index|claims/]]: The 3 claim pages of Problem 573, one per claimant's result. The problem's
 standing derives from them.
 
 ***
@@ -49,13 +51,15 @@ with no odd cycle is bipartite, so in the total order $N=2n$ this is
 $z(N,C_4)\sim(N/2)^{3/2}$; the paper does not state it in the erdosproblems.com
 form.
 
-**Status.** Two preprints claim a negative answer.
+**Status.** The asymptotic is false.
+[[problems/extremal_graph_theory/E0573/claims/2026_12_01_leung|Mira Leung]]
+proved this in Lean by formalizing the construction of
 [[problems/extremal_graph_theory/E0573/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim graphs whose edge count exceeds $(n/2)^{3/2}$ by a fixed proportion
-along an unbounded sequence of orders.
+for a sequence of orders.
 [[problems/extremal_graph_theory/E0573/claims/2026_12_16_nagy|Nagy]]
-claims this for every sufficiently large order, with a lower limit of at
-least $1.000784$ for the ratio. The optimal leading constant is unknown.
+claims a fixed excess for every sufficiently large order, with a lower
+limit of at least $1.000784$ for the ratio. The optimal leading constant
+is unknown.
 
 **Source.** [erdosproblems.com/573](https://www.erdosproblems.com/573),
 accessed 2026-09-18: the problem page (labeled OPEN; last edited 18 January
@@ -141,8 +145,13 @@ together with every odd cycle gives an extremal number $\sim(n/2)^{3/2}$; and
 reads the problem as asking whether the threshold stays the same when only the
 odd cycle of length $3$ is forbidden.
 
-**Claimed counterexamples.** Write
+**Failure of the asymptotic.** Write
 $R(n)=\mathrm{ex}(n;\{C_3,C_4\})/(n/2)^{3/2}$.
+Leung proves that $R(n)$ does not tend to one. Since the bipartite
+benchmark gives $\liminf R(n)\ge1$, it follows that $\limsup R(n)>1$.
+This leaves the size of the excess undetermined.
+
+**Quantitative claims.**
 [[../library/extremal_graph_theory/howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/theorem_1_1|Howe, Huffman, Kohlmeyer and Kruer]]
 claim $\limsup R(n)\ge1.0000452143\ldots$ by combining 47 affine
 constructions with a common vertex class. Their orders are
@@ -203,8 +212,8 @@ the two ends are the conjectured $(n/2)^{3/2}$ and the trivial bound, whose
 ratio is $\sqrt2$. [MaYa25] (p. 2) records the opposite conjecture of Allen,
 Keevash, Sudakov and Verstraëte (J. Combin. Theory Ser. B 106 (2014), their
 Conjecture 1.7; not held) that
-$\liminf\mathrm{ex}(n,\{C_3,C_4\})/z(n,C_4)>1$, under which the
-erdosproblems.com question would have a negative answer. Nagy's claimed
+$\liminf\mathrm{ex}(n,\{C_3,C_4\})/z(n,C_4)>1$. This is stronger than
+the negative answer to the erdosproblems.com question. Nagy's claimed
 lower limit would give precisely this strict inequality.
 
 **The five-cycle variant, settled.**
@@ -254,7 +263,7 @@ as open except for the $\{C_4,C_5\}$ case he proved with Simonovits (his
 is erdosproblems.com's $(n/2)^{3/2}$; the survey states results without proof
 and reports the state at its November 1991 submission.
 
-**Search scope.** The search found the two claimed disproofs above and
+**Search scope.** The search found the two quantitative claims above and
 no improvement over the upper bound from forbidding $C_4$ alone.
 
 - The erdosproblems.com page, discussion thread and proof-claim tab, and
@@ -287,7 +296,7 @@ outside that search's scope and is checked at statement depth.
 $\limsup R(n)\le\sqrt2$. Neither claim determines whether $R(n)$ converges.
 The accounts of both preprints, Theorem 1.3 and Corollary 1.4 of [MaYa25],
 Theorem 2 of [ErSi82] and (1.3)--(1.5) of [KST54] rest on statements checked
-and proofs read for structure at most. Neither Lean proof was replayed here.
+and proofs read for structure at most.
 
 ## Known results
 
@@ -299,8 +308,10 @@ and proofs read for structure at most. Neither Lean proof was replayed here.
   every $n\ge7$;
   [[../library/extremal_graph_theory/ma_2025_extremal_numbers_triangle_plus_four_cycle/corollary_1_4|Corollary 1.4]]:
   $(n/2)^{3/2}+\Omega(n^{5/4})$ at the projective-plane orders.
-- [[problems/extremal_graph_theory/E0573/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-  claim a fixed excess in the upper limit.
+- [[problems/extremal_graph_theory/E0573/claims/2026_12_01_leung|Leung's Lean theorem]]
+  gives $R(n)\not\to1$.
+  [[problems/extremal_graph_theory/E0573/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+  claim an explicit lower bound on the upper limit.
   [Lee Marshall](https://doi.org/10.5281/zenodo.24990980)
   claims $\limsup R(n)\ge\sqrt{183530844025/183495305743}$ by replacing
   their trace set $\{1,\ldots,10\}$ with $\{1,\ldots,11\}$ (Zenodo

@@ -2,11 +2,11 @@
 name: primes/lee_2026_erdos_problem_1139_unbounded_gaps/erdos_1139
 title: "erdos_1139 on gaps between almost-primes"
 desc: |
-  States that the gaps in the sequence of positive integers with at most
-  two prime factors exceed every fixed multiple of the logarithm of the
-  index infinitely often.
+  For every $B>0$ infinitely many consecutive gaps in the sequence of
+  positive integers with at most two prime factors counted with
+  multiplicity exceed $B$ times the logarithm of the index.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T03:05:59Z
 ---
 
 ***
@@ -28,14 +28,20 @@ $$
 
 The file imports only Mathlib. The construction in `large_holes` uses
 residue classes to force two assigned prime factors at each offset,
-using squares of reserve primes for uncovered offsets. For arbitrarily
-small $\eta>0$ it seeks arbitrarily large $y$ and $N\ge y$ with
+using squares of reserve primes for uncovered offsets. For each
+$0<\eta\le1$ it gives arbitrarily large $y$ and $N\ge y$ with
 $\log(N+1)\le\eta y$ and $\Omega(N+h)>2$ throughout $1\le h\le y$.
-The final proof takes $v(k)\le N<N+y<v(k+1)$ and uses $k\le N$.
+The final proof takes $v(k)\le N<N+y<v(k+1)$ and uses $k\le N$ to
+bound $\log(k+1)$ by $\eta y$. For $k\ge1$ the ratio exceeds $1/\eta$.
+Such indices occur arbitrarily late since $N\ge y$.
 
-**Read status.** Claims checked against the registered proof and
-`Challenge.lean` on 20 December 2026. The final deduction and the
-proof outline were read. The sieve estimates were not checked.
+**Read status.** Proof verified for the registered theorem. On 2026-12-22
+Plasma AI rebuilt the Mathlib port on Lean `v4.35.0`. Comparator accepted
+the solution against `Challenge.lean` and the
+[[primes/lee_2026_erdos_problem_1139_unbounded_gaps/evidence/verify/replay_receipt|kernel replay]]
+checked the entire dependency closure. The
+[[primes/lee_2026_erdos_problem_1139_unbounded_gaps/evidence/verify/statement_fidelity/grade|graded statement review]]
+confirms the multiplicity convention and the exact shift of index.
 
 ## Bears on
 

@@ -13,8 +13,9 @@ tags:
 parts:
 - prime_progressions
 - prime_difference
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: solved
 created: 2026-09-04T09:17:27Z
 updated: 2026-10-08T02:55:41Z
 ---
@@ -41,22 +42,9 @@ integers has a monochromatic $k$-term progression whose common difference is a
 prime. Read as asking about some coloring, it would be trivially yes (one
 color).
 
-**Status.** Claimed. Bloom's catalog labeled the problem SOLVED (page last
-edited 8 April 2026), but the derived standing is claimed. The first question's
-yes is an accepted claim. The second question's no rests only on
-erdosproblems.com's own modulo-4 argument and on Kitamura's unbuilt Lean proof
-of it for the natural numbers, both pending claim pages. They are pending
-because the argument has no publication and the curator who labeled the problem
-wrote it.
-
-The two questions have different answers. The first is yes for every $k\ge3$ by
-the Green–Tao theorem [GrTa08]. Some color class of a finite coloring has
-positive relative upper density in the primes, and so contains $k$-term
-progressions. The second is no. Give each integer the color of its residue class
-modulo $4$. Then two integers of one color differ by a multiple of $4$.
-Alternatively, with two colors, put the residues $0,1$ in one class and $2,3$ in
-the other. This coloring has no monochromatic $3$-term progression with prime
-difference.
+**Status.** The first answer is yes for every $k\ge3$ by the Green–Tao
+theorem [GrTa08]. The second is no. Bloom's two-coloring of the integers
+modulo $4$ rules out even a monochromatic triple with prime common difference.
 
 **Source.** [erdosproblems.com/1187](https://www.erdosproblems.com/1187)
 with its discussion thread (accessed 2026-10-07: page last edited 8 April 2026);
@@ -101,21 +89,21 @@ evidence.
 
 ## Current assessment
 
-**The first question is yes and the second no.** The standing is derived from
-the claim pages, one part per question. Green and Tao's theorem answers the
-first question yes for every $k\ge3$, an accepted partial claim on
-[[problems/additive_combinatorics/E1187/claims/2004_04_08_green_tao|its claim page]],
-accepted on the refereed Annals publication. The modulo-$4$ coloring answers the
-second question no; it is erdosproblems.com's own argument, which the curator
-gives in the commentary and credits to nobody, and it has no publication, so it
-is pending on
-[[problems/additive_combinatorics/E1187/claims/2026_04_08_bloom|its claim page]].
-Kitamura's Lean proof of it for the natural numbers, posted on the discussion
-thread on 12 May 2026, is pending on
-[[problems/additive_combinatorics/E1187/claims/2026_05_12_kitamura|its claim page]];
-this corpus has not built it. The problem is therefore claimed, answered: an
-accepted claim and pending claims together settle its two parts. No forum proof
-claim, release item or lead names the problem.
+**Progressions of primes.** With $r$ colors, some color class contains at
+least a $1/r$ fraction of the primes up to $N$ for infinitely many $N$.
+It has positive relative upper density in the primes, so
+[[problems/additive_combinatorics/E1187/claims/2004_04_08_green_tao|Green and Tao's Theorem 1.2]]
+gives progressions of every length in that class.
+
+**Prime common difference.** In the first of
+[[problems/additive_combinatorics/E1187/claims/2026_04_08_bloom|Bloom's two colorings]],
+each residue modulo $4$ has its own color. Two integers of one color differ
+by a multiple of $4$, so even a pair at prime distance is impossible.
+The second coloring gives $0,1$ one color and $2,3$ the other modulo $4$.
+Adding $2$ always changes the color. In a monochromatic triple $a,a+p,a+2p$
+with $p$ prime, the first two terms therefore force $p$ to be odd. But then
+$a+2p\equiv a+2\pmod 4$, so the third term differs in color from the first.
+Every longer progression starts with such a triple.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

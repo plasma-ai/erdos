@@ -6,15 +6,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-20T02:39:15Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # problems/extremal_graph_theory/E0611/claims
 
 [[problems/extremal_graph_theory/E0611/_index|..]]
 
-[[problems/extremal_graph_theory/E0611/claims/2026_12_11_davis|2026_12_11_davis]]: Cinna Davis claims that for each fixed $0<c<1$, graphs whose maximal
-cliques all have at least $cn$ vertices can require a linear transversal,
-and that $k_c(n)=\Theta_c(n)$.
+[[problems/extremal_graph_theory/E0611/claims/2026_12_11_davis|2026_12_11_davis]]: For each fixed $0<c<1$, Cinna Davis's examples require a linear
+transversal even when every maximal clique has at least $cn$ vertices.
+Davis also gives the order $k_c(n)=\Theta_c(n)$.
 
 ***

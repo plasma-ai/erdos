@@ -7,7 +7,7 @@ desc: |
   A with A + A, doubles included, inside B or inside its complement; posed as
   a problem, not as a conjecture, and printed without a solution.
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T15:24:53Z
+updated: 2026-12-22T00:51:15Z
 ---
 
 ***
@@ -54,11 +54,11 @@ here.
 
 ## Proof pointer
 
-None; a problem posed without a solution. The two-class case is the open
-question of Problem 1199 with the unrefereed affirmative
-claim of
+Owings posed the problem without a solution. The two-class case is
+Problem 1199, answered affirmatively by
 [[ramsey_theory/huang_2026_affirmative_answer_owings_sumset_question/theorem_1_1|Theorem 1.1]]
-of the 2026 preprint recorded there as a pending full claim.
+of the 2026 preprint. The [[../wiki/problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|claim]]
+is accepted on Leung's verified formalization.
 
 ## Dependencies
 

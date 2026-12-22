@@ -4,8 +4,8 @@ title: Cambie and Freschi, R(C_ℓ, H) at most (ℓ − 1)m + 1 for every ℓ an
 desc: |
   Theorem 3 of Cambie and Freschi's preprint of 9 June 2026 bounds $R(C_\ell,H)$
   by $(\ell-1)m+1$ for every $\ell\ge3$ and every $m$-edge $H$ without isolated
-  vertices, which gives $c_k=2k+1$ for every $k$. It is a disputed full claim
-  and is not accepted.
+  vertices. This disputed claim is stronger than the optimal odd-cycle
+  coefficient $c_k=2k+1$ proved in Lean by Mira Leung.
 authors:
 - Stijn Cambie
 - Andrea Freschi
@@ -43,16 +43,8 @@ links:
 - url: https://github.com/TheJustinSunPrize/awards/pull/5633
   kind: discussion
   date: 2026-11-22
-- url: https://github.com/miraleung/formal-conjectures-proofs/tree/7cf6c8a74b007417e4252bd9a7b4db1e8b0da5ee/erdos-569
-  kind: formalization
-- url: https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000002&version=1
-  kind: record
-  date: 2026-12-08
-- url: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/569.lean
-  kind: formalization
-  date: 2026-12-09
 created: 2026-10-07T06:20:48Z
-updated: 2026-10-08T02:31:50Z
+updated: 2026-12-22T00:51:06Z
 ---
 
 ***
@@ -101,17 +93,6 @@ Posted to the erdosproblems.com forum by Stijn Cambie on 10 June 2026:
 
 > The solution of this problem is now available at [CF26].
 
-Palomar registered Mira Leung's formalization on 8 December 2026
-(PALOMAR-2026-12-08-000002 v1). Its abstract reads:
-
-> Formal Lean 4 proof of Erdős Problem 569 (`Erdos569.erdos_569` in
-> google-deepmind/formal-conjectures). Determines the exact optimal constant c_k
-> = 2k + 1 such that R(C_{2k+1}, H) <= c_k * m for every k >= 1 and every finite
-> graph H on m edges without isolated vertices, proving both the sharp lower
-> bound (via stars and blowups) and the matching upper bound by induction on m
-> using Häggkvist's path-bipartite theorem, Cambie-Freschi structural
-> reductions, and second-neighborhood analysis.
-
 **Scope.** Full. The theorem covers every odd cycle length and every
 positive $m$, so together with the $K_2$ endpoint it answers the
 problem's question for every $k$; it does not assert that the bound
@@ -143,14 +124,12 @@ cycle length. The account jackanderson123456 credits OpenAI Codex with
 the adaptation of the neighborhood argument in JSP-000459. In
 [Prize.lean](https://github.com/jackanderson123456/jsp000459-lean/blob/26713d59321b0c79c8ff9716e66dcc61a3d9f45a/Prize.lean),
 `Erdos569.erdos_569` combines `ramsey_upper` with `ramsey_single_edge`.
-[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_569|Leung's Lean proof]]
-also takes the infimum over all positive coefficients and uses $K_2$.
-Her
-[project description](https://github.com/miraleung/formal-conjectures-proofs/blob/main/erdos-569/formalization.yaml)
-credits Theorem 3. The Palomar record lists nanoda and con-ron for its
-check of 3 December 2026. The targets and final steps were read on
-2026-12-20. No development was built or replayed here. These arguments
-do not resolve the textual objections to the preprint.
+Plasma AI read the targets and final steps of both developments on
+2026-12-20 without building or replaying them. The acceptance of
+[[problems/ramsey_theory/E0569/claims/2026_12_01_leung|Mira Leung's formalization]]
+covers the optimal coefficient for odd cycles. Its target omits the
+improvement by $m-1$ for $m>1$ and the cases of even cycles. It leaves
+the objections to the preprint's argument unresolved.
 
 **Dating.** arXiv dates v1 to 9 June 2026. The file in Alexeev's
 repository dates from 26 August UTC and was public by 23 September
@@ -173,9 +152,7 @@ only v1 on 2026-10-07. On 9 September 2026 the proof claim had two comments,
 both of 27 July 2026: the first author's remark that this may be the only full
 claim made without AI since erdosproblems.com's feature changed, and the comment
 linking the audit. No journal version was found (Crossref and OpenAlex,
-2026-09-09). Bloom's catalog labeled the problem OPEN (page last edited 18
-January
-2026) and the community database records it open. The dispute is unresolved
-and unverified either way; it is neither an acceptance nor a refutation, and
-the proof was not reconstructed or reviewed here, so no evidence kind is
-listed.
+2026-09-09). Bloom's catalog labeled the problem OPEN (page last edited
+18 January 2026) and the community database also listed it as open. The
+allegations remain unverified. Plasma AI has not reconstructed or reviewed
+the written proof of Theorem 3.

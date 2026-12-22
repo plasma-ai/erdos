@@ -2,17 +2,17 @@
 name: problems/polynomials/E1152
 title: Problem 1152
 desc: |
-  Asks whether, for any array of distinct nodes in $[-1,1]$ and any
-  $\epsilon(n)\to 0$, some continuous $f$ makes every sequence of interpolants
-  $p_n$ of $f$ with $\deg p_n<(1+\epsilon(n))n$ fail to converge to $f(x)$ for
-  almost all $x$.
+  For any array of distinct nodes in $[-1,1]$ and any nonnegative
+  integer excess $r_n=o(n)$, some continuous $f$ makes every sequence
+  of interpolants of degree at most $n+r_n$ unbounded almost everywhere.
 tags:
 - Analysis
 - Polynomials
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # Problem 1152
@@ -45,23 +45,13 @@ $p_n(x)\not\to f(x)$ almost everywhere, which also allows convergence to a
 wrong value. A yes in the booklet's sense gives a yes in erdosproblems.com's,
 and the divergence results below answer both.
 
-**Status.** A write-up claimed by Qiyuan Gu on the erdosproblems.com
-proof-claims tab on 4 September 2026, drafted, as its notes state, with GPT 6
-Astra running on GPT 5.6 Sol and Claude Fable 5.1, claims the answer yes in a
-stronger form: for every array and every integer excess $r_n=o(n)$, some
-continuous $f$ makes every sequence of interpolants of degree at most $n+r_n$
-satisfy $\limsup_n\lvert p_n(x)\rvert=\infty$ at almost every $x$. It is neither
-refereed nor checked here; it is recorded on
-[[problems/polynomials/E1152/claims/2026_09_04_gu|its claim page]]. Published
-results cover the two ends of the range. When the degree bound allows only
-degree below $n$, the interpolant is the Lagrange polynomial, and Erdős and
-Vértesi [ErVe80] proved that every array has a continuous $f$ whose Lagrange
-interpolants satisfy $\limsup_n\lvert L_n(f,x)\rvert=\infty$ almost everywhere.
-For a fixed $\epsilon>0$, Erdős, Kroó and Szabados [EKS89] characterized the
-arrays, the Chebyshev nodes among them, for which every continuous $f$ has
-interpolants of degree at most $[n(1+\epsilon)]$ within a constant multiple of
-the best approximation error, and so converging uniformly to $f$. No result for
-a positive excess that is $o(n)$ was found.
+**Status.** The
+[[problems/polynomials/E1152/claims/2026_09_04_gu|result submitted by Qiyuan Gu]]
+answers yes. For every array and every nonnegative integer sequence
+$r_n=o(n)$, there is one continuous $f$ for which every sequence of
+interpolants of degree at most $n+r_n$ satisfies
+$\limsup_n\lvert p_n(x)\rvert=\infty$ almost everywhere. The exceptional
+null set may depend on the sequence.
 
 **Source.** [erdosproblems.com/1152](https://www.erdosproblems.com/1152),
 accessed 2026-12-05: the problem page (last edited 23 January 2026; source key
@@ -97,12 +87,12 @@ T. F. Bloom, Erdős Problem #1152, https://www.erdosproblems.com/1152, accessed
   (2013), 711--730, DOI 10.1007/978-3-642-39286-3_25; Section 4,
   pp. 724--725. Library home:
   [[../library/polynomials/vertesi_2013_paul_erdos_interpolation_problems_results_new/_index|vertesi_2013_paul_erdos_interpolation_problems_results_new]].
-- [Gu26] Almost everywhere divergence of polynomial interpolation with
-  sublinear excess degree, the write-up of the claim by Qiyuan Gu. Zenodo,
-  version 7 of 6 September 2026, DOI 10.5281/zenodo.22549777 (concept DOI
-  10.5281/zenodo.22312935); Theorem 1. Not read here; its statement is
-  recorded on
-  [[problems/polynomials/E1152/claims/2026_09_04_gu|the claim page]].
+- [Gu26] Anonymous, *Almost everywhere divergence of polynomial
+  interpolation with sublinear excess degree*,
+  [Zenodo v7](https://doi.org/10.5281/zenodo.22549777),
+  6 September 2026, Theorem 1, p. 1. The
+  [[problems/polynomials/E1152/claims/2026_09_04_gu|forum submission]]
+  names Qiyuan Gu.
 
 **Formalization.** The formal-conjectures file
 [ErdosProblems/1152.lean](https://github.com/google-deepmind/formal-conjectures/blob/64af9ade5af4cb96ce687c68e57dfc9d61f383c4/FormalConjectures/ErdosProblems/1152.lean),
@@ -114,32 +104,40 @@ the conclusion as: for almost every $x\in[-1,1]$, $p_n(x)$ does not tend to
 $f(x)$. The erdosproblems.com page links this statement, and the community
 database
 ([teorth/erdosproblems](https://github.com/teorth/erdosproblems/blob/a3a50107c64d70acc03ff720250062c25a785cd0/data/problems.yaml),
-read 2026-12-05) records the problem open with a formalized statement. The
-claimant's Zenodo record carries a partial Lean 4 formalization that takes
-Remez's inequality and the remaining analytic estimates as hypotheses. It is
-linked from the claim page and is not built or audited in this repository.
+read 2026-12-05) recorded the problem open with a formalized statement.
+The Zenodo record carries a partial Lean 4 formalization that takes
+Remez's inequality and other analytic estimates as hypotheses. It is
+linked from the claim page and has not been built or audited here.
 
 ## Current assessment
 
-**The question.** Fix any array with $n$ distinct nodes in $[-1,1]$ in its
-$n$th row, and any $\epsilon(n)\to0$. The question asks for one continuous $f$
-that defeats every sequence of interpolants of degree below
-$(1+\epsilon(n))n$: no such sequence may converge to $f$ on a set of positive
-measure. Interpolation at $n$ nodes by degree below $n$ is unique, and the
-interpolants of degree at most $n-1+r$ are the polynomials
-$L_n(f,x)+\omega_n(x)q(x)$, where $L_n(f,x)$ is the Lagrange interpolant,
-$\omega_n(x)=\prod_k(x-x_{kn})$ and $\deg q<r$. The excess $r$, about
-$\epsilon(n)n$, is the problem's parameter: the question is whether some $f$
-defeats every choice of the corrections $q$ when $r=o(n)$. The question is
-item 2.42 of the 1999 booklet [Va99], which, like the erdosproblems.com
-commentary, sets it against the fixed-$\varepsilon$ theorem of [EKS89].
+**Degree and quantifiers.** Given the array and $\epsilon(n)\to0$, put
+$r_n=\max\{0,\lceil n\epsilon(n)\rceil-1\}$. Then $r_n/n\to0$ and
+every allowed degree is at most $n+r_n$, including when $n\epsilon(n)$
+is an integer. Theorem 1 of [Gu26] gives one continuous $f$ for which
+every such sequence is unbounded in absolute value almost everywhere.
+This proves divergence in the booklet's sense and excludes convergence
+to $f$ in the online question. A single exceptional set for all
+sequences would be too strong for Theorem 1. At any prescribed point,
+one can impose one more interpolation condition in each row with
+degree at most $n$.
 
-**What is known.** At zero excess the answer is yes. Erdős and Vértesi
-[ErVe80, Theorem, p. 73] gave the full proof of a statement Erdős had made
-earlier without proof: for every array there is a continuous $F$ with
-$\limsup_n\lvert L_n(F,x)\rvert=\infty$ for almost all $x\in[-1,1]$. So the
-answer is yes whenever $(1+\epsilon(n))n\le n$ for all large $n$, for instance
-for $\epsilon\equiv0$, since then every admissible $p_n$ is $L_n(f)$.
+**Proof.** Write $L_n(f)$ for the Lagrange interpolant and
+$\omega_n(x)=\prod_k(x-x_{kn})$. Every interpolant of degree at most
+$n+r_n$ has the form $L_n(f)+\omega_n q$ with $\deg q\le r_n$.
+The paper constructs bounded node values that force large values on
+a fixed fraction of a small interval, uniformly over the corrections
+$q$. Alternating peaks force too many sign changes for a low-degree
+correction to cancel them all. The construction works after excluding
+any fixed finite set of nodes, so later rows can respect values already
+assigned. Finitely many rows make the set where all interpolants stay
+below a given height arbitrarily small. A Baire category argument
+gives a single function that works for all heights and all tails.
+
+**Comparison with earlier bounds.** Erdős and Vértesi [ErVe80, p. 73]
+proved that every array admits a continuous function with infinite
+absolute limsup for its unique Lagrange sequence of degree below $n$.
+Theorem 1 allows every choice of $q$ within the given bound $r_n$.
 
 At a fixed linear excess the divergence fails for suitable arrays. Erdős, Kroó
 and Szabados [EKS89, Theorem, pp. 232--233] proved that for every continuous
@@ -147,54 +145,15 @@ $f$ and every $\epsilon>0$ there are interpolants $p_n$ of degree at most
 $[n(1+\epsilon)]$ with $\lVert f-p_n\rVert=O(E_{[n(1+\epsilon)]}(f))$, the
 constant depending only on $\epsilon$, if and only if the node angles
 $t_{kn}=\arccos x_{kn}$ are, on intervals long compared with $1/n$,
-asymptotically no denser than the Chebyshev angles, and keep consecutive gaps
-of order $1/n$. The Chebyshev
-nodes, whose angles are equally spaced, satisfy both conditions, so for them
-every continuous $f$ has uniformly convergent interpolants with any fixed
-linear excess. The paper records (p. 233) that Erdős had stated the
-uniform-convergence form in 1943 without proof, and Vértesi's survey [Ve13,
-Section 4] reports these theorems as the answer to Erdős's
-fixed-$\varepsilon$ question. Because $\epsilon(n)$ is fixed before $f$ and
-tends to $0$, the fixed-$\epsilon$ theorem does not decide the problem.
+asymptotically no denser than the Chebyshev angles, and have consecutive
+gaps bounded below by a positive constant times $1/n$. The Chebyshev
+nodes have equally spaced angles and meet both conditions. Applying
+the printed floor bound with $\epsilon/2$ gives uniformly convergent
+interpolants of degree strictly below $(1+\epsilon)n$ for each fixed
+$\epsilon>0$. The paper records (p. 233) that Erdős had stated the
+uniform-convergence form in 1943 without proof. Vértesi [Ve13, §4]
+surveys the fixed-$\epsilon$ question.
 
-**The claimed answer.** Theorem 1 of the write-up [Gu26], as its claim page
-records it and as the erdosproblems.com summary states it, claims the
-following. For each $n$ let $X_n\subset[-1,1]$ have $n$ distinct points, and
-let $r_n\ge0$ be integers with $r_n/n\to0$. Then some continuous $f$ is such
-that every sequence of real polynomials $p_n$ of degree at most $n+r_n$ with
-$p_n=f$ on $X_n$ satisfies $\limsup_n\lvert p_n(x)\rvert=\infty$ for almost
-every $x$, the null set depending on the sequence. With
-$r_n=\max\{0,\lceil\epsilon(n)n\rceil-1\}$, every sequence admissible in the
-problem is admissible in the theorem, so the claim answers the question yes,
-in the booklet's sense of divergence too. The write-up presents the theorem as
-extending the Erdős–Vértesi theorem from Lagrange interpolation to excess
-$o(n)$; its summary names logarithmic potential theory, localized
-Bernstein-space functions, weighted Christoffel–Darboux kernel asymptotics, a
-sign-change argument and the Baire category theorem as its tools. Its notes
-state that it was drafted with GPT 6 Astra running on GPT 5.6 Sol and Claude
-Fable 5.1, the author taking sole responsibility for the mathematics. No
-refereed or arXiv version of it and no outside review is known, and its entry
-on the proof-claims tab had no comments on 2026-12-05, when posting in the
-problem's thread was suspended.
-
-**What remains open.** If the claim fails, the question is open for every
-positive excess that is $o(n)$: the search found no result even for degree at
-most $n$, where the interpolants are $L_n(f)+c\,\omega_n$ with one free
-constant $c$. Nor did it find a negative answer, an array and a sequence
-$\epsilon(n)\to0$ for which every continuous $f$ has interpolants converging to
-it on a set of positive measure.
-
-**Search and coverage.** The status search of 2026-12-05 covered the
-erdosproblems.com pages saved that day and on 4 September, 5 September and 13
-October 2026, the erdosproblems.ai discussion record, the formal-conjectures
-file, the community database, the zbMATH Open record of [EKS89], the library's
-cards on Erdős's interpolation problems, and web searches, arXiv included, for
-the problem, the write-up's title and later work on almost everywhere
-divergence of interpolation; MathSciNet, Google Scholar and X were not
-searched, and Zenodo refused access that day, so the write-up itself was not
-read. The statements of [Va99] item 2.42, the [EKS89] Theorem and the [ErVe80]
-Theorem were read clause by clause; their proofs were not checked, and nothing
-here is independently reviewed.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

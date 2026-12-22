@@ -9,7 +9,7 @@ desc: |
   without a rebuild here; it covers no other L-functions.
 license: unstated
 created: 2026-11-25T05:15:46Z
-updated: 2026-12-05T03:47:43Z
+updated: 2026-12-22T00:41:08Z
 ---
 
 # Alpöge: Lean proof of the Riemann hypothesis and of GRH for Dirichlet L-functions
@@ -268,14 +268,13 @@ problem's page; each problem's standing rests on its own claim pages.
 - [[../wiki/problems/primes/E0462/_index|Problem 462]]: Cramér's bound
   $p_{n+1}-p_n\ll\sqrt{p_n}\log p_n$, proved under the Riemann hypothesis,
   holds unconditionally and puts a prime in every window of the
-  erdosproblems.com wording for large $x$, a summand equal to one, a pending
-  full claim; the composite-only reading stays open.
+  printed sum for large $x$. Its summand is one. This settles the printed
+  question. The composite-only reading is separate.
 - [[../wiki/problems/diophantine_problems/E0676/_index|Problem 676]]:
-  Zeraoulia's preprint claims that only finitely many integers lack the form,
-  under the generalized Riemann hypothesis for Dirichlet $L$-functions, and
-  so claims it without hypothesis; its derivation is disputed and was not
-  checked here. It is a pending full claim, so the problem's derived standing
-  is claimed.
+  Zeraoulia invokes the generalized Riemann hypothesis for Dirichlet
+  $L$-functions to bound the exceptions to the form $ap^2+b$.
+  The [[../wiki/problems/diophantine_problems/E0676/claims/2025_09_19_zeraoulia|derivation]]
+  fails even granting the prime estimates. The question remains open.
 - [[../wiki/problems/factorials_binomials/E0683/_index|Problem 683]]:
   Carneiro, Milinovich and Soundararajan's prime in every interval
   $[x,x+\frac{22}{25}\sqrt x\log x]$ with $x\ge4$, proved under the Riemann
@@ -395,7 +394,7 @@ problem's page; each problem's standing rests on its own claim pages.
   Treviño and Trudgian's Theorem 1, proved under the generalized Riemann
   hypothesis, holds unconditionally: every prime $p>2791$ has a prime
   primitive root below $\sqrt p-2$. With a direct check of the odd primes
-  through $2791$ it answers the modified Statement, a pending full claim.
+  through $2791$ it answers the modified Statement.
 - [[../wiki/problems/primes/E1184/_index|Problem 1184]]: Younis's preprint
   claims its Theorem 1.3 under the Riemann hypothesis, and so without
   hypothesis; with it the asserted asymptotic would follow for every $\alpha<2$,

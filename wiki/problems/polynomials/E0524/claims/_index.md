@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T19:24:40Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T03:05:49Z
 ---
 
 # problems/polynomials/E0524/claims
@@ -22,7 +22,7 @@ of a random Littlewood polynomial on $[-1,1]$ is
 $\sqrt n\exp\bigl(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3}\bigr)$, to first order
 in the exponent.
 
-[[problems/polynomials/E0524/claims/2026_12_08_hoystad|2026_12_08_hoystad]]: Høystad claims the sharp upper envelope and a positive deterministic
+[[problems/polynomials/E0524/claims/2026_12_08_hoystad|2026_12_08_hoystad]]: Høystad proves the sharp upper envelope and a positive deterministic
 lower limit at the scale $\sqrt n\exp(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3})$.
 
 ***

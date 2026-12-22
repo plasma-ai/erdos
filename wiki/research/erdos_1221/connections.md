@@ -10,7 +10,7 @@ desc: |
   Problem 1221 itself, with its lead), and the absence of a second consumer for
   the span-to-count transfer.
 created: 2026-09-28T05:40:00Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 [[research/erdos_1221/_index|..]]
@@ -34,8 +34,8 @@ differ from that reviewed subject. In the Problem 1221 section, the current
 explanation specifies lifted span arcs, including full turns, the empty-list
 convention in Proposition 1221.1, and the vacuous separation restriction when a
 list has only one distinct value. Its standing and outcome distinguish the
-reviewed conditional extension from the separate whole composition, which has no
-independent review. The statements of Propositions 1221.1--1221.2 and the
+reviewed conditional extension from the separately reviewed proof with ratio
+coefficient $1/200$. The statements of Propositions 1221.1--1221.2 and the
 conditional deduction 1221.3 retain their mathematical conclusions. The
 notation is the folder's: a sequence $a=(a_1,a_2,\ldots)$ on the circle
 $\mathbb T$ of circumference $1$, the $n$ gaps cut by its first $n$ terms (of
@@ -535,23 +535,23 @@ chain. The filed reconstruction reviews cover their distinct-point
 subjects, relative to the imported inputs; neither review set covers the
 complete all-sequence composition.
 
-**Further scrutiny.** The route recorded as the lead
+**Review scope.** The route recorded as the lead
 [[research/leads/consecutive_gap_bounds_coincident_points/_index|consecutive_gap_bounds_coincident_points]]
-has a focused conditional warrant as described above. The
-[[research/erdos_1221/all_sequence_composition|complete composition]]
-requires independent whole-conclusion scrutiny of its discrepancy inputs,
-the span-to-count chain, the lifted-arc convention and the closing
-quantifiers. A positive verdict would support that full argument at the
-scope its grade accepts; a defect must identify the affected branch and
-its first unsupported estimate.
+has the focused conditional review described above. The
+[[research/erdos_1221/all_sequence_composition|complete argument over all sequences]]
+has separate graded reviews of
+[[theory/analysis/L163_all_sequence_span_ratio/_index|the ratio estimate]]
+and [[theory/analysis/L164_all_sequence_span_deviations/_index|the two one-sided estimates]],
+including their discrepancy inputs. The review of
+[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]]
+covers the conjunction and its match to the modified Statement.
 
-**Outcome.** Transfers for the fixed-$r$ bound (Proposition 1221.2);
-transfers conditionally for the claimed growth bounds (deduction 1221.3,
-under the standing of the claim). The
-[[research/erdos_1221/all_sequence_composition|composition page]] instead
-proves the finite-list and planar estimates it uses and composes the
-all-sequence argument without assuming (P), with ratio coefficient $1/200$
-in place of $1/100$. That whole argument remains author-recorded.
+**Outcome.** Proposition 1221.2 transfers the fixed-$r$ bound.
+Deduction 1221.3 transfers the stronger growth bounds with coefficient
+$1/100$ only under (P). The
+[[problems/analysis/E1221/claims/2026_09_08_korsky|completed argument]]
+proves all three mean-normalized divergences without (P), with ratio
+coefficient $1/200$.
 
 ## The span-to-count transfer has no second consumer
 

@@ -1,27 +1,31 @@
 ---
 name: problems/ramsey_theory/E0554/claims/2026_08_01_mysticflounder
-title: mysticflounder's report derives the limit for every n at least 4 from two accepted bounds
+title: McKenna's comparison for every fixed n at least four
 desc: |
-  A research report of 1 August 2026 by the forum user mysticflounder, credited
-  to Claude with an audit by GPT 5.6, derives the limit $0$ for every fixed
-  $n\ge4$. Its inputs are the OpenAI triangle bound and the upper bound of
-  Axenovich et al.
+  Adam McKenna (mysticflounder) derives the zero limit for every fixed
+  $n\ge4$ from the triangle bound of OpenAI and the cycle bound of
+  Axenovich and coauthors. The written deduction is independently reviewed.
 authors:
 - Adam McKenna
-status: claimed
+status: accepted
 claim: proved
 scope: partial
+evidence:
+- reviewed
 published: 2026-08-01
 submitted: 2026-08-01
 links:
-- url: https://gist.github.com/flound1129/e986a2c564c3851b5e8203afd875d150/f72a1eba454efcc1674dfe69de335151c2a7eaa4#file-erdos-554-research-report-md
+- url: https://gist.github.com/flound1129/e986a2c564c3851b5e8203afd875d150/70d5a2ef179a2c1636bdd123294ac878f2bdcfa1#file-research-report-md
   kind: preprint
   date: 2026-08-01
+- url: https://gist.github.com/flound1129/e986a2c564c3851b5e8203afd875d150/f72a1eba454efcc1674dfe69de335151c2a7eaa4#file-erdos-554-research-report-md
+  kind: preprint
+  date: 2026-08-02
 - url: https://www.erdosproblems.com/forum/thread/554#post-8298
   kind: discussion
   date: 2026-08-01
 created: 2026-10-07T10:45:01Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-22T06:38:29Z
 ---
 
 ***
@@ -76,31 +80,49 @@ of $R_k(C_{2n+1})/R_k(K_3)$ as $k\to\infty$ is $0$. Not covered: $n=2$
 and $n=3$, which the report leaves open.
 
 **Depends on.**
-[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|OpenAI 2026]],
-the accepted claim page of Problem 183 recording the lower bound, which the
-report takes as its denominator input; the upper bound is the refereed
-theorem linked above.
+[[problems/ramsey_theory/E0183/claims/2026_10_06_openai|OpenAI's accepted claim for Problem 183]]
+supplies the explicit triangle lower bound in
+[[../library/ramsey_theory/openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/theorem_1_1|Chapter 9, Theorem 1.1 (3)]].
+There is one absolute $c>0$ for all integers $k\ge2$. Divergence of
+the $k$th roots alone would not suffice. The cycle upper bound is
+[[../library/ramsey_theory/axenovich_2025_improved_upper_bound_multicolour_ramsey_number/theorem_1_1|Theorem 1.1 of Axenovich and coauthors]]
+with $\ell=n$ and the same $k$. Both use the least forcing order
+with a palette of $k$ colors.
 
-**Hypotheses.** The report states its result conditionally on the
-correctness of its two inputs, and classifies the OpenAI input as proved
-tentatively on a source-level inspection of the release's Lean files
-without a build or axiom audit. Both inputs are accepted on this wiki:
-the upper bound is refereed, and the lower bound is reviewed on Problem
-183's claim page by the erdosproblems.com curator and through Rob Morris's
-exposition hosted there, from an unrefereed report. The comparison itself
-is elementary.
+**Hypotheses.** Section 4 assumes both bounds. McKenna treats the
+triangle input as tentative after inspecting the Lean source. The
+application here uses its reviewed standing on Problem 183, based
+on T. F. Bloom's credit and Rob Morris's exposition. The unrefereed
+report gives the same bound on 1 August (p. 228) and 6 August 2026
+(p. 230). The cycle result is from a refereed work. Its statement
+was checked in [arXiv:2510.17981v1](https://arxiv.org/pdf/2510.17981v1),
+pp. 1–2. The journal text was unavailable for comparison. Both inputs
+were checked at statement depth for this deduction. The review does
+not establish either external proof.
 
-**AI systems.** The thread post of 1 August 2026 attributes the reduction
-to Claude and says GPT 5.6 audited it adversarially; the report's own method
-line says the Lean bundle was inspected at source level with no build,
-axiom audit, comparator run or adversarial audit. Both statements are
-recorded as the sources give them.
+**Dating.** The [first revision](https://gist.github.com/flound1129/e986a2c564c3851b5e8203afd875d150/70d5a2ef179a2c1636bdd123294ac878f2bdcfa1)
+already contains the comparison in §4, lines 127–164. The
+[reviewed revision](https://gist.github.com/flound1129/e986a2c564c3851b5e8203afd875d150/f72a1eba454efcc1674dfe69de335151c2a7eaa4)
+of 2 August gives the convention in §1, lines 64–74, and the proof
+in §4, lines 201–235.
 
-**Standing.** Claimed. The reply of 2 August 2026 by a coauthor of the
-upper-bound paper agrees that the two papers together dispose of every
-$n\ge4$, up to $n=2$ or $3$; the erdosproblems.com label for the problem is
-OPEN, its commentary (last edited 8 February 2026) does not mention the report,
-and its proof-claim tab is empty, so the thread carries no acceptance. The
-report has no refereed or reviewed version, and nothing on this page is
-independently reviewed; the problem page records the same deduction as
-its own and unreviewed.
+**AI systems.** McKenna's post credits Claude with the reduction
+and reports an adversarial audit by GPT 5.6. The report describes
+the inspection of the Lean bundle separately. It records no build,
+axiom audit, comparator run or adversarial audit of the bundle.
+
+**Standing.** Accepted on 22 December 2026 through Plasma AI's
+[[problems/ramsey_theory/E0554/claims/evidence/verify/fixed_n_ge_four/report|independent written review]]
+and [[problems/ramsey_theory/E0554/claims/evidence/verify/fixed_n_ge_four/grade|grade]].
+The [[problems/ramsey_theory/E0554/claims/evidence/verify/fixed_n_ge_four/_index|evidence record]]
+identifies the [frozen subject](evidence/assets/fixed_n_ge_four/subject.md)
+and confirms the basis for relying on the two external bounds.
+For fixed $n\ge4$ the gap $1/3-1/n$ is at least $1/12$. Each base
+in the comparison is eventually at most $1/2$, giving a ratio at most
+$2^{1-k}$. The threshold may depend on $n$. The acceptance covers
+the written implication and this application only. It gives no result
+for varying $n$ and no formal verification.
+
+The reply of 2 August by a coauthor of the upper-bound paper points
+out the need for both bounds. The forum reply and the reported AI
+audit do not supply the acceptance evidence.

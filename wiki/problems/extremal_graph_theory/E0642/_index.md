@@ -2,14 +2,14 @@
 name: problems/extremal_graph_theory/E0642
 title: Problem 642
 desc: |
-  Asks whether a graph on $n$ vertices in which every cycle has more vertices
-  than chords must have at most a constant times $n$ edges. Three works
-  claim that the ratio of edges to vertices can grow without bound.
+  Among graphs on $n$ vertices in which every cycle has more vertices
+  than chords, the maximum ratio of edges to vertices tends to infinity.
 tags:
 - Graph theory
 - Cycles
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -27,9 +27,9 @@ standing derives from them.
 vertices such that all cycles have more vertices than chords. Is it true that
 $f(n)\ll n$?
 
-**Status.**
+**Status.** No.
 [[problems/extremal_graph_theory/E0642/claims/2026_12_05_phal_gemini|Phal and Gemini]]
-claim that $f(n)/n\to+\infty$, a negative answer.
+prove that $f(n)/n\to+\infty$.
 [[problems/extremal_graph_theory/E0642/claims/2026_12_12_johnson|Johnson]]
 claims the same divergence with an arbitrarily small fixed upper bound
 on the ratio of chords to vertices on every cycle.
@@ -56,20 +56,21 @@ https://www.erdosproblems.com/642.
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/642.lean)
 defines `maxEdges` on simple graphs on `Fin n`. Phal and Gemini's
 `Erdos642.not_erdos_642` negates the proposed linear bound for that
-function. The statement file also links to
+function and `Erdos642.tendsto_maxEdges_div_atTop` gives the limit.
+The statement file also links to
 [Alp Albayrak's formalization](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000062&version=1)
 of the weaker bound $f(n)\ll n^{3/2}$ of [CES96].
 
 ## Current assessment
 
-The gluing argument below gives an extended limit $\Lambda$ for $f(n)/n$.
-All three December 2026 papers claim $\Lambda=+\infty$. Phal and Gemini
-use bipartite graphs whose larger side has arbitrarily large prescribed
-degree. Johnson adapts their construction to limit the chords on paths
-as well as cycles. Wang controls the size of a recursive construction
-and claims an upper bound of the same order as the resulting lower
-bound. The conjectured linear estimate would therefore fail by a factor
-that grows more slowly than the iterated logarithm.
+For each fixed $D>0$, Phal and Gemini give graphs with more than $Dn$
+edges for every sufficiently large $n$, while each cycle has fewer
+chords than vertices. Thus the extended limit $\Lambda$ below is
+$+\infty$. Their proof uses bipartite graphs whose larger side has
+arbitrarily large prescribed degree. Johnson adapts their construction
+and claims a bound on the chords of paths as well as cycles. Wang
+claims matching bounds up to a constant factor. These would give a
+growth rate for $f(n)/n$ slower than the iterated logarithm.
 
 The lower-bound observation below is due to DesmondWeisenberg,
 [comment #8678](https://www.erdosproblems.com/forum/thread/642#post-8678),
@@ -93,17 +94,12 @@ $f(n)\ll n(\log n)^7$. That post is not a dated manuscript, its sketch is
 unreviewed, and a bound weaker than $f(n)\ll n$ settles no instance of the
 question.
 
-The 20 December 2026 reading covered the three papers, the Lean
-statements of the problem and disproof, and the public postings on
-GitHub, Zenodo and arXiv. The proofs have not been independently
-reviewed here and the Lean developments have not been built or replayed.
-
 ## Known Results
 
-### Claimed growth of the edge count
+### Growth of the edge count
 
 - [[../library/extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/theorem_1_1|Phal and Gemini, Theorem 1.1]]
-  (5 December 2026) claims $f(n)/n\to+\infty$. Their
+  (5 December 2026) gives $f(n)/n\to+\infty$. Their
   [[../library/extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/theorem_1_2|Theorem 1.2]]
   claims examples of arbitrarily large girth and average degree.
 - [[../library/extremal_graph_theory/johnson_2026_graphs_unbounded_average_degree_arbitrarily_small_chord_ratios/theorem|Johnson's theorem]]

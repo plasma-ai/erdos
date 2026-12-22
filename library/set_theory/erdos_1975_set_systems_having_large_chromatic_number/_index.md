@@ -5,7 +5,7 @@ desc: |
   chromatic number, with many constructions avoiding prescribed subsystems.
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # set_theory/erdos_1975_set_systems_having_large_chromatic_number
@@ -20,6 +20,10 @@ the integer part of (n-1)^2/4.
 [[set_theory/erdos_1975_set_systems_having_large_chromatic_number/corollary_11_14|corollary_11_14]]: Erdős, Galvin and Hajnal's evaluation under GCH of the least number of
 triples on m points that an aleph_{alpha+1}-chromatic triple system on
 aleph_{alpha+1} points must allow: the integer part of m^2/8.
+
+[[set_theory/erdos_1975_set_systems_having_large_chromatic_number/corollary_9_7|corollary_9_7]]: A fixed edge labeling of a generalized Specker graph makes one color
+class contain edges of every label in each coloring below a cardinal
+threshold.
 
 [[set_theory/erdos_1975_set_systems_having_large_chromatic_number/problem_10|problem_10]]: Erdős, Galvin and Hajnal's problem to characterize the finite triple
 systems contained in every triple system of chromatic number greater than
@@ -114,7 +118,8 @@ bounds by edge density which finite triple systems can be forced.
 (p. 449) asks whether every graph G of chromatic number kappa >= aleph_0
 satisfies P(G, kappa, kappa), which for kappa = aleph_1 is the problem's
 edge-colouring question; the paper leaves it open.
-[[../wiki/problems/set_theory/E1177/_index|#1177]]: Problems 9/D (p. 482) and
+[[../wiki/problems/set_theory/E1177/_index|#1177]]: Corollary 9.7 supplies
+the edge labeling in Li's construction. Problems 9/D (p. 482) and
 10.B (p. 499) ask the problem's second assertion for aleph_1-chromatic triple
 systems on omega_1 and for triple systems of chromatic number greater than
 aleph_0 respectively, 9/E (p. 482) asks whether the classes G_3(kappa) of
@@ -161,6 +166,10 @@ paper poses them as open.
   containing an edge from each edge class. The authors note just before it
   that their proof that some graph on aleph_1 vertices satisfies P(G,
   aleph_1, aleph_1) needs CH.
+- [[set_theory/erdos_1975_set_systems_having_large_chromatic_number/corollary_9_7|Corollary 9.7]]
+  (p. 461) gives a labeling of a generalized Specker graph such that
+  one vertex color sees all edge labels whenever the palette has size
+  below the stated threshold.
 - [[set_theory/erdos_1975_set_systems_having_large_chromatic_number/corollary_10_7|Corollary 10.7]]
   (p. 469): if 2^{aleph_alpha} = aleph_{alpha+1}, then h_3(n, alpha) is the
   integer part of (n-1)^2/4.

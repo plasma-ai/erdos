@@ -3,7 +3,7 @@ name: problems/ramsey_theory/E1183/evidence/verify/union_closed
 title: Whole-proof record for the union-closed-family bounds
 desc: A distinct PASS grade covers eight precise F and F_k conclusions; lower bounds have no unread theorem premise, while upper bounds retain Sauer–Shelah as an explicit external premise.
 created: 2026-10-15T23:59:17Z
-updated: 2026-12-04T01:48:50Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Whole-proof record for the union-closed-family bounds
@@ -23,9 +23,11 @@ Corollary 1.3 of Deep Bhattacharjee, Priyabrata Mandal and Ushashi Bhattacharya,
 [arXiv:2610.02833v1](https://arxiv.org/abs/2610.02833v1).
 The report's verdict is **refutation-failed** for all eight precise conclusions;
 the separate grade is **PASS** for all eight and the report as a whole.
-The [source claim](../../../claims/2026_09_30_bhattacharjee_mandal_bhattacharya.md)
-remains pending catalog acceptance. No formal execution or original-PDF fidelity
-is certified, and the sublattice quantity $f$ is outside the examination.
+The [claim page](../../../claims/2026_09_30_bhattacharjee_mandal_bhattacharya.md)
+records Plasma AI's acceptance of the written proof of the two growth
+assertions, with finite Sauer–Shelah as a premise of the upper bound.
+No formal execution or original-PDF fidelity is certified, and the
+sublattice quantity $f$ is outside the examination.
 
 ## Scope and composition
 

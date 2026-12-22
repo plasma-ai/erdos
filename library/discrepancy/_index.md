@@ -3,7 +3,7 @@ name: discrepancy
 title: "Discrepancy"
 desc: "Sources filed under Discrepancy, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 # Discrepancy
@@ -91,6 +91,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/discrepancy/E0176/_index|E0176]]
   - [[../wiki/problems/discrepancy/E0177/_index|E0177]]
   - [[../wiki/problems/discrepancy/E0178/_index|E0178]]
+- [[additive_combinatorics/openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers/_index|openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers]]
+  - [[../wiki/problems/discrepancy/E0176/_index|E0176]]
 - [[analysis/erdos_1949_strong_law_large_numbers/_index|erdos_1949_strong_law_large_numbers]]
   - [[../wiki/problems/discrepancy/E0995/_index|E0995]]
 - [[analysis/ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike/_index|ho_2026_counterexamples_lacunary_dilates_via_dyadic_spike]]

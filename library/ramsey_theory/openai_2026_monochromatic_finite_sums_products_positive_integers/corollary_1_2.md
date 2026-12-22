@@ -6,7 +6,7 @@ desc: |
   chosen with its subset sums distinct, its subset products distinct, and the
   two families sharing only the elements, 2(2^m - 1) - m numbers of one color.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-12-22T05:33:55Z
 ---
 
 ***
@@ -40,8 +40,10 @@ records the provenance and the release's attestations.
 
 **Read depth.** Claims checked: the statement was read clause by clause in
 the TeX source, and the half-page proof was read for its structure; its
-steps are elementary but were not checked here. The corollary inherits the
-unverified standing of Theorem 1.1. Nothing here is independently reviewed.
+steps remain unchecked. The
+[[ramsey_theory/xu_2026_hindman_sums_products_lean_4/evidence/verify/statement_fidelity/report|statement review]]
+identifies the extra conclusions here about counts and intersection.
+It leaves their proof outside the review.
 
 ## Proof pointer
 
@@ -58,14 +60,12 @@ equals a product only when both are the singleton $a_j$.
 ## Dependencies
 
 Theorem 1.1 of the manuscript (its separation clause) and elementary
-comparisons; no external result. Theorem 1.1 is unverified here.
+comparisons. The separation clause remains unverified here.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: a claimed stronger form
-  of the problem's conclusion, showing the claimed monochromatic
-  configurations can be taken nondegenerate (no coincidences among the sums
-  and products other than the elements themselves), so that the problem's
-  "sums and products of distinct elements" are $2(2^m-1)-m$ distinct numbers.
-  It rests entirely on Theorem 1.1, unverified here; the page's status rests
-  on acceptance evidence.
+- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]] requires distinct
+  inputs. This corollary asks in addition for $2(2^m-1)-m$ distinct
+  outputs in one color. The
+  [[ramsey_theory/xu_2026_hindman_sums_products_lean_4/hindman_finite_sums_products|verified Lean theorem]]
+  does not specify these counts or the intersection.

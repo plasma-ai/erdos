@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T08:36:08Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # problems/graph_coloring/E0736/claims
@@ -18,7 +18,8 @@ some graph of chromatic number $\aleph_1$ has no graph of chromatic number
 above $\aleph_2$ whose finite subgraphs all occur in it. So a yes answer is
 unprovable.
 
-[[problems/graph_coloring/E0736/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|2026_11_11_howe_huffman_kohlmeyer_kruer]]: The authors claim a counterexample in ZFC at $m=(2^{\aleph_0})^+$,
-using finite colorings that exclude short monochromatic odd walks.
+[[problems/graph_coloring/E0736/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|2026_11_11_howe_huffman_kohlmeyer_kruer]]: Howe, Huffman, Kohlmeyer and Kruer construct a graph of chromatic
+number $\aleph_1$ that rules out all $m>2^{\aleph_0}$. They formalize
+the continuum bound and the negative answer in Lean.
 
 ***

@@ -2,17 +2,18 @@
 name: problems/polynomials/E0522
 title: Problem 522
 desc: |
-  Asks whether the number $R_n$ of roots in the closed unit disc of a random
-  degree-$n$ polynomial with independent uniform $\pm 1$ coefficients satisfies
-  $R_n/(n/2)\to 1$ almost surely.
+  For successive polynomials from one sequence of independent uniform signs,
+  Chojecki proves that almost surely the closed unit disk contains
+  $n/2+O_\omega(n^{399/400})$ roots counted with multiplicity.
 tags:
 - Analysis
 - Polynomials
 - Probability
 status: claimed
 claim: proved
+erdosproblems_label: open (Lean)
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 522
@@ -36,31 +37,21 @@ $$
 
 almost surely?
 
-**Status.** Claimed: five pending full claims, described below, assert the
-answer yes. The erdosproblems.com label was OPEN (LEAN) on 2026-10-06 (page last
-edited 06 December 2025). erdosproblems.com derives this label from the
-community database. On 2026-09-26 the database recorded a Lean formalization of
-a claimed proof (pull request 448 of teorth/erdosproblems, merged that day).
-That record sets the formal status to Lean and leaves the informal status open
-until a human reader has digested the proof. So a machine-checked proof is
-recorded, and no human review has accepted it. The erdosproblems.com remarks
-cite Yakir's in-probability result [Ya21] as the progress.
+**Status.** For partial sums of one sequence of independent uniform signs,
+[[problems/polynomials/E0522/claims/2026_04_20_chojecki|Przemek Chojecki]]
+proves the strong law in the revision posted on 27 April 2026.
+Counting roots with multiplicity, including those on the unit circle,
+he obtains $R_n=n/2+O_\omega(n^{399/400})$ almost surely. The question
+specifies the law at each degree but leaves open how the coefficients
+at different degrees are related. The proof uses the same first $n+1$
+signs at degree $n$ and every higher degree.
 
-The derived standing is `claimed`/`proved`. Five pending full claims, none
-accepted, assert that $R_n/(n/2)\to1$ almost surely for $\{-1,1\}$ coefficients.
-Two are the notes on
-[[problems/polynomials/E0522/claims/2026_04_20_chojecki|Chojecki 2026]] and
-[[problems/polynomials/E0522/claims/2026_04_28_kwon_zou|Kwon–Zou 2026]], posted
-on the thread in April 2026. The third is the Lean proof credited to Colin
-Snyder of Star Fleet Math and hosted in the lean-proofs repository on 2026-07-23
-([[problems/polynomials/E0522/claims/2026_07_23_snyder|Snyder 2026]]). The last
-two are the Lean-backed claims of September 2026.
-[[problems/polynomials/E0522/claims/2026_09_25_kawada|Kawada 2026]] is the
-formalization the database recorded, with a Zenodo preprint and a revised
-arXiv version, and it is the one claim on the erdosproblems.com proof-claims
-tab. [[problems/polynomials/E0522/claims/2026_09_25_kitamura|Kitamura 2026]] is
-a Lean proof of both coefficient readings, linked by formal-conjectures. None is
-refereed, independently reviewed, or built or audited here.
+The erdosproblems.com label was OPEN (LEAN) on 6 October 2026. The
+community database recorded
+[[problems/polynomials/E0522/claims/2026_09_25_kawada|Kawada's formalization]]
+on 26 September (pull request 448 of teorth/erdosproblems), leaving
+the informal status open pending human review. This was the sole claim
+on the erdosproblems.com proof-claims tab.
 
 **Source.** [erdosproblems.com/522](https://www.erdosproblems.com/522), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #522,
@@ -88,78 +79,95 @@ Nothing was built or fidelity-audited here.
 
 ## Current assessment
 
-The question, as erdosproblems.com states it, asks whether the number $R_n$ of
-roots of the degree-$n$ partial polynomial in the closed unit disk satisfies
-$R_n/(n/2)\to1$ almost surely, for one infinite sequence of independent
-uniform signs; erdosproblems.com records the same ambiguity between $\{-1,1\}$
-and $\{0,1\}$ coefficients as for Problem 521, and the thread's reading of
-[Er61, p. 252] is that Erdős asked for the strong law, with the
-in-probability form as a separate weaker question. Yakir [Ya21] proved the
-weaker form, $R_n=n/2+O(n^{9/10})$ with probability tending to one. The
-strong law is claimed five times. Four routes share Jensen's formula and
-differ afterwards: Chojecki's note (April 2026, AI-generated, revised after
-a reader found an error) through the Nazarov–Nishry–Sodin logarithmic
-integrability theorem and a central-limit argument for angle averages, with
-a power saving; Kwon and Zou's note (April 2026, AI-assisted) through a
-fourth-moment estimate for logarithmic integrals, with the rate
-$n^{7/8+\delta}$; Kawada's preprint (September 2026) through concentration
-at fixed degrees along the subsequence $j^8$ and Rouché's theorem in
-between, giving an almost-sure radial law for disks of radius $1+x/n$ and
-the rate $O(n/\log n)$, all stated to be formalized in Lean, and its revised
-arXiv version (October 2026), which bridges the degrees between the sparse
-ones by logarithmic integrability instead and derives the answer from a
-tail bound at each fixed degree, proved through the argument principle,
-with the rate $O(n^{3/4}\sqrt{\log n})$; and Kitamura's Lean development
-(September 2026, AI-assisted), with an AI-generated proof outline in its README
-and no manuscript, which proves the formal-conjectures statements for both
-coefficient readings and so also settles the $\{0,1\}$ reading. The fifth is a
-Lean development credited to Colin Snyder of Star Fleet Math, hosted in the
-lean-proofs repository on 2026-07-23 with no write-up and announced nowhere on
-erdosproblems.com, whose final theorem is derived from a moment bound for radial
-cosine sums and whose route this wiki does not trace beyond its section names.
-Letwin announced on the thread in April 2026 a more general paper that would
-imply the problem, and mentioned a separate paper of Michelen and Yakir; neither
-has appeared. No claim has been checked by a named reader on the thread beyond
-the aborted check of Chojecki's first note, no refereed version exists, and this
-wiki has not checked any of the proofs.
+The erdosproblems.com discussion reads [Er61, p. 252] as asking separately
+for almost-sure convergence and for convergence in probability. Yakir
+[Ya21] proved the latter. In (V.2.2) Erdős counts roots of successive
+partial sums of one series. He introduces $\epsilon_k=\pm1$ but also
+uses $\epsilon_k(t)$ for the digits of a binary expansion. As for
+Problem 521, the erdosproblems.com remarks note the ambiguity between
+$\{-1,1\}$ and $\{0,1\}$. The statement above specifies $\{-1,1\}$.
+The written review leaves the $\{0,1\}$ variant, other ways of
+coupling the degrees and counts of distinct locations outside its scope.
 
-Search scope: the erdosproblems.com problem page as exported (last edited 06
-December 2025), its discussion thread (25 comments, read 2026-10-07) and
-proof-claims tab, the community database entry (open, formal status Lean,
-2026-09-26), the formal-conjectures file and the two pull requests that
-tagged it, the GitHub repositories and notes linked from the thread, the
-lean-proofs repository's index, arXiv author searches for Letwin, Michelen
-and Yakir (no paper on this problem), and an arXiv search for "Erdős" over
-submissions from 25 September 2026, which found Kawada's revised preprint;
-no OpenAI release item names this problem. MathSciNet and zbMATH were not
-searched and X was not used.
+**From sparse degrees to all degrees.** In
+[[../library/polynomials/chojecki_2026_strong_law_roots_random_littlewood_polynomials/theorem_1_1|Theorem 1.1]],
+Chojecki controls smooth angular averages by a Gaussian comparison
+at degrees $m=j^4$. The exceptional probabilities are summable over
+$j$. Sharing the signs on the first $m+1$ coefficients then gives a
+deterministic estimate throughout $m\le n<(j+1)^4$. The logarithmic
+moment bound of Nazarov, Nishry and Sodin, checked at statement depth,
+controls the error from removing a smooth cutoff.
+
+The resulting logarithmic means at radii $1-n^{-401/400}$, $1$ and
+$(1-n^{-401/400})^{-1}$ give lower and upper bounds by Jensen's
+formula. A root on the unit circle contributes to the right derivative
+at log radius zero. This is why the reciprocal polynomial counts only
+strictly interior roots in the upper bound. On one event of probability
+one the relative error is $O_\omega(n^{-1/400})$ for all sufficiently
+large degrees.
+
+**Other routes.** Kwon and Zou use a fourth moment of logarithmic
+integrals. Kawada's September preprint uses concentration along $j^8$
+and Rouché's theorem between these degrees. The October arXiv version
+uses logarithmic integrability for the radial law and a tail bound
+from the argument principle for the question here. In Theorem 1.6
+Kawada claims that $\lvert R_n-n/2\rvert>An^{3/4}\sqrt{\log(n+2)}$
+has probability $O(n^{-3})$ for some constant $A$. Summing over
+all degrees would give the strong law for any dependence between
+degrees, including fresh independent signs at each degree.
+
+The Lean developments of Kitamura and Snyder have no accompanying
+manuscript. Kitamura's README gives an AI-generated proof outline.
+Snyder's closing theorem uses a moment bound for radial cosine sums.
+These four claims have no part in the review of Chojecki's proof.
+
+**Search scope.** The October 2026 search covered the erdosproblems.com
+problem page (last edited 6 December 2025), discussion thread (25 comments,
+read 7 October) and proof-claims tab. It included the community database
+entry of 26 September, the formal-conjectures file and two pull requests,
+the GitHub repositories and notes linked from the thread, and the index
+of the lean-proofs repository. In April 2026 Brayden Letwin announced
+more general work and mentioned work by Marcus Michelen and Oren Yakir.
+An arXiv author search found neither paper. A search for “Erdős” over
+arXiv submissions from 25 September found Kawada's revised preprint.
+No OpenAI release item named this problem. The search did not cover
+MathSciNet, zbMATH or X. The independent written review of 22 December
+2026 covers Chojecki's revision alone.
 
 ## Known Results
 
-- [Ya21]: $R_n/(n/2)\to1$ in probability, more precisely
-  $\mathbb{P}(\lvert R_n-n/2\rvert\ge n^{9/10})\to0$; the weaker question
-  Erdős also asked, which also appears in Hayman's collection [Ha67].
-- Claimed, not accepted: $R_n/(n/2)\to1$ almost surely for $\{-1,1\}$
-  coefficients, on
-  [[problems/polynomials/E0522/claims/2026_04_20_chojecki|Chojecki 2026]]
-  (with $R_n=n/2+O_\omega(n^{399/400})$),
-  [[problems/polynomials/E0522/claims/2026_04_28_kwon_zou|Kwon–Zou 2026]]
-  (with $R_n=n/2+O(n^{7/8+\delta})$),
-  [[problems/polynomials/E0522/claims/2026_07_23_snyder|Snyder 2026]] (a
-  Lean proof hosted on 2026-07-23, credited to Colin Snyder of Star Fleet
-  Math, with no write-up),
-  [[problems/polynomials/E0522/claims/2026_09_25_kawada|Kawada 2026]] (with
-  the radial law $\nu_n(1+x/n)/n\to\frac12(1+\coth x-1/x)$ uniformly on
-  compact sets, the rate $O(n/\log n)$, and the same laws for Steinhaus,
-  Gaussian and bounded symmetric coefficients, formalized in Lean; its
-  revised arXiv version gives the law with the rate $O(n^{-1/34}(\log n)^{7/2})$
-  on each interval $\lvert x\rvert\le A$, the constant depending on $A$, uniform
-  convergence on the whole line with no rate, and
-  $\nu_n(1)=n/2+O(n^{3/4}\sqrt{\log n})$ for signs) and
-  [[problems/polynomials/E0522/claims/2026_09_25_kitamura|Kitamura 2026]] (a
-  Lean proof, which also proves the $\{0,1\}$ reading).
-- Earlier postings: the erdosproblems.com remarks and the thread record no other
-  result on the almost-sure question before April 2026.
+- [[../library/polynomials/yakir_2021_approximately_half_roots_random_littlewood_polynomial/theorem_1|Yakir]] [Ya21]
+  counts $m$ coefficients in degree $m-1$. Theorem 1 puts the disk
+  count within $m^{9/10}$ of $m/2$ with probability tending to one.
+  Taking $m=n+1$ gives convergence in probability, the weaker question
+  also recorded in Hayman's collection [Ha67]. For an open-disk count
+  one can pass to the closed disk by subtracting the open-disk count
+  of the reversed polynomial from $n$. The signs have the same law in
+  reverse order at each fixed degree.
+- [[problems/polynomials/E0522/claims/2026_04_20_chojecki|Chojecki 2026]]
+  proves $R_n=n/2+O_\omega(n^{399/400})$ almost surely for the
+  successive partial sums of one sign sequence.
+- The erdosproblems.com remarks and discussion record no earlier result
+  on the almost-sure question before April 2026.
+
+### Other claims
+
+- [[problems/polynomials/E0522/claims/2026_04_28_kwon_zou|Kwon–Zou 2026]]
+  claim $R_n=n/2+O(n^{7/8+\delta})$ almost surely for every $\delta>0$.
+- [[problems/polynomials/E0522/claims/2026_07_23_snyder|Snyder 2026]]
+  is a Lean proof credited to Colin Snyder of Star Fleet Math, hosted
+  on 23 July 2026.
+- [[problems/polynomials/E0522/claims/2026_09_25_kawada|Kawada 2026]]
+  claims the radial law $\nu_n(1+x/n)/n\to\frac12(1+\coth x-1/x)$
+  uniformly on compact sets, with the continuous value at zero and
+  count error $O(n/\log n)$ there. The preprint reports formalization
+  in Lean, including results for Steinhaus, Gaussian and bounded
+  symmetric coefficients. The revised arXiv version gives rate
+  $O_A(n^{-1/34}(\log n)^{7/2})$ on each interval $\lvert x\rvert\le A$,
+  uniform convergence on the whole line with no rate, and
+  $\nu_n(1)=n/2+O(n^{3/4}\sqrt{\log n})$ for signs.
+- [[problems/polynomials/E0522/claims/2026_09_25_kitamura|Kitamura 2026]]
+  gives a Lean development also covering the $\{0,1\}$ reading.
 
 <!-- BEGIN problem library links -->
 
@@ -168,6 +176,8 @@ searched and X was not used.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/polynomials/chojecki_2026_strong_law_roots_random_littlewood_polynomials/_index|chojecki_2026_strong_law_roots_random_littlewood_polynomials]]
+- [[../library/polynomials/chojecki_2026_strong_law_roots_random_littlewood_polynomials/theorem_1_1|chojecki_2026_strong_law_roots_random_littlewood_polynomials / theorem_1_1]]
 - [[../library/polynomials/hayman_lingham_2018_research_problems_function_theory/_index|hayman_lingham_2018_research_problems_function_theory]]
 - [[../library/polynomials/hayman_lingham_2018_research_problems_function_theory/problem_4_15|hayman_lingham_2018_research_problems_function_theory / problem_4_15]]
 - [[../library/polynomials/yakir_2021_approximately_half_roots_random_littlewood_polynomial/_index|yakir_2021_approximately_half_roots_random_littlewood_polynomial]]

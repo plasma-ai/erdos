@@ -2,11 +2,11 @@
 name: discrete_geometry/zhao_2026_jsp_000694_formalization/erdos_838_parts_ii
 title: "Erdos838.erdos_838.parts.ii on convergence"
 desc: |
-  Zhao's Lean theorem states that the logarithm of the minimum number
-  of convex subsets, divided by the square of the logarithm of the
-  number of points, has a real limit.
+  Zhao proves that the logarithm of the minimum number of convex
+  subsets, divided by the square of the logarithm of the number of
+  points, has a real limit.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T03:53:47Z
 ---
 
 ***
@@ -30,11 +30,17 @@ $$
 for the normalized logarithm of the minimum cup and cap product, subtracts
 a difference tending to zero, then changes from base two to natural logs.
 
-**Read status.** Claims checked against `JSP694/Defs.lean`, lines 30–60,
-and `JSP694/Main.lean`, lines 596–624. The definitions and conclusion were
-compared with the
+**Read status.** Proof verified for part (ii). The
+[[discrete_geometry/zhao_2026_jsp_000694_formalization/evidence/verify/replay_receipt|kernel replay]]
+and
+[[discrete_geometry/zhao_2026_jsp_000694_formalization/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 cover the limit along all natural numbers. The
+review checks that the infimum is attained and equals the greatest
+guaranteed count. Positivity follows from the separate
+[[discrete_geometry/zhao_2026_jsp_000694_formalization/c_star_pos_and_bounds|lower bound]].
+The definitions in `JSP694/Defs.lean`, lines 30–60, and the conclusion
+in `JSP694/Main.lean`, lines 622–624, were also compared with the
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/838.lean).
-No build or replay was performed here.
 
 **Bears on.**
 

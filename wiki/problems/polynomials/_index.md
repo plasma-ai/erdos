@@ -5,16 +5,16 @@ desc: |
   Extremal and approximation problems for polynomials, including coefficient
   and norm bounds, zero distribution, and random polynomials.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-12T00:09:36Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # Polynomials
 
 [[problems/_index|..]]
 
-[[problems/polynomials/E0114/_index|E0114/]]: Asks whether, among monic complex
-polynomials $p$ of degree $n$, the length of the curve $\{z:|p(z)|=1\}$ is
-maximized by $z^n-1$.
+[[problems/polynomials/E0114/_index|E0114/]]: Among monic complex polynomials of
+degree $n\ge1$, $z^n-1$ maximizes the length of the unit lemniscate. The
+maximizer is unique up to translation and rotation.
 
 [[problems/polynomials/E0115/_index|E0115/]]: Asks whether a monic polynomial
 $p$ of degree $n$ with $\{z:|p(z)|\le1\}$ connected has
@@ -45,17 +45,18 @@ and every $P(z)=\sum_{k=1}^n a_kz^k$ with all $\lvert a_k\rvert=1$.
 terms in $P(x)^2$, over $P\in\mathbb{Q}[x]$ with exactly $k$ nonzero terms,
 tends to infinity as $k\to\infty$.
 
-[[problems/polynomials/E0509/_index|E0509/]]: Asks whether, for every monic
-nonconstant $f\in\mathbb{C}[z]$, the set $\{z:\lvert f(z)\rvert\le 1\}$ can be
-covered by circles whose radii sum to at most $2$.
+[[problems/polynomials/E0509/_index|E0509/]]: For a monic complex polynomial $f$
+of degree $n\ge1$, at most $n$ closed disks of total radius at most $2$ cover
+$\{z:|f(z)|\le1\}$. No smaller constant works for all degrees.
 
 [[problems/polynomials/E0521/_index|E0521/]]: Asks whether the number $R_n$ of
 real roots of a random degree-$n$ polynomial with independent uniform $\pm 1$
 coefficients satisfies $R_n/\log n\to 2/\pi$ almost surely.
 
-[[problems/polynomials/E0522/_index|E0522/]]: Asks whether the number $R_n$ of
-roots in the closed unit disc of a random degree-$n$ polynomial with independent
-uniform $\pm 1$ coefficients satisfies $R_n/(n/2)\to 1$ almost surely.
+[[problems/polynomials/E0522/_index|E0522/]]: For successive polynomials from
+one sequence of independent uniform signs, Chojecki proves that almost surely
+the closed unit disk contains $n/2+O_\omega(n^{399/400})$ roots counted with
+multiplicity.
 
 [[problems/polynomials/E0523/_index|E0523/]]: Asks whether some $C>0$ makes the
 maximum on $\lvert z\rvert=1$ of a random degree-$n$ polynomial with independent
@@ -75,14 +76,14 @@ z\rvert=1}\lvert f(z)\rvert$ behaves.
 nonconstant $f\in\mathbb{Z}[x]$ with $f(n)\ge 1$ for large $n$, there is a
 constant $c=c(f)>0$ with $\sum_{n\le X}\tau(f(n))\sim cX\log X$.
 
-[[problems/polynomials/E1039/_index|E1039/]]: Asks how $\rho(f)$, the radius of
-the largest disc inside $\{z:\lvert f(z)\rvert<1\}$, behaves for monic $f$ of
-degree $n$ with all roots in the closed unit disc, and whether $\rho(f)\gg 1/n$
-always holds.
+[[problems/polynomials/E1039/_index|E1039/]]: Among monic degree $n$ polynomials
+with all zeros in the closed unit disk, the infimum of the inradius of
+$\{|f|<1\}$ is $(\pi/2+o(1))/n$. With a zero as center the largest guaranteed
+radius is $2^{1/n}-1$.
 
-[[problems/polynomials/E1041/_index|E1041/]]: Asks whether every monic
-polynomial $f$ with all roots in the open unit disc has a path of length less
-than $2$ inside $\{z:\lvert f(z)\rvert<1\}$ joining two of its roots.
+[[problems/polynomials/E1041/_index|E1041/]]: In ani's monic degree-seven
+example all roots lie in the open unit disk, yet every path in $\{|f|<1\}$
+joining two distinct roots has length greater than $2$.
 
 [[problems/polynomials/E1114/_index|E1114/]]: Asserts that if the roots
 $a_0<\cdots<a_n$ of a real polynomial $f$ form an arithmetic progression, then
@@ -119,15 +120,15 @@ makes every polynomial $P$ of large degree $n$ with coefficients $\pm 1$ have
 $\max_{\lvert z\rvert=1}\lvert P(z)\rvert>(1+c)\sqrt{n}$; answered no by the
 OpenAI release's construction of 2026-09-23.
 
-[[problems/polynomials/E1151/_index|E1151/]]: Asks for a proof that, with
-Chebyshev nodes, every closed $A\subseteq[-1,1]$ is the set of limit points of
-$\mathcal{L}^nf(x)$ for some continuous $f$, where $\mathcal{L}^nf$ is the
-Lagrange interpolation polynomial of degree $n-1$.
+[[problems/polynomials/E1151/_index|E1151/]]: At each fixed $x_0=\cos(\pi p/q)$
+with $p,q$ odd, every closed subset of $[-1,1]$ occurs as the set of finite
+limits along subsequences of Lagrange interpolants at Chebyshev roots for some
+continuous function.
 
-[[problems/polynomials/E1152/_index|E1152/]]: Asks whether, for any array of
-distinct nodes in $[-1,1]$ and any $\epsilon(n)\to 0$, some continuous $f$ makes
-every sequence of interpolants $p_n$ of $f$ with $\deg p_n<(1+\epsilon(n))n$
-fail to converge to $f(x)$ for almost all $x$.
+[[problems/polynomials/E1152/_index|E1152/]]: For any array of distinct nodes in
+$[-1,1]$ and any nonnegative integer excess $r_n=o(n)$, some continuous $f$
+makes every sequence of interpolants of degree at most $n+r_n$ unbounded almost
+everywhere.
 
 [[problems/polynomials/E1153/_index|E1153/]]: Asks whether, for fixed $-1\le
 a<b\le 1$, the sum $\lambda(x)=\sum_k\lvert l_k(x)\rvert$ of the fundamental

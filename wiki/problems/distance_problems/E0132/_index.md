@@ -2,16 +2,16 @@
 name: problems/distance_problems/E0132
 title: Problem 132
 desc: |
-  Asks whether any $n\ge5$ points in the plane determine two distances that each
-  occur between at most $n$ pairs, and whether the number of such distances
-  tends to infinity with $n$.
+  Any $n\ge5$ points in the plane determine at least two distances that
+  each occur between at most $n$ pairs. The minimum number of such
+  distances tends to infinity with $n$.
 tags:
 - Distances
-status: claimed
+status: solved
 claim: proved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 132
@@ -38,9 +38,9 @@ substantive failure is at $n=4$: two unit equilateral triangles sharing an edge
 (a rhombus) give five pairs at distance $1$ and one pair at distance $\sqrt3$,
 so only the diameter occurs between at most $4$ pairs. For $n\le3$ the failure
 is degenerate: one point determines no distance, two points one, and an
-equilateral triangle one. No failure is recorded for any $n\ge5$, so these are
-boundary failures. The change inserts "$\geq 5$" after "a set of $n$"; nothing
-else changes, and the second question, which concerns large $n$, is unaffected.
+equilateral triangle one. The threshold $n=5$ is sharp. The change
+inserts "$\geq 5$" after "a set of $n$" and leaves the second question,
+which concerns large $n$, unaffected.
 The form is the poser's own. Erdős and Fishburn [ErFi95] (Section 5, pp.
 145-146) note that the second diagram of their Fig. 1 (p. 143), this rhombus,
 has every distance below the diameter occurring more than $n$ times, attribute
@@ -73,12 +73,11 @@ settle it. The counterexample at $n=4$ is recorded by the curator, by [CDL25]
 and in [ErFi95] itself; it settles no instance of the modified Statement and
 counts for nothing. The problem's standing judges the modified Statement.
 
-**Status.** Jiacheng Shi
-[[problems/distance_problems/E0132/claims/2026_12_13_shi|claims both conclusions]]
-of the modified Statement. Dwij Mehta also claims
-divergence, and Cinna Davis claims a power lower bound. A separate claim
-by Nguyễn Nhật Thanh for the first question relies on a disputed energy
-estimate.
+**Status.** Yes to both questions of the modified Statement.
+[[problems/distance_problems/E0132/claims/2026_12_13_shi|Jiacheng Shi]]
+proved that every planar set of $n\ge5$ points determines at least two
+rare distances and that the minimum number tends to infinity with $n$.
+The four-point rhombus rules out the unrestricted first assertion.
 
 **Source.** [erdosproblems.com/132](https://www.erdosproblems.com/132), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #132,
@@ -102,11 +101,11 @@ https://www.erdosproblems.com/132.
 - [HoPa34] Hopf, H. and Pannwitz, E., Aufgabe 167. Jber. Deutsch. Math. Verein.
   (1934), 114.
 
-**Formalization.** Dwij Mehta's
+**Formalization.** Shi's
+[[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/main|Lean proof]]
+gives the two results separately and together. Dwij Mehta's
 [[../library/distance_problems/mehta_2026_number_rare_distances_grows_without_bound/erdos_132_parts_ii|Lean development]]
-states the limit. Jiacheng Shi's
-[[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/main|Lean development]]
-states both conclusions. Formalizations of special cases are noted below.
+states the limit. Formalizations of special cases are noted below.
 
 ## Current assessment
 
@@ -116,21 +115,20 @@ for every $n\ge5$. The rhombus in the Notes explains the threshold.
 The second asks whether the minimum count tends to infinity.
 
 [[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/theorem_1_1|Shi's Theorem 1.1]]
-claims a rare distance below the diameter. Its proof compares the gaps
-between the three largest distances. For divergence,
+gives a rare distance below the diameter. The proof compares the gaps
+between the three largest distances.
 [[../library/distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/theorem_1_2|Shi's Theorem 1.2]]
-uses incidence bounds on convex chains. In a separate argument,
+uses incidence bounds on convex chains to prove divergence. For each
+$k\ge1$ a single threshold works for all sets of all larger sizes.
+The theorem gives no rate of growth.
+
+In a separate argument,
 [[../library/distance_problems/mehta_2026_number_rare_distances_grows_without_bound/theorem_1|Mehta's Theorem 1]]
 counts pairs at large distances within a fixed number of outer convex
 layers.
 [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_132|Davis's power bound]]
 would give at least $c n^{1/32768}$ rare distances for all sufficiently
 large $n$ and some absolute $c>0$.
-
-The search covered arXiv, author pages, the erdosproblems.com discussion
-and proof claims, research announcements, Zenodo, GitHub, Palomar and
-the erdosproblems.ai discussion. The new statements were read without
-independent proof verification, computational reproduction or Lean replay.
 
 ## Known Results
 
@@ -236,19 +234,19 @@ claimed the
 [[../library/distance_problems/radoff_2026_two_rare_distances_among_eleven_points_plane/theorem|case $n=11$]]
 by exact computation without Wei's classification.
 
-Shi reports a proof of divergence in a 1 December submission for a
-restricted question.
+Shi's 1 December submission for a restricted question already states
+the unrestricted limit.
 [[problems/distance_problems/E0132/claims/2026_12_02_mehta|Mehta's preprint]]
 is dated 2 December. On 11 December
 [[problems/distance_problems/E0132/claims/2026_12_11_davis|Davis]]
 claimed a rate by counting edges across many distance graphs together.
-[[problems/distance_problems/E0132/claims/2026_12_13_shi|Shi's combined claim]]
+[[problems/distance_problems/E0132/claims/2026_12_13_shi|Shi's combined proof]]
 of 13 December covers both questions without additional hypotheses.
 
 ## Research
 
 [[research/erdos_132/_index|Research guide for Problem 132]]
-records the current arguments, their scope, and the remaining gap.
+records the approaches tried here and their limitations.
 
 <!-- BEGIN problem library links -->
 

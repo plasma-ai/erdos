@@ -2,14 +2,16 @@
 name: problems/integer_sequences/E0455
 title: Problem 455
 desc: |
-  Asks whether every sequence of primes $q_1<q_2<\cdots$ with non-decreasing
-  gaps must satisfy $q_n/n^2\to\infty$.
+  Every increasing prime sequence with nondecreasing gaps satisfies
+  $q_n/n^2\to\infty$. Howe, Huffman, Kohlmeyer and Kruer give a
+  uniform lower bound for finite lists.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # Problem 455
@@ -33,12 +35,22 @@ $$
 \lim_n \frac{q_n}{n^2}=\infty?
 $$
 
-**Status.**
+**Status.** Yes.
 [[problems/integer_sequences/E0455/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim the limit is infinite. For a sequence indexed from zero they claim
-$q_N>N^2(\log\log N)^{1/16}$ for all sufficiently large $N$, uniformly
-in the sequence.
+give $q_N>N^2(\log\log N)^{1/16}$ for all sufficiently large $N$,
+uniformly over lists $q_0<\cdots<q_N$ with nondecreasing gaps.
+Applying this to the first $n$ terms with $N=n-1$ gives
 
+$$
+\frac{q_n}{n^2}>
+\left(1-\frac1n\right)^2(\log\log(n-1))^{1/16}\to\infty.
+$$
+
+The written proof here uses
+[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|Alpöge's Dirichlet nonvanishing theorem]]
+in Lemma 6.
+
+**Earlier bounds.**
 [[problems/integer_sequences/E0455/claims/1976_01_01_richter|Richter]]
 proved $\liminf q_n/n^2>0.352$ [Ri76]. Erdős and Graham [ErGr80, p. 91]
 cite positivity of the liminf. For the same ratio,
@@ -76,6 +88,9 @@ https://www.erdosproblems.com/455.
   (1980); the question, with Richter's $\liminf q_n/n^2>0$, on printed p. 91,
   the erdosproblems.com source key. Library home:
   [[../library/number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]].
+- [HHKK26] W. Howe, G. Huffman, J. Kohlmeyer and L. Kruer,
+  [[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/_index|Superquadratic growth of sequences of primes with nondecreasing gaps]].
+  Hexagon 2612.03252v1, 17 December 2026.
 
 **Formalization.** The file
 [`ErdosProblems/455.lean`](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc/FormalConjectures/ErdosProblems/455.lean)
@@ -84,18 +99,32 @@ states the question as `erdos_455` under `category research open` and
 Richter's bound as `erdos_455.variants.liminf`, $\liminf q_n/n^2>0.352$ in
 $[0,\infty]$, under `category research solved`. Both bodies are `sorry`.
 Lin claims a Lean proof of the `liminf` variant and a sharper bound.
-Howe and coauthors claim Lean proofs
-of the limit and the uniform finite estimate.
+Howe and coauthors claim Lean proofs of the limit and the uniform
+finite estimate. The review here concerns the written proof.
 
 ## Current assessment
 
-The
-[[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/theorem_1|claimed uniform bound]]
-uses the entropy of second differences to control even aperiodic gaps.
-The sieve for quadratic graphs uses OpenAI's unrefereed zero-free region
-$\Re s>7/8$ for Dirichlet $L$-functions. The assessment covers the cited
-bounds, the December 2026 preprint and the Lean statements through
-20 December 2026. The new proofs have not been independently verified here.
+[[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/theorem_1|Theorem 1]]
+allows equal consecutive gaps. The primes need not be consecutive,
+and a finite list need not extend to an infinite sequence. If its
+last term were too small, the second differences would have low
+entropy. Divisibility by small primes forces a larger lower bound
+on the information they convey about the current prime and gap.
+
+The sieve for quadratic graphs uses a root count in
+[[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/lemma_6|Lemma 6]].
+The printed proof cites OpenAI's zero-free region. The
+[[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/evidence/verify/whole_claim/review|reviewed proof]]
+uses the Dirichlet theorem of Alpöge instead. Its nonvanishing
+on a complex disk applies directly to the nonprincipal characters
+needed, including imprimitive ones. No result on general Hecke
+$L$-functions enters this argument.
+
+The external OPEN label is the one recorded in the earlier claims.
+The source assessment through 20 December 2026 covered the earlier
+bounds, the December manuscript and the Lean statements. The written
+review of 22 December 2026 covers the full argument with this change
+and the shift to one-based indexing.
 
 ## Known Results
 
@@ -134,6 +163,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/bruedern_2017_local_oscillations_moderately_dense_sequences_primes/theorem_2|bruedern_2017_local_oscillations_moderately_dense_sequences_primes / theorem_2]]
 - [[../library/integer_sequences/bruedern_2017_local_oscillations_moderately_dense_sequences_primes/theorem_3|bruedern_2017_local_oscillations_moderately_dense_sequences_primes / theorem_3]]
 - [[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/_index|howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps]]
+- [[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/evidence/verify/whole_claim/_index|howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps / evidence/verify/whole_claim/_index]]
 - [[../library/integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/theorem_1|howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps / theorem_1]]
 - [[../library/integer_sequences/richter_1976_uber_die_monotonie_von_differenzenfolgen/_index|richter_1976_uber_die_monotonie_von_differenzenfolgen]]
 - [[../library/number_theory/niedzielski_2026_formal_conjectures_proofs/_index|niedzielski_2026_formal_conjectures_proofs]]

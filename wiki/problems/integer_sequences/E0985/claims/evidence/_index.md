@@ -5,12 +5,14 @@ desc: |
   The finite check that every odd prime through 2791 has a prime primitive
   root below it, the range the published bound leaves to a direct check.
 created: 2026-11-29T04:08:45Z
-updated: 2026-11-29T04:08:45Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Evidence for the claim on Problem 985
 
 [[problems/integer_sequences/E0985/claims/_index|..]]
+
+[[problems/integer_sequences/E0985/claims/evidence/verify/_index|verify/]]: Independent review and grade of the deduction for Problem 985.
 
 ***
 

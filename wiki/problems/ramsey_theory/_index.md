@@ -7,7 +7,7 @@ desc: |
   of Schur and Rado type; Euclidean Ramsey problems and colorings of the
   plane are filed with discrete geometry.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # Ramsey Theory
@@ -71,7 +71,7 @@ known when $n=1$ or $m\le2$, when $n=2$ and $m\le6$, and when $m=3$ and $n\le5$.
 [[problems/ramsey_theory/E0129/_index|E0129/]]: Asks for a constant $C=C(r)>1$
 with $R(n;3,r)<C^{\sqrt n}$, where $R(n;3,r)$ is the least $N$ such that every
 $r$-coloring of $K_N$ has $n$ vertices with no triangle in some color. Girão
-claims a disproof at two colors and Zhu claims an exponential lower bound for
+disproved the bound at two colors and Zhu claims an exponential lower bound for
 each fixed $r\ge2$.
 
 [[problems/ramsey_theory/E0159/_index|E0159/]]: Asks whether $R(C_4,K_n)\ll
@@ -90,14 +90,13 @@ $1/2$ and $1$.
 k^3/(\log k)^{O(1)}$; proved by Mattheus and Verstraete, with the fourth power
 of the logarithm.
 
-[[problems/ramsey_theory/E0172/_index|E0172/]]: Asks whether every finite
-coloring of $\mathbb{N}$ has arbitrarily large finite sets $A$ whose sums and
-products of distinct elements all have one color.
+[[problems/ramsey_theory/E0172/_index|E0172/]]: Every finite coloring of the
+positive integers admits arbitrarily large finite sets whose nonempty subset
+sums and products have one common color.
 
-[[problems/ramsey_theory/E0181/_index|E0181/]]: Asks whether $R(Q_n)\ll 2^n$ for
-the $n$-dimensional hypercube graph $Q_n$, which has $2^n$ vertices. It was open
-on erdosproblems.com, and a 2026 OpenAI release preprint claims the linear bound
-in full.
+[[problems/ramsey_theory/E0181/_index|E0181/]]: OpenAI proved that $R(Q_n)\le
+C2^n$ with the same constant $C$ in every dimension. The two-color Ramsey number
+of the hypercube therefore grows linearly in its number of vertices.
 
 [[problems/ramsey_theory/E0183/_index|E0183/]]: Asks for
 $\lim_{k\to\infty}R(3;k)^{1/k}$, where $R(3;k)$ is the least $n$ such that every
@@ -129,10 +128,9 @@ absolute constant $c>0$ such that, for $N$ large in terms of $k$, every
 $k$-coloring of $\{1,\ldots,N\}$ leaves at least $cN$ of these integers
 expressible as a sum of two distinct integers of one color.
 
-[[problems/ramsey_theory/E0518/_index|E0518/]]: Asks whether every two-coloring
-of the edges of $K_n$ has $\sqrt{n}$ monochromatic paths, all of one color, that
-cover all vertices. It is proved for $n>20^{40}$, and the remaining $n$ are
-claimed in an unrefereed 2026 preprint.
+[[problems/ramsey_theory/E0518/_index|E0518/]]: Every red-blue edge-coloring of
+a complete graph on $n\ge1$ vertices admits a cover by at most $\lfloor\sqrt
+n\rfloor$ paths of one color. The paths may intersect, and the bound is sharp.
 
 [[problems/ramsey_theory/E0531/_index|E0531/]]: Asks for an estimate of the
 least $N=F(k)$ such that every two-coloring of $\{1,\ldots,N\}$ has a
@@ -188,10 +186,9 @@ the $k$-color Ramsey number.
 [[problems/ramsey_theory/E0555/_index|E0555/]]: Asks for the $k$-color Ramsey
 number $R_k(C_{2n})$ of the even cycle on $2n$ vertices.
 
-[[problems/ramsey_theory/E0556/_index|E0556/]]: Asks whether, for every $n>3$,
-every 3-coloring of the edges of $K_{4n-3}$ has a monochromatic cycle of length
-$n$; the bound is known for all large $n$. The erdosproblems.com wording also
-includes the triangle, where it fails.
+[[problems/ramsey_theory/E0556/_index|E0556/]]: Every three-coloring of the
+edges of $K_{4n-3}$ forces a monochromatic $n$-cycle for $n\ge4$. The bound is
+sharp for odd $n\ge5$ and fails for triangles.
 
 [[problems/ramsey_theory/E0557/_index|E0557/]]: Asks whether $R_k(T)\le kn+O(1)$
 for every tree $T$ on $n$ vertices, where $R_k$ is the $k$-color Ramsey number.
@@ -215,19 +212,18 @@ s}K_{1,n_i}$ and $F_2=\bigcup_{j\le t}K_{1,m_j}$ with stars in decreasing order
 of size. Robert Leshner's Lean 4 proof of the formula in full was rebuilt and
 replayed here; earlier theorems prove special cases.
 
-[[problems/ramsey_theory/E0562/_index|E0562/]]: Asks for a proof that
-$\log_{r-1}R_r(n)\asymp_r n$ for $r\ge3$, where $R_r(n)$ is the two-color Ramsey
-number of the complete $r$-uniform hypergraph on $n$ vertices and $\log_{r-1}$
-is the $(r-1)$-fold iterated logarithm.
+[[problems/ramsey_theory/E0562/_index|E0562/]]: The proposed order
+$\log_{r-1}R_r(n)\asymp_r n$ for every $r\ge3$ fails at $r=3$. For triples the
+double logarithm is $O((\log n)^3)$.
 
 [[problems/ramsey_theory/E0563/_index|E0563/]]: Asks for a proof that
 $F(n,\alpha)\sim c_\alpha\log n$ for each $0\le\alpha<1/2$, where $F(n,\alpha)$
 is the least $m$ such that some two-coloring of $K_n$ gives every set $X$ of at
 least $m$ vertices more than $\alpha\binom{|X|}{2}$ edges of each color.
 
-[[problems/ramsey_theory/E0564/_index|E0564/]]: Asks whether
-$R_3(n)\ge2^{2^{cn}}$ for some $c>0$, where $R_3(n)$ is the two-color Ramsey
-number of the complete $3$-uniform hypergraph on $n$ vertices.
+[[problems/ramsey_theory/E0564/_index|E0564/]]: For the diagonal two-color
+Ramsey number of triples, $\log\log R_3(n)=O((\log n)^3)$. Thus for each fixed
+$c>0$ one has $R_3(n)<2^{2^{cn}}$ for all sufficiently large $n$.
 
 [[problems/ramsey_theory/E0565/_index|E0565/]]: Asks whether $R^*(G)\le2^{O(n)}$
 for every graph $G$ on $n$ vertices, where the induced Ramsey number $R^*(G)$ is
@@ -236,8 +232,8 @@ induced monochromatic copy of $G$.
 
 [[problems/ramsey_theory/E0566/_index|E0566/]]: Asks whether every graph whose
 subgraphs on $k\ge2$ vertices have at most $2k-3$ edges is Ramsey size linear.
-Howe, Huffman, Kohlmeyer and Kruer claim a bipartite counterexample to this
-corrected question.
+Howe, Huffman, Kohlmeyer and Kruer disprove this in a Lean proof ported by Mira
+Leung.
 
 [[problems/ramsey_theory/E0567/_index|E0567/]]: Asks whether each of the cube
 $Q_3$, the graph $K_{3,3}$ and the graph $H_5$ ($K_4$ with one edge subdivided)
@@ -250,7 +246,8 @@ vertices.
 
 [[problems/ramsey_theory/E0569/_index|E0569/]]: Asks for the least constant
 $c_k$ such that $R(C_{2k+1},H)\le c_km$ for every graph $H$ with $m$ edges and
-no isolated vertices.
+no isolated vertices. Mira Leung proves the value $c_k=2k+1$ given by Cambie and
+Freschi.
 
 [[problems/ramsey_theory/E0570/_index|E0570/]]: Asks whether, for each $k\ge3$
 and all sufficiently large $m$, every graph $H$ with $m$ edges and no isolated
@@ -281,11 +278,10 @@ pairwise differ in vertex count or edge count.
 vertices with no large clique or independent set has an induced subgraph on many
 vertices with many distinct degrees.
 
-[[problems/ramsey_theory/E0638/_index|E0638/]]: Asks whether a family of finite
-graphs closed under subgraphs, with members forcing a monochromatic triangle
-under each finite number of colors, must contain all finite subgraphs of some
-graph forcing one under $\aleph$ colors, for every infinite cardinal $\aleph$. A
-disproof is claimed.
+[[problems/ramsey_theory/E0638/_index|E0638/]]: A family closed under subgraphs
+can force a monochromatic triangle for every finite number of colors yet admit
+no graph forcing one for any infinite cardinal. Saturnino constructs such a
+family.
 
 [[problems/ramsey_theory/E0639/_index|E0639/]]: Asks whether, for large $n$,
 every 2-coloring of the edges of $K_n$ leaves at most $n^2/4$ edges in no
@@ -347,8 +343,8 @@ order $\epsilon^{-1}\log(1/\epsilon)$ colors is the best known.
 
 [[problems/ramsey_theory/E0911/_index|E0911/]]: Asks whether the size Ramsey
 number of every graph with $n$ vertices and $e\ge Cn$ edges exceeds $f(C)e$ for
-some $f$ growing faster than linearly. Howe, Huffman, Kohlmeyer and Kruer claim
-an affirmative answer.
+some $f$ growing faster than linearly. Leung's formalization of Howe, Huffman,
+Kohlmeyer and Kruer's theorem gives an affirmative answer.
 
 [[problems/ramsey_theory/E0924/_index|E0924/]]: Asks whether, for $k\ge2$ and
 $l\ge3$, some $K_{l+1}$-free graph has a monochromatic $K_l$ in every
@@ -368,8 +364,8 @@ review.
 
 [[problems/ramsey_theory/E0949/_index|E0949/]]: Asks whether the complement of
 every sum-free set $S\subseteq\mathbb R$ contains a set $A$ of size continuum
-with $A+A$ also outside $S$. Ziyu Neroli claims independence from ZFC, assuming
-its consistency.
+with $A+A$ also outside $S$. Assuming the consistency of ZFC, this assertion is
+independent of ZFC.
 
 [[problems/ramsey_theory/E0965/_index|E0965/]]: Asks whether every 2-coloring of
 $\mathbb R$ admits a set of size $\aleph_1$ whose sums of two distinct elements
@@ -410,13 +406,13 @@ paths.
 
 [[problems/ramsey_theory/E1182/_index|E1182/]]: Asks how many edges some or
 every connected graph on $n$ vertices can have while retaining Ramsey number
-$2n-1$ against a triangle. The universal threshold is linear. Two claims would
-give the order of the largest example.
+$2n-1$ against a triangle. The maximum edge count is $\Theta(n^{3/2}\sqrt{\log
+n})$ and the universal threshold is $\Theta(n)$.
 
 [[problems/ramsey_theory/E1183/_index|E1183/]]: Asks how large a monochromatic
 sublattice or union-closed family each two-coloring of the Boolean lattice must
-contain. Three works claim both proposed growth rates for the union-closed case.
-The exact orders remain open.
+contain. Bhattacharjee, Mandal and Bhattacharya prove superpolynomial and
+subexponential growth in the union-closed case. The exact orders remain open.
 
 [[problems/ramsey_theory/E1198/_index|E1198/]]: Asks whether every two-coloring
 of $\mathbb{N}$ admits an infinite set all of whose sums of products of distinct
@@ -425,8 +421,9 @@ erdosproblems.com thread deduced in 2026.
 
 [[problems/ramsey_theory/E1199/_index|E1199/]]: Asks whether every two-coloring
 of $\mathbb{N}$ admits an infinite set whose pairwise sums, doubles included,
-share one color (Owings's question). erdosproblems.com listed it as open, the
-analogue for three colors is false, and a proof for two colors is claimed.
+share one color (Owings's question). Huang, Lian, Shao, Xiao, Xu and Zhang's
+theorem, formalized by Mira Leung, gives an affirmative answer. Hindman
+disproved the three-color version.
 
 [[problems/ramsey_theory/E1211/_index|E1211/]]: Asks how large the larger upper
 logarithmic density of the two subset-sum sets must be when $\mathbb{N}$ is

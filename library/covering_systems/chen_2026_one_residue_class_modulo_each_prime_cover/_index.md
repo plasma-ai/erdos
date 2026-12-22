@@ -1,22 +1,21 @@
 ---
 name: covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover
 desc: |
-  Wanfang Chen's 2026 manuscript, with a Lean 4 development, claiming that for
-  every $k\ge3$ one least residue modulo each prime covers every large integer
-  as $r_p+tp$ with $t\ge k$, by a hub prime, a multiplicative semigroup and a
-  deterministic sieve; the yes answer claimed for Problem 279.
+  For each fixed $k\ge3$, Wanfang Chen chooses one least residue
+  per prime so that every sufficiently large integer is $r_p+tp$
+  with $t\ge k$.
 license: Apache-2.0
 created: 2026-12-05T02:37:23Z
-updated: 2026-12-05T02:37:23Z
+updated: 2026-12-22T05:33:55Z
 ---
 
 # covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover
 
 [[covering_systems/_index|..]]
 
-[[covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover/theorem_1_1|theorem_1_1]]: The manuscript's claim that for every $k\ge3$ there are least residues
-$0\le r_p<p$ such that every large $n$ is $r_p+tp$ for a prime $p$ and an
-integer $t\ge k$, the yes answer to Problem 279; unchecked here.
+[[covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover/theorem_1_1|theorem_1_1]]: For each $k\ge3$ one can choose $0\le r_p<p$ for every prime $p$
+so that every sufficiently large $n$ equals $r_p+tp$ for some prime
+$p$ and some integer $t\ge k$.
 
 ***
 
@@ -75,29 +74,30 @@ commit, states the result in Lean as `Erdos279.globalAffirmative`, reports
 that the final theorem depends only on `propext`, `Classical.choice` and
 `Quot.sound`, and says that its last analytic step uses a direct two-residue
 Selberg sieve in place of the Bombieri--Vinogradov and Selberg--Delange
-inputs of the manuscript. These are the source's own statements. The
-manuscript is not refereed, and nothing on this card is independently
-reviewed; the Lean development was not built here.
+inputs of the manuscript. These are the source's own statements.
+The written review did not assess the Lean development.
 
 ## Read status
 
-Claims checked for Theorem 1.1 and Lemma 1.2: their statements were read
-clause by clause on 2026-12-05. The rest of the manuscript was read through
-once: the combinatorial steps of Sections 3 and 4 were followed, and
-Proposition 2.1 and its proof were read for their structure only. The cited
-analytic theorems were not checked against their sources, and no step is
-independently reviewed.
+Proof verified for Theorem 1.1, including Lemma 1.2, the deterministic
+sieve of Proposition 2.1 and the construction and permanence argument
+through p. 10. On 22 December 2026 UTC an independent
+[[../wiki/problems/covering_systems/E0279/claims/evidence/verify/whole_claim/report|review]]
+found **refutation-failed** and a separate
+[[../wiki/problems/covering_systems/E0279/claims/evidence/verify/whole_claim/grade|grade]]
+gave **PASS**. The external theorems were checked at statement level,
+including the hypotheses needed for each application. The
+[[covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover/theorem_1_1|result page]]
+identifies the editions used. Their proofs and the compactness
+reformulation in Section 5 were outside the review.
 
 ## Results
 
 - [[covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover/theorem_1_1|Theorem 1.1]]
-  (p. 1; proof pp. 3--10): for every $k\ge3$ there are least residues
-  $0\le r_p<p$ and an $N$ such that every $n\ge N$ is $r_p+tp$ for some
-  prime $p$ and integer $t\ge k$. A claim, unchecked here.
+  (p. 1, proof through p. 10) provides a single assignment on all
+  primes and one threshold for each integer $k\ge3$.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0279/_index|Problem 279]]:
-  [[covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover/theorem_1_1|Theorem 1.1]]
-  claims the yes answer for every $k\ge3$ under the least-residue reading
-  that the problem page adopts.
+- [[../wiki/problems/covering_systems/E0279/_index|Problem 279]]
+  has an affirmative answer under the least-residue convention.

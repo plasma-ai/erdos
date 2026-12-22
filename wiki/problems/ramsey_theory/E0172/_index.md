@@ -2,16 +2,17 @@
 name: problems/ramsey_theory/E0172
 title: Problem 172
 desc: |
-  Asks whether every finite coloring of $\mathbb{N}$ has arbitrarily large
-  finite sets $A$ whose sums and products of distinct elements all have one
-  color.
+  Every finite coloring of the positive integers admits arbitrarily
+  large finite sets whose nonempty subset sums and products have
+  one common color.
 tags:
 - Additive combinatorics
 - Ramsey theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # Problem 172
@@ -39,31 +40,15 @@ products and pairwise sums in that cell, and Theorem 2.15 (p. 118) a seven-cell
 partition under which no infinite set inside a cell has all its pairwise sums
 and pairwise products in that cell, the seven-color statement erdosproblems.com
 and [ErGr79] report; its two-color form is
-[[problems/ramsey_theory/E1198/_index|Problem 1198]]. The formal-conjectures
-statement uses the reading above.
+[[problems/ramsey_theory/E1198/_index|Problem 1198]].
 
-**Status.** Claimed: a preprint that appeared after the search described here
-claims the full statement for every $n$ and every finite coloring. The
-erdosproblems.com label was OPEN (page last edited 6 April 2026). That search,
-whose scope the Current assessment records, found no proof or disproof of the
-statement over $\mathbb{N}$. The strongest results are these. The case $n=2$ for
-two colors was proved by computer in
-[[problems/ramsey_theory/E0172/claims/1979_01_01_hindman|Hindman 1979]] and
-without a computer in Bowen 2022, both refereed. Moreira 2017 (refereed) proved
-the pattern $\{x,x+y,xy\}$ for all finite colorings. Over $\mathbb{Q}$ the full
-statement is proved by Bowen and Sabok for $n=2$ (refereed) and by Alweiss for
-all $n$ (a preprint accepted per its arXiv comment). Even the case $n=2$ over
-$\mathbb{N}$ with three or more colors was open when that search was made. This
-is a bounded negative finding, not a certificate of openness. After that search,
-the OpenAI release's preprint of 23 September 2026 claimed the full statement
-for every $n$ and every finite coloring. The claim page
-[[problems/ramsey_theory/E0172/claims/2026_10_06_openai|OpenAI 2026]] records it
-as claimed, since it is unrefereed and unreviewed, and the third-party Lean
-proof of the statement that formal-conjectures links has not been built or
-audited here. The curator's blog post
-[[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
-(8 October 2026) lists the claim, as a claim and not an endorsement, and says
-that the release gives no formal proof of it.
+**Status.** Solved. [[problems/ramsey_theory/E0172/claims/2026_10_06_openai|OpenAI]]
+proved the affirmative answer for every finite coloring and every
+finite size. The acceptance rests on the replay and independent
+statement review of
+[[../library/ramsey_theory/xu_2026_hindman_sums_products_lean_4/hindman_finite_sums_products|Yao Xu's Lean proof]].
+The OPEN label on erdosproblems.com comes from the reading of
+17 September 2026, before OpenAI's release.
 
 **Source.** [erdosproblems.com/172](https://www.erdosproblems.com/172),
 accessed 2026-09-17: the problem page (OPEN, with the erdosproblems.com note
@@ -138,34 +123,50 @@ empty proof-claim tab. Cite as: T. F. Bloom, Erdős Problem
   $\{x+y,xy\}$. arXiv:2511.09365v2 (19 November 2025); preprint, cited
   from its abstract only.
 
-**Formalization.** A third-party Lean proof, not built or audited here. The
-file
-[`ErdosProblems/172.lean`](https://github.com/google-deepmind/formal-conjectures/blob/cbee53b0ccb3bacf2d9e9b2bf2eea493a373b22c/FormalConjectures/ErdosProblems/172.lean)
-of formal-conjectures at the linked commit declares
-`erdos_172 : answer(sorry) ↔ ∀ (n : ℕ) (color : ℕ → Fin n) (m), ∃ (A : Finset ℕ), A.card ≥ m ∧ ∃ c, ∀ (S : Finset A), S.Nonempty → color (∑ x ∈ S, x) = c ∧ color (∏ x ∈ S, x) = c`
-under `category research open`, with proof `sorry` and a note that the
-statements of the additional material are still to be added; its $A$ ranges
-over finite subsets of $\mathbb{N}$ including $0$, and it asks that the sum
-and the product of every nonempty subset share one color. Its
-[revision of 11 October 2026](https://github.com/google-deepmind/formal-conjectures/blob/1c53184677d233a8f95ab6e9e13d135281dbfa0f/FormalConjectures/ErdosProblems/172.lean)
-moved the theorem to `research solved` with `answer(True)`, kept the
-right-hand side of the equivalence and the `sorry` proof, added the OpenAI
-preprint below to its references, and linked as its formal proof a file of
-Yao Xu's repository
-[`hindman-sums-products-lean4`](https://github.com/cadamcat/hindman-sums-products-lean4/tree/3064cac5f9133a968482886ab1c7a1d69c16207f)
-that derives this right-hand side from the repository's theorem, the problem
-for every size and every finite coloring, with positive elements. The
-repository credits the theorem to the same preprint and reports a
-build without `sorry` whose theorem uses only the three standard axioms, a
-kernel replay, and Comparator checks in which the Lean kernel and the
-independent checker nanoda accept the proof; the claim page
-[[problems/ramsey_theory/E0172/claims/2026_10_06_openai|OpenAI 2026]]
-describes it. The
-[community database](https://github.com/teorth/erdosproblems/blob/3c68e941162f81d650fc886eed34e58bed3a6a01/data/problems.yaml)
-records the statement as formalized (since 25 November 2025), the problem as
-open, and no formal proof. Nothing was built or audited here.
+**Formalization.** Xu's
+[[../library/ramsey_theory/xu_2026_hindman_sums_products_lean_4/_index|Hindman sums and products in Lean 4]]
+proves `HindmanSumsProducts.hindman_finite_sums_products`.
+The [[../library/ramsey_theory/xu_2026_hindman_sums_products_lean_4/evidence/verify/replay_receipt|kernel replay]]
+and [[../library/ramsey_theory/xu_2026_hindman_sums_products_lean_4/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 cover precisely the finite common-color conclusion.
+A coloring of the positive integers extends arbitrarily to zero.
+Xu's set has positive elements, so every tested sum and product
+is positive and the choice at zero is immaterial.
+
+The [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/cbee53b0ccb3bacf2d9e9b2bf2eea493a373b22c/FormalConjectures/ErdosProblems/172.lean)
+allows zero and asks for cardinality at least $m$. Xu gives exactly
+$m$ positive integers. The
+[11 October 2026 catalog entry](https://github.com/google-deepmind/formal-conjectures/blob/1c53184677d233a8f95ab6e9e13d135281dbfa0f/FormalConjectures/ErdosProblems/172.lean)
+marks the problem `research solved` and links Xu's translation
+in `audit/Erdos172.lean`, retaining a placeholder proof in the
+catalog itself. The
+[community database snapshot](https://github.com/teorth/erdosproblems/blob/3c68e941162f81d650fc886eed34e58bed3a6a01/data/problems.yaml)
+records a formal statement and an open problem.
 
 ## Current assessment
+
+**Answer.** For every finite coloring $\chi$ of the positive
+integers and every $m\ge1$ there is a set $A$ of $m$ distinct
+positive integers and a single color $c$ such that
+
+$$
+\chi\Bigl(\sum_{a\in B} a\Bigr)=\chi\Bigl(\prod_{a\in B} a\Bigr)=c
+\qquad(\varnothing\ne B\subseteq A).
+$$
+
+This is the common-color conclusion of
+[[../library/ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/theorem_1_1|OpenAI's Theorem 1.1]].
+Any subset of a witness inherits the property, so exact sizes and
+arbitrarily large sizes are equivalent. Even the four values in
+the pair example can be made distinct. Take a witness of size three
+and choose $2\le x<y$ from it. Then $xy>x+y>y>x$.
+
+The question requires distinct inputs. Xu's declaration does not
+state the additional growth conditions of Theorem 1.1, the output
+counts and intersection in
+[[../library/ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/corollary_1_2|Corollary 1.2]]
+or the finite-interval statement in
+[[../library/ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/corollary_2_6|Corollary 2.6]].
 
 **The question.** erdosproblems.com (accessed 2026-09-17) states the problem as
 above, showed OPEN, cites [Er77c], [ErGr79] and [ErGr80], and in its
@@ -261,24 +262,6 @@ sums and products monochromatic).
   Nasso, Luperi Baglini, Mennuni, Ragosta and Vegnuti (arXiv:2603.03115;
   partition regularity of $\{x,y,x+y,y/x\}$).
 
-**Claimed resolution (2026).** The OpenAI mathematics release's preprint
-*Monochromatic finite sums and products in the positive integers* (23
-September 2026) states as its Theorem 1.1 that for every $r,m\ge1$ and every
-$r$-coloring of $\mathbb{N}$ there are distinct $a_1<\cdots<a_m$ whose
-nonempty subset sums and subset products all have one color, with the
-elements as widely separated as prescribed, and its Corollary 1.2 makes the
-$2(2^m-1)-m$ expressions distinct apart from the shared singletons. This is
-the problem's statement for every $n$. The manuscript is carded at
-[[../library/ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/_index|openai_2026_monochromatic_finite_sums_products_positive_integers]]
-and recorded on the claim page
-[[problems/ramsey_theory/E0172/claims/2026_10_06_openai|OpenAI 2026]]: a
-release preprint, unrefereed, whose release has no Lean statement of the
-theorem, and with no independent review known; its proofs are not checked here.
-A third-party Lean proof of the statement, linked by formal-conjectures on 11
-October 2026, is described on the claim page and has not been built or audited
-here. The preprint postdates the search below and leaves the partial results
-above as the accepted record until it is accepted.
-
 **Results over $\mathbb{Q}$ (analog, not the problem).**
 [[../library/ramsey_theory/bowen_2022_monochromatic_products_sums_rationals/theorem_1_1|Bowen and Sabok, Theorem 1.1]]
 (v1 p. 1; Forum Math. Pi 12 (2024), e17, refereed): every finite coloring of
@@ -298,8 +281,8 @@ open". Hunter (arXiv:2308.10749, abstract) gives an exposition of Alweiss's
 method and shows sums of distinct products partition regular over
 $\mathbb{Q}$.
 
-**Search scope.** None of the routes below found a proof,
-disproof, preprint or claim resolving the statement over $\mathbb{N}$.
+**Search scope.** The search below preceded the 6 October 2026
+release and found no resolution over $\mathbb{N}$.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab;
   formal-conjectures at the pinned commit; the community database
@@ -332,11 +315,9 @@ disproof, preprint or claim resolving the statement over $\mathbb{N}$.
 Not searched: MathSciNet, zbMATH, Google Scholar, X. The 1980 monograph's
 passage, printed pp. 13--14, is described under References.
 
-**Remaining gaps.** (0) The statement is claimed in full by the unreviewed
-2026 preprint, and a third-party Lean proof of it is reported but not built
-here; what would settle it is a refereed version, a documented independent
-acceptance of that proof, or a build here of the Lean proof with an audit of
-its statement. (1) Hindman's 1980 paper, the source
+**Limits of the reading.** The written proof in the OpenAI
+preprint was read for structure only. The following limits concern
+earlier work. (1) Hindman's 1980 paper, the source
 of the refutation of the infinite version, has its Theorems 2.14 and 2.15
 checked as statements; their proofs (pp. 117--119) are checked for structure
 only. (2) The proofs of Moreira's Corollary 1.5, Bowen's Theorem 1.1, Bowen
@@ -381,5 +362,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/corollary_1_2|openai_2026_monochromatic_finite_sums_products_positive_integers / corollary_1_2]]
 - [[../library/ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/corollary_2_6|openai_2026_monochromatic_finite_sums_products_positive_integers / corollary_2_6]]
 - [[../library/ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/theorem_1_1|openai_2026_monochromatic_finite_sums_products_positive_integers / theorem_1_1]]
+- [[../library/ramsey_theory/xu_2026_hindman_sums_products_lean_4/_index|xu_2026_hindman_sums_products_lean_4]]
+- [[../library/ramsey_theory/xu_2026_hindman_sums_products_lean_4/hindman_finite_sums_products|xu_2026_hindman_sums_products_lean_4 / hindman_finite_sums_products]]
 
 <!-- END problem library links -->

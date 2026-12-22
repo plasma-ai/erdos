@@ -4,7 +4,7 @@ desc: The 8 claim pages of Problem 114, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-22T06:38:29Z
 ---
 
 # problems/polynomials/E0114/claims
@@ -40,9 +40,11 @@ Eremenko–Hayman and Tao. It is a partial claim, pending review.
 
 [[problems/polynomials/E0114/claims/2026_10_19_plasma_ai|2026_10_19_plasma_ai]]: Plasma AI proves that z^3-1 maximizes the lemniscate length among monic complex cubics and is the only maximizer up to rotation and translation, at tier 1 on an independently graded whole-claim examination. Acceptance here is pending.
 
-[[problems/polynomials/E0114/claims/2026_11_09_zhang|2026_11_09_zhang]]: Teng Zhang's arXiv preprint claims that $z^n-1$ has the longest lemniscate
-among monic polynomials of degree $n$, in every degree, with equality only up
-to rotation and translation. Degrees 4 to 255 use computer-assisted
-estimates, and degree 3 rests on Dahlke's manuscript. The claim is pending.
+[[problems/polynomials/E0114/claims/2026_11_09_zhang|2026_11_09_zhang]]: Teng Zhang proves the lemniscate inequality in every positive
+degree, with equality exactly up to translation and rotation.
+The written proof uses Dahlke's cubic argument and rigorous
+numerical bounds.
+
+[[problems/polynomials/E0114/claims/evidence/_index|evidence/]]: Written proof, local mathematical witnesses and independent checks for Zhang’s Theorem 1.3.
 
 ***

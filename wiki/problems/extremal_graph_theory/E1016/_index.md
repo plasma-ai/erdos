@@ -2,17 +2,17 @@
 name: problems/extremal_graph_theory/E1016
 title: Problem 1016
 desc: |
-  Asks to estimate $h(n)$, the fewest edges beyond $n$ that an $n$-vertex graph
-  needs to have cycles of every length from $3$ to $n$. It is known that
-  $h(n)\ge\log_2(n-1)-1$, Bondy claimed an upper bound of $\log_2n$ plus an
-  iterated logarithm, and a 2026 proof claim is pending.
+  KNT proves that the minimum number of edges in an $n$-vertex graph
+  containing cycles of every length from $3$ to $n$ is
+  $n+\log_2n+\log_*n+O(1)$. In particular the proposed lower bound holds.
 tags:
 - Graph theory
 - Cycles
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # Problem 1016
@@ -48,42 +48,23 @@ and Bondy's $H(n)$, kept by Griffin, the smallest integer such that $\log_2$
 applied $H(n)$ times to $n$ gives a value below $2$. The statement
 has two parts: the order of $h(n)$, and the yes-or-no question whether the
 lower bound can be raised from $\log_2n+O(1)$ to $\log_2n+\log_*n-O(1)$; the
-erdosproblems.com commentary quotes Erdős's weaker unproved statement
-$h(n)-\log_2n\to\infty$.
+erdosproblems.com commentary also notes that in 1971 Erdős could not
+prove even $h(n)-\log_2n\to\infty$.
 
-**Status.** Claimed: a pending full proof claim, a proof-claim tab entry of
-2026-09-24 with a write-up and a Lean development, asserts
-$h(n)=\log_2n+\log_*n+O(1)$, which would answer the question yes. It is recorded
-on [[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|its claim page]]
-as claimed, unreviewed and not built in this corpus. Bloom's catalog labeled the
-problem OPEN.
+**Status.** Yes.
+[[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|KNT]]
+proves that there is an absolute constant $A$ such that for every
+integer $n\ge3$,
 
-What is proved: $\log_2(n-1)-1\le h(n)$. The proof is in Griffin's preprint
-[Gr13], from Shi's bound $2^{k+1}-1$ on the number of cycles of a Hamiltonian
-graph with $k$ chords.
+$$
+\log_2n+\log_*n-A\le h(n)\le\lfloor\log_2n\rfloor+\log_*n+1.
+$$
 
-Claimed without a proof in the sources found: $h(n)\le\log_2n+\log_*n+O(1)$.
-Bondy stated it in 1971 on p. 84 of [Bo71] as
-$n-1+\log_2(n-1)\le p(n)\le n+\log_2(n)+H(n)+O(1)$ for $n\ge3$, with "we can
-prove that" and no proof or indication of one in the paper. The lower half of
-this printed claim is the bound Griffin proves. erdosproblems.com names Chapter
-4 of George, Khodkar and Wallis [GKW16] as the earliest proof in print. Its
-general upper bounds are Theorems 18 and 19. Theorem 18 gives $h(n)<\log_2n+2$
-for $53\le n\le2^{22}+20$ as printed. Its construction is argued for
-$5\le j\le20$, up to $2^{21}+20$. At $j=21$ it gives a 21-cycle only at
-$n=2^{21}+23$ and $2^{21}+40$. Theorem 19 gives $h(n)\le2^h+2h$ on windows of
-$n$ where this reads $\log_2n+\log_2\log_2n+O(1)$. No bound in the $\log_*n$
-form is printed there (a filing observation, not a review verdict). So the upper
-bound in the erdosproblems.com form has no proof in any source found. Erdős's
-1971 item 10 reports Bondy's then unpublished bounds as
-$\log n/\log2<h(n)<\log n/\log2+L(n)$.
-
-erdosproblems.com's yes-or-no question is the gap between these two bounds. No
-source found closes it or proves even $h(n)-\log_2n\to\infty$. The exact values
-$h(n)$ for $n\le37$ are known (Griffin's Table 1; [GKW16], pp. 37--42). No
-proof, disproof or preprint was found in the search whose scope the Current
-assessment records, and that search predates the claim. This is a bounded
-negative finding, not a certificate of openness.
+Here $\log_*n$ counts applications of $\log_2$ until the result is at
+most one. Thus $h(n)=\log_2n+\log_*n+O(1)$ and $h(n)\sim\log_2n$.
+Since $\log_*n\to\infty$, the lower bound also gives
+$h(n)-\log_2n\to\infty$. The other stopping conventions above preserve
+the estimate up to $O(1)$.
 
 **Source.** [erdosproblems.com/1016](https://www.erdosproblems.com/1016),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -97,6 +78,11 @@ https://www.erdosproblems.com/1016, accessed 2026-10-07.
 
 **References.**
 
+- [KNT26] KNT, *The minimum number of edges in a pancyclic graph*,
+  September 2026, shorter paper, 9 pages. Theorems 1.1 and 1.2, p. 2,
+  Theorem 4.1 and Corollary 4.2, p. 7, Proposition 5.1, p. 8. The
+  [[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|claim page]]
+  identifies the paper and the proof covered by the review.
 - [Bo71] Bondy, J. A., Pancyclic graphs. I. J. Combinatorial Theory Ser. B 11
   (1971), no. 1, 80--84, doi:10.1016/0095-8956(71)90016-5 (received April 3,
   1969, per p. 80; Crossref record read 2026-09-18; the record carries the
@@ -153,17 +139,42 @@ and none on 2026-10-07; the erdosproblems.com indicator records no formalized
 statement; and the community database (teorth/erdosproblems,
 `data/problems.yaml`) records, on 2026-09-18 and on 2026-10-07, the
 problem as open (last update 10 September 2025), unformalized, with OEIS
-A105206 and the comment "pancyclic graphs". Outside both catalogs, the
-pending proof claim's repository holds a Lean 4 development whose main
-theorem states the two-sided bound; it is described, not built or audited
-in this corpus, on
+A105206 and the comment "pancyclic graphs". KNT's repository holds a
+Lean 4 development whose main theorem states the two-sided estimate
+with unspecified additive constants. It has not been built or audited
+here. Its scope is described on
 [[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|the claim page]].
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation, accessed 2026-09-18).** The
-statement above; OPEN; last edited 27 December 2025. The commentary, in this
-page's words: such graphs are called pancyclic; the problem is Bondy's [Bo71],
+**KNT's lower bound.** Counting cycles gives a weaker bound because a
+graph can have many cycles of the same length. KNT [KNT26] counts the
+lengths in a full interval $3,\ldots,L$. For a connected graph of cycle
+rank $r$ the binary cycle space consists of $2^r$ edge sets with even
+degree at every vertex. Remove the edges of a nonempty union of cycles
+with at most $\sqrt r$ edges and $(\log_2 r)/100$ components. Every
+cycle using edges in both parts leaves a forest outside the union.
+By Theorem 1.2, at most a fraction $1/2+o(1)$ of the even sets
+restrict to forests there as $r\to\infty$.
+
+Theorem 4.1 applies this estimate to the union built by adding cycles
+of the first missing length. At each step of the resulting recurrence,
+the upper bound for $(L-2)2^{-r}$ falls by a factor close to two.
+The accumulated errors stay bounded after rescaling. Corollary 4.2
+gives $n-2=O(2^{r-\log_*r})$ for a pancyclic graph. Its rank is one
+more than its number of chords, giving the lower bound in the Status.
+
+**KNT's construction.** For $n\ge7$, take the largest $k$ such that
+$2^k+k+1\le n$. On a Hamiltonian cycle, replacing a segment of length
+$2^i+1$ by a chord saves $2^i$ edges. With $0\le i<k$, the possible
+savings range from $0$ to $2^k-1$. Closing the resulting paths in
+two ways gives all lengths from $k+1$ to $n$ with at most one gap.
+A chord fills that gap if needed. Chords closing shorter prefixes
+give the lengths down to three. Proposition 5.1 also treats $3\le n\le6$
+and proves the explicit upper bound at every order.
+
+**Historical context.** The erdosproblems.com commentary accessed on
+18 September 2026 attributes the problem to Bondy [Bo71],
 who stated $\log_2(n-1)-1\le h(n)\le\log_2n+\log_*n+O(1)$ and printed no proof;
 Erdős [Er71] expected the upper bound to be nearer the truth and could not
 show even that $h(n)-\log_2n$ is unbounded; Griffin [Gr13] supplies a proof
@@ -184,11 +195,10 @@ in print is in Chapter 4.5 of [GKW16]; and that Bondy's bounds are still the
 best known apart from very small $n$. These are the comment's reports,
 unverified except where the sources below confirm them; the first, on what
 Bondy's paper claims, is confirmed on p. 84 of [Bo71] (the upper bound below).
-The proof-claim tab, empty on 2026-09-18, carries one claim since 2026-09-24
-(the last paragraph of this assessment). The community database record says open
-(10 September 2025) and lists OEIS A105206.
+The community database record of 10 September 2025 lists the problem as
+open and gives OEIS A105206.
 
-**The lower bound, proved.**
+**Griffin's lower bound.**
 [[../library/extremal_graph_theory/griffin_2013_minimal_pancyclicity/claim_1|Claim 1]]
 of [Gr13] (p. 2): "(Bondy [3])
 $n+\log_2(n-1)-1\le m(n)\le n+\log_2(n)+H(n)+O(1)$", introduced by "In [3],
@@ -209,7 +219,7 @@ an arXiv preprint with no journal version found; the proof is short, its claims
 checked and its two steps followed; Shi's theorem, on which it rests, is
 not held.
 
-**The upper bound, attested.** The bound $h(n)\le\log_2n+\log_*n+O(1)$ is
+**Bondy's upper bound.** The bound $h(n)\le\log_2n+\log_*n+O(1)$ is
 stated by Bondy in the conclusion of [Bo71] (p. 84; paged at
 [[../library/extremal_graph_theory/bondy_1971_pancyclic_graphs_i/claim_p84|claim_p84]]):
 "Finally we mention one extremal problem concerning pancyclic graphs. What
@@ -234,8 +244,9 @@ a Hamilton cycle, and ends in two results: Theorem 18 (p. 46), "When
 $j\le21$, there is a pancyclic graph on $n$ vertices with $n+j+2$ edges
 whenever $2^j+21\le n\le2^{j+1}+20$", that is $h(n)<\log_2n+2$ for
 $53\le n\le2^{22}+20$ as printed, though the construction before it is
-argued for $5\le j\le20$ and reaches only $2^{21}+20$; and Theorem 19
-(p. 47, the chapter's last sentence), "When
+argued for $5\le j\le20$ and reaches only $2^{21}+20$. At $j=21$ that
+construction gives a 21-cycle only at $n=2^{21}+23$ and $2^{21}+40$.
+Theorem 19 (p. 47, the chapter's last sentence) reads "When
 $2^{(2^h+h+1)}+2^h+h+2\le n\le2^{(2^h+h+2)}+2^h+h+1$, there is a pancyclic
 graph on $n$ vertices with $n+2^h+2h$ edges. So the excess for a minimal
 pancyclic graph with $n$ as stated is at most $2^h+2h$." A filing
@@ -246,8 +257,8 @@ windows (the shape the thread reports for Jia 1996), is stated only on
 those windows, and the chapter prints no bound with an iterated logarithm
 and does not mention Bondy's claim. The attribution is recorded as
 erdosproblems.com's; on this page's reading the chapter does not prove the upper
-bound in the form $\log_2n+\log_*n+O(1)$. No source found proves the upper bound
-in that form.
+bound in the form $\log_2n+\log_*n+O(1)$. KNT's Proposition 5.1 proves
+that bound independently.
 
 **Erdős's item 10.** [Er71], item 10 (p. 101; paged at
 [[../library/extremal_graph_theory/erdos_1971_unsolved_problems_graph_theory_combinatorial_analysis/item_10|item_10]]):
@@ -309,8 +320,8 @@ API and Crossref records only; a stronger variant, not $h(n)$. Griffin's
 Proposition 2 ($m(n+1)\le m(n)+2$) and Conjecture 1 ($m(n)<m(n+1)$ for all
 $n\ge3$) concern the growth of $m(n)$ step by step.
 
-**Search scope.** None of the routes below found a proof or disproof of
-$h(n)\ge\log_2n+\log_*n-O(1)$ or a proof that $h(n)-\log_2n\to\infty$.
+**Search scope.** The search of 18 September 2026 for earlier work
+predates KNT's submission. It covered the following sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   formal-conjectures directory and tree (no file 1016); the community
@@ -334,40 +345,14 @@ $h(n)\ge\log_2n+\log_*n-O(1)$ or a proof that $h(n)-\log_2n\to\infty$.
 Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Sh94],
 [AlKr25], the Jia 1996 paper and the Lai--Liu 2014 survey the thread names.
 
-**Remaining gaps.** (1) [Bo71] is paged at its statement of the bounds
-(p. 84): Bondy claims both inequalities with
-"we can prove that" and prints no proof and no indication of one, so what
-was claimed is settled from the text, and erdosproblems.com's, Griffin's and the
-thread's accounts of the claim agree with it. (2) The upper bound
-$\log_2n+\log_*n+O(1)$ has no proof in any source found: [Bo71] prints
-none, and [GKW16] prints Theorems 18 and 19 (pp. 46--47), whose general
-form on this page's reading is $\log_2n+\log_2\log_2n+O(1)$ on stated
-windows of $n$, not the iterated-logarithm bound; whether a proof of
-Bondy's upper bound exists in print elsewhere (the thread's Jia 1996 is
-reported with the same $\log_2\log_2n$ form) is not settled by the sources
-found. (3) Proof coverage: the lower bound's short proof is that of [Gr13],
-a preprint, and rests on Shi's theorem (not held); Table 1 was not
-recomputed. (4) The
-thread's Jia 1996 bounds and its Shi 1994 remark are unverified reports.
-(5) Neither formal-conjectures nor the community database holds a Lean
-statement of the problem; the pending claim's own Lean development is
-described, not built or audited in this corpus, on its claim page.
-
-**Proof claims on erdosproblems.com.** The erdosproblems.com proof-claim tab
-carried one full claim, submitted 2026-09-24 by the account KNT, who credits the
-model GPT-6 Astra: a write-up and a Lean 4 development in an external repository
-asserting $h(n)=\log_2n+\log_*n+O(1)$ for every $n\ge3$, the lower bound from a
-bound on the probability that a random even edge set is a forest, which limits
-how many cycle lengths a graph of given cycle rank can realize, and the upper
-bound from a chord construction. The author's comment of 2026-09-26 replaced the
-first write-up by a shorter one with a smaller formalization. The claim, its
-postings, its Lean statement and its standing are recorded on
-[[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|the claim page]] as
-claimed: the erdosproblems.com label was unchanged (OPEN; page last edited 27
-December 2025), the entry had no comment but the author's, nothing is refereed
-or reviewed, and nothing was built or checked in this corpus. If it stands, it
-answers the displayed question yes and proves Bondy's upper bound, closing gaps
-(2) and (5) above; this page records it without adopting it.
+**Read depth.** The historical search leaves the earliest printed proof
+of Bondy's upper bound unsettled. Griffin's Table 1 was not recomputed.
+The thread's reports on Jia 1996 and Shi 1994 remain unverified.
+KNT submitted the result on 24 September 2026 and announced a shorter
+argument on 26 September. The independent written review covers the
+shorter argument for [KNT26, Theorem 1.1]. The
+[[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|claim page]]
+identifies the reviewed text and records KNT's credit to GPT-6 Astra.
 
 ## Known results
 
@@ -394,9 +379,9 @@ answers the displayed question yes and proves Bondy's upper bound, closing gaps
   $h(n)$ for $n\le37$ in print, agreeing with Griffin's Table 1,
   with Griffin's search cited for the four-chord exclusion at $n\ge25$.
 - [[problems/extremal_graph_theory/E1016/claims/2026_09_24_knt|KNT 2026]]
-  (proof claim, pending): $h(n)=\log_2n+\log_*n+O(1)$ for every $n\ge3$, with
-  a Lean development; unreviewed and not built in this corpus, not a known
-  result.
+  gives $\log_2n+\log_*n-A\le h(n)\le\lfloor\log_2n\rfloor+\log_*n+1$
+  for an absolute constant $A$ and every integer $n\ge3$, with binary
+  iteration stopping at one.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

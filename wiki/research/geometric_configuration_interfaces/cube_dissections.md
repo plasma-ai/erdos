@@ -3,20 +3,20 @@ name: research/geometric_configuration_interfaces/cube_dissections
 title: "Cube dissection by numerical semigroups"
 desc: "An explicit refinement threshold proves an odd-dimensional sub-n-to-the-n bound; prime-successor dimensions obstruct the same small-grid mechanism."
 created: 2026-10-14T15:30:27Z
-updated: 2026-10-14T15:30:27Z
+updated: 2026-12-22T02:57:02Z
 ---
 
 ***
 
-The deductions and obstructions here are author-recorded by Plasma AI.
-Source-dependent conclusions retain the named premises and reading limits. No
-independent review, novelty claim or complete solution of the linked problems
-follows from this account.
+Plasma AI's obstruction for prime-successor dimensions is author-recorded.
+The independent review of L28 covers the threshold and its application
+to the proposed lower bound. Source-dependent conclusions retain the named
+premises and reading limits. This account makes no claim of novelty.
 
 The relevant questions are [[problems/discrete_geometry/E0769/_index|E0769]].
 
 For integer dimension $d\ge2$, a grid refinement of one cube changes the tile
-count by $j^d-1$. The author-recorded
+count by $j^d-1$. The independently reviewed
 [[theory/discrete_geometry/L28_cube_refinement_threshold/_index|L28]] proves
 that a gcd-one prefix through $M$ realizes every count
 $$

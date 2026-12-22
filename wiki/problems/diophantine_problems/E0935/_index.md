@@ -2,9 +2,9 @@
 name: problems/diophantine_problems/E0935
 title: Problem 935
 desc: |
-  Asks whether the powerful part of $n(n+1)\cdots(n+\ell)$ is below
-  $n^{2+\epsilon}$ for every $\epsilon>0$ once $n$ is large and, for
-  $\ell\geq 2$, whether its ratio to $n^2$ is unbounded and whether its ratio to
+  For fixed $\ell\ge1$ the powerful part of $n(n+1)\cdots(n+\ell)$ is
+  eventually below $n^{2+\epsilon}$ for each $\epsilon>0$. For fixed
+  $\ell\ge2$ its ratio to $n^2$ has infinite limsup and its ratio to
   $n^{\ell+1}$ tends to zero.
 tags:
 - Number theory
@@ -13,10 +13,11 @@ parts:
 - upper_bound
 - limsup
 - limit
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 935
@@ -56,10 +57,13 @@ $$
 \lim_{n\to \infty}\frac{Q_2(n(n+1)\cdots(n+\ell))}{n^{\ell+1}}=0?
 $$
 
-**Status.** Peilin Liu and Steven Kearney each claim affirmative answers to
-all three questions. Their upper bounds draw on OpenAI's work on abc and
-Vojta's conjecture. Wouter van Doorn and Terence Tao gave a Pell
-construction for the infinite limsup.
+**Status.** Yes to all three questions for each fixed $\ell$ in the
+stated range.
+[[problems/diophantine_problems/E0935/claims/2026_12_12_kearney|Steven Kearney]]
+proved the upper bound and the zero limit using OpenAI's Lean proof of
+abc. For the infinite limsup he adapted Daniel Veljjanoski's Pell
+construction. Wouter van Doorn and Terence Tao gave an earlier Pell
+argument.
 
 **Source.** [erdosproblems.com/935](https://www.erdosproblems.com/935), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #935,
@@ -74,35 +78,39 @@ https://www.erdosproblems.com/935.
 - [Fe26] T. Feng et al, Semi-Autonomous Mathematics Discovery with Gemini: A
   Case Study on the Erdős Problems. arXiv:2601.22401 (2026).
 
-**Formalization.** The Lean developments of
-[[problems/diophantine_problems/E0935/claims/2026_12_12_liu|Liu]]
-and
-[[problems/diophantine_problems/E0935/claims/2026_12_12_kearney|Kearney]]
-state all three assertions. The separate proofs of individual parts are
-listed below.
+**Formalization.** Kearney's `palomar935` proves the
+[[../library/diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_i|upper bound]],
+the
+[[../library/diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_ii|infinite limsup]]
+and the
+[[../library/diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_iii|zero limit]]
+in Lean.
+[[problems/diophantine_problems/E0935/claims/2026_12_12_liu|Peilin Liu]]
+also claims all three parts in a separate development.
 
 ## Current assessment
 
-Put $M=n(n+1)\cdots(n+\ell)$. For $\ell\ge2$, the first two questions
-ask whether every power $n^{2+\epsilon}$ with $\epsilon>0$ eventually
-bounds $Q_2(M)$ while every constant multiple of $n^2$ fails to do so.
-The third would follow from the first with $\epsilon=1/2$, since then
-$Q_2(M)/n^{\ell+1}$ would eventually be below $n^{-1/2}$.
+Put $M=n(n+1)\cdots(n+\ell)$. For each fixed $\ell\ge2$, every power
+$n^{2+\epsilon}$ with $\epsilon>0$ eventually bounds $Q_2(M)$, while
+every constant multiple of $n^2$ fails to do so. The zero limit follows
+already from the first bound with $\epsilon=1/2$, since then
+$Q_2(M)/n^{\ell+1}$ is eventually below $n^{-1/2}$.
 
-The common estimate behind the proposed upper bounds of Liu and Kearney
-is $Q_2(M)\operatorname{rad}(M)^2\le M^2$, where the radical multiplies
-the distinct prime divisors. It holds prime by prime. An exponent $e=1$
-contributes $2$ on each side, and $e\ge2$ gives $e+2\le2e$. Thus it would
-suffice to have $\operatorname{rad}(M)\gg_{\ell,\delta}n^{\ell-\delta}$
-for each $\delta>0$. Liu invokes a bound for moving binary forms and
-Kearney applies abc to polynomial values a fixed distance apart. These
-arguments draw on unrefereed work. The Pell constructions for the infinite
-limsup are independent of that input.
+Kearney uses $Q_2(M)\operatorname{rad}(M)^2\le M^2$, where the radical
+is the product of the distinct prime divisors. The inequality holds
+prime by prime. An exponent $e=1$ contributes $2$ on each side, and
+$e\ge2$ gives $e+2\le2e$. Applying
+abc to polynomial values a fixed distance apart gives
+$\operatorname{rad}(M)\gg_{\ell,\delta}n^{\ell-\delta}$ for each $\delta>0$.
+Taking $2\delta<\epsilon$ gives the upper bound. A separate proof of the
+zero limit applies abc to $1+n(n+2)=(n+1)^2$ and controls the primes
+shared by these first three factors and the rest of the block.
 
-The assessment through 20 December 2026 covers the cited notes, Lean
-sources, release records and Palomar entries. The Lean statements and
-selected proof steps were read without a build, replay or independent
-proof review.
+The infinite limsup needs no abc estimate. Repeatedly cubing
+$3+\sqrt8$ gives solutions of $x^2-8y^2=1$ with $x$ divisible by
+arbitrarily high powers of three. For $n=x-1$, the product $n(n+2)=8y^2$
+is powerful. Whenever $3^k\mid n+1$ with $k\ge2$, the powerful divisor
+$3^k n(n+2)$ of $M$ exceeds $3^k n^2$. The exponent $k$ is unbounded.
 
 ## Known Results
 
@@ -134,8 +142,8 @@ dated 4 December 2026 applies abc to $1+n(n+2)=(n+1)^2$ for the
 three-factor case of the limit. On 8 December Mark Vladimir Prizmic and
 Max Guillabert each gave Lean deductions of (i) and (iii) assuming abc.
 
-Four works dated 12 December 2026 claim the upper bounds without an abc
-hypothesis.
+Four works dated 12 December 2026 address the upper bounds without an
+abc hypothesis.
 
 - [[problems/diophantine_problems/E0935/claims/2026_12_12_liu|Peilin Liu]]
   claims all three parts. His upper bound allows a fixed number of
@@ -145,7 +153,7 @@ hypothesis.
   claims (i) and (iii) from OpenAI's Lean abc theorem. For (iii) he
   extends the three-factor case by adjoining one factor at a time.
 - [[problems/diophantine_problems/E0935/claims/2026_12_12_kearney|Steven Kearney]]
-  claims all three parts. He combines his polynomial argument for (i)
+  proves all three parts. He combines his polynomial argument for (i)
   with Veljjanoski's proof for (ii) and work from Left to Solve for (iii).
 - [[problems/diophantine_problems/E0935/claims/2026_12_12_guillabert|Max Guillabert]]
   claims (i) and (iii) using OpenAI's Lean abc theorem. Like Prizmic he
@@ -164,7 +172,7 @@ The [[research/powerful_numbers_and_products/_index|Pell reconstruction]]
 records the explicit exponent $k=(p(p+1)+2)/4$ for primes
 $p\equiv5\pmod8$, checks the distinct unbounded input sequence and
 preserves the middle-part-only scope. It also shows that the first upper
-estimate would imply the third conclusion for each $\ell\ge2$.
+estimate implies the third conclusion for each $\ell\ge2$.
 This author reconstruction changes no source claim's standing.
 
 <!-- BEGIN problem library links -->

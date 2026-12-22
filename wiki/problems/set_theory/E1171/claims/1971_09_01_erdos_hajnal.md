@@ -23,7 +23,7 @@ links:
 - url: https://www.erdosproblems.com/1171
   kind: discussion
 created: 2026-10-13T12:51:01Z
-updated: 2026-10-13T12:51:01Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 ***
@@ -55,8 +55,9 @@ on
 
 **Covers.** The instance $k=1$ of the question, in ZFC. It does not address
 $k\ge2$: the case $k=2$, which contains $k=1$, is on the accepted page
-[[problems/set_theory/E1171/claims/1987_01_01_baumgartner_hajnal|Baumgartner and Hajnal 1987]],
-and the question is open in ZFC for $k\ge3$.
+[[problems/set_theory/E1171/claims/1987_01_01_baumgartner_hajnal|Baumgartner and Hajnal 1987]].
+[[problems/set_theory/E1171/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+prove the relation in ZFC for every finite $k$.
 
 **Source.** P. Erdős and A. Hajnal, Ordinary partition relations for ordinal
 numbers, Periodica Mathematica Hungarica 1 (1971), no. 3, 171–185,

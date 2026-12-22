@@ -4,7 +4,7 @@ desc: The 1 claim page of Problem 392, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T07:37:55Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # problems/factorials_binomials/E0392/claims
@@ -15,5 +15,8 @@ updated: 2026-10-11T22:24:14Z
 approximate-factorization argument, and pairing the factors, as Cambie
 observed, answers the question for $n^2$. PNT+ formalizes both upper bounds in
 Lean.
+
+[[problems/factorials_binomials/E0392/claims/evidence/_index|evidence/]]: Evidence for Problem 392. The quantitative reconstruction proves the
+asymptotic with a square cap. It does not cover the greedy algorithm.
 
 ***

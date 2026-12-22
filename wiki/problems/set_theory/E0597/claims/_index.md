@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 597, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:33:50Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/set_theory/E0597/claims
@@ -28,10 +28,13 @@ graphs. The reduction leaves $C_4$ and $K_4-e$ undecided.
 question: a bipartite target on $\aleph_1$ vertices with no
 $K_{\aleph_0,\aleph_0}$ subgraph for which the relation fails.
 
-[[problems/set_theory/E0597/claims/2026_11_12_howe_huffman_kohlmeyer_kruer|2026_11_12_howe_huffman_kohlmeyer_kruer]]: Howe, Huffman, Kohlmeyer and Kruer claim a ZFC disproof for uncountable
-targets and independence from ZFC for the finite question.
+[[problems/set_theory/E0597/claims/2026_11_12_howe_huffman_kohlmeyer_kruer|2026_11_12_howe_huffman_kohlmeyer_kruer]]: Howe, Huffman, Kohlmeyer and Kruer give a ZFC counterexample and,
+assuming ZFC is consistent, prove independence both for the universal
+finite assertion and for one fixed finite graph.
 
 [[problems/set_theory/E0597/claims/2026_12_03_yu|2026_12_03_yu]]: Yu claims that a coloring omits two targets of rank omega-one, including
 a tree, while avoiding a red set of the required order type.
+
+[[problems/set_theory/E0597/claims/evidence/_index|evidence/]]: Evidence for the uncountable and finite answers to Problem 597.
 
 ***

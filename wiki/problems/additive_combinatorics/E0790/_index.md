@@ -2,16 +2,16 @@
 name: problems/additive_combinatorics/E0790
 title: Problem 790
 desc: |
-  Estimates $l(n)$, the size of the largest subset guaranteed inside any $n$
-  integers in which no element equals the sum of two or more other distinct
-  elements. Korsky claims $l(n)\gg n/(\log n)^2$, which would exclude
-  every fixed power saving.
+  Every set of $n$ integers has a sum-free subset of size
+  $\gg n/(\log n)^2$. Thus $l(n)/\sqrt n$ tends to infinity and
+  no fixed $c>0$ gives $l(n)<n^{1-c}$ eventually.
 tags:
 - Additive combinatorics
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:30:28Z
+updated: 2026-12-22T04:57:53Z
 ---
 
 # Problem 790
@@ -63,33 +63,18 @@ bound $l(n)\ll n(\log\log n)^{-1/2}$ had already answered in the negative, and
 the 1975 upper bound answers again. The erdosproblems.com source keys are [Er65,
 p. 188], [Er73, p. 130] and [Va99, 1.22].
 
-**Status.** Choi, Komlós and Szemerédi proved $l(n)/\sqrt n\to\infty$.
-Samuel Korsky claims $l(n)\gg n/(\log n)^2$. This would give a negative
-answer to the second question, since for every fixed $c>0$ the claimed
-lower bound eventually exceeds $n^{1-c}$.
+**Status.** Yes to the first question and no to the second.
+[[problems/additive_combinatorics/E0790/claims/1975_01_01_choi_komlos_szemeredi|Choi, Komlós and Szemerédi]]
+proved $l(n)/\sqrt n\to\infty$ and the upper bound below.
+[[problems/additive_combinatorics/E0790/claims/2026_09_13_korsky|Samuel Korsky]]
+proved the lower bound.
 
-The bounds in hand come from the Theorem of Choi, Komlós and Szemerédi (Trans.
-Amer. Math. Soc. 212 (1975), refereed), an accepted partial claim on
-[[problems/additive_combinatorics/E0790/claims/1975_01_01_choi_komlos_szemeredi|its claim page]]:
-$(n\log n/\log\log n)^{1/2}\ll l(n)\ll n/\log n$. These answer the first
-displayed question affirmatively and leave the second open. The paper's closing
-remark that it is "conceivable that $f(n)>n^{1-\epsilon}$ for every $\epsilon$"
-(p. 313) is the conjecture $l(n)\ge n^{1-o(1)}$ that erdosproblems.com
-attributes to the authors. The earlier lower bounds are Erdős's
-$l(n)\ge(n/2)^{1/2}$ (1965, inequality (30)) and Choi's improvement (Proc. Amer.
-Math. Soc. 39 (1973), refereed, not held). Choi's improvement is an accepted
-partial claim on
-[[problems/additive_combinatorics/E0790/claims/1973_06_01_choi|its claim page]].
-Following Erdős 1973, erdosproblems.com writes Choi's bound as $(1+c)n^{1/2}$,
-while the zbMATH review of the paper gives $\frac{35}{36}n^{1/2}$. Erdős's 1965
-claim that $l(n)=o(n)$ was withdrawn in 1973. In that year Choi proved
-$l(n)\ll n(\log\log n)^{-1/2}$ (Proc. Amer. Math. Soc. 41 (1973), 415--418).
-Inequality (30) and this second 1973 paper have no claim pages. Inequality (30)
-appeared in a proceedings volume with only a sketch of its proof and is
-superseded by Choi's refereed bound. erdosproblems.com does not credit the
-second paper, whose bound the 1975 Theorem supersedes. The search whose scope
-the Current assessment records found no refereed improvement of either bound.
-This is a bounded negative finding, not a certificate of openness.
+$$
+\frac{n}{(\log n)^2}\ll l(n)\ll\frac{n}{\log n}.
+$$
+
+Thus $l(n)=n^{1-o(1)}$. For every fixed $c>0$,
+$l(n)/n^{1-c}\to\infty$. The two estimates leave a logarithmic gap.
 
 **Source.** [erdosproblems.com/790](https://www.erdosproblems.com/790),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -145,28 +130,34 @@ https://www.erdosproblems.com/790, accessed 2026-09-18.
   that $l(n)=o(n)$. Not held; listed as references 2 and 4 of [CKS75] and
   in the Additions of [Er65].
 
-**Formalization.** HongJin HE and, separately, Jensen Kohlmeyer and Liam
-Kruer give Lean formalizations of Korsky's lower bound and its answers to
-both questions. The formal-conjectures directory had no file for the
-problem on 7 October 2026.
+**Formalization.** The
+[[../library/additive_combinatorics/left_to_solve_2026_erdos_790_lean/erdos_790|Left to Solve proofs]]
+give both estimates and both answers on the same definition of $l(n)$.
+The account `0xa2d` contributed the lower bound and its consequences,
+and `caa1982` the upper bound. Earlier formalizations by
+[[../library/ramsey_theory/he_2026_erdos_lean/erdos_790|HongJin HE]]
+and, separately, Jensen Kohlmeyer and Liam Kruer state Korsky's lower
+bound and its consequences.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-18).** The statement
-above; OPEN, with the erdosproblems.com note that no finite computation can
-resolve it; last edited 23 January 2026. The commentary records Erdős's
-$l(n)\ge(n/2)^{1/2}$ and Choi's improvement, which it writes as
-$l(n)>(1+c)n^{1/2}$ (the zbMATH review of [Ch73] gives the constant $35/36$);
-notes that Erdős believed he could prove $l(n)=o(n)$, asserting it in [Er65] and
-reporting in [Er73] that he could no longer reconstruct the proof; states the
-bounds $(n\log n/\log\log n)^{1/2}\ll l(n)\ll n/\log n$ of Choi, Komlós and
-Szemerédi [CKS75] and their conjecture $l(n)\ge n^{1-o(1)}$; and
-cross-references Problem 876. The thread has one comment (30 October 2025), a
-literature addition pointing to [CKS75], after which erdosproblems.com was
-updated. The proof-claim tab holds one full claim (below). The community
-database record says open.
-[[problems/additive_combinatorics/E0876/_index|Problem 876]] is the
-infinite-sequence form.
+**The two questions.** The erdosproblems.com formulation asks first
+whether $l(n)/\sqrt n$ tends to infinity and then whether the upper
+bound admits a fixed power saving.
+The 1975 theorem resolves the first. For the second, the explicit
+lower bound for $n\ge2$ gives, with natural logarithms,
+
+$$
+\frac{l(n)}{n^{1-c}}\ge\frac{n^c}{1024(\log n)^2}\to\infty
+\qquad(c>0).
+$$
+
+This proves the prediction in the
+[[../library/additive_combinatorics/choi_1975_sum_free_subsequences/remark_p313|closing remark of the 1975 paper]].
+The upper estimate still gives $l(n)=o(n)$, so a fixed positive
+fraction of the input is impossible. A related question for infinite
+sequences appears in
+[[problems/additive_combinatorics/E0876/_index|Problem 876]].
 
 **The origins.** [Er65], printed p. 188, defines the function in Erdős's words:
 "Denote by $g(n)$ the largest integer so that from any set of $n$ real numbers
@@ -193,7 +184,7 @@ $=b_2+b_3+\dots+b_m$ for any number of distinct $b_i\in B$. Is $k>cn$ always
 possible?" (the first symbol is evidently $b_1$). The three passages prove
 nothing beyond the sketch of (30).
 
-**The bounds in hand.** The
+**The 1975 bounds.** The
 [[../library/additive_combinatorics/choi_1975_sum_free_subsequences/theorem|Theorem]]
 of [CKS75], printed p. 307: "Let $f(n)$ denote the largest quantity so that
 every sequence of $n$ distinct integers has a sum-free subsequence consisting of
@@ -210,62 +201,30 @@ and proves a Proposition P by induction on blocks. The closing remark (p. 313)
 says that iterating the lower-bound process gives $f(n)>\sqrt n\,w^2/2$, and
 after $k$ iterations $f(n)>\sqrt n\,w^k/k!$, which reaches $n^{1/2+\epsilon}$, a
 computation the authors omit as messy; it ends: "It is conceivable that
-$f(n)>n^{1-\epsilon}$ for every $\epsilon$ and $n\ge n_0(\epsilon)$." The paper
-thus answers the first displayed question ($l(n)n^{-1/2}\to\infty$), leaves the
-second ($l(n)<n^{1-c}$) open, and expects the opposite of Erdős's guess. The
-abstract credits "previous results by Erdös, Choi and Cantor"; the Cantor
-reference is "to appear", and its publication is not identified in this corpus.
-The proofs are not reviewed in this corpus. The bound $l(n)\ll n/\log n$ also
-answers item 1.22 b) of [Va99] in the negative, since $n/\log n=o(n)$ (an
-observation made here), as Choi's $l(n)\ll n(\log\log n)^{-1/2}$ of 1973 already
-did.
+$f(n)>n^{1-\epsilon}$ for every $\epsilon$ and $n\ge n_0(\epsilon)$." The lower
+bound settles the first question. The paper credits earlier results of
+Erdős, Choi and Cantor. Its reference for Cantor says “to appear.”
 
-**The 2026 claim.** The proof-claim tab carries one full claim, submitted
-2026-09-13 19:13:20 by Samuel Korsky, the author of a 2026 preprint on
-another problem of this folder, declaring the use of GPT Astra, recorded
-on
-[[problems/additive_combinatorics/E0790/claims/2026_09_13_korsky|its claim page]].
-It asserts $l(n)\gg n/(\log n)^2$, which would prove the conjecture of
-[CKS75] that $l(n)\ge n^{1-o(1)}$, by replacing the monotone-gap extraction
-of [CKS75] with a repeated-halving construction that attaches $O(\log n)$
-distances to each element, so that an additive relation confines each point
-to avoid $O(\log^2n)$ dyadic intervals, and a random selection of intervals
-gives a sum-free subset of the expected size. The claimant's note leaves it
-to taste whether a result that still leaves a logarithmic gap between the
-bounds counts as a full resolution. In
-[[../library/ramsey_theory/he_2026_erdos_lean/erdos_790|HE's formalization]],
-averaging over colorings of the dyadic intervals gives the explicit
-constant $1/1024$ for $n\ge2$. Kohlmeyer and Kruer also state
-$\log l(n)/\log n\to1$. Either lower bound would rule out every fixed power
-saving in the second question.
+**Korsky's lower bound.** Korsky replaces the extraction of subsequences
+with monotone gaps by repeated halving. Each element of a positive set
+gets $O(\log n)$ distances. A difference between two elements is
+approximated within a factor of two by a distance at one endpoint.
+In a forbidden sum, the difference of the largest two terms lies
+between the third-largest term and $n$ times that term. The distance
+lists constrain which dyadic intervals can contain the third term.
+Averaging over colorings gives a large subset avoiding these relations.
+Removing zero and choosing one sign extends the argument to integers.
 
-**Search scope.** None of the routes below found a
-refereed improvement of either bound of [CKS75], a review of the tab's
-claim, or a second source for Choi's $(1+c)n^{1/2}$ in that form.
-
-- erdosproblems.com: problem page, discussion thread and proof-claim tab,
-  accessed 2026-09-18; the formal-conjectures directory listing (no file); the
-  community database record.
-- arXiv: the API queries `abs:"sum-free" AND abs:subsequence` sorted by
-  date (nine records, titles read; all concern zero-sum invariants,
-  subsequence sums or unrelated topics) and `all:"Erdős Problem" AND
-  (all:787 OR all:788 OR all:790 OR all:792)` (no records); the API searches
-  titles and abstracts only, so these zeros are weak.
-- Crossref: the record of [CKS75].
-- The primary sources: [CKS75] pp. 307--308 and 312--313, [Er65] pp. 188 and
-  190, [Er73] pp. 129--130 and [Va99] item 1.22.
-- HE's Lean statement and main theorem and the Justin Sun Prize submission
-  of Kohlmeyer and Kruer, read 20 December 2026.
-
-Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Ch73] (both
-papers), Cantor's paper "to appear" cited by [CKS75].
-
-**Remaining gaps.** The refereed bounds alone leave the second question
-open. Choi's 1973 lower bound is known here second-hand, and its two
-reports disagree on the constant ($(1+c)$ in [Er73], $35/36$ in the
-zbMATH review). No independent review of Korsky's claim was found.
-Neither Lean formalization has been built here, and the proofs in
-[CKS75] were not reviewed here.
+**Sources and limits.** The 2026 search covered erdosproblems.com, the
+community database, Formal Conjectures, arXiv, Crossref and the printed
+sources above. The two 1973 papers by Choi were known through other
+sources. The erdosproblems.com label was OPEN through 6 October
+2026. On 22 December 2026 the
+[[../library/additive_combinatorics/left_to_solve_2026_erdos_790_lean/erdos_790|five Lean statements]]
+were checked, including the explicit lower bound and the 1975 upper
+bound. The 1975 lower estimate follows from Korsky's bound. Its
+original proof was outside that check. The precise order of growth
+remains undetermined by these results.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -282,6 +241,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/erdos_1965_extremal_problems_number_theory/inequality_30|erdos_1965_extremal_problems_number_theory / inequality_30]]
 - [[../library/additive_combinatorics/erdos_1973_problems_results_combinatorial_number_theory/_index|erdos_1973_problems_results_combinatorial_number_theory]]
 - [[../library/additive_combinatorics/erdos_1973_problems_results_combinatorial_number_theory/section_9|erdos_1973_problems_results_combinatorial_number_theory / section_9]]
+- [[../library/additive_combinatorics/left_to_solve_2026_erdos_790_lean/_index|left_to_solve_2026_erdos_790_lean]]
+- [[../library/additive_combinatorics/left_to_solve_2026_erdos_790_lean/erdos_790|left_to_solve_2026_erdos_790_lean / erdos_790]]
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
 - [[../library/number_theory/various_1999_some_pauls_favorite_problems/problem_1_22|various_1999_some_pauls_favorite_problems / problem_1_22]]
 - [[../library/ramsey_theory/he_2026_erdos_lean/_index|he_2026_erdos_lean]]

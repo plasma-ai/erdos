@@ -5,7 +5,7 @@ desc: |
   Shi's Lean theorem combines the lower bound of two at every size
   from five onward with divergence of the minimum rare distance count.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -38,9 +38,16 @@ premise from `Erdos132.acute_noncircle_sparsity`. The NOTICE credits
 YourFriendPollux for the definitions and statement and Tomasz Tarłowski
 and sanchan for material adapted in the proofs.
 
-**Read status.** Claims checked against `Erdos132.lean`, lines 77515,
-85040 and 85052, and against the modular declarations, `Challenge.lean`
-and the definitions in `Erdos132/Counting.lean`. No build or replay here.
+**Read status.** Proof verified for the modular version. The
+[[distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 covers both inputs and their conjunction on Lean
+`v4.36.0`. The
+[[distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/evidence/verify/statement_fidelity/grade|graded statement review]]
+checks all three targets in `Challenge.lean`. Swapping distinct points
+shows that division by two counts unordered pairs exactly. Sets of every
+size exist on a line, so the infimum of the natural counts is a minimum.
+The single-file release was checked only for the statements in
+`Erdos132.lean`, lines 77515, 85040 and 85052.
 
 **Bears on.**
 

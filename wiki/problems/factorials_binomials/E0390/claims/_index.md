@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 390, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:37:55Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # problems/factorials_binomials/E0390/claims
@@ -21,9 +21,10 @@ $\liminf(f(n)-2n)\log n/n\ge C_0=4029639598/25970038185$. This is a lower
 bound only: the note proves no upper bound and does not show that the constant
 exists.
 
-[[problems/factorials_binomials/E0390/claims/2026_07_18_wang|2026_07_18_wang]]: A manuscript found by GPT-5.6 Sol and submitted by Shouqiao Wang claims that
-$f(n)-2n\sim C_0n/\log n$ with $C_0=4029639598/25970038185$. Its Lean
-development has not been built in this corpus, and no outside reviewer has
-accepted it.
+[[problems/factorials_binomials/E0390/claims/2026_07_18_wang|2026_07_18_wang]]: Wang proves $f(n)-2n\sim C_0n/\log n$ with
+$C_0=4029639598/25970038185$. The written proof includes a
+finite allocation checked independently with exact arithmetic.
+
+[[problems/factorials_binomials/E0390/claims/evidence/_index|evidence/]]: Written proof evidence for Problem 390.
 
 ***

@@ -2,12 +2,14 @@
 name: problems/discrete_geometry/E0101/claims/2026_12_15_tokengrinder
 title: Tokengrinder's four-point case of the general line count
 desc: |
-  Tokengrinder claims the bound on four-point lines as the case k = 4
+  Tokengrinder proves the bound on four-point lines as the case k = 4
   of a theorem for every fixed k at least four.
 authors: []
-status: claimed
+status: accepted
 claim: proved
 scope: full
+evidence:
+- formalized
 published: 2026-12-15
 submitted: 2026-12-18
 links:
@@ -23,12 +25,12 @@ links:
   kind: record
   date: 2026-12-18
 created: 2026-12-20T02:34:48Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 ***
 
-**Claim.** Tokengrinder claims that, for each fixed $k\ge4$, among
+**Claim.** Tokengrinder proves that, for each fixed $k\ge4$, among
 $n$ points in the real plane with no $k+1$ collinear the maximum number
 of lines containing exactly $k$ points is $o(n^2)$. The case $k=4$
 answers [[problems/discrete_geometry/E0101/_index|Problem 101]].
@@ -57,6 +59,18 @@ check of that revision date to 15 December 2026. This is the first
 documented outside access. The exact public push time is unknown. The
 submission date follows the registration on 18 December.
 
-**Standing.** Claimed. Palomar reports that con-ron and Nanoda accepted
-the export on 15 December. The registered Lean statement and the final
-transfer from product coordinates were read without a build or replay here.
+**Acceptance.** Plasma AI accepted the four-point case on 22 December
+2026. The
+[[../library/discrete_geometry/tokengrinder_2026_erdos_588/evidence/verify/replay_receipt|replay for Problem 588]]
+checked `Erdos588.erdos_588` with Lean `v4.35.0-rc2` against the registered
+challenge. The kernel replayed all 87,779 constants from an empty
+environment. Its only axioms were `propext`, `Classical.choice` and
+`Quot.sound`.
+
+A fresh GPT-6 reviewer checked the
+[[../library/discrete_geometry/tokengrinder_2026_erdos_588/evidence/verify/statement_fidelity_2/report|specialization to four]].
+A distinct GPT-6 grader in a fresh context
+[[../library/discrete_geometry/tokengrinder_2026_erdos_588/evidence/verify/statement_fidelity_2/grade|passed that review]].
+No five collinear is exactly the restriction for $k=4$. The maximum
+bounds every admissible configuration, so its little-$o$ estimate gives
+the required uniform bound. The other submissions remain separate.

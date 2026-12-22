@@ -2,10 +2,10 @@
 name: unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/lemma_1
 title: Lemma 1
 desc: |
-  The preprint claims a height bound for sets of primes at which an integer
-  vector is proportional modulo the prime to a vector from a fixed finite set.
+  A height bound controls primes at which the minors of an integer
+  vector and a label from a fixed finite set vanish modulo the prime.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T05:43:51Z
 ---
 
 ***
@@ -32,11 +32,32 @@ $$
 over $\mathbb Q$ with auxiliary coordinates $aX_j-bX_k$ for distinct
 $j,k$, $a\in T\setminus\{0\}$ and $b\in T$. The polynomial $P$ collects
 the exceptional polynomials and these linear forms. Place-dependent
-choices of coordinates yield the prime sum.
+choices of coordinates yield the prime sum. For a label $v$ at $p$
+choose $k$ with $v_k\ne0$ as an integer. Select $x_k$ and
+$Y_j=v_kx_j-v_jx_k$ for $j\ne k$. Off $P=0$ the determinant is
+$v_k^{t-1}/(x_k\prod_{j\ne k}Y_j)\ne0$. The $t-1$ values $Y_j$ are
+divisible by $p$, and there is just one nonunit charge at $p$.
+With $Q_T=\prod_{a\in T\setminus\{0\}}|a|$, the contribution is at least
 
-**Read status.** Claims checked. The printed hypotheses, inequality
-and specialization were compared with the Lean statement and the steps at
-`height_of_sharp`. The proof was not verified.
+$$
+\big(t-2-(t-1)\operatorname{ord}_p Q_T\big)\log p.
+$$
+
+The correction matters even when the whole label vanishes modulo $p$.
+It costs at most $(t-1)\log Q_T$ in total. Using only base coordinates
+elsewhere gives nonnegative terms at the remaining primes and at least
+$-tH$ at infinity. With $2^\beta$ large enough for the graph and
+$t\le2^\beta$, the external upper bound is at most $H+E$. Thus one
+can take $C=E+(t-1)\log Q_T$.
+
+**Read status.** Proof verified for the written implication in
+[Section 2](https://github.com/BarkaszPeter/erdos-311-reciprocal-subset-sums/blob/dd85cc9aa52f145de0e5efd5ffa2861b935c76a7/paper/reciprocal-gap.md#L27-L60).
+The [[../wiki/problems/unit_fractions/E0311/claims/evidence/verify/rational_specialization/report|review]]
+and [[../wiki/problems/unit_fractions/E0311/claims/evidence/verify/rational_specialization/grade|grade]]
+of 22 December 2026 check the rational interpretation and deduction.
+The external theorem and Mathlib results are used at statement depth.
+Their internal proofs and the formalization of this lemma are outside
+the review.
 
 **Bears on.**
 

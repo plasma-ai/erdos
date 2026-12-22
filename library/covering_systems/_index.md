@@ -3,7 +3,7 @@ name: covering_systems
 title: "Covering Systems"
 desc: "Sources filed under Covering Systems, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T07:29:50Z
 ---
 
 # Covering Systems
@@ -51,10 +51,9 @@ arithmetic progression.
 [[covering_systems/chen_2005_disjoint_arithmetic_progressions/_index|chen_2005_disjoint_arithmetic_progressions/]]: Complete historical unrestricted upper bound for disjoint progressions,
 with bounded-exponent counts, prime selection and high-power reduction.
 
-[[covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover/_index|chen_2026_one_residue_class_modulo_each_prime_cover/]]: Wanfang Chen's 2026 manuscript, with a Lean 4 development, claiming that for
-every $k\ge3$ one least residue modulo each prime covers every large integer
-as $r_p+tp$ with $t\ge k$, by a hub prime, a multiplicative semigroup and a
-deterministic sieve; the yes answer claimed for Problem 279.
+[[covering_systems/chen_2026_one_residue_class_modulo_each_prime_cover/_index|chen_2026_one_residue_class_modulo_each_prime_cover/]]: For each fixed $k\ge3$, Wanfang Chen chooses one least residue
+per prime so that every sufficiently large integer is $r_p+tp$
+with $t\ge k$.
 
 [[covering_systems/cochrane_1996_covering_congruences_higher_dimensions/_index|cochrane_1996_covering_congruences_higher_dimensions/]]: Constructs a primitive homogeneous cover of the integer plane from an
 explicit twenty-class composite covering system.
@@ -149,6 +148,10 @@ system with least modulus 42, with the exact local reconstruction boundary.
 
 [[covering_systems/ozturk_2026_closed_form_nonexistence_odd_covering_systems/_index|ozturk_2026_closed_form_nonexistence_odd_covering_systems/]]: An unreviewed preprint with closed-form certificates against covering systems of distinct odd moduli, claiming that no such covering has least common multiple below 11,486,475.
 
+[[covering_systems/paratelligent_research_agent_pickhardt_2026_irreducible_covering_sets/_index|paratelligent_research_agent_pickhardt_2026_irreducible_covering_sets/]]: Paratelligent Research Agent and Jeff Pickhardt count irreducible
+sets on a logarithmic scale, find the maximum of the largest modulus,
+bound its minimum and estimate the greatest reciprocal sum.
+
 [[covering_systems/park_2024_proof_kahn_kalai_conjecture/_index|park_2024_proof_kahn_kalai_conjecture/]]: Proves the Kahn--Kalai expectation-threshold conjecture by iterating minimum
 fragments and covering, at low expected cost, the edges whose minimum
 fragments stay large.
@@ -172,6 +175,10 @@ to the Crittenden–Vanden Eynden conjecture with a lower modulus cutoff.
 
 [[covering_systems/simpson_zeilberger_1991_squarefree_distinct_covering_systems/_index|simpson_zeilberger_1991_squarefree_distinct_covering_systems/]]: Gives prime replacement, a sieve lower bound, and a Bell-number formula that
 rule out odd square-free distinct covering systems using at most 17 primes.
+
+[[covering_systems/snyder_2026_erdos_problem_1188/_index|snyder_2026_erdos_problem_1188/]]: Star Fleet Math's construction of minimal distinct covering systems
+gives $\log\log F(x)\sim\log x$ for the number $F(x)$ with all moduli
+at most $x$.
 
 [[covering_systems/sun_1995_covering_integers_arithmetic_sequences/_index|sun_1995_covering_integers_arithmetic_sequences/]]: Characterizes real arithmetic-sequence m-covers through finite consecutive
 blocks and root-of-unity identities, with exact-cover consequences.
@@ -247,6 +254,8 @@ Explicit links to this subject's problems support these cross-references.
 - [[group_theory/lettl_sun_2008_covers_abelian_groups_cosets/_index|lettl_sun_2008_covers_abelian_groups_cosets]]
   - [[../wiki/problems/covering_systems/E0274/_index|E0274]]
   - [[../wiki/problems/covering_systems/E1189/_index|E1189]]
+- [[group_theory/menon_2026_herzog_schonheim_solvable_groups/_index|menon_2026_herzog_schonheim_solvable_groups]]
+  - [[../wiki/problems/covering_systems/E0274/_index|E0274]]
 - [[group_theory/menon_2026_two_questions_g_harmonic_tuples/_index|menon_2026_two_questions_g_harmonic_tuples]]
   - [[../wiki/problems/covering_systems/E0274/_index|E0274]]
 - [[group_theory/sun_1990_finite_coverings_groups/_index|sun_1990_finite_coverings_groups]]
@@ -267,6 +276,7 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/covering_systems/E0278/_index|E0278]]
   - [[../wiki/problems/covering_systems/E0279/_index|E0279]]
 - [[number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
+  - [[../wiki/problems/covering_systems/E1189/_index|E1189]]
   - [[../wiki/problems/covering_systems/E1190/_index|E1190]]
 - [[number_theory/guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory]]
   - [[../wiki/problems/covering_systems/E1113/_index|E1113]]

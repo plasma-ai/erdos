@@ -6,7 +6,7 @@ desc: |
   nearest-neighbor conditions, and distance problems for points in convex
   position.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-12T00:09:36Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # Distance Problems
@@ -14,8 +14,8 @@ updated: 2026-10-12T00:09:36Z
 [[problems/_index|..]]
 
 [[problems/distance_problems/E0089/_index|E0089/]]: Asks whether every set of
-$n$ distinct points in the plane determines $\gg n/\sqrt{\log n}$ distinct
-distances.
+$n\ge2$ distinct points in the Euclidean plane determines $\gg n/\sqrt{\log n}$
+distinct positive distances.
 
 [[problems/distance_problems/E0090/_index|E0090/]]: Asks whether every set of
 $n$ distinct points in the plane has at most $n^{1+O(1/\log\log n)}$ pairs at
@@ -52,9 +52,9 @@ polygon has a vertex with no four other vertices equidistant from it. Erdős
 first asked it with three in place of four, and Danzer's convex nonagon refutes
 that version.
 
-[[problems/distance_problems/E0098/_index|E0098/]]: Asks whether the least
-number $h(n)$ of distinct distances among $n$ points in the plane, with no three
-on a line and no four on a circle, satisfies $h(n)/n\to\infty$.
+[[problems/distance_problems/E0098/_index|E0098/]]: The minimum number $h(n)$ of
+distinct distances among $n$ planar points with no three collinear and no four
+concyclic satisfies $h(n)/n\to\infty$.
 
 [[problems/distance_problems/E0099/_index|E0099/]]: Asks whether, for all large
 $n$, an $n$-point set in the plane with minimum distance $1$ and the smallest
@@ -73,20 +73,21 @@ possible diameter tends to infinity.
 and clique numbers can be for the graph joining points at integer distance in an
 infinite plane set with no three points on a line and no four on a circle.
 
-[[problems/distance_problems/E0132/_index|E0132/]]: Asks whether any $n\ge5$
-points in the plane determine two distances that each occur between at most $n$
-pairs, and whether the number of such distances tends to infinity with $n$.
+[[problems/distance_problems/E0132/_index|E0132/]]: Any $n\ge5$ points in the
+plane determine at least two distances that each occur between at most $n$
+pairs. The minimum number of such distances tends to infinity with $n$.
 
 [[problems/distance_problems/E0135/_index|E0135/]]: Asks whether $n$ points in
 the plane, any four of which determine at least five distinct distances, must
 determine $\gg n^2$ distinct distances.
 
-[[problems/distance_problems/E0212/_index|E0212/]]: Asks whether the plane
-contains a dense set of points all of whose pairwise distances are rational.
+[[problems/distance_problems/E0212/_index|E0212/]]: No dense subset of the
+Euclidean plane has all pairwise distances rational.
 
-[[problems/distance_problems/E0213/_index|E0213/]]: Asks whether, for every
-$n\ge4$, there are $n$ points in the plane, no three on a line and no four on a
-circle, with all pairwise distances integers.
+[[problems/distance_problems/E0213/_index|E0213/]]: Peilin Liu proves a uniform
+bound on the size of planar sets with integral pairwise distances, no three
+points on a line and no four on a circle. The bound holds for rational distances
+as well.
 
 [[problems/distance_problems/E0214/_index|E0214/]]: Asks whether the complement
 of any set in the plane with no two points at distance $1$ must contain the four
@@ -130,9 +131,10 @@ distinct distances from each of $n$ planar points to the others can take
 $(1-o(1))n$ different values; yes, by an unrefereed Lean proof that
 Conjectures.io kernel-checked and certified.
 
-[[problems/distance_problems/E0654/_index|E0654/]]: Asks to estimate how many
-distinct distances to the others some point must have, among any $n$ points in
-the plane with no four on a circle.
+[[problems/distance_problems/E0654/_index|E0654/]]: Among $n$ planar points with
+no four on a circle, some point sees more than $(1/3+c)n$ distinct distances for
+an absolute $c>0$ and all large $n$. For $n=4m$ with $m\ge10$, every point can
+see fewer than $3m$.
 
 [[problems/distance_problems/E0655/_index|E0655/]]: Asks whether $n$ points in
 the plane determine at least $(1+c)n/2$ distinct distances when no circle
@@ -154,18 +156,17 @@ $(1-o(1))n/2$ distinct distances.
 $n$, two sets of $n$ planar points can have only $o(n/\sqrt{\log n})$ distinct
 distances between the two sets.
 
-[[problems/distance_problems/E0662/_index|E0662/]]: Asks whether $n$ points at
-mutual distance at least $1$ have at most $f(t)$ distances at most $t$, where
-$f(t)$ is the triangular lattice's count. As worded the question is garbled and
-fails under every counting reading, and a disproof is claimed.
+[[problems/distance_problems/E0662/_index|E0662/]]: Large square grids have more
+neighbors on average within distance $3/2$ than the unit triangular lattice.
+They disprove both printed bounds for one-separated planar sets.
 
 [[problems/distance_problems/E0668/_index|E0668/]]: Asks whether the number of
 incongruent $n$-point planar sets maximizing the number of unit distances tends
 to infinity, and whether it exceeds $1$ for every $n>3$.
 
-[[problems/distance_problems/E0670/_index|E0670/]]: Asks whether $n$ points in
-$\mathbb{R}^d$ whose pairwise distances all differ by at least $1$ must have
-diameter at least $(1+o(1))n^2$.
+[[problems/distance_problems/E0670/_index|E0670/]]: For arbitrarily large $n$,
+John Tripodo constructs $n$ points in $\mathbb R^{29}$ whose pairwise distances
+differ by at least $1$ and whose diameter is below $(499/500)n^2$.
 
 [[problems/distance_problems/E0754/_index|E0754/]]: Asks whether $f(n)\le
 n/2+O(1)$, where $f(n)$ is the largest number such that some $n$ points in
@@ -203,9 +204,9 @@ n/2\rfloor$ distinct distances to the other vertices.
 the plane with no three collinear always determine at least $\lfloor n/2\rfloor$
 distinct distances, even as seen from a single point.
 
-[[problems/distance_problems/E1083/_index|E1083/]]: Asks to estimate the least
-number $f_d(n)$ of distinct distances determined by $n$ points in $\mathbb{R}^d$
-for $d\ge3$, and whether $f_d(n)=n^{2/d-o(1)}$.
+[[problems/distance_problems/E1083/_index|E1083/]]: For every fixed $d\ge3$, the
+minimum number of distinct distances determined by $n$ points in $\mathbb R^d$
+has order $n^{2/d}$. OpenAI's lower bound matches Erdős's grid construction.
 
 [[problems/distance_problems/E1084/_index|E1084/]]: Asks to estimate the largest
 number of pairs at distance exactly $1$ among $n$ points in $\mathbb{R}^d$ that
@@ -218,19 +219,18 @@ number of pairs at distance exactly $1$ among $n$ points in $\mathbb{R}^d$.
 number of triangles of equal area whose vertices come from a set of $n$ points
 in the plane.
 
-[[problems/distance_problems/E1087/_index|E1087/]]: Asks to estimate the largest
-number of four-point subsets with two pairs at equal distance among $n$ points
-in the plane, and whether it is at most $n^{3+o(1)}$.
+[[problems/distance_problems/E1087/_index|E1087/]]: Howe, Huffman, Kohlmeyer and
+Kruer prove that the maximum number of four-point subsets with a repeated
+distance among $n$ points in the plane is $n^{3+o(1)}$.
 
 [[problems/distance_problems/E1089/_index|E1089/]]: Asks to estimate $g_d(n)$,
 the least number such that any $g_d(n)$ points in $\mathbb{R}^d$ determine at
 least $n$ distinct distances, and whether $\lim_{d\to\infty}g_d(n)/d^{n-1}$
 exists.
 
-[[problems/distance_problems/E1207/_index|E1207/]]: Asks to estimate $P_d(n)$,
-the size of the largest subset with no isosceles triangle that any $n$ points in
-$\mathbb{R}^d$ must contain, in particular whether $P_2(n)<n^{1-c}$ for some
-$c>0$.
+[[problems/distance_problems/E1207/_index|E1207/]]: Lee, Pohoata and Zhu prove
+$P_2(n)<n^{1-c}$ for some $c>0$ and all large $n$, counting collinear midpoint
+triples as isosceles. The general estimate for $P_d(n)$ remains open.
 
 [[problems/distance_problems/E1208/_index|E1208/]]: Asks for an estimate of
 $F_d(n)$, the largest number of points with all distances distinct that every

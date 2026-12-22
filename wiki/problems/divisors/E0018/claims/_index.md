@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T07:37:55Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # problems/divisors/E0018/claims
@@ -31,9 +31,9 @@ until Plasma AI signs off.
 giving affirmative answers to all three questions. The manuscript has
 a companion Lean development.
 
-[[problems/divisors/E0018/claims/2026_11_26_vinnor|2026_11_26_vinnor]]: The account vinnor claims that $h(n!)\ll(\log n)^3\log\log(n+16)$,
-answering all three questions. The first public bound was of order
-$(\log n)^5$.
+[[problems/divisors/E0018/claims/2026_11_26_vinnor|2026_11_26_vinnor]]: The account vinnor proves $h(n!)\ll(\log n)^3\log\log(n+16)$.
+This and the same author's earlier fifth-power bound each answer
+all three questions.
 
 [[problems/divisors/E0018/claims/2026_11_27_darkwingmcquack|2026_11_27_darkwingmcquack]]: A Lean submission under the account DarkWingMcQuack claims
 $h(n!)\ll(\log n)^5$, which would answer all three questions.

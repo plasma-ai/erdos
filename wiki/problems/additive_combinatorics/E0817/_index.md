@@ -4,15 +4,15 @@ title: Problem 817
 desc: |
   Estimates $g_k(n)$, the least $N$ for which some $n$-element subset of
   $\{1,\ldots,N\}$ has a set of subset sums with no $k$-term progression, and
-  asks whether $g_3(n)\gg3^n$. The estimate is open, and a 2026 preprint claims
-  a negative answer to the $k=3$ question.
+  asks whether $g_3(n)\gg3^n$. Costa disproves this lower bound.
+  The estimate remains open.
 tags:
 - Additive combinatorics
-status: claimed
+status: solved
 claim: disproved
 parts: [three_power]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-22T05:16:48Z
 ---
 
 # Problem 817
@@ -63,8 +63,9 @@ translation). The displayed question appears there (p. 252) as whether
 $K(N)=\log N/\log3+O(1)$, with the authors' tentative "perhaps, we have
 $K(N)=[\log N/\log3]+2$".
 
-**Status.** Claimed: a pending partial claim would settle the definite second
-part in the negative, and the open-ended estimate does not block the standing.
+**Status.** Solved for the sole definite part, `three_power`.
+The [[problems/additive_combinatorics/E0817/claims/evidence/verify/whole_claim/_index|written evidence]]
+supports Costa's negative answer. The open-ended estimate remains open.
 The erdosproblems.com label was OPEN on 2026-09-18 and 2026-10-06. The sources
 support the following bounds. For $k=3$,
 
@@ -87,9 +88,9 @@ $\liminf g_k(n)^{1/n}\ge(k-1)/(k-2)$ and
 $\limsup g_k(n)^{1/n}\le\min_pp^{2/(\min\{p,k\}-1)}$. These are on Korsky's
 claim page.
 
-The displayed question, whether $g_3(n)\gg3^n$, has a claimed negative answer. A
+The displayed question, whether $g_3(n)\gg3^n$, has a negative answer. A
 four-page preprint of September 2026 [Co26] (Zenodo, 5 September 2026;
-arXiv:2609.06303v1, 5 September 2026) proves, if correct, that
+arXiv:2609.06303v1, 5 September 2026) proves that
 $\liminf_{n\to\infty}g_3(n)/3^n=0$. It uses Korsky's Corollary 4.2 and a
 consequence of the construction that disproved
 [[problems/additive_combinatorics/E0001/_index|Problem 1]]. erdosproblems.com
@@ -103,7 +104,7 @@ commentary does not adopt the claim. No refereed version, independent review or
 citing paper beyond the thread was found on 2026-09-18. The claim has its own
 page,
 [[problems/additive_combinatorics/E0817/claims/2026_09_05_costa|Costa's negative answer]],
-a partial claim with status claimed. If correct, it settles the displayed
+an accepted partial claim. It settles the displayed
 question and leaves the estimate open. For the estimate, this is a bounded
 negative finding, not a certificate of openness.
 
@@ -281,7 +282,8 @@ factor of $\log k$ in the lower bound is the principal gap for large $k$."
 Acceptance evidence: none beyond the preprint (no journal record, one
 citing record, [Co26], in the index consulted); the preprint qualification
 applies. Read depth: claims checked for the statements named; the proofs
-read for structure or labels only; nothing independently reviewed.
+read for structure or labels only in that survey. The separate review
+of Costa reconstructs the ternary characterization.
 
 **The 2026 claim.** [Co26] (the Zenodo PDF, 4 pp.):
 Theorem 1.1 (p. 2), "For every
@@ -302,10 +304,9 @@ exposition of the disproof of Problem 1 ("[7, Sections 2--6]", equations (16),
 $A_\ell=\{3^ja_i(t_\ell)\}$ of $(n+1)\ell$ elements has injective ternary sums
 by base-three uniqueness, so
 $g_3((n+1)\ell)\le\max A_\ell\le(D/(3R^n)+o(1))3^{(n+1)\ell}$ with
-$D/(3R^n)<1/(3K)<\varepsilon$. The argument is three displays long; its steps
-are followed above and it is not reviewed in this corpus; its correctness rests
-on Proposition 2.2 as extracted from the Problem 1 exposition, which this page
-does not check, and on Korsky's characterization, which is elementary.
+$D/(3R^n)<1/(3K)<\varepsilon$. The independent review of the arXiv
+version checks the base-three step, Proposition 2.2 from the exposition
+and Korsky's characterization.
 Provenance, recorded not judged: the acknowledgments (p. 4) state that ChatGPT
 (OpenAI, GPT-5.6 Sol) was used "to identify and check the base-three application
 of Proposition 2.2 to the Erdős--Sárkőzy [sic] question, to check calculations
@@ -313,8 +314,8 @@ and references, and to assist in revising the manuscript", separately from the
 AI-generated construction it cites, and that the author "checked the
 mathematical statements and references and takes full responsibility for the
 paper"; the arXiv record (v1, 5 September 2026) carries the same abstract.
-Acceptance evidence: none. No journal record, no erdosproblems.com adoption
-(label OPEN), no independent review. The claim's thread carries four comments:
+The written review and grade support acceptance. The external catalog
+label was OPEN. The claim's thread carries four comments:
 on 5 September 2026 the author of [Ko26] thanked the claimant; on 6 September a
 commenter wrote that the argument looks correct and later edited the comment to
 add that it is not a full solution, since Erdős asked for an estimate and, as
@@ -327,9 +328,8 @@ September the claimant announced the Lean verification in the second Zenodo
 version. The thread's 9 September comment takes the result as given and reports
 the Lean verification without checking it. The claim page
 [[problems/additive_combinatorics/E0817/claims/2026_09_05_costa|Costa's negative answer]]
-records it as a partial claim with status claimed; a refereed version or a
-documented independent acceptance, including erdosproblems.com's, would move it
-to accepted. If correct, the claim settles the displayed question negatively.
+records it as an accepted partial claim for the displayed question.
+The following full-limit deduction lies outside the review.
 Theorem 1.1 alone gives $g_3(d\ell)\le\varepsilon3^{d\ell}$ for large $\ell$
 with $d$ depending on $\varepsilon$, that is $\liminf g_3(n)/3^n=0$; with the
 monotonicity $g_3(n+1)\le3g_3(n)$ below, checked for this page, the ratio
@@ -391,12 +391,8 @@ exposition that [Co26] relies on has its card under Problem 1 and is not
 compared with [Co26]'s extraction on this page. Not held: [Er91], [Du26],
 [Ba02].
 
-**Remaining gaps.** (1) The displayed question has an unreviewed negative
-answer in [Co26], recorded on
-[[problems/additive_combinatorics/E0817/claims/2026_09_05_costa|its claim page]];
-its acceptance would change the standing, and the argument (with
-Proposition 2.2's extraction from the Problem 1 exposition) is what an
-independent review would have to check. (2) The origin [Er91] is
+**Remaining gaps.** (1) The estimate remains open, including the
+order of growth for $k=3$. (2) The origin [Er91] is
 not held, so erdosproblems.com's $g_k(n)$ wording of the question is
 second-hand; the Erdős--Sárközy paper [ErSa92], Theorem 4 with the p. 261
 argument, is the source of the bound, in the $K(N)$ formulation recorded on its

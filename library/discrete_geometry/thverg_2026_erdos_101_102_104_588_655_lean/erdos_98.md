@@ -2,11 +2,11 @@
 name: discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_98
 title: "Erdos98.erdos_98 on distances in general position"
 desc: |
-  ThVerg claims that the minimum number of distinct distances among n
-  planar points with no three collinear and no four concyclic grows
-  faster than n.
+  ThVerg proves that the minimum number of distinct distances among
+  $n$ planar points with no three collinear and no four concyclic grows
+  faster than $n$. Such sets exist for every $n$.
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-22T04:15:29Z
 ---
 
 ***
@@ -14,8 +14,9 @@ updated: 2026-12-20T02:30:32Z
 **Source.** ThVerg (GitHub account),
 [[discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/_index|Lean proofs of Erdős problems]],
 [`Proofs/Erdos98.lean`](https://github.com/ThVerg/erdos-98-101-102-104-588-655-lean/blob/00f18792b3c6700af903d51ef5d4102b4d655fd7/Proofs/Erdos98.lean),
-15 December 2026, `OMA.solution` at the end of the file. The README
-and `LICENSE` give Apache 2.0 (read 20 December 2026). The
+15 December 2026, `NY.Lnd.G6` at line 194 and `OMA.solution` at
+line 28082 in the [held archive](evidence/assets/thverg_formalization.tar.gz).
+The README and `LICENSE` give Apache 2.0 (read 20 December 2026). The
 [submission](https://github.com/lefttosolve2/open-math-agents/pull/300299)
 names Codex and `gpt-6.3-astra`.
 
@@ -42,10 +43,26 @@ for each positive integer $C$ and all sufficiently large $n$.
 Lemma `G6` (line 194) constructs an admissible set by induction. Thus
 `Nat.sInf_mem` supplies a minimizer to which the uniform bound applies.
 
-**Read status.** Claims checked. The formal-conjectures statement and
-definitions, `G6`, the closing reduction and `Checks/Erdos98.lean` were
-read on 20 December 2026. The incidence and rigidity arguments were not
-checked. No Lean build or replay was made here.
+**Read status.** Proof verified for both Lean declarations. On
+22 December 2026 Plasma AI rebuilt `Proofs.Erdos98` on Lean 4.33.1.
+Comparator accepted both targets against
+[the independent statements](evidence/assets/comparator/98/Challenge.lean)
+with Lean and NanoDa. The
+[[discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/evidence/verify/replay_receipt|kernel replay]]
+from an empty environment checked 74,053 proof constants for the limit
+and 29,649 for existence. Both types matched and the comparisons of
+3,660 and 3,599 statement constants respectively passed. Each proof
+used only `propext`, `Classical.choice` and `Quot.sound`.
 
-**Bears on.** This is the full affirmative answer claimed for
-[[../wiki/problems/distance_problems/E0098/_index|Problem 98]].
+The
+[[discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/evidence/verify/statement_fidelity/report|statement review]]
+and its
+[[discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/evidence/verify/statement_fidelity/grade|passing grade]]
+cover the minimum convention and the separate existence statement,
+including $n=0$. The formal-conjectures definitions and statement,
+`G6`, the closing reduction and `Checks/Erdos98.lean` were read on
+20 December 2026.
+
+**Bears on.** This answers
+[[../wiki/problems/distance_problems/E0098/_index|Problem 98]]
+affirmatively.

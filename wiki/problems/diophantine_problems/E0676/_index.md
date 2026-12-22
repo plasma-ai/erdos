@@ -6,10 +6,11 @@ desc: |
   prime, $a\ge1$ and $0\le b<p$.
 tags:
 - Number theory
-status: claimed
-claim: proved
+status: open
+claim: none
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T11:12:42Z
+updated: 2026-12-22T05:37:09Z
 ---
 
 # Problem 676
@@ -28,22 +29,14 @@ $$
 
 for some prime $p$ and integer $a\geq 1$ and $0\leq b<p$?
 
-**Status.** Claimed. Rafik Zeraoulia's 2025 preprint, on
-[[problems/diophantine_problems/E0676/claims/2025_09_19_zeraoulia|its claim page]],
-claims a positive answer: it derives the finiteness of the exceptions from the
-generalized Riemann hypothesis for Dirichlet $L$-functions, which is a theorem
-([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
-Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]). The
-derivation is unrefereed, the erdosproblems.com thread disputes it, and it has
-not been checked here, so the standing derived from the claim pages records a
-pending full claim, not an answer. The erdosproblems.com label was OPEN (page
-last edited 2026-04-07, proof-claims tab accessed 2026-10-06). The tab carries
-one full proof claim, submitted 2026-07-25 by Rafik Zeraoulia with a write-up
-on Zenodo.
-The claim's own summary describes the work as partial progress and not a proof.
-So it is recorded as withdrawn below a proof on
-[[problems/diophantine_problems/E0676/claims/2026_07_25_zeraoulia|its claim page]],
-and the standing takes nothing from it.
+**Status.** Open. The
+[[problems/diophantine_problems/E0676/claims/2025_09_19_zeraoulia|2025 claim by Rafik Zeraoulia]]
+was rejected. Its deduction from the generalized Riemann hypothesis for
+Dirichlet $L$-functions uses an estimate for the distribution of residues
+that contradicts an exact count. Even summable proportions of exceptions
+would allow infinitely many of them. The
+[[problems/diophantine_problems/E0676/claims/2026_07_25_zeraoulia|separate 2026 submission]]
+describes partial progress and is recorded as withdrawn below a proof.
 
 **Source.** [erdosproblems.com/676](https://www.erdosproblems.com/676), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #676,
@@ -62,42 +55,36 @@ https://www.erdosproblems.com/676.
 
 ## Current assessment
 
-erdosproblems.com formulation (last edit 2026-04-07; problem page accessed
-2026-09-04, proof-claims tab 2026-10-06): is every sufficiently large integer of
-the form $ap^2+b$ with $p$ prime, $a\ge1$ and $0\le b<p$? The question was open
-on erdosproblems.com. One pending claim, Zeraoulia's 2025 preprint, asserts a
-positive answer, and no accepted claim settles any part of the question.
+Almost all integers have the required form. Erdős [Er79] and
+erdosproblems.com record that the sieve of Eratosthenes gives this
+density result and that the Brun–Selberg sieve bounds the number of
+exceptions up to $x$ by $\ll x/(\log x)^c$ for some $c>0$. Erdős thought
+it unlikely that every large integer has the form. In [Er79d, p. 77]
+he suggested that $\min_{p\le\sqrt n}(n\bmod p^2)/p$ is unbounded
+as $n$ varies, with the minimum over primes.
 
-The best known progress is the sieve bound that Erdős [Er79] and the
-erdosproblems.com record. The sieve of Eratosthenes shows that almost all
-integers have the form, and the Brun-Selberg sieve bounds the number of
-exceptions up to $x$ by $\ll x/(\log x)^c$ for some $c>0$. Erdős thought it
-unlikely that every large integer has the form. In [Er79d] he suggested that the
-least $c_n$ with $n=ap^2+b$, $0\le b<c_np$, $p\le\sqrt n$, is unbounded.
+The [[problems/diophantine_problems/E0676/claims/evidence/verify/whole_claim/report|written review]]
+and [[problems/diophantine_problems/E0676/claims/evidence/verify/whole_claim/grade|independent check]]
+of 22 December 2026 granted the
+[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|generalized Riemann hypothesis for Dirichlet $L$-functions]]
+in Zeraoulia's 2025 Theorems 9.14 and 12.2.
+Even with that premise the argument does not prove finiteness.
+For instance, the powers of two have summable proportions through
+$2^k$ but form an infinite set. This tests the inference alone.
+Neither reader established infinitely many actual exceptions.
+The Elliott–Halberstam alternative was outside the review.
 
-Two manuscripts by Rafik Zeraoulia are on record. A 2025 preprint, on
-[[problems/diophantine_problems/E0676/claims/2025_09_19_zeraoulia|its claim page]],
-claims that only finitely many integers are exceptions. Its Theorems 9.14 and
-12.2 derive this, through a uniformity hypothesis, from the generalized Riemann
-hypothesis for Dirichlet $L$-functions, which is a theorem
-([[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|the
-Lean proof of the Riemann hypothesis for every Dirichlet $L$-function]]), so
-the claim rests only on the preprint's own derivation. The preprint gives the
-one step that uses the hypothesis a proof sketch, the erdosproblems.com thread
-disputes the derivation, and nobody here has checked it. The 2026
-posting, on
-[[problems/diophantine_problems/E0676/claims/2026_07_25_zeraoulia|its claim page]],
-is a write-up that reformulates the condition as $n\bmod p^2<p$, proves a
-density criterion for pairwise coprime moduli and a correlation inequality for
-the congruence events, and computes exceptions, including $10000005783830$,
-which is of the form for no prime $p$; the claimant states that the original
-question remains open. A finite list of exceptions decides nothing about all
-sufficiently large integers.
+The 2026 write-up reports a density criterion for pairwise coprime
+moduli, a correlation inequality and computations in the variant
+allowing any integer modulus $m\ge2$. A reported exception such as
+$10000005783830$ for all these moduli is also an exception for prime
+moduli. A finite list cannot answer the question.
 
-The only status search on record is the erdosproblems.com record itself, its
-forum thread included (problem page accessed 2026-09-04, proof-claims tab
-2026-10-06); the literature beyond erdosproblems.com's three references is
-unassessed.
+The erdosproblems.com page carried the label OPEN (last edit 2026-04-07,
+accessed 2026-09-04). The recorded status search covered that site and
+its forum, including the proof-claims tab on 2026-10-06. The written
+review checked the specified argument and cited extracts without a
+broader literature search.
 
 ## Route analysis
 

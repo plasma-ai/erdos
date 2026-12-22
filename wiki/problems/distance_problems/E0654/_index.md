@@ -2,18 +2,20 @@
 name: problems/distance_problems/E0654
 title: Problem 654
 desc: |
-  Asks to estimate how many distinct distances to the others some point must
-  have, among any $n$ points in the plane with no four on a circle.
+  Among $n$ planar points with no four on a circle, some point sees more
+  than $(1/3+c)n$ distinct distances for an absolute $c>0$ and all large
+  $n$. For $n=4m$ with $m\ge10$, every point can see fewer than $3m$.
 tags:
 - Geometry
 - Distances
 parts:
 - near_one
 - one_third
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # Problem 654
@@ -22,6 +24,8 @@ updated: 2026-12-20T02:34:48Z
 
 [[problems/distance_problems/E0654/claims/_index|claims/]]: The 2 claim pages of Problem 654, one per claimant's result; the problem's
 standing derives from them.
+
+[[problems/distance_problems/E0654/evidence/_index|evidence/]]: Evidence for the one-third question of Problem 654.
 
 ***
 
@@ -42,13 +46,12 @@ $$
 
 for some $c>0$, for all large $n$?
 
-**Status.** Claimed.
+**Status.** The first answer is no and the second is yes.
 [[problems/distance_problems/E0654/claims/2026_01_29_feng|Feng et al.]]
-claim a negative answer to the first question, crediting Aletheia with
-a construction giving $f(4m)<3m$ for $m\ge10$.
-[[problems/distance_problems/E0654/claims/2026_11_27_codex|Codex]] claims
-a positive answer to the second question even for the average number of
-distinct distances from a point.
+give Aletheia's construction showing $f(4m)<3m$ for every $m\ge10$.
+[[problems/distance_problems/E0654/claims/2026_11_27_codex|Codex]] proves
+that for some absolute $c>0$ and all sufficiently large $n$, even the
+mean number of distinct distances from a point exceeds $(1/3+c)n$.
 
 **Source.** [erdosproblems.com/654](https://www.erdosproblems.com/654), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #654,
@@ -66,17 +69,27 @@ https://www.erdosproblems.com/654.
   Case Study on the Erdős Problems. arXiv:2601.22401 (2026).
 
 **Formalization.** The
-[[problems/distance_problems/E0654/claims/2026_01_29_feng|first claim]]
-links two Lean developments of the counterexample bound. The
+[[../library/distance_problems/ukniusanqian_alt_2026_erdos654_lean/erdos_654|Lean proof from ukniusanqian-alt]]
+gives the counterexamples and the negative answer to the first question.
+The [[problems/distance_problems/E0654/claims/2026_01_29_feng|first claim]]
+also links Daniel Veljjanoski's separate development. The
 [[problems/distance_problems/E0654/claims/2026_11_27_codex|second claim]]
 links a Lean development of the one-third bound and its comparison with
-the Formal Conjectures statement. None was replayed here.
+the Formal Conjectures statement. Plasma AI replayed only the two
+targets of ukniusanqian-alt for this problem.
 
 ## Current assessment
 
-The two claims leave the best asymptotic coefficient in the estimate of
-$f(n)$ undetermined. Both permit collinear points. The counterexamples on
-two axes do not answer the near-one question with no three points on a line.
+Take $f(n)$ to be the largest guaranteed count. For each admissible set,
+the maximum count is at least the mean. The minimum of these maxima is
+attained, since collinear sets are admissible and the counts are integers
+between $0$ and $n-1$. Thus the strict lower bound passes to $f(n)$.
+In the other direction, the orders $4m$ alone rule out any eventual
+guarantee of $(1-o(1))n$. The best asymptotic coefficient remains
+undetermined.
+
+Both results allow collinear points. The counterexamples on two axes
+do not answer the first question with no three points on a line.
 
 ## Known Results
 
@@ -89,17 +102,21 @@ claims the same upper bound using even and odd integers.
 
 For all large $n$ the
 [[../library/additive_combinatorics/davis_2026_solved_conjectures/erdos_654_one_third|one-third theorem]]
-claims that the sum of the $n$ distance counts exceeds $(1/3+c)n^2$ for
+shows that the sum of the $n$ distance counts exceeds $(1/3+c)n^2$ for
 an absolute $c>0$. It requires the restriction on every circle, including
 those whose centers are outside the set.
 
 ## Route analysis
 
-The [[research/distance_multiplicity_interfaces/counts|Distance counts,
-multiplicities and pinned occupancy]] account records the following scope.
-Writing $r_j$ for the number of radii through exactly $j$ other points gives
-$3d-(n-1)=2r_1+r_2$ when no four points are cocircular. The desired improvement
-requires a linear deficit on the right; the identity alone does not supply it.
+At a point seeing $d$ distances, write $r_j$ for the number of circles
+centered there through exactly $j$ other points. The
+[[research/distance_multiplicity_interfaces/counts|counting identity]]
+$3d-(n-1)=2r_1+r_2$ shows what would happen if the mean were
+$(1/3+o(1))n$. For all but $o(n^2)$ ordered pairs $(x,y)$, the circle
+centered at $x$ through $y$ would contain three points of the set.
+Codex rules this out using incidences with perpendicular bisectors,
+convex hulls of random samples and a descent on intervals of projection
+ranks.
 
 <!-- BEGIN problem library links -->
 

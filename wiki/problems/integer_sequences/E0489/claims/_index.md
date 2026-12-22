@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 489, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # problems/integer_sequences/E0489/claims
@@ -20,9 +20,10 @@ claims that the normalized sum of squared gaps always has a limit in
 $[0,+\infty]$, equal to $1+2\sum q_A(h)$, and that the limit is finite for a
 structured class.
 
-[[problems/integer_sequences/E0489/claims/2026_07_15_snyder|2026_07_15_snyder]]: Colin Snyder's July 2026 claim, produced with GPT 5.6 (custom harness) and
-backed by a Lean 4 proof bundle, says that for every divisor set of size
-$o(\sqrt x)$ the mean squared gap of the sieved integers converges. Nobody has
-accepted it.
+[[problems/integer_sequences/E0489/claims/2026_07_15_snyder|2026_07_15_snyder]]: Colin Snyder's argument gives a finite limit for the normalized sum of
+squared gaps for every admissible sieve, as established by a reviewed
+written reconstruction.
+
+[[problems/integer_sequences/E0489/claims/evidence/_index|evidence/]]: Written proof and review of Colin Snyder's answer to Problem 489.
 
 ***

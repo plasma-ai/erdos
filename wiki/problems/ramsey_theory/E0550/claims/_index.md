@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 550, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # problems/ramsey_theory/E0550/claims
@@ -24,8 +24,11 @@ Sci. 576) proves the inequality of Problem 550 for large trees when the
 smallest class has size 1. It is a proceedings paper and is recorded as
 claimed.
 
-[[problems/ramsey_theory/E0550/claims/2026_06_22_li|2026_06_22_li]]: Theorem 1.1 of Li's 2026 preprint claims the inequality of Problem 550 for
-fixed class sizes and every large tree. The preprint is unrefereed, and its
-Lean developments have not been built by this corpus.
+[[problems/ramsey_theory/E0550/claims/2026_06_22_li|2026_06_22_li]]: Li's Theorem 1.1 holds for every sufficiently large tree with the part
+sizes fixed. The accepted proof combines Li v1 with Plasma AI's
+restricted embedding in place of the false Lemma 3.1.
+
+[[problems/ramsey_theory/E0550/claims/evidence/_index|evidence/]]: Written evidence for Li's Theorem 1.1 with Plasma AI's restricted
+embedding in place of Lemma 3.1.
 
 ***

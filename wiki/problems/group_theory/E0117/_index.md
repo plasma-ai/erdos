@@ -2,15 +2,17 @@
 name: problems/group_theory/E0117
 title: Problem 117
 desc: |
-  Asks for an estimate of $h(n)$, the least number of Abelian subgroups that
-  suffices to cover every group in which any set of more than $n$ elements
-  contains two distinct commuting elements.
+  Guillaume Lecomte proves that the least number $h(n)$ of Abelian
+  subgroups sufficient to cover any group with no $n+1$ pairwise
+  noncommuting elements satisfies $h(n)^{1/n}\to\sqrt2$. This includes
+  infinite groups.
 tags:
 - Group theory
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # Problem 117
@@ -28,11 +30,18 @@ be covered by at most $h(n)$ many Abelian subgroups.
 
 Estimate $h(n)$ as well as possible.
 
-**Status.** Claimed. Guillaume Lecomte claims
-[[problems/group_theory/E0117/claims/2026_11_11_lecomte|the exact value]]
-for every positive integer. It is $1$ for $n=1,2$, $n$ for $3\le n\le6$,
-$10$ for $n=7,8$, and $1+2^{\lfloor(n-1)/2\rfloor}$ for $n\ge9$ in
-his formula.
+**Status.**
+[[problems/group_theory/E0117/claims/2026_08_18_lecomte|Guillaume Lecomte]]
+determines the exponential growth rate for all groups, finite or infinite.
+He proves
+
+$$
+\log_2 h(n)=\frac{n}{2}+O\!\left(\sqrt n\,(\log(n+2))^3\right),
+\qquad h(n)^{1/n}\to\sqrt2.
+$$
+
+The estimate answers the question as posed. The optimal error and the
+exact values of $h(n)$ are separate questions.
 
 **Source.** [erdosproblems.com/117](https://www.erdosproblems.com/117), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #117,
@@ -46,24 +55,36 @@ https://www.erdosproblems.com/117.
 - [Py87] Pyber, L., The number of pairwise noncommuting elements and the index
   of the centre in a finite group. J. London Math. Soc. (2) (1987), 287-295.
 
-**Formalization.** The Lean developments by
-[[../library/analysis/plby_2026_lean_proofs/erdos_117|Boris Alexeev]]
-and
+**Formalization.** In Lean,
 [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/_index|haoruilee]]
-address Lecomte's asymptotic estimate. Neither gives the general exact
-formula.
+proves the
+[[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/erdos_117_sharp_asymptotic|logarithmic estimate]]
+and the
+[[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/erdos_117_root_limit|root limit]]
+for the least bound over all groups.
+[[../library/analysis/plby_2026_lean_proofs/erdos_117|Boris Alexeev's development]]
+also states the estimate and limit. Neither gives a general exact formula.
 
 ## Current assessment
 
-Write $\omega(G)$ for the greatest size of a pairwise noncommuting set.
-Lecomte first claimed
-[[problems/group_theory/E0117/claims/2026_08_18_lecomte|the sharp growth rate]]
-$h(n)^{1/n}\to\sqrt2$, then
-[[problems/group_theory/E0117/claims/2026_10_12_lecomte|the exact value from 63 onward]].
+Write $\omega(G)$ for the greatest size of a pairwise noncommuting set
+when these sizes are bounded. Extraspecial $2$-groups give the lower
+bound. For the upper bound the Lean proof assigns each $G$ with
+$\omega(G)\le n$ a finite group with the same constraint. An Abelian
+cover of this finite group lifts to one of $G$ with no more subgroups.
+The proof first covers a nilpotent normal subgroup of the finite group,
+then extends the cover. Since $\sqrt n\,(\log(n+2))^3=o(n)$, the
+upper and lower bounds give the same exponential base.
+
+Lecomte also claims
+[[problems/group_theory/E0117/claims/2026_10_12_lecomte|the exact value from 63 onward]]
+and, in November,
+[[problems/group_theory/E0117/claims/2026_11_11_lecomte|the exact value for every positive integer]].
 His
-[[../library/group_theory/lecomte_2026_abelian_covers_index_centre_group/theorem_1_1|November theorem]]
-claims the full formula above. For $n\ge9$ he identifies the extremizers
-up to isoclinism with extraspecial $2$-groups of order
+[[../library/group_theory/lecomte_2026_abelian_covers_index_centre_group/theorem_1_1|November formula]]
+gives $1$ for $n=1,2$, $n$ for $3\le n\le6$, $10$ for $n=7,8$, and
+$1+2^{\lfloor(n-1)/2\rfloor}$ for $n\ge9$. For $n\ge9$ he identifies
+the extremizers up to isoclinism with extraspecial $2$-groups of order
 $2^{1+2\lfloor(n-1)/2\rfloor}$. The upper bound compares covers and
 noncommuting sets in fibers of a quotient. Passing to finite isoclinic
 representatives includes infinite groups.
@@ -73,10 +94,7 @@ $\zeta(n)$ is the maximum of $[G:Z(G)]$ under $\omega(G)\le n$. Only
 the comparison with $\zeta$ uses his
 [[../library/group_theory/lecomte_2026_exact_central_index_profile_groups_bounded_noncommutativity/_index|central-index preprint]].
 
-The October 2026 search covered the catalog, its discussion, Zenodo
-and arXiv. The arXiv statements, two Lean developments and the outside
-report cited on the claim pages were examined on 20 December 2026.
-No proof was independently verified or replayed here.
+The October and November proofs remain unverified here.
 
 ## Known Results
 
@@ -104,6 +122,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/analysis/plby_2026_lean_proofs/erdos_117|plby_2026_lean_proofs / erdos_117]]
 - [[../library/extremal_graph_theory/erdos_1997_some_unsolved_problems/_index|erdos_1997_some_unsolved_problems]]
 - [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/_index|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization]]
+- [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/erdos117_h_is_least|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization / erdos117_h_is_least]]
+- [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/erdos117_h_univ_eq|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization / erdos117_h_univ_eq]]
 - [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/erdos_117_root_limit|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization / erdos_117_root_limit]]
 - [[../library/group_theory/haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization/erdos_117_sharp_asymptotic|haoruilee_2026_jsp_000125_erdos_117_lean_4_formalization / erdos_117_sharp_asymptotic]]
 - [[../library/group_theory/lecomte_2026_abelian_covers_index_centre_group/_index|lecomte_2026_abelian_covers_index_centre_group]]

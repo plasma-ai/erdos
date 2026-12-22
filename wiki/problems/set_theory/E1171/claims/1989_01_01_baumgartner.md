@@ -21,7 +21,7 @@ links:
 - url: https://www.erdosproblems.com/1171
   kind: discussion
 created: 2026-10-07T06:06:12Z
-updated: 2026-10-07T23:37:26Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 ***
@@ -49,11 +49,10 @@ consistent relative to ZFC (Solovay and Tennenbaum, Ann. of Math. 94, 1971),
 the relation holds in a model of ZFC and ZFC does not refute it: the relation
 is not disprovable in erdosproblems.com's sense.
 
-**Covers.** One side of an independence result: the relation holds in a model
-of ZFC for every finite $k$, so ZFC does not refute it. The other side, that
-ZFC does not prove the relation, is not addressed; the relation is a theorem
-of ZFC for $k\le2$ and open in ZFC for $k\ge3$, so the claim leaves the
-problem open.
+**Covers.** Relative consistency of the relation for every finite $k$.
+The argument uses Martin's axiom for $\aleph_1$ dense sets. The
+[[problems/set_theory/E1171/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|ZFC proof]]
+for the ordinal square is separate.
 
 **The step from the theorem to the relation.** The chapter does not state the
 erdosproblems.com relation. The finite Ramsey step above is written out on the
@@ -72,9 +71,9 @@ $\omega_1\omega$ is independent of ZFC, and under CH the route through
 $\omega_1\omega$ closes. The erdosproblems.com relation itself is a theorem of
 ZFC for $k\le2$
 ([[problems/set_theory/E1171/claims/1987_01_01_baumgartner_hajnal|Baumgartner and Hajnal 1987]]
-for $k=2$, containing $k=1$) and open in ZFC for $k\ge3$, as Komjáth's 2025
-survey records (Problem 54 commentary); the problem page states these results
-with their sources. Nothing here bears on the ZFC question.
+for $k=2$, containing $k=1$). Komjáth's 2025 survey listed $k=3$
+as open (Problem 54 commentary). The problem page gives the ZFC
+result for every finite $k$.
 
 **Source.** James E. Baumgartner, *Remarks on partition ordinals*, in Set
 theory and its applications (Toronto, ON, 1987), Lecture Notes in Mathematics

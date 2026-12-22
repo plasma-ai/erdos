@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-20T02:39:15Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # problems/graph_coloring/E0640/claims
 
 [[problems/graph_coloring/E0640/_index|..]]
 
-[[problems/graph_coloring/E0640/claims/2026_12_04_phal_gemini|2026_12_04_phal_gemini]]: Shubham Milind Phal and Gemini claim that no threshold exists for any
-$k\ge4$, even on finite connected graphs of arbitrarily large odd girth.
+[[problems/graph_coloring/E0640/claims/2026_12_04_phal_gemini|2026_12_04_phal_gemini]]: Shubham Milind Phal and Gemini prove that among integers $k\ge3$
+the chromatic threshold for odd cycles exists exactly for $k=3$.
 
 ***

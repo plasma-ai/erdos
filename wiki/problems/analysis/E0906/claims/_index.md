@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # problems/analysis/E0906/claims
@@ -18,10 +18,9 @@ every sample of the planar Gaussian entire function has a zero of every
 sufficiently high derivative in every nonempty open set, answering the
 question yes.
 
-[[problems/analysis/E0906/claims/2026_04_25_chojecki|2026_04_25_chojecki]]: Chojecki's note, presented as done with GPT-5.5 Pro, claims that almost every
-sample of a Gaussian entire series of order above $2$ has a zero of every
-sufficiently high derivative in every nonempty open set, answering the
-question yes.
+[[problems/analysis/E0906/claims/2026_04_25_chojecki|2026_04_25_chojecki]]: Almost surely Chojecki's complex Gaussian series has order above $2$
+and every nonempty open set contains a zero of each sufficiently high
+derivative. This answers the transcendental question yes.
 
 [[problems/analysis/E0906/claims/2026_07_21_hou|2026_07_21_hou]]: Eric Hou's manuscript, with declared AI assistance, claims that there is a
 transcendental entire function such that every nonempty open set contains a
@@ -42,5 +41,8 @@ necessary and sufficient condition on bounds for the maximum modulus.
 [[problems/analysis/E0906/claims/2026_12_12_rking00|2026_12_12_rking00]]: An unsigned draft posted by Rking00 claims a transcendental entire
 function of order three whose high derivatives have zeros in every
 fixed open disk.
+
+[[problems/analysis/E0906/claims/evidence/_index|evidence/]]: Evidence for Problem 906. The construction answers the modified problem
+under the stated convention.
 
 ***

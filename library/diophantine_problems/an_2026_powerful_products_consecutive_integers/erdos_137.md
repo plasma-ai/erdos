@@ -5,7 +5,7 @@ desc: |
   The Lean statement excludes a powerful product on every interval
   $(n,n+k]$ of natural numbers with $k\ge3$, including $n=0$.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 ***
@@ -26,5 +26,13 @@ for longer blocks. At length $13$ the latter uses a grid of square and cube
 parameters.
 
 **Read status.** Claims checked. The entry statements and definitions were
-read on 2026-12-20 against the companion's TeX source. The imported modules
-were not audited and the proof was not replayed here.
+read on 2026-12-20 against the companion's TeX source. Part II of the
+[[../wiki/problems/diophantine_problems/E0137/claims/evidence/verify/spectral_estimates/report|spectral review]]
+and its [[../wiki/problems/diophantine_problems/E0137/claims/evidence/verify/spectral_estimates/grade|grade]]
+of 22 December 2026 UTC examine the separate comparison from length
+13 assuming the formal spectral inequality and normalized place
+weights. For the restricted triple the displayed interface alone
+cannot supply the required irrational flag. The additional
+simultaneous trial construction remains unverified from the extracts.
+The proof was not replayed. The first manuscript uses
+neither the formal inequality nor the trial construction.

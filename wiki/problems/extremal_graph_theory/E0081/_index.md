@@ -2,14 +2,16 @@
 name: problems/extremal_graph_theory/E0081
 title: Problem 81
 desc: |
-  Asks whether the edges of every chordal graph on $n$ vertices can be
-  partitioned into $n^2/6+O(n)$ cliques.
+  Every chordal graph on $n$ vertices admits an edge partition into at
+  most $n^2/6+O(n)$ cliques of order at most four. For all sufficiently
+  large $n$ the exact maximum clique partition number is
+  $\lfloor n(n+1)/6\rfloor$.
 tags:
 - Graph theory
-status: claimed
+status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 # Problem 81
@@ -24,23 +26,13 @@ updated: 2026-12-20T02:39:15Z
 induced cycles of length greater than $3$. Can the edges of $G$ be partitioned
 into $n^2/6+O(n)$ many cliques?
 
-**Status.** Claimed: three unrefereed works of September 2026 claim the answer
-yes, each with the sharp form that for all large $n$ the largest clique
-partition number of an $n$-vertex chordal graph is $\lfloor n(n+1)/6\rfloor$:
-the manuscript registered by Morluto, Luo, Huang and Lee, Okechukwu's arXiv
-preprint, and Traverso Gianini's Paper IV; the last two also claim
-$\lfloor n(n+1)/6\rfloor+O(1)$ at every $n$. Each is recorded on its claim page
-below. The established results are older: Erdős, Ordman and Zalcstein, who
-posed the question, proved $(1-c)n^2/4$ for some $c>0$ [EOZ93], and Chen,
-Erdős and Ordman proved $\frac3{16}n^2+O(n)$ for split graphs [CEO94]; the
-complete-split graphs need $n^2/6+n/6$ cliques. Since 15 October 2026 the
-erdosproblems.com commentary states that the answer is yes and that
-$\lfloor n(n+1)/6\rfloor$ cliques always suffice, citing the formal proof in
-the repository of Morluto, Luo, Huang and Lee's claim; that repository claims
-the value only for large $n$, and its Lean proof takes three theorems from the
-literature as hypotheses. A separate Lean development by `yeqkalx` claims
-the all-orders linear error and the eventual exact maximum without these
-hypotheses.
+**Status.** Yes.
+[[problems/extremal_graph_theory/E0081/claims/2026_09_22_traverso|Juan Pablo Traverso Gianini]]
+proved that $\lfloor n(n+1)/6\rfloor+b$ cliques of order at most four
+suffice for an absolute constant $b$. For all sufficiently large $n$,
+$\lfloor n(n+1)/6\rfloor$ suffice and some chordal graphs need that many
+even with no restriction on the clique orders [Tr26b]. The earlier
+manuscript [MLHL26] and preprint [Ok26] also state this eventual maximum.
 
 **Source.** [erdosproblems.com/81](https://www.erdosproblems.com/81), accessed
 2026-12-05: the problem page (last edited 15 October 2026; source key [Er95];
@@ -123,15 +115,16 @@ a real $C$ such that every chordal graph on `Fin n` has a clique edge
 partition with at most $n^2/6+Cn$ parts; it is tagged research open. Its
 variant `erdos_81.variants.split`, the $\frac3{16}n^2+Cn$ bound of [CEO94] for
 split graphs, is tagged research solved and links Palomar registry entry
-PALOMAR-2026-10-29-000006, the formalization of [Tr26a]. The Lean
-developments of the full claims, among them that of [Tr26b] registered on the
-Palomar registry as PALOMAR-2026-11-01-000021 (version 2, 3 November 2026),
-are described on the claim pages. Traverso Gianini also states both
-partition bounds in
+PALOMAR-2026-10-29-000006, the formalization of [Tr26a]. In
+[[problems/extremal_graph_theory/E0081/claims/2026_09_22_traverso|Traverso Gianini's Lean proof of Paper IV]]
+(PALOMAR-2026-11-01-000021, version 2, 3 November 2026),
+`ErdosPaperIV.theorem_A` gives the bound for every order and
+`ErdosPaperIV.theorem_B` gives the eventual maximum. Traverso Gianini
+also states both upper bounds in
 [[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/_index|Note I]]
 (PALOMAR-2026-11-01-000022). The December
 [[../library/extremal_graph_theory/yeqkalx_2026_jsp_000098_lean/_index|formalization by yeqkalx]]
-follows [MLHL26]. None of these developments was built here.
+follows [MLHL26].
 
 ## Current assessment
 
@@ -149,7 +142,9 @@ Ordman (1988);
 [[../library/extremal_graph_theory/chen_1994_clique_partitions_split_graphs/example_1|CEO94, Example 1]]),
 so both the coefficient $1/6$ and a linear error term are needed.
 
-**Established results.** Every graph has $\operatorname{cp}\le n^2/4$.
+**Earlier bounds.** Write $\operatorname{cp}(G)$ for the least number of
+cliques whose edge sets partition $E(G)$. Every graph on $n$ vertices has
+$\operatorname{cp}\le n^2/4$.
 [[../library/extremal_graph_theory/erdos_1993_clique_partitions_chordal_graphs/theorem_4_3|EOZ93, Theorem 4.3]]
 proves $\operatorname{cp}(G)\le(1-c)n^2/4$ for every chordal $G$ and some
 absolute $c>0$, from the growth of a chordal graph one vertex at a time from
@@ -164,8 +159,7 @@ and conjectured $n^2/6+n/6$ for all split graphs
 ([[../library/extremal_graph_theory/chen_1994_clique_partitions_split_graphs/conjecture_p28|p. 28]]).
 The search below found no refereed improvement of these bounds.
 
-**Claims of 2026, in order of posting.** None is refereed, and this
-repository has checked none of their proofs.
+**Results and claims of 2026, in order of posting.**
 
 - Agbanwa's Zenodo note [Ag26] of 17 June 2026 claims
   $\operatorname{cp}(G)\le(2n-1)^2/24+2$ for chordal graphs with a maximum
@@ -212,15 +206,15 @@ repository has checked none of their proofs.
   ([[problems/extremal_graph_theory/E0081/claims/2026_09_15_okechukwu|claim page]],
   full). Its author and the submitters of [MLHL26] dispute priority in the
   tab's comments of 21 and 22 September 2026.
-- Traverso Gianini's Paper IV [Tr26b], registered on the proof-claims tab on
-  22 September 2026, claims a partition of every chordal graph into at most
-  $\lfloor n(n+1)/6\rfloor+b$ cliques of order at most four, at every $n$ and
-  with an absolute $b$ (Theorem A), and the exact maximum $\lfloor
-  n(n+1)/6\rfloor$ for all large $n$ (Theorem B), with a Lean development the
-  author reports as free of unproved hypotheses
-  ([[problems/extremal_graph_theory/E0081/claims/2026_09_22_traverso|claim page]],
-  full). In Note I the same author presents the eventual and
-  all-orders bounds as
+- Traverso Gianini's Paper IV [Tr26b], posted on 22 September 2026,
+  proves that at most $M(n)+b$ cliques of order at most four suffice,
+  where $M(n)=\lfloor n(n+1)/6\rfloor$ and $b$ is absolute (Theorem A).
+  For $n\ge1$ this is at most $n^2/6+(b+1/6)n$. The empty graph needs no
+  cliques. For each sufficiently large $n$, Theorem B gives the upper
+  bound $M(n)$ with the same restriction and a chordal graph for which
+  every clique partition has at least $M(n)$ parts. Thus the maximum is
+  the same with or without the restriction. Note I reorganizes the
+  proof of the two upper bounds in
   [[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/theorem_4_1|Theorem 4.1]]
   and
   [[../library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/corollary_4_2|Corollary 4.2]].
@@ -242,11 +236,10 @@ here, among other places." Its link is the repository of [MLHL26]. Two points
 separate this from what the claims state. First, the linked repository claims
 the value only for all sufficiently large $n$, and its README of 8 September
 2026 (read 2026-12-05) says that the Lean proof is conditional on the three
-hypotheses above. Second, no claim asserts the value at every $n$: Okechukwu
-states it as
-[[../library/extremal_graph_theory/okechukwu_2026_clique_partitions_bounded_simplicial_defect/conjecture_7_1|Conjecture 7.1]],
-and Paper IV claims it at every $n$ only up to the additive constant $b$. The
-community database
+hypotheses above. Second, the bound at every $n$ is Okechukwu's
+[[../library/extremal_graph_theory/okechukwu_2026_clique_partitions_bounded_simplicial_defect/conjecture_7_1|Conjecture 7.1]]
+in the case of chordal graphs. Paper IV allows an additive constant $b$
+at small orders. The community database
 ([teorth/erdosproblems](https://github.com/teorth/erdosproblems/blob/a3a50107c64d70acc03ff720250062c25a785cd0/data/problems.yaml),
 read 2026-12-05) records the problem as proved, updated 15 October 2026;
 formal-conjectures tags it research open in the version read. The
@@ -254,13 +247,10 @@ formal-conjectures tags it research open in the version read. The
 for JSP-000098 proposes listing the problem as solved. The proposal was
 open on 2026-12-20.
 
-**What remains open.** The question is answered yes if any one of the three
-full claims holds; it needs only the weaker bound $n^2/6+O(n)$, which each
-states as a corollary. None has a refereed version or an outside review known
-here. Beyond the question, the exact maximum $\lfloor n(n+1)/6\rfloor$ at
-every $n$, which for $6\mid n$ is [EOZ93]'s
-[[../library/extremal_graph_theory/erdos_1993_clique_partitions_chordal_graphs/conjecture_2|Conjecture 2]],
-is stated by the sources only as a conjecture.
+**Beyond the question.** Whether $M(n)$ is the exact maximum of
+$\operatorname{cp}$ at every order remains open in this record. For
+$6\mid n$ this is [EOZ93]'s
+[[../library/extremal_graph_theory/erdos_1993_clique_partitions_chordal_graphs/conjecture_2|Conjecture 2]].
 
 **Search scope and read depth.** The status search of 2026-12-05 covered the
 erdosproblems.com problem page, thread and proof-claims tab as saved that day
@@ -275,14 +265,15 @@ MathSciNet, zbMATH, Google Scholar and X were not searched. [EOZ93] was read in 
 reprint, its statements checked on the page images and its proofs read for
 structure; [CEO94] at the depth its card records; [Er95] item 10 in the
 typescript's text layer; [Ok26] for the statements of Theorem 1.1, Corollary
-1.2, Lemma 6.1 and Conjecture 7.1, without proofs. The other claims are known
-from their front matter, abstracts and theorem statements as their claim pages
-record, and [Ci26] from the tab's summary. No proof of any 2026 claim was
-checked in full here. On 2026-12-20 the additional reading covered
+1.2, Lemma 6.1 and Conjecture 7.1, without proofs. The other manuscripts
+were read for their front matter, abstracts and theorem statements as
+their claim pages record, and [Ci26] is known from the tab's summary.
+On 2026-12-20 the additional reading covered
 Note I's deduction from its inputs, the registered Lean statements for
 the note, the declarations and final steps of the separate December
-formalization, its axiom log, and the prize submission. No Lean proof was
-replayed here.
+formalization, its axiom log, and the prize submission. The
+[[problems/extremal_graph_theory/E0081/claims/2026_09_22_traverso|Paper IV claim page]]
+records the verification of the Lean proof of Theorems A and B.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

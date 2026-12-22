@@ -6,7 +6,7 @@ desc: |
   properties FS_1 and FS_omega at (aleph_omega, omega) and to Koepke's
   free-subset property Fr_omega(aleph_omega, omega).
 created: 2026-10-08T15:34:40Z
-updated: 2026-10-08T15:34:40Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -41,8 +41,9 @@ The paper states it as the combination of Propositions 2.2, 3.1 and 4.3
 $\kappa=\aleph_\omega$ the second, and Proposition 4.3 with
 $\kappa=\aleph_\omega$, $\mu=\lambda=\omega$ the third.
 
-**Read depth.** Claims checked: the statement was read on p. 5; the three
-propositions it combines are recorded on their own pages.
+**Read depth.** Proof verified for Corollary 5.1. The
+[[../wiki/problems/set_theory/E0623/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks all three propositions and their composition on p. 5.
 
 ## Dependencies
 

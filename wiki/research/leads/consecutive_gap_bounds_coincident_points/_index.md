@@ -12,7 +12,7 @@ problems:
 research_state: candidate
 review_status: reviewed
 created: 2026-09-28T05:44:00Z
-updated: 2026-10-19T04:19:07Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Consecutive-Gap Lower Bounds Without the Distinctness Hypothesis
@@ -137,10 +137,12 @@ uses an elementary weaker finite-list bound. Its ratio conclusion is
 [[theory/analysis/L163_all_sequence_span_ratio/_index|L163]] and its two
 one-sided conclusions are
 [[theory/analysis/L164_all_sequence_span_deviations/_index|L164]], each with
-a separate whole-statement examination and passing grade. The independent
-check still owed by that route is of their conjunction and its exact match to
-the mean-normalized question,
-[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]].
+a separate whole-statement examination and passing grade. Their conjunction
+[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165]]
+has its own graded review covering the exact mean-normalized question.
+[[problems/analysis/E1221/claims/2026_09_08_korsky|Korsky's argument with this technical completion]]
+proves the modified Statement with ratio coefficient $1/200$. The full
+claim remains pending because the intended normalization is uncertain.
 Equality of the constants over the two sequence families is not needed by
 either route.
 

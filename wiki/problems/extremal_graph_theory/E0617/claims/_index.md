@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # problems/extremal_graph_theory/E0617/claims
@@ -60,7 +60,7 @@ minority-color lemma. The proof's SAT certificates rest on native_decide.
 Adam Lee Terpstra, who released them on 11 August 2026, claim the fixed cases
 $r=10$ and $r=11$ of Problem 617. They give no certificate and are unrefereed.
 
-[[problems/extremal_graph_theory/E0617/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|2026_12_17_howe_huffman_kohlmeyer_kruer]]: The authors claim a proof for every $r\ge3$ of the balanced coloring
-conjecture of Erdős and Gyárfás, with a Lean formalization.
+[[problems/extremal_graph_theory/E0617/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|2026_12_17_howe_huffman_kohlmeyer_kruer]]: The Lean proof establishes the balanced coloring conjecture of
+Erdős and Gyárfás for every $r\ge3$.
 
 ***

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # problems/diophantine_problems/E0936/claims
@@ -22,7 +22,7 @@ finitely often for fixed coprime positive $k$ and $r$, which covers $2^n+1$.
 Through $(n!)^r+k$ it also covers $n!+1$, but the paper does not treat
 $2^n-1$.
 
-[[problems/diophantine_problems/E0936/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert claims finiteness for all four sequences in Problem 936
+[[problems/diophantine_problems/E0936/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert proves finiteness for all four sequences in Problem 936
 using OpenAI's Lean development of abc.
 
 [[problems/diophantine_problems/E0936/claims/2026_12_12_kearney|2026_12_12_kearney]]: Steven Kearney claims all four finiteness statements of Problem 936

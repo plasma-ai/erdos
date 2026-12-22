@@ -2,11 +2,11 @@
 name: number_theory/liu_2026_number_theory_notes/erdos_323
 title: Liu's Theorem 2 on sums of like powers
 desc: |
-  Liu claims a near-linear lower bound for the number of distinct sums of
-  $k$ nonnegative $k$th powers up to $x$ and an asymptotic formula when
-  there are fewer summands.
+  Liu's note states a near-linear lower bound for distinct sums of $k$
+  nonnegative $k$th powers and claims an asymptotic formula when there
+  are fewer summands. The formula remains unverified.
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-22T04:33:25Z
 ---
 
 ***
@@ -46,9 +46,12 @@ control the exceptional components. Section 4 counts unordered tuples by
 volume and uses the resulting collision estimate to bound overcounting.
 
 **Read status.** Claims checked against the whole note on 2026-12-20.
-The proof and its inputs have not been verified here. The
-[[number_theory/liu_2026_number_theory_notes/erdos_323_lean|Lean statement]]
-covers the lower bounds only.
+The separate
+[[number_theory/liu_2026_number_theory_notes/erdos_323_lean|Lean proof]]
+establishes the lower bounds by a different argument. The written
+proof, its inputs and the asymptotic formula for $m<k$ remain unverified
+here. A lower bound for $f_{k,m}(x)/x^{m/k}$ does not imply that the
+ratio converges.
 
 **Bears on.**
 

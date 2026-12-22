@@ -10,7 +10,7 @@ desc: |
   answer to the every-base reading of the second question of Problem 354.
 license: reserved
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-08T03:51:43Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # Geneson: Deletion thresholds and exponential examples for complete sequences
@@ -22,10 +22,9 @@ irrational ratio, neither sequence a tail of the other, whose interleaved
 floor sequences are all even and so not complete; the every-base reading of
 the second question of Problem 354 answered no.
 
-[[additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_1|theorem_1]]: For 0 <= m < n, a nondecreasing integer sequence whose completeness
-survives every removal of m terms and is destroyed by every removal of n
-terms exists exactly when m is 0 or 1; the classification Problem 348
-asks for, as a preprint claim.
+[[additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_1|theorem_1]]: For $0\le m<n$, a nondecreasing integer sequence whose completeness
+survives every removal of $m$ terms and is destroyed by every removal
+of $n$ terms exists exactly when $m$ is $0$ or $1$.
 
 [[additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_9|theorem_9]]: At one Salem number gamma between 6/5 and 13/10 there are arbitrarily large
 t with every floor of t gamma to the n even, so the sequence is not
@@ -44,12 +43,17 @@ from <https://arxiv.org/pdf/2609.25107v1>; 423,382 bytes. A preprint, not
 refereed. The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:2609.25107), every other right reserved.
 
-**Read status.** Claims checked for Theorem 1 (p. 1), Theorem 9 (p. 11)
-and Corollary 12 (pp. 12--13), read clause by clause in the text layer; the
-proofs of Theorem 9 and Corollary 12 (pp. 11--13, two pages resting on
-Dubickas's fractional-part theorem, quoted as Lemma 10) were read through
-and not independently reviewed; the proof of Theorem 1 (Sections 2--4,
-pp. 3--11) was read for structure only. The paper's closing declaration
+**Read status.** Proof verified for Theorem 1. The
+[[../wiki/problems/additive_bases/E0348/claims/evidence/verify/whole_claim/report|independent review]]
+covers the definitions and Theorem 1 on p. 1 and the argument in
+Sections 2–4, pp. 3–11, including Theorem 2. The extracts were checked
+separately against those pages of the arXiv v1 PDF on 22 December 2026 UTC.
+Claims checked for Theorem 9 (p. 11) and Corollary 12 (pp. 12–13). Those
+statements were read clause by clause in the text layer. Their proofs
+use Dubickas's fractional-part theorem, quoted as Lemma 10, and were read
+through without independent review.
+
+The paper's closing declaration
 (p. 13) states that "The proofs were found with the assistance of Codex
 with GPT-6 Astra Ultra", that the author "directed separate writing and
 auditing teams, read and edited the original proofs, and requested further
@@ -118,8 +122,8 @@ $\alpha,\beta>0$ with irrational ratio the interleaved sequence is not
 complete; it says nothing about base $2$, as the paper states, and is a
 preprint. [[../wiki/problems/additive_bases/E0348/_index|#348]]: Theorem 1 (p. 1)
 classifies the pairs $(m,n)$ the problem asks for, $m\le1$ exactly, in the
-eventual-completeness reading; a preprint claim, its proof read for
-structure only. [[../wiki/problems/additive_bases/E0349/_index|#349]]: Theorem 9 (p. 11)
+eventual-completeness reading, with repeated occurrences allowed.
+[[../wiki/problems/additive_bases/E0349/_index|#349]]: Theorem 9 (p. 11)
 refutes Graham's conjectured completeness for all $t>0$, $1<\gamma<\varphi$
 at one Salem base, without classifying the pairs $(t,\gamma)$; consistent
 with the region van Doorn proved complete (van Doorn's Proposition 8 forces the

@@ -2,15 +2,17 @@
 name: problems/distance_problems/E1083
 title: Problem 1083
 desc: |
-  Asks to estimate the least number $f_d(n)$ of distinct distances determined by
-  $n$ points in $\mathbb{R}^d$ for $d\ge3$, and whether $f_d(n)=n^{2/d-o(1)}$.
+  For every fixed $d\ge3$, the minimum number of distinct distances
+  determined by $n$ points in $\mathbb R^d$ has order $n^{2/d}$.
+  OpenAI's lower bound matches Erdős's grid construction.
 tags:
 - Geometry
 - Distances
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # Problem 1083
@@ -29,30 +31,43 @@ $$
 f_d(n)=n^{\frac{2}{d}-o(1)}?
 $$
 
-**Formulation.** Read as Bloom's catalog words it, the least $m$ such that every
-set of $n$ points in $\mathbb{R}^d$ determines at least $m$ distinct distances
-is $0$, since every set meets a smaller threshold; the intended word is maximal.
-The page reads $f_d(n)$ as its source does, as the least number of distinct
-distances determined by $n$ points of $\mathbb{R}^d$. Erdős's bounds
-$n^{1/d}\ll_d f_d(n)\ll_d n^{2/d}$ in the erdosproblems.com remarks, the
-[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1083.lean),
-whose `minimalDistinctDistances` is the least distance count over $n$-point
-sets, and both claim pages use this reading, and the standing is recorded for
-it.
+**Statement (modified).** Let $d\geq 3$, and let $f_d(n)$ be the maximal
+$m$ such that every set of $n$ points in $\mathbb{R}^d$ determines at
+least $m$ distinct distances. Estimate $f_d(n)$ - in particular, is it
+true that
 
-**Status.** Claimed.
-[[problems/distance_problems/E1083/claims/2026_08_14_tidor_yu_zakharov|Tidor, Yu and Zakharov]]
-claim $f_3(n)=n^{2/3-o(1)}$.
+$$
+f_d(n)=n^{\frac{2}{d}-o(1)}?
+$$
+
+**Notes.** The least nonnegative threshold met by every set is zero
+for every $n$, so the exponent question has a negative answer as
+written. Replacing “minimal” by “maximal” gives the minimum number
+of distinct positive distances among $n$-point sets. For instance,
+at $n=2$ this minimum is one. Erdős defines $f_k(n)$ this way in
+[[../library/distance_problems/erdos_1975_problems_elementary_combinatorial_geometry/section_1_inequality_1|Section 1 of his 1975 survey, p. 99]],
+and gives the
+[[../library/distance_problems/erdos_1975_problems_elementary_combinatorial_geometry/section_1_higher_dimensions_p101|lattice bound (7), p. 101]].
+The bounds $n^{1/d}\ll_d f_d(n)\ll_d n^{2/d}$ in the catalog remarks
+agree with this reading, as do
+[[../library/distance_problems/erdos_1946_sets_distances_points/theorem_1|Erdős's higher-dimensional remark]]
+in [Er46b], p. 248, and the
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1083.lean),
+whose `minimalDistinctDistances` takes the minimum over $n$-point sets.
+
+**Status.** Yes for the minimum distance count.
 [[problems/distance_problems/E1083/claims/2026_10_06_openai|OpenAI]]
-claims the stronger $f_d(n)\gg_d n^{2/d}$ for every fixed $d\ge3$, matching
-the grid bound up to a constant factor. Bloom's catalog labeled the problem
-OPEN. His
-[[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|post of 8 October 2026]]
-lists the OpenAI claim without endorsing it.
+proved $f_d(n)\gg_d n^{2/d}$ for every fixed $d\ge3$. This matches
+Erdős's grid upper bound up to a factor depending only on $d$.
+[[problems/distance_problems/E1083/claims/2026_08_14_tidor_yu_zakharov|Tidor, Yu and Zakharov]]
+had earlier claimed $f_3(n)=n^{2/3-o(1)}$.
 
 **Source.** [erdosproblems.com/1083](https://www.erdosproblems.com/1083),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1083,
-https://www.erdosproblems.com/1083.
+https://www.erdosproblems.com/1083. The catalog labeled the problem
+OPEN. Bloom's
+[[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|post of 8 October 2026]]
+lists the OpenAI claim without endorsing it.
 
 **References.**
 
@@ -72,17 +87,38 @@ https://www.erdosproblems.com/1083.
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1083.lean).
 [[../library/distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/jsp_000900|Yao Xu's Lean theorem]]
-states the two-sided constant-factor bound. The
-[[problems/distance_problems/E1083/claims/2026_10_06_openai|OpenAI claim page]]
-records an outside replay. No replay was made here.
+proves the lower bound for every set of at least two points and the
+upper bound for some set of each size $n\ge2$. Both constants may
+depend on $d$ alone.
 
 ## Current assessment
 
-For each fixed $d\ge3$, the lower bound claimed in
+For each $n$-point set $P\subset\mathbb R^d$ let $\Delta(P)$ be
+the set of distances between distinct points of $P$. For $n\ge2$
+the possible counts $|\Delta(P)|$ form a nonempty set of integers
+between $1$ and $\binom n2$. Its least element is the largest lower
+bound valid for every $n$-point set.
+
+For every fixed $d\ge3$,
 [[../library/distance_problems/openai_2026_higher_dimensional_erdos_distinct_distances_conjecture/theorem_1_1|OpenAI's Theorem 1.1]]
-and Erdős's grid upper bound would give $f_d(n)=\Theta_d(n^{2/d})$ for all
-$n\ge2$. This determines the requested exponent without determining a
-leading constant. Xu formalizes this result separately from the release.
+gives $|\Delta(P)|\ge c_d n^{2/d}$ for every such set, with $c_d>0$.
+The proof proceeds by induction on $d$. Too few distances would
+force many pairs of equal-length segments. The proof encodes these
+equalities by intersections of flats and uses polynomial estimates to
+rule out the required concentration of intersections.
+
+For the upper bound take any $n$ points from $\{1,\ldots,t\}^d$,
+where $t=\lceil n^{1/d}\rceil$. Each squared distance is a positive
+integer at most $d(t-1)^2<dn^{2/d}$. Thus
+
+$$
+c_d n^{2/d}\le f_d(n)\le d n^{2/d}\qquad(n\ge2).
+$$
+
+It follows that $\log f_d(n)/\log n\to 2/d$ for fixed $d$. This
+answers the exponent question with an $o(1)$ term of either sign.
+The bounds leave the optimal constant and the existence of a limit
+of $f_d(n)/n^{2/d}$ undetermined.
 
 ## Known Results
 

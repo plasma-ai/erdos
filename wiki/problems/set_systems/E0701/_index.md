@@ -2,16 +2,17 @@
 name: problems/set_systems/E0701
 title: Problem 701
 desc: |
-  Asks whether a family of sets closed under taking subsets always has an
-  element contained in as many members as its largest intersecting subfamily has
-  sets.
+  Chvátal's conjecture asks whether some star is a largest intersecting
+  subfamily of a family closed under taking subsets. Ellis, Filmus and
+  Friedgut prove this for finite nonempty ground sets.
 tags:
 - Combinatorics
 - Intersecting families
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T02:57:02Z
 ---
 
 # Problem 701
@@ -46,48 +47,35 @@ ground sets and cardinalities it is false. Keith Kearnes's answer of 11 October
 432223](https://mathoverflow.net/questions/432223) takes a cardinal $\kappa$ of
 countable cofinality above the continuum and builds $\kappa$ countably infinite
 sets forming an intersecting family whose down-closure has every star of size
-less than $\kappa$. The problem's discussion thread reached that answer on 22
-May 2026, after a counterexample on $\mathbb{N}\times\mathbb{N}$ proposed on 21
-May 2026 was shown to be flawed (its larger family is itself intersecting).
-Every failure needs an infinite family: a finite family closed under taking
-subsets has only finite members, so its members lie in a finite set.
+less than $\kappa$. The erdosproblems.com discussion thread (read 2026-10-07)
+reached that answer on 22 May 2026, after a counterexample on
+$\mathbb{N}\times\mathbb{N}$ proposed on 21 May 2026 was shown to be flawed
+(its larger family is itself intersecting). Every such failure needs an
+infinite family. A finite family closed under taking subsets has only
+finite members, so its members lie in a finite set.
 
 The change replaces "of sets" with "of subsets of a finite set", in the words of
-the problem's poser. erdosproblems.com credits the problem to Chvátal, and the
-Conjecture in [Ch74] (p. 65;
-[[../library/set_systems/chvatal_1974_intersecting_families_edges_hypergraphs_hereditary_property/_index|library card]])
-is stated for "a family of subsets of a finite set $S$" closed under taking
-subsets; its Theorem (p. 62), the case of families closed under left shifts, is
-stated for subsets of $\{1,2,\dots,n\}$. The defect is not in Chvátal's text.
+the problem's poser. erdosproblems.com credits the problem to Chvátal, whose
+[[../library/set_systems/chvatal_1974_intersecting_families_edges_hypergraphs_hereditary_property/conjecture_p65|Conjecture]]
+in [Ch74] (p. 65) concerns "a family of subsets of a finite set $S$" closed
+under taking subsets. His Theorem (p. 62), the case of families closed
+under left shifts, concerns subsets of $\{1,2,\dots,n\}$.
 Erdős's statement of the conjecture in [Er81], item 4 (p. 26), credits it to
 Chvátal and also names no ground set, and the erdosproblems.com wording follows
-that silence. The formal-conjectures statement assumes a finite ground set.
+that silence. Kearnes's construction settles only the infinite variant.
 
-Results about the erdosproblems.com wording are credited here and count for
-nothing: Kearnes's construction above refutes the wording with infinite ground
-sets and settles no instance of the modified Statement. It was not presented as
-settling the problem, so it has no claim page.
+**Formulation.** Take the finite ground set to be nonempty and choose $x$
+in it. Following Chvátal [Ch74, §2, p. 62], we require
+$X\cap Y\ne\varnothing$ for all members $X,Y$ of an intersecting family,
+including $X=Y$. If $\mathcal F$ has no nonempty member, the only
+intersecting subfamily is empty and any $x$ works. A prescribed empty
+ground set would leave no $x$ to choose.
 
-**Formulation.** The modified Statement is Chvátal's conjecture, the form
-the three full claims below prove. A star of the family, the members
-containing a fixed element, is itself intersecting, so the conjecture says
-that no intersecting subfamily is larger than the largest star. The reading
-of the erdosproblems.com wording with infinite ground sets is a variant, and it
-is false, as the Notes record.
-
-**Status.** Claimed: three pending full claims of September 2026 each assert a
-proof of the modified Statement:
-[[problems/set_systems/E0701/claims/2026_09_16_chang_liu_liu|Chang, Liu and Liu]],
-[[problems/set_systems/E0701/claims/2026_09_20_keevash|Keevash]] and
-[[problems/set_systems/E0701/claims/2026_09_23_ellis_filmus_friedgut|Ellis, Filmus and Friedgut]].
-None is refereed or reviewed by a named outside party. Bloom's catalog labeled
-the problem OPEN. This label describes the modified Statement. The
-erdosproblems.com discussion thread was read 2026-10-07. erdosproblems.com has a
-single proof-claims entry, posted on 30 September 2026 by a forum user. It is
-for the first preprint and names the other two. It has no comments. The
-curator's remarks credit partial results of Chvátal [Ch74], Sterboul [St74],
-Frankl and Kupavskii [FrKu23] and Borg [Bo11], which are described under Current
-assessment.
+**Status.** Yes for the modified Statement.
+[[problems/set_systems/E0701/claims/2026_09_23_ellis_filmus_friedgut|Ellis, Filmus and Friedgut]]
+prove that if $x$ belongs to as many members as possible, its star
+$\{A\in\mathcal F:x\in A\}$ is a largest intersecting subfamily. They
+credit Chang, Liu and Liu with the first proof.
 
 **Source.** [erdosproblems.com/701](https://www.erdosproblems.com/701), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #701,
@@ -108,36 +96,37 @@ https://www.erdosproblems.com/701.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/701.lean),
-pinned to the revision described, marked open there with a finite ground
-set, an undetermined answer and a `sorry` body.
+marked open there with a finite nonempty ground set, an undetermined
+answer and a `sorry` body. A separate Lean formalization of the argument of
+[[problems/set_systems/E0701/claims/2026_09_16_chang_liu_liu|Chang, Liu and Liu]]
+is registered at the Palomar registry. It has not been built here.
 
 ## Current assessment
 
-The erdosproblems.com formulation (accessed 2026-09-04) is Chvátal's conjecture:
-a family closed under subsets has an element whose star is at least as large as
-any intersecting subfamily. The modified Statement adds Chvátal's finite
-ground set, as the Notes record; it is the statement of Chvátal [Ch74], of
-the formal-conjectures file and of the three claims.
-
-Three preprints of September 2026 prove the modified Statement in full, each
-pending.
+The modified Statement restores the finite ground set of Chvátal's
+conjecture. Three preprints appeared in September 2026.
 [[problems/set_systems/E0701/claims/2026_09_16_chang_liu_liu|Chang, Liu and Liu]]
-(16 September) prove it through a sharp correlation inequality for increasing
-Boolean functions; a third-party Lean formalization of their proof is
-registered at the Palomar registry and linked from their page, and this
-corpus has not built it.
+(16 September) claim a proof through a sharp correlation inequality
+for increasing Boolean functions.
 [[problems/set_systems/E0701/claims/2026_09_20_keevash|Keevash]]
-(20 September) proves Kahn's flow conjecture, a strong form that implies
+(20 September) claims a proof of Kahn's flow conjecture, which implies
 Kleitman's and Chvátal's conjectures.
 [[problems/set_systems/E0701/claims/2026_09_23_ellis_filmus_friedgut|Ellis, Filmus and Friedgut]]
-(23 September) give a short spectral proof. The later two credit the first
-and build on its ideas, as their authors state, and all three disclose AI
-assistance. None is refereed or reviewed by a named outside party, and the
-erdosproblems.com label was OPEN, so the problem is `claimed` with the claim
-`proved` by derivation and no claim is accepted.
+(23 September) give a short spectral proof. Both later papers draw on
+ideas of Chang, Liu and Liu. All three disclose AI assistance.
 
-Three earlier partial results are refereed and have accepted partial claim
-pages.
+For an intersecting subfamily $I$ of a downset $D$, Ellis, Filmus and
+Friedgut construct a symmetric matrix on $D$ in which $+1$ and $-1$
+each have multiplicity at least $|I|$. Thus the sum of the squared
+entries is at least $2|I|$. Parseval's identity bounds the same sum by
+the largest number of ordered pairs $A,B\in D$ with a fixed nonempty
+symmetric difference $T$. For any $i\in T$, exactly one of $A,B$
+contains $i$, and it determines the other set. Hence this count is at
+most twice the size of the star at $i$. Choosing a largest star gives
+one center that works for every $I$.
+
+## Earlier results
+
 [[problems/set_systems/E0701/claims/2022_01_11_frankl_kupavskii|Frankl and Kupavskii]]
 [FrKu23] prove the conjecture for intersecting subfamilies of covering number at
 most $2$; the erdosproblems.com remark places the covering condition on the
@@ -167,15 +156,6 @@ Ser. A 16 (1974), 215--220, has no claim page because its statement has not been
 compiled here. A thread comment of 9 May 2026 gives a proof for families of rank
 at most $2$; it is a thread post, not a dated manuscript, and has no page.
 
-Search scope, with the sources as they stood on 2026-10-07: the
-erdosproblems.com page, its discussion thread (six comments) and proof-claims
-thread (one entry), the community database (teorth/erdosproblems, formalized
-statement recorded), the formal-conjectures statement file, the arXiv records of
-the three preprints and of the papers of Frankl and Kupavskii and of Eifler,
-Gleixner and Pulaj, the zbMATH review of [Bo11] and the Palomar registry.
-Remaining gaps: no refereed publication or independent review of any of the
-three full proofs is recorded; the erdosproblems.com wording, read with infinite
-ground sets, is false, as the Notes record.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

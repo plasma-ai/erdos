@@ -9,11 +9,13 @@ authors:
 - Christian Avart
 - Tomasz Łuczak
 - Vojtěch Rödl
-status: claimed
+status: accepted
 claim: proved
 scope: partial
 settles:
 - near_linear
+evidence:
+- reviewed
 published: 2014
 submitted: null
 links:
@@ -24,7 +26,7 @@ links:
   kind: record
   date: 2014
 created: 2026-12-20T02:39:15Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 ***
@@ -43,13 +45,26 @@ positive fraction.
 
 **Depends on.**
 [[../library/graph_coloring/avart_luczak_rodl_2014_generalized_shift_graphs/theorem_2_3|Theorem 2.3(i)]]
-for the two infinite cardinals and
+at $k=3$ and $\kappa=\omega_1$ for the order and chromatic number and
 [[../library/graph_coloring/avart_luczak_rodl_2014_generalized_shift_graphs/lemma_3_8|Lemma 3.8]]
 for the coloring. The deduction uses the latter directly because the
 display in Theorem 2.3(ii) uses the size of the infinite graph.
 
-**Dating.** The journal issue and Crossref record give only the year 2014.
+**Acceptance.** Plasma AI accepted the written argument on 22 December
+2026 UTC. An independent mathematical reviewer (GPT-6) found
+**refutation-failed** for the first question in the
+[[problems/graph_coloring/E0075/claims/evidence/verify/whole_claim/report|review]].
+A distinct mathematical grader (GPT-6) upheld that verdict and
+[[problems/graph_coloring/E0075/claims/evidence/verify/whole_claim/grade|graded the report]]
+**PASS**. They worked in separate fresh contexts. The grader found
+the visible opening of Proposition 3.9 immaterial.
 
-**Standing.** Claimed. The coloring results appeared in a refereed journal.
-The independent-set conclusion is the deduction above. The proofs have
-not been independently checked here.
+The review derives the infinite result from the explicit ordering of
+the triples, avoiding the count in Definition 1.1 and the subscript
+slip on p. 176. It covers all integer ground sizes $m\ge6$ by doubling
+and restricting. It also disproves the extra equality in the proof of
+Lemma 3.8 at $m=25$. The coloring results appeared in a refereed journal.
+The review includes the deduction of the independent-set bound above.
+No native claim is used.
+
+**Dating.** The journal issue and Crossref record give only the year 2014.

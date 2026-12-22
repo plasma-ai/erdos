@@ -7,10 +7,11 @@ desc: |
   hypercube $Q_n$.
 tags:
 - Graph theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Problem 1035
@@ -25,9 +26,11 @@ problem's standing derives from them.
 **Statement.** Is there a constant $c>0$ such that every graph on $2^n$ vertices
 with minimum degree $>(1-c)2^n$ contains the $n$-dimensional hypercube $Q_n$?
 
-**Status.** Cinna Davis and, separately, Will Howe, Grant Huffman, Jensen
-Kohlmeyer and Liam Kruer claim an affirmative answer. The latter give
-$c=1/(2\cdot10^{250})$.
+**Status.** Yes.
+[[problems/extremal_graph_theory/E1035/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+proved that $c=1/(2\cdot10^{250})$ works in every dimension for
+simple undirected graphs. The copy is spanning and the host may
+have extra edges.
 
 **Source.** [erdosproblems.com/1035](https://www.erdosproblems.com/1035),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1035,
@@ -62,18 +65,27 @@ does not imply a spanning $Q_n$ in a host of order $2^n$. The dimension
 now grows with the host, and a threshold depending on $d$ may exceed
 $2^d$. This observation by Plasma AI concerns the scope of that argument.
 
-The
-[[problems/extremal_graph_theory/E1035/claims/2026_12_12_davis|Davis manuscript]]
-and the
-[[problems/extremal_graph_theory/E1035/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|paper of Howe, Huffman, Kohlmeyer and Kruer]]
-both claim a constant for hosts of exactly the cube's order. Both seek a
-permutation placing one parity class so that Hall's theorem places the
-other. Davis uses weights on pairs of possible images. The second paper
-fixes a family of tests before choosing the permutation. Either conclusion
-would remove the premise of the two fallback questions in [Er93].
+[[../library/extremal_graph_theory/howe_et_al_2026_spanning_hypercubes_graphs_high_minimum_degree/theorem_1|Theorem 1 of Howe, Huffman, Kohlmeyer and Kruer]]
+uses a single constant for hosts of exactly the cube's order.
+Through dimension $10^{130}$, the authors minimize the number of
+cube edges sent to nonedges by a bijection. Any such edge would
+allow a swap reducing that number. Above that dimension the two
+parity classes of the cube can occupy any prescribed equal partition
+of the host.
 
-The comparison covers both December manuscripts and the Lean statement
-of Howe and coauthors. Neither proof has been independently checked here.
+Deleting one bit identifies each parity class with the binary words
+of length $n-1$. Two vertices of opposite parity are adjacent in
+the cube exactly when their shorter words agree or differ in one bit. In
+[[../library/extremal_graph_theory/howe_et_al_2026_spanning_hypercubes_graphs_high_minimum_degree/theorem_2|Theorem 2]]
+the authors place one side by a permutation. They arrange that
+the common neighborhoods required for the other side satisfy
+Hall's condition, giving distinct images for all remaining vertices.
+
+[[problems/extremal_graph_theory/E1035/claims/2026_12_12_davis|Cinna Davis's project]]
+claims the same qualitative result by a separate argument using
+a weighted permutation. The affirmative answer removes the premise
+of the two fallback questions in [Er93]. No optimal value of $c$
+is asserted.
 
 <!-- BEGIN problem library links -->
 

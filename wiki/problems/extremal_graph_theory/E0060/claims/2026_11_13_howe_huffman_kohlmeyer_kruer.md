@@ -14,7 +14,7 @@ status: claimed
 claim: disproved
 scope: full
 published: 2026-11-13
-submitted: 2026-12-09
+submitted: null
 links:
 - url: https://conjectures.io/results/9458e82c-f115-4a15-8e59-bc4f902869e8
   kind: record
@@ -31,14 +31,8 @@ links:
 - url: https://hexagonmath.org/2611.00751v1
   kind: preprint
   date: 2026-11-21
-- url: https://github.com/miraleung/formal-conjectures-proofs/tree/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-60
-  kind: formalization
-  date: 2026-12-09
-- url: https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000059&version=1
-  kind: record
-  date: 2026-12-09
 created: 2026-12-20T02:39:15Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 ***
@@ -50,28 +44,12 @@ $q_j\sim\sqrt{n_j}$, this would contradict the lower bound in
 [[problems/extremal_graph_theory/E0060/_index|Problem 60]] for every
 positive constant.
 
-**Submission note.** The submission date is that of Mira Leung's
-formalization of the authors' result. Palomar registered it on 9 December
-2026 as PALOMAR-2026-12-09-000059, version 1, with Leung's description
-below.
-
-> Formal Lean 4 disproof of Erdős Problem 60 (`Erdos60.erdos_60` in
-> google-deepmind/formal-conjectures). Refutes the Erdős–Simonovits
-> conjecture that every sufficiently large n-vertex graph with more than
-> ex(n; C_4) edges contains at least c * sqrt(n) copies of C_4 by analyzing
-> C_4-free extremal graphs on n = q^2 + q + 2 vertices along q = 4^k via
-> polarity splitting, He–Ma–Yang stability, deficiency propagation, maximal
-> zero-codegree packing, symmetric binary matrix completion, and
-> cycle-transition trace lower bounds.
-
 **Depends on.**
 [[../library/extremal_graph_theory/howe_et_al_2026_four_cycles_one_edge_above_extremal_threshold/theorem_1_1|Theorem 1.1]]
 uses the stability theorem of He, Ma and Yang for the minimum degree of
-an extremal graph. Both
-[[../library/extremal_graph_theory/howe_et_al_2026_four_cycles_one_edge_above_extremal_threshold/disproof|the authors' Lean theorem]]
-and
-[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_60|Leung's formalization]]
-negate the uniform lower bound without hypotheses. The authors credit
+an extremal graph.
+[[../library/extremal_graph_theory/howe_et_al_2026_four_cycles_one_edge_above_extremal_threshold/disproof|The authors' Lean theorem]]
+negates the uniform lower bound without hypotheses. The authors credit
 Robert Huynh for the Lean polarity constructions and OpenAI's AI systems
 for assistance.
 
@@ -91,6 +69,10 @@ of a stronger 2021 announcement by He, Ma and Yang. Their `PRIOR_WORK.md`
 says they found no written proof of that announcement.
 
 **Standing.** Claimed. Conjectures.io reports one Lean kernel accepting
-the negative answer on 13 November 2026. Its record showed no review on
-20 December 2026. The preprint is unrefereed. The statements were read
-here without checking the proof or replaying either Lean development.
+the negative answer on 13 November 2026. Its record showed no toolchain
+version or review on 20 December 2026. The preprint is unrefereed.
+Plasma AI has not checked the manuscript's proof or replayed the authors'
+Lean development. The acceptance of
+[[problems/extremal_graph_theory/E0060/claims/2026_12_04_leung|Mira Leung's formalization]]
+covers the negative answer alone. The restriction to $q_j^2+q_j+2$
+vertices for powers of four $q_j$ remains pending.

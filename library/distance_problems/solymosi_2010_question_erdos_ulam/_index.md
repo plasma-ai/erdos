@@ -5,7 +5,7 @@ desc: |
   containing an infinite set of points with all pairwise distances rational.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T16:58:15Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # distance_problems/solymosi_2010_question_erdos_ulam
@@ -16,6 +16,9 @@ updated: 2026-10-08T16:58:15Z
 circle contains an infinite subset of which no algebraic curve of degree d
 contains more than d(d+3)/2 points.
 
+[[distance_problems/solymosi_2010_question_erdos_ulam/genus_p7|genus_p7]]: For a monic sextic $f$ with six distinct roots, the smooth projective
+model of $y^2=f(t)$ has genus two.
+
 [[distance_problems/solymosi_2010_question_erdos_ulam/theorem_2_1|theorem_2_1]]: Solymosi and de Zeeuw's main theorem: every planar point set with all
 pairwise distances rational has only finitely many points on an algebraic
 curve defined over the reals, unless the curve has a line or a circle as a
@@ -25,6 +28,9 @@ component.
 points on a line has at most 4 points off that line, and one with
 infinitely many points on a circle has at most 3 points off that circle;
 both numbers are attained.
+
+[[distance_problems/solymosi_2010_question_erdos_ulam/theorem_faltings|theorem_faltings]]: A smooth projective geometrically integral curve of genus at least
+two over a number field has finitely many points over that field.
 
 ***
 
@@ -83,6 +89,13 @@ problem, and the paper does not draw the consequence out.
 - [[distance_problems/solymosi_2010_question_erdos_ulam/corollary_2_3|Corollary 2.3]]
   (p. 2): an infinite rational set in general position has an infinite subset
   in curve-general position.
+
+For [[../wiki/problems/diophantine_problems/E0782/_index|Problem 782]],
+Kitamura uses two ingredients also stated in this paper. The
+[[distance_problems/solymosi_2010_question_erdos_ulam/genus_p7|six-root criterion]]
+(p. 7) gives genus two for each curve in his finite family, and
+[[distance_problems/solymosi_2010_question_erdos_ulam/theorem_faltings|Faltings's theorem]]
+(p. 2) gives finitely many rational points on each.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

@@ -2,15 +2,16 @@
 name: problems/integer_sequences/E1101
 title: Problem 1101
 desc: |
-  Asks whether a good sequence of pairwise coprime integers with convergent
-  reciprocal sum can have $u_n<n^{O(1)}$, or at least $u_n\le e^{o(n)}$.
+  Every good sequence eventually exceeds each fixed power of its index,
+  yet some good sequence has $\log u_n=o(n)$.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: answered
 parts: [polynomial, subexponential]
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 # Problem 1101
@@ -41,10 +42,15 @@ $$
 Is there a good sequence such that $u_n< n^{O(1)}$? Is there a good sequence
 such that $u_n\leq e^{o(n)}$?
 
-**Status.** Li and, independently, Umaru claim good sequences of
-subexponential growth. Kruer and Kohlmeyer claim that every good sequence
-eventually exceeds each fixed power of its index. Together these would give
-the answers Erdős expected, no to the first question and yes to the second.
+**Convention.** The $u_i$ and the $a_k$ are positive integers. A modulus
+of $1$ would leave no $a_1$, and the set of all signed integers surviving
+the sieve would have no least element.
+
+**Status.** No to the first question and yes to the second, as Erdős
+expected. Kruer and Kohlmeyer (JenW1N) proved that for each fixed
+$k\in\mathbb N$ every good sequence satisfies $u_n>n^k$ for all large
+$n$. Umaru proved that a good sequence can have $\log u_n=o(n)$.
+Li's earlier manuscript claims a more precise growth rate.
 
 **Source.** [erdosproblems.com/1101](https://www.erdosproblems.com/1101),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1101,
@@ -58,55 +64,52 @@ https://www.erdosproblems.com/1101.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1101.lean).
-Lean proofs are claimed for
-[[problems/integer_sequences/E1101/claims/2026_12_04_umaru|subexponential existence]]
+The Lean proofs establish
+[[problems/integer_sequences/E1101/claims/2026_12_13_kruer_kohlmeyer|Kruer and Kohlmeyer's growth theorem]]
 and
-[[problems/integer_sequences/E1101/claims/2026_12_13_kruer_kohlmeyer|the polynomial obstruction]].
+[[problems/integer_sequences/E1101/claims/2026_12_04_umaru|Umaru's existence theorem]].
 
 ## Current assessment
 
-[[problems/integer_sequences/E1101/claims/2026_04_27_li|Li]]
-claims a good sequence of primes with $\log u_n=\sqrt n+O(n^{-1/2})$.
-This growth is subexponential and exceeds every fixed power of $n$.
-Umaru's claimed construction uses conditional expectations to keep long
-blocks of excluded integers from occurring. In the other direction, Kruer
-and Kohlmeyer claim to force such blocks if $u_n\le n^k$ infinitely often.
+Erdős's
+[[../library/additive_bases/erdos_1981_problems_results_additive_multiplicative_number_theory/display_3_5|construction for (3.5)]]
+uses rapidly growing primes. To see what limits slower growth, put
+$\delta=\prod_i(1-1/u_i)>0$, $Q_t=\prod_{i\le t}u_i$ and
+$G(x)=\max_{a_k<x}(a_{k+1}-a_k)$. Goodness requires
+$G(x)<(1+\epsilon)t_x/\delta$ for every $\epsilon>0$ and all sufficiently
+large $x$. Even a gap ending beyond $x$ counts if it starts below $x$.
 
-In the nondegenerate setting $u_i>1$, pairwise coprime, $\sum1/u_i<\infty$, put
-$\delta=\prod_i(1-1/u_i)>0$, $Q_t=\prod_{i\le t}u_i$, and
-$G(x)=\max_{a_k<x}(a_{k+1}-a_k)$ for the free integers. Goodness requires for
-every $\epsilon>0$ the uniform eventual bound $G(x)<(1+\epsilon)t_x/\delta$, not
-merely a most-$x$ assertion.
-
-CRT gives $y\in[0,Q_t)$ with $y+i\equiv0\pmod{u_i}$,
+The Chinese remainder theorem gives $y\in[0,Q_t)$ with $y+i\equiv0\pmod{u_i}$,
 $1\le i\le t$. It cannot be 0, since the first congruence would
 give $u_1\mid1$. Thus $y+1,\ldots,y+t$ are all excluded.
-There are infinitely many free integers: the first $s$ divisors give
-density $\prod_{i\le s}(1-1/u_i)$ by CRT, and the tail removes
-a proportion at most $\sum_{i>s}1/u_i$, tending to zero.
-Since 1 is free, the nearest free integers on either side satisfy
-$a\le y<Q_t$, $b\ge y+t+1$. They are consecutive, so
+Infinitely many positive integers survive. The first $s$ moduli leave
+density $\prod_{i\le s}(1-1/u_i)\ge\delta$ by periodicity, and the tail
+removes a proportion at most $\sum_{i>s}1/u_i$, tending to zero.
+Since $1$ survives, the consecutive survivors on either side satisfy
+$a_k\le y<Q_t$ and $a_{k+1}\ge y+t+1$. Thus
 $$
  G(Q_t)\ge t+1,\qquad t_{Q_t}=t.
 $$
-Its leading constant 1 is below $\delta^{-1}$. This neither
-disproves polynomial goodness nor certifies any construction.
+The leading constant $1$ falls short of $\delta^{-1}$.
 
-Kruer and Kohlmeyer's
-[[../library/integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/superpolynomial|block argument]]
-uses Fourier estimates to place the start of a longer block before a
-prefix product, with length at least $(1+\epsilon)t/\delta$ for some
-fixed $\epsilon>0$ and arbitrarily large $t$. This would contradict
-goodness.
+[[../library/integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/superpolynomial|Kruer and Kohlmeyer]]
+use Fourier estimates and a lattice argument to force longer blocks.
+If a good sequence satisfies $u_n\le n^k$ infinitely often for some
+fixed $k$, they obtain a block of excluded integers
+$b+1,\ldots,b+h$ with $1\le b<Q_t$ and $h\ge(1+\epsilon)t/\delta$ for
+some fixed $\epsilon>0$ and arbitrarily large $t$. The gap spanning this
+block gives $G(Q_t)\ge h+1$, contradicting goodness.
 
-The assessment covers Li's manuscript as described in the
-[[../library/integer_sequences/li_2026_subexponential_good_sequence/_index|library]],
-the two new Lean statements and their public records through 20 December
-2026. The new proofs have not been independently checked or replayed here.
-
-Source interfaces:
-[[../library/additive_bases/erdos_1981_problems_results_additive_multiplicative_number_theory/display_3_5|Displays
-(3.3')-(3.5), question and proof pointer]].
+For the second question,
+[[problems/integer_sequences/E1101/claims/2026_04_27_li|Li]] claims in
+[[../library/integer_sequences/li_2026_subexponential_good_sequence/theorem_1|Theorem 1 of his April 2026 manuscript]]
+that random choices of primes give a good sequence with
+$\log u_n=\sqrt n+O(n^{-1/2})$.
+[[../library/integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/erdos_1101_parts_ii|Umaru's construction]]
+chooses primes in successive intervals between powers of $16$. A
+generating function bounds the probability of long excluded blocks.
+Conditional expectations give a single choice meeting the eventual gap
+bound for every $\epsilon>0$, with $\log u_n=o(n)$.
 
 <!-- BEGIN problem library links -->
 

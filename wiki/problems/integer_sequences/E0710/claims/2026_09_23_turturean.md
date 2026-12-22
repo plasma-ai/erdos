@@ -21,7 +21,7 @@ links:
   kind: preprint
   date: 2026-09-23
 created: 2026-10-07T06:13:02Z
-updated: 2026-10-08T03:54:05Z
+updated: 2026-12-22T05:19:28Z
 ---
 
 ***
@@ -99,7 +99,8 @@ resolution of a problem Korsky had worked on without success. On 24 September
 2026 a third contributor wrote that they had contacted the submitter about a
 five-page reduction, and Kominers that they had sent the submitter an
 eight-page version. None reports a check, and there is no curator comment,
-referee, named expert review or formalization. The problem's standing is
-`claimed` through this pending full claim.
+referee, named expert review or formalization. The
+[[problems/integer_sequences/E0710/claims/2026_11_03_howe_huffman_kohlmeyer_kruer|proof of Howe and coauthors]]
+settles the problem. Its review does not cover this submission.
 
 **Depends on.** No page of this wiki.

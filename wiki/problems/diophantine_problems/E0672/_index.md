@@ -8,6 +8,7 @@ tags:
 - Number theory
 status: claimed
 claim: disproved
+erdosproblems_label: verifiable
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -23,10 +24,19 @@ updated: 2026-12-21T04:32:30Z
 **Statement.** Can the product of an arithmetic progression of positive integers
 $n,n+d,\ldots,n+(k-1)d$ of length $k\geq 4$ (with $(n,d)=1$) be a perfect power?
 
-**Status.** Claimed.
+**Formulation.** As in [GHP09], the initial term and common difference
+are positive. Coprimality means $\gcd(n,d)=1$. The terms need not be
+pairwise coprime. A perfect power means $y^\ell$ for integers $y\ge1$
+and $\ell\ge2$. Reversal handles decreasing positive progressions since
+$\gcd(n+(k-1)d,-d)=\gcd(n,d)$. If one allows $d=0$, coprimality
+forces $n=1$. Then the product equals $1=1^2$.
+
+**Status.**
 [[problems/diophantine_problems/E0672/claims/2026_12_15_an|An Xiru]]
-claims a negative answer for all lengths and exponents. The earlier
-erdosproblems.com label was VERIFIABLE.
+claims a negative answer for every length $k\ge4$ and every exponent
+$\ell\ge2$ with positive common difference. Erdős and Selfridge
+exclude perfect powers for $d=1$, and Győry, Hajdu and Pintér
+exclude them for $4\le k\le34$ with arbitrary positive $d$.
 
 **Source.** [erdosproblems.com/672](https://www.erdosproblems.com/672), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #672,
@@ -64,29 +74,33 @@ https://www.erdosproblems.com/672.
 whose variant `erdos_672.variants.euler` ($k=4$, $\ell=2$) carries a
 `formal_proof` link to a Lean development this repository has not built; see
 [[problems/diophantine_problems/E0672/claims/2026_09_10_piscitelli|its claim page]].
-An's
+An's separate
 [[../library/diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/erdos_672|Lean theorem]]
-states the exclusion for all $k\ge4$ and $\ell\ge2$.
+states the same exclusion. It uses a different argument and has
+not been replayed here.
 
 ## Current assessment
 
-Here a primitive progression means $\gcd(n,d)=1$, with $n,d$ positive; it does
-not mean that every pair of terms is coprime. A perfect power means $y^\ell$
-with an integer exponent $\ell\geq2$. An's
+An's written
 [[../library/diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/theorem_1|Theorem 1]]
-claims a uniform exclusion. The paper uses published results for short
-lengths and a spectral height inequality for the rest. The Lean proof uses
-a different spectral estimate and its own short-length reductions.
+would cover all primitive positive progressions of the stated lengths.
+Erdős and Selfridge handle $d=1$ and Győry, Hajdu and Pintér cover
+lengths through 34. For squares, Hirata-Kohno, Laishram, Shorey and
+Tijdeman supply the remaining short cases through length 100.
+When $n=1$, deleting the leading unit preserves the product and gives
+first term $1+d$, so their lower bound on the first term is met.
 
-The search on 2026-09-05 and 2026-09-06 covered the
-primary sources and the erdosproblems.com discussion, for a full resolution of
-the coprime positive-progression question; the Annals and arXiv versions of
-Bennett–Siksek's Theorem 2, with the Annals publisher record, for its
-prime-exponent restriction and finiteness clause; the published
-Győry–Hajdu–Pintér paper for the exact $4\leq k\leq34$ range; and the exact
-hypotheses of the 1975, 2004 and 2006 theorems against erdosproblems.com
-summary. An's manuscripts and Lean entry file were examined on 2026-12-20.
-The proofs have not been independently verified here.
+In the remaining ranges a prime larger than $k-1$ divides the
+product. It divides exactly one term, so in a perfect power that
+term must be divisible by at least the $\ell$th power of the prime.
+This gives a lower bound on the largest term. An combines a count
+of the largest valuations at the individual primes with Theorem 2.1
+of OpenAI's unrefereed
+[spectral height preprint](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf)
+to obtain an incompatible inequality. The reviews check this deduction
+over the rationals, including an auxiliary test at equality in the
+half-mass condition. They verify only parts of the proof of the
+global height theorem.
 
 The claim pages record the refereed partial results, each an accepted
 partial claim that settles instances in the negative:
@@ -113,10 +127,9 @@ The proofs of these theorems are not reproduced here.
 
 ## Known Results
 
-An claims to cover $k\ge35$ for $\ell\ge3$ and $k\ge101$ for squares by
-assigning each prime to a term with maximal valuation and bounding the
-size of the last term. For shorter lengths the first paper uses, among
-other results, the published Győry–Hajdu–Pintér
+Assuming the spectral inequality, An's argument covers $k\ge35$ for
+$\ell\ge3$ and $k\ge101$ for squares. For shorter lengths the first
+paper uses, among other results, the published Győry–Hajdu–Pintér
 [[../library/diophantine_problems/gyory_2009_perfect_powers_products_consecutive_terms_arithmetic_progression/theorem_1_1|Theorem 1.1]],
 *Compositio Mathematica* **145** (2009),
 845–864, DOI [10.1112/S0010437X09004114](https://doi.org/10.1112/S0010437X09004114).
@@ -214,6 +227,7 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/_index|an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression]]
+- [[../library/diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/theorem_1|an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression / theorem_1]]
 - [[../library/diophantine_problems/bennett_2006_powers_products_consecutive_terms_arithmetic_progression/_index|bennett_2006_powers_products_consecutive_terms_arithmetic_progression]]
 - [[../library/diophantine_problems/bennett_2006_powers_products_consecutive_terms_arithmetic_progression/corollary_1_6|bennett_2006_powers_products_consecutive_terms_arithmetic_progression / corollary_1_6]]
 - [[../library/diophantine_problems/bennett_2006_powers_products_consecutive_terms_arithmetic_progression/theorem_1_1|bennett_2006_powers_products_consecutive_terms_arithmetic_progression / theorem_1_1]]

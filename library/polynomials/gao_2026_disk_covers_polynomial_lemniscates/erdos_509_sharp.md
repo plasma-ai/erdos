@@ -2,10 +2,10 @@
 name: polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_sharp
 title: "erdos_509_sharp: no smaller uniform constant"
 desc: |
-  States that every bound below two fails for some monic polynomial,
-  even for summable families of closed disks.
+  Every bound below $2$ fails for some monic polynomial, even for
+  covers by closed disks with positive summable radii.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -14,17 +14,22 @@ updated: 2026-12-20T02:34:53Z
 
 For each real $b<2$,
 [[polynomials/gao_2026_disk_covers_polynomial_lemniscates/_index|Gao]]
-claims that some nonconstant monic $f\in\mathbb C[z]$ has the following
+proves that some nonconstant monic $f\in\mathbb C[z]$ has the following
 property. No family of closed disks with positive summable radii of sum
 at most $b$ covers $\{z:|f(z)|\le1\}$. The index set can be arbitrary.
 
 **Source.** `Erdos509.erdos_509_sharp`, `lean/Sharp.lean`, with
 `Erdos509.BoundedDiscCover` in `lean/Erdos509.lean`. The Palomar port
-states the same claim in `Challenge.lean`.
+proves the theorem in `Proof509/Sharp.lean` with the cover defined in
+`Proof509/Erdos509.lean`.
 
 **Read status.** Claims checked against the original declaration and
-cover structure and the port's target. The construction and projection
-argument were read without checking the proof.
+cover structure. The
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/evidence/verify/replay_receipt|kernel replay]]
+and
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 establish uniform sharpness in the port. The
+polynomial may depend on $b$.
 
 ## Proof pointer
 

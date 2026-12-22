@@ -3,7 +3,7 @@ name: number_theory
 title: "Other Number Theory"
 desc: "Sources filed under Other Number Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-22T04:33:25Z
 ---
 
 # Other Number Theory
@@ -339,8 +339,8 @@ subdivision of the half-line, including almost-all results.
 
 [[number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes/]]: Peilin Liu's notes and Lean developments claim bounds for divisors in
 short intervals, powerful parts of consecutive integers and squarefree
-gaps. Other notes concern rational and integral distances, sums of powers
-and Sidon sets.
+gaps. Liu proves both lower bounds for sums of like powers in Lean.
+Other notes concern rational and integral distances and Sidon sets.
 
 [[number_theory/neklyudov_2021_functional_analysis_collatz/_index|neklyudov_2021_functional_analysis_collatz/]]: Recasts cycles and divergent trajectories of the Collatz map as fixed points
 of a linear operator and bounds the number of cycles by an operator index;

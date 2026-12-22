@@ -6,7 +6,7 @@ desc: |
   extension of a natural-number permutation argument, and the structural or
   numerical hypotheses missing from two proposed finite reductions.
 created: 2026-10-14T22:16:04Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Limits of progression and rearrangement transfers
@@ -79,7 +79,7 @@ two-sided extension theorem or an integer construction. Reopening this
 route requires a finite-prefix extension that covers both signs and
 preserves all future four-term constraints.
 
-## An extremal common point is still missing
+## When a family with a common point is optimal
 
 For [[problems/additive_combinatorics/E0272/_index|Problem 272]], let
 
@@ -90,10 +90,12 @@ $$
 The source account on
 [[problems/additive_combinatorics/E0272/claims/2026_07_25_yang|Yang's claim
 page]] gives a lower construction of this size and the upper bound $B(N)$
-for families with a common element. These two facts would determine the
-unrestricted maximum if some maximum family had a common element. The
-assertion that every maximum family has one is stronger than needed, but
-neither assertion follows from the accepted linear-error estimate.
+for families with a common element.
+[[problems/additive_combinatorics/E0272/claims/2026_12_14_okeefe|O’Keefe’s Theorem 1.1]]
+claims the same upper bound for all families. If that bound holds,
+[[problems/additive_combinatorics/E0272/claims/1999_07_01_szabo|Szabó’s construction]]
+gives a maximum family with a common element for every $N$. This argument
+does not show that every maximum family has one.
 
 The $N\ge10000$ results in Section 7 of Yang's
 [[../library/additive_combinatorics/yang_2026_exact_values_exact_upper_bounds_families_integers_arithmetic_progression_intersections_erdos_problem_272/_index|paper]]
@@ -108,9 +110,7 @@ $\{\{1,2,4,6\},\{6\}\}$ the only intersection is the nonempty
 progression $\{6\}$. The triple $\{1,2,4\}$ belongs only to the first
 member, but replacing that member by the triple makes the intersection
 empty. Thus private-witness counting is not by itself a compression
-preserving admissibility. A useful next theorem must either remove the
-AP-member hypothesis or prove existence of a maximum common-point family;
-finite computations at larger $N$ do neither.
+preserving admissibility.
 
 ## Eventual rearrangement is not a numbered finite range
 

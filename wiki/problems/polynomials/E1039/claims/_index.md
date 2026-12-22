@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 1039, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/polynomials/E1039/claims
@@ -31,9 +31,10 @@ in the closed unit disk has a root that centers a disk of radius $(\log 2)/n$
 inside its lemniscate. The argument was endorsed on the thread and formalized
 by Kitamura.
 
-[[problems/polynomials/E1039/claims/2026_09_06_geng_qiu|2026_09_06_geng_qiu]]: Geng and Qiu, with ChatGPT assistance, claim that $nR_n\to\pi/2$, where $R_n$
-is the infimum of the inradius over monic degree $n$ polynomials with roots in
-the closed unit disk. It is an arXiv preprint with a Lean formalization,
-listed as a claim on the erdosproblems.com tab.
+[[problems/polynomials/E1039/claims/2026_09_06_geng_qiu|2026_09_06_geng_qiu]]: Geng and Qiu prove $nR_n\to\pi/2$ for the infimum of the
+inradius over monic polynomials with all zeros in the closed
+unit disk. They also give the exact guarantee at a zero.
+
+[[problems/polynomials/E1039/claims/evidence/_index|evidence/]]: Evidence for the sharp asymptotic inradius in Problem 1039.
 
 ***

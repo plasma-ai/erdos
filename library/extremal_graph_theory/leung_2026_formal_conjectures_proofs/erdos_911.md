@@ -2,10 +2,10 @@
 name: extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_911
 title: Leung's Erdos911.erdos_911
 desc: |
-  Mira Leung's Lean proof claims a uniform superlinear lower bound in
+  Mira Leung's Lean proof gives a uniform superlinear lower bound in
   the density for the size Ramsey number divided by the edge count.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-21T22:27:08Z
 ---
 
 ***
@@ -30,9 +30,13 @@ estimate and the bounds for narrow degrees and incidence graphs.
 The project identifies the source as
 [[ramsey_theory/howe_et_al_2026_size_ramsey_numbers_high_average_degree/theorem_1_1|Howe, Huffman, Kohlmeyer and Kruer's Theorem 1.1]].
 
-**Read status.** Claims checked. The challenge and the final statement and
-application in `Solution.lean` were read on 2026-12-20. No component
-proof was verified and no code was built.
+**Read status.** Proof verified for `Erdos911.erdos_911` by
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/replay_receipt|kernel replay]]
+and an independently
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/statement_fidelity/erdos_911/grade|graded statement review]]
+on 2026-12-21. The challenge and the final application in `Solution.lean`
+were also read. The theorem gives no specified growth rate beyond
+superlinear growth.
 
 **Bears on.** The target affirms the statement of
 [[../wiki/problems/ramsey_theory/E0911/_index|Problem 911]].

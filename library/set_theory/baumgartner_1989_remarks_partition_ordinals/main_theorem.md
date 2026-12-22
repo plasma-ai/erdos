@@ -7,18 +7,15 @@ desc: |
   n, as the zbMATH review reports it, with the elementary step to the
   relation of Problem 1171.
 created: 2026-09-28T03:03:02Z
-updated: 2026-10-07T12:42:22Z
+updated: 2026-12-22T05:02:36Z
 ---
 
 ***
 
-**Source.** §3 of Baumgartner's chapter, as reported by its zbMATH review (Zbl
-0703.03027) and restated in the introduction of Chen, Garti and Weinert; see
-the
+**Source.** The zbMATH review (Zbl 0703.03027) reports both statements
+in §3 of Baumgartner's chapter. See the
 [[set_theory/baumgartner_1989_remarks_partition_ordinals/baumgartner_1989_remarks_partition_ordinals|source record]].
-The chapter is not held, its theorem numbering is unknown, and its proof was
-not read. Standing: the statement was checked against the review and one
-refereed restatement only.
+Chen, Garti and Weinert restate the first one. The chapter is unavailable.
 
 ## Statement
 
@@ -44,6 +41,23 @@ ordinals, so the partition property is independent of ZFC.
 ## Proof
 
 Not held. The review names §3 as the location.
+
+## Consequence for Problem 597
+
+The
+[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/theorem_1_2|positive finite implication]]
+in [[../wiki/problems/set_theory/E0597/_index|Problem 597]] uses the
+first relation for every natural $n$. Restrict a coloring to the first
+$\omega$ rows of $\omega_1^2$. A blue clique on $n$ vertices contains
+an edge-preserving copy of every $n$-vertex graph.
+
+**Read status.** Claims checked for this premise by the
+[[../wiki/problems/set_theory/E0597/claims/evidence/verify/whole_claim/report|review]]
+of 22 December 2026 in
+[[set_theory/chen_2018_cardinal_characteristics_continuum_partitions/_index|Chen, Garti and Weinert]],
+arXiv:1801.00238v1, p. 5 and [989Ba] on p. 25. Theorem 3.5(a) is the
+locator in §7 of Howe et al. The original numbering and proof were not
+checked. This review did not use the second relation.
 
 ## Consequence for Problem 1171
 

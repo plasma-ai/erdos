@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # problems/diophantine_problems/E0124/claims
@@ -22,9 +22,9 @@ powers of four disjoint sets of bases, three with reciprocal sums at least 1
 and one with gcd 1, are strongly complete. This answers the second question at
 tuples that contain such sets.
 
-[[problems/diophantine_problems/E0124/claims/2025_11_29_alexeev|2025_11_29_alexeev]]: Boris Alexeev posted a Lean proof, found by Aristotle from Harmonic, that
-every nonnegative integer is a sum of one number with base-$d_i$ digits 0 and
-1 for each $i$ when $\sum_i1/(d_i-1)\ge1$. The result is claimed.
+[[problems/diophantine_problems/E0124/claims/2025_11_29_alexeev|2025_11_29_alexeev]]: Aristotle's argument, posted by Boris Alexeev, gives every
+nonnegative integer as a sum of labeled powers at cutoff zero
+whenever $\sum_i1/(d_i-1)\ge1$.
 
 [[problems/diophantine_problems/E0124/claims/2026_09_09_fan|2026_09_09_fan]]: Theorem 1.5 of Steve Fan's arXiv preprint (version of 9 September 2026) claims
 that the powers of bases split into two parts with reciprocal sums at least 1
@@ -35,8 +35,10 @@ complete. This answers the second question at tuples containing such bases.
 exponents at least $k$ represent every sufficiently large integer for
 each $k\ge1$ under the reciprocal sum and gcd conditions.
 
-[[problems/diophantine_problems/E0124/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|2026_12_12_howe_huffman_kohlmeyer_kruer]]: The authors claim that for bases with gcd one the corrected reciprocal
-sum condition suffices at every positive cutoff. This would answer the
-second question.
+[[problems/diophantine_problems/E0124/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|2026_12_12_howe_huffman_kohlmeyer_kruer]]: For any finite set of bases $d\ge3$ with joint gcd one and
+$\sum_d1/(d-1)\ge1$, all sufficiently large integers are sums
+of distinct labeled powers after any fixed finite deletion.
+
+[[problems/diophantine_problems/E0124/claims/evidence/_index|evidence/]]: Written evidence for both parts of Problem 124.
 
 ***

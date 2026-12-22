@@ -7,7 +7,7 @@ desc: |
   [-1, 1] that no complex-valued f in B_1 of real-line sup norm at most C
   takes at all of them.
 created: 2026-10-08T17:47:40Z
-updated: 2026-10-08T17:47:40Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -19,9 +19,12 @@ manuscript dated 29 April 2026, no author byline,
 [[polynomials/anon_2026_bernstein_density_proof_erdos_s_robust/_index|source card]].
 An unrefereed manuscript.
 
-**Read depth.** Claims checked: the statement and the definitions it uses
-were read clause by clause on the print; the proof (p. 6) was read for its
-structure. Nothing here is independently reviewed.
+**Read depth.** Claims checked against the print on pp. 2–3, with the
+proof on p. 6 read for its structure. The
+[[../wiki/problems/polynomials/E1133/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+verifies a different proof of Proposition 3.1. It takes a limit of long
+translated tails of the ordered points and uses only the necessary
+direction of Theorem 2.2 at type one. It does not use Lemma 3.2.
 
 ## Setting
 

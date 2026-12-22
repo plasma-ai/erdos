@@ -6,7 +6,7 @@ desc: |
   p_n/m_n tending to infinity holds for almost all n, which answers the first
   two questions of Erdős Problem 456 in the negative.
 created: 2026-10-08T17:26:54Z
-updated: 2026-10-08T17:26:54Z
+updated: 2026-12-22T05:47:29Z
 ---
 
 ***
@@ -42,9 +42,13 @@ of the same paper.
 
 ## Read depth
 
-Claims checked: the statement and its two-line proof were read on p. 2. It
-inherits the read depth of Theorem 1.1, whose analytic inputs were not
-verified. Nothing here is independently reviewed.
+Proof verified in the
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/report|written review]]
+and [[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/grade|independent grade]]
+of 22 December 2026 UTC, using the reviewer's correction to (5.37)
+in the proof of Theorem 1.1. Removing any $o(x)$ exceptional integers
+leaves at least $cx-o(x)$ equality cases through $x$. Even the set
+where the ratio is at most two cannot have density zero.
 
 ## Bears on
 

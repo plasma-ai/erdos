@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # problems/arithmetic_functions/E0367/claims
@@ -16,7 +16,6 @@ updated: 2026-12-20T03:21:58Z
 [[problems/arithmetic_functions/E0367/claims/2025_11_20_van_doorn|2025_11_20_van_doorn]]: Van Doorn's Pell construction, completed by Tao with Gemini Deepthink, makes
 the product of the powerful parts of three consecutive integers exceed
 $c\,n^2\log n$ infinitely often, so the bound $\ll_k n^2$ fails for $k\ge3$.
-The claim is pending.
 
 [[problems/arithmetic_functions/E0367/claims/2026_06_10_hughes|2026_06_10_hughes]]: Scott Hughes claims, in a Lean development, that the product of the powerful
 parts of three consecutive integers exceeds any multiple of $n^2\log n$, by
@@ -28,7 +27,7 @@ radical implied by the abc conjecture, the product of the powerful parts of
 $k$ consecutive integers is at most a constant times $n^{2+\varepsilon}$.
 There is no public paper, and the claim is pending.
 
-[[problems/arithmetic_functions/E0367/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert claims a Lean proof of the $n^{2+o(1)}$ bound for every
+[[problems/arithmetic_functions/E0367/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert proves the $n^{2+o(1)}$ bound in Lean for every
 fixed $k$, applying the constant form of OpenAI's abc theorem.
 
 [[problems/arithmetic_functions/E0367/claims/2026_12_12_kearney|2026_12_12_kearney]]: Steven Kearney claims the $n^{2+o(1)}$ bound for every fixed block

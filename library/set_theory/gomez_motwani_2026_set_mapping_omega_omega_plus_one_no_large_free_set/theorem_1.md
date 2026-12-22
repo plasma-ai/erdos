@@ -6,7 +6,7 @@ desc: |
   small intersections but meet every subset of full size in a backwards
   pair.
 created: 2026-12-20T02:33:19Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 ***
@@ -28,15 +28,13 @@ give small intersections. For any $Y$ of full size the argument finds a
 correct guess $A_\delta=Y\cap\delta$ and a later $\alpha\in Y$ whose every
 prefix occurs among branches of that guess.
 
-In
-[Solution.lean](https://github.com/divij-mot/erdos1173/blob/cb696ea58bb3a850dffa578944b9546c9e820972/Solution.lean),
-`Erdos1173.under_GCH` (lines 397–404) uses GCH to supply the equality,
-invokes `exists_isDiamond` and denies the universal free-set conclusion.
-The choice set explicitly restricts the guessed points to $x<\delta$.
-
 **Read status.** Claims checked on 20 December 2026 against p. 1, the Lean
 definitions and final theorem. The proof was read for its construction.
-No proof verification or Lean replay.
+The [[set_theory/gomez_motwani_2026_set_mapping_omega_omega_plus_one_no_large_free_set/under_gch|registered Lean theorem]]
+assumes full GCH. The
+[[set_theory/gomez_motwani_2026_set_mapping_omega_omega_plus_one_no_large_free_set/evidence/verify/statement_fidelity/grade|graded statement review]]
+shows that the ordered pair follows under GCH. Theorem 1 under the single
+equality remains unverified.
 
 **Bears on.**
 

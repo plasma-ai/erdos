@@ -2,11 +2,11 @@
 name: extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_996
 title: Leung's disproof of the lacunary averages assertion
 desc: |
-  Mira Leung claims one function and one sequence of powers of two for
-  which every triple-logarithmic Fourier tail bound holds while the
-  averages fail to converge to the integral almost everywhere.
+  Mira Leung proves that no triple-logarithmic Fourier tail exponent
+  guarantees almost-everywhere convergence to the integral along all
+  lacunary sequences.
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-21T22:27:08Z
 ---
 
 ***
@@ -42,12 +42,18 @@ on the real part of the remaining blocks prevents cancellation. The
 argument at line 3344 obtains real part at least $100$ for arbitrarily
 late averages, excluding convergence to zero.
 
-**Read status.** Claims checked on 2026-12-20 against `Challenge.lean`,
+**Read status.** Proof verified for `Erdos996.erdos_996` by
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/replay_receipt|kernel replay]]
+and an independently
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/statement_fidelity/erdos_996/grade|graded statement review]]
+on 2026-12-21. The reading also covered `Challenge.lean`,
 `Solution.lean` and `Erdos996/Defs.lean`, with the final argument and
-selected steps of `Erdos996/Proof.lean`. The estimates were not verified
-independently and the development was not rebuilt or replayed here.
+selected steps of `Erdos996/Proof.lean`. The reviewed statement allows a
+different pair for each exponent and requires failure on a set of
+positive measure.
 
 ## Bears on
 
 - [[../wiki/problems/analysis/E0996/_index|Problem 996]] asks for one
-  absolute exponent. The same pair here is claimed to defeat every one.
+  absolute exponent. The theorem rules out each candidate. The claim
+  that the same pair defeats every exponent almost everywhere is stronger.

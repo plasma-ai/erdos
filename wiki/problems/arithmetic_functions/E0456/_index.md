@@ -2,15 +2,17 @@
 name: problems/arithmetic_functions/E0456
 title: Problem 456
 desc: |
-  Asks three questions comparing the least prime $p_n\equiv1\pmod{n}$ with the
-  least $m_n$ such that $n\mid\phi(m_n)$. A September 2026 forum claim answers
-  them no, no and yes, pending review.
+  David Turturean’s answers are no, no and yes. The two minima agree
+  on a set of positive lower density. The reconstructed proof gives
+  $\gg X/(\log X)^{55}$ uniqueness primes up to $X$.
 tags:
 - Number theory
-status: claimed
+parts: [strict_inequality, ratio, uniqueness_primes]
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T07:29:40Z
 ---
 
 # Problem 456
@@ -28,19 +30,13 @@ Is it true that $m_n<p_n$ for almost all $n$? Does $p_n/m_n\to \infty$ for
 almost all $n$? Are there infinitely many primes $p$ such that $p-1$ is the only
 $n$ for which $m_n=p$?
 
-**Status.** Claimed: David Turturean claims that the three questions have the
-answers no, no and yes. Bloom's catalog labeled the problem OPEN (page last
-edited 07 October 2025). The erdosproblems.com proof-claims tab carries one full
-proof claim, by David Turturean, submitted 2026-09-23 with an Overleaf write-up
-and a Lean repository. The claim names GPT-6-Astra Pro as the system used, with
-earlier work by ChatGPT-5.5-Pro and Claude. It answers the three questions no,
-no and yes, unconditionally. The argument goes through a positive lower density
-for the set of $n$ with $m_n=p_n$ and a lower bound of order $X/(\log X)^{55}$
-for the uniqueness primes up to $X$. An earlier manuscript by the same author,
-posted on 4 May 2026, answered the third question only under Dickson's
-conjecture. No referee or outside reviewer has accepted the argument, and the
-claim is recorded as pending on
-[[problems/arithmetic_functions/E0456/claims/2026_09_23_turturean|its claim page]].
+**Status.** The answers are **no, no and yes**. David Turturean's
+[[problems/arithmetic_functions/E0456/claims/2026_05_04_turturean|May theorem]]
+with the correction to (5.37) gives $m_n=p_n$ on a set of positive
+lower density. Plasma AI's reconstruction of
+[[problems/arithmetic_functions/E0456/claims/2026_09_23_turturean|Turturean's September outline]]
+gives his lower bound of $\gg X/(\log X)^{55}$ primes $p\le X$ with
+the required uniqueness property, without a prime-tuple conjecture.
 
 **Source.** [erdosproblems.com/456](https://www.erdosproblems.com/456), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #456,
@@ -60,29 +56,48 @@ attribute.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation).** With $p_n$ the least prime
-$\equiv1\pmod n$ and $m_n$ the least integer with $n\mid\phi(m_n)$: whether
-$m_n<p_n$ for almost all $n$, whether $p_n/m_n\to\infty$ for almost all
-$n$, and whether infinitely many primes $p$ have $p-1$ as the only $n$ with
-$m_n=p$. OPEN.
+**Strict inequality and ratio.** Turturean's
+[[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_1|Theorem 1.1]]
+gives at least $cx$ integers $n\le x$ with $m_n=p_n$ for some fixed
+$c>0$ and all large $x$. Removing any set of natural density zero
+leaves at least $cx-o(x)$ such integers through $x$. Each violates
+$m_n<p_n$ and has $p_n/m_n=1$. Thus the ratio fails to tend to
+infinity even in density. These deductions are
+[[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/corollary_1_2|Corollary 1.2]].
+The corrected upper limit $(\log(2X))^\delta$ in (5.37) covers the
+whole interval $X<e\le2X$. The proof needs no limiting density for
+the equality set.
 
-**Standing.** One pending full claim, by David Turturean (2026-09-23;
-[[problems/arithmetic_functions/E0456/claims/2026_09_23_turturean|claim page]]):
-the answers no, no and yes, through a positive lower density for
-$\{n:m_n=p_n\}$ and a lower bound of order $X/(\log X)^{55}$ for the
-uniqueness primes up to $X$. Turturean's earlier manuscript of 4 May 2026, which
-answers the first two questions no
-([[problems/arithmetic_functions/E0456/claims/2026_05_04_turturean|claim page]]),
-is a pending partial claim. No referee, outside reviewer or the
-erdosproblems.com curator has accepted either argument, so the derived standing
-is `claimed` and the mathematical standing is unsettled.
+**Uniqueness primes.** The May manuscript's
+[[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_4|Theorem 1.4]]
+shows that if $\ell,2\ell+1,8\ell+1$ are prime then $8\ell+1$ has
+the required uniqueness property. Infinitude along this family assumes
+Dickson's conjecture for these three forms.
 
-**Search scope.** The erdosproblems.com page, its comments and its
-proof-claims thread (one claim, no comments), the formal-conjectures
-statement file, the community database (which lists the problem as open with
-its statement formalized, as of its last update on 2026-06-07) and the
-claimant's two manuscripts, the earlier one through its library card; no
-other literature search was made.
+In the unconditional argument, the
+[[problems/arithmetic_functions/E0456/claims/evidence/verify/uniqueness_primes/_index|reconstructed proof]]
+finds $\gg X/(\log X)^{55}$ distinct composite $n$ in $(X,2X]$ for
+which at least two of the values $36^j n+1$, $1\le j\le54$, are prime.
+Every prime factor of $n$ exceeds $(\log X)^{60}$.
+Take the larger prime $p$ of one pair for each $n$. A given $p$ can
+arise at most 54 times. For $r=2,3$ explicit totient identities using
+the smaller prime give $m_{(p-1)/r}<p$.
+
+By the [[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/lemma_2_3|maximal-divisor criterion]],
+a failure of uniqueness therefore gives some prime $r\mid n$ with
+$m_{(p-1)/r}=p$. The indices $(p-1)/r$ for distinct failures are
+distinct and at most $2\cdot36^{54}X/(\log X)^{60}$. This loss is
+of smaller order than the number of candidates. Taking
+$X=(Y-1)/(2\cdot36^{54})$ gives $\gg Y/(\log Y)^{55}$ uniqueness
+primes through every sufficiently large real $Y$.
+
+**Search scope.** The recorded search covered the erdosproblems.com
+page (label OPEN, last edited 7 October 2025), comments and proof-claims
+thread, the formal-conjectures statement, the community database
+(listed as open with a formalized statement on 7 June 2026) and
+Turturean's postings. The written proofs examined were the corrected
+May argument and the reconstruction from the public September outline.
+The September manuscript was inaccessible.
 
 ## Known Results
 
@@ -95,13 +110,11 @@ other literature search was made.
   commentary).
 - van Doorn observes in the erdosproblems.com comments that $n=2^{2k+1}$ with
   $k\ge1$ gives $m_n\le2n$ and $p_n\ge2n+1$, so $m_n<p_n$ along that sequence.
-- Pending: Turturean's claim above. Their earlier manuscript of 4 May 2026
-  ([[problems/arithmetic_functions/E0456/claims/2026_05_04_turturean|claim page]];
-  [[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/_index|card]])
-  proves the positive-density theorem and the first two answers (its Theorem
-  1.1 and Corollary 1.2) and answers the third question only under Dickson's
-  conjecture for the triple $t,2t+1,8t+1$ (its Theorem 1.4); the claim of
-  2026-09-23 removes that hypothesis.
+- The [[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/lemma_2_3|maximal-divisor criterion]]
+  of Turturean gives a finite test for one prime $p=M+1$, $M\ge2$.
+  It is a uniqueness prime exactly when $m_{M/r}\le M$ for every
+  prime divisor $r$ of $M$.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -116,5 +129,10 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_1|turturean_2026_positive_density_equality_set_erdos_problem / theorem_1_1]]
 - [[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_4|turturean_2026_positive_density_equality_set_erdos_problem / theorem_1_4]]
 - [[../library/divisors/erdos_1979_unconventional_problems_number_theory_asterisque/_index|erdos_1979_unconventional_problems_number_theory_asterisque]]
+- [[../library/integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/_index|polymath_2014_variants_selberg_sieve_bounded_intervals_containing]]
+- [[../library/integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/prime_number_theorem_p78|polymath_2014_variants_selberg_sieve_bounded_intervals_containing / prime_number_theorem_p78]]
+- [[../library/integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/theorem_23_vii|polymath_2014_variants_selberg_sieve_bounded_intervals_containing / theorem_23_vii]]
+- [[../library/primes/maynard_2015_small_gaps_between_primes/_index|maynard_2015_small_gaps_between_primes]]
+- [[../library/primes/maynard_2015_small_gaps_between_primes/bombieri_vinogradov|maynard_2015_small_gaps_between_primes / bombieri_vinogradov]]
 
 <!-- END problem library links -->

@@ -2,23 +2,23 @@
 name: problems/unit_fractions/E0289
 title: Problem 289
 desc: |
-  Asks whether, for every large $k$, one can write $1$ as the sum of $1/n$ over
-  $k$ distinct integer intervals, none overlapping or adjacent and each of
-  length at least $2$.
+  For every sufficiently large $k$, Cambie, Land and Tang construct $k$
+  separated intervals of two to four integers with reciprocal sum one.
 tags:
 - Number theory
 - Unit fractions
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # Problem 289
 
 [[problems/unit_fractions/_index|..]]
 
-[[problems/unit_fractions/E0289/claims/_index|claims/]]: The 4 claim pages of Problem 289, one per claimant's result; the problem's standing derives from them.
+[[problems/unit_fractions/E0289/claims/_index|claims/]]: The 5 claim pages of Problem 289, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -35,31 +35,15 @@ edited 22 September 2025). An interval is a set of consecutive positive integers
 $\{a,a+1,\ldots,b\}$, and $|I_i|\ge2$ means $b>a$; two intervals are adjacent
 when their union is again an interval, so "distinct, not overlapping or
 adjacent" asks for $k$ blocks separated by at least one integer. The question is
-for all sufficiently large $k$. The monograph's wording (below) asks only for
-$k$ blocks of length at least two, with no separation; the erdosproblems.com
-commentary explains the added condition, and the two readings have different
-status: the unrestricted one is answered in the erdosproblems.com discussion,
-the restricted one is the problem.
+for all sufficiently large $k$. The monograph [ErGr80, p. 34] requires
+length at least two and omits the separation condition. The Statement
+includes it.
 
-**Status.** Claimed: four pending full proof claims assert the restricted
-statement. Three are on the erdosproblems.com proof-claim tab, dated 4
-September, 7 September and 26 September 2026
-([[problems/unit_fractions/E0289/claims/2026_09_04_land|Land]],
-[[problems/unit_fractions/E0289/claims/2026_09_07_tang|Tang]],
-[[problems/unit_fractions/E0289/claims/2026_09_26_budden|Budden]]). Each
-declares AI assistance, and each asserts a form stronger than the restricted
-statement. The fourth is a Lean 4 proof of the statement by the LEAP prover
-agent, posted 1 October 2026 and linked by formal-conjectures since 7 October
-2026 ([[problems/unit_fractions/E0289/claims/2026_10_01_leap|LEAP]]). None is
-accepted by erdosproblems.com, a referee or a named mathematician. No build or
-review of any of them is recorded. The erdosproblems.com label was OPEN, and the
-page, accessed 2026-10-07, was last edited 22 September 2025. Bloom's catalog
-marked the problem as not resolvable by a finite computation. No proof, disproof
-or accepted resolution of the restricted statement was found in the search dated
-2026-09-17 UTC whose scope the Current assessment records. The unrestricted
-variant, in which intervals may repeat or overlap, is settled affirmatively by
-an argument in the erdosproblems.com discussion (Kovač, September 2025). The
-erdosproblems.com commentary adopts that argument.
+**Status.** Yes.
+[[problems/unit_fractions/E0289/claims/2026_09_13_cambie_land_tang|Cambie, Land and Tang]]
+prove the separated form [CLT26, Theorem 1]. They use intervals with
+two, three or four elements. All intervals of size three or four come
+from a single finite set independent of $k$.
 
 **Source.** [erdosproblems.com/289](https://www.erdosproblems.com/289),
 accessed 2026-09-17: the problem page (OPEN, marked as not resolvable by a
@@ -72,6 +56,10 @@ erdosproblems.com thanks Vjekoslav Kovač. Cite as: T. F. Bloom, Erdős Problem
 
 **References.**
 
+- [CLT26] S. Cambie, J. Land and Y. Tang,
+  [[../library/unit_fractions/cambie_2026_separated_intervals_with_reciprocal_sum_one/_index|Separated intervals with reciprocal sum one]],
+  manuscript in [Zenodo release v2.0-clt-certificate](https://doi.org/10.5281/zenodo.22731916),
+  13 September 2026, Theorem 1, p. 1.
 - [ErGr80] Erdős, P. and Graham, R. L., Old and new problems and results
   in combinatorial number theory. Monographies de L'Enseignement
   Mathématique 28, Université de Genève (1980), p. 34 (erdosproblems.com gives
@@ -91,7 +79,7 @@ erdosproblems.com thanks Vjekoslav Kovač. Cite as: T. F. Bloom, Erdős Problem
   of the monograph (library card) is the van der Waerden chapter and
   contains no unit-fraction passage; the passage is in the 1980 monograph.
 
-**Formalization.** Statement only. The file
+**Formalization.** The file
 [`ErdosProblems/289.lean`](https://github.com/google-deepmind/formal-conjectures/blob/cbee53b0ccb3bacf2d9e9b2bf2eea493a373b22c/FormalConjectures/ErdosProblems/289.lean)
 of formal-conjectures at the linked commit (main on 2026-09-17) declares
 `erdos_289 : answer(sorry) ↔ (∀ᶠ k : ℕ in atTop, ∃ I : Fin k → ℕ × ℕ, (∀ i, (I
@@ -103,18 +91,30 @@ had asked for the change from the unrestricted one). The community database
 (accessed 2026-09-17) records the statement as formalized since 31 August 2025
 and no formal proof. A commit of 7 October 2026 (pull request 6781, opened 1
 October 2026) changed the file's category to `research solved` with
-`answer(True)` and added a `formal_proof` attribute pointing to a complete
-Lean 4 proof of the same statement in a fork of the repository, produced by
-the LEAP prover agent; its docstring says that the proof follows a path
-independent of the solutions on the erdosproblems.com proof-claim tab. That
-proof is the pending claim
-[[problems/unit_fractions/E0289/claims/2026_10_01_leap|LEAP 2026]]. No build
-or review of either file is recorded.
+`answer(True)` and added a `formal_proof` attribute pointing to
+[[problems/unit_fractions/E0289/claims/2026_10_01_leap|LEAP's claimed Lean proof]]
+in a fork. The docstring describes it as independent of the forum
+solutions. The release containing [CLT26] lists separate formalizations
+of Land's individual result and the joint theorem. The answer here
+rests on the written joint proof.
 
 ## Current assessment
 
+**The separated construction.** In
+[[../library/unit_fractions/cambie_2026_separated_intervals_with_reciprocal_sum_one/theorem_1|Theorem 1]]
+the authors prescribe both the number of intervals and the fractional
+part of the sum. They begin with a finite family of choices. Extending
+certain pairs to triples adjusts the sum without changing the count.
+At each subsequent prime power they add only pairs of consecutive
+integers. Some pairs adjust the residue and others extend the range
+of counts. The ranges overlap and their right endpoints tend to
+infinity. At every sufficiently large count the construction can
+therefore realize residue zero while keeping the sum strictly between
+zero and two. This forces the sum to be one. A missing integer between
+successive blocks gives exactly the separation required here.
+
 **The question (erdosproblems.com formulation, accessed 2026-09-17).** The
-statement above; OPEN; last edited 22 September 2025. The commentary says that
+catalog labeled the problem OPEN up to 6 October 2026. The commentary says that
 the monograph posed the question without requiring the intervals to be distinct,
 non-overlapping and non-adjacent, that Kovač's comment gives a short argument
 for that unrestricted form, and that the restriction was most likely intended
@@ -185,74 +185,20 @@ as a whole. No derivation of the sets is printed.
 Hahn's original proposal (Monthly 85 (1978), p. 47) is not held in the
 library; its text is known as reprinted with the solution.
 
-**Claims.** Four full proof claims, each with its own page: three on the
-erdosproblems.com proof-claim tab, whose standing notice says that listing a
-claim implies no examination, and one Lean 4 proof linked by formal-conjectures.
-None is accepted by erdosproblems.com, a referee or a named mathematician, and
-no build or review of any of them is recorded.
+**Other results claimed.** Before the joint release,
+[[problems/unit_fractions/E0289/claims/2026_09_04_land|Johan Land]]
+and [[problems/unit_fractions/E0289/claims/2026_09_07_tang|Yuren Tang]]
+posted individual claims on 4 and 7 September 2026 respectively.
+Tang reports completing the manuscript in mid-August. Both claim that
+sizes two and three alone suffice. Land also requires all denominators
+to lie in $[1,20k]$. The joint paper credits GPT-6 with simplifying
+these two arguments. Its theorem allows size four and supplies no
+$20k$ bound. On 26 September
+[[problems/unit_fractions/E0289/claims/2026_09_26_budden|David Budden with PingYou]]
+claimed a result for every positive rational with intervals of size
+two or three and prescribed lower bounds on placement and separation.
 
-- [[problems/unit_fractions/E0289/claims/2026_09_04_land|Johan Land, 4 September 2026]]:
-  intervals of two or three consecutive integers inside $[1,20k]$, separated
-  by at least one integer, with reciprocal sum $1$ for all large $k$, by an
-  absorption argument; a PDF manuscript and a Lean repository (head commit of
-  13 September 2026) that the claimant says compiles under the three standard
-  axioms, of which no build is recorded; AI systems named on the page.
-- [[problems/unit_fractions/E0289/claims/2026_09_07_tang|Yuren Tang, 7 September 2026]]:
-  the stronger form with every interval of two or three elements, through
-  residue transfer along a torsion filtration, the Dias da Silva--Hamidoune
-  theorem and Haxell's independent-transversal theorem; a manuscript at the
-  repository's tag v1.0.0 (7 September 2026), an exact-arithmetic verifier and
-  a formalization in progress; AI systems named on the page. Its author states
-  in the first claim's thread that the manuscript was complete in mid-August
-  2026.
-- [[problems/unit_fractions/E0289/claims/2026_09_26_budden|David Budden with the system PingYou, 26 September 2026]]:
-  every positive rational as a reciprocal sum over exactly $k$ intervals of
-  two or three elements for large $k$, with free placement and separation; its
-  only manuscript link returned HTTP 404 on 2026-10-07, and the promised Lean
-  had not appeared by that date.
-- [[problems/unit_fractions/E0289/claims/2026_10_01_leap|the LEAP prover agent, 1 October 2026]]:
-  a complete Lean 4 proof of the formal-conjectures statement, in a fork of
-  that repository, which the main repository's file has linked as its
-  `formal_proof` since 7 October 2026 while marking the problem
-  `research solved`; the file's docstring credits the LEAP prover agent and
-  says the proof is independent of the forum claims; no build is recorded.
-
-A comment of 26 September 2026 under the third claim says that its author
-proposed a shorter solution to the first two authors and intends a short
-paper; that is a thread remark without a manuscript and has no page. The four
-claims derive the standing claimed, claim proved, in the frontmatter; the
-erdosproblems.com label was OPEN.
-
-**Search scope (2026-09-17 UTC).** The problem, discussion and proof-claim
-pages; the community database record; the formal-conjectures
-file at the pinned commit; the GitHub API for the two claim repositories
-(head commits only); arXiv API searches for abstracts naming reciprocals of
-consecutive integers and intervals (one unrelated record) and for "Erdős
-problem" with unit fractions (none); the monograph's p. 34 and
-bibliography; the DOI of the Monthly solution (its landing page did
-not serve the article on 2026-09-17). Not searched: MathSciNet, zbMATH, Google Scholar, X, the
-Monthly's own archive. Nothing found resolves the restricted question.
-
-**Remaining gaps.** (1) The cited example's source, the Monthly solution,
-has its authorship and wording recorded above; Hahn's proposal page
-(Monthly 85 (1978), p. 47) is not held, and its text is known
-only as reprinted with the solution. (2) The four proof claims are
-unreviewed; their pages record their postings, one manuscript link does not
-resolve, and no Lean file among them is built. (3) The monograph's p. 34
-passage is the problem's only printed source, carried on the monograph card;
-the 1979 advance chapter has none. (4) No source proves or disproves the
-restricted statement with accepted evidence; there is nothing to compile.
-
-## Progress and known results
-
-Nothing about the restricted statement is accepted; the four pending proof
-claims are recorded under Claims above. Known: the unrestricted
-variant holds for all large $k$ (erdosproblems.com commentary, Kovač 2025); the
-integer $2$ has a five-interval separated representation and a six-interval one
-with every block of length two
-([[../library/unit_fractions/montgomery_1979_solution_problem_e2689_egyptian_fractions/solution_p224|Montgomery's solution to E2689]],
-Monthly 1979; arithmetic checked); the sum of
-the reciprocals of two or more
+**Small counts.** The sum of the reciprocals of two or more
 consecutive integers is never an integer (the monograph, p. 33, citing
 Theisinger, Kürschák and Erdős), so $k\ge2$ is forced. The two-interval
 integrality question is [[problems/unit_fractions/E0288/_index|Problem 288]].
@@ -264,6 +210,8 @@ These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
 - [[../library/number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
+- [[../library/unit_fractions/cambie_2026_separated_intervals_with_reciprocal_sum_one/_index|cambie_2026_separated_intervals_with_reciprocal_sum_one]]
+- [[../library/unit_fractions/cambie_2026_separated_intervals_with_reciprocal_sum_one/theorem_1|cambie_2026_separated_intervals_with_reciprocal_sum_one / theorem_1]]
 - [[../library/unit_fractions/montgomery_1979_solution_problem_e2689_egyptian_fractions/_index|montgomery_1979_solution_problem_e2689_egyptian_fractions]]
 - [[../library/unit_fractions/montgomery_1979_solution_problem_e2689_egyptian_fractions/solution_p224|montgomery_1979_solution_problem_e2689_egyptian_fractions / solution_p224]]
 

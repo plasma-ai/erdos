@@ -2,16 +2,16 @@
 name: problems/extremal_graph_theory/E0816
 title: Problem 816
 desc: |
-  Asks whether a graph with $2n+1$ vertices and $n^2+n+1$ edges has two vertices
-  of equal degree joined by a path of length $3$, corrected to $n\ge2$ since
-  $n=1$ (the triangle) fails. Proved for $n\ge600$ by Chen and Ma; claimed for
-  every $n\ge2$ by Liu and Zeng.
+  For $n\ge2$, does every graph with $2n+1$ vertices and $n^2+n+1$ edges
+  have two vertices of equal degree joined by a path of length three?
+  Liu and Zeng prove that it does and identify the unique extremal graph.
 tags:
 - Graph theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # Problem 816
@@ -78,23 +78,12 @@ that reading contradicts the erdosproblems.com remark that $K_{n,n+1}$ shows
 $n^2+n$ edges do not suffice, since two same-side vertices of $K_{n,n+1}$ are
 joined by a two-edge path; so it is not erdosproblems.com's.
 
-**Status.** Claimed: Liu and Zeng's preprint [LiZe25] claims the whole modified
-Statement, for every $n\ge2$, and the range $3\le n\le599$ rests on it alone.
-The erdosproblems.com label was PROVED, resting on the commentary's credit to
-[ChMa25], whose theorem needs $n\ge600$. The modified Statement is proved for
-$n\ge600$ by Theorem 2 of [ChMa25] (J. Combin. Theory Ser. B 179 (2026), 1--18;
-refereed; cited from arXiv v1). The theorem proves it in a stronger form:
-$K_{n,n+1}$ is the only graph with $2n+1$ vertices and at least $n^2+n$ edges
-without such a pair. It is recorded as an accepted partial claim on
-[[problems/extremal_graph_theory/E0816/claims/2025_03_25_chen_ma|Chen and Ma's claim page]].
-The preprint [LiZe25] (arXiv:2505.00523v2, August 2025) states the same theorem
-for every $n\ge2$ (its Theorem 1.3). That is the whole modified Statement, and
-the preprint presents it as resolving the question completely. No journal record
-and no independent review of it was found on 2026-09-18, and its proof (pp.
-2--14) is unread. It is recorded as the pending full claim on
-[[problems/extremal_graph_theory/E0816/claims/2025_05_01_liu_zeng|Liu and Zeng's claim page]].
-The case $n=2$ is also checked by hand below. The erdosproblems.com wording,
-which also admits $n=1$, fails there (see Notes).
+**Status.** Yes for every $n\ge2$.
+[[problems/extremal_graph_theory/E0816/claims/2025_05_01_liu_zeng|Liu and Zeng]]
+prove that among graphs with $2n+1$ vertices and at least $n^2+n$ edges,
+only $K_{n,n+1}$ avoids a three-edge path between equal-degree vertices.
+[[problems/extremal_graph_theory/E0816/claims/2025_03_25_chen_ma|Chen and Ma]]
+proved this for $n\ge600$. The triangle rules out $n=1$.
 
 **Source.** [erdosproblems.com/816](https://www.erdosproblems.com/816),
 accessed 2026-09-18: the problem page (PROVED, with the
@@ -167,18 +156,33 @@ updated on 31 August 2025, and as formalized, an entry last updated on
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation, accessed 2026-09-18).** The
-statement above; PROVED; no last-edited date; source keys [ChMa25], [Er91]. The
-commentary attributes the problem to Erdős and Hajnal, notes that $K_{n,n+1}$
-shows the edge count $n^2+n$ does not suffice, and credits [ChMa25] with the
-proof, in the stronger form that for $n\ge600$ every graph with $2n+1$ vertices
-and at least $n^2+n$ edges other than $K_{n,n+1}$ contains such a pair. The
-discussion thread and the proof-claim tab are empty. The community database
-lists the problem as proved and formalized (see Formalization). [ChMa25] state
-Erdős's question (p. 1) as "Problem 1 (Erdős-Hajnal, [4]). Is it true that every
-$(2n+1)$-vertex graph with $n^2+n+1$ edges contains two vertices of the same
-degree that are joined by a path of length three?", the erdosproblems.com
-question in other words.
+**The threshold.** A three-edge path uses four distinct vertices.
+Its endpoints must have the same degree in the full graph, and chords
+are allowed. The triangle is too small, which explains the restriction
+$n\ge2$. In $K_{n,n+1}$, odd paths cross between parts of degrees $n+1$
+and $n$. This gives $n(n+1)$ edges without the required path.
+[[../library/extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_3|Liu and Zeng, Theorem 1.3]]
+shows that this example is unique up to isomorphism and that every
+larger edge count forces the path. In particular the exact edge count
+in the modified Statement suffices. Adding edges can destroy the
+property. A four-vertex path with an isolated vertex has both ends of
+the path of degree 1. Completing the alternating parts to $K_{2,3}$
+with the isolate on the larger side removes every such pair.
+
+**The proof.** Suppose a graph with at least $n(n+1)$ edges avoids
+such paths. Take two vertices of the largest repeated degree $\beta$.
+If $\beta\ge n+1$ and the two vertices are nonadjacent, excluding
+possible middle edges forces at least $n^2$ missing edges. Equality
+gives the two parts of $K_{n,n+1}$. An adjacent pair of degree
+$\beta\ge n+1$ leads to a forbidden path. If $\beta\le n$ and $n\ge5$,
+Liu and Zeng use a degree estimate from the proof of
+[[../library/extremal_graph_theory/chen_2025_problem_erdos_hajnal_paths_equal_degree/theorem_2|Chen and Ma, Theorem 2]].
+It forces the maximum degree to be $n+1$. Only one vertex can attain
+it, so the degree sum is at most $2n^2+n+1<2n(n+1)$. Separate degree
+counts exclude $\beta\le n$ for $n=2,3,4$. The
+[[../library/extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/theorem_1_3|proof details]]
+give the local corrections to the counts, the hypotheses of the small
+cases and the extension of the degree estimate to $n=5$.
 
 **The small cases (authored checks).** The reading: a path of length $3$ has
 three edges, as fixed in the Notes.
@@ -201,48 +205,12 @@ three edges, as fixed in the Notes.
   of length $3$. So the modified Statement holds at $n=2$; under the two-edge
   reading it holds too (in each graph the named pair has a common neighbor).
 
-**Status-defining source (claims checked).**
-[[../library/extremal_graph_theory/chen_2025_problem_erdos_hajnal_paths_equal_degree/theorem_2|Theorem 2 of Chen and Ma]]
-reads, as printed on p. 2 of arXiv v1: "Let $n\ge600$. The unique
-$(2n+1)$-vertex graph with at least $n^2+n$ edges, that does not contain two
-vertices of the same degree joined by a path of length three, is the complete
-bipartite graph $K_{n,n+1}$." Hence for $n\ge600$ every graph with $2n+1$
-vertices and at least $n^2+n+1$ edges contains such a pair: the modified
-Statement for those $n$, in the "at least" form, which the paper points out is
-stronger because the property is not monotone (p. 2). In the paper's notation
-$p_3(2n+1)=n^2+n$ for $n\ge600$ (p. 13), and Theorem 3 (p. 2) gives the
-even-order analog, $K_{n-1,n+1}$ unique with at least $n^2-1$ edges for large
-$n$. Proof structure (pp. 2--11, read for structure only): with $\Delta$ the
-maximum degree and $\beta$ the largest degree taken twice, Lemma 4 separates the
-degrees of neighbors with two common neighbors, Lemma 5 gives $\beta\ge\Delta-1$
-or $\Delta\le n+1$, Lemma 6 bounds $\Delta<n+\sqrt{2n}+\frac32$ from above,
-Lemma 7 finds $\frac n2+1$ vertices of distinct degrees using a triangle
-(Mantel's theorem), and Lemma 8 bounds $\Delta>\frac{17}{16}n$ from below;
-together $\frac{17}{16}n<n+\sqrt{2n}+\frac32$ forces $n\le558$, against
-$n\ge600$. The authors say (p. 11) that a more careful estimate in Lemma 8
-"would reduce this bound to below $150$". Acceptance evidence: the Journal of
-Combinatorial Theory, Series B is refereed; the Crossref record gives volume 179
-(July 2026), pages 1--18. The journal text was not compared with the preprint,
-so the published constant was not compared with the preprint's $600$. Read
-depth: claims checked for Problem 1, Theorems 2 and 3 and the non-monotonicity
-remark (pp. 1--2) and for Definition 1, Theorems 12--13, Conjecture 14 and
-Problem 15 (pp. 13--15); the proof of Theorem 2 was read for structure and not
-checked.
-
-**The range $2\le n\le599$ (a preprint, and one case checked).** Theorem 1.3 of
-[LiZe25], as printed on p. 1 of arXiv:2505.00523v2, the edition on its card:
-"Let $n\ge2$. The unique $(2n+1)$-vertex graph with at least $n^2+n$ edges, that
-does not contain two vertices of the same degree joined by a path of length
-three, is the complete bipartite graph $K_{n,n+1}$." It implies the modified
-Statement for every $n\ge2$, and the paper's concluding remarks (p. 10) say that
-it and Chen and Ma's result "resolve the question of Erdős and Hajnal
-completely". The paper says its method "is different and useful for graphs with
-large equal degrees" (p. 1) and gives the even-order analog for $n\ge3$ (Theorem
-1.5, p. 2). It is a preprint: no journal record was found in the Crossref and
-Semantic Scholar queries of 2026-09-18, it is not cited by erdosproblems.com,
-and its proof (Sections 2--3 and the appendix, pp. 2--14) was not read; it is
-the pending full claim, with that qualification. Independently of it, the case
-$n=2$ is checked above; the cases $3\le n\le599$ rest on the preprint alone.
+**Earlier result.** The erdosproblems.com commentary credits [ChMa25].
+Their Theorem 2 proves the classification for $n\ge600$ by deriving
+incompatible upper and lower bounds for the maximum degree in any
+counterexample. Theorem 1.3 of [LiZe25] covers all $n\ge2$, including
+the range $2\le n\le599$. The even-order versions in [ChMa25],
+Theorem 3, and [LiZe25], Theorem 1.5, are separate questions.
 
 **Extensions, as leads (abstracts only; not the statement).**
 [ChMa25] define $p_\ell(m)$ for every path length $\ell$ (Definition 1,
@@ -257,53 +225,11 @@ no such pair (for $\ell=2$ [ChMa25] note, p. 14, that it is not unique);
 [AABPT26] states the asymptotic density $\frac12+o(1)$ for every fixed $\ell$.
 None was read beyond its abstract, and none bears on the statement.
 
-**Search scope.** On 2026-09-18 none of the routes below showed a dispute of
-Theorem 2 or a proof claim, and none showed a source stating the problem for
-$n=1$; the formal-conjectures statement file (added 2026-09-20) and the
-Lean development described under Formalization (commit of 15 September 2026)
-record the $n=1$ exception and state the problem for $n\ge2$.
-
-- erdosproblems.com: problem page, discussion thread and proof-claim tab; the
-  formal-conjectures directory listing (no file 816 on 2026-09-18); the
-  community database record (2026-09-18).
-- arXiv API: the record of 2503.19569 (v1 only, no journal reference); the
-  search `(abs:"equal degree" OR abs:"equal-degree" OR abs:"same degree") AND
-  abs:path AND abs:Hajnal` (five records: [ChMa25], [LiZe25], [LiZe26],
-  [ZWL26], [CLZ26]); the records of the five leads named above.
-- Crossref: a bibliographic query for the title of [ChMa25] (the JCTB record
-  above); no record for [LiZe25].
-- Semantic Scholar: the citation lists of [ChMa25] by arXiv identifier (one
-  record, [LiZe25]) and by DOI (four records: [LiZe26], [ZWL26], [AABPT26],
-  [CLZ26]).
-- [ChMa25], at the depth stated above; [LiZe25] (v2, on its card) at its
-  statements.
-
-Not searched: MathSciNet, zbMATH, Google Scholar, X. Not read: [Er91]; the
-journal version of [ChMa25].
-
-**Remaining gaps.** (1) The modified Statement rests on the corpus's own
-exclusion of $n=1$ (see Notes); a text of Erdős's that states the range would
-replace it. (2) [Er91] was not read; Erdős's own wording and the attribution to
-Hajnal rest on [ChMa25], [LiZe25] and erdosproblems.com. (3) The range
-$3\le n\le599$ rests on an unrefereed preprint whose proof was not read;
-reopening condition for the qualification: a refereed version or an independent
-check of [LiZe25], or a read of the published [ChMa25] if its constant is lower.
-(4) Proof coverage is statements and structure only. (5) The journal version of
-[ChMa25] was not compared with arXiv v1.
-
-## Known results
-
-- [[../library/extremal_graph_theory/chen_2025_problem_erdos_hajnal_paths_equal_degree/theorem_2|Chen--Ma, Theorem 2]]
-  (2026, refereed; cited from arXiv v1): for $n\ge600$, $K_{n,n+1}$ is the
-  unique $(2n+1)$-vertex graph with at least $n^2+n$ edges and no two
-  equal-degree vertices joined by a path of length $3$; the modified
-  Statement for $n\ge600$.
-- [LiZe25], Theorem 1.3 (preprint, 2025): the same for every $n\ge2$, the whole
-  modified Statement; a pending claim.
-- The checks above: the erdosproblems.com wording fails at $n=1$; the modified
-  Statement holds at $n=2$ (four graphs).
-- Chen--Ma, Theorem 3, Theorems 12--13, Conjecture 14, Problem 15, and the
-  2026 preprints on other path lengths: variants, not the statement.
+**Sources.** The 2026-09-18 search covered erdosproblems.com, the
+community database, formal-conjectures, arXiv, Crossref and Semantic
+Scholar. The attribution to Erdős and Hajnal rests on erdosproblems.com
+and the two papers' statements of the question. The original [Er91]
+and the journal version of [ChMa25] were not compared with those texts.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

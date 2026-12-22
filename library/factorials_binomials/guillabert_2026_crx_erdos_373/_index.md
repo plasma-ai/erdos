@@ -2,32 +2,38 @@
 name: factorials_binomials/guillabert_2026_crx_erdos_373
 title: "Guillabert, crx-erdos-373 (2026): Erdős Problem #373, Lean 4 proof"
 desc: |
-  A Lean 4 repository by M. Guillabert, first commit dated 12 December 2026,
-  that states with no hypothesis, in the Formal Conjectures form, that
-  n! = a_1!...a_k! with n - 1 > a_1 >= ... >= a_k >= 2 has finitely many
-  solutions, from OpenAI's Lean abc theorem in its constant form. Its default
-  branch lacks two OpenAI modules the proof imports; read as text, not built.
+  Max Guillabert's Lean proof uses OpenAI's abc theorem in its constant
+  form to show that $n!=a_1!\cdots a_k!$ has only finitely many solutions
+  with $n-1>a_1\ge\cdots\ge a_k\ge2$.
 license: Apache-2.0
 created: 2026-12-19T00:25:48Z
-updated: 2026-12-20T03:10:44Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 # Guillabert, crx-erdos-373 (2026): Erdős Problem #373, Lean 4 proof
 
 [[factorials_binomials/_index|..]]
 
-[[factorials_binomials/guillabert_2026_crx_erdos_373/erdos_373|erdos_373]]: A Lean theorem with no hypothesis, in the Formal Conjectures form, that
-n! = a_1!...a_k! with n - 1 > a_1 >= ... >= a_k >= 2 has only finitely many
-solutions, derived from OpenAI's Lean abc theorem in its constant form. The
-default branch lacks two OpenAI modules the proof imports; the second branch
-has them. Read as text and not built here.
+[[factorials_binomials/guillabert_2026_crx_erdos_373/erdos_373|erdos_373]]: Guillabert proves in Lean that $n!=a_1!\cdots a_k!$ with
+$n-1>a_1\ge\cdots\ge a_k\ge2$ has only finitely many solutions across
+all lengths $k$.
+
+[[factorials_binomials/guillabert_2026_crx_erdos_373/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 373.
 
 ***
 
-Max Guillabert, *Erdős Problem #373: Lean 4 proof*, the Lean 4 repository
-[max-otc/crx-erdos-373](https://github.com/max-otc/crx-erdos-373), read on its
-default branch at commit `4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557`, dated 13
-December 2026 (09:06 UTC), and on a second branch at commit
+Max Guillabert, *Erdős Problem #373: Lean 4 proof*,
+[max-otc/crx-erdos-373](https://github.com/max-otc/crx-erdos-373/tree/1116a2d9f6534135f84ab15e071672bff5fffb90),
+revision of 12 December 2026 on Lean `v4.35.0-rc2`, registered as
+[PALOMAR-2026-12-15-000036 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000036&version=1).
+The [archive](evidence/assets/erdos_373_formalization.tar.gz) holds the
+entire registered tree, including the port of OpenAI's abc proof under
+`OAI/` and its license. The [replay script](evidence/util/replay.sh)
+fetches the pinned dependencies and checks the proof offline.
+
+**Other versions.** The comparison below covers the default branch at
+commit `4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557`, dated 13
+December 2026 (09:06 UTC), and a second branch at commit
 `bac5a8b7c870c7a12cd328f52ecdd5ce203100dd`, dated 13 December 2026 (00:59
 UTC). The title is the heading of the README. The README is signed "Max
 Guillabert (CRX), 12 December 2026", the commits name Max Guillabert as their
@@ -35,8 +41,7 @@ author, the repository is held by the GitHub account max-otc, and
 `formalization.yaml` names Max Guillabert as author and maintainer. Its
 acknowledgements say that the research process was run by CRX, with a link to
 `crxfx.com`; the repository says nothing more about CRX, and that site was not
-read. Files and declarations named below are read at both commits unless one
-is named.
+read. The registered tree is the first commit on the second branch.
 
 **Dates.** The first commit is dated 12 December 2026 (21:02 UTC).
 GitHub's record of the repository, read on 2026-12-18, gives its creation
@@ -55,7 +60,7 @@ read on 2026-12-20, put the first commit on the public main branch at
 2026 (12:34 UTC). The files `Challenge.lean`,
 `Solution.lean` and `Derivations.lean` are the same in all four commits.
 
-**Standing.** Unrefereed, with no independent human review of the mathematics
+**Author and registry checks.** Unrefereed, with no independent human review
 found. `formalization.yaml` says that the proofs and the Lean development
 "were written by AI systems", Claude models with a port by Codex, in a
 research process run by CRX; it names the model `claude-opus-5-5` and the
@@ -69,8 +74,8 @@ branch says that the build behind that report was of "the same derivation, in
 a combined development", on Lean v4.34.1, and that this package cuts that
 development down to Problem 373; the second branch reports a build on Lean
 `v4.35.0-rc2`. These are the author's reports. The metadata of the second
-branch says that Palomar's Comparator check "follows submission". One outside
-check is reported, as that party's statement. The Palomar registry entry
+branch says that Palomar's Comparator check "follows submission".
+The Palomar registry entry
 PALOMAR-2026-12-15-000036, version 1, read on 2026-12-19, records the theorem
 `Erdos373.erdos_373` at the first commit of the second branch,
 `1116a2d9f6534135f84ab15e071672bff5fffb90`, on Lean `v4.35.0-rc2`, as verified
@@ -78,12 +83,12 @@ on 12 December 2026 (23:08 UTC) with the kernels `con-ron` and `nanoda`. An
 automated review of 13 December 2026 (02:47 UTC) has the outcome "neutral" and
 one warning: that the status "agent-reviewed" implies a separate review, which
 the notes do not describe. The entry was registered on 15 December 2026 (12:34
-UTC); it names no account and records the author as the responsible
-maintainer. Nothing was built or replayed here.
+UTC). It names no account and records the author as the responsible
+maintainer.
 
 **The statement and the proof.** `Challenge.lean` copies from Formal
 Conjectures' file `FormalConjectures/ErdosProblems/373.lean`, at the commit
-the README names, the set `Erdos373.S` and the theorem
+`formalization.yaml` names, the set `Erdos373.S` and the theorem
 `Erdos373.erdos_373 : S.Finite`, with `sorry`. `Solution.lean` defines the set
 again and proves the theorem by applying
 `AbcCond.Erdos373.erdos_373_of_abc`, of `Derivations.lean`, to OpenAI's
@@ -108,8 +113,8 @@ gives the statement and the steps.
 
 The one-line proof relies on Lean identifying two pairs of separately defined
 constants with the same bodies by unfolding: `AbcCond.radical` with OpenAI's
-`radical`, and `AbcCond.Erdos373.S` with `Erdos373.S`. A build would check
-this.
+`radical`, and `AbcCond.Erdos373.S` with `Erdos373.S`. The kernel replay
+covers this application.
 
 **The input from OpenAI.** The theorem used is
 `OAI.NumberTheory.ABC.abc.variants.lt_constant_mul`, stated beside `abc` in
@@ -117,9 +122,10 @@ this.
 [openai/math](https://github.com/openai/math) at the merge
 `0a7d702ba75db81ba09de7600adeefcd637588c1`, dated 12 December 2026 (17:28
 UTC); see the result page
-[[diophantine_problems/openai_2026_abc_conjecture_lean/abc|abc]]. The README
-says that `OAI/` is the import closure of `OAI.NumberTheory.ABC.Main`, 505
-files copied verbatim, and that `OAI/SHA256SUMS` lists them.
+[[diophantine_problems/openai_2026_abc_conjecture_lean/abc|abc]]. The
+default branch's README describes `OAI/` as the import closure of
+`OAI.NumberTheory.ABC.Main`, 505 files copied verbatim, and says that
+`OAI/SHA256SUMS` lists them.
 
 On the default branch the 505 Lean files of `OAI/` are identical with
 OpenAI's at that merge, but the closure needs 507. Two files are missing from
@@ -138,7 +144,7 @@ OpenAI's and four changed as `OAI/PATCHES.md` lists, for names that changed in
 Mathlib. The import closure of `Solution.lean` there, computed from the import
 lines, has 509 modules, all in the tree.
 
-**What it says is machine-checked.** On the default branch `lean-toolchain`
+**Build inputs.** On the default branch `lean-toolchain`
 pins `leanprover/lean4:v4.34.1` and `lakefile.toml` pins OpenAI's Mathlib
 revision, both OpenAI's own pins. On the second branch they are
 `leanprover/lean4:v4.35.0-rc2` and another Mathlib revision.
@@ -150,8 +156,7 @@ default branch and the 510 of the second found `sorry` once, in
 as part of the word "external", in seven files of `OAI/`; and none of
 `native_decide`, `unsafe`, `implemented_by`, `csimp` and `ofReduceBool`.
 `Derivations.lean` checks with `decide`, in an `example` that no theorem uses,
-that $16!=14!\,5!\,2!$ gives an element of the set. Nothing was built here: no
-kernel check, no axiom report and no Comparator run was made.
+that $16!=14!\,5!\,2!$ gives an element of the set.
 
 **Relation to the other work of the same week.** These records were read on
 2026-12-18. A commit date is the date its author recorded, not a date of
@@ -163,8 +168,8 @@ posting.
   abc, `OAI.NumberTheory.ABC.abc`; the record was created on 12 December 2026
   (19:51 UTC) and the
   first commit of the repository is dated 19:49 UTC that day. The two Lean
-  proofs are different texts and take different routes. The commit cited above
-  on the second branch cites Prizmic's conditional Palomar entry
+  proofs are different texts and take different routes. The commit of
+  13 December on the second branch cites Prizmic's conditional Palomar entry
   PALOMAR-2026-12-10-000029 as the same statement with abc as a hypothesis;
   neither README mentions Prizmic's unconditional theorem.
 - J. S. Hartley's preprint of 18 December 2026 credits Prizmic and max-otc with
@@ -175,37 +180,36 @@ posting.
   ([[../wiki/problems/factorials_binomials/E0373/claims/2007_11_01_luca|claim page]]),
   whom the README credits.
 
-**What it does not give.** No bound on the solutions and no list of them: the
-constant $K$ of the abc form it uses is not explicit. Nothing on Hickerson's
-conjecture that $16!=14!\,5!\,2!$ is the largest solution or on Surányi's that
-$10!=7!\,6!$ is the only nontrivial solution of $a!\,b!=n!$, both open in
-Formal Conjectures. No buildable tree on the default branch, as set out above.
+**Limits.** The constant $K$ is existential. The proof gives no explicit
+bound on $n$ or list of solutions. It leaves aside Hickerson's conjecture
+that $16!=14!\,5!\,2!$ is the largest solution and Surányi's that
+$10!=7!\,6!$ is the only nontrivial solution of $a!\,b!=n!$.
 
-**License.** The root `LICENSE`, read 2026-12-18 at both commits, is the text
-of the Apache License 2.0, with the template's copyright line left unfilled;
-the README says "Apache-2.0 (`LICENSE`)" and that the definitions and
-statements copied from Formal Conjectures are under its Apache-2.0 licence, and
-`formalization.yaml` names Apache-2.0. `OAI/LICENSE` is OpenAI's Apache License
-2.0. The term recorded is Apache-2.0.
+**License.** The registered revision's `LICENSE`, `formalization.yaml`
+and `OAI/LICENSE` give Apache-2.0 (read 22 December 2026). The README
+records the same license for the definitions and statements copied from
+Formal Conjectures.
 
-No file of this source is held. The Apache License 2.0 that the repository's
-`LICENSE` file states is open, but no file is held, and the card cites the
-commits it names above.
+**Read status.** Proof verified for `Erdos373.erdos_373` at the registered
+revision. The
+[[factorials_binomials/guillabert_2026_crx_erdos_373/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 covers all its dependencies, including the port of
+OpenAI's proof used here. The
+[[factorials_binomials/guillabert_2026_crx_erdos_373/evidence/verify/statement_fidelity/grade|graded statement review]]
+of that day identifies the target with finiteness across all tuple
+lengths. It gives no separate verdict on the abc statement.
 
-**Read status.** Claims checked for `Erdos373.erdos_373`, read at both commits
-against Formal Conjectures' statement file as read on 2026-12-18 and against
-OpenAI's `ABC/Main.lean` at the merge above. The README, `formalization.yaml`,
-`comparator.json`, `Challenge.lean` and `Solution.lean` were read in full, and
-`Derivations.lean` for its statements, its docstrings and the structure of its
-proof; no step of any proof was checked. The files of `OAI/` were compared
-with OpenAI's by content, not read, and the import closure was computed from
-their import lines.
+The comparison of the two 13 December revisions with Formal Conjectures
+and OpenAI's `ABC/Main.lean` was by reading. The README,
+`formalization.yaml`, `comparator.json`, `Challenge.lean` and `Solution.lean`
+were read in full, and `Derivations.lean` for its statements, docstrings
+and proof structure. The files of `OAI/` were compared with OpenAI's by
+content and the import closure was computed from their import lines.
 
 Source: <https://github.com/max-otc/crx-erdos-373>.
 
 **Bears on.**
 
-- [[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]]: states
-  that the equation has only finitely many solutions, with no hypothesis, as a
-  Lean theorem that rests on OpenAI's unrefereed Lean proof of abc; the tree
-  on the default branch lacks two of the OpenAI modules it imports.
+- [[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]].
+  The theorem proves finiteness with no hypothesis. It gives no explicit
+  upper bound for $n$.

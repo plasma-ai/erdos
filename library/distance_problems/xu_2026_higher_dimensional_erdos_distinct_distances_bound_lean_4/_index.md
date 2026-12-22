@@ -2,21 +2,23 @@
 name: distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4
 title: The higher-dimensional Erdős distinct-distances bound, in Lean 4
 desc: |
-  Yao Xu's Lean development states the constant-factor lower bound of
-  OpenAI for distinct distances in every fixed dimension at least three
-  and the matching upper bound from a grid.
+  Yao Xu formalizes OpenAI's lower bound for distinct distances and
+  Erdős's matching grid bound. In each fixed dimension $d\ge3$ the
+  minimum count for $n$ points has order $n^{2/d}$.
 license: Apache-2.0
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T04:33:25Z
 ---
 
 # The higher-dimensional Erdős distinct-distances bound, in Lean 4
 
 [[distance_problems/_index|..]]
 
-[[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/jsp_000900|jsp_000900]]: In each dimension $d\ge3$ Xu states the lower bound $c_d n^{2/d}$ on
-distinct distances for every $n$-point set and a matching upper bound
-$C_d n^{2/d}$ for some such set, for every $n\ge2$.
+[[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 1083.
+
+[[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/jsp_000900|jsp_000900]]: For each $d\ge3$ and $n\ge2$, Xu proves in Lean that every
+$n$-point set determines at least $c_d n^{2/d}$ distinct distances
+and some such set determines at most $C_d n^{2/d}$.
 
 ***
 
@@ -24,23 +26,38 @@ Yao Xu, *The higher-dimensional Erdős distinct-distances bound, in Lean 4*,
 [version 1.0.0](https://github.com/cadamcat/distinct-distances-lean4/tree/v1.0.0),
 submitted to the
 [Justin Sun Prize](https://github.com/TheJustinSunPrize/awards/pull/4994)
-on 10 October 2026. The
-[15 October revision](https://github.com/cadamcat/distinct-distances-lean4/tree/1a5c79b9834ff8f4563ef94fa8046261aa8fddaf)
-credits Xu with directing and reviewing the formalization, with AI coding
-assistance, and OpenAI with the mathematical result.
+on 10 October 2026. The release's `AUTHORS.md` credits OpenAI with the
+mathematical result. Xu planned and reviewed the formalization. AI
+coding agents wrote the Lean code.
 
-**License.** The repository's `LICENSE` and `formalization.yaml` identify
-Apache License 2.0, read on 20 December 2026. No file of this source is
-held.
-
-**Result.** The
+**Digest.** The
 [[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/jsp_000900|two-sided bound]]
-for [[../wiki/problems/distance_problems/E1083/_index|Problem 1083]]
 combines the lower bound of
 [[distance_problems/openai_2026_higher_dimensional_erdos_distinct_distances_conjecture/theorem_1_1|OpenAI's Theorem 1.1]]
-with the upper bound from integer grids. The proof imports OpenAI's Lean
-library, including its construction of isolation polynomials.
+with the upper bound from integer grids. The proof uses induction on
+dimension, incidence estimates and isolation polynomials from
+[OpenAI's Lean library](https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean).
 
-**Read status.** Claims checked on 20 December 2026. Read the main theorem
-in both versions, the definitions and part of the statement audit in the
-15 October revision. The development was not built or replayed here.
+**Held source.** The
+[archive](evidence/assets/erdos_1083_formalization.tar.gz) holds all
+774 files of
+[cadamcat/distinct-distances-lean4](https://github.com/cadamcat/distinct-distances-lean4/tree/0e56d4c94cd6af4292479c961eb3dff10421ef56)
+at `0e56d4c94cd6af4292479c961eb3dff10421ef56`, version 1.0.0.
+The release's `LICENSE` and `formalization.yaml` give Apache-2.0
+(read 22 December 2026). The archive retains `NOTICE`, `AUTHORS.md`
+and `THIRD_PARTY.md`. They credit the Formal Conjectures Authors for
+the definitions of `distanceSet` and `distinctDistances`. The
+[[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/evidence/_index|reproduction instructions]]
+describe the separate dependency fetch and offline check.
+
+**Read status.** Proof verified for `DistinctDistances.jsp_000900`
+in version 1.0.0. The
+[[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 covers both inequalities. The
+[[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/evidence/verify/statement_fidelity/grade|graded statement review]]
+of that day covers their meaning and consequences. The written proof
+in OpenAI's preprint was outside the check.
+
+**Bears on.** The theorem settles
+[[../wiki/problems/distance_problems/E1083/_index|Problem 1083]]
+for the minimum distance count over $n$-point sets.

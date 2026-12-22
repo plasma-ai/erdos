@@ -2,16 +2,15 @@
 name: problems/extremal_graph_theory/E0610
 title: Problem 610
 desc: |
-  Asks for estimates of the clique transversal number of an $n$-vertex graph.
-  Claimed: erdosproblems.com labels it PROVED (LEAN) on the
-  Joret–Micek–Reed–Smid clique-coloring bound, which would give the answer
-  $n-\Theta(\sqrt{n\log n})$, but the published proof of that bound has a gap.
+  The claimed maximum clique transversal number $n-\Theta(\sqrt{n\log n})$
+  depends on a clique-coloring bound whose published proof has a gap.
 tags:
 - Graph theory
 status: claimed
 claim: proved
+erdosproblems_label: proved (Lean)
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Problem 610
@@ -56,41 +55,22 @@ have $\alpha(G)\le9\sqrt{n\log n}$, so $T(n)\ge n-9\sqrt{n\log n}$ for large
 $n$. The erdosproblems.com label PROVED (LEAN) carries a suffix
 explained under Formalization.
 
-**Status.** Claimed, not established. erdosproblems.com labeled the problem
-PROVED (LEAN) (read 2026-09-19; the suffix is explained under Formalization) on
-Corollary 2 of Joret, Micek, Reed and Smid (Electron. J. Combin. 28 (2021),
-P3.51, refereed and open access): every $n$-vertex graph has clique chromatic
-number $O(\sqrt{n/\log n})$, that is, a coloring with that many colors in which
-no clique is monochromatic. The transfer to clique transversals is one line,
-written out below as an authored deduction. The complement of a largest color
-class meets every clique, so the corollary would give
-$\tau(G)\le n-\lceil n/\chi_c(G)\rceil\le n-c\sqrt{n\log n}$ for large $n$ and
-some $c>0$. That would answer the second question with $c$ and the first with
-$\omega(n)=c\sqrt{\log n}$, and with Kim's lower bound it would give
-$T(n)=n-\Theta(\sqrt{n\log n})$. But the corollary rests entirely on the paper's
-Theorem 1, and the published proof of Theorem 1 has a gap, written out under
-"The gap in the proof of Theorem 1" in the Current assessment: the step that
-reconstructs a run of the coloring algorithm from its log is not justified, and
-an explicit run, due to Ivan Melnyk, shows that it fails as written. Theorem 1
-is not refuted, no correction has been published, and no repair or second proof
-is known. So the result is recorded as a pending claim on
-[[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|Joret--Micek--Reed--Smid]],
-from which the frontmatter is derived. What is proved is the lower bound
-$T(n)\ge n-9\sqrt{n\log n}$ for large $n$ (Kim's Theorem 1.1, 1995, refereed,
-with the 1992 paper's Lemma 1(b)) and the 1992 paper's upper bound
-$\tau(G)\le n-\sqrt{2n}+\sqrt2$ (its Theorem 3; its Theorem 1 gives
-$n-\sqrt{2n}+\frac32$). No complete proof of either displayed question was
-found.
+**Status.** Both questions remain unresolved. For large $n$, the
+bounds of Kim and of Erdős, Gallai and Tuza give
 
-Two further qualifications do not depend on the gap. First, erdosproblems.com's
-"(LEAN)" suffix attaches to a company-hosted Lean file that declares the two
-theorems it uses (the 2021 corollary and Kim's theorem) with `sorry`. So the
-file is a kernel-checkable derivation of the statement from unproved inputs, not
-a kernel-checked proof of the statement. Second, the resolution reached
-erdosproblems.com through an unrefereed four-page note that a thread post
-credits to GPT-5.4 Pro. The note and the file are the pending claim on
-[[problems/extremal_graph_theory/E0610/claims/2026_04_21_przemek_chojecki|its own claim page]],
-which rests on the same corollary.
+$$
+n-9\sqrt{n\log n}\le T(n)\le n-\sqrt{2n}+\sqrt2.
+$$
+
+The
+[[problems/extremal_graph_theory/E0610/claims/2026_04_21_przemek_chojecki|note posted by Przemek Chojecki]]
+claims the stronger upper bound $n-c\sqrt{n\log n}$, which would
+also give the first inequality with $\omega(n)=c\sqrt{\log n}$.
+It relies on the
+[[problems/extremal_graph_theory/E0610/claims/2020_06_19_joret_micek_reed_smid|clique-coloring bound of Joret, Micek, Reed and Smid]].
+Ivan Melnyk exhibited a run of their algorithm in which the proof's
+reconstruction step fails. The gap affects both answers. It leaves
+open whether the coloring bound is true.
 
 **Source.** [erdosproblems.com/610](https://www.erdosproblems.com/610),
 accessed 2026-09-19: the problem page (PROVED
@@ -161,8 +141,8 @@ Erdős Problem #610, https://www.erdosproblems.com/610, accessed 2026-09-19.
   Lemma 2 (the color-class transfer), Theorem 3 ([JMRS21] quoted), Corollary
   4, Lemma 5, Theorem 6 ([Ki95] quoted), Corollary 7, Remark 8. The thread
   post that links it (21 April 2026) describes it as a short note by GPT-5.4
-  Pro. Not filed: it records consequences of [JMRS21] and [Ki95], quoting
-  their theorems without proof; cited by URL and date.
+  Pro. The written review used all four pages retrieved on 22 December
+  2026. The URL has no version identifier.
 - [Mo19] Molloy, M., The list chromatic number of graphs with small clique
   number. J. Combin. Theory Ser. B 134 (2019), 264--284; arXiv:1701.09133
   (v1 31 January 2017, v2 29 June 2018). [JMRS21]'s reference [11], whose
@@ -207,28 +187,14 @@ claims no credit from it.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-19).** The statement
-above; PROVED (LEAN), the erdosproblems.com label for a positive answer whose
-proof was verified in Lean; last edited 28 May 2026. The commentary, in the
-corpus's words: the problem is attributed to Erdős, Gallai and Tuza [EGT92], who
-proved $\tau(G)\le n-\sqrt{2n}+O(1)$; this would be best possible, because
-Kim's lower bound for $R(3,k)$ [Ki95] gives triangle-free graphs whose
-independent sets all have size $O(\sqrt{n\log n})$ (the commentary points to
-Problem 165); Erdős, Gallai and Tuza speculated that $\tau(G)\le n-f(n)$, with
-$f(n)$ the least independence number of a triangle-free graph on $n$
-vertices; a positive answer would follow from a positive answer to Problem
-151, since Ajtai, Komlós and Szemerédi [AKS80] proved that the $H(n)$ of that
-problem satisfies $H(n)\gg\sqrt{n\log n}$; the inequality
-$\tau(G)\le n-c\sqrt{n\log n}$ follows from Joret, Micek, Reed and Smid
-[JMRS21], who prove that every graph on $n$ vertices has a coloring with
-$k\ll(n/\log n)^{1/2}$ colors in which every maximal clique other than an
-isolated vertex sees at least two colors (the least such $k$ being the
-clique chromatic number), the bound on $\tau(G)$ following by taking all
-color classes except the largest; the commentary closes with pointers to
-Problems 151 and 611 and to two entries of the graphs problem collection.
-The eight thread posts are written out below; the proof-claim tab is empty;
-the community database lists the problem as proved (Lean) as of its record's
-last update of 7 June 2026.
+The largest possible transversal number $T(n)$ corresponds to the
+smallest possible deficit $n-\tau(G)$. The 1992 upper bound on
+$\tau(G)$ guarantees a deficit of order at least $\sqrt n$. The
+triangle-free examples below have deficit at most $9\sqrt{n\log n}$.
+The proposed improvement would close that gap in order of magnitude.
+The stronger exact conjecture in
+[[problems/extremal_graph_theory/E0151/_index|Problem 151]]
+would imply it by the independence bound from [AKS80].
 
 **The origin.** [EGT92], p. 280
 ([[../library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices/problem_1|problem_1]]):
@@ -268,20 +234,25 @@ proof, the reconstruction step (Lemma 7, p. 6) was checked against Molloy's
 proof and found unjustified, as "The gap in the proof of Theorem 1" below
 records, and the rest was read for structure only.
 
-**The transfer (authored deduction).** Let $q=\chi_c(G)$ and let
-$V(G)=V_1\cup\dots\cup V_q$ be a clique coloring, so that no clique (maximal,
-at least two vertices) lies inside one class. Some class, say $V_1$, has at
-least $\lceil n/q\rceil$ vertices. Every clique has vertices of two colors,
-hence a vertex outside $V_1$, so $V(G)\setminus V_1$ is a clique transversal
-and $\tau(G)\le n-\lceil n/q\rceil$. Corollary 2 gives $A$ and $n_0$ with
-$q\le A\sqrt{n/\log n}$ for $n\ge n_0$, so under the corollary
-$\tau(G)\le n-\frac1A\sqrt{n\log n}$: the second question would have the answer
-yes with any $c<1/A$ for all large $n$, and the first with
-$\omega(n)=c\sqrt{\log n}$. This is the step the erdosproblems.com commentary
-states, the union of every color class but the largest, and Lemma 2 of the note;
-it is written here independently, is elementary, and carries no independent
-review. The constant $A$ is not explicit in [JMRS21], so no value of $c$ is
-recorded.
+**From a coloring to a transversal.** In a clique coloring with
+$q=\chi_c(G)$ colors, a largest class has size at least
+$\lceil n/q\rceil$ for $n\ge1$. It contains no maximal clique of size
+at least two in the original graph. Its complement therefore meets
+every such clique, even if the class itself contains edges. This proves
+Lemma 2 of [Note26],
+
+$$
+\tau(G)\le n-\lceil n/q\rceil.
+$$
+
+Suppose Corollary 2 of [JMRS21] holds, so $q\le A\sqrt{n/\log n}$
+for $n\ge N$ with $N\ge2$. Then $n-\tau(G)\ge \sqrt{n\log n}/A$
+in that range. At smaller positive orders, omitting any one vertex
+still leaves a transversal. Thus
+$c=\min\{1/(2A),1/\sqrt{N\log N}\}$ works for all $n\ge1$.
+This gives both proposed bounds, the weaker one with
+$\omega(n)=c\sqrt{\log n}$. The coloring bound remains the missing
+premise.
 
 **The lower bound.**
 [[../library/ramsey_theory/kim_1995_ramsey_number_has_order_magnitude/theorem_1_1|Kim's Theorem 1.1]]
@@ -313,7 +284,7 @@ problem proved in Lean. The label was erdosproblems.com's on 2026-09-19; the
 frontmatter's `proved` is the value of the pending claims, and the suffix is
 recorded as erdosproblems.com's.
 
-**The resolution's route (leads with provenance, not status).** The thread,
+**The 2026 note.** The thread,
 oldest first. A post of 21 April 2026 by Przemek Chojecki says that the problem
 is settled by the recent results of Joret, Micek, Reed and Smid, links a short
 note it credits to GPT-5.4 Pro and a Lean formalization it credits to
@@ -329,8 +300,9 @@ $\tau(G)\le n-c\sqrt{n\log n}$ for some $c>0$ is immediate from the abstract of
 the remark from [JMRS21] suggests the problem was little known, and that the
 credit for solving the problem belongs to the four authors. The note itself
 ([Note26]) states Theorem 1, $T(n)=n-\Theta(\sqrt{n\log n})$, proves Lemma 2
-(the transfer) and Lemma 5 (the triangle-free equality), quotes [JMRS21] and
-[Ki95] as its Theorems 3 and 6 without proof, and closes with Remark 8 that "The
+(the transfer) and Lemma 5 (the triangle-free equality), quotes [JMRS21]
+as Theorem 3, derives Theorem 6 from Kim's Ramsey estimate, and closes
+with Remark 8 that "The
 argument above does not settle" the Erdős--Gallai--Tuza conjecture
 $\tau(G)\le n-f(n)$. The claimed answer rests on [JMRS21] and [Ki95] directly,
 with the transfer written above; the note is the route by which
@@ -446,25 +418,20 @@ corollary or of the transversal bound.
 Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: [Er94], [Er99],
 [Mo19], [LMW23], [MSV26], the arXiv versions of [JMRS21].
 
-**Remaining gaps.** (1) The published proof of Theorem 1 of [JMRS21] is
-incomplete at its reconstruction step, so Corollary 2 and both displayed
-questions are without a complete proof. The standing is re-assessed on a
-published correction or repair, a second proof of
-$\chi_c(G)=O(\sqrt{n/\log n})$ or of the transversal bound, or a refutation of
-Theorem 1. (2) The "(LEAN)" label's artifact leaves both inputs
-unproved, and the corpus holds no build of it. (3) [Er94] and [Er99], two of
-erdosproblems.com's three
-source keys, are not held (no open copy identified), so the problem's
-statement in Erdős's own words is known only through the graphs problem
-collection's rendering; [AKS80]'s Theorem 3 is recorded at statement depth
-(the $H(n)$ lower bound is used here only as context).
-(4) Proof coverage: Corollary 2's derivation followed; of Theorem 1's proof,
-the reconstruction step checked and the rest read for structure; Kim's theorem
-at claims checked on its page; the transfer and the triangle-free equality are
-elementary deductions without independent review; no constant is explicit.
-(5) The journal text of [JMRS21] was compared with the arXiv versions only at
-the reconstruction step, and [Mo19] was read in its second arXiv version, not
-in the journal's.
+**Remaining gaps.** The
+[[problems/extremal_graph_theory/E0610/claims/evidence/verify/whole_claim/_index|graded review of the note]]
+covers the deductions from the two stated inputs, including the exact
+graph order in the Ramsey argument and both upper bounds for all
+positive orders. The reviewers read the statements in [JMRS21],
+arXiv v1, pp. 2–3, and [Ki95], typescript pp. 1–2. They checked the
+derivation of Corollary 2 from Theorem 1. The proof of Theorem 1 was
+outside their reading. Both displayed questions still require a repair
+or another argument. The Lean file assumes both external inputs.
+
+The comparison of the journal text of [JMRS21] with the arXiv versions
+covered the reconstruction step. The reading of [Mo19] used arXiv v2.
+Theorem 3 of [AKS80] supplies context at statement depth. The wording
+of [Er94] is known here only through the graphs problem collection.
 
 ## Known results
 

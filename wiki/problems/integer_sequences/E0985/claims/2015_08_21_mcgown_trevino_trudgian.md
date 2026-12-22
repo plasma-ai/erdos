@@ -9,9 +9,11 @@ authors:
 - Kevin McGown
 - Enrique Treviño
 - Tim Trudgian
-status: claimed
+status: accepted
 claim: proved
 scope: full
+evidence:
+- reviewed
 published: 2015-08-21
 submitted: null
 links:
@@ -21,7 +23,7 @@ links:
 - url: https://doi.org/10.7169/facm/2016.55.2.5
   kind: paper
 created: 2026-11-20T17:51:57Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 ***
@@ -49,12 +51,32 @@ $q^{(p-1)/\ell}\not\equiv1\pmod p$ for each prime divisor $\ell$ of $p-1$.
 The check finds a prime witness below each of the 405 odd primes in this
 range.
 
-**Depends on.** The
-[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|Lean proof of the Riemann
-hypothesis for every Dirichlet $L$-function]] discharges the hypothesis
-of McGown, Treviño and Trudgian's theorem.
+**Depends on.** For $p>2791$ the argument takes Theorem 1 of the
+2016 paper as an external premise. The library accepts
+[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|Alpöge's theorem for Dirichlet $L$-functions]].
+It places every zero in $0<\operatorname{Re}s<1$ on
+$\operatorname{Re}s=1/2$ for every Dirichlet character of every modulus,
+primitive or not. This supplies the Dirichlet GRH required by Theorem 1.
+The finite check needs no such hypothesis.
 
-**Standing.** Claimed, with the sign-off of Plasma AI pending. The claim rests
-on the refereed papers and the finite check, which together cover every prime in
-the modified Statement. The page is named by the day arXiv records for the
-preprint's first version, 21 August 2015 (UTC).
+**Acceptance.** Plasma AI accepted the written deduction for the modified
+Statement on 22 December 2026 UTC. An independent GPT-6 reviewer reported
+**refutation-failed** in the
+[[problems/integer_sequences/E0985/claims/evidence/verify/whole_claim/report|review]],
+and a distinct GPT-6 grader
+[[problems/integer_sequences/E0985/claims/evidence/verify/whole_claim/grade|graded the report]] **PASS**.
+Both worked in fresh contexts that day. They checked the Claim and
+Argument above from the stated Theorem 1 and GRH. Neither checked the
+original papers or the large computation cited in them.
+
+The reviewer independently sieved the primes through $2791$. For each
+odd prime $p$ the reviewer tried primes $q<p$ in increasing order until
+the powers of $q$ covered every nonzero residue modulo $p$. The grader
+reran this calculation. Both runs found prime witnesses for all 405 odd
+primes. The least witnesses at $p=3$ and $p=2791$ were $2$ and $53$.
+Both readers inspected the trial-division and order tests above without
+running the supplied program. The original Statement is
+**refuted-as-stated** because no prime is smaller than $2$.
+
+**Dating.** The page is named by the day arXiv records for the preprint's
+first version, 21 August 2015 (UTC).

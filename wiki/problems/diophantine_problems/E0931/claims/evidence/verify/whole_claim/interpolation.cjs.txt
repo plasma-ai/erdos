@@ -1,0 +1,305 @@
+// Independent checks for unequal lengths. Use only built-in modules.
+"use strict"
+const assert = require('node:assert/strict')
+const P = 100003
+for (let i=2;i*i<=P;++i) assert(P%i)
+const inverse = [0,1]
+for (let i=2;i<P;++i) inverse.push((P-Math.floor(P/i))*inverse[P%i]%P)
+const integers = n=>Array.from({length:n},(_,i)=>i)
+const pascal = [[1]]
+for(let i=1;i<=500;++i) {
+    const last=pascal[i-1]
+    pascal.push(integers(i+1).map(j=>((last[j]||0)+(last[j-1]||0))%P))
+}
+function power(x,n) {
+    let z=1
+    while(n-->0) z=z*x%P
+    return z
+}
+function gcd(a,b) {
+    while (b) [a,b]=[b,a%b]
+    return a
+}
+const rankRows = JSON.parse(require('node:fs').readFileSync(__dirname+'/Erdos-931/rank-intervals.json','utf8'))
+assert.equal(rankRows.length,1624)
+
+// Fresh pivots and multipliers are reduced. Each unreduced entry is
+// bounded by (1+number of rows)*P^2, below 2^53. Test row independence.
+function full(M) {
+    const n=M.length
+    if (!n) return true
+    const l=M[0].length
+    assert((n+1)*P*P<Number.MAX_SAFE_INTEGER)
+    for(let i=0,col=0; i<n; ++col) {
+        if (l-col<n-i) return false
+        let j=i
+        while(j<n && !(M[j][col]%P)) ++j
+        if (j===n) continue
+        let row=M[j]
+        M[j]=M[i]
+        M[i]=row
+        let r=inverse[(row[col]%P+P)%P]
+        for(let c=col+1;c<l;++c) row[c]=(row[c]%P)*r%P
+        for(let h=i+1;h<n;++h) {
+            const v=M[h], t=v[col]%P
+            if(t) for(let c=col+1;c<l;++c) v[c]-=t*row[c]
+        }
+        ++i
+    }
+    return true
+}
+assert(!full([[1,2],[2,4]]))
+assert(full([[2,2,2],[0,0,1]]))
+
+function rules(w,x,y) {
+    // Order by local degrees first, then list all admissible Taylor tests.
+    const out=[]
+    for(let i=0;i+x<w;++i) for(let j=0;j+y<w;++j) {
+        let tests=[]
+        for(let d=1;d*(y+j)<w;++d) for(let e=1;e*(x+i)+d*(y+j)<w;++e) {
+            if(gcd(d,e)!==1) continue
+            for(let s=0;s<w-e*(x+i)-d*(y+j);++s) {
+                tests.push(integers(w+1).map(r=>r<s?0:pascal[r][s]*power(e,r-s)%P*power(d,w-r)%P))
+            }
+        }
+        if(tests.length>=w+1) tests=integers(w+1).map(s=>integers(w+1).map(r=>+(r===s)))
+        if(tests.length) out.push([i,j,tests])
+    }
+    return out
+}
+
+function rankStudy(rec) {
+    assert(rec.every(Number.isSafeInteger))
+    const [k,l,L,d,op,H,e,w,x,y,u,v,I,J,r,a,b] = rec
+    const A=k-1, B=l-1
+    assert(k>l && l>=3 && k<234 && Math.max(...rec.map(Math.abs))<=500)
+    assert(d>0&&e>0&&L>=d&&L*e<H*d&&[0,1].includes(op))
+    assert(0<=r&&r<=w&&x>=1&&y>=1&&x+y<w&&w<=7&&a>=0&&b>=0)
+    assert.equal(u,(a+A*r)%2)
+    assert.equal(v,(b+B*(w-r))%2)
+    assert.equal(I,A*r-k*x-a)
+    assert.equal(J,B*(w-r)-l*y-b)
+    function good(i,j) {
+        const low=i*d+j*L, high=i*e+j*H
+        return low>=0 && high>=0 && low+high>0 && (op===1||low>0)
+    }
+    assert(good(I,J))
+    // Generate all strictly better columns by scanning total degree.
+    const cols=[]
+    for(let R=0;R<=w;++R) {
+        const i=A*R-k*x-I, j=B*(w-R)-l*y-J
+        for(let t=0;t*d<=i*d+j*L;++t) {
+            for(let g=0;g<=t;++g) {
+                let h=t-g
+                if((g+A*R)%2===u && (h+B*(w-R))%2===v && good(i-g,j-h)) cols.push([R,g,h])
+            }
+        }
+    }
+    const N=cols.length
+    function factors(n,par,ord,first) {
+        let table=[]
+        // Representatives on the nonnegative half-grid. Include 0 iff even.
+        for(let z=n-1;2*z>=n-1+(par&1);--z) {
+            let X=2*z+1-n, W=pascal[n-1][z]*(-1)**z
+            const row=[]
+            for(let [R,g,h] of cols) {
+                let p=first?g:h, D=first?R:w-R
+                assert(p<pascal.length)
+                row.push(p<ord?0:power(X,p-ord)*pascal[p][ord]%P*power(W,D)%P)
+            }
+            table.push(row)
+        }
+        return table
+    }
+    const M=[]
+    for(let [i,j,tests] of rules(w,x,y)) {
+        const left=factors(k,u+i,i,true),right=factors(l,v+j,j,false)
+        for(let test of tests) {
+            const weights=cols.map(([r])=>test[r])
+            for(let X of left) for(let Y of right) {
+                let row=new Float64Array(N)
+                for(let c=0;c<N;++c) row[c]=X[c]*Y[c]%P*weights[c]%P
+                M.push(row)
+            }
+        }
+    }
+    assert(full(M),JSON.stringify(rec))
+    return M.length
+}
+if(process.argv[2]==='matrices') {
+    let largest=0,total=0
+    for(let row of rankRows) {
+        const d=rankStudy(row)
+        total+=d
+        largest=Math.max(largest,d)
+    }
+    console.log('intervals',rankRows.length,'total rows',total,'largest',largest)
+}
+
+function parityCount(n,u) {return (n>>1)+(n%2&&!(u&1)?1:0)}
+const cub=rules(3,1,1),quart=rules(4,2,1)
+function budgets(k,l,list) {
+    return integers(4).map(t=>list.reduce((s,[i,j,C])=>
+        s+C.length*parityCount(k,(t>>1)+i)*parityCount(l,t+j),0))
+}
+function avoidTies(k,l,lim) {
+    const A=k-1,B=l-1
+    const n=[0,0,0,0]
+    for(let r=0;r<=3;++r) for(let b=0;b<B;++b) {
+        const I=A*r-k,J=B*(3-r)-l-b
+        const last=I+Math.min(Math.floor((J*k-1)/B),Math.floor((J*A-1)/l))
+        for(let a=0;a<2 && a<=last;++a)
+            n[2*((a+A*r)&1)+((b+B*(3-r))&1)]+=1+((last-a)>>1)
+    }
+    return n.some((v,i)=>v>lim[i])
+}
+function countTranslated(k,l,p,q,w,lim) {
+    const A=k-1,B=l-1,x=w-2
+    const acc=[0,0,0,0],groups=[]
+    for(let r=w;r>=0;--r) {
+        const val=(A*r-k*x)*q+(B*(w-r)-l)*p
+        assert(val<=k*p*q)
+        for(let b=0;b*p<val;++b) {
+            let key=(B*(w-r)-l-b)%(2*q)
+            if(key<0) key+=2*q
+            if(!groups[key]) groups[key]=[]
+            // Encode even or odd a for first reflection parity zero in low bit.
+            groups[key].push(2*(val-b*p)+((A*r)&1))
+        }
+    }
+    for(let key=0;key<groups.length;++key) {
+        let bin=groups[key]
+        if(!bin) continue
+        bin.sort((a,b)=>b-a)
+        for(let i=0;i<bin.length;++i) {
+            const last=Math.floor(((bin[i]>>1)-1)/q)-w*i
+            if(last<0) break
+            for(let a=0;a<=1;++a)
+                acc[2*((bin[i]+a)&1)+((key+l)&1)]+=Math.floor((last-a+2)/2)
+        }
+    }
+    return acc.some((v,i)=>v>lim[i])
+}
+const memo=new Map()
+function orthogonal(n,second) {
+    let key=2*n+Number(second)
+    if(memo.has(key)) return memo.get(key)
+    const idx=integers(n),X=idx.map(i=>2*i+1-n)
+    const W=idx.map(i=>((-1)**i*pascal[n-1][i]+P)%P)
+    assert(W.every(x=>x))
+    const mass=W.map(t=>second?t*t%P:1)
+    const H=[],dual=[],pow=[]
+    function dot(a,b) {
+        let x=0
+        for(let i=0;i<n;++i) x+=a[i]*b[i]
+        return x%P
+    }
+    // Orthogonalize all monomials directly. Test both triangular supports.
+    for(let i=0;i<n;++i) {
+        let F=i?X.map((x,j)=>x*pow[i-1][j]%P):X.map(()=>1)
+        pow.push(F.slice())
+        for(let j=0;j<i;++j) {
+            const c=dot(F,dual[j])
+            for(let z=0;z<n;++z) F[z]=(F[z]-c*H[j][z])%P
+        }
+        H.push(F)
+        const g=F.map((x,j)=>x*mass[j]%P)
+        const norm=(dot(F,g)+P)%P
+        assert(norm)
+        dual.push(g.map(x=>x*inverse[norm]%P))
+    }
+    let mats=[]
+    for(let r=0;r<=3;++r) {
+        const mult=W.map(x=>second?power(x,3-r):r?power(x,r-1):inverse[x])
+        mats.push(H.map((row,i)=>{
+            let v=row.map((x,j)=>x*mult[j]%P)
+            return pow.map((b,j)=>{
+                let t=dot(v,b)
+                if((r===1&&i>j)||(r===2&&i+j<n-1)) assert(!t)
+                if((r===1&&i===j)||(r===2&&i+j===n-1)) assert(t)
+                return t
+            })
+        }))
+    }
+    memo.set(key,mats)
+    return mats
+}
+let maxRank=0, totalRank=0
+function projected(k,l,p,q) {
+    const A=k-1,B=l-1
+    const X=orthogonal(k,false),Y=orthogonal(l,true)
+    const D=integers(4).map(r=>(A*r-k)*q+(B*(3-r)-l)*p)
+    let choices=[]
+    for(let u=0;u<2;++u) for(let v=0;v<2;++v) {
+        let cut=Infinity
+        for(let r=0;r<=3;++r) for(let b=(v+B*(3-r))&1;b<l;b+=2) {
+            let t=D[r]-b*p-q*((u+A*r)&1)
+            // Explicit witness column. The a exponent may exceed A.
+            if(t>0) {
+                let s=t-2*q*Math.floor((t-1)/(2*q))
+                if(s<cut) cut=s
+            }
+        }
+        if(Number.isFinite(cut)) choices.push([cut,u,v])
+    }
+    choices.sort(([s],[t])=>s-t)
+    for(let [cut,u,v] of choices) {
+        let rows=[],cols=[]
+        for(let a=(u+A)&1;a<k;a+=2) for(let b=v;b<l;b+=2) {
+            if(D[1]-a*q-b*p<=cut && D[2]-(A-a)*q-(B-b)*p<=cut) rows.push([a,b])
+        }
+        for(let r of [0,3]) for(let i=(u+A*r)&1;i<k;i+=2) for(let j=(v+B*(3-r))&1;j<l;j+=2)
+            if(D[r]-i*q-j*p>cut) cols.push([r,i,j])
+        if(cols.length<rows.length) continue
+        // Interleave ends. A full-rank subset already suffices.
+        cols.sort(([r,i,j],[s,h,t])=>Math.min(i,j)-Math.min(h,t))
+        for(let n of new Set([Math.min(cols.length,2*rows.length),cols.length])) {
+            const M=rows.map(([a,b])=>{
+                const vec=new Float64Array(n)
+                for(let c=0;c<n;++c) {
+                    const [r,i,j]=cols[c]
+                    vec[c]=X[r][a][i]*Y[r][b][j]%P
+                }
+                return vec
+            })
+            if(full(M)) {
+                maxRank=Math.max(maxRank,M.length)
+                totalRank+=M.length
+                return true
+            }
+        }
+    }
+    return false
+}
+if(process.argv[2]==='slopes') {
+    const stop=[0,0,0,197,128,89,84,80,85,87]
+    let pairs=new Set(rankRows.map(([k,l])=>k*1000+l))
+    // Only length labels are used here. Exact data checked by the Python leg.
+    const raw=require('node:fs').readFileSync(__dirname+'/Erdos-931/small-identities.json','utf8')
+    for(let [[k,l]] of JSON.parse(raw.replace(/-?\d{16,}/g,'null'))) pairs.add(k*1000+l)
+    assert.equal(pairs.size,410)
+    let generic=0,shifts=0,ranks=0
+    for(let k=4;k<234;++k) for(let l=3;l<k&&l<=107;++l) {
+        if(k>=(stop[l]||234)||pairs.has(k*1000+l)) continue
+        let factor=2*(l-24)*(k-1)-12*l
+        if(factor>=3*l*l) continue
+        const e=budgets(k,l,cub), f=budgets(k,l,quart)
+        assert(avoidTies(k,l,e),[k,l].join())
+        generic++
+        // Bound p using q<2B and p<kq/B. Sweep p first, without the q cutoff from (9).
+        for(let p=2;p<2*k;++p) {
+            let q0=1+Math.floor(p*(l-1)/k)
+            for(let q=q0;q<p&&q<2*(l-1)&&q*(k-1)<=p*l;++q) {
+                if(gcd(p,q)>1||2*(l-24)*p>=3*l+12*q) continue
+                if(countTranslated(k,l,p,q,3,e)||countTranslated(k,l,p,q,4,f)) shifts++
+                else {
+                    assert(projected(k,l,p,q),[k,l,p,q].join())
+                    ranks++
+                }
+            }
+        }
+    }
+    console.log('generic, shifted, projected, max residual dimension, total residual dimensions',generic,shifts,ranks,maxRank,totalRank)
+    assert.deepEqual([generic,shifts,ranks],[13259,564107,2428])
+}
+assert(['matrices','slopes'].includes(process.argv[2]))

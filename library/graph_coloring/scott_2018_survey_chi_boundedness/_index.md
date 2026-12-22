@@ -89,8 +89,10 @@ independently reviewed. Result pages:
 
 **Bears on.** [[../wiki/problems/graph_coloring/E0738/_index|#738]]:
 [[graph_coloring/scott_2018_survey_chi_boundedness/conjecture_3_1|3.1]]
-(p. 4), the Gyarfas-Sumner conjecture, is open; for trees it is equivalent in
-the triangle-free case to the problem's assertion, by the check above.
+(p. 4), the Gyarfas-Sumner conjecture, is equivalent for trees in the
+triangle-free case to the problem's assertion, by the check above.
+[[graph_coloring/hodor_et_al_2026_proof_gyarfas_sumner_conjecture/gyarfas_sumner|Hodor, Illingworth, Micek and Steiner]]
+prove the finite bound for all trees and every positive clique bound.
 [[graph_coloring/scott_2018_survey_chi_boundedness/item_3_4|3.4]] (p. 5),
 [[graph_coloring/scott_2018_survey_chi_boundedness/item_3_5|3.5]] (p. 6) and
 [[graph_coloring/scott_2018_survey_chi_boundedness/item_3_6|3.6]] (pp. 6-7)

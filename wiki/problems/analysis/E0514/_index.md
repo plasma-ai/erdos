@@ -11,8 +11,9 @@ tags:
 parts: [path, length, growth]
 status: claimed
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 514
@@ -40,20 +41,23 @@ $M(r)^\epsilon$)?
 **Formulation.** The statement asks three questions, the parts `path`,
 `length` and `growth` of this page. Erdős [Er61] (IV.6, p. 249) states
 the third as growth faster than a fixed function of $M(r)$, giving
-$M(r)^\epsilon$ as an example; the erdosproblems.com display prints "such that"
-where such as is meant. The page reads the comparison function as fixed
-before the entire function is chosen, which is how both claimants read
-it: a function chosen after $f$ makes the question trivially yes, since
-$\lvert f\rvert\to\infty$ along the path of the first question and any
-slower function of $M(r)$ then works. The standing targets this reading,
-with the power $M(r)^\epsilon$ as its special case.
+$M(r)^\epsilon$ as an example. The erdosproblems.com display prints
+"such that" where such as is meant. Neither wording specifies whether
+the comparison must be fixed independently of $f$ or may be chosen
+for each $f$ before choosing the path. Chojecki and Oriike take the
+first reading.
 
-**Status.** Lewis, Rossi and Weitsman's theorem gives a path as in the
-first question and bounds its total length inside the disk by
-$O(M(r)^\epsilon)$ for every $\epsilon>0$. Oriike claims that for each
-fixed divergent comparison some transcendental entire function fails to
-outgrow it on every path to infinity. Benson claims a Lean proof of
-this negative answer to the third question.
+**Status.** The first two answers are yes.
+[[problems/analysis/E0514/claims/1984_12_01_lewis_rossi_weitsman|Lewis, Rossi and Weitsman's theorem]]
+gives one path for all $n$ and bounds its total length inside the disk of
+radius $r$ by $O(M(r)^\epsilon)$ for every $\epsilon>0$. The third
+answer depends on what "fixed" means. For every positive
+$\Psi(T)\to\infty$ chosen in advance,
+[[problems/analysis/E0514/claims/2026_04_28_oriike|Oriike]]
+constructs a transcendental entire $f$ for which
+$\lvert f(z)\rvert/\Psi(M(\lvert z\rvert))$ has lower limit zero along
+every path to infinity. If $\Psi$ may depend on $f$, the path in the
+first answer suffices.
 
 **Source.** [erdosproblems.com/514](https://www.erdosproblems.com/514), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #514,
@@ -85,8 +89,8 @@ https://www.erdosproblems.com/514.
 **Formalization.** The
 [formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/514.lean)
 states all three questions. The path and length statements are `parts.i`
-and `variants.length_bound`. The fixed comparison in the Formulation
-above is `variants.fixed_comparison`. The declaration `parts.iii` concerns
+and `variants.length_bound`. The universal reading of the third question
+is `variants.fixed_comparison`. The declaration `parts.iii` concerns
 the power example, allowing the exponent to depend on $f$. The
 [[problems/analysis/E0514/claims/1984_12_01_lewis_rossi_weitsman|path and length page]]
 records the developments by HongJin HE and Sven Hardy Benson.
@@ -101,8 +105,7 @@ modulus $M(r)$: does a path to infinity exist on which
 $\lvert f(z)/z^n\rvert\to\infty$ for every $n$ (`path`); can the length
 of such a path be bounded in terms of $M(r)$ (`length`); and does a path
 exist on which $\lvert f\rvert$ grows faster than a fixed function of
-$M(r)$, such as $M(r)^\epsilon$ (`growth`)? The Formulation above fixes
-the reading of the third question. The label was OPEN; erdosproblems.com credits
+$M(r)$, such as $M(r)^\epsilon$ (`growth`)? erdosproblems.com credits
 Boas, unpublished, with the first question, as [Er61] does, where Erdős
 says he conjectured it and Boas proved it without publishing; the
 statement was given the word transcendental after a thread comment of 17
@@ -133,18 +136,38 @@ paper states no length bound. Theorem 1 of
 [Ch26] writes out the deduction for the initial segment from Wu's
 restatement ([Wu85], Theorem B).
 
-For the third question, Theorem 1 of Oriike's note [Or26] claims that
-for every nondecreasing $\Phi\to\infty$ there is a transcendental
-entire $f$ with $\liminf\lvert f\rvert/\Phi(M_f)=0$ along every path to
-infinity. The revised note derives this from Hayman's theorem [Ha60]
-(Theorem 2) on growth along asymptotic paths through a selection lemma, keeping
-its direct construction as a second proof. See
-[[problems/analysis/E0514/claims/2026_04_28_oriike|Oriike 2026]]. Chojecki's
-Theorem 2 claims to refute the power example $M(r)^\epsilon$ independently, from
-Langley's theorem [La22], but by its own Remark 7 not the fixed-function
-reading. Hayman's paper has no claim page: erdosproblems.com does not credit it,
-its theorem refutes the power example directly only as the two notes read it,
-and the deduction of the fixed-function answer is Oriike's.
+**Growth with a universal comparison.** Take a positive nondecreasing
+$\Phi(T)\to\infty$.
+[[../library/analysis/oriike_2026_negative_answer_universal_function_version_erdos/theorem_1|Oriike's Theorem 1]]
+[Or26] uses a series of exponentials. On circles of increasing radii
+$r_n\to\infty$, the ratio $\lvert f(z)\rvert/\Phi(M_f(\lvert z\rvert))$
+is at most $2^{-n-3}$ on one semicircle, alternately the left and the
+right. Also $f$ is bounded on the imaginary axis. A path to infinity meets
+that axis arbitrarily late or eventually stays in one open half-plane.
+In the first case the ratio tends to zero along the axis visits because
+$M_f(r)\to\infty$. In the second the path meets infinitely many of the
+semicircles where the ratio is small.
+Either way the lower limit is zero.
+[[../library/analysis/oriike_2026_negative_answer_universal_function_version_erdos/corollary_1|Corollary 1]]
+handles any positive $\Psi(T)\to\infty$ by taking
+$\Phi(T)=\inf_{S\ge T}\Psi(S)$ for all sufficiently large $T$. Then
+$0<\Phi\le\Psi$ and $\Phi(T)\to\infty$, so the same path estimates apply.
+Taking $\Phi(T)=\log T$ for large $T$ gives a single $f$ for which
+every positive power fails, even if the exponent may depend on $f$,
+since $\log T=o(T^\epsilon)$ for every $\epsilon>0$.
+
+Oriike also gives a deduction from Hayman's theorem [Ha60] (Theorem 2)
+on growth along asymptotic paths through a selection lemma. Chojecki's
+Theorem 2 claims an independent refutation of the power example
+$M(r)^\epsilon$ from Langley's theorem [La22]. Remark 7 of that note
+leaves slower comparisons untreated.
+
+**Growth with a comparison chosen for each $f$.** The answer is yes.
+The maximum modulus $M_f(r)$ is continuous, strictly increasing and
+unbounded. Take $\Psi_f(T)=M_f^{-1}(T)$ for all sufficiently large $T$.
+Then $\Psi_f(M_f(r))=r$ for large $r$, and the first path gives
+$\lvert f(z)\rvert/\lvert z\rvert\to\infty$. This choice depends only
+on $f$ and can be made before choosing the path.
 
 **Other inputs.** A thread post of 7 August 2026 by Eremenko names two
 papers, Gol'dberg and Eremenko [GoEr80] and Eremenko [Er80], as
@@ -197,8 +220,9 @@ on 2026-12-20. The Lean proofs have not been rebuilt or replayed here.
   $O(M(R,f)^\epsilon)$ for every $\epsilon>0$ up to first exit and a
   negative answer for the power example of the third.
 - [[problems/analysis/E0514/claims/2026_04_28_oriike|Oriike]]
-  [Or26] claims a negative answer for every fixed comparison function,
-  from Hayman [Ha60] and by a direct construction.
+  [Or26] gives a counterexample for each fixed comparison function
+  tending to infinity, including each fixed power $M(r)^\epsilon$ with
+  $\epsilon>0$.
 - Benson claims that the
   [[../library/analysis/benson_2026_erdos_514_paths_entire_functions_universal_growth_comparisons/variants_cardinal_threshold|least size of a family of divergent comparisons]]
   from which one can choose a comparison for each $f$ is the dominating

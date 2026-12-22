@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-20T02:39:15Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # problems/extremal_graph_theory/E0642/claims
 
 [[problems/extremal_graph_theory/E0642/_index|..]]
 
-[[problems/extremal_graph_theory/E0642/claims/2026_12_05_phal_gemini|2026_12_05_phal_gemini]]: Phal and Gemini claim that $f(n)/n$ tends to infinity. Their paper and
+[[problems/extremal_graph_theory/E0642/claims/2026_12_05_phal_gemini|2026_12_05_phal_gemini]]: Phal and Gemini prove that $f(n)/n$ tends to infinity. Their paper and
 Lean development use bipartite graphs with a prescribed degree on the
 larger side.
 

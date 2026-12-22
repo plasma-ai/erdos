@@ -3,7 +3,7 @@ name: set_theory
 title: "Set Theory and Infinite Combinatorics"
 desc: "Sources filed under Set Theory and Infinite Combinatorics, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T10:47:48Z
 ---
 
 # Set Theory and Infinite Combinatorics
@@ -115,9 +115,9 @@ model in which every family of sets of outer measure below one has an
 infinite independent set, so the first question of Problem 501 is
 independent of ZFC; a self-published draft with a public Lean development.
 
-[[set_theory/gomez_motwani_2026_set_mapping_omega_omega_plus_one_no_large_free_set/_index|gomez_motwani_2026_set_mapping_omega_omega_plus_one_no_large_free_set/]]: Gomez and Motwani claim a counterexample to the free-set question from
-$2^{\aleph_\omega}=\aleph_{\omega+1}$ using a diamond sequence. Their Lean
-development states the negative answer under GCH.
+[[set_theory/gomez_motwani_2026_set_mapping_omega_omega_plus_one_no_large_free_set/_index|gomez_motwani_2026_set_mapping_omega_omega_plus_one_no_large_free_set/]]: Gomez and Motwani use a diamond sequence to disprove the free-set
+assertion under GCH in Lean. Their manuscript claims that the equality
+at $\aleph_\omega$ alone suffices.
 
 [[set_theory/hajnal_komjath_2003_simultaneous_chromatic_number/_index|hajnal_komjath_2003_simultaneous_chromatic_number/]]: Shows that adding a Cohen subset of kappa, where kappa^{<kappa} = kappa,
 makes every graph of chromatic number kappa^+ edge-colorable with kappa^+
@@ -125,10 +125,11 @@ colors so that every partition of its vertices into at most kappa parts has
 a part spanning all colors (one Cohen real suffices at aleph_1), with
 related ZFC, diamond-plus and consistency results.
 
-[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/_index|howe_et_al_2026_erdos_problem_597_finite_target_independence/]]: Howe, Huffman, Kohlmeyer and Kruer claim a ZFC counterexample for an
-uncountable target and independence from ZFC for finite targets.
+[[set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/_index|howe_et_al_2026_erdos_problem_597_finite_target_independence/]]: Howe, Huffman, Kohlmeyer and Kruer give a ZFC counterexample for an
+uncountable target. Assuming consistency of ZFC, they prove independence
+for the universal finite assertion and for one fixed finite graph.
 
-[[set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/_index|howe_et_al_2026_finite_color_partition_relation_omega_1_squared/]]: Howe, Huffman, Kohlmeyer and Kruer claim the finite-color relation on
+[[set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/_index|howe_et_al_2026_finite_color_partition_relation_omega_1_squared/]]: Howe, Huffman, Kohlmeyer and Kruer prove the finite-color relation on
 $\omega_1^2$ with one target $\omega_1\cdot\omega$ and arbitrarily many
 triangle targets in ZFC.
 
@@ -176,17 +177,17 @@ on all subsets of the reals, that every family of sets of outer measure
 below one has an infinite independent set, making the first question of
 Problem 501 independent of ZFC relative to a measurable cardinal.
 
-[[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/_index|li_2026_resolution_erdos_problems_593_1177_obligatory/]]: Claims a full characterization of the finite triple systems forced in every
-uncountably chromatic triple system, plus an exact chromatic spectrum
-dichotomy.
+[[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/_index|li_2026_resolution_erdos_problems_593_1177_obligatory/]]: Li gives a classification of obligatory finite triple systems and
+proves that every other finite triple system can be avoided at each
+uncountable chromatic number.
 
 [[set_theory/newelski_1987_infinite_free_set_small_measure_set_mappings/_index|newelski_1987_infinite_free_set_small_measure_set_mappings/]]: Proves by a Fubini-type lemma that a set mapping on the reals with closed
 values of measure less than one has an infinite free set, answering
 Problem 38(B) of Erdős and Hajnal, with finite free-set bounds under an
 integral condition.
 
-[[set_theory/petkov_2026_classification_obligatory_triple_systems/_index|petkov_2026_classification_obligatory_triple_systems/]]: Petkov registers a Lean formalization of the characterization of
-obligatory finite triple systems by their incidence graphs.
+[[set_theory/petkov_2026_classification_obligatory_triple_systems/_index|petkov_2026_classification_obligatory_triple_systems/]]: Petkov proves the classification of obligatory finite triple systems
+in Lean using linearity, bridges and cycle lengths.
 
 [[set_theory/petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions/_index|petkov_2026_obligatory_triple_systems_atoms_spectra_decompositions/]]: Petkov studies the structure of finite obligatory triple systems and gives
 an alternative proof of Li's classification.
@@ -197,8 +198,8 @@ edges has countable chromatic number, and hence that $h_G(n)/n\to\infty$
 for every graph $G$ that is not countably colorable, answering the second
 question of Problem 111; it carries a prose blueprint of the proof.
 
-[[set_theory/sanchez_foschiatti_2026_classification_countable_partition_ordinals_triangles/_index|sanchez_foschiatti_2026_classification_countable_partition_ordinals_triangles/]]: A research draft claims a classification of the countable exponents
-giving the triangle partition relation, including the three-term case.
+[[set_theory/sanchez_foschiatti_2026_classification_countable_partition_ordinals_triangles/_index|sanchez_foschiatti_2026_classification_countable_partition_ordinals_triangles/]]: The standalone Lean port proves the draft's classification of the
+countable exponents giving the triangle partition relation.
 
 [[set_theory/schilhan_2024_wetzel_families_continuum/_index|schilhan_2024_wetzel_families_continuum/]]: Shows a family of entire functions taking few values at each point is
 consistent with any value of the continuum of uncountable cofinality.
@@ -229,7 +230,7 @@ mainly about chromatic number, with their known consistency status.
 [[set_theory/soukup_2015_trees_ladders_graphs/_index|soukup_2015_trees_ladders_graphs/]]: Builds in ZFC an uncountably chromatic graph with no uncountable
 omega-connected subgraph, answering a 1985 Erdos-Hajnal question.
 
-[[set_theory/toktatop_2026_candidate_solution_erdos_problem_595/_index|toktatop_2026_candidate_solution_erdos_problem_595/]]: A review draft and Lean proof claim a graph with no four-clique that
+[[set_theory/toktatop_2026_candidate_solution_erdos_problem_595/_index|toktatop_2026_candidate_solution_erdos_problem_595/]]: Draft 2 constructs a graph in ZFC with no four-clique whose edges
 cannot be covered by countably many triangle-free graphs.
 
 [[set_theory/xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4/_index|xiang_2026_unified_first_order_zfc_constructibility_forcing_framework_lean_4/]]: Xiang reports Lean formalizations of three independence results. For the
@@ -272,6 +273,8 @@ Explicit links to this subject's problems support these cross-references.
   - [[../wiki/problems/set_theory/E0593/_index|E0593]]
 - [[graph_coloring/lambiehanson_2020_growth_rate_chromatic_numbers_finite_subgraphs/_index|lambiehanson_2020_growth_rate_chromatic_numbers_finite_subgraphs]]
   - [[../wiki/problems/set_theory/E0111/_index|E0111]]
+- [[graph_coloring/reiher_2024_graphs_large_girth/_index|reiher_2024_graphs_large_girth]]
+  - [[../wiki/problems/set_theory/E1177/_index|E1177]]
 - [[number_theory/various_1999_some_pauls_favorite_problems/_index|various_1999_some_pauls_favorite_problems]]
   - [[../wiki/problems/set_theory/E1169/_index|E1169]]
   - [[../wiki/problems/set_theory/E1171/_index|E1171]]

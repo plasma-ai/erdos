@@ -1,27 +1,25 @@
 ---
 name: set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory
 desc: |
-  Claims a full characterization of the finite triple systems forced in every
-  uncountably chromatic triple system, plus an exact chromatic spectrum
-  dichotomy.
+  Li gives a classification of obligatory finite triple systems and
+  proves that every other finite triple system can be avoided at each
+  uncountable chromatic number.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:41:31Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory
 
 [[set_theory/_index|..]]
 
-[[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/corollary_1_3|corollary_1_3]]: Li's claimed exact-spectrum dichotomy: for a finite triple system F the
-uncountable cardinals that are the chromatic number of some F-free triple
-system form the empty class when F lies in B and the class of all
-uncountable cardinals otherwise.
+[[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/corollary_1_3|corollary_1_3]]: Li proves that the uncountable chromatic numbers of systems avoiding
+a finite triple system F form the empty class for F in B and the class
+of all uncountable cardinals otherwise.
 
-[[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/corollary_1_4|corollary_1_4]]: Li's claimed answers to the three assertions of Erdős Problem 1177 in its
-exact-chromatic-number form: a small witness exists, two nonempty classes
-can be disjoint, and nonemptiness at one uncountable cardinal gives it at
-all of them.
+[[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/corollary_1_4|corollary_1_4]]: Li proves the size bound and the transfer between uncountable
+chromatic numbers in Problem 1177 and gives two nonempty avoidance
+classes with empty intersection.
 
 [[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/theorem_1_1|theorem_1_1]]: Li's claimed classification of the finite triple systems that occur in
 every triple system of uncountable chromatic number: exactly the members
@@ -29,9 +27,8 @@ of the class B, equivalently, isolated vertices removed, the linear
 systems whose Levi graph has a bridge at every hyperedge-node and whose
 Berge cycles are all even.
 
-[[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/theorem_1_2|theorem_1_2]]: Li's claimed exact linear calibration: every uncountable cardinal kappa is
-the chromatic number of some linear triple system, and when kappa is the
-successor of mu the system can be taken with at most 2^(2^mu) vertices.
+[[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/theorem_1_2|theorem_1_2]]: Li constructs a linear triple system of each uncountable chromatic
+number, with at most $2^{2^\mu}$ vertices for chromatic number $\mu^+$.
 
 ***
 
@@ -61,17 +58,21 @@ transfinite reservoir recursion, with imported inputs from
 Erdős-Hajnal-Rothschild, Reiher's bipartite-expansion theorem, the
 Erdős-Galvin-Hajnal property P and Hajnal-Komjáth (for the loose 7-cycle). For
 Problem 593 the paper claims the requested classification of forced
-configurations; for Problem 1177 it claims answers to all three clauses in their
-exact-chromatic-number form. This is a v1 preprint and remains unverified.
+configurations. For Problem 1177 the argument gives all three answers
+in their exact-chromatic-number form.
 
 Source: <https://arxiv.org/abs/2606.24882v1>.
 
-**Read status.** Claims checked: Theorems 1.1 and 1.2 and Corollaries 1.3
-and 1.4 (pp. 1-2), with their restatements and proofs as Theorem 5.7 (p. 13),
-Theorem 6.14 and Corollary 6.16 (p. 19) and Corollaries 7.1 and 7.2
-(pp. 20-21), were read clause by clause on the printed pages of arXiv v1. The
-proofs were read but not checked, and the imported theorems were not read in
-their sources.
+**Read status.** Proof partially verified. The statements on pp. 1–2
+and their restatements on pp. 13 and 19–21 were checked against arXiv
+v1. The
+[[../wiki/problems/set_theory/E1177/claims/evidence/verify/whole_claim/_index|graded review for Problem 1177]]
+covers the lift and bridge arguments, Proposition 5.4, Corollary 5.8
+and §§6–7, using
+[[set_theory/petkov_2026_classification_obligatory_triple_systems/is_obligatory_iff_isolated_reduction_intrinsic|Petkov's classification]]
+for Theorem 5.7 (i) if and only if (iii). Li's own proof of that
+equivalence was outside the review. The graph and cycle theorems used
+for Problem 1177 were checked at statement and application level.
 
 **Bears on.** [[../wiki/problems/set_theory/E0593/_index|#593]]: Theorem 1.1
 claims the characterization the problem asks for, of the finite 3-uniform
@@ -79,12 +80,11 @@ hypergraphs that appear in every 3-uniform hypergraph of uncountable chromatic
 number; the claim page
 [[../wiki/problems/set_theory/E0593/claims/2026_06_23_li|Li's classification]]
 records it as a claim on the problem.
-[[../wiki/problems/set_theory/E1177/_index|#1177]]: Corollary 1.4 claims the
-problem's three assertions, in their exact-chromatic-number form, are true,
-false and true, the second refuted by two triples sharing a pair and the loose
-7-cycle; the claim page
+[[../wiki/problems/set_theory/E1177/_index|#1177]]: Corollary 1.4 gives
+the answers yes, no and yes. Two triples sharing a pair and the loose
+7-cycle refute the second assertion. The claim page
 [[../wiki/problems/set_theory/E1177/claims/2026_06_23_li|Li's exact spectra]]
-records it as a claim on the problem.
+records the proof and its scope.
 
 **Results.**
 

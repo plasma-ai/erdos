@@ -7,7 +7,7 @@ desc: |
   threshold exponential in M^4 (K-1)^4 has K indices whose points lie on one
   line.
 created: 2026-10-08T14:54:07Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -88,3 +88,8 @@ points on one lattice line once $N$ meets the stated bound.
   collinear points; it does not address three dimensions, which the paper
   treats in
   [[discrete_geometry/gerver_1979_certain_sequences_lattice_points/theorem_2|Theorem 2]].
+- [[../wiki/problems/diophantine_problems/E0782/_index|Problem 782]].
+  Kitamura applies Theorem 1 with $K=6$ and
+  $S=\{1\}\times\{0,\ldots,\lceil C\rceil\}$ to the last block of a
+  quasi-progression of squares after subtracting the minimum gap times
+  the index. The bound on the block length depends only on $C$.

@@ -1,12 +1,12 @@
 ---
 name: set_theory/lee_2026_erdos_problem_623_free_subset_property/theorem_1_1
-title: "Theorem 1.1: both answers to Problem 623 are consistent, at different strengths"
+title: "Theorem 1.1: consistency strengths of the answers to Problem 623"
 desc: |
   Lee's main theorem: ZFC plus the positive answer to Problem 623 is
   consistent exactly when ZFC plus a measurable cardinal is, and ZFC plus the
   negative answer is consistent exactly when ZFC is.
 created: 2026-10-08T15:34:49Z
-updated: 2026-10-08T15:34:49Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -64,10 +64,14 @@ so by the contrapositive of (i) $\mathrm{Fr}_\omega(\aleph_\omega,\omega)$,
 and with it $E_{623}$, fails in $L^M$. The reverse implication the paper calls
 immediate.
 
-**Read depth.** Claims checked: the statements of Theorem 1.1, Corollaries
-5.3 and 5.4 and Theorem 5.2 were read clause by clause on the printed pages.
-The proofs on pp. 5--6 were read, not checked here; Koepke's theorems are
-used as the paper recalls them.
+**Read depth.** Proof verified for Theorem 1.1 on the external premises
+below. The
+[[../wiki/problems/set_theory/E0623/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks the two consistency transfers on pp. 5–6 and the equivalences
+they use. It reads the forcing argument as a relative consistency proof.
+It requires neither a transitive model nor preservation of the ground
+model's $\aleph_\omega$. The external theorems were used at statement
+level, without independent verification of their proofs.
 
 ## Dependencies
 
@@ -75,7 +79,11 @@ used as the paper recalls them.
 [[set_theory/lee_2026_erdos_problem_623_free_subset_property/proposition_2_2|Proposition 2.2]],
 [[set_theory/lee_2026_erdos_problem_623_free_subset_property/proposition_3_1|Proposition 3.1]] and
 [[set_theory/lee_2026_erdos_problem_623_free_subset_property/proposition_4_3|Proposition 4.3]];
-Koepke's Theorems 2.2 and 4.4; Scott's theorem.
+Koepke's
+[[set_theory/koepke_1984_consistency_strength_free_subset_property_omega/theorem_2_2|Theorem 2.2]]
+and
+[[set_theory/koepke_1984_consistency_strength_free_subset_property_omega/theorem_4_4|Theorem 4.4]],
+Scott's theorem (Lee [5]) and Gödel's constructibility theorem.
 
 ## Bears on
 

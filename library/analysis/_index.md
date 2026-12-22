@@ -3,7 +3,7 @@ name: analysis
 title: "Analysis"
 desc: "Sources filed under Analysis, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # Analysis
@@ -18,14 +18,16 @@ functions whose distributional Laplacian is a locally finite measure.
 and countable power all have topological dimension n minus one, the same
 as K itself.
 
+[[analysis/anonymous_2026_bound_number_maximum_modulus_points/_index|anonymous_2026_bound_number_maximum_modulus_points/]]: For each nonmonomial entire function, twice its initial exponent gap bounds
+the number of exact maximum modulus points outside a countable set of radii.
+
 [[analysis/armentano_et_al_2025_characterization_logarithmic_fekete_critical_configurations_at_most_six_points_all_dimensions/_index|armentano_et_al_2025_characterization_logarithmic_fekete_critical_configurations_at_most_six_points_all_dimensions/]]: Classifies logarithmic Fekete critical configurations with at most six
 points on unit spheres in every relevant dimension by a finite Gram-matrix
 computation, with a clear but restricted connection to E1045.
 
-[[analysis/astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/_index|astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/]]: Astra 6.2 and Shengtong Zhang claim arbitrarily large sets of positive
-integers whose cosine sums have negative excursions arbitrarily small
-relative to the square root of the set size. The manuscript and its Lean
-formalization appear together in Zhang's repository.
+[[analysis/astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/_index|astra_6_2_zhang_2026_prime_square_counterexample_chowla_cosine_conjecture/]]: Astra 6.2 and Shengtong Zhang disprove Chowla's cosine conjecture.
+For any $\varepsilon>0$ and arbitrarily large $N$, some set of $N$
+positive integers has cosine sum above $-\varepsilon\sqrt N$ at every angle.
 
 [[analysis/atkinson_1961_problem_erdos_szekeres/_index|atkinson_1961_problem_erdos_szekeres/]]: Sharpens the Erdos-Szekeres upper bound on the least possible maximum over
 the unit circle of a product of factors 1 - z^{a_k}: its logarithm is at
@@ -119,7 +121,7 @@ consecutive gaps stays below 1 + c log r/r for all large n, so the third
 de Bruijn–Erdős constant satisfies μ_r ≤ 1 + c log r/r; an unrefereed
 preprint that bounds the growth in the third part of Problem 1221.
 
-[[analysis/conjectures_io_2026_erdos_517_lean_fabry_gaps/_index|conjectures_io_2026_erdos_517_lean_fabry_gaps/]]: Jordan claims that an entire function with Fabry gaps assumes each value
+[[analysis/conjectures_io_2026_erdos_517_lean_fabry_gaps/_index|conjectures_io_2026_erdos_517_lean_fabry_gaps/]]: Jordan proves that an entire function with Fabry gaps assumes each value
 infinitely often, by descent on the exponential factor of a function
 with finitely many zeros.
 
@@ -138,6 +140,10 @@ distances among k planar points of diameter at most two at every even k
 from four on, finds the exact maximum for two, three and four points, and
 bounds it above by k to the k times exp of fifteen k to the six sevenths
 for large k.
+
+[[analysis/darvas_2026_solution_problem_erdos_herzog_piranian/_index|darvas_2026_solution_problem_erdos_herzog_piranian/]]: Darvas, Peng and Tao determine the infimum of the length of a real
+polynomial sublevel set by constructing a dual measure for the lower bound
+and an extremal probability for sharpness.
 
 [[analysis/debruijn_1951_functions_whose_differences_belong_given_class/_index|debruijn_1951_functions_whose_differences_belong_given_class/]]: Proves a function whose every difference is continuous splits into a
 continuous plus an additive function, and finds which classes share this
@@ -169,6 +175,9 @@ contain a transcendence base for the reals.
 dimension zero, in the strong sense that all its finite powers do, or is
 the whole real line, with analogs for subrings of the complex and p-adic
 numbers.
+
+[[analysis/elbert_1968_uber_eine_vermutung_von_erdos_betreffs_polynome_ii/_index|elbert_1968_uber_eine_vermutung_von_erdos_betreffs_polynome_ii/]]: Elbert bounds the real unit sublevel length of monic polynomials with all
+roots in $[-1,1]$ by $2\sqrt2$, with equality in each even degree.
 
 [[analysis/erdos_1945_lemma_littlewood_offord/_index|erdos_1945_lemma_littlewood_offord/]]: Proves sharp real signed-sum bounds, the complex projection estimate,
 and distinct shadow and Menger proofs of central-level family bounds.
@@ -341,7 +350,8 @@ bound 1 + 1/r for each fixed r; an unrefereed note.
 mean-normalized form for sequences of distinct points, with the two
 one-sided excesses at least a constant times root log r and the ratio at
 least 1 + log r/(100 r); an unrefereed, AI-assisted preprint registered as
-a proof claim for Problem 1221, with no acceptance evidence found.
+a proof claim for Problem 1221. The stronger ratio coefficient in the
+preprint is outside the reviewed technical completion.
 
 [[analysis/laczkovich_1980_functions_measurable_differences/_index|laczkovich_1980_functions_measurable_differences/]]: Records the measurable-summand weak difference theorem and its distinction
 from the continuous-summand formulation of Problem 908.
@@ -401,6 +411,9 @@ construction on a finite ordered tree of dyadic grids; bears on Problem 120.
 function to have a path where its modulus outgrows that function of the
 maximum modulus.
 
+[[analysis/pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points/_index|pardo_simon_sixsmith_2026_finite_order_answer_erdos_maximum_modulus_points/]]: Pardo-Simón and Sixsmith construct many equal maxima on selected circles.
+The upper-limit argument needs a restricted approximation estimate.
+
 [[analysis/peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization/_index|peilinliu66_dev_2026_jsp_000828_erdos_995_complete_lean_formalization/]]: The account peilinliu66-dev claims a Lean formalization of Ho's
 counterexample and the upper and lower estimates with positive
 exponent losses.
@@ -451,6 +464,10 @@ $N(\log N)^{1/p}$ for ergodic sums in $L^p$, $1<p<\infty$.
 For every smaller scale they give divergence even at the fixed
 sequence of times $2^j$.
 
+[[analysis/quietmethod_2026_square_sample_lagrange_interpolation/_index|quietmethod_2026_square_sample_lagrange_interpolation/]]: One array of interpolation nodes has unbounded Lebesgue functions
+at every point and a point of convergence for each real continuous
+function.
+
 [[analysis/ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/_index|ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/]]: Characterizes the permutations of the n-th roots of unity that preserve
 their quasi-independent or independent subsets in the plane, and bounds the
 largest quasi-independent subset as a prime factor of n is enlarged.
@@ -478,6 +495,10 @@ n-gon by a constant factor.
 
 [[analysis/steinhaus_1920_sur_les_distances_des_points_dans/_index|steinhaus_1920_sur_les_distances_des_points_dans/]]: Proves a set of positive measure contains infinitely many points with
 pairwise rational distances and that its distance set contains an interval.
+
+[[analysis/tao_2025_superlevel_sets_logarithmic_potentials/_index|tao_2025_superlevel_sets_logarithmic_potentials/]]: Tao studies the length of the set where a logarithmic potential is positive
+and gives a reduction by replacing mass on each component by its
+barycenter.
 
 [[analysis/toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument/_index|toledo_2026_certified_bounds_erdos_problem_1038_tail_free_forcing_argument/]]: States bounds for the infimum of the length of the positivity set of
 a logarithmic potential on the real line. The lower bound 1.828 assumes

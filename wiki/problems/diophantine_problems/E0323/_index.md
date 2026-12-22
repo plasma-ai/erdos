@@ -2,20 +2,21 @@
 name: problems/diophantine_problems/E0323
 title: Problem 323
 desc: |
-  Asks whether $f_{k,k}(x)\gg_\epsilon x^{1-\epsilon}$ and, for $m<k$, whether
-  $f_{k,m}(x)\gg x^{m/k}$, where $f_{k,m}(x)$ counts the integers up to $x$ that
-  are sums of $m$ nonnegative $k$th powers.
+  Peilin Liu proves both lower bounds for the number of distinct sums
+  of $m$ nonnegative $k$th powers up to $x$. For fixed $1\le m<k$ the
+  count has order $x^{m/k}$. For $m=k$ it is $\gg_{k,\epsilon}x^{1-\epsilon}$
+  for every $\epsilon>0$.
 tags:
 - Number theory
 - Powers
 parts:
 - i
 - ii
-status: claimed
+status: solved
 claim: proved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # Problem 323
@@ -43,9 +44,17 @@ $$
 
 for sufficiently large $x$?
 
-**Status.** Peilin Liu claims both lower bounds, with an asymptotic
-formula when $m<k$. The near-linear lower bound for $m=k$ leaves open
-whether $f_{k,k}(x)=o(x)$ for $k>2$.
+**Formulation.** The integers $m,k$ are fixed as $x$ tends to infinity.
+The constants and thresholds may depend on $k,\epsilon$ in part (i)
+and on $k,m$ in part (ii). The count includes zero, allows repeated
+summands and counts each sum once.
+
+**Status.** Yes to both questions.
+[[problems/diophantine_problems/E0323/claims/2026_12_12_liu|Peilin Liu]]
+proves $f_{k,k}(x)\gg_{k,\epsilon}x^{1-\epsilon}$ for every $k\ge1$
+and every $\epsilon>0$, and $f_{k,m}(x)\gg_{k,m}x^{m/k}$ for
+$1\le m<k$. The first bound leaves open whether $f_{k,k}(x)=o(x)$
+for $k>2$.
 
 **Source.** [erdosproblems.com/323](https://www.erdosproblems.com/323), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #323,
@@ -59,31 +68,38 @@ https://www.erdosproblems.com/323.
   [[../library/number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]].
 
 **Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/323.lean).
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/40e7c98697de6f66b8cbdbf641749ab39ed9c152/FormalConjectures/ErdosProblems/323.lean).
 Liu's
 [[../library/number_theory/liu_2026_number_theory_notes/erdos_323_lean|Lean theorem]]
-states both lower bounds for natural $x$ by a different argument from the
-written proof.
+proves both lower bounds for natural $x$. Replacing a real cutoff $x$
+by $\lfloor x\rfloor$ preserves the count and changes the bounds by
+at most a constant factor.
 
 ## Current assessment
 
-For part (i), $m=k$,
-[[problems/diophantine_problems/E0323/claims/2026_12_12_liu|Liu]]
-claims $f_{k,k}(x)\gg_{k,\epsilon}x^{1-\epsilon}$
-for every $k\ge1$ and every $\epsilon>0$. For $k\ge3$ he uses
-Cauchy–Schwarz with Davidson and Wooley's bound for equal sums. For part
-(ii), $m<k$, he counts unordered tuples by volume and claims that
-collisions between them contribute a lower-order error. This would give
-an asymptotic with a positive leading constant for every $1\le m<k$.
+Liu's Lean proof counts a large family of tuples in which each sum
+occurs a bounded number of times. For $2\le m\le k$, take
+$P=\lfloor(x/m)^{1/k}\rfloor$. Every tuple of $m$ bases in $[1,P]$
+gives a sum at most $x$. A sieve selects $\gg P^{m-\eta}$ tuples, and
+a rank argument using OpenAI's arithmetic Jacobian bound controls the
+multiplicity within that family. For $m=k$ one can take
+$\eta=\min(1,k\epsilon)$, and for $m<k$ one can take $\eta=0$.
+For $m=1$ the count is exactly $\lfloor x^{1/k}\rfloor+1$.
 
-The
-[[../library/number_theory/liu_2026_number_theory_notes/erdos_323|written theorem]]
-relies on OpenAI's unrefereed strong Bombieri–Lang result for the
-hypothesis in Davidson and Wooley's estimates. The Lean argument uses
-OpenAI's arithmetic Jacobian bound to control multiplicities on a
-selected set of tuples. The two postings and the Justin Sun Prize
-submissions were read for their statements and proof outlines on
-2026-12-20. Neither proof has been verified here.
+For fixed $m<k$, sorting the bases gives the matching upper bound
+
+$$
+f_{k,m}(x)\le\binom{\lfloor x^{1/k}\rfloor+m}{m}
+=\left(\frac{1}{m!}+o(1)\right)x^{m/k}.
+$$
+
+This determines the order of growth. It also shows why the lower
+constant must be allowed to depend on the parameters. Taking $k=m+1$
+rules out a common positive constant as $m$ grows. Liu's
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_323|written Theorem 2]]
+claims more, namely that $f_{k,m}(x)/x^{m/k}$ tends to a specific
+positive constant. Its argument estimates collisions among unordered
+tuples. The asymptotic formula remains unverified.
 
 ## Known Results
 

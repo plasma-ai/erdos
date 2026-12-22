@@ -2,15 +2,17 @@
 name: problems/unit_fractions/E0301/claims/2026_07_30_della_pietra
 title: "Della Pietra: unit-fraction-free sets of density above one half"
 desc: |
-  An AI-assisted partial proof claim of 30 July 2026 by Donald Della Pietra that
-  $f(N)\ge(1/2+\varepsilon)N$ for an absolute $\varepsilon>0$ and all large $N$.
-  This would answer the particular question of Problem 301 in the negative.
+  Della Pietra constructs sets of size at least
+  $(1/2+\varepsilon)N$ for some absolute $\varepsilon>0$ and all
+  sufficiently large $N$, avoiding relations of every length.
 authors:
 - Donald Della Pietra
-status: claimed
+status: accepted
 claim: disproved
 scope: partial
 settles: [one_half]
+evidence:
+- reviewed
 published: 2026-07-30
 submitted: 2026-07-30
 links:
@@ -24,32 +26,23 @@ links:
   kind: discussion
   date: 2026-07-30
 created: 2026-10-07T07:12:56Z
-updated: 2026-10-08T02:31:50Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 ***
 
 **Claim.** Let $f(N)$ be the extremal function of
-[[problems/unit_fractions/E0301/_index|Problem 301]]. The manuscript *A
-positive-density improvement for all-length unit-fraction-free sets*
-(Theorem 1.1, p. 1) states that there is an absolute $\varepsilon>0$ such
-that $f(N)\ge(1/2+\varepsilon)N$ for all sufficiently large $N$. If correct,
-this answers the problem's particular question, whether
-$f(N)=(1/2+o(1))N$, in the negative; the monograph's question of 1980,
-whether the interval example $(N/2,N]$ can be beaten by a positive
-proportion, would be answered yes. The claim's own account of the route: a
-set inside $(N/3,N]$ admits no relation with three or more terms, since a
-$k$-term relation forces $ak<N$; the construction keeps a centered-regular
-subset of the top half $[\lceil N/2\rceil,N]$ and adjoins the centered-regular
-odd integers of $(N/3,N/2)$ free of prime factors below a parameter $L$, so
-that any surviving two-term relation $1/a=1/b+1/c$ has both $b$ and $c$ even
-and can be written $a=trs$, $b=tr(r+s)$, $c=ts(r+s)$; Theorem 3.1 of de la
-Bretèche and Tenenbaum, a mean-value bound for arithmetic functions at the
-three linear forms $r$, $s$, $r+s$, together with Tenenbaum's one-variable
-mean-value theorem for multiplicative functions, show that the elements
-involved in such relations number far fewer than the $\asymp N\rho_L$
-adjoined ones, $\rho_L=\prod_{p<L}(1-1/p)$, and deleting them leaves a
-relation-free set of size at least $N/2+N\rho_L/24$.
+[[problems/unit_fractions/E0301/_index|Problem 301]].
+For an absolute $\varepsilon>0$ and every sufficiently large
+integer $N$, Donald Della Pietra constructs a subset of $[1,N]$
+of size at least $(1/2+\varepsilon)N$ with no relation
+
+$$
+\frac1a=\sum_{i=1}^k\frac1{b_i}
+$$
+
+for any $k\ge2$ and pairwise distinct $a,b_1,\ldots,b_k$ in the
+set. This is Theorem 1.1 of his draft of 30 July 2026.
 
 **Submission note.** Posted to erdosproblems.com as a proof claim by Donald
 Della Pietra (account dondellapietra) on 30 July 2026, giving "GPT 5.6 Sol" as
@@ -71,36 +64,63 @@ the AI used:
 > and the paper are independent routes to the same theorem. The pinned Mathlib
 > is an unmerged Mertens fork branch. Developed using GPT 5.6 Sol.
 
-**Covers.** The particular question, answered in the negative, and a lower
-bound $f(N)\ge(1/2+\varepsilon)N$ with an unspecified absolute
-$\varepsilon$. Not covered: the estimate of $f(N)$ beyond that, in
-particular the asymptotic constant.
+**Covers.** The bound gives $\liminf f(N)/N>1/2$, disproving
+$f(N)=(1/2+o(1))N$. The construction beats the size of
+$(N/2,N]\cap\mathbb N$ by a fixed positive proportion of $N$
+for all sufficiently large $N$. It leaves open the existence
+and value of a limiting density.
 
-**Standing.** Claimed. The claimant is the human submitter, Donald Della
-Pietra, who filed the claim as partial on the erdosproblems.com proof-claim tab
-on 30 July 2026 naming the system GPT 5.6 Sol; the manuscript's Section 8 (p. 9)
-says that AI systems gave substantial assistance and that the mathematical
-claim is unrefereed. The manuscript is the ten-page PDF in the claimant's
-repository, linked above at the repository's head commit of 30 July 2026; it
-has no arXiv version, no journal record and no independent review. The same
-repository holds a Lean 4 development that the claimant describes as proving
-the lower bound end to end with no `sorry` and no axioms beyond `propext`,
-`Classical.choice` and `Quot.sound`, against a pinned fork of Mathlib carrying
-an unmerged file on Mertens' theorem; the claim's notes say that the two cited
-analytic inputs are not formalized as stated but replaced by explicit
-surrogates proved in Lean, so that the paper and the Lean are presented as
-independent routes. The proof was not checked and nothing was built, so the
-repository gives no `formalized` evidence. The repository's head commit also
-announces a companion upper bound, $f(N)\le(15437/19344+o(1))N\approx0.798N$,
-with a divisor-block certificate at $M=60$ kernel-checked and the full
-optimization at $M=5040$ not formalized; that result has
-[[problems/unit_fractions/E0301/claims/2026_07_30_della_pietra_upper|its own claim page]].
-Two comments stand under the claim: one reports that a GPT review found no
-fatal issue but asked for Proposition 4.1 to be expanded, and one remarks that
-Sawin's recent framework for
-[[problems/unit_fractions/E0327/_index|Problem 327]] is what makes the
-argument possible; neither is an acceptance. The erdosproblems.com label was
-OPEN (page last edited 16 January 2026), and the tab's standing notice says that
-listing a claim implies no examination. The lower bound is the input of
+**Depends on.** [[../library/unit_fractions/della_pietra_2026_positive_density_improvement_all_length_unit_fraction_free_sets/theorem_1_1|Theorem 1.1]]
+of the July draft. The review proves the needed one-variable
+estimate directly and supplies an independent sieve proof of the
+three-form bound. No other claim is a premise.
+
+**Construction.** The set lies in $(N/3,N]$. Distinctness forces
+$ak<N$, so every surviving relation has length two and head
+$a<N/2$. Add integers from $(N/3,N/2)$ with no prime divisor below
+$L>2$ to a subset of $[\lceil N/2\rceil,N]$, imposing the paper's
+regularity conditions on both sets. Every added head is odd, so
+the two endpoints of a relation must be even and in the top set.
+Delete just the low heads that occur in a relation.
+
+Write $\rho_L=\prod_{p<L}(1-1/p)$. For a suitable fixed $L$ the
+low set has at least $N\rho_L/12$ elements for all large $N$.
+The loss from the top interval and the number of incident heads
+are each at most $N\rho_L/48$, giving $\varepsilon=\rho_L/24$.
+The losses can be made arbitrarily small relative to $N\rho_L$
+by choosing $L$ large first and then taking $N$ sufficiently large.
+The number of heads deleted can still grow linearly at fixed $L$.
+
+**Acceptance.** Plasma AI accepted the written lower bound on
+22 December 2026 UTC. An independent mathematical reviewer (GPT-6)
+returned **refutation-failed** for the theorem and both consequences
+in the [[problems/unit_fractions/E0301/claims/evidence/verify/whole_claim/report|report]].
+A separate mathematical grader (GPT-6) gave the review a
+[[problems/unit_fractions/E0301/claims/evidence/verify/whole_claim/grade|grade]]
+of **PASS**. Both worked in fresh contexts.
+
+The [[problems/unit_fractions/E0301/claims/evidence/verify/whole_claim/_index|review record]]
+gives the two exact arithmetic checks. The accepted proof uses
+displays (4) and (5) only for $Y\ge L$. It specifies the order of
+limits and uses the manuscript's deletion of heads. The broader
+deletion wording in the frozen Claim also works with the tighter
+tolerances established in the report.
+
+**Attribution.** The forum submission names GPT 5.6 Sol. In §8
+Della Pietra describes substantial AI assistance and takes
+responsibility for the argument. The submission and draft are
+both dated 30 July 2026. The manuscript credits work on
+[[problems/unit_fractions/E0327/_index|Problem 327]]
+as a starting point for the parameter search. Two comments under
+the proof claim discuss an expansion of Proposition 4.1 and the
+connection with Sawin's framework. The lower bound is also cited in
 [[problems/unit_fractions/E0302/claims/2026_08_16_khanukov|Khanukov's claim]]
-on Problem 302.
+on Problem 302. Della Pietra's
+[[problems/unit_fractions/E0301/claims/2026_07_30_della_pietra_upper|upper bound]]
+is a separate claim.
+
+**Formalization.** Section 8 describes a separate Lean 4 argument
+using explicit substitutes for the two analytic inputs and a
+different parameter choice. It reports a dependency on an unmerged
+Mathlib branch. This assessment covers the written argument and its
+parameter inequalities only. It gives no formalized evidence.

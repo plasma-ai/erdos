@@ -4,7 +4,7 @@ desc: The 11 claim pages of Problem 145, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # problems/integer_sequences/E0145/claims
@@ -42,10 +42,10 @@ single-gap limit.
 gaps between squarefree numbers, using a bound for the tail of each
 integer moment.
 
-[[problems/integer_sequences/E0145/claims/2026_12_13_dumbjack|2026_12_13_dumbjack]]: Hong Haomiao's repository claims convergence for every nonnegative real
-exponent by applying a formalization of Granville's implication to
-OpenAI's Lean abc theorem. Hong is the maintainer and disclaims personal
-authorship of the reasoning and proof code.
+[[problems/integer_sequences/E0145/claims/2026_12_13_dumbjack|2026_12_13_dumbjack]]: The Lean proof posted by dumbjack establishes convergence for every
+nonnegative real exponent by applying Granville's implication to
+OpenAI's abc theorem. Hong Haomiao maintains the repository and
+disclaims personal authorship of the reasoning and proof code.
 
 [[problems/integer_sequences/E0145/claims/2026_12_13_guillabert|2026_12_13_guillabert]]: Max Guillabert claims convergence of the moment of every nonnegative
 real order for squarefree gaps. His Lean proof adapts Granville's

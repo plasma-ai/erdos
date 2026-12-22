@@ -49,8 +49,8 @@ contrasts this with the Erdős--Hajnal theorem that the continuum hypothesis
 gives $\alpha\not\to(\alpha,3)^2$ for both ordinals, so the partition property
 of $\omega_1\omega$ is independent of ZFC.
 
-A refereed paper states the §3 theorem in the same form: the introduction
-of
+A refereed paper restates the conclusion for $\omega_1\omega$. The
+introduction of
 [[set_theory/chen_2018_cardinal_characteristics_continuum_partitions/_index|Chen, Garti and Weinert]],
 after their Fact 1.1, says that Baumgartner proved in this chapter that
 $\mathrm{ZFC}+\mathrm{MA}_{\aleph_1}$ implies
@@ -72,14 +72,17 @@ erdosproblems.com relation holds in a model of ZFC for every finite $k$. That
 bridging step is author-recorded here and not independently reviewed; the color
 reduction lemma of Gao's deposit is the only written form of it found.
 
-**Read status.** Unread: the chapter's text was not obtained. The consumed
-statement, the §3 theorem, was checked against the zbMATH review (Zbl
-0703.03027, read 2026-09-27 through the zbMATH Open API) and against the
-paper of Chen, Garti and Weinert, which state it in the same form; the
-chapter's own theorem numbering is unknown, so the result page carries a
-descriptive name.
+**Read status.** Unread. The chapter's text was not obtained. The §3
+statement was checked against the zbMATH review (Zbl 0703.03027, read
+2026-09-27 through the zbMATH Open API). The
+[[../wiki/problems/set_theory/E0597/claims/evidence/verify/whole_claim/report|review for Problem 597]]
+of 22 December 2026 checked the implication for $\omega_1\omega$
+and all natural $n$ in Chen, Garti and Weinert, arXiv:1801.00238v1,
+pp. 5 and 25. Howe et al. cite Theorem 3.5(a). Neither that locator nor
+the proof was checked in the chapter.
 
-**Bears on.** [[../wiki/problems/set_theory/E1171/_index|#1171]].
+**Bears on.** [[../wiki/problems/set_theory/E0597/_index|#597]] and
+[[../wiki/problems/set_theory/E1171/_index|#1171]].
 
 **Results.**
 

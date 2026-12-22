@@ -7,7 +7,7 @@ desc: |
   1/(2 sqrt(log 2)), so A(x)/x = exp(-(c+o(1)) sqrt(log x) log log x)
   with c = 1/(2 sqrt(log 2)).
 created: 2026-10-08T17:47:53Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 ***
@@ -68,9 +68,19 @@ doi:10.5281/zenodo.21326350). Nothing was built or audited here.
 
 ## Read depth
 
-Claims checked: the definitions, Theorem 1.1, its restatement on p. 2 and the
-deduction from Theorems 4.3 and 8.3 were read clause by clause on the page
-images of the print. Nothing here is independently reviewed.
+Proof verified for Theorem 1.1 of v2 with local corrections in the
+proofs of the two bounds. The
+[[../wiki/problems/integer_sequences/E0768/claims/evidence/verify/whole_claim/report|independent review]]
+and
+[[../wiki/problems/integer_sequences/E0768/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 UTC cover the definition, both bounds and the
+passage to the requested asymptotic. The construction gives the upper
+limit bound for the normalized logarithm at every large cutoff by
+monotonicity of $A(x)$. The compression argument gives the lower
+limit bound, including integers with repeated prime factors. Since
+$A(x)\ge1$ for $x\ge1$, exponentiation recovers the proportion at
+$x=N$. The outside inputs to Theorem 4.3 were checked at statement
+and application depth. The review excludes the formalization.
 
 ## Dependencies
 

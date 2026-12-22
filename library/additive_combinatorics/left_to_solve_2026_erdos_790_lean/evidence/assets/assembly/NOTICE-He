@@ -1,0 +1,94 @@
+erdos-lean
+Copyright 2026 HongJin HE
+
+This project includes material derived from Formal Conjectures
+(https://github.com/google-deepmind/formal-conjectures), namely the definitions
+`IsLacunary`, `fourierPartial` and the shape of the statement of Erdős Problem 996
+(FormalConjectures/ErdosProblems/996.lean and
+FormalConjecturesForMathlib/NumberTheory/Lacunary.lean, commit a9fb8e86c0):
+
+  Copyright 2025 The Formal Conjectures Authors.
+  Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+These definitions appear, with minor adaptations, in ErdosLean/Erdos996/Statement.lean.
+
+This project also includes material derived from Formal Conjectures, namely the shape of the
+statement of Erdős Problem 1199 (FormalConjectures/ErdosProblems/1199.lean, commit a14a7a739a):
+
+  Copyright 2026 The Formal Conjectures Authors.
+  Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This statement appears, with minor adaptations, in ErdosLean/Erdos1199/Statement.lean.
+
+The statement of Erdős Problem 612 in ErdosLean/Erdos612/Statement.lean was written
+independently for this project. It follows the graphs-on-Fin-n convention of Formal Conjectures
+(https://github.com/google-deepmind/formal-conjectures) and is similar in shape to the draft by
+Kenta Kitamura in formal-conjectures issue #828; no code or data from either source, or from
+KitaKen1/erdos-612-lean, is included.
+
+ErdosLean/Erdos514/* contains no third-party material: the statement was written from the problem
+text on erdosproblems.com (google-deepmind/formal-conjectures has no file for Problem 514), and the
+proof uses only Mathlib. ErdosLean/Erdos514/Statement.lean is original to this project and is not
+derived from Formal Conjectures.
+
+The Erdős Problem 956 files (ErdosLean/Erdos956/) do not include material from third-party code.
+The statement was written from scratch from the problem text on erdosproblems.com. The
+construction follows the mathematical note "Unit distances between disjoint convex translates"
+(https://www.ulam.ai/research/erdos956.pdf, 27 April 2026). The note's mathematics is based on
+the work of P. Valtr (Oberwolfach Reports 2 (2005), Report 17/2005;
+https://kam.mff.cuni.cz/~valtr/n.pdf). No code from the note's accompanying Lean file was used.
+
+This project also includes material derived from erdos-265-lean by Kenta Kitamura
+(https://github.com/KitaKen1/erdos-265-lean, commit 16db9f29ad), namely the shape of the
+predicate `IsRationalPairSequence` and of the statement `erdos265_negative_answer`
+(lean/Erdos265/Statement.lean and README.md):
+
+  Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+These appear, with minor adaptations (renamed `IsRationalPair` and `Erdos265LimsupNegative`),
+in ErdosLean/Erdos265/Statement.lean. The proofs in ErdosLean/Erdos265 are an independent
+formalization and do not copy code from that repository. The mathematics of the barrier half
+(aₙ^{1/2ⁿ} → 1) is due to K. Kitamura.
+
+This project also includes material derived from Formal Conjectures, namely the definition
+`IsLacunary` and the conventions for the statement of Erdős Problem 996
+(FormalConjectures/ErdosProblems/996.lean, commit a9fb8e86c0), reused for Erdős Problem 995:
+
+  Copyright 2025 The Formal Conjectures Authors.
+  Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This definition appears, with minor adaptations, in ErdosLean/Erdos995/Statement.lean.
+
+This project also includes material derived from plby/lean-proofs
+(https://github.com/plby/lean-proofs, commit 8822f7ddef30fadbd92e1c6ab4ed897af356af5e), namely
+second-moment (Paley–Zygmund type) lemmas from
+src/latest/ErdosProblems/Erdos1165/SecondMoment.lean:
+
+  Copyright 2026 The Formal Conjectures Authors.
+  Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+These lemmas appear, with modifications (renamed with the prefix `alt_ml_`, moved into the
+namespace `DuffinSchaeffer`, adapted to the pinned Lean/Mathlib version), in
+ErdosLean/DuffinSchaeffer/Parts/MeasureLower.lean, which retains the original notice. The other
+files in ErdosLean/DuffinSchaeffer/ do not include code from plby/lean-proofs. In particular, they
+do not include code from its Erdős Problem 999 development. The statement
+(ErdosLean/DuffinSchaeffer/Statement.lean) was written from scratch. The mathematics is due to
+D. Koukoulopoulos and J. Maynard (Ann. of Math. 192 (2020), 251–307).
+
+This project also includes material derived from Formal Conjectures, namely the definitions
+`sumMultiset` and `Erdos494Unique` and the statements of `erdos_494.variants.gordon_fraenkel_straus`,
+`erdos_494.variants.k_eq_card` and `erdos_494.variants.card_eq_2k`
+(FormalConjectures/ErdosProblems/494.lean, commit 1e668fa332):
+
+  Copyright 2025 The Formal Conjectures Authors.
+  Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+These appear verbatim in ErdosLean/Erdos494/Statement.lean (the three statements as the bodies of
+`GFSStatement` and `Erdos494Full`). The proofs in ErdosLean/Erdos494 are an independent
+formalization; no code from Formal Conjectures, from forks of it, or from other Lean developments
+of Erdős Problem #494 is included.
+
+The Erdős Problem 956 upper-bound files (ErdosLean/Erdos956Upper/) do not include material from
+third-party code. They reuse the statement file ErdosLean/Erdos956/Statement.lean of this
+repository. The proof follows the published argument of P. Erdős and J. Pach (Combinatorica 10
+(1990), 261-269) via the crossing lemma.

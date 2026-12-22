@@ -1,14 +1,16 @@
 ---
 name: problems/diophantine_problems/E0324/claims/2026_12_12_guillabert
-title: Guillabert's large odd power of a shifted variable
+title: Guillabert's Lean proof of existence
 desc: |
-  Max Guillabert's Lean theorem states an affirmative answer with no
-  hypothesis, using the four-term bound from OpenAI's Vojta development.
+  Max Guillabert proves that some integer polynomial has distinct sums
+  on all pairs $0\le a<b$. The theorem leaves the polynomial unspecified.
 authors:
 - Max Guillabert
-status: claimed
+status: accepted
 claim: proved
 scope: full
+evidence:
+- formalized
 published: 2026-12-12
 submitted: 2026-12-16
 links:
@@ -31,14 +33,14 @@ links:
   kind: record
   date: 2026-12-18
 created: 2026-12-20T02:40:53Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 ***
 
-**Claim.** Max Guillabert claims that $(X+1)^n$ for a sufficiently large
-odd integer $n$ gives distinct sums on the pairs $0\le a<b$, answering
-[[problems/diophantine_problems/E0324/_index|Problem 324]] affirmatively.
+**Claim.** Max Guillabert proves in Lean that there exists a polynomial
+$f\in\mathbb Z[X]$ such that for all nonnegative integers $a<b$ and
+$c<d$, the equality $f(a)+f(b)=f(c)+f(d)$ implies $a=c$ and $b=d$.
 
 **Submission note.** The [workflow](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49751197337)
 for the second submission `0j0ca9zpzmq7` began on 16 December 2026 at 08:14 UTC.
@@ -70,6 +72,13 @@ Version 1, registered on 9 December 2026, gives this abstract.
 > C·M^(4⌈κ⌉) with M ≥ 2, a contradiction. The result is conditional on the
 > n-conjecture.
 
+**Covers.** This answers
+[[problems/diophantine_problems/E0324/_index|Problem 324]] in full.
+The same polynomial works for all pairs, even when the pairs share
+an entry. The statement leaves its form and degree unspecified.
+Guillabert describes $(X+1)^n$ for one large odd $n$ in the version 2
+abstract.
+
 **Versions.** The version 2 abstract conflates two conditional arguments.
 Guillabert's
 [first README](https://github.com/max-otc/crx-erdos-324/blob/6d9185dc7a847791879035a41fd067ed2115045a/README.md)
@@ -80,15 +89,38 @@ proper subsum.
 
 **Depends on.** Guillabert's
 [[../library/diophantine_problems/guillabert_2026_erdos_problem_324_lean/erdos_324|Erdos324.erdos_324]]
-imports `minimal_four_term_exception` from OpenAI's unrefereed Vojta
-development. The README credits Codex and Claude with the Lean proof.
+uses `minimal_four_term_exception` from OpenAI's Vojta development.
+The registered source includes its proof and imports it in `Solution.lean`.
+
+**Attribution.** Guillabert credits Cornelissen and Poonen with the
+height argument. The README credits OpenAI Codex and Anthropic Claude
+with writing the Lean proof in a research process run by CRX.
 
 **Dating.** The README gives 12 December 2026 as the publication date.
 The first commit with no hypothesis is dated 23:31 UTC that day. Its
 push time is unknown. Justin Sun Prize submission 5825 links it on
 14 December.
 
-**Standing.** Claimed. Palomar reports verification by `con-ron` and
-`nanoda` on 16 December 2026 at 08:24 UTC for version 2. The statements
-and records were checked on 2026-12-20. The development has not been
-rebuilt or replayed here.
+**Sources examined.** The December postings and Palomar entries for
+Problem 324 were read for their statements and proof outlines on
+2026-12-20. Palomar reports verification of version 2 by `con-ron` and
+`nanoda` on Lean `v4.35.0-rc2` on 16 December 2026 at 08:24 UTC.
+
+**Acceptance.** Formalized. On 2026-12-22 Plasma AI rebuilt the registered
+version 2 source offline on Lean `v4.35.0-rc2`. Comparator accepted
+`Erdos324.erdos_324` against `Challenge.lean`. The
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_324_lean/evidence/verify/replay_receipt|replay receipt]]
+records the kernel replay of all 111,205 constants in the proof's
+dependency closure into an empty environment. The only axioms were
+`propext`, `Classical.choice` and `Quot.sound`. The target type matched
+the challenge and all 599 constants in the statement passed comparison.
+
+A fresh GPT-6 reviewer found
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_324_lean/evidence/verify/statement_fidelity/report|the statement faithful]]
+to the full existence question (**refutation-failed**). A distinct GPT-6
+grader working in a fresh context
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_324_lean/evidence/verify/statement_fidelity/grade|passed the review]]
+on 2026-12-22. The verdict **refuted-as-stated** concerns only whether
+the theorem specifies the odd power named in the reviewed Claim.
+Acceptance covers existence alone. The review leaves the construction
+itself unassessed.

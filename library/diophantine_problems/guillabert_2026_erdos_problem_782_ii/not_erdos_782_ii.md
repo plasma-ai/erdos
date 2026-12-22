@@ -2,10 +2,10 @@
 name: diophantine_problems/guillabert_2026_erdos_problem_782_ii/not_erdos_782_ii
 title: Erdos782.not_erdos_782_ii
 desc: |
-  Guillabert's Lean statement denies the existence of Hilbert cubes
-  of squares with nonzero integer generators in every dimension.
+  Guillabert proves in Lean that there are no Hilbert cubes
+  of squares with nonzero integer generators beyond a fixed dimension.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -32,9 +32,14 @@ In `no_cubes` the two halves of a $2B$-generator cube give two sets of
 subset sums of size at least $B+1$ each. Adding the base to one set
 would violate this bound.
 
-**Read status.** Claims checked on 2026-12-20 against `Definitions.lean`
-and `Solution.lean`. The reduction was read without verifying the proof,
-its imports or the reported replays.
+**Read status.** Proof verified for `Erdos782.not_erdos_782_ii`. The
+[[diophantine_problems/guillabert_2026_erdos_problem_782_ii/evidence/verify/replay_receipt|kernel replay]]
+and
+[[diophantine_problems/guillabert_2026_erdos_problem_782_ii/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 establish the negative answer to part (ii).
+The review covers both dimension with nonzero generators and the number
+of distinct vertices. It gives no separate verdict on the arithmetic
+input or on the theorem for part (i).
 
 **Bears on.**
 

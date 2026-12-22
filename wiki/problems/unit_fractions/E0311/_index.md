@@ -2,14 +2,15 @@
 name: problems/unit_fractions/E0311
 title: Problem 311
 desc: |
-  Asks whether the least non-zero distance $\delta(N)$ from $1$ to a sum
-  $\sum_{n\in A}1/n$ with $A\subseteq\{1,\ldots,N\}$ equals $e^{-(c+o(1))N}$ for
-  some constant $c\in(0,1)$.
+  Astra claims that the least nonzero distance $\delta(N)$ from one to a
+  sum of distinct reciprocals with denominators at most $N$ has no finite
+  positive limiting exponential rate.
 tags:
 - Number theory
 - Unit fractions
 status: claimed
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -36,18 +37,22 @@ for some constant $c\in (0,1)$?
 (page last edited 16 January 2026). $\delta(N)$ is the least nonzero
 distance from $1$ to a reciprocal subset sum of $\{1,\ldots,N\}$. The 1980
 monograph minimizes only over sets $A$ containing no $S$ with
-$\sum_{n\in S}1/n=1$; a discussion comment of 17 August 2025 shows the two
-minima equal: a set containing such an $S$ has reciprocal sum at least
-$1+1/N$, so it never attains a distance below $1/N$, and a direct check
-covers the small $N$. Since $\delta(N)\ge1/\mathrm{lcm}(1,\ldots,N)=e^{-(1+o(1))N}$,
+$\sum_{n\in S}1/n=1$. A discussion comment of 17 August 2025 gives
+Kovač's equivalence. A set containing such an $S$ and having nonzero
+error overshoots by at least $1/N$. To get a positive residual at most
+$1/N$ without such a subset, start with the empty set at $N=1$. At each
+step $N\ge2$ add $N$ only if the residual exceeds $1/N$. After an
+addition it lies in $(0,1/(N-1)-1/N]$. This proves equality of the
+minima for every $N$, including ties, as in Section 1 of [As26].
+Since $\delta(N)\ge1/\mathrm{lcm}(1,\ldots,N)=e^{-(1+o(1))N}$,
 the question is whether $\delta(N)$ is exponentially small with a rate
 strictly between the trivial rate $1$ and $0$; erdosproblems.com writes the
 conjectured constant as $c\in(0,1)$.
 
-**Status.** [[problems/unit_fractions/E0311/claims/2026_12_18_astra|Astra]]
-claims a negative answer. The proposed disproof excludes every finite
-positive limit of $-\log\delta(N)/N$. It leaves open whether the ratio
-converges to zero.
+**Status.** Assuming the logarithmic determinant inequality [AV],
+[[problems/unit_fractions/E0311/claims/2026_12_18_astra|Astra]]
+excludes every finite positive limit of $-\log\delta(N)/N$. The claimed
+disproof leaves open whether the ratio converges to zero.
 
 **Source.** [erdosproblems.com/311](https://www.erdosproblems.com/311),
 accessed 2026-09-18: the problem page (labeled OPEN, with erdosproblems.com's
@@ -76,22 +81,72 @@ https://www.erdosproblems.com/311, accessed 2026-09-18.
   rnaf382. The input of Tang's note (its Proposition 3.2 and Lemma 4.1);
   used on this page only through that note. Library home:
   [[../library/unit_fractions/liu_2024_further_questions_regarding_unit_fractions/_index|liu_2024_further_questions_regarding_unit_fractions]].
+- [As26] Astra,
+  [No positive limiting exponential rate for reciprocal subset sums near one](https://github.com/BarkaszPeter/erdos-311-reciprocal-subset-sums/blob/dd85cc9aa52f145de0e5efd5ffa2861b935c76a7/paper/reciprocal-gap.md),
+  18 December 2026, Sections 1–5. The
+  [[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/_index|library card]]
+  records the edition and the credit for research direction to
+  `BarkaszPeter`.
+- [AV] Levent Alpöge, an anonymous collaborator and Claude,
+  [[../library/number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_311_tower_condition_5|Arithmetic.V.SharpForm.towerCondition_5]],
+  `AdjoinRange.lean`, line 44, in Andrew Sutherland's readable edition
+  of 16 December 2026, project `06-vojta`. The linked result page
+  identifies the theorem, its definitions and the reported checks.
 
 **Formalization.** The
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/311.lean)
 asks for convergence of $-\log\delta(N)/N$ to some $c\in(0,1)$.
 Astra's Lean theorem `Erdos311.negationOfPin` states its negation.
+Neither Astra's Lean development nor the upstream project was built
+or replayed here.
 
 ## Current assessment
 
 [[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/theorem_1|Astra's Theorem 1]]
-claims that $u(n)=-\log\delta(n)$ cannot grow as $cn+o(n)$ with
-$c>0$. The key step is a uniform bound, for each $\eta>0$, on the
-number of distinct values $u(n)\ge\eta N$ with $n\le N$. The proposed
-proof uses a height inequality from the Lean development of Vojta's
-conjecture by Alpöge, an anonymous collaborator and Claude. If the
-claimed bound holds, a positive limit would give too many distinct
-values by sampling equally spaced indices between $N/2$ and $N$.
+states that $u(n)=-\log\delta(n)$ cannot grow as $cn+o(n)$ with $c>0$.
+Using [AV], Astra bounds the number of distinct values $u(n)\ge\eta N$
+with $n\le N$ by a constant $D(\eta)$ for each fixed $\eta>0$ and all
+large $N$.
+
+For each qualifying value choose one minimizing set and multiply its
+signed error by $L_N=\operatorname{lcm}(1,\ldots,N)$. Each resulting
+integer $x$ satisfies $0<|x|\le L_N e^{-\eta N}$. For fixed large $J$,
+$N\ge2J^2$ and a prime $N/J<p\le N$, only multiples $pb$ with $b\le J$
+contribute to the reciprocal terms modulo $p$. Multiplying by $L_J$
+expresses each numerator modulo $p$ as a common scalar times a subset
+sum of the $L_J/b$. This gives labels from a fixed finite set for
+every tuple. If the label vector vanishes, all the numerators in the
+tuple are divisible by $p$, so the all-ones label works.
+
+These primes contribute at least $\log L_N-O(N/J)$ to $\log L_N$.
+For sufficiently large tuple length and $J$, the height bound in
+[[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/lemma_1|Lemma 1]]
+forces one fixed nonzero polynomial to vanish on the entire Cartesian
+power of the chosen numerators. Interpolation bounds the number of
+distinct values by its degree.
+
+If $u(n)/n\to c>0$, take $\eta=c/4$ and $m=D(\eta)+1$. For $N=2mb$
+and $b$ sufficiently large, the $m$ values at $(m+i)b$, $0\le i<m$,
+are within $cb/4$ of centers spaced $cb$ apart. They are distinct
+and exceed $\eta N$, contradicting the bound. Taking logarithms shows
+this rules out the displayed asymptotic.
+
+**Independent review.** On 22 December 2026 the
+[[problems/unit_fractions/E0311/claims/evidence/verify/whole_claim/report|whole review]]
+found **refutation-failed** for the written argument and its application
+using [AV] under the usual rational conventions. Its
+[[problems/unit_fractions/E0311/claims/evidence/verify/whole_claim/grade|grade]]
+was **PASS**. A separate
+[[problems/unit_fractions/E0311/claims/evidence/verify/rational_specialization/report|focused review]]
+checked those conventions against the imported definitions and proved
+the implication from [AV] to Lemma 1. It found **refutation-failed**,
+with a [[problems/unit_fractions/E0311/claims/evidence/verify/rational_specialization/grade|grade]]
+of **PASS**. Both reviews use the external theorem at **claims checked**
+depth. Sutherland reports replays covering the imports of the Vojta
+targets in the readable edition. His axiom report names those targets.
+The axioms used by [AV] itself remain to be confirmed independently.
+Neither review certifies the external theorem's internal proof, the
+rest of the development or Astra's formalization.
 
 **The question (erdosproblems.com formulation of 2026-09-18).** Bloom's
 catalog labeled the problem OPEN. The commentary gives the trivial
@@ -204,11 +259,15 @@ one general web search (the formal-conjectures issue and
 erdosproblems.com's own pages, nothing else). Not searched: MathSciNet, zbMATH,
 Google Scholar full text. On 20 December 2026 the sources examined also
 included the formal-conjectures statement, the preprint, its Lean files
-and the cited upstream declaration. No independent review or replay of
-the proposed disproof is recorded.
+and the cited upstream declaration. The review of 22 December 2026
+also used the excerpts identified in the
+[[problems/unit_fractions/E0311/claims/evidence/verify/whole_claim/_index|whole review record]]
+and the
+[[problems/unit_fractions/E0311/claims/evidence/verify/rational_specialization/_index|focused review record]].
 
-**Remaining gaps.** The proposed disproof leaves the lower limit and
-the asymptotic size of $\delta(N)$ undetermined. Whether
+**Remaining gaps.** An independent proof of Lemma 1 would suffice in
+place of [AV]. Even with that bound, the argument leaves the lower
+limit and the asymptotic size of $\delta(N)$ undetermined. Whether
 $\delta(N)>1/\mathrm{lcm}(1,\ldots,N)$ for all large $N$ remains open
 in the sources cited here. The thread's arguments about the possible
 value of $c$ are unverified.
@@ -221,8 +280,8 @@ value of $c$ are unverified.
 - Tang (2026, author note):
   [[../library/unit_fractions/tang_2026_note_problem_311/theorem_4_1|Theorem 4.1]],
   $\delta(N)\le\exp(-c_0N/((\log N)^3(\log\log N)^3))$ for large $N$.
-- [[problems/unit_fractions/E0311/claims/2026_12_18_astra|Astra's claim]]
-  excludes a positive limiting exponential rate. It uses
+- [[problems/unit_fractions/E0311/claims/2026_12_18_astra|Astra]]
+  rules out a positive limiting exponential rate assuming [AV], via
   [[../library/unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/lemma_1|a height bound]]
   for the numerators of errors after clearing denominators.
 - Exact values for $N\le25$ (thread, 17 August 2025; recomputed for this

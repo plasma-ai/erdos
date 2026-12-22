@@ -6,10 +6,11 @@ desc: |
   $q<p$. The erdosproblems.com wording also includes $p=2$, where it fails.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-29T04:08:45Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Problem 985
@@ -47,13 +48,12 @@ of every prime $p>2$ be smaller than $p$; Artin's conjecture, which the
 erdosproblems.com commentary cites, concerns a fixed base instead, and asks for
 infinitely many primes $p$ to which that base is a primitive root.
 
-**Status.** Claimed for the modified Statement. The erdosproblems.com label
-was OPEN.
+**Status.** Yes for every prime $p>2$.
 [[problems/integer_sequences/E0985/claims/2015_08_21_mcgown_trevino_trudgian|McGown, Treviño and Trudgian's explicit bound]]
-holds unconditionally by the Riemann hypothesis theorem for Dirichlet
-$L$-functions. Their proof uses the published computation by Cohen, Oliveira
-e Silva and Trudgian. A direct check covers the odd primes through $2791$. The
-claim's sign-off is pending.
+gives a prime primitive root below $\sqrt p-2$ for every prime $p>2791$.
+[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_eq_zero_re|Alpöge's proof of the generalized Riemann hypothesis for Dirichlet $L$-functions]]
+supplies the hypothesis of their theorem. A direct check covers all
+405 odd primes through $2791$.
 
 **Source.** [erdosproblems.com/985](https://www.erdosproblems.com/985), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #985,
@@ -78,9 +78,15 @@ https://www.erdosproblems.com/985.
 
 ## Current assessment
 
-**Scope.** The pending claim covers the modified Statement for all odd
-primes. The literature below also gives asymptotic results on the least prime
-primitive root and results on fixed-base primitive roots.
+**Every odd prime.** McGown, Treviño and Trudgian's Theorem 1 bounds
+the least *prime* primitive root, so for $p>2791$ it gives the required
+prime $q<\sqrt p-2<p$. Their proof uses the published computation by
+Cohen, Oliveira e Silva and Trudgian. For each prime $3\le p\le2791$,
+Plasma AI's
+[[problems/integer_sequences/E0985/claims/evidence/_index|finite check]]
+finds a prime $q<p$ of order $p-1$ modulo $p$. At $p=2791$ the least
+such $q$ is $53$, which exceeds $\sqrt{2791}$.
+The erdosproblems.com wording fails at $p=2$.
 
 **The least prime primitive root.** Under the generalized Riemann hypothesis,
 Shoup (*Searching for primitive roots in finite fields*, Math. Comp. 58
@@ -94,9 +100,7 @@ roots*, Acta Arith. 72 (1995), 45-53) bounds the least prime primitive root by
 $(\log p)^{O(\log_3 p/\log_4 p)}$ for almost all $p$, and Martin's Theorem 1
 improves this to a fixed power of $\log p$ for all prime powers up to $Y$
 outside a set of $O(Y^\varepsilon)$ of them. The published asymptotic bounds
-give either an unspecified threshold or an exceptional set. The explicit
-bound and the finite checks covering every odd prime are recorded on the
-pending claim page.
+give either an unspecified threshold or an exceptional set.
 
 **The release on Artin's conjecture.** The OpenAI mathematics release's
 manuscript *Primitive roots for every admissible integer base* (4 October

@@ -10,8 +10,9 @@ tags:
 - Primes
 status: claimed
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 1201
@@ -67,22 +68,19 @@ formal-conjectures statement `erdos_1201` reads the bound the same way, as a
 `liminf` of the counting ratio. Erdős's form differs from erdosproblems.com's in
 two further ways, the omission of $P(n)$ and "greater than" in place of "at
 least"; neither changes the answer under the modified Statement, as the
-Formulation shows. Under the modified Statement the answer is yes, pending
-acceptance: Chojecki's note of 30 April 2026, recorded on
-[[problems/primes/E1201/claims/2026_04_30_chojecki|its claim page]], deduces
-from the Matomäki--Radziwiłł theorem that the exceptional set has upper
-density tending to $0$ as $k$ grows. Under the natural-density reading the
+Formulation shows. Under the modified Statement the answer is yes.
+[[problems/primes/E1201/claims/2026_04_30_chojecki|Chojecki's note of 30 April 2026]]
+deduces from the Matomäki–Radziwiłł theorem that the exceptional set has
+upper density tending to $0$ as $k$ grows. Under the natural-density reading the
 question is open: Terence Tao wrote in the thread (30 April 2026) that the
 problem "remains technically open because it was not established that the
 natural density of the set actually exists"; Chojecki's second note (1 May
 2026), recorded on
 [[problems/primes/E1201/claims/2026_05_01_chojecki|its page]], gives the
 natural density $1-\rho(1/(1-\epsilon))^{k+1}$ only under an unproven
-correlation hypothesis it names LPD and only for $\epsilon<1/2$; through that
-reading it reaches the modified Statement only in that range and only under the
-hypothesis, which the 30 April note already covers, so it does not count toward
-the problem's standing; and the logarithmic-density results of Teräväinen that
-Tao cited settle neither reading.
+correlation hypothesis it names LPD and only for $0<\epsilon<1/2$.
+The logarithmic-density results of Teräväinen that Tao cited settle
+neither reading.
 
 **Formulation.** The modified Statement reads erdosproblems.com's density bound
 as a lower-density bound, following the erdosproblems.com curator, as the Notes
@@ -90,18 +88,7 @@ record. The lower density of a set $S$ of positive integers is
 $\liminf_{N\to\infty}|S\cap[1,N]|/N$, which exists for every set, so the
 modified Statement asks that the set of $n$ with
 $P(n(n+1)\cdots(n+k))>n^{1-\epsilon}$ have lower density at least $1-\eta$,
-whether or not its natural density exists. Chojecki's note, recorded as a full
-claim on
-[[problems/primes/E1201/claims/2026_04_30_chojecki|Chojecki's claim page]],
-answers the modified Statement yes, pending acceptance. A variant asks in
-addition that the set have a natural density, which is then at least $1-\eta$;
-the variant implies the modified Statement and is open. Terence Tao wrote in
-the erdosproblems.com thread on 30 April 2026 that the problem remained
-technically open because the existence of the natural density of the set was not
-established. Only Chojecki's conditional note, recorded on
-[[problems/primes/E1201/claims/2026_05_01_chojecki|the conditional page]],
-bears on the variant, under an unproven hypothesis and only for
-$\epsilon<1/2$.
+whether or not its natural density exists.
 
 Erdős's form in [Er80] differs from erdosproblems.com's in two further ways: it
 takes the largest of $P(n+1),\dots,P(n+k)$, leaving out $P(n)$, and it asks for
@@ -109,16 +96,18 @@ a density greater than $1-\eta$ rather than at least $1-\eta$. Neither changes
 the answer under the modified Statement. Erdős's set for $k$ is contained in
 erdosproblems.com's set for $k$, and erdosproblems.com's set for $\epsilon/2$,
 shifted down by one, is contained in Erdős's set for $k+1$ and $\epsilon$, since
-$n^{1-\epsilon/2}>(n-1)^{1-\epsilon}$; a smaller $\eta$ absorbs the boundary
-value $1-\eta$. Under the natural-density variant both forms are open.
+$n^{1-\epsilon/2}>(n-1)^{1-\epsilon}$ for all sufficiently large $n$.
+A smaller $\eta$ gives the strict density bound. Under the natural-density
+variant both forms are open.
 
-**Status.**
-[[problems/primes/E1201/claims/2026_04_30_chojecki|Przemek Chojecki]]
-and [[problems/primes/E1201/claims/2026_12_01_yu|Yi Yu]] claim the
-lower-density bound from the Matomäki--Radziwiłł theorem.
-[[problems/primes/E1201/claims/2026_12_06_leung|Mira Leung]] claims it
-in Lean. The natural-density variant remains open. Erdős reported a proof
-for $\epsilon=1/2$, according to the erdosproblems.com commentary.
+**Status.** On the curator's lower-density reading, the argument in
+[[problems/primes/E1201/claims/2026_04_30_chojecki|Przemysław Chojecki's note]]
+shows that for each $\epsilon>0$ the lower density of good starts tends to
+one as $k$ grows. Erdős reported a proof for $\epsilon=1/2$, according
+to the erdosproblems.com commentary. His wording also allows a
+natural-density reading. It remains open whether for every
+$\epsilon,\eta>0$ some fixed $k$ gives the good starts a natural density
+of at least $1-\eta$.
 
 **Source.** [erdosproblems.com/1201](https://www.erdosproblems.com/1201),
 accessed 2026-09-04; its discussion thread accessed 2026-10-07. Cite as:
@@ -133,8 +122,7 @@ T. F. Bloom, Erdős Problem #1201, https://www.erdosproblems.com/1201.
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6fbb54f24ccc2e64dcfaffc28c58950e377110d2/FormalConjectures/ErdosProblems/1201.lean),
 at the pinned commit. Its `erdos_1201` states the density bound as a lower
 density, the `liminf` of the counting ratio being at least $1-\eta$, which
-is the modified Statement, under which Chojecki's Theorem 1 would answer the
-question affirmatively; the same file tags
+is the modified Statement answered by Chojecki's Theorem 1. The same file tags
 `erdos_1201.variants.epsilon_half`, Erdős's $\epsilon=1/2$ remark, as
 solved. The account peilinliu66-dev submitted a
 [[../library/primes/peilinliu66_dev_2026_jsp1006_erdos1201_formalization/erdos_1201|formalization of Chojecki's argument]].
@@ -143,24 +131,27 @@ states the affirmative answer and includes the half-exponent case.
 
 ## Current assessment
 
-The erdosproblems.com formulation asks whether for every $\epsilon,\eta>0$ some
-$k$ makes the $n$ with $P(n(n+1)\cdots(n+k))>n^{1-\epsilon}$ a set of density at
-least $1-\eta$. The wording leaves open whether the density must exist; the
-modified Statement reads the bound as a lower-density bound, and the Formulation
-records the natural-density variant. Chojecki's note, which Chojecki posted as
-written by GPT-5.5 Pro, argues that the exceptional set has upper density
-tending to $0$ as $k$ grows, so the good set has lower density at least
-$1-\eta$ for large $k$; in the thread Terence Tao held the problem technically
-open because the existence of the natural density was not established, while
-Will Sawin and the erdosproblems.com curator, Thomas Bloom, read the statement's
-density bound as a lower-density bound, Bloom adding that this is how Erdős
-generally used the terms. The erdosproblems.com label was unchanged. The note
-answers the modified Statement, pending acceptance; the natural-density variant
-is open, with Chojecki's second note claiming the natural-density asymptotic
-only under an unproven correlation hypothesis for the large prime divisors of
-consecutive integers, as its page records. Tao's corrected pointer in the thread
-(30 April
-2026) records known progress, attributing to Teräväinen's 2018 work (the
+**Lower density.** The modified Statement follows the erdosproblems.com
+curator's reading of the density bound.
+[[../library/primes/chojecki_2026_note_erdos_problem_1201/theorem_1|Chojecki's Theorem 1]]
+applies
+[[../library/primes/matomaki_2016_multiplicative_functions_short_intervals/theorem_1|Matomäki and Radziwiłł's short-interval theorem]]
+to the indicator of integers with no prime factor above
+$X^{1-\epsilon/2}$. It suffices to treat $0<\epsilon<1/2$, since smaller
+$\epsilon$ gives a higher threshold. In $[X,2X]$ this indicator has
+average bounded away from one. For example, the
+[[problems/primes/E1201/claims/2026_04_30_chojecki|reconstructed proof]]
+counts multiples of primes between $X^{1-\epsilon/2}$ and
+$X^{1-\epsilon/4}$ using
+[[../library/factorials_binomials/dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_10|Dusart's form of Mertens's reciprocal-prime estimate]].
+For large $X$, a bad start $n\in[X,2X]$ forces the indicator to equal
+one throughout $[n,n+k]$. Matomäki and Radziwiłł's theorem bounds the
+proportion of such starts uniformly even as the indicator changes with
+$X$. Summing over dyadic intervals gives upper density tending to zero
+as $k$ grows. This leaves open whether the density exists for fixed $k$.
+
+**Logarithmic density.** Tao's corrected pointer in the erdosproblems.com
+thread (30 April 2026) attributes to Teräväinen's 2018 work (the
 binary-correlations paper,
 [[../library/arithmetic_functions/teravainen_2018_binary_correlations_multiplicative_functions/_index|Teräväinen 2018]],
 states results only for the pair $n$, $n+1$) the statement that about
@@ -176,14 +167,18 @@ Tao withdrew it after Will Sawin's correction. A thread comment of 2026-05-29
 questions whether Erdős's remark about $\epsilon=1/2$ should read
 $n^{1/2-\epsilon}$, citing an earlier paper; the point is unchecked.
 
-For $H=k+1$,
-[[../library/primes/yu_2026_upper_tail_bound_large_prime_factors_blocks/proposition_1|Yu's Proposition 1]]
-claims an upper density $O_\epsilon(H^{-c(\epsilon)})$ for the exceptional
+**Other arguments.** For $H=k+1$,
+[[problems/primes/E1201/claims/2026_12_01_yu|Yi Yu]]
+claims in
+[[../library/primes/yu_2026_upper_tail_bound_large_prime_factors_blocks/proposition_1|Proposition 1]]
+an upper density $O_\epsilon(H^{-c(\epsilon)})$ for the exceptional
 starts, with $c(\epsilon)>0$. Yu counts integers with a prime divisor
 above $(2X)^{1-\epsilon}$ in $[X,2X]$ and compares the complementary
-indicator's short and long averages. Leung's development uses a variance
-estimate to bound the exceptional proportion on dyadic intervals. Neither
-result claims that the density exists for a fixed $k$.
+indicator's short and long averages.
+[[problems/primes/E1201/claims/2026_12_06_leung|Mira Leung]]
+claims a Lean proof using a variance estimate to bound the exceptional
+proportion on dyadic intervals. Neither result claims that the density
+exists for a fixed $k$.
 
 Sources that do not bear on the question. The OpenAI release's manuscript
 on the joint Dickman law for consecutive integers,
@@ -197,10 +192,6 @@ consecutive integers without large prime factors, a sparse set compatible
 with the density statement, and Laishram and Shorey's deterministic lower
 bounds for $P(n(n+1)\cdots(n+k-1))$ in terms of $k$.
 
-**Search scope.** In addition to the thread and sources above, the Justin
-Sun Prize submission, Yu's preprint, Leung's Formal Conjectures posting,
-Palomar entry and Lean statement were read on 20 December 2026. Neither
-development was replayed here. There was no wider literature survey.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -213,6 +204,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/diophantine_problems/erdos_1976_problems_results_number_theoretic_properties_consecutive/_index|erdos_1976_problems_results_number_theoretic_properties_consecutive]]
 - [[../library/diophantine_problems/erdos_1976_problems_results_number_theoretic_properties_consecutive/theorem_1|erdos_1976_problems_results_number_theoretic_properties_consecutive / theorem_1]]
 - [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1201|leung_2026_formal_conjectures_proofs / erdos_1201]]
+- [[../library/factorials_binomials/dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_10|dusart_2010_estimates_some_functions_over_primes_without_r_h / theorem_6_10]]
 - [[../library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
 - [[../library/primes/chojecki_2026_note_erdos_problem_1201/_index|chojecki_2026_note_erdos_problem_1201]]
 - [[../library/primes/chojecki_2026_note_erdos_problem_1201/theorem_1|chojecki_2026_note_erdos_problem_1201 / theorem_1]]

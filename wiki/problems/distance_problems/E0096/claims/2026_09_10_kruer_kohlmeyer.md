@@ -30,7 +30,7 @@ links:
   kind: preprint
   date: 2026-09-14
 created: 2026-10-07T06:03:15Z
-updated: 2026-11-29T07:05:34Z
+updated: 2026-12-22T00:42:23Z
 ---
 
 ***
@@ -147,10 +147,11 @@ deleted point, so the process cannot empty $V$, and the nonempty set that
 survives is in strictly convex position with at least four others at distance
 one from each of its points, a counterexample to Problem 97; $d=4k-3$ gives the
 same with $k\ge2$ in place of four. Kruer and Kohlmeyer's explanation does not
-state this consequence, so the project claims it as its own, pending an
-outside sign-off after Plasma AI's internal review, on
-[[problems/distance_problems/E0097/claims/2026_10_14_plasma_ai|its claim page]]
-under Problem 97; Kruer, Kohlmeyer and Price state that strictly convex sets
+state this consequence. Plasma AI's
+[[problems/distance_problems/E0097/claims/2026_10_14_plasma_ai|accepted deduction]]
+uses only the negation of the linear bound. Its review establishes existence
+without the particular construction or vertex count. Kruer, Kohlmeyer and
+Price state that strictly convex sets
 with arbitrarily large minimum unit-distance degree exist exactly when the ratio
 of unit pairs to points is unbounded over strictly convex sets, which is the
 deletion step above in general (Lemma 4.1 and Remark 4.5 of the manuscript on

@@ -22,7 +22,7 @@ links:
 - url: https://shelah.logic.at/files/95727/303.pdf
   kind: paper
 created: 2026-10-07T11:10:59Z
-updated: 2026-10-07T23:37:26Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 ***
@@ -48,14 +48,12 @@ $\mathfrak{m}=\aleph_1$ for every $r\ge3$. The paper's introduction states
 the Erdős–Hajnal conjecture, the $r=3$ case for every infinite $\kappa$, and
 says that the model refutes it at $\kappa=\aleph_1$.
 
-**Covers.** One side of an independence result: the statement fails at
-$\mathfrak{m}=\aleph_1$, for every $r\ge3$, in a model of ZFC, so ZFC does not
-prove it, but nothing here shows that ZFC does not disprove it. The result
-therefore leaves the problem open. It would be settled as independent only by
-a model in which the statement holds for every infinite cardinal, and as
-disproved by a refutation in ZFC alone, which
-[[problems/graph_coloring/E0740/claims/2026_09_06_land|Johan Land's pending claim]]
-asserts.
+**Covers.** The statement fails at $\mathfrak{m}=\aleph_1$ for every
+$r\ge3$ in a model of ZFC. Hence ZFC, if consistent, does not prove it.
+The consistency result alone leaves the question open.
+[[problems/graph_coloring/E0740/claims/2026_12_07_chen|Ying Chen's Lean theorem]]
+disproves the universal assertion without specifying the cardinal or
+the cutoff.
 
 **What it leaves open.** The result is a relative consistency statement and
 says nothing about disprovability: the authors write that the conjecture is

@@ -5,7 +5,7 @@ desc: |
   Irrationality and transcendence of series and constants, irrationality
   sequences, and how well real numbers can be approximated by rationals.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # Irrationality and Diophantine Approximation
@@ -51,9 +51,9 @@ where $\tau(n)$ is the number of divisors of $n$.
 [[problems/irrationality/E0259/_index|E0259/]]: Asks whether the sum of $n/2^n$
 over all squarefree $n$ is irrational.
 
-[[problems/irrationality/E0260/_index|E0260/]]: Asks whether $\sum_n
-a_n/2^{a_n}$ is irrational for every increasing sequence $a_n$ with
-$a_n/n\to\infty$.
+[[problems/irrationality/E0260/_index|E0260/]]: Han Wang proves that $\sum_n
+a_n/2^{a_n}$ is irrational for every strictly increasing sequence of positive
+integers with $a_n/n\to\infty$.
 
 [[problems/irrationality/E0262/_index|E0262/]]: Asks how slowly an increasing
 integer sequence $a_n$ can grow if $\sum_n 1/(t_na_n)$ is irrational for every

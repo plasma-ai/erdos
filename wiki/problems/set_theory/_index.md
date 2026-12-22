@@ -6,7 +6,7 @@ desc: |
   theory, cardinal arithmetic, and problems whose answers are independent of
   the usual axioms of set theory.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T10:47:34Z
 ---
 
 # Set Theory and Infinite Combinatorics
@@ -43,29 +43,30 @@ or a blue $K_3$.
 coloring of the pairs from the ordinal $\omega^{\omega^2}$ gives a red complete
 subgraph of that order type or a blue triangle.
 
-[[problems/set_theory/E0592/_index|E0592/]]: Asks which countable ordinals
-$\beta$ make every red-blue coloring of the pairs from $\omega^\beta$ give a red
-complete subgraph of order type $\omega^\beta$ or a blue triangle.
+[[problems/set_theory/E0592/_index|E0592/]]: A Lean proof classifies the
+countable ordinals $\beta$ for which every red-blue coloring of pairs from
+$\omega^\beta$ gives a red copy of order type $\omega^\beta$ or a blue triangle.
 
-[[problems/set_theory/E0593/_index|E0593/]]: Asks for a characterization of the
-finite $3$-uniform hypergraphs that appear in every $3$-uniform hypergraph of
-uncountable chromatic number.
+[[problems/set_theory/E0593/_index|E0593/]]: Samuil Petkov gives a Lean proof of
+Eric Li's classification of the finite triple systems that occur in every triple
+system of uncountable chromatic number.
 
 [[problems/set_theory/E0594/_index|E0594/]]: Asks whether every graph with
 chromatic number at least $\aleph_1$ contains all sufficiently large odd cycles.
 
-[[problems/set_theory/E0595/_index|E0595/]]: Asks whether there is an infinite
-$K_4$-free graph that is not a union of countably many triangle-free graphs.
+[[problems/set_theory/E0595/_index|E0595/]]: In ZFC, toktatop constructs an
+infinite $K_4$-free graph whose edges cannot be covered by countably many
+triangle-free subgraphs.
 
 [[problems/set_theory/E0596/_index|E0596/]]: Asks for which graphs $G_1,G_2$
 every finite number of colors forces a monochromatic $G_2$ in some $G_1$-free
 graph, while countably many colors never do. Erdős and Hajnal first guessed that
 no pair exists, which $C_4$ and $C_6$ refute.
 
-[[problems/set_theory/E0597/_index|E0597/]]: Asks whether
-$\omega_1^2\to(\omega_1\omega,G)^2$ holds for every graph $G$ on at most
-$\aleph_1$ vertices with no $K_4$ and no $K_{\aleph_0,\aleph_0}$. It also asks
-whether the relation holds for every finite $K_4$-free graph.
+[[problems/set_theory/E0597/_index|E0597/]]: A bipartite graph of size
+$\aleph_1$ with no $K_{\aleph_0,\aleph_0}$ refutes
+$\omega_1^2\to(\omega_1\omega,G)^2$. The assertion for all finite $K_4$-free
+graphs is independent of ZFC if ZFC is consistent.
 
 [[problems/set_theory/E0598/_index|E0598/]]: Asks whether the countable subsets
 of an infinite cardinal $m$ can be colored with $\kappa=(2^{\aleph_0})^+$ colors
@@ -131,17 +132,18 @@ relation $\omega_1^2\not\to(\omega_1^2,3)^2$ holds.
 [[problems/set_theory/E1170/_index|E1170/]]: Asks whether it is consistent that
 $\omega_2\to(\alpha)_2^2$ for every $\alpha<\omega_2$.
 
-[[problems/set_theory/E1171/_index|E1171/]]: Asks whether
-$\omega_1^2\to(\omega_1\omega,3,\ldots,3)_{k+1}^2$ holds for every finite $k$.
+[[problems/set_theory/E1171/_index|E1171/]]: Howe, Huffman, Kohlmeyer and Kruer
+prove in ZFC that $\omega_1^2\to(\omega_1\omega,3,\ldots,3)_{k+1}^2$ holds for
+every finite $k$.
 
 [[problems/set_theory/E1172/_index|E1172/]]: Asks whether several partition
 relations for pairs on the ordinals $\omega_2$ and $\omega_3$ hold under the
 generalized continuum hypothesis, or are consistent with it.
 
-[[problems/set_theory/E1173/_index|E1173/]]: Asks whether, under the generalized
-continuum hypothesis, every set mapping on $\omega_{\omega+1}$ whose values have
-size at most $\aleph_\omega$ and pairwise intersections of size below
-$\aleph_\omega$ has a free set of size $\aleph_{\omega+1}$.
+[[problems/set_theory/E1173/_index|E1173/]]: Under the generalized continuum
+hypothesis, a set mapping on $\omega_{\omega+1}$ can have values of size at most
+$\aleph_\omega$ and pairwise intersections of size below $\aleph_\omega$ but no
+free set of size $\aleph_{\omega+1}$.
 
 [[problems/set_theory/E1174/_index|E1174/]]: Asks whether some $K_4$-free graph
 forces a monochromatic triangle, and whether some $K_{\aleph_1}$-free graph
@@ -158,9 +160,9 @@ chromatic number $\aleph_1$ has an edge coloring with $\aleph_1$ colors such
 that every countable coloring of its vertices has a color class containing edges
 of all colors.
 
-[[problems/set_theory/E1177/_index|E1177/]]: Asks whether three assertions hold
-about the families $F_G(\kappa)$ of $3$-uniform hypergraphs of chromatic number
-$\kappa$ that avoid a fixed finite $3$-uniform hypergraph $G$.
+[[problems/set_theory/E1177/_index|E1177/]]: Eric Li proves the size bound and
+the transfer between uncountable chromatic numbers for triple systems avoiding a
+finite system. Two separately avoidable systems need not be jointly avoidable.
 
 [[problems/set_theory/E1218/_index|E1218/]]: Asks whether, under GCH, the
 partition relation for triples $\aleph_{\beta+1}\to(\aleph_\beta,4,\ldots,4)^3$

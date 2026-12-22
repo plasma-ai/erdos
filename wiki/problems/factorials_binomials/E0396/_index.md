@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T06:44:10Z
 ---
 
 # Problem 396
@@ -30,8 +30,9 @@ $$
 
 **Status.**
 [[problems/factorials_binomials/E0396/claims/2026_12_12_elias|Elias]]
-claims a positive answer for every $k$. Ulas's Table 4 gives witnesses
-for $2\le k\le9$, and OEIS A375077 lists values through $k=16$.
+claims a positive answer for every $k$. Plasma AI verified the witnesses
+in OEIS A375077 for $1\le k\le16$ and their minimality for $1\le k\le7$.
+These finite checks leave the general question unsettled.
 
 **Source.** [erdosproblems.com/396](https://www.erdosproblems.com/396), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #396,
@@ -63,16 +64,18 @@ not replayed here.
 
 ## Known Results
 
-For $k=0$, $n=1$ divides $\binom21=2$. Explicit witnesses settle
-$1\le k\le16$ with the answer yes: Ulas's Table 4 of 2013 printed the least
-$n$ for $2\le k\le9$, and the OEIS entry A375077 lists the least $n$ for each
-of these $k$, with Ulas's values for $2\le k\le9$, from $2$ for $k=1$ to
-$20021368432952099$ for $k=16$; each can be checked directly, through
-Kummer's theorem, by comparing the exponent of every prime in
-$n(n-1)\cdots(n-k)$ with the number of carries when $n$ is added to itself in
-that prime's base. The entry credits
+For $k=0$, $n=1$ divides $\binom21=2$. For $1\le k\le16$, the
+[[problems/factorials_binomials/E0396/claims/evidence/verify/finite_terms/_index|finite checks]]
+verify the witnesses listed in [OEIS A375077](https://oeis.org/A375077),
+revision 70 of 28 July 2026. For each prime dividing the block, the
+sum of its exponents over all $k+1$ factors must be at most the number
+of carries when adding $n$ to itself in that base. Testing the factors
+separately can give a false positive, as at $k=7$, $n=58068877$. The
+block needs four factors of $5$ and the binomial coefficient has three.
+
+The entry credits
 [[problems/factorials_binomials/E0396/claims/2024_07_29_stephan|Stephan]]
-($k\le4$), [[problems/factorials_binomials/E0396/claims/2024_08_01_wu|Wu]]
+($1\le k\le4$), [[problems/factorials_binomials/E0396/claims/2024_08_01_wu|Wu]]
 ($k=5$),
 [[problems/factorials_binomials/E0396/claims/2025_02_25_alekseyev|Alekseyev]]
 ($k=6,7$),
@@ -83,14 +86,18 @@ that prime's base. The entry credits
 [[problems/factorials_binomials/E0396/claims/2026_04_03_dehorty_kesarwani|Dehorty and Kesarwani]]
 ($k=14$).
 [[problems/factorials_binomials/E0396/claims/2013_01_25_ulas|Ulas's table]]
-prints $210$ for $k=1$, where the least witness is $2$. Dehorty reports
-certificates of minimality for $8\le k\le13$ from an exhaustive search
-whose completeness rests on a barrier theorem in Lean 4. The development
-was not built here. The minimality of the terms for $2\le k\le7$ rests on
-Ulas's search and the entry; the problem asks only for existence, so
-minimality is context. The entry lists no term for $k\ge17$ (accessed
-2026-10-07), and the erdosproblems.com thread records that the terms grow by
-roughly an order of magnitude per step.
+prints $210$ for $k=1$, a further witness, and the same values as
+the entry for $2\le k\le9$.
+
+The [[problems/factorials_binomials/E0396/claims/evidence/verify/finite_terms/report|independent review]]
+and [[problems/factorials_binomials/E0396/claims/evidence/verify/finite_terms/grade|grade]]
+confirm the least $n$ for each $1\le k\le7$ by exhaustive search.
+For $8\le k\le16$ they confirm divisibility only. Dehorty reports
+certificates of minimality for $8\le k\le13$ from an external search
+using a barrier theorem in Lean 4. The review covers neither that
+search nor its formal ingredients. The entry lists no term for
+$k\ge17$ (accessed 2026-10-07), and the erdosproblems.com thread
+records growth of roughly an order of magnitude per step.
 
 Pomerance's results in [Po14] settle no further instance. Theorem 3 of that
 paper gives, for each $k\ge0$, infinitely many $n$ with $n-k\mid\binom{2n}{n}$,

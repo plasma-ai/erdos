@@ -3,7 +3,7 @@ name: integer_sequences
 title: "Sequences and Densities of Integers"
 desc: "Sources filed under Sequences and Densities of Integers, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:38:22Z
+updated: 2026-12-22T15:29:19Z
 ---
 
 # Sequences and Densities of Integers
@@ -182,7 +182,7 @@ the preceding k integers in (k,2k) grows superpolynomially in k.
 [[integer_sequences/doorn_2026_length_interval_distinct_multiples/_index|doorn_2026_length_interval_distinct_multiples/]]: Confirms a conjecture of Erdos and Pomerance by exhibiting intervals of
 length about cn log n / log log n with no distinct multiples of 1 through n.
 
-[[integer_sequences/dumbjack_2026_erdos_145_lean/_index|dumbjack_2026_erdos_145_lean/]]: The Lean repository posted by dumbjack states convergence of every
+[[integer_sequences/dumbjack_2026_erdos_145_lean/_index|dumbjack_2026_erdos_145_lean/]]: The Lean proof posted by dumbjack establishes convergence of every
 nonnegative squarefree gap moment by combining Granville's implication
 with OpenAI's Lean abc theorem.
 
@@ -324,6 +324,10 @@ admissible-survivor optimization in Problem 1204.
 smooth integers in short intervals, including an explicit product
 construction. The selected text is an author-hosted preprint.
 
+[[integer_sequences/gajjala_2026_erdos_multiplicative_representation_problem/_index|gajjala_2026_erdos_multiplicative_representation_problem/]]: Rishikesh Gajjala's Lean formalization studies the second-order term
+for sets with at most two representations of each product by distinct
+members. The proof establishes existence of the constant.
+
 [[integer_sequences/gao_2010_distinct_length_modular_zero_sum_subsequences_graham_conjecture/_index|gao_2010_distinct_length_modular_zero_sum_subsequences_graham_conjecture/]]: Proves Graham's conjecture for every modulus n: a sequence of n integers
 between 0 and n minus 1 that takes at least three distinct values has two
 nonempty zero-sum subsequences modulo n of distinct lengths, extending the
@@ -398,9 +402,9 @@ which no element divides the sum of two distinct larger elements, by sieve
 bounds for prime fibers under inherited congruence guards and a random
 prime-factor prefix model, and checks it with a Lean proof.
 
-[[integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/_index|howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/]]: Claims that the nth term of an increasing prime sequence with
-nondecreasing gaps grows faster than its index squared, with a uniform
-finite estimate and Lean proofs.
+[[integer_sequences/howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/_index|howe_et_al_2026_superquadratic_growth_sequences_primes_nondecreasing_gaps/]]: Proves superquadratic growth for prime sequences with nondecreasing
+gaps by a uniform finite estimate. The written proof here uses
+Alpöge's Dirichlet theorem in Lemma 6.
 
 [[integer_sequences/iwaniec_1978_problem_jacobsthal/_index|iwaniec_1978_problem_jacobsthal/]]: Iwaniec's 1978 upper bound for Jacobsthal's problem over arbitrary primes:
 every interval of length a constant times r^2 log r times the product of
@@ -446,10 +450,10 @@ numbers up to N has length of order log squared N.
 
 [[integer_sequences/konyagin_2022_construction_schinzel_many_numbers_short_interval_without_small_prime_factors/_index|konyagin_2022_construction_schinzel_many_numbers_short_interval_without_small_prime_factors/]]: Source record and research digest.
 
-[[integer_sequences/kruer_kohlmeyer_2026_erdos_problem_774/_index|kruer_kohlmeyer_2026_erdos_problem_774/]]: Claims a uniform bound on the number of dissociated classes needed to
+[[integer_sequences/kruer_kohlmeyer_2026_erdos_problem_774/_index|kruer_kohlmeyer_2026_erdos_problem_774/]]: Proves a uniform bound on the number of dissociated classes needed to
 color a set of natural numbers with a fixed extraction fraction.
 
-[[integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/_index|kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/]]: States in Lean that every good sequence eventually exceeds every fixed
+[[integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/_index|kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/]]: Proves in Lean that every good sequence eventually exceeds every fixed
 power of its index, a negative answer to Problem 1101, part one.
 
 [[integer_sequences/lagarias_1983_density_sequences_integers_sum_no_two/_index|lagarias_1983_density_sequences_integers_sum_no_two/]]: Proves by the circle method that for all N >= N_0 a subset of [1,N] in
@@ -473,9 +477,13 @@ modulo a prime for every k up to six, proving the cases k = 5 and 6.
 progression mod k is at least a constant times phi(k) log k log_2 k log_4 k
 / log_3 k, with log_j the j-fold iterated logarithm.
 
+[[integer_sequences/li_2026_erdos_971_lean/_index|li_2026_erdos_971_lean/]]: Shisheng Li proves that for every sufficiently large modulus $d$ a
+positive proportion of the reduced residue classes have least prime
+greater than $(1+c)\phi(d)\log d$ for a fixed $c>0$.
+
 [[integer_sequences/li_2026_resolution_erdos_problem_768_sylow_divisor/_index|li_2026_resolution_erdos_problem_768_sylow_divisor/]]: Determines the exact decay constant for integers satisfying the Sylow
-divisor condition, with a Lean 4 formalization the author reports as
-verified.
+divisor condition. The lower and upper counts give the same constant
+$1/(2\sqrt{\log 2})$.
 
 [[integer_sequences/li_2026_subexponential_good_sequence/_index|li_2026_subexponential_good_sequence/]]: Peter Li's seven-page manuscript of April 2026, produced with use of
 GPT-5.5 Pro, claiming by a probabilistic proof a good sequence of primes
@@ -484,6 +492,10 @@ second question of Problem 1101; unreviewed.
 
 [[integer_sequences/linnik_1942_erdos_theorem_addition_numerical_sequences/_index|linnik_1942_erdos_theorem_addition_numerical_sequences/]]: Archives Linnik's non-basic essential-component construction, with an
 explicit reconstruction of its power-sum proof and source corrections.
+
+[[integer_sequences/liu_2026_jsp_000737_lean/_index|liu_2026_jsp_000737_lean/]]: Peilin Liu proves the uniform counting bound of Problem 873 in
+Lean by bounding how many divisors of a block's least common
+multiple can lie in a short interval.
 
 [[integer_sequences/nesetril_2024_pisier_type_theorems/_index|nesetril_2024_pisier_type_theorems/]]: Constructs counterexamples to fixed-order Pisier-type statements using
 partial Steiner systems and carry-free integer encodings, while isolating
@@ -639,15 +651,16 @@ conjecture of a critical exponent: blocks of relative length j to the
 minus alpha, with consecutive ratios between two constants greater than
 one, are Behrend when alpha is below log 2 and not when it is above.
 
-[[integer_sequences/tripodo_2026_two_sites_per_input/_index|tripodo_2026_two_sites_per_input/]]: John Tripodo claims an unrestricted bound of two positions per input
-for the Erdős–Surányi product problem, with a Lean proof for signed
-intervals.
+[[integer_sequences/tripodo_2026_two_sites_per_input/_index|tripodo_2026_two_sites_per_input/]]: John Tripodo proves the uniform bound of two positions per input
+for the Erdős–Surányi product problem. The Lean theorems for positive
+intervals suffice for every integer shift.
 
-[[integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/_index|umaru_2026_elementary_proof_erdos_problem_1101_part_2/]]: Claims an elementary construction of a good sieve with subexponential
-moduli in Lean, answering the second question of Problem 1101.
+[[integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/_index|umaru_2026_elementary_proof_erdos_problem_1101_part_2/]]: Umaru's elementary construction in Lean gives a good sequence with
+subexponential growth, answering the second question of Problem 1101.
 
-[[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/_index|wang_2026_proposed_complete_solution_erdos_problem_536/]]: Claims that sets avoiding three integers with equal pairwise least common
-multiples have size o(N), via the cap-set theorem.
+[[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/_index|wang_2026_proposed_complete_solution_erdos_problem_536/]]: Wang proves that subsets of the first N positive integers avoiding
+three distinct members with equal pairwise least common multiples
+have size o(N).
 
 [[integer_sequences/wang_2026_proposed_solution_erdos_problem_486/_index|wang_2026_proposed_solution_erdos_problem_486/]]: Constructs a delayed multi-residue sieve whose survivor set has no
 logarithmic density and isolates the finite-block transfer needed for the
@@ -664,6 +677,10 @@ resolving paper of Problem 429.
 of integers contains three distinct elements with equal pairwise least
 common multiples.
 
+[[integer_sequences/xu_2026_erdos_689_lean/_index|xu_2026_erdos_689_lean/]]: Linmiao Xu proves Chojecki's two-fold covering theorem in Lean. The proof
+counts prime triples by Fourier analysis and uses a greedy matching to
+cover pairs of integers with one class.
+
 [[integer_sequences/yu_2026_proportionately_dissociated_sets/_index|yu_2026_proportionately_dissociated_sets/]]: Claims a partition into finitely many dissociated sets in every abelian
 group and a bound linear in the inverse extraction fraction over the
 integers.
@@ -679,6 +696,11 @@ reduced-fraction counting criterion.
 [[integer_sequences/zeraoulia_2026_conditional_resolution_reciprocal_sums_primes/_index|zeraoulia_2026_conditional_resolution_reciprocal_sums_primes/]]: Bibliographic record of a Zenodo preprint claiming the Problem 726
 asymptotic under an unproved reciprocal-prime equidistribution hypothesis;
 its PDF was not retrieved and its argument has not been read here.
+
+[[integer_sequences/zhuang_et_al_2026_asymptotic_formula_subset_sums_avoiding_prescribed_value/_index|zhuang_et_al_2026_asymptotic_formula_subset_sums_avoiding_prescribed_value/]]: Zhuang, Li, Cai and Yang give the leading term of the largest subset of
+{1, ..., floor(cn)} with no subset summing to n, at every fixed real
+c > 0 (Problem 361), with a Lean proof of that asymptotic formula. The
+Lean theorem passed a rebuild, comparison and kernel replay here.
 
 ***
 
@@ -1000,6 +1022,7 @@ Explicit links to this subject's problems support these cross-references.
 - [[number_theory/tao_2014_254a_notes_1_elementary_multiplicative_number_theory/_index|tao_2014_254a_notes_1_elementary_multiplicative_number_theory]]
   - [[../wiki/problems/integer_sequences/E0774/_index|E0774]]
 - [[primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions]]
+  - [[../wiki/problems/integer_sequences/E0455/_index|E0455]]
   - [[../wiki/problems/integer_sequences/E0695/_index|E0695]]
   - [[../wiki/problems/integer_sequences/E0770/_index|E0770]]
   - [[../wiki/problems/integer_sequences/E0820/_index|E0820]]

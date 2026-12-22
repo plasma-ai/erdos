@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Checks.Challenge98",
+  "solution_module": "Proofs.Erdos98",
+  "theorem_names": [
+    "OMA.solution",
+    "NY.Lnd.G6"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

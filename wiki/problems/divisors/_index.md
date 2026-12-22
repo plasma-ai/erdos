@@ -6,18 +6,17 @@ desc: |
   sets of multiples, primitive sets in which no element divides another, and
   other sets of integers defined by divisibility or coprimality conditions.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Divisors and Multiples
 
 [[problems/_index|..]]
 
-[[problems/divisors/E0018/_index|E0018/]]: Asks how small $h(m)$ can be, the
-number of distinct divisors of a practical number $m$ that always suffice to
-write each smaller integer as a sum, especially for $m=n!$. JenW1N proved
-$h(n!)<n^{o(1)}$. Three November 2026 submissions claim polylogarithmic bounds
-on $h(n!)$.
+[[problems/divisors/E0018/_index|E0018/]]: Every integer from $1$ to $n!$ is a
+sum of at most $C(\log n)^3\log\log(n+16)$ distinct positive divisors of $n!$
+for an absolute $C$ and all $n\ge2$. This answers all three questions about the
+number of divisors needed.
 
 [[problems/divisors/E0026/_index|E0026/]]: Asks whether every infinite set
 $A\subset\mathbb{N}$ has a shift $k\ge1$ such that almost all integers have a
@@ -29,7 +28,8 @@ pairwise relatively prime elements.
 
 [[problems/divisors/E0143/_index|E0143/]]: Asks whether a countably infinite set
 $A\subset(1,\infty)$ with $\lvert kx-y\rvert\ge1$ for all distinct $x,y\in A$
-and all integers $k\ge1$ must be sparse.
+and all integers $k\ge1$ must be sparse. Its logarithmic density is zero, but
+even a rational set can have divergent $\sum_{x\in A}1/(x\log x)$.
 
 [[problems/divisors/E0144/_index|E0144/]]: Asks whether the density of integers
 with two divisors $d_1<d_2<2d_1$ exists and equals $1$, so that almost every
@@ -137,17 +137,16 @@ element divides another.
 over all pairs of divisors $d_i<d_j$ of $n$ is at most an absolute constant
 times $1+\sum_i 1/(d_{i+1}-d_i)$, the sum over consecutive divisors.
 
-[[problems/divisors/E0885/_index|E0885/]]: Asks whether, for every $k\ge1$,
-there are integers $N_1<\cdots<N_k$ whose factor difference sets $D(N)=\{\lvert
-a-b\rvert : N=ab\}$ share at least $k$ common values.
+[[problems/divisors/E0885/_index|E0885/]]: For all sufficiently large $k$, no
+$k$ distinct positive integers have $k$ common factor differences.
 
-[[problems/divisors/E0886/_index|E0886/]]: Asks whether, for each fixed
-$\epsilon>0$, every large $n$ has only boundedly many divisors in
+[[problems/divisors/E0886/_index|E0886/]]: For each fixed $\epsilon>0$, every
+sufficiently large $n$ has $O_\epsilon(1)$ divisors in
 $(n^{1/2},n^{1/2}+n^{1/2-\epsilon})$.
 
-[[problems/divisors/E0887/_index|E0887/]]: Asks whether there is an absolute
-constant $K$ such that, for every $C>0$, every large $n$ has at most $K$
-divisors in $(n^{1/2},n^{1/2}+Cn^{1/4})$.
+[[problems/divisors/E0887/_index|E0887/]]: For each fixed $C>0$ all sufficiently
+large $n$ have at most five divisors in $(\sqrt n,\sqrt n+Cn^{1/4})$. Five is
+the least bound uniform in $C$.
 
 [[problems/divisors/E0892/_index|E0892/]]: Asks for a necessary and sufficient
 condition on an increasing sequence $(b_n)$ of integers for there to be a
@@ -167,10 +166,9 @@ many $n$ such that $n$ and $n+1$ have the same number of divisors.
 [[problems/divisors/E0964/_index|E0964/]]: Asks whether the ratios
 $\tau(n+1)/\tau(n)$ of consecutive divisor counts are dense in $(0,\infty)$.
 
-[[problems/divisors/E1054/_index|E1054/]]: Asks whether $f(n)=o(n)$, or whether
-this holds only for almost all $n$ and $\limsup f(n)/n=\infty$, where $f(n)$ is
-the least $m$ such that $n$ is the sum of the $k$ smallest divisors of $m$ for
-some $k$.
+[[problems/divisors/E1054/_index|E1054/]]: Let $f(n)$ be the least $m$ whose $k$
+smallest divisors sum to $n$ for some $k\ge1$. The ratio $f(n)/n$ has infinite
+limsup on every set of natural density one.
 
 [[problems/divisors/E1099/_index|E1099/]]: Asks whether, for each $\alpha>1$,
 the sum $\sum_i(d_{i+1}/d_i-1)^\alpha$ over consecutive divisors $d_i<d_{i+1}$

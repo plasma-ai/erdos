@@ -91,9 +91,16 @@ file, not this accepted form; the term is unstated. The Zenodo record of the
 published file names the Creative Commons Attribution 4.0 International license
 (https://zenodo.org/records/23017984, read 2026-10-07).
 
-This directory is the single canonical home for the source. The proposed
-connection to Problem 345 came from a forum survey rather than this paper
-and is not recorded as a result of the source.
+**Read status.** Claims checked for the input to Problem 345, the
+unconditional part of Theorem 1 (4), p. 3 of the
+[journal edition](https://math.colgate.edu/~integers/aap9/aap9.pdf).
+The [[../wiki/problems/additive_bases/E0345/claims/evidence/verify/whole_claim/report|independent review]]
+checked its statement and application in
+[[additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/theorem_1_1|Howe, Huffman, Kohlmeyer and Kruer's Theorem 1.1]].
+The review used only pp. 1–3 of the journal article and did not
+reverify the shifted-prime theorem. A forum survey suggested the
+connection to [[../wiki/problems/additive_bases/E0345/_index|Problem 345]].
+The threshold argument is in the work of Howe and coauthors.
 
 ## Main result and proof route
 

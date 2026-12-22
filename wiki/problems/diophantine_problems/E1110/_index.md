@@ -2,16 +2,17 @@
 name: problems/diophantine_problems/E1110
 title: Problem 1110
 desc: |
-  Asks, for coprime $p>q\geq 2$ with $\{p,q\}\neq\{2,3\}$, about the density of
-  integers that are not sums of numbers $p^kq^l$, none dividing another, and
-  whether infinitely many coprime such integers exist.
+  For coprime $p>q\ge2$ other than $(3,2)$, Cresswell determines the density
+  of integers that are not sums of pairwise nondividing terms $p^kq^l$ and
+  proves that infinitely many such integers are pairwise coprime.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 parts: [coprime]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # Problem 1110
@@ -42,11 +43,11 @@ second question says which reading it covers. The second question is
 the part `coprime`. The first asks what can be said about the density.
 It is open-ended and does not count as a part for the standing.
 
-**Status.** Claimed.
-[[problems/diophantine_problems/E1110/claims/2026_12_12_cresswell|Cresswell]]
-claims exact densities and infinitely many pairwise coprime positive
-exceptions for every pair in the question. Four earlier claims cover
-parts of the problem. None of the five has been accepted here.
+**Status.**
+[[problems/diophantine_problems/E1110/claims/2026_12_12_cresswell|Ben Cresswell]]
+determined the natural density of the non-representable numbers for every
+pair in the question. Even when this density is zero, there is an infinite
+pairwise coprime set of non-representable numbers, each prime to $pq$.
 
 **Source.** [erdosproblems.com/1110](https://www.erdosproblems.com/1110),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1110,
@@ -72,25 +73,32 @@ takes the pairwise reading and lists `research open` at that revision.
 [[problems/diophantine_problems/E1110/claims/2026_08_05_apiros3|Kamegai]]
 and
 [[../library/diophantine_problems/takeyama_2026_erdos_problem_1110_lean_4/erdos_1110|Takeyama]]
-give Lean statements covering coprimality. Palomar reports checking
-Cresswell's
-[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/densities|density statement]]
-on 12 December 2026. Its check does not include the
+give Lean statements covering coprimality. Cresswell's
 [[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/full_problem|combined theorem]]
-in `Companion.lean`. No Lean development was replayed here.
+in `Companion.lean` proves both the density classification and the
+existence of the coprime family.
 
 ## Current assessment
 
 Cresswell's
-[[../library/diophantine_problems/cresswell_2026_density_sums_divisibility_antichains/theorem|density theorem]]
-would give non-representable density $0$ for $(5,2)$ and $(5,3)$,
+[[../library/diophantine_problems/cresswell_2026_natural_densities_sums_divisibility_antichains/densities|density theorem]]
+gives non-representable density $0$ for $(5,2)$ and $(5,3)$,
 $1/2$ for $(7,2)$, $1/4$ for $(9,2)$, $2/3$ for $(4,3)$ and $1$
-for all other pairs in the question. Even at density zero the
-[[../library/diophantine_problems/cresswell_2026_local_global_representation_divisibility_antichains/theorem_2|companion theorem]]
-claims an infinite pairwise coprime family of positive exceptions
-prime to $pq$, each representable modulo every positive integer.
-These statements cover the whole problem. Neither proof has had an
-independent review here.
+for all other pairs in the question. In the first five cases the
+representable numbers have positive density, contrary to Yu and Chen's
+Conjecture 1.5. Cresswell's
+[[../library/diophantine_problems/cresswell_2026_density_sums_divisibility_antichains/theorem|density preprint]]
+explains how the first nonzero digit in each base restricts which
+integers are representable.
+
+For any positive integer $D$ one can choose an infinite pairwise coprime
+set of non-representable integers $n>1$ prime to $pqD$.
+Each such $n$ is congruent to arbitrarily large representable numbers
+modulo every fixed positive integer. Taking $D=1$ answers both readings
+of the coprimality question. For the five pairs in Yu and Chen's
+conjecture, Cresswell's
+[[../library/diophantine_problems/cresswell_2026_local_global_representation_divisibility_antichains/theorem_2|companion preprint]]
+extends Kamegai's construction of exceptions of the form $p^r+cq^s$.
 
 ## Known results
 
@@ -132,7 +140,7 @@ claim positive lower density of the representable integers for $(5,2)$.
 [[problems/diophantine_problems/E1110/claims/2026_09_29_becart|Bécart]]
 claims the same for $(7,2)$ and in a repository draft for $(4,3)$.
 For $(7,2)$ Bécart reports about $22\%$ represented up to $2^{27}$.
-That finite count leaves room for Cresswell's claimed limit of $1/2$.
+That finite count is consistent with Cresswell's limit of $1/2$.
 
 The sources checked include the erdosproblems.com page and proof claims,
 the formal-conjectures statement, the claimants' preprints and Lean

@@ -4,7 +4,7 @@ desc: The 8 claim pages of Problem 887, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:05:49Z
 ---
 
 # problems/divisors/E0887/claims
@@ -29,8 +29,8 @@ $\epsilon=1/5$ in his divisor estimate for Problem 886.
 [[problems/divisors/E0887/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims that one bound works for every $C>0$ as soon as
 $n\ge\max(1,C^8)$.
 
-[[problems/divisors/E0887/claims/2026_12_13_bowes|2026_12_13_bowes]]: Christopher Bowes claims an eventual upper bound of five and infinitely
-many nonsquares attaining it for every $C>2\sqrt3$.
+[[problems/divisors/E0887/claims/2026_12_13_bowes|2026_12_13_bowes]]: Christopher Bowes proves that five is the least uniform bound on the
+number of divisors in the interval, with the threshold depending on $C$.
 
 [[problems/divisors/E0887/claims/2026_12_14_teruhashisama|2026_12_14_teruhashisama]]: Teruhashisama claims that five is an eventual upper bound for each
 fixed coefficient, and cites m-czech's family for sharpness.

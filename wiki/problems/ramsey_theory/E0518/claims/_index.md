@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 518, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:13:08Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T03:53:37Z
 ---
 
 # problems/ramsey_theory/E0518/claims
@@ -16,9 +16,10 @@ updated: 2026-10-14T01:26:14Z
 graph on $n$ vertices is covered by $\sqrt n$ monochromatic paths of one
 color. It is refereed.
 
-[[problems/ramsey_theory/E0518/claims/2026_07_24_chen_chen|2026_07_24_chen_chen]]: Theorem 1.5 of Chen and Chen's unrefereed 2026 arXiv preprint claims that for
-every $n$, every red-blue edge-colored complete graph on $n$ vertices is
-covered by at most $\sqrt n$ monochromatic paths of one color.
-erdosproblems.com had not adopted it.
+[[problems/ramsey_theory/E0518/claims/2026_07_24_chen_chen|2026_07_24_chen_chen]]: In every red-blue edge-coloring of $K_n$, at most
+$\lfloor\sqrt n\rfloor$ paths of one color cover the vertices.
+Plasma AI accepted Chen and Chen's written proof of Theorem 1.5.
+
+[[problems/ramsey_theory/E0518/claims/evidence/_index|evidence/]]: Evidence for Chen and Chen's proof of Problem 518.
 
 ***

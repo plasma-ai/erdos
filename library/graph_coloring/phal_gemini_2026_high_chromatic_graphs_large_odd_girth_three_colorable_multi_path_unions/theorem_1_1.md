@@ -6,7 +6,7 @@ desc: |
   bound on odd girth while keeping every union of up to $t$ paths
   $3$-colorable.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -29,8 +29,11 @@ two-coloring of a selected subset extends to a three-coloring of the
 union. Deleting one cycle edge gives a path on the same vertex set.
 
 **Read status.** Claims checked. The statement and the deduction from the
-construction were read on 20 December 2026. The construction was not verified.
+construction were read on 20 December 2026. The two Lean statements
+checked for Corollary 1.2 do not cover this construction. In particular,
+control of odd cycles alone would allow $K_4$, where a four-cycle
+spans a graph needing four colors.
 
-**Bears on.** The case $t=1$ supplies the examples in
+**Bears on.** The paper uses the case $t=1$ to deduce
 [[graph_coloring/phal_gemini_2026_high_chromatic_graphs_large_odd_girth_three_colorable_multi_path_unions/corollary_1_2|Corollary 1.2]]
 for [[../wiki/problems/graph_coloring/E0640/_index|Problem 640]].

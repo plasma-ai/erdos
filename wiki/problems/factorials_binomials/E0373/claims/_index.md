@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 373, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-12-21T03:10:41Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # problems/factorials_binomials/E0373/claims
@@ -16,12 +16,9 @@ conjecture, the equation $n!=a_1!\cdots a_k!$ has only finitely many
 nontrivial solutions. The paper is refereed, but the result is conditional, so
 it settles no standing.
 
-[[problems/factorials_binomials/E0373/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert's Lean repository of 12 December 2026 states, with no
-hypothesis, that $n!=a_1!\cdots a_k!$ has only finitely many nontrivial
-solutions, from the constant form of the Lean proof of abc in OpenAI's
-repository. Its default branch lacks two OpenAI modules the proof imports;
-a second branch holds them, and the Palomar registry lists that branch and
-records a check. Unrefereed, not built here.
+[[problems/factorials_binomials/E0373/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert proves in Lean that $n!=a_1!\cdots a_k!$ has only
+finitely many nontrivial solutions across all lengths $k$, using the
+constant form of OpenAI's Lean proof of abc.
 
 [[problems/factorials_binomials/E0373/claims/2026_12_12_prizmic|2026_12_12_prizmic]]: Mark Vladimir Prizmic's Zenodo record and Lean repository of 12 December
 2026 state, with no hypothesis, that $n!=a_1!\cdots a_k!$ has only finitely

@@ -8,8 +8,9 @@ desc: |
 tags:
 - Number theory
 - Unit fractions
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 parts: [one_half]
 created: 2026-09-04T09:17:27Z
 updated: 2026-10-08T02:16:54Z
@@ -42,39 +43,14 @@ all-length relation is
 [[problems/unit_fractions/E0301/_index|Problem 301]] ($f_{301}(N)\le f_{302}(N)$),
 and the coloring version is [[problems/unit_fractions/E0303/_index|Problem 303]].
 $f(N)$ is OEIS A390395 ($1,2,3,4,5,5,6,\ldots$, to $N=731$). The statement
-asks for an estimate and whether $f(N)=(1/2+o(1))N$. The second question is the part `one_half`. The first asks for an estimate with
-no target rather than a definite question, so it is open-ended: it is not a part, and it never blocks the standing.
+asks for an estimate without specifying a target. Its one definite question
+is whether $f(N)=(1/2+o(1))N$.
 
-**Status.** Claimed: a pending partial claim answers the definite part, whether
-$f(N)=(1/2+o(1))N$, in the negative, and the open-ended estimate of $f(N)$ does
-not block the standing. The erdosproblems.com label was OPEN (no last-edited
-date shown), and Bloom's catalog marked the problem as not resolvable by a
-finite computation. There are five pending partial claims, and none of them
-would settle the estimation question.
-[[problems/unit_fractions/E0302/claims/2025_03_25_cambie|Cambie's construction of density 5/8]]
-and
-[[problems/unit_fractions/E0302/claims/2025_08_11_van_doorn|van Doorn's upper bound 9/10]]
-are both recorded from the erdosproblems.com commentary.
-[[problems/unit_fractions/E0302/claims/2026_07_20_schuh|Schuh's 373/420]] and
-[[problems/unit_fractions/E0302/claims/2026_08_16_khanukov|Khanukov's two-sided bounds]]
-come from the proof-claim tab.
-[[problems/unit_fractions/E0302/claims/2026_09_25_kitamura|Kitamura's Lean upper bound of about 0.8462]]
-comes from the discussion thread.
-
-The bounds supported by sources read here are
-$(5/8+o(1))N\le f(N)\le(25/28+o(1))N$. The upper bound comes from
-erdosproblems.com's $25/28$ argument for Problem 301 (elementary; its counting
-facts checked on that problem's page). That argument uses only two-term
-relations. It sharpens van Doorn's Theorem 2, $f(N)<9N/10+(\log N)^3+1$, from an
-undated GitHub note of 2025 (unrefereed; statement checked, proof read for
-structure). The lower bound is Cambie's construction in the erdosproblems.com
-commentary (elementary, checked here). Since $5/8>1/2$, erdosproblems.com's
-particular guess $f(N)=(1/2+o(1))N$ fails. That negative answer is Cambie's
-partial claim. It is pending because the erdosproblems.com commentary credits it
-while the erdosproblems.com label was OPEN, which erdosproblems.com kept for the
-estimation question. No proof, disproof or accepted determination of the
-asymptotic constant was found in the search dated 2026-09-17 UTC whose scope the
-Current assessment records.
+**Status.** No.
+[[problems/unit_fractions/E0302/claims/2025_03_25_cambie|Stijn Cambie]]
+proved $\liminf_{N\to\infty} f(N)/N\ge5/8$, so $f(N)/N$ cannot tend to $1/2$.
+The broader estimation question remains open. In particular, the bounds
+below do not determine whether $f(N)/N$ converges.
 
 **Source.** [erdosproblems.com/302](https://www.erdosproblems.com/302),
 accessed 2026-09-17: the problem page (OPEN, with the erdosproblems.com note
@@ -131,23 +107,17 @@ repository, which is linked on
 [[problems/unit_fractions/E0302/claims/2026_09_25_kitamura|the claim page]].
 The community database (fetched 2026-09-17) lists the statement as
 formalized, as of its last update of 5 August 2026, and no formal proof.
-Nothing was built or checked here.
+No Lean proof was built or audited here.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-17).** The statement
-above; OPEN; no last-edited date shown. The commentary records that the coloring
-version is Problem 303, solved by Brown and Rödl [BrRo91]; that the odd
-integers up to $N$, or the integers in $[N/2,N]$, give $f(N)\ge(1/2+o(1))N$;
-that Wouter van Doorn has proved $f(N)\le(9/10+o(1))N$ in a linked note; that
-Stijn Cambie has observed $f(N)\ge(5/8+o(1))N$ by taking the odd integers up
-to $N/4$ together with the integers in $[N/2,N]$; and that Cambie has also
-observed that, once $b=c$ is permitted, a set of size $(2/3+o(1))N$ contains
-some pair $n,2n$ and so a solution. The commentary refers to Problems 301 and
-327. The thread has two comments (5 July and 25 September 2026, below) and
-the proof-claim tab two partial claims (below). The community database (fetched
-2026-09-17) lists the problem as open with the statement formalized, as of its
-last update of 5 August 2026, OEIS A390395, and no formal proof.
+**The half-density question.** Cambie's set $A_0$ consists of the odd
+integers up to $N/4$ and all integers in $[N/2,N]$. The two pieces contribute
+$\lfloor(N+4)/8\rfloor$ and $\lfloor N/2\rfloor+1$ elements, respectively.
+For a solution with $b<c$, the equation forces $b<2a<c$. Thus $a\ge N/2$
+is impossible. If $a\le N/4$ is odd, then $(b-a)(c-a)=a^2$ is odd, so
+$b$ and $c$ are even. Both would be at least $N/2$, contradicting
+$b<2a\le N/2$. This proves the lower bound without assuming a limit.
 
 **Origin.** Printed p. 37 of the 1980 monograph, after the $S_n^*$ question
 of Problem 301 and Szemerédi's variant: "In fact, is it true that if
@@ -157,57 +127,32 @@ $\frac1t=\frac1x+\frac1y$ holds if and only if $x+y\mid xy$" and the
 divisibility questions of Problem 327. The book asks for which $c$ this
 holds; erdosproblems.com asks whether $\frac12$ is the threshold.
 
-**Bounds supported by sources read here.** Upper bound: van Doorn's
+**Upper bounds.** Wouter van Doorn's
 [[../library/unit_fractions/doorn_2025_two_coloring_density_solutions_unit_fraction_equation/theorem_2|Theorem 2]]
-(p. 3, read clause by clause; claims checked): every $S\subseteq\{1,\ldots,n\}$
-with $|S|\ge9n/10+\log(n)^3+1$ contains distinct $x,y,z$ with $1/x+1/y=1/z$, so
-$f(N)<9N/10+(\log N)^3+1$. The proof (pp. 3--4, read for structure) counts
-disjoint dilates of the triples $\{2,3,6\}$ and $\{4,5,20\}$, each of which a
-solution-free set must miss in one element. The note is an undated GitHub file
-of 2025 with no journal, no arXiv version and no independent review found; the
-erdosproblems.com commentary credits it to van Doorn and links it, and
-formal-conjectures cites it. Lower bound (erdosproblems.com commentary, checked
-here): $A_0=\{a\le N/4:a\text{ odd}\}\cup[N/2,N]$ has $5N/8+O(1)$ elements and
-no solution. A solution $1/a=1/b+1/c$ with $a<b,c$ satisfies $(b-a)(c-a)=a^2$;
-if $a\ge N/2$ then $(b-a)(c-a)\le(N-a)^2\le a^2$ with equality only for $b=c=N$,
-which distinctness excludes; if $a\le N/4$ is odd then $a^2$ is odd, so $b-a$
-and $c-a$ are odd, $b$ and $c$ are even and hence lie in $[N/2,N]$, whence
-$b-a,c-a\ge N/4\ge a$ and $(b-a)(c-a)=a^2$ forces $b=c=2a$, excluded. The
-trivial bound $1/2$ of the commentary (odd numbers, or $[N/2,N]$) follows from
-the same two observations. erdosproblems.com's $25/28$ argument for
+(p. 3) states that every $S\subseteq\{1,\ldots,n\}$ with
+$|S|\ge9n/10+\log(n)^3+1$ contains distinct $x,y,z$ with $1/x+1/y=1/z$,
+giving $f(N)<9N/10+(\log N)^3+1$. The argument counts disjoint dilates
+of the triples $\{2,3,6\}$ and $\{4,5,20\}$, each of which a solution-free
+set must miss in one element. A sharper estimate comes from van Doorn's
+$25/28$ argument in the erdosproblems.com commentary on
 [[problems/unit_fractions/E0301/_index|Problem 301]], recorded on
-[[problems/unit_fractions/E0301/claims/2025_09_16_van_doorn|its claim page there]],
-transfers: its relations inside $D=\{2,3,4,6,12\}$ include the two-term
+[[problems/unit_fractions/E0301/claims/2025_09_16_van_doorn|its claim page]].
+The argument transfers because $D=\{2,3,4,6,12\}$ contains the two-term
 relations $\frac12=\frac13+\frac16$, $\frac13=\frac14+\frac1{12}$ and
-$\frac14=\frac16+\frac1{12}$, every four-element subset of $D$ contains one of
-these three, and $\{2,3,4,6\}$ contains the first, so the same disjoint
-dilates of density $3/7$ give $f(N)\le(25/28+o(1))N$ here; Khanukov's
-manuscript (Section 1) calls it the transferable bound for this problem and
-Schuh's text the previously applicable bound. So $5/8\le\liminf f(N)/N$ and
-$\limsup f(N)/N\le25/28$; the particular guess $f(N)=(1/2+o(1))N$ is false, as
-the formal-conjectures file also records, while the estimation question stays
-open. The non-distinct variant (erdosproblems.com commentary, attributed to
-Cambie): allowing $b=c$, the pair $\{n,2n\}$ is a solution $1/n=1/2n+1/2n$, so
-any $A$ with $|A|\ge(2/3+o(1))N$, which contains such a pair, has a solution;
-the constant $2/3$ is the largest density of a set without a pair $\{n,2n\}$. It
-is a variant, not the problem, and was not checked beyond reading.
+$\frac14=\frac16+\frac1{12}$. Every four-element subset of $D$ contains one
+of these three, and $\{2,3,4,6\}$ contains the first. Thus the same disjoint
+dilates with multipliers of density $3/7$ give $f(N)\le(25/28+o(1))N$ here.
+Khanukov's manuscript (Section 1) and Schuh's text both cite this bound.
 
-**Claims and forum items.** Five claim pages, all pending partial claims:
-two recorded from the erdosproblems.com commentary, two from the proof-claim tab
-and one from the discussion thread. Cambie's construction settles the definite
-part `one_half` in the negative, so the problem is claimed, claim disproved;
-the other four bear only on the open-ended estimate.
+**Repeated denominators.** The erdosproblems.com commentary also credits
+Cambie with the observation that allowing $b=c$ makes every pair $\{n,2n\}$
+a solution, since $1/n=1/(2n)+1/(2n)$. It gives $2/3$ as the largest
+asymptotic density of a set avoiding such pairs. This is a different
+question.
 
-- [[problems/unit_fractions/E0302/claims/2025_03_25_cambie|Stijn Cambie's construction]]:
-  the lower bound $5/8$ above, recorded from the curator's credit in the
-  commentary, which answers the particular question in the negative;
-  pending, since Bloom's catalog labeled the problem OPEN and lists no parts;
-  the page is dated by the earliest archived copy of the erdosproblems.com page
-  that carries the observation (25 March 2025), erdosproblems.com showing no
-  last-edited date.
-- [[problems/unit_fractions/E0302/claims/2025_08_11_van_doorn|Wouter van Doorn's Theorem 2]]:
-  the upper bound $9/10$ above, credited in the commentary; pending for
-  the same reason; dated by the note's GitHub commit.
+**Further estimates.** The following claims concern the open-ended estimate
+of $f(N)$.
+
 - Discussion, account SamKorsky, 21:11 on 5 July 2026: a claimed
   improvement of Cambie's construction to
   $f(N)\ge5N/8+N/(\log N)^{\beta+o(1)}$ with
@@ -239,9 +184,6 @@ the other four bear only on the open-ended estimate.
   constant; formal-conjectures added the variant with a `formal_proof`
   annotation pointing at it on 27 September 2026. Not built here.
 
-None of the three pending claims from the tab and the thread has acceptance
-evidence or independent review, and none changes the standing.
-
 **Search scope (2026-09-17 UTC).** The erdosproblems.com problem, discussion and
 proof-claim pages; the community database record; the formal-conjectures
 file at the pinned commit; the GitHub API for the commit history of the
@@ -255,32 +197,23 @@ card and Corollary 2.3 page) and [ErGr80] read as stated. Not searched:
 MathSciNet, zbMATH, Google Scholar, X. Nothing found is refereed or
 determines the constant.
 
-**Remaining gaps.** (1) The bounds rest on the erdosproblems.com commentary: the
-upper bound on its Problem 301 argument, with its counting facts checked, and
-the lower bound on Cambie's construction, both elementary and checked here to
-the depth stated; van Doorn's weaker upper bound is an unrefereed GitHub note,
-and no refereed source states either bound. (2) The proof of Theorem 2 was read
-for structure, its Lemma 4 inequalities not rechecked. (3) The forum comments
-and the three pending claims from the tab and the thread were consulted only
-for their statements. (4) The gap between $5/8$ and $25/28$ is the open
-estimation question. There is no status-defining theorem to compile.
+**Proof coverage.** The counting facts for the $25/28$ argument are
+checked on the Problem 301 page. Van Doorn's Theorem 2 was read for
+structure without rechecking the inequalities of Lemma 4. Only the
+statements of the further estimates above were consulted. No upper bound
+or improvement on $5/8$ has independent verification here.
 
 ## Progress and known results
 
-Established here: $(5/8+o(1))N\le f(N)\le(25/28+o(1))N$, the upper bound
-erdosproblems.com's argument for
-[[problems/unit_fractions/E0301/_index|Problem 301]] (checked there), which
-sharpens
-[[../library/unit_fractions/doorn_2025_two_coloring_density_solutions_unit_fraction_equation/theorem_2|van Doorn's Theorem 2]],
-$f(N)<9N/10+(\log N)^3+1$
-([[problems/unit_fractions/E0302/claims/2025_08_11_van_doorn|claim page]]),
-and the lower bound Cambie's construction (erdosproblems.com commentary, checked
-here; [[problems/unit_fractions/E0302/claims/2025_03_25_cambie|claim page]]);
-hence $f(N)\ne(1/2+o(1))N$. Claimed, unrefereed: $373/420$
+[[problems/unit_fractions/E0302/claims/2025_03_25_cambie|Cambie's lower bound]]
+of $5/8$ rules out half density. The $25/28$ argument for
+[[problems/unit_fractions/E0301/_index|Problem 301]] sharpens
+[[problems/unit_fractions/E0302/claims/2025_08_11_van_doorn|van Doorn's]]
+estimate of $9/10$. Further claims include $373/420$
 ([[problems/unit_fractions/E0302/claims/2026_07_20_schuh|Schuh]]),
 $5/8+\delta$ and about $0.86085$
 ([[problems/unit_fractions/E0302/claims/2026_08_16_khanukov|Khanukov]]),
-about $0.8462$, the smallest claimed constant
+about $0.8462$, the smallest claimed upper bound
 ([[problems/unit_fractions/E0302/claims/2026_09_25_kitamura|Kitamura]]), and
 the $N/(\log N)^{\beta+o(1)}$ gain (forum, 5 July 2026). The coloring version
 is [[problems/unit_fractions/E0303/_index|Problem 303]], proved by Brown and

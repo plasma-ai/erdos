@@ -2,15 +2,15 @@
 name: problems/arithmetic_functions/E0456/claims/2026_09_23_turturean
 title: Turturean's answers no, no and yes
 desc: |
-  Turturean's forum claim asserts that the least prime $\equiv1\pmod n$ equals
-  the least $m$ with $n\mid\varphi(m)$ on a set of positive lower density,
-  answering the first two questions no. It also asserts that uniqueness primes
-  up to $X$ number $\gg X/(\log X)^{55}$, and it is pending.
+  Turturean’s May theorem with the reviewer’s correction gives two
+  negative answers. His September bound gives infinitely many uniqueness primes.
 authors:
 - David Turturean
-status: claimed
+status: accepted
 claim: answered
 scope: full
+evidence:
+- reviewed
 published: 2026-09-23
 submitted: 2026-09-23
 links:
@@ -23,7 +23,7 @@ links:
 - url: https://github.com/davidturturean/erdos-456/tree/f819787ad14f199902aeef8d9c425d53cc9af32c
   kind: formalization
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-08T03:53:20Z
+updated: 2026-12-22T07:29:40Z
 ---
 
 ***
@@ -52,18 +52,28 @@ the erdosproblems.com proof-claims page on 2026-09-23 by David Turturean, who
 names GPT-6-Astra Pro as the system used, with earlier work by ChatGPT-5.5-Pro
 and Claude; the write-up is the Overleaf document linked above.
 
-An earlier manuscript of the same author, posted to the problem's thread on
-4 May 2026 and recorded on
-[[problems/arithmetic_functions/E0456/claims/2026_05_04_turturean|its claim page]]
-(71 pages, digested on
-[[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/_index|its card]]),
-proves the positive-density theorem and the first two answers (its Theorem
-1.1 and Corollary 1.2) and answers the third question only under Dickson's
-conjecture for the triple $t,2t+1,8t+1$ (its Theorem 1.4); the claimant's
-note on erdosproblems.com says that their earlier comment settled the first two
-questions and that the new manuscript removes the prime-tuple hypothesis
-from the third. The card's digest is author-recorded and is not an
-acceptance.
+**Acceptance.** Plasma AI accepted the three answers on written evidence
+on 22 December 2026 UTC. The first two follow from Turturean's
+[[problems/arithmetic_functions/E0456/claims/2026_05_04_turturean|May result]]
+with the reviewer's correction to (5.37). For the third, Turturean
+announced the quantitative bound and outlined the method in the
+submission below. Plasma AI reconstructed the proof from that outline.
+The linked September manuscript was inaccessible. Its text and the
+details of its proof were neither examined nor certified. No priority
+claim is made for the reconstruction.
+
+An independent mathematical reviewer (GPT-6) examined both proof
+files in full against the quantitative third claim and returned
+**refutation-failed** in the
+[[problems/arithmetic_functions/E0456/claims/evidence/verify/uniqueness_primes/report|written review]].
+A distinct mathematical grader (GPT-6) in a separate fresh context
+confirmed the verdict with a
+[[problems/arithmetic_functions/E0456/claims/evidence/verify/uniqueness_primes/grade|grade of PASS]].
+The [[problems/arithmetic_functions/E0456/claims/evidence/verify/uniqueness_primes/_index|review record]]
+identifies the unchanged proof frozen at 07:12:16 UTC that day.
+The verdict covers the bound for every sufficiently large real $X$
+and hence infinitude. The separate May review supplies the other two
+answers.
 
 **Submission note.** Posted to erdosproblems.com as a proof claim by David
 Turturean (account DavidTurturean) on 23 September 2026, giving "GPT-6-Astra
@@ -93,19 +103,56 @@ Pro; earlier work: ChatGPT-5.5-Pro and Claude" as the AI used:
 > stated literature assumptions. The unconditional third is coming soon. The
 > remaining question took a few hours with GPT-6-Astra Pro in a harness.
 
-**Formalization.** The repository linked above, at its head commit of
-2 September 2026, formalizes the Dickson-conditional manuscript first posted
-on 4 May 2026, not this write-up. By its README, the first two answers
-(`erdos_456_questions_one_two`) rest on ten cited literature results stated
-as axioms. The third question is proved only under the Dickson-triple
-hypothesis (`erdos_456_question_three_of_dickson`). The unconditional third
-answer claimed here is not formalized. No build, axiom audit or statement
-audit of the repository was made in this corpus.
+**Depends on.** In Turturean's May manuscript,
+[[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_1|Theorem 1.1]]
+and [[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/corollary_1_2|Corollary 1.2]]
+give exactly the density bound and both negative answers above.
+The [[problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/report|May manuscript review]]
+replaces the upper cutoff in (5.37) on p. 31 by $(\log(2X))^\delta$
+for $X<e\le2X$. Its [[problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/grade|grade]]
+confirms the conclusions with that correction.
+For the third answer the [sieve proof](evidence/assets/uniqueness_primes/sieve.md)
+uses D. H. J. Polymath's
+[[../library/integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/theorem_23_vii|Theorem 23(vii)]]
+on p. 14 of the journal edition, the
+[[../library/integer_sequences/polymath_2014_variants_selberg_sieve_bounded_intervals_containing/prime_number_theorem_p78|prime number theorem]]
+on p. 78 and
+[[../library/primes/maynard_2015_small_gaps_between_primes/bombieri_vinogradov|Bombieri–Vinogradov in Maynard's formulation]]
+on pp. 1–2 of arXiv:1311.4600v3. The review checked these statements
+and their applications. It assumes the strict bound $M_{54}>4.00238$
+without reproducing Polymath's numerical proof.
 
-**Depends on.** For the first two answers, the positive-density theorem of
-[[problems/arithmetic_functions/E0456/claims/2026_05_04_turturean|the earlier manuscript]].
+**Conditional result.** Infinitude in
+[[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_4|Theorem 1.4]]
+assumes Dickson's conjecture for $t,2t+1,8t+1$. The reconstruction
+does not use this implication.
 
-**Standing.** A manuscript statement, pending, with no formalization of its own:
-the erdosproblems.com label was OPEN (page last edited 7 October 2025), the
-proof-claims tab carries this one full claim with no comments, no referee report
-or arXiv record exists, and no outside reviewer has accepted the argument.
+**Reconstruction.** The sieve gives $\gg X/(\log X)^{55}$ distinct
+composite $n$ in $(X,2X]$ with at least two primes among $36^j n+1$,
+$1\le j\le54$. Every prime factor of $n$ and of all 54 other values
+exceeds $X^\epsilon$ for some fixed $\epsilon>0$. The zero integral
+of the auxiliary factor in the sieve weight preserves the variational
+margin and forces the weight to vanish on prime $n$.
+
+The [arithmetic proof](evidence/assets/uniqueness_primes/arithmetic.md)
+reproves the criterion of Turturean's
+[[../library/arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/lemma_2_3|Lemma 2.3]].
+For a prime pair $q'=36^i n+1<p=36^j n+1$, put $h=j-i$. For
+$r=2,3$ the proof constructs $C<36^h$ with $\varphi(C)=36^h/r$.
+Then $Cq'<p$ and $\varphi(Cq')=(p-1)/r$ for large $X$.
+If $p$ fails uniqueness, some prime $r\mid n$ therefore gives
+$m_{(p-1)/r}=p$. The indices witnessing failure are distinct for
+distinct $p$ and at most $2\cdot36^{54}X/(\log X)^{60}$.
+At most 54 input integers give the same larger prime. Removing all
+failures leaves $\gg X/(\log X)^{55}$ distinct uniqueness primes at
+most $2\cdot36^{54}X+1$, which gives the announced bound by rescaling.
+
+**Formalization.** The linked repository at the commit of
+2 September 2026 concerns the May manuscript. By its README, the
+first two answers (`erdos_456_questions_one_two`) rest on ten cited
+literature results stated as axioms. The third is proved there only
+under the Dickson-triple hypothesis
+(`erdos_456_question_three_of_dickson`). No build, axiom audit or
+statement audit of that repository was made in this corpus. Neither
+that development nor the author's reported audits supply acceptance
+evidence here.

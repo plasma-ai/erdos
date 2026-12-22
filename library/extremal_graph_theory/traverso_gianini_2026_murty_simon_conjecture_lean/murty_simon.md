@@ -2,10 +2,11 @@
 name: extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/murty_simon
 title: MurtySimonConjecture.murty_simon
 desc: |
-  The Lean statement bounds the edge count by $\lfloor n^2/4\rfloor$
-  for a diameter-$2$-critical graph on a finite type of size $n$.
+  A diameter-$2$-critical graph on $n$ vertices has at most
+  $\lfloor n^2/4\rfloor$ edges, with equality only for the balanced
+  complete bipartite graph.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -24,10 +25,30 @@ There is no restriction on $|V|$. Disconnection on deletion gives
 infinite diameter, as required in
 [[../wiki/problems/extremal_graph_theory/E0742/_index|Problem 742]].
 
-**Proof pointer.** The proof calls `MurtySimon.card_edgeFinset_le` in
-`MurtySimon/Main.lean`. It combines a bound on edges outside a maximal
-matching with the count of unordered pairs and the fact that the
-matching uses two distinct vertices per edge.
+**Further statements.** In the same namespace `murty_simon_equality`
+shows that if $G$ attains the bound then it is isomorphic to
+$K_{\lceil n/2\rceil,\lfloor n/2\rfloor}$, where $n=|V|$. For every
+$n\ge3$, `murty_simon_sharp` shows that this complete bipartite graph is
+diameter-$2$-critical and attains the bound.
 
-**Read status.** Claims checked against `Solution.lean` and the definition
-of criticality there. The proof was not audited or replayed here.
+**Proof pointer.** The proof calls `MurtySimon.card_edgeFinset_le` in
+`MurtySimon/Main.lean`. For every inclusion-maximal matching $M$ of $G$,
+`lemma_1_2` bounds $|E(G)\setminus M|$ by the number of missing unordered
+pairs of distinct vertices, $\binom n2-|E(G)|$. Since $2|M|\le n$,
+$2|E(G)|\le\binom n2+|M|\le 2\lfloor n^2/4\rfloor$. At the bound the
+counts agree for every maximal matching, so `lemma_1_3` rules out triangles.
+The equality case follows from Mathlib's Turán theorem.
+
+**Read status.** Claims checked in the declarations and definitions of
+`Challenge.lean` and `Solution.lean`.
+
+**Standing.** Accepted as formalized. On 2026-12-22 Plasma AI rebuilt the
+registered development on Lean `v4.35.0-rc3`. Comparator accepted all five
+targets and the
+[[extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/evidence/verify/replay_receipt|kernel replay]]
+checked their full dependency closures. The
+[[extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/evidence/verify/statement_fidelity/grade|graded statement review]]
+covers the bound, uniqueness, attainment and both matching lemmas.
+
+**Bears on.** The bound alone answers
+[[../wiki/problems/extremal_graph_theory/E0742/_index|Problem 742]].

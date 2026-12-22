@@ -1,16 +1,17 @@
 ---
 name: problems/integer_sequences/E0848/claims/2026_07_28_pitchford
-title: Pitchford's certificate-backed determination of the maximum for every N
+title: OpenAI Codex's exact maximum for every positive N
 desc: |
-  Ian Pitchford published a candidate computer-assisted proof on Zenodo on 28
-  July 2026, with OpenAI Codex as its reported author. It claims the maximum is
-  $\lfloor(N+18)/25\rfloor$ for every $N$, using certificates and envelopes up
-  to $2.64\cdot10^{17}$.
+  The class $7\bmod25$ attains the maximum $\lfloor(N+18)/25\rfloor$
+  for every positive integer $N$. The written proof uses the coloring
+  certificates published by Ian Pitchford and a uniform estimate.
 authors:
 - OpenAI Codex
-status: claimed
+status: accepted
 claim: proved
 scope: full
+evidence:
+- reviewed
 published: 2026-07-28
 submitted: null
 links:
@@ -27,17 +28,13 @@ links:
   kind: discussion
   date: 2026-08-19
 created: 2026-10-07T11:01:32Z
-updated: 2026-10-08T01:29:59Z
+updated: 2026-12-22T06:38:29Z
 ---
 
 ***
 
-**Claim.** The repository `ipitchford/erdos-848-all-n`, archived on Zenodo
-on 28 July 2026 as *Candidate certificate-backed all-N determination for
-Erdős Problem 848* (version 0.1-candidate, CC0; the deposit is the archive
-of the repository at its tag `v0.1-candidate`, the commit the links above
-are pinned to), presents what it calls an unrefereed candidate
-computer-assisted proof that for every $N\ge1$ the largest size of a set
+**Claim.** The result published by Ian Pitchford states that
+for every $N\ge1$ the largest size of a set
 $A\subseteq\{1,\ldots,N\}$ with $ab+1$ never squarefree for $a,b\in A$,
 the diagonal $a=b$ included, is
 
@@ -47,51 +44,100 @@ $$
 
 the number of members of the class $7\bmod25$; so the answer to
 [[problems/integer_sequences/E0848/_index|Problem 848]] is yes for every
-$N$. The lower bound is the class itself. The README at the pinned commit
-assembles the upper bound from five overlapping ranges: exact coloring
-certificates with an endpoint induction for $N\le10^8+6$; an exhaustive
-structural split with exact replays for $10^8\le N\le10^9$; exact-rational
-short-shift envelopes for $10^9\le N\le10^{12}$; exact-rational rank
-envelopes for $10^{12}\le N\le2.64\cdot10^{17}$; and, for
-$N\ge2.64\cdot10^{17}$, the explicit threshold theorem of
-[[problems/integer_sequences/E0848/claims/2026_03_23_sothanaphan|Sothanaphan 2026]],
-whose note the replay script requires by its checksum and does not bundle.
-The README calls this a value theorem that does not claim the uniqueness of
-the extremal sets, and states its own assurance boundary: the finite and
-structural ranges rest on certificate replays with mutation and sanitizer
-controls, the high range on the cited analytic theorem plus a numerical
-replay of its constants, and no independent external reproduction, external
-peer review or end-to-end kernel formalization exists. This page rests on
-the Zenodo record and the README; the paper (`paper.pdf` in the repository)
-was not read.
+$N$. The lower bound is the class itself.
 
-**Provenance.** The Zenodo record lists OpenAI Codex as the creator and Ian
-Pitchford as project leader; the record and the README describe the proof,
-replay and audit development as the work of an OpenAI Codex workflow, as
-reported by the repository's own history, and the problem selection,
-research direction, mediation, repository maintenance and publication as
-Pitchford's. The human publisher is the claimant of this page, with the
-system named as the record names it. The repository's progress bundle is
-dated 27 July 2026, and its README records the erdosproblems.com problem page as
-accessed on 28 July 2026; the Zenodo publication of that day is the first
-posting found. The result predates the release of
-[[problems/integer_sequences/E0848/claims/2026_07_30_li|Li's full claim]]
-of 30 July 2026, which reaches the same value by a different route.
+**Covers.** Every positive integer $N$, including $1\le N<7$ when
+the maximum is zero. The question asks whether the given class
+attains the maximum. It need not be unique. The class $18\bmod25$
+also attains it whenever the two classes have equal size.
 
-**Acceptance.** None on record. The result was not submitted to the
-erdosproblems.com proof-claim tab. It reached erdosproblems.com through a forum
-comment of 19 August 2026 on Li's claim (linked above). The comment's writer
-reports recomputing the envelopes' constants exactly, replaying the per-interval
-checks with ablation controls, and finding the coverage of the ranges gapless.
-The writer concludes that two independent methods agree on the value. The
-erdosproblems.com label was DECIDABLE for Sawhney's result (page last edited 6
-December 2025, before this result), and the curator has not acted on it. No
-referee or named expert has examined it, and nothing was downloaded, replayed or
-audited here. A forum comment is neither a named reviewer nor a referee, so no
-evidence is listed. The claim stays `claimed`, and the problem's standing is
-claimed, proved, through this page and Li's agreeing full claim.
+**Depends on.** No other claim. The
+[direct proof](evidence/assets/whole_claim/derivation.md) uses the
+two coloring certificates in the
+[28 July 2026 release](https://doi.org/10.5281/zenodo.21647629).
+Its only specialized literature estimate is
+[Rosser and Schoenfeld (1962)](https://denisevellachemla.eu/Rosser-Schoenfeld-1962.pdf),
+p. 69, Corollary 1 (3.6), which gives
+$\pi(x)<1.25506x/\log x$ for real $x>1$. Both readers checked the
+statement and the cutoffs $N/200$ and $N/t$ for $20\le t\le40$,
+using natural logarithms. They relied on the published inequality.
 
-**Depends on.**
-[[problems/integer_sequences/E0848/claims/2026_03_23_sothanaphan|Sothanaphan 2026]]
-for every $N\ge2.64\cdot10^{17}$, a pending partial claim; this claim stands
-or falls with it on that range.
+**Accepted argument.** The release supplies the construction, the
+endpoint argument and the two coloring streams. Plasma AI used
+GPT-6 for the direct proof, including the uniform argument and
+independent computational checks.
+
+- Each endpoint $25i+6$ has the same target $i$ as the preceding
+  24 integers. Color all vertices $a$ with $a^2+1$ nonsquarefree
+  using $i$ colors so that distinct vertices of the same color
+  have $ab+1$ squarefree. The local check verifies all 4,000,000
+  endpoints through $100000006$. It tests each affected color
+  after the whole update and checks the final coverage. For
+  $N<7$ all six possible diagonal values are squarefree.
+- For $N\ge10^8$, split the set into the two principal classes
+  and the elements outside them. Small square divisors impose
+  congruences. For a large prime square $r^2\mid ba+1$ and fixed
+  $b$, count the possibilities for $m=(ba+1)/r^2$ and the roots
+  of $mr^2\equiv1\pmod b$. On the diagonal, the spacing of solutions
+  of $a^2+1=mq^2$ bounds the remaining count. The six estimates
+  for sets that lie in neither principal class are all strictly
+  below $N/25$. Integrality gives the required bound.
+
+**Acceptance.** Plasma AI accepted the value and attaining class on
+22 December 2026 UTC. An independent mathematical reviewer (GPT-6)
+returned **refutation-failed** in the
+[[problems/integer_sequences/E0848/claims/evidence/verify/whole_claim/report|whole review]].
+A separate mathematical grader (GPT-6) gave
+[[problems/integer_sequences/E0848/claims/evidence/verify/whole_claim/grade|PASS]].
+Each worked in a fresh context and reran the five local checks.
+The [[problems/integer_sequences/E0848/claims/evidence/verify/whole_claim/_index|review record]]
+includes the reproduction files. A separate sieve agreed on all
+10,515,898 candidates. Changing just the last placement to another
+free slot made the final pair test fail. The review and grade
+each give an independent calculation of the six uniform bounds.
+There is no formal proof or referee credit here.
+
+**Scope of the source check.** The unrefereed release
+`v0.1-candidate` uses structural interval estimates from $10^8$
+through $2.64\cdot10^{17}$, then
+[[problems/integer_sequences/E0848/claims/2026_03_23_sothanaphan|Sothanaphan's threshold theorem]].
+The direct proof uses neither. The whole review separately checks
+the needed inequalities with corrections. Its sections *Normalization
+defect and repair*, *Parity* and *Other source qualifications and
+concrete failures* give the calculations.
+
+- In `P13_RANK_ENVELOPE.md` §3.3, dividing a bound proportional
+  to $B^2$ by $N$ does not replace $B^2/N$ by $B$ when $N<B$.
+  Keeping the pointwise $N^2$ until division gives the required
+  bound. In §2 the first $t$ entries must contain an even one once
+  $t$ exceeds the odd capacity. This bounds the last score without
+  fixing the parity of its entry.
+- In `P13_DIRECT_RESIDUAL.md` §5 the restricted residue count
+  requires coprimality to $4225$. For $r=5$ it can undercount.
+  The calculation uses the unrestricted bound there. The adaptive
+  calculation uses 128 initial ranks, compared with 4,096 for the
+  lower range. The rank sums use scale $10^{30}$.
+- Three displayed lower margins round upward and fail as lower
+  bounds. The exact rational comparisons still pass. The factor
+  checks establish the repeated prime sets. The review makes no
+  claim about every singleton label, descriptive tie keys or the
+  behavior of the release software.
+
+**Credit and dating.** The Zenodo record for *Candidate
+certificate-backed all-N determination for Erdős Problem 848*
+lists OpenAI Codex as creator and Ian Pitchford as project leader.
+The paper and
+[provenance record](https://github.com/ipitchford/erdos-848-all-n/blob/56b27ae765f04195dc867db5e1c52750d5f721ae/PROVENANCE.md)
+credit a Codex workflow with the proof, replay and audit development.
+Pitchford selected the problem, directed the research, mediated the
+work, maintained the repository and published the result. He
+supplied the initial bundle containing the base coloring. Its
+originating author or model is unrecorded.
+
+The bundle is dated 27 July 2026. The Zenodo release on 28 July
+is the first public posting found. The claim was not submitted
+to the erdosproblems.com proof-claim tab. A forum comment of
+19 August on
+[[problems/integer_sequences/E0848/claims/2026_07_30_li|Li's separate full claim]]
+reports a check of the interval computations. Acceptance rests
+on the graded written review.

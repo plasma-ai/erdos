@@ -6,10 +6,10 @@ desc: |
   $o(n^2)$ lines containing exactly four of them.
 tags:
 - Geometry
-status: claimed
+status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Problem 101
@@ -24,11 +24,10 @@ standing derives from them.
 **Statement.** Given $n$ points in $\mathbb{R}^2$, no five of which are on a
 line, the number of lines containing four points is $o(n^2)$.
 
-**Status.** Epoch AI reports a proof by
-[[problems/discrete_geometry/E0101/claims/2026_12_10_gpt_6_2_astra|GPT-6.2 Astra]]
-that the maximum number of four-point lines is $o(n^2)$. JenW1N,
-soyo174, the Planar incidence project, Nempnett Thrubwell and Tokengrinder
-also claim this bound.
+**Status.** Solved.
+[[problems/discrete_geometry/E0101/claims/2026_12_15_tokengrinder|Tokengrinder's Lean theorem]]
+for [[problems/discrete_geometry/E0588/_index|Problem 588]] gives the
+bound by taking $k=4$. The other five claims remain pending.
 
 **Source.** [erdosproblems.com/101](https://www.erdosproblems.com/101), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #101,
@@ -53,8 +52,8 @@ reports a Lean proof of this maximum bound. The submissions by
 [[../library/discrete_geometry/soyo174_2026_erdos_problem_101_four_point_lines/solution|soyo174]]
 and
 [[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_101|ThVerg]]
-claim Lean proofs of the same statement. JenW1N and Tokengrinder report
-Lean proofs of more general statements.
+claim Lean proofs of the same statement. JenW1N claims a more general
+statement. Tokengrinder's proof covers every fixed $k\ge4$.
 
 ## Current assessment
 
@@ -72,8 +71,11 @@ $K\ge4$ on collinearity.
 
 The search of 20 December 2026 covered the cited papers and Lean
 postings, Palomar, Conjectures.io and the erdosproblems.ai discussion.
-The statements and selected reductions were read. No proof was
-independently verified or replayed here.
+The
+[[problems/discrete_geometry/E0101/claims/2026_12_15_tokengrinder|accepted proof]]
+applies to the maximum over all configurations, so the threshold in
+the upper bound is independent of the point set. The other proofs were
+read only for their statements and selected reductions.
 
 ## Known Results
 
@@ -101,7 +103,7 @@ independently verified or replayed here.
   claims $o_K(n^2)$ collinear quadruples under the same cap, by applying
   a theorem on triples lying on cubics twice.
   [[problems/discrete_geometry/E0101/claims/2026_12_15_tokengrinder|Tokengrinder]]
-  adapts Epoch AI's argument to claim the exactly-$k$ bound for
+  adapts Epoch AI's argument to prove the exactly-$k$ bound for
   [[problems/discrete_geometry/E0588/_index|Problem 588]], including
   $k=4$.
 

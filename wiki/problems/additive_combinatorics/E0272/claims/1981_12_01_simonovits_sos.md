@@ -25,7 +25,7 @@ links:
   kind: record
   date: 2026-09-18
 created: 2026-10-07T11:52:14Z
-updated: 2026-10-07T20:31:26Z
+updated: 2026-12-22T08:56:27Z
 ---
 
 ***
@@ -75,10 +75,10 @@ page.
 **Acceptance.** Refereed: European Journal of Combinatorics 2 (1981), no. 4,
 363--372, at the DOI linked above. The publication record dates the issue to
 December 1981, so the date was filled to the first of the month for this page's
-name. Reviewed is not listed. Bloom's catalog labeled the problem OPEN. Its
-commentary credits the paper with $t\ll N^2$ and with the refutation of the
-Erdős–Graham guess, but that is commentary on an open problem and not acceptance
-of a solution. Formalized is not listed. The formal-conjectures catalog states
+name. Reviewed is not listed. Bloom's catalog labeled the problem OPEN.
+Its commentary credited the paper with $t\ll N^2$ and with the refutation
+of the Erdős–Graham guess. It did not accept a solution. Formalized is
+not listed. The formal-conjectures catalog states
 the bound $t(N)=O(N^2)$ as the variant `isBigO_sq` in its file for the problem
 and marks it research solved. But the formal-conjectures catalog states it
 without a proof, and this corpus has built no proof of it.

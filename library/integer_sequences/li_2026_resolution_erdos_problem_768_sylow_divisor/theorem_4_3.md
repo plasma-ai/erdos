@@ -7,7 +7,7 @@ desc: |
   x exp(-(1/(2 sqrt(log 2)) + o(1)) sqrt(log x) log log x) as x tends to
   infinity.
 created: 2026-10-08T17:47:53Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 ***
@@ -34,7 +34,7 @@ $(e^{u_j-\delta},e^{u_j}]$, where $v=\alpha(r-1)-10\log r$,
 $\delta=8\alpha/\log r$ and $u_j=v-(r-j)\delta$ ((4.1), (4.2), p. 7), and
 counts them by the prime number theorem in short logarithmic intervals
 (Lemma 2.7, p. 6). Lemma 4.2 (p. 8) uses the multiplicative large sieve
-(Theorem 2.6, p. 5) in a fourth-moment bound to discard a set of
+(Theorem 2.6, p. 5) in a fourth-moment bound to discard at most
 $\exp(o(r))$ target primes at which some layer has a large character sum.
 Choosing one prime from each cleaned layer at random, Lemma 3.1 (p. 6), a
 second-moment bound for subset products in a finite abelian group, shows that
@@ -46,17 +46,38 @@ monotonicity of $A$ fills the gaps between consecutive $L_r$.
 
 ## Read depth
 
-Claims checked: Theorem 4.3 and the inputs named above were read clause by
-clause on the page images of the print, and the proof on pp. 7--10 was
-followed in outline. Theorem 2.6 is the Bombieri--Davenport large sieve,
-cited and not proved in the paper. Nothing here is independently reviewed.
+Proof verified for the lower count in v2. The
+[[../wiki/problems/integer_sequences/E0768/claims/evidence/verify/whole_claim/report|independent review]]
+and
+[[../wiki/problems/integer_sequences/E0768/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 UTC cover the argument through Theorem 4.3.
+Lemma 4.2 gives the uniform upper bound
+$|\mathcal B_j|\le\exp(o(r))$. The argument does not establish
+eventual nonemptiness of any exceptional set. Even the union over
+all layers removes at most a proportion $\exp(-\alpha r+o(r))$ from
+each layer. Conditioning on a chosen target prime leaves the other
+choices independent, so the second moment applies to subset products
+without assuming that different subsets are independent.
 
 ## Dependencies
 
-None in the corpus. Inputs inside the paper: Lemma 2.7 (primes in
-logarithmic intervals, from the prime number theorem with the classical error
-term), Theorem 2.6 (the multiplicative large sieve of Bombieri and Davenport,
-the paper's reference [1]), Lemma 3.1 and Lemma 4.2.
+For Lemma 2.7 the review uses
+[[primes/johnston_yang_2022_some_explicit_estimates_error_term_prime_number_theorem/corollary_1_3|Johnston and Yang's Corollary 1.3]]
+(arXiv:2204.01980v2, p. 2, (1.6)). The error is
+$O(y\exp(-\sqrt{\log y}/2))$. At $e^{u-\delta}$ and $e^u$ this gives
+a combined error relative to the main term of
+$O(u^3\exp(-\sqrt u/2))=o(1)$ uniformly for $u^{-2}\le\delta\le1$.
+
+For Theorem 2.6 the estimate in
+[Bombieri and Davenport](https://www.numdam.org/item/ASNSP_1969_3_23_2_223_0.pdf)
+(1969, p. 223, (3)) is additive. The review applies it to reduced
+fractions of denominator $q\le Q$, with circular separation at least
+$Q^{-2}$. Gauss sums and character orthogonality give the weight
+$q/\varphi(q)$ for primitive characters and the required absolute
+bound of order $N+Q^2$ times the coefficient square sum. The review
+also derives a sufficient additive bound by integrating on disjoint
+arcs. The outside statements and their uses were checked. Their
+proofs and Li's [7] and [10] were outside the review.
 
 **Source.** Eric Li, A Resolution of Erdős Problem 768: the Sylow Divisor
 Condition, arXiv:2606.24872v2 (13 July 2026); the edition read is named on the

@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 788, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # problems/additive_combinatorics/E0788/claims
@@ -20,9 +20,9 @@ papers that cite it.
 $f(n)=O(n^{2/3}(\log n)^{2/3})$, the best refereed upper bound for
 Problem 788. The paper also proves the greedy lower bound $f(n)\ge\sqrt n$ on p. 172.
 
-[[problems/additive_combinatorics/E0788/claims/2026_07_19_wang|2026_07_19_wang]]: A 2026 manuscript by Shouqiao Wang, whose proof was found by an AI pipeline
-using GPT-5.6 Sol, claims $c\sqrt{n\log n}\le f(n)\le n^{1/2+o(1)}$ and so
-Choi's conjectured exponent $1/2$. It comes with a Lean development and is
-unreviewed.
+[[problems/additive_combinatorics/E0788/claims/2026_07_19_wang|2026_07_19_wang]]: Wang proves $f(n)\gg\sqrt{n\log n}$ and constructs forbidden sums for
+every sufficiently large $n$ to give $f(n)\le n^{1/2+o(1)}$.
+
+[[problems/additive_combinatorics/E0788/claims/evidence/_index|evidence/]]: Written evidence for Wang's quantitative estimates in Problem 788.
 
 ***

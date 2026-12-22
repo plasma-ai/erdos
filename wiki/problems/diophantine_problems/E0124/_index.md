@@ -2,20 +2,22 @@
 name: problems/diophantine_problems/E0124
 title: Problem 124
 desc: |
-  Asks whether, for integers $3\le d_1<\cdots<d_r$ with $\sum_i 1/(d_i-1)\ge1$,
-  every large integer is a sum of one number from each $P(d_i,0)$, the set of
-  sums of distinct powers of $d_i$.
+  For $3\le d_1<\cdots<d_r$ with $\sum_i 1/(d_i-1)\ge1$,
+  labeled powers represent every nonnegative integer. With joint
+  gcd one, they represent all sufficiently large integers after
+  any fixed finite deletion.
 tags:
 - Number theory
 - Base representations
 - Complete sequences
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 parts:
 - zero_cutoff
 - positive_cutoff
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # Problem 124
@@ -68,9 +70,12 @@ formal-conjectures statement all read the condition as $\sum_i1/(d_i-1)\ge1$,
 and a thread post of 13 May 2026 points out the misprint. The change replaces
 $d_r$ by $d_i$ in the summand.
 
-**Status.** Claimed. Alexeev posted a claimed affirmative answer at cutoff
-zero. Elias and, separately, Howe, Huffman, Kohlmeyer and Kruer claim an
-affirmative answer for every positive cutoff with the gcd condition.
+**Status.** Solved. Both answers are yes for the modified Statement.
+[[problems/diophantine_problems/E0124/claims/2025_11_29_alexeev|Aristotle's argument posted by Boris Alexeev]]
+gives every nonnegative integer at cutoff zero.
+[[problems/diophantine_problems/E0124/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+prove that with gcd one every fixed positive cutoff still allows
+all sufficiently large integers.
 
 **Source.** [erdosproblems.com/124](https://www.erdosproblems.com/124), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #124,
@@ -98,25 +103,27 @@ greater than $3/2$.
 
 ## Current assessment
 
-The modified Statement uses the reciprocal sum over the individual bases.
-For cutoff zero,
-[[problems/diophantine_problems/E0124/claims/2025_11_29_alexeev|Alexeev]]
-posted a Lean proof found by Aristotle from Harmonic. It claims that every
-nonnegative integer can be represented without a gcd assumption.
+The modified sum uses $d_i-1$ in each denominator. Both answers
+include the boundary case where the sum equals one. Powers are
+labeled by row and exponent, so $3^2$ and $9^1$, for example, can
+both be used. An unused row has coefficient zero.
 
-For each positive cutoff, both
-[[problems/diophantine_problems/E0124/claims/2026_12_12_elias|Elias]]
-and
-[[problems/diophantine_problems/E0124/claims/2026_12_12_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim eventual coverage with gcd one, even when the reciprocal sum is
-exactly one. The latter argument seeks a long interval of subset sums
-after deleting the low powers. Its translates by successive larger powers
-would then cover every sufficiently large integer.
+At cutoff zero the sum of all powers already offered in increasing
+order is always at least the next power minus one. Thus the subset
+sums cover a growing interval starting at zero. This works even for
+repeated bases at least two and needs no gcd hypothesis.
 
-The records examined on 2026-12-20 include the formal-conjectures file,
-the Conjectures.io target, review and proof preview, and the authors'
-source for the written theorem. The general proofs have not been
-independently reviewed or replayed here.
+A positive cutoff can remove that initial interval. If the bases
+share a divisor greater than one, it divides every remaining power.
+For joint gcd one,
+[[../library/diophantine_problems/howe_et_al_2026_sums_distinct_powers_after_finite_deletion/theorem_1|Howe, Huffman, Kohlmeyer and Kruer's Theorem 1]]
+uses Fourier estimates to find a long interval of consecutive
+subset sums beyond any fixed finite deletion. The estimates leave
+enough overlap for successive translates by all larger powers to
+extend the interval indefinitely. The threshold may depend on the
+bases and the deletion. The separate
+[[problems/diophantine_problems/E0124/claims/2026_12_12_elias|submission by Elias]]
+also claims the positive-cutoff result.
 
 ## Known Results
 
@@ -167,32 +174,32 @@ not reconstructed there.
 
 ## Completeness at cutoff zero
 
-For the modified reciprocal-sum condition, the cutoff-zero question has a
-direct author proof. Sort all labelled powers $d_i^j$, $j\ge0$, into a
-nondecreasing list; equal numerical powers from different bases are separately
-allowed. For a coin value $x>1$, let $m_i$ be least with $d_i^{m_i}\ge x$. The
-sum of coins strictly below $x$ is
+The following is the gap argument in Aristotle's proof, posted by
+Boris Alexeev. Plasma AI wrote the
+[[problems/diophantine_problems/E0124/claims/2025_11_29_alexeev|deduction]]
+from that proof. Begin at exponent zero in every row. If the next
+powers are $y_i$ and their minimum is $m$, the sum of the powers
+already offered is
 
 $$
-\sum_i\frac{d_i^{m_i}-1}{d_i-1}
- \ge(x-1)\sum_i\frac1{d_i-1}\ge x-1.
+S=\sum_i\frac{y_i-1}{d_i-1}
+ \ge(m-1)\sum_i\frac1{d_i-1}\ge m-1.
 $$
 
-The first coin is one. Thus each next coin is at most one plus the sum $S$ of
-its predecessors. If those predecessors cover $[0,S]$ by subset sums, the
-intervals $[0,S]$ and $[x,x+S]$ meet or are adjacent, extending coverage to
-$[0,S+x]$. Induction covers every nonnegative integer; grouping the coins by
-base gives the requested form. This reconstructs the already claimed first part
-and supplies no independent acceptance of the outside proof.
+Offer one label of value $m$, breaking ties by row index, and
+advance that row. Initially the empty sum covers $[0,0]$. If the
+earlier powers cover $[0,S]$, the new label also gives $[m,m+S]$.
+These intervals meet or are adjacent in the integers. The total
+grows by at least one per step. Grouping the selected powers by row
+gives the required digits.
 
-For cutoff $k\ge1$, deletion of the small coins removes the initial coverage
-interval. Gcd one alone has not supplied a consecutive seed long enough for
-this induction.
-[[../library/diophantine_problems/burr_1996_complete_sequences_sets_integer_powers/_index|Burr
-and collaborators' Theorem 1]] starts from an infinite positive-density base
-set and selects a complete finite subset, not every prescribed tuple. The
-partition results above require extra hypotheses. The two December claims
-address the prescribed tuple directly.
+For a prescribed positive cutoff, the analogous task is to start
+an interval after the deletion.
+[[../library/diophantine_problems/burr_1996_complete_sequences_sets_integer_powers/_index|Burr and collaborators' Theorem 1]]
+selects a complete finite subset from an infinite positive-density
+base set. The partition results above require extra hypotheses.
+The finite-deletion theorem applies to the prescribed tuple
+itself.
 
 <!-- BEGIN problem library links -->
 
@@ -204,6 +211,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/diophantine_problems/burr_1996_complete_sequences_sets_integer_powers/_index|burr_1996_complete_sequences_sets_integer_powers]]
 - [[../library/diophantine_problems/elias_2026_erdos_problem_124_ne_zero/_index|elias_2026_erdos_problem_124_ne_zero]]
 - [[../library/diophantine_problems/howe_et_al_2026_sums_distinct_powers_after_finite_deletion/_index|howe_et_al_2026_sums_distinct_powers_after_finite_deletion]]
+- [[../library/diophantine_problems/howe_et_al_2026_sums_distinct_powers_after_finite_deletion/theorem_1|howe_et_al_2026_sums_distinct_powers_after_finite_deletion / theorem_1]]
 - [[../library/diophantine_problems/melfi_2004_certain_positive_integer_sequences/_index|melfi_2004_certain_positive_integer_sequences]]
 - [[../library/diophantine_problems/melfi_2004_certain_positive_integer_sequences/proposition_1|melfi_2004_certain_positive_integer_sequences / proposition_1]]
 

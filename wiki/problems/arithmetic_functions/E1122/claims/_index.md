@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 1122, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # problems/arithmetic_functions/E1122/claims
@@ -21,9 +21,11 @@ values is a constant multiple of $\log n$ when the number of its decreases up
 to $X$ is $\ll X/(\log X)^{2+\delta}$ for some $\delta>0$. The paper is
 refereed.
 
-[[problems/arithmetic_functions/E1122/claims/2026_09_08_gu|2026_09_08_gu]]: A 2026 Zenodo manuscript credited to GPT-6 Astra and claimed by Qiyuan Gu
-asserts that an additive function $f$ with $f(n+1)<f(n)$ only for a
-density-zero set of $n$ is a nonnegative multiple of $\log n$. It is a full
-claim, pending review.
+[[problems/arithmetic_functions/E1122/claims/2026_09_08_gu|2026_09_08_gu]]: The written proof of Theorem 1.1, with the independent arguments
+in the review, shows that strict decreases on a density-zero set
+force a real additive function to be a nonnegative multiple of
+$\log n$.
+
+[[problems/arithmetic_functions/E1122/claims/evidence/_index|evidence/]]: Evidence for the characterization of logarithms in Problem 1122.
 
 ***

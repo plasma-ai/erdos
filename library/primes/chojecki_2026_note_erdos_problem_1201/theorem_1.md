@@ -7,7 +7,7 @@ desc: |
   tends to infinity, so for every epsilon, eta > 0 some k gives the set of n
   with P^+(n(n+1)...(n+k)) > n^(1-epsilon) lower density at least 1 - eta.
 created: 2026-10-08T17:47:53Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-22T02:19:40Z
 ---
 
 ***
@@ -40,7 +40,7 @@ $\underline d(\mathcal G_{\varepsilon,k})\ge1-\eta$.
 
 The theorem bounds the lower density of $\mathcal G_{\varepsilon,k}$; it does
 not assert that the natural density of $\mathcal G_{\varepsilon,k}$ exists.
-The quantitative form proved (p. 4) is
+The note gives the quantitative bound (p. 4)
 $\overline d(\mathcal B_{\varepsilon,h})\le
 C(\log h)^{1/3}/(\delta^2h^{\delta/25})$ for $0<\varepsilon<1$, where
 $\mathcal B_{\varepsilon,h}$ is the set inside the limit above, $C$ is the
@@ -65,12 +65,18 @@ second assertion follows with $h=k+1$ by taking complements.
 
 ## Dependencies
 
-Theorem 2 (p. 2), an external input quoted from Matomäki and Radziwiłł with
-absolute constants $C,C_0>0$ uniform in $f$, $h$, $X$ and $\delta$; the
-Dickman--de Bruijn estimate (1) (p. 2), cited to Tenenbaum's *Introduction to
-Analytic and Probabilistic Number Theory*, Chapter III.5. Read depth: claims
-checked; the statement, notation and the proof's steps were read on the
-print, and the proof was not checked independently.
+Theorem 2 (p. 2) is the note's half-open version of
+[[primes/matomaki_2016_multiplicative_functions_short_intervals/theorem_1|Matomäki and Radziwiłł's Theorem 1]],
+with absolute constants $C,C_0>0$ uniform in $f$, $h$, $X$ and $\delta$.
+For the Dickman–de Bruijn estimate (1) (p. 2) the note cites Tenenbaum's
+*Introduction to Analytic and Probabilistic Number Theory*, Chapter III.5.
+
+**Read depth.** Claims checked against the print on pp. 1–4. The
+[[../wiki/problems/primes/E1201/claims/2026_04_30_chojecki|independently reviewed reconstruction]]
+proves both conclusions of Theorem 1 using the published inclusive sums
+and Mertens's reciprocal-prime estimate. It uses a block of length $h+1$
+for a short sum with divisor $h$. The review does not extend to the
+note's half-open estimate or the particular choice of $\delta$ on p. 2.
 
 ## Bears on
 

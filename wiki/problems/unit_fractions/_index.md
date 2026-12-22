@@ -6,7 +6,7 @@ desc: |
   conjecture and the Erdos-Graham problems on representing rationals as sums
   of unit fractions.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:11:35Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Unit Fractions
@@ -68,9 +68,9 @@ consecutive denominators differing by at least $3$.
 pairs of integer intervals $I_1,I_2$ satisfy $\sum_{n\in
 I_1}\frac{1}{n}+\sum_{n\in I_2}\frac{1}{n}\in\mathbb{N}$.
 
-[[problems/unit_fractions/E0289/_index|E0289/]]: Asks whether, for every large
-$k$, one can write $1$ as the sum of $1/n$ over $k$ distinct integer intervals,
-none overlapping or adjacent and each of length at least $2$.
+[[problems/unit_fractions/E0289/_index|E0289/]]: For every sufficiently large
+$k$, Cambie, Land and Tang construct $k$ separated intervals of two to four
+integers with reciprocal sum one.
 
 [[problems/unit_fractions/E0290/_index|E0290/]]: Asks whether, for each $a\ge1$,
 some $b>a$ makes the reduced denominator of $\sum_{a\le n\le b}1/n$ drop when
@@ -117,9 +117,10 @@ reciprocals sum to $1$.
 the size of the largest subset of $\{1,\ldots,N\}$ with no subset whose
 reciprocals sum to $1$.
 
-[[problems/unit_fractions/E0301/_index|E0301/]]: Asks for estimates of $f(N)$,
-the size of the largest $A\subseteq\{1,\ldots,N\}$ in which no $1/a$ is a sum of
-reciprocals of other distinct members, and whether $f(N)=(\frac{1}{2}+o(1))N$.
+[[problems/unit_fractions/E0301/_index|E0301/]]: Della Pietra proves
+$f(N)\ge(1/2+\varepsilon)N$ for a fixed $\varepsilon>0$ and every sufficiently
+large $N$. The sets exclude reciprocal relations of all lengths among distinct
+members. The sharp asymptotic remains open.
 
 [[problems/unit_fractions/E0302/_index|E0302/]]: Asks for estimates of $f(N)$,
 the size of the largest $A\subseteq\{1,\ldots,N\}$ with no distinct $a,b,c\in A$
@@ -139,9 +140,9 @@ smallest possible largest denominator needed to write any fraction with
 denominator $b$ as a sum of distinct unit fractions, and whether $D(b)\ll b(\log
 b)^{1+o(1)}$.
 
-[[problems/unit_fractions/E0306/_index|E0306/]]: Asks whether every positive
-rational with squarefree denominator is a sum of distinct unit fractions whose
-denominators are each a product of two distinct primes.
+[[problems/unit_fractions/E0306/_index|E0306/]]: Shisheng Li proves that every
+positive rational with squarefree denominator is a sum of distinct unit
+fractions whose denominators are each a product of two different primes.
 
 [[problems/unit_fractions/E0307/_index|E0307/]]: Asks whether there are two
 finite sets of primes whose sums of reciprocals have product $1$.
@@ -160,10 +161,9 @@ only $o(\log N)$ of them.
 $A\subseteq\{1,\ldots,N\}$ with $|A|\ge\alpha N$ has a subset whose reciprocals
 sum to some $a/b$ with $a\le b=O_\alpha(1)$.
 
-[[problems/unit_fractions/E0311/_index|E0311/]]: Asks whether the least non-zero
-distance $\delta(N)$ from $1$ to a sum $\sum_{n\in A}1/n$ with
-$A\subseteq\{1,\ldots,N\}$ equals $e^{-(c+o(1))N}$ for some constant
-$c\in(0,1)$.
+[[problems/unit_fractions/E0311/_index|E0311/]]: Astra claims that the least
+nonzero distance $\delta(N)$ from one to a sum of distinct reciprocals with
+denominators at most $N$ has no finite positive limiting exponential rate.
 
 [[problems/unit_fractions/E0312/_index|E0312/]]: Asks whether, for some $c>0$,
 every large enough finite multiset of positive integers with reciprocal sum
@@ -203,9 +203,9 @@ $S(N)$ of distinct sums $\sum_{n\in A}1/n$ over $A\subseteq\{1,\ldots,N\}$.
 largest $A\subseteq\{1,\ldots,N\}$ whose subsets all have distinct sums of
 reciprocals.
 
-[[problems/unit_fractions/E0327/_index|E0327/]]: Asks how large
-$A\subseteq\{1,\ldots,N\}$ can be if $a+b\nmid ab$ for all distinct $a,b\in A$,
-or if instead $a+b\nmid 2ab$.
+[[problems/unit_fractions/E0327/_index|E0327/]]: Sets avoiding $a+b\mid ab$ for
+distinct members can beat the number of odds by a positive proportion of $N$.
+Sets avoiding $a+b\mid2ab$ can also have size at least $cN$ for a fixed $c>0$.
 
 [[problems/unit_fractions/E0355/_index|E0355/]]: Asks whether some sequence of
 positive integers with $a_{n+1}/a_n\ge\lambda$ for a fixed $\lambda>1$ has

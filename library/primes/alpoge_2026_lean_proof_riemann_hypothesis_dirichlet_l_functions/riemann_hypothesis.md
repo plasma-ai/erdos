@@ -5,7 +5,7 @@ desc: |
   Every zero of the Riemann zeta function other than the trivial zeros
   -2, -4, -6, ... has real part 1/2: Mathlib's RiemannHypothesis, proved.
 created: 2026-11-25T05:15:46Z
-updated: 2026-12-04T01:55:10Z
+updated: 2026-12-22T00:41:08Z
 ---
 
 ***
@@ -72,8 +72,8 @@ and the Mathlib Initiative certifies this theorem's statement and proof.
 - [[../wiki/problems/primes/E0462/_index|Problem 462]]: Cramér's bound
   $p_{n+1}-p_n\ll\sqrt{p_n}\log p_n$, proved under the Riemann hypothesis,
   holds unconditionally and puts a prime in every window of the
-  erdosproblems.com wording for large $x$, a summand equal to one, a pending
-  full claim. Mori, lixiang90, Henriksson and Martins each claim a positive
+  printed sum for large $x$. Its summand is one. This settles the printed
+  question. Mori, lixiang90, Henriksson and Martins each claim a positive
   lower bound from composites alone under the Riemann hypothesis.
 - [[../wiki/problems/factorials_binomials/E0683/_index|Problem 683]]:
   Carneiro, Milinovich and Soundararajan's Theorem 5, a prime in every

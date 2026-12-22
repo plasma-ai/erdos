@@ -1,0 +1,13 @@
+;; Restrict every Lean command for Problem 361 on macOS to the work folder.
+;; Comparator has no bubblewrap on this platform. The checker and the build
+;; share this write boundary. Reads of the installed toolchain are needed.
+(version 1)
+(allow default)
+(deny network*)
+(deny file-write*)
+(allow file-write*
+    (subpath (param "WORK"))
+    (literal "/dev/null")
+    (literal "/dev/zero")
+    (literal "/dev/tty")
+    (regex #"^/dev/fd/"))

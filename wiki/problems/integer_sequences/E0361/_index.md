@@ -7,11 +7,11 @@ desc: |
   irregular way.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: answered
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-21T04:25:32Z
+updated: 2026-12-22T06:16:18Z
 ---
 
 # Problem 361
@@ -35,15 +35,22 @@ irregular. This page and its claims read the second question as asking whether
 $f_c(n)/n$ fails to converge, the reading Beyer de Ryke's note states as its
 interpretation.
 
-**Status.** Alon's Corollary 2.6 gives the leading term at $c=1/2$
-along even targets. Principia Math, Beyer de Ryke and Matijasevick
-claim that $f_c(n)/n$ fails to converge precisely for $0<c<1$, where
-$f_c(n)$ is the maximum in the Statement. Cinna Davis's project claims
-exact counts at reciprocal cutoffs. Zhuang, Li, Cai and Yang claim the
-leading term at every fixed real $c>0$. Plasma AI claims an
-[[problems/integer_sequences/E0361/claims/2026_12_18_plasma_ai|eventual exact count]]
-at every such cutoff and a square-root correction with bounded remaining
-error. Bloom's catalog listed it as open on 6 October 2026.
+**Status.** Solved: an accepted full claim, on
+[[problems/integer_sequences/E0361/claims/2026_12_18_plasma_ai|Plasma AI's page]],
+proves in Lean an eventual exact count at every fixed real $c>0$, a
+square-root correction with bounded remaining error, and that
+$f_c(n)/n$ fails to converge precisely for $0<c<1$, where $f_c(n)$ is
+the maximum in the Statement. The count supplies no general numerical
+threshold below one. It is accepted on this corpus's rebuild,
+Comparator check and kernel replay of the formalization and a graded
+statement review, as the claim page states. Alon's Corollary 2.6 gives
+the leading term at $c=1/2$ along even targets. An accepted partial
+claim by Zhuang, Li, Cai and Yang proves in Lean the leading term at
+every fixed real $c>0$. It is accepted on this corpus's rebuild,
+Comparator check and kernel replay and a graded statement review.
+Principia Math, Beyer de Ryke and Matijasevick claim the nonconvergence
+precisely for $0<c<1$. Cinna Davis's project claims exact counts at
+reciprocal cutoffs. Bloom's catalog listed it as open on 6 October 2026.
 Its page, last edited 12 December 2026, records Principia Math's claim.
 
 **Source.** [erdosproblems.com/361](https://www.erdosproblems.com/361), accessed
@@ -58,8 +65,8 @@ https://www.erdosproblems.com/361.
 The Statement asks for the size for large $n$. It does not ask how
 large $n$ must be. This page therefore counts an exact formula valid
 for all sufficiently large $n$ at each fixed $c>0$ as an answer to the
-size question. Plasma AI claims such a formula and also gives a separate
-finite search. Its formula applies from $n=1$ for $c\ge1$ and supplies
+size question. Plasma AI's accepted claim gives such a formula and also
+a separate finite search. Its formula applies from $n=1$ for $c\ge1$ and supplies
 no general numerical threshold below one.
 
 The sources do not define “irregular”. Beyer de Ryke takes it to mean
@@ -172,11 +179,13 @@ It also claims all limit points in
 [[problems/integer_sequences/E0361/claims/2026_12_12_davis|the outer thirds]]
 and [[problems/integer_sequences/E0361/claims/2026_12_14_davis|around one half]].
 
-[[problems/integer_sequences/E0361/claims/2026_12_16_zhuang_et_al|Zhuang, Li, Cai and Yang]]
-claim the leading coefficient for every fixed positive real cutoff,
-a uniform lower bound and the least period of the coefficient.
+Zhuang, Li, Cai and Yang's
+[[problems/integer_sequences/E0361/claims/2026_12_16_zhuang_et_al|accepted claim]]
+proves in Lean the leading coefficient for every fixed positive real
+cutoff. Their preprint also claims a uniform lower bound and the least
+period of the coefficient.
 
-Plasma AI's [[problems/integer_sequences/E0361/claims/2026_12_18_plasma_ai|claim]]
+Plasma AI's [[problems/integer_sequences/E0361/claims/2026_12_18_plasma_ai|accepted claim]]
 combines an eventual exact arithmetic formula at every fixed $c>0$
 with a square-root correction and bounded remaining error. The
 [[../library/integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/_index|source card]]
@@ -215,5 +224,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/exact_counts|plasma_ai_2026_exact_values_for_forbidden_subset_sums / exact_counts]]
 - [[../library/integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/gcd_tables|plasma_ai_2026_exact_values_for_forbidden_subset_sums / gcd_tables]]
 - [[../library/integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/reciprocals|plasma_ai_2026_exact_values_for_forbidden_subset_sums / reciprocals]]
+- [[../library/integer_sequences/zhuang_et_al_2026_asymptotic_formula_subset_sums_avoiding_prescribed_value/_index|zhuang_et_al_2026_asymptotic_formula_subset_sums_avoiding_prescribed_value]]
+- [[../library/integer_sequences/zhuang_et_al_2026_asymptotic_formula_subset_sums_avoiding_prescribed_value/erdos361_unconditional|zhuang_et_al_2026_asymptotic_formula_subset_sums_avoiding_prescribed_value / erdos361_unconditional]]
 
 <!-- END problem library links -->

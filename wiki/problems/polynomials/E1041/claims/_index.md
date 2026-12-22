@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 1041, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # problems/polynomials/E1041/claims
@@ -25,10 +25,9 @@ two zeros are joined inside the lemniscate by a polygonal path of length less
 than $2$. It is an arXiv preprint whose Lean formalization was not shared, and
 it has had no review.
 
-[[problems/polynomials/E1041/claims/2026_09_07_ani|2026_09_07_ani]]: A forum user, working with GPT 6, claims a family of monic degree-seven
-polynomials with all roots in the open unit disk for which no path of length
-less than $2$ inside the lemniscate joins two roots. Two readers checked the
-claim.
+[[problems/polynomials/E1041/claims/2026_09_07_ani|2026_09_07_ani]]: In ani's degree-seven example at $s=10^{-6}$ every path joining
+two distinct roots in the strict lemniscate has length greater
+than $2$. Will Cook formalized this example in Lean.
 
 [[problems/polynomials/E1041/claims/2026_09_11_cook|2026_09_11_cook]]: Cook, with a write-up by Astra and other AI tools, claims that for a monic
 trinomial with all zeros in the open unit disk, every root is joined to the

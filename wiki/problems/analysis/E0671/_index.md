@@ -7,10 +7,11 @@ desc: |
   unbounded, and whether this can happen when it is unbounded at every $x$.
 tags:
 - Analysis
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # Problem 671
@@ -59,12 +60,13 @@ $$
 \mathcal{L}^nf(x) \to f(x)?
 $$
 
-**Status.** [[problems/analysis/E0671/claims/2026_06_22_price|Liam Price]]
-and [[problems/analysis/E0671/claims/2026_07_24_quietmethod|QuietMethod]]
-claim affirmative answers to both questions. Each claims an array
-with Lebesgue functions unbounded at every point, yet with a point
-of convergence for each continuous function. QuietMethod adapts
-Price's construction using fewer samples per stage.
+**Status.** Yes to both questions.
+[[problems/analysis/E0671/claims/2026_07_24_quietmethod|QuietMethod's construction]]
+fixes one triangular array with unbounded Lebesgue functions at
+every point. For each real continuous function there is a point
+where the full sequence of interpolants converges to that function.
+The nodes in each row are distinct and the interpolation degree
+is at most $n-1$.
 
 **Source.** [erdosproblems.com/671](https://www.erdosproblems.com/671), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #671,
@@ -107,7 +109,8 @@ $\limsup_n\lambda_n(x)=\infty$ and yet $\mathcal{L}^nf(x)\to f(x)$; the second
 asks for a node system with $\limsup_n\lambda_n(x)=\infty$ at every point of
 $[-1,1]$ such that every continuous $f$ still has a point of convergence. A
 system answering the second question answers the first, since each of its
-points has an unbounded Lebesgue function. The erdosproblems.com label was OPEN.
+points has an unbounded Lebesgue function. The erdosproblems.com label was
+OPEN through 6 October 2026.
 
 **Known results.** As the erdosproblems.com commentary records them: Bernstein
 [Be31] proved that for every node system some $x_0\in[-1,1]$ has
@@ -127,25 +130,17 @@ it and that the original proof was probably incomplete. The assertion and
 its withdrawal are recorded on
 [[problems/analysis/E0671/claims/1958_09_01_erdos|Erdős's withdrawn claim page]].
 
-**Pending claims.** The erdosproblems.com proof-claims tab carries two full
-claims, each answering both questions yes with a node system whose Lebesgue
-functions are unbounded everywhere. The first,
-[[problems/analysis/E0671/claims/2026_06_22_price|Price's claim]], posted on
-the discussion thread on 22 June 2026 and filed on the tab on 15 July 2026,
-attributes the proof to the AI system named as GPT Pro and a Lean
-formalization to the system named as GPT-5.5 in Codex; the tab entry's
-thirteen comments concern the truncation of its live-editor link by
-erdosproblems.com, not the mathematics. The second,
-[[problems/analysis/E0671/claims/2026_07_24_quietmethod|QuietMethod's
-re-derivation]], filed 24 July 2026, declares itself an independent
-verification and quantitative refinement of the first, re-deriving a staged
-coalescing-node construction with $k^2+1$ cluster values per stage in place
-of $k^3+1$, with assistance from the system named as OpenAI Codex (GPT-5) and
-a Lean file whose self-reported axiom report is the three standard axioms.
-The theorem in the copy of Price's file selects the point separately for
-each function and gives convergence along all rows. The construction
-chooses a nested sequence of intervals using pairs with close function
-values at each stage.
+**Construction.** [[problems/analysis/E0671/claims/2026_06_22_price|Price]]
+posted a construction on 22 June 2026 using $k^3+1$ samples at
+stage $k$. The
+[[../library/analysis/quietmethod_2026_square_sample_lagrange_interpolation/theorem|square-sample theorem]]
+uses $k^2+1$. Among the ordered function values two differ by at most
+$2\|f\|_\infty/k^2$. Their pair selects a nested interval on which
+the large coefficients nearly cancel in the interpolant. The other
+rows have Lebesgue function at most two there. The
+[[problems/analysis/E0671/claims/evidence/verify/whole_claim/report|written proof review]]
+checks convergence along every row and the exterior estimate for
+points lost from the intervals. Price's separate claim remains pending.
 
 **Search scope.** The erdosproblems.com problem page, its discussion thread
 (five comments, among them the post of 22 June 2026) and its proof-claims tab,
@@ -153,8 +148,7 @@ accessed 2026-10-06, including the comments on the first claim. On
 2026-12-20 the copy of Price's file, its repository notes, the audit
 iis:2611.00469 and the descriptions of the formal-conjectures and
 [community database proposals](https://github.com/teorth/erdosproblems/pull/699)
-were consulted. Neither proof has been rebuilt or independently checked
-here.
+were consulted. Neither Lean development was replayed here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -167,5 +161,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/analysis/erdos_1981_correction_misprints_our_paper_almost_everywhere/theorem|erdos_1981_correction_misprints_our_paper_almost_everywhere / theorem]]
 - [[../library/analysis/price_2026_everywhere_unbounded_lagrange_arrays/_index|price_2026_everywhere_unbounded_lagrange_arrays]]
 - [[../library/analysis/price_2026_everywhere_unbounded_lagrange_arrays/erdos_671|price_2026_everywhere_unbounded_lagrange_arrays / erdos_671]]
+- [[../library/analysis/quietmethod_2026_square_sample_lagrange_interpolation/_index|quietmethod_2026_square_sample_lagrange_interpolation]]
+- [[../library/analysis/quietmethod_2026_square_sample_lagrange_interpolation/theorem|quietmethod_2026_square_sample_lagrange_interpolation / theorem]]
 
 <!-- END problem library links -->

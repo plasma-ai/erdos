@@ -3,15 +3,15 @@ name: problems/discrete_geometry/E0352
 title: Problem 352
 desc: |
   Asks whether some $c>0$ makes every measurable set $A\subseteq\mathbb{R}^2$ of
-  measure at least $c$ contain the vertices of a triangle of area $1$. The
-  accounts humanfia and yxchen-leo claim affirmative answers, the latter
-  with $c=74$.
+  measure at least $c$ contain the vertices of a triangle of area $1$.
+  The proof by yxchen-leo gives $c=74$.
 tags:
 - Geometry
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # Problem 352
@@ -26,9 +26,11 @@ problem's standing derives from them.
 **Statement.** Is there some $c>0$ such that every measurable $A\subseteq
 \mathbb{R}^2$ of measure $\geq c$ contains the vertices of a triangle of area 1?
 
-**Status.** The GitHub accounts `humanfia` and `yxchen-leo` claim
-affirmative answers. The first gives an unspecified constant and the
-second claims $c=74$. Neither determines the sharp threshold.
+**Status.** Yes.
+[[problems/discrete_geometry/E0352/claims/2026_12_16_yxchen_leo|yxchen-leo]]
+proved that $c=74$ works, including equality and infinite measure.
+The earlier claim by `humanfia` gives an unspecified constant.
+Neither argument determines the sharp threshold.
 
 **Source.** [erdosproblems.com/352](https://www.erdosproblems.com/352), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #352,
@@ -76,21 +78,22 @@ no triangle of area $1$, since the largest triangle inscribed in a circle is
 equilateral. Thus $4\pi/\sqrt{27}$ itself cannot serve as $c$ with the
 non-strict inequality in the question.
 
-The two full claims use different ways of counting possible triangles.
-On 3 December 2026
+The two arguments count possible triangles in different ways. On
+3 December 2026
 [[problems/discrete_geometry/E0352/claims/2026_12_03_humanfia|humanfia]]
 claimed that avoiding area $a>0$ forces $|A|\le Ca$ for an absolute
-constant $C$. The proof studies pairs of separated vertical strips. On
-16 December
-[[problems/discrete_geometry/E0352/claims/2026_12_16_yxchen_leo|yxchen-leo]]
-claimed that avoiding area $1$ forces $|A|\le220/3$. A chord of length
-$d>0$ would form a unit-area triangle with any point on either of two
-parallel lines at distance $2/d$. The argument estimates how often
-these lines miss the set, using autocorrelations along the chord lines.
+constant $C$. The argument studies pairs of separated vertical strips.
 
-The two submissions and the reconstruction below were examined through
-their statements and main steps by 2026-12-20. No proof was independently
-verified here.
+On 16 December 2026
+[[problems/discrete_geometry/E0352/claims/2026_12_16_yxchen_leo|yxchen-leo]]
+gave a proof using parallel lines. A chord of length $d>0$ forms a
+unit-area triangle with any point on either line parallel to the chord
+at distance $2/d$. For a bounded Borel set of area $M$, the
+[[../library/discrete_geometry/yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/erdos_352|weighted count]]
+of such triangles differs from $M^2$ by at most $CM$ for an absolute
+$C<74$. Thus the count is positive for $M>C$. Every Lebesgue measurable
+set of measure at least $74$ contains a compact subset of measure greater
+than $C$, even if its measure is infinite.
 
 ## Known results
 

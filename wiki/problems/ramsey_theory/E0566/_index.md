@@ -4,21 +4,23 @@ title: Problem 566
 desc: |
   Asks whether every graph whose subgraphs on $k\ge2$ vertices have at most
   $2k-3$ edges is Ramsey size linear. Howe, Huffman, Kohlmeyer and Kruer
-  claim a bipartite counterexample to this corrected question.
+  disprove this in a Lean proof ported by Mira Leung.
 tags:
 - Graph theory
 - Ramsey theory
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T00:51:06Z
 ---
 
 # Problem 566
 
 [[problems/ramsey_theory/_index|..]]
 
-[[problems/ramsey_theory/E0566/claims/_index|claims/]]: The 4 claim pages of Problem 566, one per claimant's result; the problem's standing derives from them.
+[[problems/ramsey_theory/E0566/claims/_index|claims/]]: The 5 claim pages of Problem 566, one per claimant's result. The problem's
+standing derives from them.
 
 ***
 
@@ -77,13 +79,14 @@ every graph on $n$ vertices having at most $n+1$ edges; [EFRS93] Theorem 4
 states this for connected $G$, and connectedness is needed ($K_4\cup2K_2$ has
 $8$ vertices and $8$ edges and contains $K_4$, which is not Ramsey size linear).
 
-**Status.**
-[[problems/ramsey_theory/E0566/claims/2026_11_11_howe_et_al|Howe, Huffman, Kohlmeyer and Kruer]]
-claim a negative answer to the modified Statement. Their fixed bipartite
-graph satisfies the local sparsity condition, but the ratio $R(G,H)/e(H)$
-would be unbounded even for complete graphs $H$. Positive cases include
-the sparse connected graphs of [EFRS93, Theorem 4] and subdivisions of
-$K_4$ on at least six vertices [BGS24, Theorem 4].
+**Status.** The modified Statement is false.
+[[problems/ramsey_theory/E0566/claims/2026_12_01_howe_huffman_kohlmeyer_kruer_leung|Mira Leung]]
+ported the Lean disproof of Howe, Huffman, Kohlmeyer and Kruer.
+For one fixed graph $G$ satisfying the local edge bound, the ratio
+$R(G,H)/e(H)$ is unbounded over nonempty graphs $H$ without isolated
+vertices. Positive cases include the sparse connected graphs of
+[EFRS93, Theorem 4] and subdivisions of $K_4$ on at least six vertices
+[BGS24, Theorem 4].
 
 **Source.** [erdosproblems.com/566](https://www.erdosproblems.com/566), accessed
 2026-09-17: the problem page (OPEN, with the erdosproblems.com note that no
@@ -128,20 +131,26 @@ of the authors' Lean proof.
 
 ## Current assessment
 
-**The proposed counterexample.**
+**The counterexample.** The theorem fixes $G$ before the choice of
+constant in the linear bound. The empty graph $H$ has $R(G,H)=0$ and
+cannot violate the bound. Every other eligible $H$ has at least one edge
+and at most $2e(H)$ vertices. Bounded edge counts would therefore leave
+only finitely many possibilities up to isomorphism. Thus the violations
+occur at arbitrarily large edge counts. The disproof does not decide the
+individual graphs of [[problems/ramsey_theory/E0567/_index|Problem 567]].
+
+**The stronger claim.** Howe, Huffman, Kohlmeyer and Kruer's
 [[../library/ramsey_theory/howe_et_al_2026_locally_sparse_graph_superlinear_ramsey_growth/theorem_1_1|Theorem 1.1]]
-claims a fixed $2$-degenerate graph $G$ with a layered construction.
+claims a fixed bipartite, $2$-degenerate graph $G$ built in layers.
 Each vertex after the first layer has two parents. The authors sample a
 Hamming cube to obtain a red graph avoiding $G$ with small independence
 number. For $H=K_{2^{570m}}$ they claim $R(G,H)>2^{1144m-1}$ for all
-large $m$, so $R(G,H)/e(H)>2^{4m}$. This example would leave the
-individual graphs of [[problems/ramsey_theory/E0567/_index|Problem 567]]
-undecided.
+large $m$, so $R(G,H)/e(H)>2^{4m}$. The formal theorem leaves the
+structure of $G$, the choice of $H$ and the growth rate unspecified.
 
-**The question (erdosproblems.com formulation of 2026-09-17T15:40Z).** The
-statement above; status OPEN (the erdosproblems.com label, which describes the
-modified Statement; the wording's degeneracy is recorded under Notes); last
-edited 18 January 2026. The commentary restates the question as asking whether
+**The question (erdosproblems.com formulation of 2026-09-17T15:40Z).**
+Bloom's catalog labeled the problem OPEN. The local edge bound needs the
+restriction $k\ge2$ explained in the Notes. The commentary asks whether
 $G$ is Ramsey size linear, notes that a graph $G$ on $n$ vertices with $2n-2$
 edges is not Ramsey size linear, $H=K_n$ being a witness, credits [EFRS93] with
 Ramsey size linearity for every graph on $n$ vertices having at most $n+1$
@@ -149,8 +158,8 @@ edges, and records that the problem implies [567]. The graphs problem collection
 lists the problem as number 31 of its Ramsey theory section, and its page states
 the hypothesis for subgraphs on $p$ vertices with the bound $2p-3$. There are no
 comments; the one proof claim (29 September 2026) states a partial result and
-has its claim page. The community database record says open (31 August 2025) and
-formalized (8 January 2026).
+has its claim page. The community database listed the problem as open on
+31 August 2025 and the statement as formalized on 8 January 2026.
 
 **Origin.** [EFRS93], printed pp. 389, 390, 392--396, 398 and 399. Definition 1
 (p. 390) defines Ramsey size linear graphs after Sidorenko's theorem
@@ -260,9 +269,10 @@ Not searched: MathSciNet, Google Scholar, X. Unread: the journal text of
 [Wi24], the 2026 preprints beyond their abstracts, [Ch77], and an earlier paper
 of Balister, Schelp and Simonovits that [BGS24] extends (not identified here).
 
-**Proof coverage.** Theorem 1.1 and the Lean targets were read on
-2026-12-20. The disproof has not been independently verified here.
-The proofs of [EFRS93], Theorems 3, 4 and 5, were read for structure.
+**Proof coverage.** The
+[[problems/ramsey_theory/E0566/claims/2026_12_01_howe_huffman_kohlmeyer_kruer_leung|formal disproof]]
+concerns the modified Statement. The proofs of [EFRS93], Theorems 3, 4
+and 5, were read for structure.
 
 ## Known Results
 
@@ -273,14 +283,14 @@ and the
 give positive cases as described above.
 [[problems/ramsey_theory/E0566/claims/2026_09_28_barria|Barría]]
 claims the same conclusion for graphs without a $K_4$ minor, including
-all $2$-trees. The
-[[problems/ramsey_theory/E0566/claims/2026_11_11_howe_et_al|claimed counterexample]]
-concerns the full class in the modified Statement.
+all $2$-trees. The local edge bound alone does not suffice.
+[[problems/ramsey_theory/E0566/claims/2026_11_11_howe_et_al|Howe, Huffman, Kohlmeyer and Kruer]]
+claim that even clique targets witness its failure.
 
 ## Research
 
-[[research/erdos_566/_index|Research guide for Problem 566]]
-records the current arguments, their scope, and the remaining gap.
+The [[research/erdos_566/_index|research guide for Problem 566]]
+explains why the positive cases leave two graphs in Problem 567 undecided.
 
 <!-- BEGIN problem library links -->
 

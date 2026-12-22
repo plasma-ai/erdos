@@ -2,15 +2,17 @@
 name: problems/set_theory/E1171
 title: Problem 1171
 desc: |
-  Asks whether $\omega_1^2\to(\omega_1\omega,3,\ldots,3)_{k+1}^2$ holds for
-  every finite $k$.
+  Howe, Huffman, Kohlmeyer and Kruer prove in ZFC that
+  $\omega_1^2\to(\omega_1\omega,3,\ldots,3)_{k+1}^2$ holds for every
+  finite $k$.
 tags:
 - Set theory
 - Ramsey theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: not disprovable
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # Problem 1171
@@ -28,9 +30,9 @@ $$
 \omega_1^2\to (\omega_1\omega, 3,\ldots,3)_{k+1}^2?
 $$
 
-**Status.** Claimed.
+**Status.** Yes.
 [[problems/set_theory/E1171/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim the relation for every finite $k$ in ZFC.
+prove the relation for every finite $k$ in ZFC.
 [[problems/set_theory/E1171/claims/1971_09_01_erdos_hajnal|Erdős and Hajnal]]
 proved the case $k=1$ and
 [[problems/set_theory/E1171/claims/1987_01_01_baumgartner_hajnal|Baumgartner and Hajnal]]
@@ -114,13 +116,30 @@ holds for every finite $k$, with $k$ triangle targets: every coloring of the
 pairs from $\omega_1^2$ with $k+1$ colors has a set of order type
 $\omega_1\omega$ homogeneous in color $0$ or a triangle homogeneous in one of
 the other colors. The booklet item [Va99, 7.84] asks the same question in the
-notation $(\omega_1\omega,(3)_k)^2$.
-[[../library/set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/theorem_1_1|Howe and coauthors]]
-claim this in ZFC. They work in a Cohen extension, where a category
-hypothesis allows an induction on the colors, and argue that a homogeneous
-set meeting infinitely many rows in uncountable slices can be recovered
-in the ground model. Chan Tin Ping's Lean proof retains the reduction to
-nested edges and uses an induction with no forcing.
+notation $(\omega_1\omega,(3)_k)^2$. There is no requirement that
+all colors occur. For $k=0$ the first $\omega$ rows suffice.
+
+**All finite palettes.** In
+[[../library/set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/theorem_1_1|Theorem 1.1]],
+Howe, Huffman, Kohlmeyer and Kruer write the ordinal square as
+$\omega_1$ successive rows, each of order type $\omega_1$. A set
+contains a copy of $\omega_1\cdot\omega$ precisely when it meets
+infinitely many rows in uncountable slices. The first $\omega$ such
+rows suffice. With only $m<\omega$ such rows, countable stretches
+before them are absorbed by the next uncountable slice and the
+remaining tail has type at most $\omega_1$. The total type is at
+most $\omega_1(m+1)$.
+
+For a coloring without a positive monochromatic triangle, the authors
+obtain a color-zero set of the required type in a Cohen extension.
+There a category principle gives simultaneous choices in an induction
+on the colors. For each of the countably many rows needed for the
+target, the authors select uncountably many ground vertices with
+pairwise compatible membership witnesses across all the rows. A common
+extension for each pair forces its ground color to be zero. This
+recovers a homogeneous set in the ground model, proving the relation
+in ZFC. Chan Tin Ping's Lean development retains the reduction to
+nested edges and uses a different induction without forcing.
 
 The relation holds in every model of $\mathrm{MA}_{\aleph_1}$, which is
 consistent relative to ZFC [SoTe71]. This explains the catalog's historical
@@ -185,10 +204,12 @@ needs a hypothesis beyond ZFC.
 **Search scope.** The September 2026 search covered the catalog and
 discussion, the community database, conjectures.io, Formal Conjectures,
 Zenodo, zbMATH, arXiv, the Rényi archive and the sources cited above.
-On 20 December 2026 the Hexagon preprint and Chan's Lean statement,
-closing theorem and prize submission were read. Neither new proof was
-independently verified or replayed here. The review of the earlier
-research reconstructions covers only the argument under Martin's axiom.
+The Hexagon record and Chan's Lean statement, closing theorem and prize
+submission were read on 20 December 2026. The
+[[problems/set_theory/E1171/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|claim page]]
+distinguishes the written ZFC proof from the separate Lean development.
+The review of the earlier research reconstructions covers only the
+argument under Martin's axiom.
 
 ## Known Results
 
@@ -234,7 +255,7 @@ research reconstructions covers only the argument under Martin's axiom.
   [ErHa70]; the attribution is Komjáth's and is not found in that paper.
 - **All finite $k$ in ZFC.**
   [[../library/set_theory/howe_et_al_2026_finite_color_partition_relation_omega_1_squared/theorem_1_1|Theorem 1.1]]
-  of Howe, Huffman, Kohlmeyer and Kruer claims this for the ordinal square.
+  of Howe, Huffman, Kohlmeyer and Kruer proves this for the ordinal square.
   The earlier discussion of Problem 54 in Komjáth 2025 lists even $k=3$
   as unknown. An author-recorded analysis on
   [[research/erdos_1171/connections|the folder's connections page]] shows that

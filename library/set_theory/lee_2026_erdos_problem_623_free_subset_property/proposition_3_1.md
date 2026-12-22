@@ -6,7 +6,7 @@ desc: |
   equivalent to FS_omega(kappa, omega): free sets for maps with forbidden
   sets of size at most one give free sets for countable forbidden sets.
 created: 2026-10-08T15:34:40Z
-updated: 2026-10-08T15:34:40Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -33,20 +33,25 @@ the essential point of its argument (p. 1).
 ## Proof pointer
 
 The backward direction is immediate from the definition (p. 2). For the
-forward direction (pp. 2--3), list each countable $F(A)$ as a sequence
-$e_i(A)$, $i<\omega$, and fix an injection
+forward direction (pp. 2--3), choose a sequence $e_i(A)$, $i<\omega$,
+whose range contains $F(A)$, allowing extra values for finite or empty
+sets. Fix an injection
 $N\colon\omega\times\omega\to\omega$ with $N(i,k)>k$ (the paper's example
-is $N(i,k)=2^i(2k+1)$). A single-valued map $G$ sends a finite set $B$
+is $N(i,k)=2^i(2k+1)$). A map $G$ sends a finite set $B$
 of size $n=N(i,k)$ to $\{e_i(A_B)\}$, where $A_B$ is the set of the
 $k$ least elements of $B$, and sends $B$ to $\varnothing$ when $|B|$
 is not in the range of $N$. The first $\omega$ elements of a $G$-free set
-$Y\in[\kappa]^\omega$ form an $F$-free set: a violation
-$e_i(A)\in F(A)$ would be reproduced as a violation of $G$-freeness by
-padding $A$ above its maximum with $N(i,|A|)-|A|$ further elements of
-$Y$, and the case $A=\varnothing$ is handled the same way.
+$Y\in[\kappa]^\omega$ form an $F$-free set $Z$. Indeed, if a finite
+$A\subseteq Z$ has $y=e_i(A)\in F(A)\cap(Z\setminus A)$, enlarge $A$
+to a subset $B$ of $Y\setminus\{y\}$ of size $N(i,|A|)$. For nonempty
+$A$ take all new points above $\max A$, possible since $Z$ has order
+type $\omega$. For $A=\varnothing$ take any $N(i,0)$ points other than
+$y$. Then $G(B)=\{y\}$ contradicts the freedom of $Y$.
 
-**Read depth.** Claims checked: the statement was read on p. 2. The proof on
-pp. 2--3 was read, not checked here.
+**Read depth.** Proof verified for Proposition 3.1. The
+[[../wiki/problems/set_theory/E0623/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks the coding on pp. 2–3, including the choice of $Z$ when $Y$ has
+a last element.
 
 ## Dependencies
 

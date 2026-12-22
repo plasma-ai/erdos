@@ -9,10 +9,11 @@ tags:
 - Analysis
 - Probability
 - Polynomials
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T03:05:49Z
 ---
 
 # Problem 524
@@ -44,15 +45,12 @@ Sawhney read it: for almost every $t$, the signs are independent Rademacher
 variables, and the question asks for the almost sure lower envelope of
 $M_n(t)$, the upper envelope being Salem and Zygmund's.
 
-**Status.** Salem and Zygmund proved the sharp upper envelope.
-[[problems/polynomials/E0524/claims/2026_01_30_chojecki|Chojecki]]
-claims bounds on a sparse sequence of degrees.
-[[problems/polynomials/E0524/claims/2026_04_21_letwin_sawhney|Letwin and Sawhney]]
-claim the lower envelope for the full sequence, with a sharp constant in
-the exponent.
-[[problems/polynomials/E0524/claims/2026_12_08_hoystad|Høystad]]
-claims both envelopes and a positive deterministic lower limit after
-division by $\sqrt n\exp(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3})$.
+**Status.** Put
+$\psi(n)=\sqrt n\exp(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3})$.
+[[problems/polynomials/E0524/claims/2026_12_08_hoystad|Sigurd Høystad]]
+proved that $\liminf_n M_n(t)/\psi(n)=K_*$ for almost every $t$, with
+the same $K_*\in(0,\infty)$ for all such $t$. His proof also recovers
+Salem and Zygmund's sharp upper envelope.
 
 **Source.** [erdosproblems.com/524](https://www.erdosproblems.com/524), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #524,
@@ -66,6 +64,10 @@ https://www.erdosproblems.com/524.
 - [Er61] Erdős, P., Some unsolved problems. Magyar Tud. Akad. Mat. Kutató
   Int. Közl. 6 (1961), 221-254; Part V, item 3, p. 253. Library home:
   [[../library/number_theory/erdos_1961_unsolved_problems/_index|erdos_1961_unsolved_problems]].
+- [Hø26] Høystad, S., A Constant-Factor Lower Envelope for Random
+  Littlewood Polynomials. Preprint dated 8 December 2026 and Lean
+  development v1.1.0. Library home:
+  [[../library/polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/_index|hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials]].
 - [LeSa26] Letwin, B. and Sawhney, M., On the maxima of Littlewood
   polynomials on $[-1,1]$. arXiv:2604.19294 (2026). Library home:
   [[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/_index|letwin_2026_maxima_littlewood_polynomials_1_1]].
@@ -91,7 +93,8 @@ every $\epsilon>0$. Neither gets a claim page: Erdős [Er61, p. 253] reports
 the first as implied by a theorem of Chung and states the second as his own
 unpublished result, and no printed proof of either is cited anywhere.
 
-Chojecki's note [Ch26], posted on the thread on 2026-01-30 and written,
+[[problems/polynomials/E0524/claims/2026_01_30_chojecki|Chojecki's note]]
+[Ch26], posted on the thread on 2026-01-30 and written,
 as the post says, with GPT 5.2 and a small input from Gemini and Grok,
 claims the Salem–Zygmund upper envelope and states that
 along $n_m=\lfloor e^{m^3}\rfloor$ the minimal values of $M_n(t)$ occur at the
@@ -103,38 +106,32 @@ until an expert confirmed the argument or a formal proof existed, and Mehtaab
 Sawhney replied that the proof is correct and is what Sawhney had sketched on
 the thread, adding that neither the note nor the coming result with Letwin pins
 the answer down as precisely as Salem and Zygmund might have wanted.
-Letwin and Sawhney [LeSa26] claim that almost surely
+
+[[problems/polynomials/E0524/claims/2026_04_21_letwin_sawhney|Letwin and Sawhney]]
+[LeSa26] state the almost sure logarithmic lower envelope
 
 $$
 \liminf_{n\to\infty}\frac{\log\bigl(M_n(t)/\sqrt n\bigr)}{(\log\log n)^{1/3}}
 =-\Bigl(\frac{3\pi^2}{4}\Bigr)^{1/3}.
 $$
 
-Together with the upper envelope this would answer Erdős's question.
-More precisely,
-[[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_1|Letwin and Sawhney's Theorem 1.1]]
-gives a claimed lower limit of one on an implicit scale defined by a
+Their
+[[../library/polynomials/letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_1|Theorem 1.1]]
+claims a lower limit of one on an implicit scale defined by a
 quantile of $\sup_{t\ge0}|\int_0^1 e^{-st}\,dB_s|$ for Brownian motion $B$.
 
-Høystad uses the explicit scale
-$\psi(n)=\sqrt n\exp(-(3\pi^2/4)^{1/3}(\log\log n)^{1/3})$. His
+Høystad [Hø26] proves the logarithmic formula independently. His
 [[../library/polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/theorem_1_1|Theorem 1.1]]
-claims that $\liminf_n M_n(t)/\psi(n)$ is a positive finite constant
-almost everywhere. The proof uses estimates for a finite Gaussian sum,
-transfers them to signs and invokes a zero–one law. The logarithmic
-formula alone would allow additional factors such as powers of
-$\log\log n$.
-
-Search scope, with the sources as they stood on 2026-10-07: the
-erdosproblems.com problem page as exported (last edited 27 December 2025), its
-discussion thread (11 comments) and proof-claims tab (none), the community
-database entry (open, unformalized), the arXiv record of the Letwin–Sawhney
-preprint and the note's own page; formal-conjectures had no statement for the
-problem and no OpenAI release item named it. MathSciNet and zbMATH were not
-searched and X was not used. On 20 December 2026 the two Lean
-developments, Justin Sun Prize submission 4699, Høystad's paper and the
-Palomar registration were read for the main statements and proof structure.
-No proof was independently reviewed, built or replayed here.
+also determines the lower envelope up to a constant on the explicit
+scale $\psi(n)$. The logarithmic formula alone would allow extra factors
+such as powers of $\log\log n$.
+Høystad transfers bounds for a finite Gaussian sum to signs to show that,
+almost surely, $M_n(t)\ge c\psi(n)$ eventually and $M_n(t)\le C\psi(n)$
+infinitely often for fixed $0<c\le C<\infty$. Changing finitely many signs
+changes $M_n(t)$ by a bounded amount. Since $\psi(n)\to\infty$, the lower
+limit of $M_n(t)/\psi(n)$ depends only on the tail of the signs. Kolmogorov's
+zero–one law makes it a constant $K_*\in[c,C]$ almost surely. Høystad does
+not evaluate $K_*$.
 
 <!-- BEGIN problem library links -->
 

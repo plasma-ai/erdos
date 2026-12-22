@@ -6,7 +6,7 @@ desc: |
   solution, because sigma(2m)/sigma(m) > 2 for every m, so its solutions come
   in pairs (a,b), (b,a) with a and b distinct.
 created: 2026-10-08T17:41:31Z
-updated: 2026-10-08T17:41:31Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 ***
@@ -36,9 +36,12 @@ The displayed computation is the whole argument, given in the remark itself
 
 ## Read depth
 
-Claims checked: the remark was read clause by clause on the page image of the
-print, and its one-line computation was followed. Nothing here is
-independently reviewed.
+Proof verified. The
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/report|whole-proof review]]
+and its
+[[../wiki/problems/arithmetic_functions/E1061/claims/evidence/verify/whole_claim/grade|grade]]
+cover the calculation on p. 1 and the exact factor of two. The
+diagonal exclusion is independent of the prime estimate in §7.
 
 ## Dependencies
 

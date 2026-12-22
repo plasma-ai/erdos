@@ -5,7 +5,7 @@ desc: |
   Distribution of the primes, prime gaps, and prime values and patterns in
   arithmetic sequences.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T05:33:45Z
 ---
 
 # Primes
@@ -154,8 +154,8 @@ has no prime factor other than $2$ and $3$. The problem asks whether every class
 is infinite and how $p_r^{1/r}$ behaves, where $p_r$ is the least prime in class
 $r$.
 
-[[problems/primes/E1059/_index|E1059/]]: Asks whether infinitely many primes $p$
-have $p-k!$ composite for every $k$ with $1\le k!<p$.
+[[problems/primes/E1059/_index|E1059/]]: For every sufficiently large $m$ some
+prime $2m!<p\le3m!$ has $p-k!$ composite for every factorial below $p$.
 
 [[problems/primes/E1137/_index|E1137/]]: Asks whether, with $d_n=p_{n+1}-p_n$,
 the ratio $\max_{n<x}d_nd_{n-1}/(\max_{n<x}d_n)^2$ tends to $0$ as $x\to\infty$.
@@ -164,9 +164,9 @@ the ratio $\max_{n<x}d_nd_{n-1}/(\max_{n<x}d_n)^2$ tends to $0$ as $x\to\infty$.
 Cd/\log y$ for $x/2<y<x$ and $C>1$, where $d=\max_{p_n<x}(p_{n+1}-p_n)$ is the
 largest prime gap below $x$.
 
-[[problems/primes/E1139/_index|E1139/]]: Asks whether the sequence
-$u_1<u_2<\cdots$ of integers with at most two prime factors has $\limsup
-(u_{k+1}-u_k)/\log k=\infty$.
+[[problems/primes/E1139/_index|E1139/]]: The increasing sequence
+$u_1<u_2<\cdots$ of positive integers with at most two prime factors counted
+with multiplicity satisfies $\limsup (u_{k+1}-u_k)/\log k=\infty$.
 
 [[problems/primes/E1141/_index|E1141/]]: Asks whether infinitely many $n$ have
 $n-k^2$ prime for every $k$ coprime to $n$ with $k^2<n$.
@@ -196,10 +196,10 @@ least $1-\eta$, as the erdosproblems.com curator reads the density.
 any $k$ primes $p_i<n^{1-\epsilon}$, removing $(p_i-1)/2$ residue classes modulo
 each $p_i$ leaves at most $\epsilon n$ integers $m\le n$.
 
-[[problems/primes/E1212/_index|E1212/]]: Asks whether some path to infinity,
-changing one coordinate by $\pm1$ per step, stays among coprime pairs $(x,y)$
-with $\min(x,y)>1$ and a composite coordinate. Stewart quickly answered yes to
-Erdős's first version, without the composite condition.
+[[problems/primes/E1212/_index|E1212/]]: Li proves that for almost every
+$\alpha\in(4/3,5/3)$ there is a simple path to infinity with $x/y\to\alpha$
+through coprime pairs with both coordinates above one and at least one
+composite.
 
 ***
 

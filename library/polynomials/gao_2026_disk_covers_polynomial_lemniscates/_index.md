@@ -1,24 +1,26 @@
 ---
 name: polynomials/gao_2026_disk_covers_polynomial_lemniscates
 desc: |
-  Leo Gao claims that a monic polynomial of degree n at least one has its
-  closed unit lemniscate covered by at most n disks of total radius at most
-  two, with sharpness even for infinite covers with summable radii.
+  Leo Gao proves that the closed unit lemniscate of a monic polynomial
+  of degree $n\ge1$ has a cover by at most $n$ closed disks of total
+  radius at most $2$. The constant is sharp even for summable covers.
 license: Apache-2.0
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 # polynomials/gao_2026_disk_covers_polynomial_lemniscates
 
 [[polynomials/_index|..]]
 
-[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_finite|erdos_509_finite]]: States that a monic polynomial of positive degree n has its closed unit
-lemniscate covered by at most n closed disks with positive radii summing
-to at most two.
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_finite|erdos_509_finite]]: A monic polynomial of degree $n\ge1$ has its closed unit lemniscate
+covered by at most $n$ closed disks with positive radii summing to
+at most $2$.
 
-[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_sharp|erdos_509_sharp]]: States that every bound below two fails for some monic polynomial,
-even for summable families of closed disks.
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_sharp|erdos_509_sharp]]: Every bound below $2$ fails for some monic polynomial, even for
+covers by closed disks with positive summable radii.
+
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 509.
 
 ***
 
@@ -45,18 +47,26 @@ The
 [Lean 4.36.0 port](https://github.com/Leo66Gao/erdos509-palomar/tree/54ebacfd169df0bb6e1002b40183d8d706f95416)
 is the edition registered in
 [Palomar 000181 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000181&version=1).
-The port's README identifies the same proof. Neither version claims to
-formalize a general inequality for arbitrary compact sets.
+The port's README identifies the
+[revision it adapts](https://github.com/Leo66Gao/solved-conjectures/tree/e52c9e7448338f04f1aaee11718ae06c9d41f407/45-erdos-509-rotational-lemniscates).
+Neither version claims to formalize a general inequality for arbitrary
+compact sets.
 
 **License.** The port's `LICENSE` and `NOTICE` read on 2026-12-20 give
-Apache 2.0 and credit the Formal Conjectures statement. No general license
-was found for the original repository or the manuscript. No file of this
-source is held.
+Apache 2.0 and credit the Formal Conjectures statement. The
+[archive](evidence/assets/erdos_509_formalization.tar.gz) holds the
+complete registered tree with its notices. The
+[replay script](evidence/util/replay.sh) fetches the dependencies and
+checks the port offline. No general license was found for the original
+repository or the manuscript. Neither is held here.
 
-**Read status.** Claims checked for the finite cover and sharpness in
-the original Lean source, with the corresponding statements in the port.
-The manuscript's opening theorem and selected proof steps were read.
-The developments were not built or replayed here.
+**Read status.** Claims checked in the original Lean source. The
+manuscript's opening theorem and selected proof steps were read. The
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/evidence/verify/replay_receipt|kernel replay]]
+and
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 establish the closed-disk cover, the bound on the
+number of disks and uniform sharpness in the registered port.
 
 **Bears on.** [[../wiki/problems/polynomials/E0509/_index|Problem 509]],
 including the disconnected case.

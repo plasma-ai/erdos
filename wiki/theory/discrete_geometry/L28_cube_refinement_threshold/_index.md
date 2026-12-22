@@ -11,10 +11,10 @@ statement: |
   is the least threshold for all larger cube counts, then c(d)/d^d tends
   to zero as d tends to infinity through odd integers.
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-10-14T15:30:27Z
-updated: 2026-11-26T22:04:14Z
+updated: 2026-12-22T02:57:02Z
 ---
 
 # An explicit threshold for cube refinements
@@ -23,15 +23,17 @@ updated: 2026-11-26T22:04:14Z
 
 [[theory/discrete_geometry/L28_cube_refinement_threshold/_proof|_proof]]: Complete geometric refinement, finite-group reachability and coprime-pair arguments for the cube-count threshold.
 
+[[theory/discrete_geometry/L28_cube_refinement_threshold/evidence/_index|evidence/]]: The independent review and grade cover the whole cube-dissection
+threshold and its application to Problem 769.
+
 ***
 
-The [complete proof](_proof.md) is an author-recorded argument by Plasma AI.
-There is no independent review or Lean proof. It combines an elementary
+Plasma AI's [complete proof](_proof.md) combines an elementary
 numerical-semigroup estimate with the subgroup and reduced-fraction strategy
 recorded in
 [[../library/integer_sequences/zeng_2026_collective_coprimality_threshold/partial_threshold_theorem|Zeng's gcd-threshold argument]].
-That source is comparison and attribution: the proof below supplies every
-arithmetic step it needs. This page makes no claim of priority.
+The proof supplies every arithmetic step it needs. This page cites Zeng
+for comparison and attribution and makes no claim of priority.
 
 For [[problems/discrete_geometry/E0769/_index|Problem 769]], this gives a
 negative answer only to the proposed uniform lower bound $c(d)\gg d^d$.
@@ -41,3 +43,19 @@ explains the obstruction to using small grid sizes when $d+1$ is prime.
 No mathematical gap remains in this partial bound. Verification consists of
 checking the residue-path threshold, the two prime ranges and the asymptotic;
 no computational certificate is needed.
+
+## Current standing
+
+Tier 1. On 22 December 2026 UTC an independent mathematical reviewer
+(GPT-6) charged to refute the entire statement and proof reported
+**refutation-failed** in the
+[review](evidence/verify/whole_statement/review.md).
+A distinct mathematical grader (GPT-6) gave the report a
+[PASS](evidence/verify/whole_statement/grade.md). Both worked in fresh
+contexts. The statement and proof are the reviewed text. The proof uses
+no other native claim or literature premise. There is no Lean proof.
+
+The [record](evidence/verify/whole_statement/_index.md) covers L28 first
+and then its application to the uniform lower bound in Problem 769. The
+gcd condition is a hypothesis for general $d,M$ and is proved for
+$M=\lfloor\sqrt{3d}\rfloor+1$ when $d\ge3$ is odd.

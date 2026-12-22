@@ -4,7 +4,7 @@ desc: The 8 claim pages of Problem 274, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T07:29:40Z
 ---
 
 # problems/covering_systems/E0274/claims
@@ -33,9 +33,9 @@ refereed paper.
 that every exact partition of a group into two to seventeen cosets of
 finite-index subgroups repeats an index. The general question stays open.
 
-[[problems/covering_systems/E0274/claims/2026_10_02_menon|2026_10_02_menon]]: Murali Menon gives an AI-assisted Lean 4 proof, registered with Palomar, that
-a partition of a solvable group into two or more cosets repeats an index. It
-is unreviewed, has no informal write-up, and is pending.
+[[problems/covering_systems/E0274/claims/2026_10_02_menon|2026_10_02_menon]]: Murali Menon's Lean proof excludes pairwise different sizes in a finite
+partition of a solvable group into at least two left cosets. It also
+proves that a subgroup index repeats.
 
 [[problems/covering_systems/E0274/claims/2026_12_04_le|2026_12_04_le]]: Nguyen Vu Le claims a computer-assisted proof of the Herzog–Schönheim
 conjecture for every finite non-solvable group of order at most 40319,

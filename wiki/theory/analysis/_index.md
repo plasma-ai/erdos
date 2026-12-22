@@ -4,7 +4,7 @@ desc: Native analysis claims on discrepancy and the growth of consecutive-gap co
 tags: []
 sources: []
 created: 2026-10-15T20:39:29Z
-updated: 2026-11-04T22:56:52Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # theory/analysis
@@ -15,7 +15,9 @@ updated: 2026-11-04T22:56:52Z
 
 [[theory/analysis/L164_all_sequence_span_deviations/_index|L164_all_sequence_span_deviations/]]: Every circle sequence has upper-span excess and lower-span deficit with limsup at least a positive absolute constant times the square root of log r, for all sufficiently large r.
 
-[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165_consecutive_gap_growth_conjunction/]]: The three mean-normalized consecutive-gap divergences over all circle sequences and the distinct-point subclass, with a passing independent whole-conclusion grade at tier 1; catalog acceptance remains pending.
+[[theory/analysis/L165_consecutive_gap_growth_conjunction/_index|L165_consecutive_gap_growth_conjunction/]]: The three mean-normalized consecutive-gap divergences over all circle
+sequences and the distinct-point subclass. The tier-1 proof completes
+Korsky's argument for Problem 1221 with ratio coefficient $1/200$.
 
 [[theory/analysis/lemniscate_escape/_index|lemniscate_escape/]]: Native claims on Problem 1120, the shortest path from 0 to the unit circle
 inside the sublevel set where a monic polynomial with roots in the closed

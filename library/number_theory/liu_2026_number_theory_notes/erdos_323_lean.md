@@ -2,10 +2,10 @@
 name: number_theory/liu_2026_number_theory_notes/erdos_323_lean
 title: JSP269.erdos_323
 desc: |
-  Liu's Lean theorem states both lower bounds on the number of distinct
-  sums of nonnegative powers, using a sieve and a multiplicity bound.
+  Liu proves both lower bounds for distinct sums of nonnegative
+  powers with fixed parameters, using a sieve and a multiplicity bound.
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-22T04:33:25Z
 ---
 
 ***
@@ -31,23 +31,37 @@ through the natural numbers, with no additional hypothesis.
 
 ## Proof pointer
 
-`bounded_good_boxes` combines `sieve323` with `Vertical.level_bound`.
-The first selects tuples with restricted short relations. The second
-bounds their multiplicity at each sum, using a rank argument with the
-arithmetic Jacobian input from OpenAI's Vojta development
-(`JSP269/LargePower.lean`, lines 20–24). The sieve allows an arbitrarily
-small loss in the exponent at $m=k$ and takes zero loss for $m<k$.
-The proof handles single summands separately.
+For $2\le m\le k$, `bounded_good_boxes` combines `sieve323` with
+`Vertical.level_bound`. The sieve selects $\gg P^{m-\eta}$ tuples
+of positive bases $v_i\le P$ by excluding short nonzero integer
+relations among the $v_i^{k-1}$. A rank argument bounds the number of
+selected tuples giving any one sum, independently of $P$ and the sum.
+It uses the arithmetic Jacobian bound from OpenAI's Vojta development
+(`JSP269/LargePower.lean`, lines 20–24).
 
-**Read status.** Claims checked on 2026-12-20 against the definition,
-the final theorem and the restatement `original323` in `VerifyFinal.lean`.
-The proof structure was read in the source and
-[submission 5832](https://github.com/TheJustinSunPrize/awards/pull/5832).
-No build, replay or proof verification here.
+Taking the largest integer $P$ with $mP^k\le x$ gives
+$P\asymp_{k,m}x^{1/k}$. Dividing the number of tuples by the
+multiplicity bound gives $\gg x^{(m-\eta)/k}$ distinct values.
+In `JSP269/FinalTransferDot.lean` the choice $\eta=\min(1,k\epsilon)$
+gives $(k-\eta)/k\ge1-\epsilon$ at $m=k$. For $m<k$ the sieve allows
+$\eta=0$. The proof treats single summands separately.
+
+**Read status.** Proof verified for `JSP269.erdos_323` by the
+[[number_theory/liu_2026_number_theory_notes/evidence/verify/replay_receipt|kernel replay]]
+and the
+[[number_theory/liu_2026_number_theory_notes/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026. The proof dependencies include the arithmetic
+Jacobian argument. The separate restatement `original323` in
+`VerifyFinal.lean`, described in
+[submission 5832](https://github.com/TheJustinSunPrize/awards/pull/5832),
+was read on 20 December and lay outside the replay.
 
 **Bears on.**
 
-- [[../wiki/problems/diophantine_problems/E0323/_index|#323]] is the
-  conjunction stated here. The sharper asymptotic in
+- [[../wiki/problems/diophantine_problems/E0323/_index|#323]] asks for
+  these two lower bounds. The bounds extend to real cutoffs by flooring,
+  as explained on the
+  [[../wiki/problems/diophantine_problems/E0323/claims/2026_12_12_liu|claim page]].
+  The sharper asymptotic in
   [[number_theory/liu_2026_number_theory_notes/erdos_323|Theorem 2]]
-  is outside the Lean statement.
+  and the density-zero variant for $m=k>2$ lie outside the Lean theorem.

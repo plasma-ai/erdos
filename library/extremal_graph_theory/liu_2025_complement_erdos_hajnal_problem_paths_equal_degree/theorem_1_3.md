@@ -7,7 +7,7 @@ desc: |
   and n + 1 has two vertices of the same degree joined by a path of length
   three.
 created: 2026-10-08T15:11:47Z
-updated: 2026-10-08T15:11:47Z
+updated: 2026-12-22T04:15:29Z
 ---
 
 ***
@@ -38,38 +38,82 @@ on paths with equal-degree endpoints*, arXiv:2505.00523v2 (4 August 2025),
 edition is identified in the
 [[extremal_graph_theory/liu_2025_complement_erdos_hajnal_problem_paths_equal_degree/_index|source digest]].
 
-**Read depth.** Claims checked: the statement was read clause by clause on
-the page image of p. 1; the proof (Section 2, pp. 2--6) was read for its
-structure only and not checked.
+**Read depth.** Proof verified with local corrections for Theorem 1.3.
+The
+[[../wiki/problems/extremal_graph_theory/E0816/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+and its
+[[../wiki/problems/extremal_graph_theory/E0816/claims/evidence/verify/whole_claim/grade|independent grade]]
+cover the statement on p. 1, the notation on p. 2 and §2 through the top
+of p. 6 of [arXiv:2505.00523v2](https://arxiv.org/pdf/2505.00523v2).
+The proof of the even-order Theorem 1.5 lies outside this check.
 
 ## Proof pointer
 
-Section 2 (pp. 2--6). Take $G$ with no such pair, $\beta$ the largest
-degree shared by two vertices and $\Delta$ the maximum degree, and count
-non-edges of $G$ against $e(\overline G)\le n^2$. Lemma 2.1 (p. 3) bounds
-$e(\overline G)$ below when $\beta$ is large; Lemma 2.2 (p. 4) gives
-$\beta\le n+1$, with $G\cong K_{n,n+1}$ when $\beta=n+1$. For $n\ge5$ the
-proof (p. 4) combines this with Chen and Ma's lemma that $\beta\ge\Delta-1$
-or $\Delta\le n+1$ (Lemma 2.3, quoted for $n\ge5$). For
-$n\in\{2,3,4\}$ it uses Lemma 2.4 ($\beta\ge3$), Chen and Ma's Lemma 2.5
-and Lemma 2.6 ($\Delta\le2n-2$), all on p. 5, and finishes on pp. 5--6. Not
-reconstructed here.
+Suppose $G$ avoids the path. There are at most $n^2$ missing edges.
+Let $\beta$ be the largest repeated degree and take $u,v$ of degree
+$\beta$. Write $h=\mathbf1_{uv}$, $m=\beta-h$, $c=m-n$, $B$ for the
+common neighbors and $D$ for the other vertices adjacent to neither.
+Then $x=|B|$ and $d=|D|=x-2c-1$. Each vertex of the pair has $m-x$
+neighbors outside $B\cup\{u,v\}$.
+
+**Missing edges, pp. 2–4.** Equation (1) forbids every possible middle
+edge of a path between $u$ and $v$. The count following (1) omits
+missing edges inside each of the two private neighborhoods. Read it
+and its substitution in (2) as lower bounds. When $c\ge1$, let $\gamma$
+be the largest repeated number of neighbors in $D$ among vertices of
+$B$. Such a repeat exists since $x\ge d+3$. Keeping the remainders
+from (4) and (5) gives
+$$
+  e(\overline G)\ge n^2+c^2-c-h+
+  2(c+1)(m-x)+(2c+1)(d-\gamma).
+$$
+If $\beta\ge n+1$ and $h=0$, equality forces $c=1$, $x=m=n+1$ and
+$\gamma=d=n-2$. Both bounds contributing to the sum must be attained.
+Thus every pair across $B,D$ is an edge and $D$ is independent.
+Together with (1) this gives the bipartition $B,D\cup\{u,v\}$ of
+$K_{n,n+1}$. If $\beta\ge n+1$ and $h=1$, equal degrees in $B$ give
+a path through $uv$. Hence $c=0$ and the numbers of neighbors in $D$
+run once through $0,\ldots,d$. Now (2) gives at least $n^2+2n-x-2$
+missing edges. Only $x=n=2$ survives. The common neighbors $b_2,b_3$
+then have degrees 2 and 3, and $b_3vb_2u$ has both ends of degree 3.
+
+**Degree sum, p. 4.** It remains to exclude $\beta\le n$. For $n\ge5$,
+Lemma 2.3 and the average degree force $\Delta=n+1$. Exactly one
+vertex attains this maximum. The other degrees are at most $n$.
+A degree strictly between $\beta$ and $\Delta$ could occur once, so
+replace the printed $2n\beta+\Delta$ by the sufficient bound
+$2e(G)\le 2n^2+n+1<2n(n+1)$.
+
+**Small orders, pp. 5–6.** Lemma 2.4 gives $\beta\ge3$, excluding
+$n=2$ in this remaining case. Lemma 2.5 needs the standing path
+exclusion, as $K_4$ shows. Lemma 2.6 uses the reduction $\beta\le n$
+at the top of p. 5, as $K_{2,3}$ shows. A universal vertex is impossible
+by applying Lemma 2.5 to its neighbors of degree $\beta$.
+
+Suppose $\Delta=2n-1$. For (*) consider three vertices sharing a
+degree at least 3. Choose the sole nonneighbor of the maximum vertex
+first if it belongs to the triple. Both other vertices are neighbors
+of the maximum vertex, and at most one is the chosen intermediate
+vertex. The resulting path rules out such a triple. Thus for $n=3,4$
+the degree sums are at most 21 and 36, respectively, below the
+required 24 and 40. This proves $\Delta\le2n-2$ in the reduced case.
+For $\Delta\le n+1$ the preceding sum bound applies. For $n=4$ and
+$\Delta=6$ the sum is at most $6+5+7\cdot4=39$.
 
 ## Dependencies
 
-Two lemmas of Chen and Ma, its reference [2]: the paper's Lemma 2.3
-(p. 4), which it takes from their Lemma 5 and states for $n\ge5$, noting
-that this condition "can be obtained from their proof", and Lemma 2.5
-(p. 5), their Lemma 4. See
-[[extremal_graph_theory/chen_2025_problem_erdos_hajnal_paths_equal_degree/theorem_2|Chen and Ma's Theorem 2]],
-whose proof contains them.
+Lemmas 2.5 and 2.3 use Lemmas 4 and 5, respectively, in the proof of
+[[extremal_graph_theory/chen_2025_problem_erdos_hajnal_paths_equal_degree/theorem_2|Chen and Ma's Theorem 2]].
+Both proofs were verified in [arXiv:2503.19569v1](https://arxiv.org/pdf/2503.19569v1),
+pp. 2–7. Chen and Ma assume $n\ge600$ in §2. The review derives
+Lemma 5 for $n\ge5$ by checking all three degree maximizations. The
+root comparison after their (16) holds for $n\ge6$. At $n=5$ the
+smaller root $(87-\sqrt{249})/10$ exceeds $71/10$ but is less than 8.
+Integrality gives $\Delta\le7<71/10$, which suffices for (17).
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0816/_index|Problem 816]]: for
-  every $n\ge2$ the theorem gives the problem's conclusion for every
-  $(2n+1)$-vertex graph with at least $n^2+n+1$ edges, and names
-  $K_{n,n+1}$ as the unique graph with $n^2+n$ edges and no such pair. It
-  covers the range $2\le n\le599$ that Chen and Ma's theorem leaves open.
-  It is a preprint result whose proof was not checked here; it says
-  nothing about $n=1$.
+- [[../wiki/problems/extremal_graph_theory/E0816/_index|Problem 816]].
+  For every $n\ge2$, the unique extremal graph $K_{n,n+1}$ has exactly
+  $n^2+n$ edges. Every larger edge count forces the path, including the
+  count in the modified Statement. The theorem says nothing about $n=1$.

@@ -8,10 +8,11 @@ desc: |
 tags:
 - Analysis
 - Iterated functions
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # Problem 906
@@ -65,10 +66,12 @@ polynomial observation answers the erdosproblems.com wording only and counts for
 nothing; no claim page records it, since no one presented it as settling the
 problem. The page's standing judges the modified Statement.
 
-**Status.** Claimed. Seven manuscripts claim constructions giving a zero
-of every sufficiently high derivative in each fixed open disk. Kohlmeyer
-and Kruer claim that order one suffices. Several examples conflict with
-the 1973 theorem of Boas and Reddy as printed.
+**Status.** Yes.
+[[problems/analysis/E0906/claims/2026_04_25_chojecki|Chojecki's series]]
+almost surely gives a transcendental entire function with a zero of every
+sufficiently high derivative in each fixed open disk. Its order can be
+any prescribed real number greater than two. The reported conflict with
+the 1973 theorem of Boas and Reddy concerns other constructions.
 
 **Source.** [erdosproblems.com/906](https://www.erdosproblems.com/906), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #906,
@@ -107,27 +110,35 @@ carries footnote (1), which cites Barth and Schneider, Proc. Amer. Math. Soc. 32
 Math. 234 (1969); J. London Math. Soc. (2) 2 (1970); J. London Math. Soc. (2) 4
 (1972)). The erdosproblems.com commentary says that Erdős gives no reference and
 that the 1972 paper contains no such result; that report is erdosproblems.com's.
-No published solution is recorded on erdosproblems.com or on this wiki.
+No refereed solution is recorded on erdosproblems.com or in this wiki.
 
-**Proposed constructions.** The density condition is equivalent to asking
+**Density.** The density condition is equivalent to asking
 that each fixed open disk meet the zero set of every sufficiently high
 derivative. If infinitely many derivatives have no zero in one disk, their
 orders form a sequence whose union of zero sets misses the disk. Conversely,
 any increasing sequence eventually passes the threshold for each disk.
 
-The first two proposals were posted on the erdosproblems.com discussion
-thread on 25 April 2026, each with a dated manuscript.
-[[problems/analysis/E0906/claims/2026_04_25_almeida|Almeida's claim]], whose
-manuscript says it was prepared with AI assistance and whose document metadata
-names ChatGPT, uses the planar Gaussian entire function
-$\sum_k\xi_kz^k/\sqrt{k!}$ with independent standard complex Gaussian
-coefficients, an expected zero count of order $\sqrt n$ from the Edelman-Kostlan
-formula, an Offord-type bound on the probability of a zero-free disk, and the
-Borel-Cantelli lemma over rational disks.
-[[problems/analysis/E0906/claims/2026_04_25_chojecki|Chojecki's claim]], a note
-presented as done with GPT-5.5 Pro, uses the Gaussian series
-$\sum_k\xi_kz^k/(k!)^{1-\beta}$ with $1/2<\beta<1$; its claimant later confirmed
-on the thread that it is a full solution and that Almeida posted first.
+**Gaussian construction.** Fix $1/2<\beta<1$. With independent standard
+complex Gaussians $\xi_k$, Chojecki takes
+$f(z)=\sum_{k\ge0}\xi_kz^k/(k!)^{1-\beta}$. For each fixed disk, the
+[[problems/analysis/E0906/claims/2026_04_25_chojecki|written proof]]
+compares $n^{-\beta}\log|f^{(n)}(z)/(n!)^\beta|$ at the center with its
+area average on the concentric disk of half the radius. Almost surely
+these converge to the corresponding value and average of $|z|$. The
+average is strictly larger. If the original disk contained no zero of
+$f^{(n)}$, harmonic mean value would give equality. Thus every large
+enough $n$ gives a zero there. A countable basis of disks gives the
+assertion for all open sets simultaneously.
+
+**Other constructions.** Chojecki and
+[[problems/analysis/E0906/claims/2026_04_25_almeida|Almeida]] posted on the
+erdosproblems.com discussion thread on 25 April 2026. Chojecki credits
+Almeida with posting first. Almeida claims the endpoint $\beta=1/2$
+using the Edelman–Kostlan formula to estimate the expected number of
+zeros and an Offord-type estimate for the probability of a zero-free
+disk. The proof above uses $\sum_n n^{-2\beta}<\infty$ to apply
+Borel–Cantelli, so it leaves that endpoint undecided.
+
 [[problems/analysis/E0906/claims/2026_07_21_hou|Hou's claim]], filed on the
 proof-claims tab on 21 July 2026 with assistance from the AI system named as
 ChatGPT 5.6 Sol, uses a random Fock series with independent coefficients uniform
@@ -170,8 +181,8 @@ specify infinite type at order one. The conflict remains unresolved.
 cached on 2026-10-06 and the discussion thread, supplemented on 2026-12-20
 by Hou's arXiv abstract, two Justin Sun Prize submissions, the Hexagon and
 Zenodo preprints and the draft posted by Rking00. No refereed solution was
-found. Neither Lean development was built here and no independent check
-of the seven arguments is recorded here.
+found. Neither Lean development was built here. The written proof above
+covers Chojecki's series alone.
 
 ## Known Results
 

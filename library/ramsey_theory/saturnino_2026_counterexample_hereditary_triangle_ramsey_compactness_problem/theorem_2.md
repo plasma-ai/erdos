@@ -6,14 +6,14 @@ desc: |
   monochromatic triangle under every r-coloring of its edges while its
   triangle-copy hypergraph has Berge-girth greater than l.
 created: 2026-10-08T15:32:56Z
-updated: 2026-10-08T15:32:56Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
 
 ## Statement
 
-The note's only external input, stated without proof and cited.
+The note cites the sparse Ramsey theorem without proof.
 
 Definitions (p. 3). For a graph $G$, $\mathcal K_3(G)$ is the hypergraph
 whose vertex set is $E(G)$ and whose hyperedges are the edge sets of
@@ -41,10 +41,15 @@ the definitions on p. 3, the remark of Section 9 on p. 11. The version read
 is identified on the
 [[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/_index|source card]].
 
-**Read depth.** Claims checked: the statement and the definitions were read
-clause by clause on the page image of p. 3. The note gives no proof; the
-cited sources were not consulted here, so this page records the theorem as
-the note states it, not as checked against those sources.
+**Read depth.** Claims checked. The
+[[../wiki/problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/report|review]]
+and
+[[../wiki/problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/grade|grade]]
+check the statement on p. 3 against
+[Girão and Hancock, Theorem 1.7](https://doi.org/10.1016/j.ejc.2024.103984)
+and its definitions on pp. 1–3. They verify the specialization, without
+checking the proof of the external theorem or consulting the original
+1984 paper.
 
 ## Proof pointer
 
@@ -58,12 +63,19 @@ analogous theorem for arbitrary finite graphs.
 
 ## Dependencies
 
-External: the two cited sources above.
+Girão and Hancock's Theorem 1.7 applies to $K_3$ because deleting any
+set inducing a bipartite graph leaves a nonempty clique. Their copy
+hypergraph includes every triangle. A cycle has distinct witnesses in
+successive intersections of distinct hyperedges, precisely the Berge
+cycle condition above. With $s=\ell$ the theorem gives the required
+strict girth bound and the Ramsey property in the same graph.
+Finiteness also follows by compactness for the finite palette. Finitely
+many triangles already force a monochromatic one, and restricting to
+their union cannot create a shorter cycle.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0638/_index|Problem 638]]: the one
-  result the note's claimed counterexample
-  ([[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/main_theorem_1|Main Theorem 1]]) takes from outside; through
-  Proposition 5 (p. 4) it supplies the graphs of large triangle-girth used by
+- [[../wiki/problems/ramsey_theory/E0638/_index|Problem 638]]. Through
+  Proposition 5 (p. 4) the theorem supplies the graphs of large triangle
+  girth used by
   [[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/proposition_9|Proposition 9]].

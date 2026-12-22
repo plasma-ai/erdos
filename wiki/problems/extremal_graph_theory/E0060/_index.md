@@ -7,17 +7,18 @@ desc: |
 tags:
 - Graph theory
 - Cycles
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-21T04:32:30Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # Problem 60
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E0060/claims/_index|claims/]]: The 2 claim pages of Problem 60, one per claimant's result. The problem's
+[[problems/extremal_graph_theory/E0060/claims/_index|claims/]]: The 3 claim pages of Problem 60, one per claimant's result. The problem's
 standing derives from them.
 
 ***
@@ -25,12 +26,13 @@ standing derives from them.
 **Statement.** Does every graph on $n$ vertices with $>\mathrm{ex}(n;C_4)$ edges
 contain $\gg n^{1/2}$ many copies of $C_4$?
 
-**Status.**
-[[problems/extremal_graph_theory/E0060/claims/2026_11_13_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim a negative answer. Along a sequence of powers of four $q$ they
-claim graphs on $n=q^2+q+2$ vertices with one edge above the extremal
-number and $o(\sqrt n)$ four-cycles. At the neighboring orders $q^2+q+1$
-for large powers of two, He, Ma and Yang proved the proposed lower bound.
+**Status.** No.
+[[problems/extremal_graph_theory/E0060/claims/2026_12_04_leung|Mira Leung]]
+formalized the disproof of Howe, Huffman, Kohlmeyer and Kruer in Lean.
+Along a sequence of orders tending to infinity, some graphs have
+one edge above the extremal number and $o(\sqrt n)$ four-cycles. At orders
+$q^2+q+1$ for large powers of two $q$, He, Ma and Yang proved the
+proposed lower bound.
 
 **Source.** [erdosproblems.com/60](https://www.erdosproblems.com/60), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #60,
@@ -55,22 +57,23 @@ Let $h(n)$ be the minimum number of copies of $C_4$ in a graph with $n$
 vertices and exactly $\mathrm{ex}(n;C_4)+1$ edges. Copies may have chords.
 Deleting edges cannot create copies, so the question of Erdős and
 Simonovits is equivalent to asking whether $\liminf h(n)/\sqrt n>0$.
+Leung's theorem makes this lower limit zero. For each $j\ge1$ take a
+counterexample with $c=1/j$ at an order larger than the preceding ones
+and delete edges down to one above the extremal number.
 
 [[../library/extremal_graph_theory/howe_et_al_2026_four_cycles_one_edge_above_extremal_threshold/theorem_1_1|Howe, Huffman, Kohlmeyer and Kruer]]
-claim this lower limit is zero. Their construction at $q^2+q+2$ vertices
-does not require the exact extremal number. They argue that along a
-subsequence one can either split a vertex in a polarity graph or add one
-edge to an extremal graph so that only $o(q)$ four-cycles result. This
-does not decide whether two copies are guaranteed. The positive two-copy
-statement in Formal Conjectures carries `sorry` and conflicts with the
-announcement reported below.
+claim that the orders can be taken to be $q^2+q+2$ for powers of four
+$q$. Their construction does not require the exact extremal number.
+They argue that along a subsequence one can either split a vertex in a
+polarity graph or add one edge to an extremal graph so that only $o(q)$
+four-cycles result. This leaves open whether two copies are guaranteed.
+The positive two-copy statement in Formal Conjectures carries `sorry` and
+conflicts with the announcement reported below.
 
 The sources examined include the erdosproblems.com page and thread,
 the arXiv and Crossref records of [HeMaYa21], and, on 20 December 2026,
 the preprints below, Formal Conjectures, Conjectures.io, the authors'
-submission, the Palomar listing and Leung's Lean statement. The disproof
-was read at statement depth with selected proof steps. Neither Lean
-development was replayed here.
+submission, the Palomar listing and Leung's Lean statement.
 
 ## Known results
 

@@ -4,10 +4,10 @@ desc: |
   A release manuscript claiming W_r(k) > k^(c k floor(log_2 r)) with
   c = 10^(-5) for every r >= 2 and every k above one absolute threshold, by a
   randomly perturbed two-coloring of a cyclic group of prime-power order
-  followed by a digit product; bears on Problems 138 and 169.
+  followed by a digit product. The bound bears on Problems 138, 169 and 176.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:50:06Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # additive_combinatorics/openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers
@@ -22,8 +22,9 @@ checked only, nothing verified.
 
 [[additive_combinatorics/openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers/theorem_1_1|theorem_1_1]]: The manuscript's main claim: one absolute threshold K_0 and c = 10^(-5)
 with W_r(k) > k^(c k floor(log_2 r)) for every r >= 2 and k >= K_0, so
-W_r(k)^(1/k) tends to infinity for each fixed r; the two-color case is the
-displayed question of Problem 138. Claims checked only, nothing verified.
+W_r(k)^(1/k) tends to infinity for each fixed r. The two-color case
+answers the displayed question of Problem 138 and rules out the
+exponential bound at $c=1$ in Problem 176.
 
 ***
 
@@ -240,3 +241,9 @@ proof. The release folder holds no `verification/` directory.
   question whether $f(k)/\log W(k)\to\infty$ that enlarges the denominator and
   settles nothing; the manuscript does not name $f(k)$ or this problem.
   Unverified here; the page's status rests on its own evidence.
+- [[../wiki/problems/discrepancy/E0176/_index|Problem 176]]: at $r=2$,
+  Theorem 1.1 and the identity $N(k,k)=W_2(k)$ rule out an exponential
+  bound at $c=1$. The
+  [[../wiki/problems/discrepancy/E0176/claims/2026_10_06_openai|written deduction]]
+  uses van der Waerden's theorem (p. 1, also Theorem A.1, p. 22) for
+  existence of the minima. The discrepancy question is not in the paper.

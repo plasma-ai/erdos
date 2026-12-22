@@ -5,7 +5,7 @@ desc: |
   For each good sequence and each natural k, the nth modulus eventually
   exceeds the kth power of n.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
@@ -30,8 +30,25 @@ estimate and a lattice obstruction. This contradicts `no_large_blocks`.
 The final `target` uses `no_polynomial`, which absorbs a constant factor
 by increasing the exponent.
 
-**Read status.** Claims checked on 2026-12-20 against the definitions,
-the closing steps and the target. The audit patch in
-[conjectures-tasks](https://github.com/conjectures-io/conjectures-tasks)
-changes the form of the question in `1101.lean` and leaves `IsGood`
-unchanged. The full proof was not checked.
+**Target.** In the task's wrapper, `Bounty.target` (`Main.lean`,
+line 13435) negates `True ↔ E`, where $E$ asserts the existence of a
+good sequence with $u_n=O(n^k)$ for some natural $k$. The audit patch
+changes the question to this equivalence and leaves `IsGood` unchanged.
+The growth theorem is stronger. Applying it at $k+1$ gives $u_n>Cn^k$
+eventually for every fixed $C>0$.
+
+**Read status.** Proof verified for both declarations. On 2026-12-22
+Plasma AI rebuilt the submission on Lean `v4.35.0-rc2`. Comparator
+accepted both statements against the
+[independent challenge](evidence/assets/comparator/Challenge.lean) and the
+[[integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/evidence/verify/replay_receipt|kernel replays]]
+checked both full dependency closures. The
+[[integer_sequences/kruer_kohlmeyer_2026_good_sieves_require_superpolynomial_growth/evidence/verify/statement_fidelity/grade|graded statement review]]
+of that day covers the Statement above and the target, including the
+shift of indices and the passage from natural to real cutoffs.
+
+## Bears on
+
+- [[../wiki/problems/integer_sequences/E1101/_index|Problem 1101]] has
+  no good sequence of polynomial growth. Subexponential growth is
+  compatible with this obstruction.

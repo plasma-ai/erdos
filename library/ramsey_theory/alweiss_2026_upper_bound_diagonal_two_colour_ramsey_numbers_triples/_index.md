@@ -1,13 +1,12 @@
 ---
 name: ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples
 desc: |
-  Claims an upper bound of order $(\log n)^3$ for the double logarithm of
-  the diagonal two-color Ramsey number of triples. This would rule out
-  every fixed positive power of $n$ in the top exponent of a double
-  exponential lower bound.
+  The double logarithm of the two-color Ramsey number of triples is
+  $O((\log n)^3)$. This excludes every fixed positive power of $n$
+  in the top exponent of a double exponential lower bound.
 license: reserved
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T04:15:29Z
 ---
 
 # ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples
@@ -17,8 +16,11 @@ updated: 2026-12-20T02:39:18Z
 [[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/draft_theorem_1_1|draft_theorem_1_1]]: Claims $\log\log r_3(n,n)\le C(\log n)^4$ for all sufficiently large
 $n$ and an absolute constant $C$.
 
-[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/theorem_1_1|theorem_1_1]]: Claims $\log\log r_3(n,n)\le C(\log n)^3$ for all sufficiently large
-$n$ and an absolute constant $C$.
+[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/evidence/_index|evidence/]]: Evidence for the diagonal two-color Ramsey bound for triples
+and its applications to Problems 562 and 564.
+
+[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/theorem_1_1|theorem_1_1]]: For some absolute $C$ and all sufficiently large $n$, the two-color
+Ramsey number of triples satisfies $\log\log r_3(n,n)\le C(\log n)^3$.
 
 ***
 
@@ -40,13 +42,23 @@ No file of this source is held.
 
 **Digest.** Both Hexagon versions state
 [[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/theorem_1_1|Theorem 1.1 with exponent three]].
-The
-[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/draft_theorem_1_1|draft's Theorem 1.1]]
-has exponent four. Both use a splitting lemma for classes of pairs. Either
-bound would answer [[../wiki/problems/ramsey_theory/E0564/_index|Problem 564]]
-negatively
-and refute [[../wiki/problems/ramsey_theory/E0562/_index|Problem 562]] at
-uniformity three.
+The proof in v2 splits classes of pairs to reduce the target clique
+size by half at each stage. Its bound rules out the linear term in the
+top exponent in [[../wiki/problems/ramsey_theory/E0564/_index|Problem 564]].
+This refutes the general assertion of
+[[../wiki/problems/ramsey_theory/E0562/_index|Problem 562]] at uniformity three.
+The [[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/draft_theorem_1_1|earlier draft]]
+states the weaker upper bound with exponent four.
 
-**Read status.** Claims checked. The statements and parts of their deductions
-from Lemma 1.2 were read on 2026-12-20. The proofs were not verified.
+**Read status.** Proof verified for Theorem 1.1 of Hexagon v2. The
+[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/evidence/verify/whole_claim/report|whole review]]
+and its
+[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/evidence/verify/whole_claim/grade|independent grade]]
+of 22 December 2026 UTC cover the full written proof, including Lemma
+1.2 and the further consequence on p. 1. The
+[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/evidence/verify/whole_claim/_index|review record]]
+also identifies five focused checks and their limits.
+
+Claims checked for Theorem 1.1 in v1 and in the draft. The statements
+and parts of the deductions were read on 20 December 2026. The proof
+review applies to v2 alone.

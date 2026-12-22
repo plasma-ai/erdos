@@ -8,7 +8,7 @@ desc: |
   CX((log h)^{1/3}/(delta^2 h^{delta/25}) + 1/(delta^2 (log X)^{1/50}))
   integers x in [X, 2X], with absolute constants C, C' > 1.
 created: 2026-10-08T17:47:53Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-22T02:19:40Z
 ---
 
 ***
@@ -82,3 +82,7 @@ checked. Nothing here is independently reviewed.
   applies a half-open form of this theorem to the indicator of the integers
   with all prime factors at most $X^{\beta}$, $\beta=1-\epsilon/2$, and
   deduces the problem's statement with lower density in place of density.
+  The
+  [[../wiki/problems/primes/E1201/claims/2026_04_30_chojecki|reviewed deduction]]
+  uses the inclusive form above. The uniformity on p. 1016 permits a
+  different indicator at each scale $X$.

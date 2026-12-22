@@ -1,12 +1,12 @@
 ---
 name: problems/graph_coloring/E0740/claims
 desc: |
-  The 6 claim pages of Problem 740, one per claimant's result. The problem's
+  The 7 claim pages of Problem 740, one per claimant's result. The problem's
   standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:36:08Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 # problems/graph_coloring/E0740/claims
@@ -28,12 +28,15 @@ $\mathfrak{m}=\aleph_0$ and every $r$. It is AI-written and unreviewed.
 [[problems/graph_coloring/E0740/claims/2026_09_06_land|2026_09_06_land]]: Johan Land's September 2026 manuscript claims to construct a graph of
 chromatic number $\aleph_1$ all of whose triangle-free subgraphs are countably
 colorable, which would answer the question negatively. It is AI-assisted, and
-its Lean formalization has not been built.
+Land's own Lean formalization has not been built here.
 
 [[problems/graph_coloring/E0740/claims/2026_09_07_steiner|2026_09_07_steiner]]: Corollary 1.4 of Steiner's preprint (arXiv, September 2026) states that every
 infinite graph of infinite chromatic number has, for every odd $g$, a subgraph
 of infinite chromatic number and odd girth at least $g$. This is the case
 $\mathfrak{m}=\aleph_0$.
+
+[[problems/graph_coloring/E0740/claims/2026_12_07_chen|2026_12_07_chen]]: Ying Chen formalizes the negative answer by Johan Land's method.
+The theorem leaves the infinite chromatic number and the cutoff unspecified.
 
 [[problems/graph_coloring/E0740/claims/2026_12_14_eriksson|2026_12_14_eriksson]]: Lluis Eriksson claims an uncountably chromatic graph on relations in
 which every triangle-free subgraph is countably colorable.

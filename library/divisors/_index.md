@@ -3,7 +3,7 @@ name: divisors
 title: "Divisors and Multiples"
 desc: "Sources filed under Divisors and Multiples, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T04:33:25Z
 ---
 
 # Divisors and Multiples
@@ -35,7 +35,7 @@ questions.
 [[divisors/biro_2016_upper_bound_extremal_version_hajnal_s/_index|biro_2016_upper_bound_extremal_version_hajnal_s/]]: Proves that under optimal play the triangle-free saturation game on n
 vertices ends after at most (26/121)n^2 + o(n^2) edges.
 
-[[divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/_index|bowes_2026_erdos_problem_887_optimal_bound_divisors/]]: Bowes claims that five is the least absolute eventual bound for divisors
+[[divisors/bowes_2026_erdos_problem_887_optimal_bound_divisors/_index|bowes_2026_erdos_problem_887_optimal_bound_divisors/]]: Bowes proves that five is the least absolute eventual bound for divisors
 just above the square root. The upper bound rests on a finiteness claim
 for rational quadratics and the lower bound on a Pell family.
 
@@ -137,12 +137,11 @@ divisor in an interval, and settles conjectures of Erdos and Tenenbaum.
 [[divisors/gorodetsky_2024_erdos_sums_almost_primes/_index|gorodetsky_2024_erdos_sums_almost_primes/]]: Disproves the Banks-Martin monotonicity conjecture for Erdos sums of
 k-almost primes and gives an asymptotic with explicit secondary term.
 
-[[divisors/guillabert_2026_crx_erdos_885/_index|guillabert_2026_crx_erdos_885/]]: Guillabert's Lean development claims a negative answer to Problem 885
+[[divisors/guillabert_2026_crx_erdos_885/_index|guillabert_2026_crx_erdos_885/]]: Guillabert's Lean development proves a negative answer to Problem 885
 through a polynomial vanishing on grids of square differences.
 
-[[divisors/guillabert_2026_crx_erdos_886/_index|guillabert_2026_crx_erdos_886/]]: Guillabert claims an eventual bound for every positive exponent in
-Ruzsa's divisor problem by applying a joint radical estimate to ratios
-of divisors.
+[[divisors/guillabert_2026_crx_erdos_886/_index|guillabert_2026_crx_erdos_886/]]: Guillabert proves Ruzsa's divisor bound in Lean by applying OpenAI's
+joint radical estimate to ratios of divisors.
 
 [[divisors/guillabert_2026_crx_erdos_887/_index|guillabert_2026_crx_erdos_887/]]: Guillabert claims the existence of an absolute eventual bound in the
 fourth-root interval by using a divisor bound at exponent $1/5$.
@@ -241,9 +240,9 @@ reporting the progress made on them since.
 [[divisors/teruhashisama_2026_five_divisors_near_square_root/_index|teruhashisama_2026_five_divisors_near_square_root/]]: Teruhashisama claims a sharp upper bound of five near the square root
 via a surface cut out by four quadrics and a ramification argument.
 
-[[divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/_index|vinnor_2026_elementary_carry_free_proof_erdos_18/]]: The account vinnor claims a bound of order $(\log n)^3\log\log(n+16)$
+[[divisors/vinnor_2026_elementary_carry_free_proof_erdos_18/_index|vinnor_2026_elementary_carry_free_proof_erdos_18/]]: The account vinnor proves a bound of order $(\log n)^3\log\log(n+16)$
 for the number of distinct divisors needed to sum to any positive
-integer at most n!, using prime fields and the Chinese remainder theorem.
+integer at most $n!$, using prime fields and the Chinese remainder theorem.
 
 [[divisors/weingartner_2015_practical_numbers_distribution_divisors/_index|weingartner_2015_practical_numbers_distribution_divisors/]]: Proves Margenstern's conjecture that the count of practical numbers up to x
 is asymptotic to cx/log x, with error term.
@@ -254,6 +253,11 @@ is asymptotic to cx/log x, with error term.
 [[divisors/wijaya_2026_sublinear_upper_bound_prolonger_first_primitive_set_saturation_game/_index|wijaya_2026_sublinear_upper_bound_prolonger_first_primitive_set_saturation_game/]]: Wijaya claims a sublinear upper bound in the primitive set game with
 Prolonger first. Shortener prioritizes divisors whose sets of multiples
 are nested or disjoint.
+
+[[divisors/xu_2026_erdos_1054_lean/_index|xu_2026_erdos_1054_lean/]]: Let $f(n)$ be the least positive integer whose first $k$ divisors sum
+to $n$ for some $k\ge1$, or zero if none exists. Linmiao Xu proves
+in Lean that $f(n)/n$ has infinite limsup on every set of natural
+density one.
 
 [[divisors/ziko_2026_non_existence_odd_weird_numbers/_index|ziko_2026_non_existence_odd_weird_numbers/]]: A preprint abstract claims that there are no odd weird numbers, by
 representing the excess of the divisor sum over twice the number as a

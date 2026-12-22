@@ -7,7 +7,7 @@ desc: |
   q = (s/d)cP+1 satisfy q m_d < bsP+1, so a base pair with no such triple
   has m_n = p_n.
 created: 2026-10-08T17:27:40Z
-updated: 2026-10-08T17:27:40Z
+updated: 2026-12-22T05:47:29Z
 ---
 
 ***
@@ -61,9 +61,13 @@ None outside Sections 2 and 4 of the paper.
 
 ## Read depth
 
-Proof verified: Definitions 4.1 and 4.3, Lemma 4.2, the equivalence
-(4.4)--(4.5) and Proposition 4.4 were read on pp. 11--13 and each step was
-checked. Nothing here is independently reviewed.
+Proof verified for Definitions 4.1 and 4.3, Lemma 4.2, the
+equivalence (4.4)–(4.5) and Proposition 4.4 on pp. 11–13. The
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/report|written review]]
+and [[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/grade|independent grade]]
+of 22 December 2026 UTC check the use of $m_n<p_n$. A smaller cover
+than the base prime alone need not force $d>1$. With $(b,s,P)=(3,2,11)$
+the prime $23$ covers $22$ below the base prime $67$ and gives $d=1$.
 
 ## Bears on
 

@@ -8,10 +8,12 @@ desc: |
 tags:
 - Number theory
 - Covering systems
-status: claimed
-claim: answered
+parts: [count, extrema, reciprocal_sum, divisors]
+status: open
+claim: none
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 1189
@@ -42,54 +44,23 @@ form an irreducible covering set?
 $1<n_1<\cdots<n_k\le x$ and asks to determine or estimate
 $\max\sum1/n_i$, a maximum over systems whose largest modulus is at most
 $x$; the erdosproblems.com version ranges over irreducible covering sets of size
-$k$. The pending claims below answer erdosproblems.com's size-$k$ version,
-$R(k)=\Theta(\log k)$. They do not state Erdős's version with the largest
-modulus bounded by $x$. Pickhardt's lower-bound construction for $R(k)$
-(Section 7, built on the exact-cardinality frame of Section 6, all of whose
-moduli are $O(k(\log k)^2)$) gives, for every large $x$, irreducible covering
-sets with all moduli at most $x$ and reciprocal sum $\gg\log x$. With the
-trivial bound $\sum_{2\le n\le x}1/n\le\log x$, Erdős's version would then
-be $\Theta(\log x)$, a consequence that stands or falls with that pending
-claim. The standing concerns the erdosproblems.com formulation.
+$k$. The cutoff version is outside the reviewed result. For the four
+questions here, the
+[Formal Conjectures formulation](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1189.lean)
+asks for the asymptotic of $\log I(k)$, both extreme values of $n_k$
+at each admissible size, the order of the reciprocal maximum and
+infinitude of the divisor examples. The first question asks how many
+sets there are. It does not say that the leading term of $\log I(k)$
+suffices. Even replacing $I(k)$ by $2I(k)$ preserves that term.
 
-**Status.** Colin Snyder and Jeff Pickhardt claim answers to the first
-three questions.
-[[problems/covering_systems/E1189/claims/2026_12_06_leung|Mira Leung]]
-also claims the order $\log k$ for the maximum reciprocal sum. Sun proved
-that the answer to the last question is yes.
-
-The erdosproblems.com commentary records the last question as settled by Sun.
-The theorem that the divisors of $2^{p-1}p$ above one form an irreducible
-covering set for every odd prime $p$ is the accepted partial claim on
-[[problems/covering_systems/E1189/claims/2006_01_01_sun|Sun's claim page]]. The
-commentary also records Simpson's bound $n_k\le2^{k-1}$, the accepted partial
-claim on
-[[problems/covering_systems/E1189/claims/1985_01_01_simpson|Simpson's claim page]].
-It also records the upper bound of Balister, Bollobás, Morris, Sahasrabudhe and
-Tiba on the number of irreducible covering sets of size $k$, the accepted
-partial claim on
-[[problems/covering_systems/E1189/claims/2019_04_09_balister_bollobas_morris_sahasrabudhe_tiba|their claim page]].
-
-The proof-claims tab carries one of the full claims, on
-[[problems/covering_systems/E1189/claims/2026_07_28_pickhardt|Pickhardt's claim page]].
-It gives the count of irreducible covering sets of size $k$ with the sharp
-constant $4\sqrt\tau/3$ in its exponent. It also gives the largest modulus as
-exactly $3\cdot2^{k-3}$, the smallest as $k^{1+o(1)}$ and the maximum reciprocal
-sum as of order $\log k$. The claim rests on a manuscript of 2026-07-22
-co-authored with the Omniscience Research Agent, submitted on 2026-07-28 by Jeff
-Pickhardt.
-
-The other full claim, on
-[[problems/covering_systems/E1189/claims/2026_07_13_snyder|Snyder's claim page]],
-is a Lean 4 development. Colin Snyder released it on Star Fleet Math on
-2026-07-13, and that system's GPT-5.6 harness produced it. It covers the same
-extremal answers and Sun's family. For the count, it gives a Lean reduction to
-two hypotheses: a distinct-moduli frame datum and an upper count of displayed
-minimal systems. From these, the asymptotic with its constant follows by hand
-from three ingredients: Theorem 1.1 of Balister, Bollobás, Morris, Sahasrabudhe
-and Tiba, a distinct-moduli bridging step that the release's referee checked by
-hand, and elementary estimates. The development is not on the proof-claims tab.
-The tab's one claim refers to it.
+**Status.** The count beyond logarithmic precision and the exact
+minimum of $n_k$ for general $k$ remain open.
+Paratelligent Research Agent and Jeff Pickhardt determine
+the leading term of the logarithm of the count and the greatest
+possible $n_k$, and show that the maximum reciprocal sum has order
+$\log k$. They bound the least possible $n_k$ between $k+1$ and
+$Ck(\log k)^2$ for an absolute $C$ when $k\ge5$. Sun answered the divisor
+question affirmatively.
 
 **Source.** [erdosproblems.com/1189](https://www.erdosproblems.com/1189)
 with its discussion thread (accessed 2026-10-06: seven comments in the
@@ -101,6 +72,9 @@ Erdős Problem #1189, https://www.erdosproblems.com/1189.
 - [BBMST24] Balister, Paul and Bollobás, Béla and Morris, Robert and
   Sahasrabudhe, Julian and Tiba, Marius, The structure and number of Erd\H os
   covering systems. J. Eur. Math. Soc. (JEMS) (2024), 75-109.
+- [Er80] Erdős, Paul,
+  [[../library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|A survey of problems in combinatorial number theory]],
+  Annals of Discrete Mathematics 6 (1980), 89–115, p. 95.
 - [Si85] Simpson, R. J., Regular coverings of the integers by arithmetic
   progressions. Acta Arith. (1985), 145-152.
 - [Su07] Sun, Zhi-Wei, On covering numbers. Integers 7 (2007), no. 2, A33;
@@ -117,43 +91,82 @@ for the divisor question. See also
 
 ## Current assessment
 
-The four questions have different standings. The last question, whether
-infinitely many $n$ have divisors above one forming an irreducible covering set,
-is answered yes by Sun's theorem, accepted on the refereed paper; the
-erdosproblems.com commentary credits Sun with settling it, but on a problem
-Bloom's catalog labeled OPEN that remark is context and not acceptance evidence
-([[problems/covering_systems/E1189/claims/2006_01_01_sun|claim page]]).
-Simpson's bound $n_k\le2^{k-1}$ and the upper bound on the count from the
-theorem of Balister, Bollobás, Morris, Sahasrabudhe and Tiba are accepted
-partial claims on their refereed papers
-([[problems/covering_systems/E1189/claims/1985_01_01_simpson|Simpson]],
-[[problems/covering_systems/E1189/claims/2019_04_09_balister_bollobas_morris_sahasrabudhe_tiba|Balister et al.]]);
-neither settles a question. The counting question and the two extremal questions
-were open on erdosproblems.com; two pending full claims answer all of them in
-erdosproblems.com's size-$k$ formulation (the Formulation paragraph above
-records what Erdős asked), both recorded without adoption: a Lean 4 development
-released by Colin Snyder's Star Fleet Math system on 2026-07-13, which proves in
-Lean a finite reduction of the count to two hypotheses, a distinct-moduli frame
-datum and an upper count of displayed minimal systems, the asymptotic with its
-constant following by hand from Theorem 1.1 of Balister, Bollobás, Morris,
-Sahasrabudhe and Tiba, a distinct-moduli bridging step the release's referee
-checked by hand, and elementary estimates
-([[problems/covering_systems/E1189/claims/2026_07_13_snyder|Snyder's claim page]]),
-and a 2026 manuscript co-authored with an AI research agent, which claims the
-count's constant as its new content and describes the Lean development as
-concurrent work
-([[problems/covering_systems/E1189/claims/2026_07_28_pickhardt|Pickhardt's claim page]]).
-Leung claims the same order for the reciprocal sum by an iterated
-construction whose size can be adjusted to every sufficiently large $k$.
+[[../library/covering_systems/paratelligent_research_agent_pickhardt_2026_irreducible_covering_sets/theorem_1_1|Theorem 1.1 of Paratelligent Research Agent and Jeff Pickhardt]]
+gives irreducible covering sets for every $k\ge5$. No set of at most
+four distinct moduli covers. For $k\ge5$ let $m(k)$ and $M(k)$ be
+the least and greatest possible values of $n_k$. Then
 
-A discussion-thread comment of 2026-04-16 by van Doorn gives the construction
-with largest modulus $3\cdot2^{k-3}$, and an edit of 2026-06-21 to that comment
-announced without proof that the value is optimal; a comment of 2026-08-17
-remarks that the bound $n_k\le2^{k-1}$ the commentary credits to Simpson's 1985
-paper follows from that paper's results rather than being stated there; neither
-comment is a claim page. The search covered erdosproblems.com, its forum,
-the linked sources, formal-conjectures and the two Palomar registrations.
-No independent review or local replay of these Lean proofs is recorded.
+$$
+k+1\le m(k)\le Ck(\log k)^2,\qquad M(k)=3\cdot2^{k-3}.
+$$
+
+In particular $m(k)=k^{1+o(1)}$. Erdős [Er80, p. 95] asks how small
+and how large $n_k$ can be. He gives no required precision there.
+The catalog asks for the minimum and maximum and expressly permits
+an estimate in the separate reciprocal question. The growth exponent
+answers a weaker version of the minimum question. The second question
+as a whole still lacks the first of its two values.
+
+Write $I(k)$ for the number of sets and
+$\tau=\sum_{j\ge1}\log^2(1+1/j)$. The count satisfies
+
+$$
+\log I(k)\sim \frac{4\sqrt{\tau}}3\frac{k^{3/2}}{\sqrt{\log k}}.
+$$
+
+The catalog does not specify the precision of the count. Its commentary
+compares $I(k)$ with the number of minimal systems on the exponential
+scale. The formula above answers the logarithmic question on that
+scale. It leaves a relative asymptotic for $I(k)$ itself and exact
+enumeration undetermined. The
+[Erdős Ledger entry](https://erdosledger.com/problems/1189) of
+21 December 2026 also distinguishes a finer count.
+
+[[problems/covering_systems/E1189/claims/2019_04_09_balister_bollobas_morris_sahasrabudhe_tiba|Balister, Bollobás, Morris, Sahasrabudhe and Tiba]]
+give the upper bound by counting minimal systems of residue classes.
+A set can have many such realizations. For the lower bound the
+authors choose distinct moduli in a construction using prime-power
+digits, extend it to each large size and bound the number of
+realizations per set. The
+[[problems/covering_systems/E1189/claims/evidence/verify/whole_claim/report|independent derivation of the count]]
+bounds the large exponents separately because the uniform estimate
+after (20) of the supporting preprint fails.
+
+Irreducibility must survive every reassignment of residues on a
+proper subset. For $N=\prod_p p^{a_p}$ put $F(N)=\sum_p a_p(p-1)$.
+[[problems/covering_systems/E1189/claims/1985_01_01_simpson|Simpson's inequality]]
+requires at least $1+F(N)$ classes in a minimal system of least
+common multiple $N$. Thus for a coverable set it suffices to check
+$|T|\le F(\operatorname{lcm} T)$ for each proper subset $T$.
+Any covering assignment on a proper subset would contain a minimal
+subcover that violates this check at its own least common multiple. A second
+digit construction gives the upper bound for $m(k)$ and, by using
+small squarefree factors, the lower bound for the maximum reciprocal
+sum $R(k)$. The harmonic sum gives the matching order $\Theta(\log k)$.
+
+[[problems/covering_systems/E1189/claims/2006_01_01_sun|Sun's family]]
+consists of the divisors above one of $2^{p-1}p$ for odd primes $p$.
+Primitivity forces the full least common multiple, and Simpson forces
+all $2p-1$ available divisors. The odd part distinguishes infinitely
+many examples.
+
+Van Doorn gave a construction attaining $M(k)$ in the discussion
+thread on 16 April 2026 and announced optimality without proof in
+a 21 June edit.
+[[problems/covering_systems/E1189/claims/2026_07_13_snyder|Colin Snyder's Star Fleet Math release]]
+claims the same maximum and growth exponent for the minimum.
+Its count in Lean assumes a supply of distinct moduli and an upper
+bound for minimal systems. The release gives a separate written
+argument for those inputs. Its stated minimum estimate also leaves
+the exact value unresolved.
+
+The status search covered erdosproblems.com, the forum and linked
+sources, Formal Conjectures, the two Palomar registrations and the
+21 December 2026 Erdős Ledger entry. The
+[[problems/covering_systems/E1189/claims/2026_07_28_pickhardt|written review of version 1]]
+covers all five parts of Theorem 1.1 with the deductions recorded
+there. No independent review or local replay of the separate Lean
+proofs is recorded.
 
 ## Known Results
 
@@ -181,6 +194,8 @@ statement and a proof-route sketch, not a complete local proof reconstruction.
 These entries are derived from explicit links on library pages. They are
 navigation only and do not by themselves record mathematical progress.
 
+- [[../library/covering_systems/paratelligent_research_agent_pickhardt_2026_irreducible_covering_sets/_index|paratelligent_research_agent_pickhardt_2026_irreducible_covering_sets]]
+- [[../library/covering_systems/paratelligent_research_agent_pickhardt_2026_irreducible_covering_sets/theorem_1_1|paratelligent_research_agent_pickhardt_2026_irreducible_covering_sets / theorem_1_1]]
 - [[../library/covering_systems/porubsky_1978_translated_geometric_progressions_covering_systems/_index|porubsky_1978_translated_geometric_progressions_covering_systems]]
 - [[../library/covering_systems/porubsky_1978_translated_geometric_progressions_covering_systems/theorem_3|porubsky_1978_translated_geometric_progressions_covering_systems / theorem_3]]
 - [[../library/covering_systems/simpson_1985_regular_coverings_integers_arithmetic_progressions/_index|simpson_1985_regular_coverings_integers_arithmetic_progressions]]

@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 530, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # problems/additive_bases/E0530/claims
@@ -16,8 +16,9 @@ Szemerédi (1975) show that every set of $N$ integers has a Sidon subset of
 size at least $cN^{1/2}$. This is the lower half of the order question, and
 with the trivial upper bound it fixes the order of $\ell(N)$ at $N^{1/2}$.
 
-[[problems/additive_bases/E0530/claims/2026_11_27_gus|2026_11_27_gus]]: A Lean proof submitted to Conjectures.io by gus claims real sets of
-arbitrarily large size N with every Sidon subset smaller than a fixed
-constant below one times the square root of N.
+[[problems/additive_bases/E0530/claims/2026_11_27_gus|2026_11_27_gus]]: For a fixed $c<1$ and arbitrarily large $N$, gus constructs sets
+of $N$ reals whose Sidon subsets all have size below $c\sqrt N$.
+
+[[problems/additive_bases/E0530/claims/evidence/_index|evidence/]]: Evidence for the negative answer to the second question of Problem 530.
 
 ***

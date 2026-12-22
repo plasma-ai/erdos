@@ -2,20 +2,21 @@
 name: problems/graph_coloring/E0075
 title: Problem 75
 desc: |
-  Asks whether some graph with $\aleph_1$ vertices and chromatic number
-  $\aleph_1$ has, for every $\epsilon>0$ and all large $n$, an independent set
-  of size $>n^{1-\epsilon}$ in each $n$-vertex subgraph, and asks the same for
-  size $\gg n$.
+  A graph of order and chromatic number $\aleph_1$ has independent sets
+  of size at least $n/(2\log_2(3n))$ in every subgraph on $n\ge2$ vertices.
+  Existence with a fixed positive fraction is independent of ZFC if ZFC
+  is consistent.
 tags:
 - Graph theory
 - Chromatic number
 parts:
 - near_linear
 - linear
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Problem 75
@@ -34,9 +35,9 @@ $>n^{1-\epsilon}$?
 
 What about an independent set of size $\gg n$?
 
-**Status.** Avart, Łuczak and Rödl's 2014 results give a positive answer
-to the first question. Chojecki claims the same bound up to a constant.
-Davis claims the linear question is independent of ZFC if ZFC is consistent.
+**Status.** Solved. Avart, Łuczak and Rödl's graph answers the first
+question affirmatively in ZFC. Davis's result shows that the linear
+question is independent of ZFC if ZFC is consistent.
 
 **Source.** [erdosproblems.com/75](https://www.erdosproblems.com/75), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #75,
@@ -72,25 +73,37 @@ The
 [[problems/graph_coloring/E0075/claims/2014_01_01_avart_luczak_rodl|2014 construction]]
 uses increasing triples from $\omega_1$ and the order type $112122$.
 Every $n$ triples use at most $3n$ ordinals, so the finite coloring bound
-gives $\alpha(H)\ge n/(2\log_2(3n))$ for $n\ge2$. This proves the first
-bound directly from the type graph, independently of the notation in
-[EHS82].
+gives $\alpha(H)\ge n/(2\log_2(3n))$ for $n\ge2$. For each fixed
+$\epsilon>0$ the ratio $2\log_2(3n)/n^\epsilon$ tends to zero. Hence
+one graph works for every $\epsilon$, with the size threshold depending
+only on $\epsilon$. The argument uses the explicit inequalities for
+triples and only the upper bound in Lemma 3.8. The extra equality at
+the end of its proof fails on 25 ground points.
+
 [[problems/graph_coloring/E0075/claims/2026_04_12_chojecki|Chojecki's note]]
 claims the same order of lower bound via a 2017 theorem of Avart, Kay,
 Reiher and Rödl. Theorem 2 of [EHS82] gives an upper bound
 $O(m\log\log m/\log m)$ for the minimum independence number on $m$ vertices
 of the countable Specker graph. Thus this example fails the linear bound.
 
-[[problems/graph_coloring/E0075/claims/2026_12_12_davis|Davis's claim]]
-uses a different graph on a tree of countable sequences. Under the
-continuum hypothesis it would have the required cardinality and give
-independent sets of size at least $(n+1)/3$. For the other direction
-Davis claims a model in which every graph of that order with a uniform
-positive independence fraction is countably colorable.
+[[problems/graph_coloring/E0075/claims/2026_12_12_davis|Davis's theorem]]
+uses a tree of countable sequences. In ZFC the graph has order
+$2^{\aleph_0}$ and chromatic number $\aleph_1$, with independent sets
+of size at least $(n+1)/3$ on each nonempty set of $n$ vertices. The
+continuum hypothesis gives the required order. In the other direction
+a countable support iteration of length $\omega_2$ from the generalized
+continuum hypothesis preserves $\omega_1$ and $\omega_2$. In the
+extension every graph on $\omega_1$ with a uniform positive independence
+fraction on finite sets is countably colorable. Gödel's constructibility
+theorem and set forcing give both consistency conclusions from consistency
+of ZFC alone.
 
-The 2014 results and Davis's theorem were read for their statements
-and proof steps on 20 December 2026. The proofs were
-not independently verified here. Other sources consulted include the
+Plasma AI accepted both written arguments on 22 December 2026 after
+[[problems/graph_coloring/E0075/claims/evidence/verify/whole_claim/report|independent review]]
+and a separate
+[[problems/graph_coloring/E0075/claims/evidence/verify/whole_claim/grade|grade]].
+Chojecki's note was outside this review. The site record labels the
+problem open. Other sources consulted include the
 erdosproblems.com page and remarks, its discussion thread (three comments
 of 12 April 2026), its proof-claims tab, Chojecki's note, the
 [formal-conjectures statement file](https://github.com/google-deepmind/formal-conjectures/blob/83397bad317ac2cf180ffd418f791b8613d1a78f/FormalConjectures/ErdosProblems/75.lean)
@@ -107,11 +120,11 @@ its proofs are not compiled.
 
 The [[research/finite_graph_coloring_obstructions/_index|explicit triple-pattern coloring]]
 proves a finite bound $2\lceil\log_2(3n)\rceil$ and the resulting
-independence lower bound. Its identification with the infinite graph in
-Erdős–Hajnal–Szemerédi remains a source gap: their printed general
-definition has an inconsistent repeated index. The finite argument does
-not by itself certify uncountable chromatic number or a linear bound,
-and it changes no existing claim's standing.
+independence lower bound. The general definition in Erdős–Hajnal–Szemerédi
+has an inconsistent repeated index, leaving the identification with
+their infinite graph uncertain. The accepted first answer uses Avart,
+Łuczak and Rödl's explicit order on the triples and a direct proof of
+uncountable chromatic number.
 
 <!-- BEGIN problem library links -->
 

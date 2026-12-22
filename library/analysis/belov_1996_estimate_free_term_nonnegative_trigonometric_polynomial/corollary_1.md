@@ -6,7 +6,7 @@ desc: |
   polynomials with nonincreasing integer coefficients: (ln n)^2/ln ln n << K(n)
   << M(n) << (ln n)^3 for all n at least 3.
 created: 2026-10-08T16:22:17Z
-updated: 2026-10-08T16:22:17Z
+updated: 2026-12-22T05:02:36Z
 ---
 
 ***
@@ -49,6 +49,14 @@ note.
 
 ## Bears on
 
+- [[../wiki/problems/additive_bases/E0345/_index|Problem 345]] uses
+  the bound $K^{\downarrow}_Z(J)\ll\log^3 J$ for $J\ge3$ in
+  [[additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/theorem_1_1|the proof of Theorem 1.1]].
+  The definition on p. 628 fixes the total mass at $J$.
+  Nonincreasing nonnegative integer coefficients then vanish past $J$.
+  The [[../wiki/problems/additive_bases/E0345/claims/evidence/verify/whole_claim/report|review]]
+  checks this deduction at statement and application depth. It uses
+  no explicit numerical prefactor from the longer article.
 - [[../wiki/problems/analysis/E0256/_index|Problem 256]]: indirectly; the note
   derives from it the bound on the problem's $f(n)$ in
   [[analysis/belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial/corollary_2|Corollary 2]].

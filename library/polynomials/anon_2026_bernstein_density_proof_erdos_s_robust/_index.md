@@ -1,12 +1,12 @@
 ---
 name: polynomials/anon_2026_bernstein_density_proof_erdos_s_robust
 desc: |
-  Claims a proof that for any bound C, arbitrary nodes in the interval admit
-  labels no low-degree polynomial of small uniform norm can nearly
-  interpolate.
+  An unsigned draft uses Beurling's density theorem to give labels on
+  arbitrary nodes that bounded low-degree polynomials cannot match at
+  nearly all indices.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 # polynomials/anon_2026_bernstein_density_proof_erdos_s_robust
@@ -42,7 +42,7 @@ ULAM" and names no license (https://www.ulam.ai/research, read 2026-10-02),
 every other right reserved. The PDF, ten pages, carries no author byline, only
 "Draft manuscript" and the date 29 April 2026; pages below are its own.
 
-Theorem 1.1 (main theorem, pp. 1-2) claims Erdős Problem #1133 in full: for
+Theorem 1.1 (main theorem, pp. 1-2) answers Erdős Problem #1133. For
 every C>0 there are ε>0 and n_0 such that for n>=n_0 and any nodes
 x_1,...,x_n in [-1,1] (with multiplicity) one can choose labels y_1,...,y_n in
 [-1,1] so that every real or complex polynomial P with deg P < (1+ε)n and
@@ -73,10 +73,12 @@ public wiki of AI contributions. It is unrefereed.
 
 Source: <https://www.ulam.ai/research/erdos1133.pdf>.
 
-**Bears on.** [[../wiki/problems/polynomials/E1133/_index|#1133]]: the paper
-states its Theorem 1.1 as the problem in its own notation (p. 1), with nodes
-counted with multiplicity and complex polynomials allowed, and claims a proof
-of it.
+**Bears on.** Theorem 1.1 answers
+[[../wiki/problems/polynomials/E1133/_index|Problem 1133]] with nodes
+counted with multiplicity and complex polynomials allowed. Plasma AI's
+[[../wiki/problems/polynomials/E1133/claims/2026_04_29_chojecki|reviewed reconstruction]]
+uses a direct selection of translated points in the proof of Proposition
+3.1. The draft's stationary argument in Lemma 3.2 remains unreviewed.
 
 **Results.** Labels and pages are those of the PDF dated 29 April 2026.
 

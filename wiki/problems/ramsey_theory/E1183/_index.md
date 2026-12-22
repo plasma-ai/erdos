@@ -3,17 +3,18 @@ name: problems/ramsey_theory/E1183
 title: Problem 1183
 desc: |
   Asks how large a monochromatic sublattice or union-closed family each
-  two-coloring of the Boolean lattice must contain. Three works claim
-  both proposed growth rates for the union-closed case. The exact
-  orders remain open.
+  two-coloring of the Boolean lattice must contain. Bhattacharjee, Mandal
+  and Bhattacharya prove superpolynomial and subexponential growth in the
+  union-closed case. The exact orders remain open.
 tags:
 - Combinatorics
 - Ramsey theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 parts: [superpolynomial, subexponential]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Problem 1183
@@ -48,12 +49,11 @@ another notation (a remark made here). The two "in particular" questions ask
 whether $F(n)$ is superpolynomial and whether it is subexponential;
 $f(n)\le F(n)\le2^n$ trivially. The two "in particular" questions are the parts `superpolynomial` and `subexponential`, in order. The two estimates ask for no target rather than definite questions, so they are open-ended: they are not parts, and they never block the standing.
 
-**Status.** Chojecki claims the subexponential upper bound for $F(n)$.
-[[problems/ramsey_theory/E1183/claims/2026_07_15_snyder|Snyder]],
+**Status.** Both growth questions have the answer yes.
 [[problems/ramsey_theory/E1183/claims/2026_09_30_bhattacharjee_mandal_bhattacharya|Bhattacharjee, Mandal and Bhattacharya]]
-and [[problems/ramsey_theory/E1183/claims/2026_12_06_leung|Leung]]
-each claim both superpolynomial and subexponential growth. The exact
-orders of $F(n)$ and $f(n)$ remain open.
+prove that $F(n)$ grows faster than every fixed power of $n$ and that
+$\log F(n)=O((\log n)^2)$. The upper bound uses the finite Sauer–Shelah
+theorem. The exact orders of $F(n)$ and $f(n)$ remain open.
 
 **Source.** [erdosproblems.com/1183](https://www.erdosproblems.com/1183),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -89,8 +89,8 @@ Bhattacharya also supply Lean developments. None was built here.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation).** The statement above; OPEN; no
-last-edited date. The commentary attributes the problem to Erdős and Ulam,
+**The question (erdosproblems.com formulation).** Bloom's catalog labeled
+the problem OPEN. The commentary attributes the problem to Erdős and Ulam,
 records the trivial $f(n)\ge\frac{n+1}2$ from a chain of $n+1$ nested subsets,
 says this appears to be all they knew, repeats from [Er78] Erdős's admission
 that he and Ulam could not guess the order of magnitude of $f(n)$ (his sentence
@@ -133,7 +133,32 @@ and $n>n_0(c)$. No reference is given for Howorka or for Rado and Sanders. The
 $2^n$ subsets include the empty set in the problem's statement, while the
 count in the proof of Theorem 2 excludes it.
 
-**What is proved.** From [Er78]: $f(n)\ge\lceil(n+1)/2\rceil$ (the chain;
+**The growth of $F(n)$.** In Theorems 1.1 and 1.2 and Corollary 1.3 of
+[[../library/ramsey_theory/bhattacharjee_mandal_bhattacharya_2026_monochromatic_union_closed_families/_index|arXiv:2610.02833v1]],
+Bhattacharjee, Mandal and Bhattacharya answer both questions for every
+fixed number $k\ge2$ of colors. Write $F_k$ for the corresponding guarantee,
+so $F_2=F$. For every integer $t\ge1$ they prove
+$F_k(n)\ge c_{k,t}n^{t+1}$ with $c_{k,t}>0$. They average over arrangements
+of disjoint blocks to find many monochromatic cubes along a single chain.
+The cubes of one color together form a union-closed family, and their
+distinct bases give the size bound. Thus $F_k(n)\ge n^t$ eventually for
+every fixed $t$.
+
+For each ordered $d$-tuple with $2^d-1$ distinct unions of nonempty
+subcollections, the probability that all those unions have the same color
+in a uniform random two-coloring is $2^{2-2^d}$. There are at most $2^{nd}$
+tuples. When $2^d>nd+2$ the sum of these probabilities is less than one,
+so some coloring avoids every such monochromatic system.
+If a monochromatic union-closed family shattered a $d$-set, members
+realizing its singleton traces would generate just such a system.
+The finite Sauer–Shelah theorem therefore gives
+$F(n)\le\sum_{j<d}\binom nj$. Allowing unused colors gives $F_k(n)\le F(n)$.
+The authors choose $d=O(\log n)$ to get
+$\log F(n)=O((\log n)^2)=o(n)$. Then
+$\varepsilon(n)=F(n)^{1/n}-1+1/n$ tends to zero and
+$F(n)<(1+\varepsilon(n))^n$ for every $n\ge1$.
+
+**Earlier bounds.** From [Er78]: $f(n)\ge\lceil(n+1)/2\rceil$ (the chain;
 erdosproblems.com prints $(n+1)/2$), hence $F(n)\ge\lceil(n+1)/2\rceil$; and
 Theorem 2, a coloring under which no $k>(1+\varepsilon)\log_2n$ sets have all
 their nonempty unions distinct and of one color. Theorem 2 bounds the "free
@@ -179,35 +204,31 @@ accepted by erdosproblems.com or by a named mathematician:
   posted in the thread by a reader on 5 October and listed on the tab the same
   day as made using Claude Code, recorded on
   [[problems/ramsey_theory/E1183/claims/2026_09_30_bhattacharjee_mandal_bhattacharya|its claim page]].
-  It asserts both of Erdős's conjectures, $F(n)\ge n^{\omega(n)}$ with
-  $\omega(n)\to\infty$ and $F(n)<(1+o(1))^n$, for each fixed number of colors, with
-  explicit bounds and a Lean 4 development whose README says the statements it
-  lists are proved without `sorry` (the Zenodo deposit excepts two lemmas,
-  replaced by a kernel-evaluated finite check); by their own account the
-  orders of $F(n)$ and $f(n)$ stay open. If it holds, both "in particular"
-  questions have the answer yes. Its exact arXiv v1 union-family arguments have the
-  [whole-proof examination and distinct passing grade](evidence/verify/union_closed/_index.md).
-  The lower bounds have no unread external theorem premise; the upper bounds
-  retain the supplied finite Sauer–Shelah theorem, whose original proofs were
-  unread. The lattice claims and Lean execution are outside this examination,
-  and catalog acceptance remains pending.
+  Its written proof gives the two growth bounds above. The authors also
+  report a Lean 4 development whose README says the statements it lists are
+  proved without `sorry`. The Zenodo deposit says a kernel-evaluated finite
+  check replaces two lemmas.
 
-**Other proofs claimed for both questions.** The Star Fleet Math bundle,
+**Other proofs claimed for both questions.** The
+[[problems/ramsey_theory/E1183/claims/2026_07_15_snyder|Star Fleet Math bundle]],
 public by 15 July 2026, gives the
 [[../library/ramsey_theory/snyder_2026_erdos_problem_1183/union_ramsey_quantitative_lower|lower estimate]]
 $F(n)\ge n^k$ for $n\ge2^{2^{2^{k+16}}}$ and the
 [[../library/ramsey_theory/snyder_2026_erdos_problem_1183/union_ramsey_number_le_sqrt_power|upper estimate]]
 $F(n)\le n^{\lfloor\sqrt n\rfloor+1}$ for $n\ge121$. The first would
 beat each fixed power eventually. The second has logarithm $o(n)$.
-[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1183|Leung's December formalization]]
-claims both conclusions using monochromatic cubes for the lower bound and
-a periodic coloring by set size for the upper bound. Both developments
+[[problems/ramsey_theory/E1183/claims/2026_12_06_leung|Leung]]
+claims both conclusions in a
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1183|December formalization]]
+using monochromatic cubes for the lower bound and a periodic coloring
+by set size for the upper bound. Both developments
 were read at statement depth with selected proof steps.
 
 **Lattice estimates.** Bhattacharjee, Mandal and Bhattacharya claim
 $f(n)\ge11n/20$ for $n\ge1$ in
 [[../library/ramsey_theory/bhattacharjee_mandal_bhattacharya_2026_monochromatic_union_closed_families/theorem_7_6|Theorem 7.6 of Zenodo v5]].
-The twenty-level calculation lies outside the graded examination above.
+The [examination of the arXiv v1 union bounds](evidence/verify/union_closed/_index.md)
+did not cover the twenty-level calculation.
 
 **Search scope (18 September 2026).** None of the routes below found a
 refereed result on either function, a disproof, or a proof claim on the
@@ -230,11 +251,8 @@ identified: Howorka's paper and the Rado--Sanders paper behind the p. 39
 remark.
 
 **Remaining gaps.** The exact orders of $F(n)$ and $f(n)$ remain open.
-The Bhattacharjee–Mandal–Bhattacharya arXiv v1 union-family conclusions have the
-[graded proof examination](evidence/verify/union_closed/_index.md), with the
-original Sauer/Shelah proofs unread and retained as an explicit premise for
-all upper descendants. Its source claim remains pending catalog acceptance;
-no examination of the lattice-family results or Lean execution is inferred.
+The examination checked the application of finite Sauer–Shelah in the upper
+bound. The original proofs by Sauer and Shelah were unread.
 Chojecki's separate manuscript and the chat record remain unreviewed here.
 Howorka's theorem and the Rado–Sanders result rest on [Er78]'s unreferenced
 attributions. The origin's Theorem 2 is recorded separately and is not silently

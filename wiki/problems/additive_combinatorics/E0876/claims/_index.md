@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 876, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # problems/additive_combinatorics/E0876/claims
@@ -16,9 +16,10 @@ every infinite sum-free sequence has $\limsup(a_{n+1}-a_n)/n=\infty$, a
 negative answer to the second question. The argument rests on Fan's Corollary
 1.2 for Problem 254.
 
-[[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|2026_09_22_korsky]]: Samuel Korsky's full claim of 22 September 2026, credited to GPT Astra: for
-nondecreasing slowly varying $F\ge1$, gaps of order $nF(n)$ occur exactly when
+[[problems/additive_combinatorics/E0876/claims/2026_09_22_korsky|2026_09_22_korsky]]: For nondecreasing slowly varying $F\ge1$, gaps of order $nF(n)$ occur exactly when
 $\int^\infty dx/(xF(x))$ is finite, and gaps $O(n^c)$ with infinitely many
 bounded gaps need $c\ge(1+\sqrt{13})/2$.
+
+[[problems/additive_combinatorics/E0876/claims/evidence/_index|evidence/]]: Written proof evidence for Problem 876.
 
 ***

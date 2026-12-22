@@ -9,8 +9,9 @@ tags:
 - Distances
 status: claimed
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 655
@@ -31,14 +32,14 @@ $$
 distinct distances determined between the $x_i$, for some constant $c>0$ and all
 $n$ sufficiently large?
 
-**Status.** Claimed: Zach Hunter's pending claim is that the vertices of a
-regular polygon disprove the erdosproblems.com Statement, the only statement the
-page shows. The erdosproblems.com label was OPEN. That claim stays pending
-because it is unrefereed and the corpus has not built the Lean proof that the
-formal-conjectures catalog records. The erdosproblems.com commentary records
-Hunter's observation that equally spaced points on a circle disprove the
-statement as printed. The commentary presumes that a general-position hypothesis
-was intended. The page's database box flags the original source as ambiguous.
+**Status.** No for the printed question.
+[[problems/distance_problems/E0655/claims/2025_04_24_hunter|Zach Hunter's regular polygon]]
+satisfies the circle condition and determines only $\lfloor n/2\rfloor$
+distances for every $n\ge3$. Bloom's catalog labeled the problem OPEN
+and flagged the original source as ambiguous. The erdosproblems.com
+commentary suggests that a general-position hypothesis was intended.
+That version excludes four points on a circle, so it rules out Hunter's
+polygon for $n\ge4$. It remains open.
 
 **Source.** [erdosproblems.com/655](https://www.erdosproblems.com/655), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #655,
@@ -49,16 +50,15 @@ https://www.erdosproblems.com/655.
 
 ## Current assessment
 
-- **Printed statement.** The page shows only the erdosproblems.com Statement, so
-  the standing answers the erdosproblems.com wording, and that wording is false:
-  the regular $n$-gon satisfies the hypothesis and spans only
-  $\lfloor n/2\rfloor$ distances, as
-  [[problems/distance_problems/E0655/claims/2025_04_24_hunter|the claim page credited to Hunter]]
-  records. That claim is unrefereed, Bloom's catalog labeled the problem OPEN,
-  and the Lean proof of it that the formal-conjectures catalog records is not
-  built by the corpus, so the derived standing is claimed and disproved.
-  Chojecki's note of 22 April 2026 shows that $\lfloor n/2\rfloor$ is the exact
-  minimum under the hypothesis.
+- **Printed statement.** The center of the regular polygon's circumcircle
+  is absent from the vertex set. Each chord length occurs in two directions
+  from each vertex, except for the single diameter when $n$ is even.
+  Every vertex gives the same list of $\lfloor n/2\rfloor$ distances. From
+  any one of $n$ distinct points satisfying the hypothesis, the $n-1$
+  others give at least $\lceil(n-1)/2\rceil=\lfloor n/2\rfloor$ distances.
+  Thus Hunter's example attains the exact minimum, as
+  [[../library/distance_problems/chojecki_2026_erdos_problem_655_natural_repairs_exact/theorem_3_1|Chojecki's Theorem 3.1]]
+  shows.
 - **Corrected versions.** erdosproblems.com presumes that points in general
   position, no three on a line and no four on a circle, were meant. That version
   is open, and the formal-conjectures catalog states it as a separate open

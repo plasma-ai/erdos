@@ -4,15 +4,16 @@ title: Problem 129
 desc: |
   Asks for a constant $C=C(r)>1$ with $R(n;3,r)<C^{\sqrt n}$, where $R(n;3,r)$
   is the least $N$ such that every $r$-coloring of $K_N$ has $n$ vertices with
-  no triangle in some color. Girão claims a disproof at two colors and Zhu
+  no triangle in some color. Girão disproved the bound at two colors and Zhu
   claims an exponential lower bound for each fixed $r\ge2$.
 tags:
 - Graph theory
 - Ramsey theory
 status: claimed
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 129
@@ -45,20 +46,20 @@ commentary guesses that Erdős had a different question in mind, one in which a
 random construction yields only $C^{\sqrt n}$, the bound he and Gyárfás
 reported, and says that it cannot identify that question; its information box
 records that the original source leaves the intended problem ambiguous. The
-guess names no definite question, so there is no variant to answer. No source
-named here states a variant that erdosproblems.com or a paper endorses as the
-intended question; [Er97b] itself states the question in the erdosproblems.com
-form and no other (below), and the bound $C^{\sqrt n}$ is Erdős's own print
-there.
+catalog and [Er97b] agree on the conjecture, including the bound
+$C^{\sqrt n}$. The catalog's least forcing order is one more than
+Erdős's largest order admitting a counterexample.
 
-**Status.** Claimed disproved.
+**Status.** The printed bound fails already for two colors.
 [[problems/ramsey_theory/E0129/claims/2025_10_20_girao|Girão's observation]]
-asserts that a random coloring gives $R(n;3,2)\ge C^n$ for some $C>1$, which
-would refute the Statement as printed.
+gives $R(n;3,2)\ge A^n$ for some $A>1$ and all sufficiently large $n$.
+This exceeds $C(2)^{\sqrt n}$ eventually for every fixed $C(2)>1$.
 [[problems/ramsey_theory/E0129/claims/2026_06_18_zhu|Zhu]] claims
 $R(n;3,r)>\exp(n/(64r^3))$ for each fixed $r\ge2$ and all sufficiently
-large $n$. The OPEN label on erdosproblems.com reflected uncertainty
-about what Erdős intended.
+large $n$. The curator, T. F. Bloom, explicitly questions whether Erdős
+intended the printed formulation. The OPEN label on erdosproblems.com
+reflected that uncertainty. No source here identifies a specific
+alternative.
 
 **Source.** [erdosproblems.com/129](https://www.erdosproblems.com/129),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -96,8 +97,8 @@ order below the proposed bound.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation, 2026-09-18).** The statement
-above; OPEN; source key [Er97b]. The commentary attributes the conjecture
+**The question (erdosproblems.com formulation, 2026-09-18).** The
+erdosproblems.com commentary cites [Er97b] and attributes the conjecture
 to Erdős and Gyárfás, who proved $R(n;3,r)>C^{\sqrt n}$ for some $C>1$,
 notes that $r=k=2$ gives the classical Ramsey numbers, and records Erdős's
 expectation of bounds $C_1^{n^{1/k-1}}<R(n;k,r)<C_2^{n^{1/k-1}}$ for all
@@ -139,8 +140,8 @@ some color, erdosproblems.com's $R(n;k,r)$, the erdosproblems.com statement is
 (2), the lower bound $R(n;3,r)>C^{\sqrt n}$ it credits to Erdős and Gyárfás is
 (1), and its expectation with the exponent printed "$1/k-1$" is (3);
 erdosproblems.com transcribes the item faithfully. Girão's observation
-would give $f_3^{(2)}(n)\ge C^n$ for some $C>1$ and all large $n$, which
-would refute (2) and strengthen (1) at $r=2$. No proof of (1) is printed.
+gives $f_3^{(2)}(n)\ge\lfloor A^n\rfloor$ for some $A>1$ and all large
+$n$. It refutes (2) and strengthens (1) at $r=2$. No proof of (1) is printed.
 The 1997 Combinatorica paper of Erdős and Gyárfás, [ErGy97], the natural
 candidate for the joint work behind the erdosproblems.com attribution,
 studies $f(n,p,q)$, the
@@ -160,10 +161,24 @@ wrote. No source named here supplies another intended form.
 
 ## Known results
 
-**Exponential bounds.** In Girão's two-color argument, a fixed $n$-set
-with $t$ edge-disjoint triangles misses a red triangle with probability
-at most $(7/8)^t$. Taking $t$ of order $n^2$ permits a union bound over
-both colors and all $n$-sets even at exponential order. Zhu's
+**Exponential bounds.** To make Girão's two-color bound explicit, take
+three disjoint groups of $m=\lfloor n/3\rfloor$ vertices in a fixed
+$n$-set. Index each group modulo $m$. The $m^2$ triangles with indices
+$(i,j,i+j)$ are edge-disjoint since any two indices determine the third.
+With independent fair edge colors, the probability of missing a red
+triangle in the set is at most $(7/8)^{m^2}$. For $n\ge3$ we have
+$m\ge n/5$. Taking $A=(8/7)^{1/50}$ and $N=\lfloor A^n\rfloor$, the
+probability that some $n$-set lacks a red or a blue triangle is at most
+
+$$
+2\binom Nn(7/8)^{m^2}\le 2N^n(7/8)^{n^2/25}\le 2(7/8)^{n^2/50}.
+$$
+
+For large $n$ this is less than one, so some coloring has a triangle of
+each color on every $n$-set. Restricting this coloring to fewer vertices
+shows that $R(n;3,2)\ge N+1>A^n$.
+
+Zhu's
 [[../library/ramsey_theory/zhu_2026_disproof_erdos_129th_problem/theorem_2_1|Theorem 2.1]]
 uses $\lfloor n/3\rfloor^2$ triangles and probability $r^{-3}$ per
 triangle for a specified color. His
@@ -197,7 +212,7 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X. Item 2 of [Er97b], the
 passage erdosproblems.com cites, confirms erdosproblems.com's transcription
 (above).
 
-**Remaining gaps.** The proposed disproofs concern the printed question.
+**Remaining gaps.** Girão's disproof concerns the printed question.
 The joint paper with Gyárfás mentioned in [Er97b] remains unidentified,
 and no source here gives a different intended question.
 <!-- BEGIN problem library links -->

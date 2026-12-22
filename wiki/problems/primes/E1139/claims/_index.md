@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 1139, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-12-21T04:32:30Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # problems/primes/E1139/claims
@@ -21,7 +21,7 @@ infinite limsup from the Green-Tao-Ziegler linear-forms asymptotic, a
 published theorem it takes as a hypothesis, and proves without it a limsup
 of at least some $A>1$. It is pending.
 
-[[problems/primes/E1139/claims/2026_11_24_lee|2026_11_24_lee]]: Bruce Lee claims the infinite limsup by a sieve construction in Lean
+[[problems/primes/E1139/claims/2026_11_24_lee|2026_11_24_lee]]: Bruce Lee proves the infinite limsup by a sieve construction in Lean
 that requires no linear-forms theorem for primes.
 
 ***

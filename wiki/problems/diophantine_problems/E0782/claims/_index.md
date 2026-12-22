@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # problems/diophantine_problems/E0782/claims
@@ -17,10 +17,9 @@ updated: 2026-12-20T02:40:53Z
 dimension of affine cubes of distinct squares. Under that conjecture the
 second question would have a negative answer, and so would the first.
 
-[[problems/diophantine_problems/E0782/claims/2026_11_18_kitamura|2026_11_18_kitamura]]: Kenta Kitamura's Lean development claims that for each $C$ the squares have
-no arbitrarily long quasi-progressions of width $C$, a negative answer to the
-first question, from Gerver and Ramsey's theorem and Faltings's theorem. It is
-posted only on GitHub, unreviewed and pending.
+[[problems/diophantine_problems/E0782/claims/2026_11_18_kitamura|2026_11_18_kitamura]]: Kenta Kitamura proves that increasing quasi-progressions of squares
+have bounded length for each fixed gap diameter, using Gerver and
+Ramsey's theorem and Faltings's theorem.
 
 [[problems/diophantine_problems/E0782/claims/2026_12_10_berg|2026_12_10_berg]]: Chea Luke Berg claims a negative answer to the first question for
 every fixed gap diameter.
@@ -29,7 +28,7 @@ every fixed gap diameter.
 of square quasi-progressions and absolute bounds for the dimension and
 size of Hilbert cubes of squares.
 
-[[problems/diophantine_problems/E0782/claims/2026_12_13_guillabert|2026_12_13_guillabert]]: Max Guillabert claims in Lean that the squares cannot contain
+[[problems/diophantine_problems/E0782/claims/2026_12_13_guillabert|2026_12_13_guillabert]]: Max Guillabert proves in Lean that the squares cannot contain
 Hilbert cubes with nonzero generators of every dimension.
 
 ***

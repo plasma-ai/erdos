@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-20T02:34:48Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 # problems/discrete_geometry/E0588/claims
@@ -25,7 +25,7 @@ Lean result targets exactly $k$ points with cap $k$.
 $o(n^2)$ collinear four-tuples. This bounds the lines through $k$ points
 when the cap is $k\ge4$.
 
-[[problems/discrete_geometry/E0588/claims/2026_12_15_tokengrinder|2026_12_15_tokengrinder]]: Tokengrinder claims a Lean proof of the subquadratic bound for each
+[[problems/discrete_geometry/E0588/claims/2026_12_15_tokengrinder|2026_12_15_tokengrinder]]: Tokengrinder gives a Lean proof of the subquadratic bound for each
 fixed $k\ge4$ by extending Epoch AI's argument for $k=4$.
 
 ***

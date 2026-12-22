@@ -2,10 +2,9 @@
 name: problems/factorials_binomials/E0396/claims/2026_03_18_kesarwani
 title: Kesarwani's witnesses for k = 8 to 11 and k = 15
 desc: |
-  Sharvil Kesarwani's terms $a(8)$ to $a(11)$ and $a(15)$ of the OEIS entry
-  A375077 are the least $n$ with $n(n-1)\cdots(n-k)\mid\binom{2n}{n}$ for those
-  $k$. So those instances have the answer yes. The terms for $k=8,9$ are the
-  values Ulas printed in 2013; those for $k=10$, $11$ and $15$ are new.
+  OEIS A375077 credits Sharvil Kesarwani with the terms for $k=8$ to
+  $11$ and $k=15$. All five witnesses have been checked. Their
+  minimality remains unverified here.
 authors:
 - Sharvil Kesarwani
 status: claimed
@@ -21,7 +20,7 @@ links:
   kind: discussion
   date: 2026-03-25
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-04T01:55:27Z
+updated: 2026-12-22T06:44:10Z
 ---
 
 ***
@@ -48,8 +47,8 @@ to find the $k=14$ term recorded on
 [[problems/factorials_binomials/E0396/claims/2026_04_03_dehorty_kesarwani|the joint page]].
 A witness is checked through Kummer's theorem, as
 [[problems/factorials_binomials/E0396/claims/2024_07_29_stephan|Stephan's page]]
-explains; the minimality of the terms $a(8)$ to $a(13)$ is separately
-certified by the exhaustive search recorded on
+explains. The separate report of minimality for $a(8)$ to $a(13)$
+is discussed on
 [[problems/factorials_binomials/E0396/claims/2026_03_23_dehorty|Dehorty's page]].
 
 **Covers.** The instances $k=8,9,10,11$ and $k=15$ of the question, each
@@ -59,6 +58,16 @@ $k=10$, $11$ and $15$.
 
 **Depends on.** No page of this wiki.
 
-**Standing.** The entry is an edited database record, not a refereed
-publication, and the erdosproblems.com commentary on a problem it labeled OPEN
-points to the entry without accepting a result. The claim stays claimed.
+**Standing.** Claimed. Plasma AI verified divisibility for these witnesses
+on 22 December 2026. In section IV of the
+[[problems/factorials_binomials/E0396/claims/evidence/verify/finite_terms/report|independent review]],
+the mathematical reviewer (GPT-6) found **refutation-failed** for
+divisibility alone. A distinct grader (GPT-6) gave
+[[problems/factorials_binomials/E0396/claims/evidence/verify/finite_terms/grade|PASS]]
+for that scope. Both worked in fresh contexts and checked the full
+product at each listed endpoint in the unchanged Claim excerpt.
+
+The check includes the July extension at $k=15$. For $k=8,9,10$
+the blocks require respectively $12,12,15$ factors of $2$, using
+every available factor in each case. The review did not assess
+Dehorty's search or establish any of these five minima.

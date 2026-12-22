@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 949, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/ramsey_theory/E0949/claims
@@ -27,8 +27,10 @@ is regular, by an argument for rational vector spaces.
 [[problems/ramsey_theory/E0949/claims/2026_11_30_dominik_o22|2026_11_30_dominik_o22]]: The account Dominik-O22 claims a Lean proof for a regular continuum,
 in particular under the continuum hypothesis.
 
-[[problems/ramsey_theory/E0949/claims/2026_12_13_neroli|2026_12_13_neroli]]: Ziyu Neroli claims that, assuming ZFC is consistent, the avoidance
-statement is independent of ZFC. The negative instance has a symmetric
-sum-free set and continuum $\aleph_{\omega_1}$.
+[[problems/ramsey_theory/E0949/claims/2026_12_13_neroli|2026_12_13_neroli]]: Assuming the consistency of ZFC, Ziyu Neroli proves that the avoidance
+statement is independent of ZFC. The counterexample is symmetric in
+a model with $\mathfrak c=\aleph_{\omega_1}$.
+
+[[problems/ramsey_theory/E0949/claims/evidence/_index|evidence/]]: Written evidence for Neroli's independence result on Problem 949.
 
 ***

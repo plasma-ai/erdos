@@ -2,14 +2,15 @@
 name: problems/graph_coloring/E0736
 title: Problem 736
 desc: |
-  Asks whether, for every graph $G$ of chromatic number $\aleph_1$ and every
-  cardinal $m$, there is a graph of chromatic number $m$ all of whose finite
-  subgraphs occur in $G$.
+  Some graph $G$ of chromatic number $\aleph_1$ has the property that
+  every graph whose finite subgraphs occur in $G$ has chromatic number
+  at most the continuum. This refutes Taylor's conjecture.
 tags:
 - Graph theory
 - Chromatic number
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: not provable
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -27,11 +28,11 @@ standing derives from them.
 for every cardinal number $m$, some graph $G_m$ of chromatic number $m$ such
 that every finite subgraph of $G_m$ is a subgraph of $G$?
 
-**Status.** Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer
-[[problems/graph_coloring/E0736/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|claim a counterexample in ZFC]]
-at $m=(2^{\aleph_0})^+$. Komjáth and Shelah [KoSh05] proved it consistent
-with ZFC that one graph of chromatic number $\aleph_1$ fails the
-requirement for all $m>\aleph_2$.
+**Status.** No. Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer
+[[problems/graph_coloring/E0736/claims/2026_11_11_howe_huffman_kohlmeyer_kruer|construct one graph]]
+$G$ of chromatic number $\aleph_1$ for which no such $G_m$ exists for
+any $m>2^{\aleph_0}$. In particular, take the cardinal successor of the
+continuum, $m=(2^{\aleph_0})^+$.
 
 The question is Walter Taylor's conjecture at $\aleph_1$. The general form
 replaces $\aleph_1$ by any uncountable cardinal $\kappa$. Erdős asked more
@@ -47,42 +48,47 @@ https://www.erdosproblems.com/736.
 - [KoSh05] Komjáth, Péter and Shelah, Saharon, Finite subgraphs of uncountably
   chromatic graphs. J. Graph Theory (2005), 28-38.
 
-**Formalization.** The
-[Lean development](https://github.com/Ghuffy1/erdos736-jsp)
-states the continuum bound as `Erdos736.full_solution` and the negative
-answer as `Erdos736.erdos_736`.
+**Formalization.** The four authors prove the continuum bound in
+[`Erdos736.full_solution`](https://github.com/Ghuffy1/erdos736-jsp/blob/c2a7fb2c83618b55492e158ed31ffb3bbcd25c59/Erdos736.lean#L1884-L1890)
+and the negative answer in
+[`Erdos736.erdos_736`](https://github.com/Ghuffy1/erdos736-jsp/blob/c2a7fb2c83618b55492e158ed31ffb3bbcd25c59/Erdos736.lean#L1899-L1907).
 
 ## Current assessment
 
-Howe, Huffman, Kohlmeyer and Kruer claim a graph $G$ of chromatic number
-$\aleph_1$ admitting, for each $j\ge0$, a finite coloring that excludes
-monochromatic odd closed walks of length at most $2j+3$. If every finite
-subgraph of $H$ embeds into $G$, compactness transfers these colorings to
-$H$. The sequence of colors at each vertex would split $H$ into at most
-$2^{\aleph_0}$ bipartite classes. Thus the proposed $G$ would preclude
-any $G_m$ for $m>2^{\aleph_0}$, without a hypothesis on the continuum.
+In the proof of
+[[../library/graph_coloring/howe_et_al_2026_zfc_counterexample_taylor_conjecture_finite_subgraphs/theorem_1_1|Theorem 1.1]],
+the authors give a finite coloring of $G$ for each integer $j\ge0$
+with no monochromatic odd closed walk of length at most $2j+3$.
+If every finite subgraph of $H$ occurs in $G$, each finite part of $H$
+inherits such a coloring. Copies are injective and may have extra edges.
+Compactness gives a coloring of all of $H$ for each $j$.
+
+Group vertices of $H$ by their sequences of colors. There are at most
+$2^{\aleph_0}$ groups. An odd cycle within one group would violate the
+coloring condition for large enough $j$, so each group is bipartite.
+Two colors per group still use at most $2^{\aleph_0}$ colors in all.
+This bound requires no continuum hypothesis.
 
 The
 [[problems/graph_coloring/E0736/claims/2002_12_04_komjath_shelah|Komjáth–Shelah consistency result]]
-gives a graph of size and chromatic number $\aleph_1$ in a model where
-every such $H$ has chromatic number at most $\aleph_2$. It follows that
-ZFC, if consistent, cannot prove a positive answer. Theorem 4 of the
-same paper gives a consistent positive result for starting chromatic
-numbers at least $\aleph_2$. The erdosproblems.com commentary credits
-the consistency result to Komjáth alone; the paper is joint and attributes
-Theorem 3 to Komjáth. Erdős printed Taylor's conjecture, with the broader
-question about the families $\mathcal{F}_\alpha$, in his 1981 problem paper
-([[../library/set_systems/erdos_1981_combinatorial_problems_which_i_would_most/_index|card]]),
-and Problem 2 of Erdős, Hajnal and Shelah
-([[../library/graph_coloring/erdos_1974_general_properties_chromatic_numbers/_index|card]])
-would have answered it positively.
+[KoSh05] gives a graph of size and chromatic number $\aleph_1$ in a
+model where every such $H$ has chromatic number at most $\aleph_2$.
+Thus ZFC, if consistent, cannot prove a positive answer. The joint paper
+credits
+[[../library/set_theory/komjath_2002_finite_subgraphs_uncountably_chromatic_graphs/theorem_3|Theorem 3]]
+to Komjáth. Its
+[[../library/set_theory/komjath_2002_finite_subgraphs_uncountably_chromatic_graphs/theorem_4|Theorem 4]]
+gives a consistent positive result in a different model for starting
+chromatic numbers at least $\aleph_2$ and targets of chromatic number
+at least $m$.
 
-Search scope: the erdosproblems.com problem page and discussion thread (label
-NOT PROVABLE; no comments, proof claims or formalized statement), the Crossref
-record of the journal paper, the arXiv version of the paper, and the community
-database. The prize submission, Hexagon manuscript and Lean conclusions
-were read on 20 December 2026. The construction was not independently
-verified and the Lean development was not built.
+Erdős printed Taylor's conjecture and the broader question about the
+families $\mathcal{F}_\alpha$ in his
+[[../library/set_systems/erdos_1981_combinatorial_problems_which_i_would_most/_index|1981 problem paper]].
+A positive answer to
+[[../library/graph_coloring/erdos_1974_general_properties_chromatic_numbers/problem_2|Problem 2]]
+of Erdős, Hajnal and Shelah would have given graphs $H$ of arbitrarily
+large chromatic number whose finite subgraphs all occur in $G$.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

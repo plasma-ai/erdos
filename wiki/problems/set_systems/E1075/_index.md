@@ -2,16 +2,16 @@
 name: problems/set_systems/E1075
 title: Problem 1075
 desc: |
-  Asks whether each $r\ge3$ has some $c_r>r^{-r}$ such that, for every
-  $\epsilon>0$ and large $n$, every $r$-uniform hypergraph on $n$ vertices with
-  at least $(1+\epsilon)(n/r)^r$ edges has subgraphs on $m\to\infty$ vertices
-  with at least $c_rm^r$ edges.
+  Counterexamples at every $r\ge5$ disprove the proposed improvement
+  over $c_r=r^{-r}$ for dense $r$-uniform hypergraphs. In normalized
+  density, $r!/r^r$ is the smallest non-jump for each such $r$.
 tags:
 - Hypergraphs
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # Problem 1075
@@ -37,21 +37,12 @@ remains a question of its own. Erdős posed the conjecture in [Er74c, pp.
 79--80] and restated it in [Er90b, p. 15] as the weakest form of his jumping
 constant conjecture; the Current assessment gives that reading.
 
-**Status.** Claimed: Qiyuan Gu's pending full claim, recorded on
-[[problems/set_systems/E1075/claims/2026_09_05_gu|its claim page]], states
-counterexamples for every $r\ge5$, which would refute the Statement. The
-manuscript builds explicit $5$-uniform hypergraphs whose Lagrangians exceed
-$5^{-5}$ by margins tending to $0$, takes their blow-ups, and lifts them to
-every larger $r$; it leaves $r=3$ and $r=4$ open. It is not refereed and was
-not checked here. What is proved is Erdős's theorem [Er64f] that $\epsilon n^r$
-edges already force subgraphs on $m\to\infty$ vertices with $(m/r)^r$ edges,
-so $c_r=r^{-r}$ is attained even under that weaker hypothesis. The question is
-whether the
-threshold $(1+\epsilon)(n/r)^r$ forces a constant above $r^{-r}$. This is
-Erdős's question whether the density $r!/r^r$ is a jump for $r$-uniform
-hypergraphs, which the refereed literature leaves open for every $r\ge3$. The
-smallest proved non-jumps lie at twice that density or a little above
-[Sh26], and jumps are known just above $3!/3^3=2/9$ [BT11].
+**Status.** False. The
+[[problems/set_systems/E1075/claims/2026_09_05_gu|counterexamples]]
+in [Gu26, Theorem 1 and Corollary 7] rule out every $c_r>r^{-r}$ at
+each $r\ge5$. The value $c_r=r^{-r}$ itself works by Erdős's theorem
+[Er64f]. Thus $r!/r^r$ is the smallest non-jump at each of these
+uniformities. The separate questions for $r=3,4$ remain open.
 
 **Source.** [erdosproblems.com/1075](https://www.erdosproblems.com/1075),
 accessed 2026-12-05: the problem page (last edited 5 October 2025; header
@@ -115,13 +106,12 @@ Bloom, Erdős Problem #1075, https://www.erdosproblems.com/1075, accessed
   $3$-graphs. arXiv:2605.13567v1 (2026), preprint; Theorem 1.1, p. 2;
   Conjecture 1.2, p. 3. Library home:
   [[../library/set_systems/liu_2026_number_4_9_is_non_jump/_index|liu_2026_number_4_9_is_non_jump]].
-- [Gu26] Counterexamples to Erdős Problem 1075. Zenodo record 22667633
-  (version v7 of concept DOI 10.5281/zenodo.22367904, published 8 September
-  2026, creator given as Anonymous), the file
-  `erdos-1075-counterexample.pdf` (9 pages), read 2026-12-05; Theorem 1 and
-  Proposition 2, p. 2; Lemma 6, p. 5; Corollary 7, p. 7. Not refereed; the
-  claim and its provenance are on
-  [[problems/set_systems/E1075/claims/2026_09_05_gu|its claim page]].
+- [Gu26] Anonymous, *Counterexamples to Erdős Problem 1075*,
+  [Zenodo v7](https://doi.org/10.5281/zenodo.22667633), 8 September 2026,
+  `erdos-1075-counterexample.pdf` (9 pages). Theorem 1 and Proposition 2
+  are on p. 2, Lemmas 3–6 on pp. 3–6 and Corollary 7 on pp. 7–8. The
+  [[problems/set_systems/E1075/claims/2026_09_05_gu|claim page]]
+  distinguishes the anonymous record from Qiyuan Gu's forum submission.
 
 **Formalization.** The formal-conjectures file
 [FormalConjectures/ErdosProblems/1075.lean](https://github.com/google-deepmind/formal-conjectures/blob/83397bad317ac2cf180ffd418f791b8613d1a78f/FormalConjectures/ErdosProblems/1075.lean),
@@ -143,11 +133,20 @@ every fixed order with density at least $\alpha+c$ ([Ko25, Proposition 1.4];
 jump for $r$: subgraphs of fixed order $t$ follow from subgraphs on $m\ge t$
 vertices by averaging over their $t$-subsets, and subgraphs on $m(n)\to\infty$
 vertices follow from the fixed-order form by letting the order grow slowly
-with $n$. This translation is routine and is made here; Gu's manuscript states
-it too (p. 1). Erdős called the conjecture the weakest form of his jumping
-constant conjecture and wrote: "This modest looking conjecture seems to
-present great difficulties and it is not even known for $r = 3$" [Er90b,
-p. 15].
+with $n$. For the latter direction, take strictly increasing host
+thresholds for the successive fixed orders and use the largest order
+whose threshold has been reached. The binomial correction tends to
+one, so a fixed positive density gain gives a fixed improvement in
+the coefficient of $m^r$ for large $m$.
+
+**Historical formulations.** Erdős [Er74c, pp. 79–80] takes integer
+parts in both edge counts. The hosts below have integral input counts.
+For any proposed $c_r$, choose $r^{-r}<\gamma<c_r$. The gap
+$(c_r-\gamma)m^r$ eventually exceeds one, so rounding down the target
+count does not help. In [Er90b, §2, p. 15] the density of a sequence
+uses subgraphs of growing order along infinitely many indices. The
+paragraph gives $r!/r^r$ as the threshold but prints $n!/r^r+c_r$ for
+the proposed improvement. The comparison here uses $r!$ throughout.
 
 **What is proved.** Erdős [Er64f, display (18'), p. 188] proved that every
 $r$-graph on $n$ vertices with at least $\epsilon n^r$ edges contains a
@@ -178,27 +177,51 @@ states that $4/9=2\cdot3!/3^3$ is a non-jump for $3$-graphs and conjectures
 that every number in $[0,4/9)$ is a jump, which would answer the case $r=3$
 in the affirmative.
 
-**The pending claim.** Gu's manuscript [Gu26] claims a negative answer for
-every $r\ge5$. Its Theorem 1 (p. 2) states that for every $\gamma>5^{-5}$
-there are $\epsilon>0$ and arbitrarily large $5$-uniform hypergraphs $H$ with
-$e(H)\ge(1+\epsilon)(v(H)/5)^5$ and $e(H[S])<\gamma|S|^5$ for every nonempty
-$S\subseteq V(H)$; Corollary 7 (p. 7) states the same for every $r\ge5$, with
-$r^{-r}$ and $(v(H)/r)^r$. The base objects are explicit $5$-uniform
-hypergraphs $G_n$ on $2n+7$ vertices, built by coupling two cubic forms
-around a cycle, whose Lagrangians (without the factor $r!$) are claimed to
-satisfy $5^{-5}(1+1/(4(3n)^3))\le\lambda(G_n)\le5^{-5}+1/(4!\,n)$
-(Proposition 2, p. 2). The lower bound comes from an explicit weighting. The
-upper bound rests on Lemma 6 (p. 5), that the open path obtained by cutting
-the cycle has Lagrangian exactly $5^{-5}$. Balanced blow-ups of $G_n$ are the
-hosts, and every induced subgraph of a blow-up has at most $\lambda(G_n)$
-times $|S|^5$ edges. Adjoining $r-5$ common vertices to every edge lifts the
-construction to uniformity $r$. If correct, this shows that $r!/r^r$ is a
-non-jump for every $r\ge5$. That lies below Shaw's barrier, which concerns a
-single finite pattern, whereas the claim uses the growing sequence $G_n$. The
-manuscript's concluding remarks say that the template fails at $r=4$ and does
-not exist at $r=3$. The manuscript declares that an AI system proposed the
-construction and the estimates. The claim is not refereed, and this
-repository has not checked its proof or built its Lean archive.
+**Counterexamples for every $r\ge5$.** Fix $r$ and $\gamma>r^{-r}$.
+Theorem 1 and Corollary 7 of [Gu26] give one $\epsilon>0$ and
+arbitrarily large simple $r$-uniform hypergraphs $H$ of order $N$ with
+
+$$
+e(H)=(1+\epsilon)(N/r)^r,\qquad
+e(H[S])<\gamma |S|^r\quad(\varnothing\ne S\subseteq V(H)).
+$$
+
+The second bound holds for every subgraph on $S$ because the induced
+subgraph has the most edges. Taking $\gamma<c_r$ contradicts the
+proposed conclusion at every positive order.
+
+The construction starts with a sequence of five-uniform templates
+$G_n$ on $2n+7$ vertices. Their Lagrangians, measured by summing the
+products of vertex weights once per edge and maximizing on the unit
+simplex, satisfy
+
+$$
+5^{-5}(1+1/(108n^3))\le\lambda(G_n)\le5^{-5}+1/(24n)
+\qquad(n\ge2).
+$$
+
+The lower estimate uses an explicit weighting. The upper estimate
+cuts a cycle at a vertex of small weight and uses the exact maximum
+$5^{-5}$ for the resulting path system (Lemma 6). The template
+therefore varies with the desired margin, outside the single-pattern
+setting of [Sh26, Theorem 4.3].
+
+Adjoin the same $r-5$ new vertices to every edge of $G_n$ before
+replacing each vertex by a class. This multiplies the Lagrangian by
+$5^5/r^r$. Choose $n$ so the new maximum is strictly below $\gamma$.
+Now fix $\epsilon=1/(108n^3)$. The class sizes in Corollary 7 give
+$N=30nrM$ as $M$ ranges over positive integers. The host counts follow
+from the chosen weights. On any nonempty subset the proportions in
+the classes are another admissible weighting, giving the strict bound.
+
+**The smallest non-jump.** Write $\alpha_r=r!/r^r$ and
+$R_m=r!\binom mr/m^r$. For any proposed jump gain $a>0$, take
+$r^{-r}<\gamma<(\alpha_r+a)/r!$ and then fix $m\ge r$ large enough
+that $r!\gamma/R_m<\alpha_r+a$. The hosts have density at least
+$(1+\epsilon)\alpha_r$ but every $m$-set misses $\alpha_r+a$.
+Thus $\alpha_r$ is a non-jump. Every smaller nonnegative density is
+a jump by the complete multipartite subgraphs above and averaging
+over subsets of the prescribed order.
 
 **The erdosproblems.com thread.** Two comments of 18 October 2025, by Zach
 Hunter, say that the condition $m(n)\to\infty$ can be dropped, by a
@@ -210,11 +233,11 @@ blow-up of the $2$-$(6,3,2)$ design contains no member of that family and has
 $\frac5{108}n^3>\frac1{27}n^3$ edges. That would rule out the proposed route,
 not answer the problem; the freeness claim was not checked here.
 
-**What remains open.** For $r=3$ and $r=4$ the question is open on every source
-read, the case $r=3$ being Erdős's question whether $2/9$ is a jump. For
-$r\ge5$ it is open in the refereed literature and turns on Gu's pending
-claim; if that claim holds, the Statement as posed is false, while the cases
-$r=3$ and $r=4$ remain open.
+**What remains open.** The cases $r=3,4$ remain open in the sources
+read. For $r=3$ the question is whether $2/9$ is a jump. The variation
+of the construction discussed on p. 8 of [Gu26] fails at $r=4$ and
+does not exist at $r=3$. The counterexamples for $r\ge5$ also leave
+open whether jumps occur above the first non-jump.
 
 **Search scope and read depth.** On 2026-12-05: the erdosproblems.com problem
 page, thread and proof-claims tab as saved that day, with the saved copy of
@@ -229,9 +252,13 @@ Google Scholar, X, and the arXiv listing search, which was rate-limited.
 Read depth: the statements cited from [Er64f], [Er74c], [Ko25], [Sh26] and
 [BT11] are checked clause by clause on their cards or result pages, and
 [Er90b, p. 15] was read on the page image for this account; their proofs were
-read for structure at most. [FR84] and [Pe09] were not read. [Gu26] was read
-in full, but its proofs were not checked, and nothing on this page is
-independently reviewed.
+read for structure at most. [FR84] and [Pe09] were not read. The
+independent written review of [Gu26] covers the construction, lift
+and normalized endpoint consequences. It also checks the statement
+of [Er64f, Theorem 1 (5)] and derives its qualitative consequence
+independently. The
+[[problems/set_systems/E1075/claims/2026_09_05_gu|claim page]]
+records the review and its limits.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

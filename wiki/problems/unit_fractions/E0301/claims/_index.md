@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 301, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:47:56Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # problems/unit_fractions/E0301/claims
@@ -20,13 +20,15 @@ and is pending.
 $f(N)\le(667/806+o(1))N$ for the extremal function of Problem 301. The
 argument uses dilates of the divisors of $720$ and a finite certificate.
 
-[[problems/unit_fractions/E0301/claims/2026_07_30_della_pietra|2026_07_30_della_pietra]]: An AI-assisted partial proof claim of 30 July 2026 by Donald Della Pietra that
-$f(N)\ge(1/2+\varepsilon)N$ for an absolute $\varepsilon>0$ and all large $N$.
-This would answer the particular question of Problem 301 in the negative.
+[[problems/unit_fractions/E0301/claims/2026_07_30_della_pietra|2026_07_30_della_pietra]]: Della Pietra constructs sets of size at least
+$(1/2+\varepsilon)N$ for some absolute $\varepsilon>0$ and all
+sufficiently large $N$, avoiding relations of every length.
 
 [[problems/unit_fractions/E0301/claims/2026_07_30_della_pietra_upper|2026_07_30_della_pietra_upper]]: Donald Della Pietra's repository announced on 30 July 2026 the upper bound
 $f(N)\le(15437/19344+o(1))N$ for Problem 301, with an exact certificate over
 the divisors of $5040$. The work is AI-assisted and unrefereed, and is
 formalized only at $M=60$.
+
+[[problems/unit_fractions/E0301/claims/evidence/_index|evidence/]]: Evidence for the lower bound above one half in Problem 301.
 
 ***

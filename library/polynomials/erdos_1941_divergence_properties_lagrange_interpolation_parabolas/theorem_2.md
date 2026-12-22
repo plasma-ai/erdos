@@ -6,7 +6,7 @@ desc: |
   the Chebyshev-node interpolation polynomials of every continuous function
   converge along a subsequence; as printed it fails at -1/2.
 created: 2026-10-08T17:47:40Z
-updated: 2026-10-13T16:46:38Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 ***
@@ -29,8 +29,10 @@ $n_1<n_2<\cdots$ such that $L_{n_i}(f(x_0))\to f(x_0)$."
 
 **As printed the statement is false.** The nodes are symmetric about $0$.
 Take $x_0=\cos\frac{\pi}{3}=\frac12$, which is of the excluded form, and a
-continuous $f$ from Theorem 1 with $L_n(f(\frac12))\to\infty$. Then
-$g(x)=f(-x)$ is continuous and $L_n(g(-\frac12))=L_n(f(\frac12))\to\infty$,
+continuous $f$ from the
+[[polynomials/erdos_1943_corrections_two_papers/theorem|corrected theorem]]
+with $|L_n(f(\frac12))|\to\infty$. Then $g(x)=f(-x)$ is continuous and
+$|L_n(g(-\frac12))|=|L_n(f(\frac12))|\to\infty$,
 so no subsequence converges at $-\frac12=\cos\frac{2\pi}{3}$. That point is
 not of the excluded form, since $\cos\frac{p}{q}\pi=-\frac12$ forces $p/q$
 to have even numerator in lowest terms. In the same way every
@@ -39,7 +41,8 @@ divergence, so the exceptional set must include these points as well. The introd
 (p. 309) also attributes to Erdős and Turán the statement that divergence to
 infinity holds at no other point than those of the excluded form, citing
 Ann. of Math. 38 (1937), p. 155, where the paper says it was printed with a
-misprint; the same reflection applies to that statement.
+misprint. Reflection preserves the sign too, but the counterexample
+above needs only absolute divergence.
 
 ## Proof pointer
 
@@ -58,8 +61,8 @@ $l_r(x_0)=1-o(1)$ and $L_{n_k}(f(x_0))\to f(x_0)$ (pp. 314--315).
 ## Read depth
 
 Claims checked: the statement, Lemma 6 and the proof were read on the page
-images of the print. The counterexample above uses only Theorem 1 and the
-symmetry of the nodes.
+images of the print. The counterexample above uses only the fixed-point
+conclusion of the 1943 correction and the symmetry of the nodes.
 
 ## Bears on
 

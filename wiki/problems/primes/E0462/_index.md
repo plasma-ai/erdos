@@ -11,7 +11,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 462
@@ -50,12 +50,20 @@ This page's standing concerns the erdosproblems.com wording, which includes
 primes. A prime $n$ contributes $p(n)/n=1$, so an affirmative answer for
 composites alone gives an affirmative answer as worded.
 
-**Status.** For the sum as printed,
+**Status.** Yes for the sum as printed. With $C=1$ the sum is at least
+one for every real $x\ge4$.
 [[problems/primes/E0462/claims/1920_01_01_cramer|Cramér's prime-gap bound]]
-with
-[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|the Riemann hypothesis theorem]]
-gives a prime in the required window for all sufficiently large $x$,
-contributing one. For the sum over composites alone,
+gives the result for large $x$. The explicit threshold follows from
+[[../library/primes/carneiro_et_al_2017_fourier_optimization_prime_gaps/theorem_5|Carneiro, Milinovich and Soundararajan's Theorem 5]].
+Both bounds use the
+[[../library/primes/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/riemann_hypothesis|Riemann hypothesis proved by Alpöge]].
+
+In §9 of their
+[[../library/number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|1980 monograph]],
+Erdős and Graham explicitly sum over "all integers" in the window.
+Tao raises the possibility that they meant to exclude primes as in the
+first sum. The prime-gap argument gives no positive lower bound for that
+reading. For the sum over composites alone,
 [[problems/primes/E0462/claims/2026_11_14_mori|Ryota Mori]] and
 [[problems/primes/E0462/claims/2026_11_20_lixiang90|lixiang90]] claim a
 positive lower bound for a suitable fixed $C$.
@@ -77,6 +85,12 @@ supply the Riemann hypothesis in Lean for their composite bounds.
 takes it as a premise for the sum including primes.
 
 ## Current assessment
+
+**The sum including primes.** For $x\ge4$, Theorem 5 gives a prime $q$
+in $[x,x+(22/25)\sqrt x\log x]$. Since $\log x\ge\log 4>22/25$, this
+interval lies in the window with $C=1$. Even if $q=x$, the sum counts
+its term $p(q)/q=1$. The other terms are nonnegative. This argument
+gives no positive lower bound for the contribution from composites.
 
 **Composite bounds for every large start.** Let $\mu_C(x)$ be the sum
 in the question restricted to composites. The following bounds are

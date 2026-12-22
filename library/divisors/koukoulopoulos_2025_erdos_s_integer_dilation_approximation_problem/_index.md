@@ -26,7 +26,7 @@ theorem, bounding the sum of f(a)/a over a primitive set in a range
 Dimitris Koukoulopoulos, Youness Lamzouri, Jared Duker Lichtman, Erdős's integer
 dilation approximation problem and GCD graphs. arXiv:2502.09539v1 (13 February
 2025); labels and pages on the result pages are those of this version. The
-arXiv record names arXiv's non-exclusive distribution license
+arXiv record, read 2026-09-23, names arXiv's non-exclusive distribution license
 (arXiv:2502.09539), every other right reserved.
 
 The authors resolve Erdos's integer dilation approximation problem from 1948 in
@@ -53,6 +53,17 @@ the paper does not treat the other assertion of #143, the convergence of
 sum_{x in A} 1/(x log x).
 
 Source: <https://arxiv.org/abs/2502.09539v1>.
+
+**Read depth.** Proof verified for Theorem 1 through §11, including
+Theorem 4.1 and Corollary 4.2, with the independent derivations in
+part B of the
+[[../wiki/problems/divisors/E0143/claims/evidence/verify/whole_claim/report|review]]
+and the maximality qualification in the
+[[../wiki/problems/divisors/E0143/claims/evidence/verify/whole_claim/grade|grade]].
+The printed estimate for the product on p. 38 fails. The right side
+needs its own denominator scale from (8.15). Theorem 1's result page
+gives the counterexamples, corrections and scope of the outside inputs.
+The historical discussion and further questions are outside this check.
 
 **Bears on.** [[../wiki/problems/divisors/E0143/_index|#143]]
 

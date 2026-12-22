@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T14:38:22Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # problems/discrepancy/E0995/claims
@@ -17,10 +17,9 @@ updated: 2026-12-20T02:33:13Z
 $2^{2^j}$ to every prescribed positive scale $o(N\sqrt{\log N})$,
 including $N\sqrt{\log\log N}$.
 
-[[problems/discrepancy/E0995/claims/2026_04_20_ho|2026_04_20_ho]]: Ho's p=2 construction disproves the lacunary L2 little-o example in
-Problem 995. The whole specialization and its consequence have an
-independently reviewed proof and a separate passing grade; broader
-source claims are outside the reviewed scope. Project acceptance is pending.
+[[problems/discrepancy/E0995/claims/2026_04_20_ho|2026_04_20_ho]]: Ho's Theorem 1.6 at $p=2$ gives a mean-zero $L^2$ function and a lacunary
+sequence for which the sums fail to be $o(N\sqrt{\log\log N})$ almost
+everywhere.
 
 [[problems/discrepancy/E0995/claims/2026_12_05_leung|2026_12_05_leung]]: Mira Leung claims a centered lacunary counterexample to the proposed
 almost-everywhere little-o bound.

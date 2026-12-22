@@ -7,7 +7,7 @@ desc: |
   chromatic number greater than 4.0007, certified by a rational dual solution
   of a linear program.
 created: 2026-10-08T15:47:00Z
-updated: 2026-10-08T15:47:00Z
+updated: 2026-12-22T04:15:29Z
 ---
 
 ***
@@ -16,11 +16,14 @@ updated: 2026-10-08T15:47:00Z
 independence ratio below 1/4*, arXiv:2606.28157v1 (26 June 2026), the version
 named on the [[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/_index|source card]]. A preprint.
 
-**Read depth.** Claims checked: the statement, the definitions of Section 3
-(p. 4), the coordinates of the added points (p. 5) and the account of the
-certificate (p. 6) were read clause by clause on the print. The rational
-certificate, which the paper places in its supplementary material, was not
-checked here. Nothing here is independently reviewed.
+**Read depth.** Proof verified for Lemma 1. The statement, definitions
+(p. 4), coordinates (p. 5) and certificate description (p. 6) were read
+on the print. The
+[[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/verify/quarter/report|independent review]]
+of 22 December 2026 checked the supplied passages and verified the
+numerical certificate in two ways. The
+[[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/verify/quarter/grade|grade]]
+accepts the **refutation-failed** verdict for this lemma and calculation.
 
 ## Statement
 
@@ -53,7 +56,7 @@ Both $p$ and $q$ have degree $1$, each adjacent only to the vertex $v_3$ (p. 6).
 
 **Lemma 1** (p. 6). $\chi_{gf}(G_{29})>4.0007$.
 
-## Proof pointer
+## Certificate
 
 A computer certificate: a rational feasible solution of the dual of the
 linear program defining $\chi_{gf}(G_{29})$, given in the authors'
@@ -64,6 +67,45 @@ optimal and does not determine $\chi_{gf}(G_{29})$; that dual program has
 authors' computational resources (p. 6). $G_{27}$ lies in the Moser lattice,
 and by Dúcz's arXiv:2606.12325 no graph in that lattice has
 $\chi_{gf}>4$ (p. 5), so $G_{29}$ does not lie in it.
+
+## Verification
+
+Index the vertices by $p,q,v_1,\ldots,v_{27}$ starting at zero.
+The $v_i$ are the ordered points in Definition 2 of
+[Matolcsi et al., v4](https://arxiv.org/abs/2311.10069v4), p. 8.
+The paper's list of new congruences on p. 6 concerns the comparisons
+that can affect the coloring. The two new unit pairs are congruent too.
+Their aggregates vanish because no independent set contains either pair.
+
+For an independent set $I$ let $e_I=[p\in I]$. A row comparing
+isometric subsets $L_j,R_j$ has coefficient
+$C_{jI}=[L_j\subseteq I]-[R_j\subseteq I]$. If $x_I$ are the coloring
+weights then $Cx=0$ and $ex\ge1$. The common singleton aggregate can
+be scaled down to one without increasing the total weight, so this
+also gives the regular formulation of Matolcsi et al.
+
+For $N=4000716307$, $D=1000000018$ and the signed integers $y_j$ in
+the [certificate](evidence/assets/quarter/data/CertificateData.lean.txt),
+the two
+[[discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/_index|exact calculations]]
+give
+
+$$
+s_I=D-Ne_I+\sum_j y_j C_{jI}\ge0
+$$
+
+for all 498,168 independent sets, including the empty set. Both
+calculations check the 16,859 comparisons by pairwise distances.
+The independent one also reconstructs the 27 base points from the
+printed table and checks that the rows impose all the congruence
+equalities. The sole zero slack occurs at mask $287928988$, which
+omits $p$. The least slack on a set containing $p$ is $13$.
+
+Multiplying by the weights and summing cancels the comparisons, so
+$D\sum_I x_I\ge N ex\ge N$. Thus $\chi_{gf}(G_{29})\ge N/D>4.0007$,
+since $10000N-40007D=162349874$. This is a feasibility certificate.
+The optimum and the description of the optimal face for $G_{27}$
+were outside the review.
 
 ## Bears on
 

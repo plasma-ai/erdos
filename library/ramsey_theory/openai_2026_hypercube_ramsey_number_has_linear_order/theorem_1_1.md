@@ -2,12 +2,11 @@
 name: ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/theorem_1_1
 title: "Theorem 1.1: R(Q_n) ≤ C 2^n for an absolute constant C"
 desc: |
-  The linear upper bound for the two-color Ramsey number of the hypercube,
-  claimed by the OpenAI release through a contradiction along a counterexample
-  sequence, discrepancy reductions and a patch tiling closed by Hall
-  matchings; the claimed resolution of Problem 181.
+  OpenAI's Theorem 1.1 bounds the two-color Ramsey number of the
+  $n$-dimensional cube by $C2^n$ with a single positive constant
+  for every $n\ge0$. Yao Xu proved the bound in Lean.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-07T20:53:40Z
+updated: 2026-12-22T04:33:25Z
 ---
 
 ***
@@ -31,7 +30,7 @@ The manuscript states that the theorem "gives no numerical value for $C$ and
 does not determine whether $R(Q_n)/2^n$ converges or what its limiting value
 would be" (p. 2), and records beside it the two-block lower bound
 $R(Q_n)\ge3\cdot2^{n-1}-1$ for $n\ge1$, so that, the manuscript concludes,
-the claimed theorem would determine the order of growth
+the theorem determines the order of growth
 $R(Q_n)=\Theta(2^n)$. Two consequences are drawn in Section 1.1: for a
 subgraph $H$ of $Q_d$ with $2^d\le A|V(H)|$ for a fixed $A\ge1$,
 monotonicity gives $R(H)\le CA|V(H)|$; and for integers $d\ge0$, $k\ge1$
@@ -57,7 +56,10 @@ Corollary 11.4, Corollary 12.1, Proposition 13.3, Lemma 15.1, Proposition
 15.4, Proposition 18.4, Proposition 18.5 and Lemma 18.6 were read clause by
 clause. The proof, which runs through Sections 2--18 (about 155 pages), was
 read for its structure only, as summarized below, and no step was checked.
-Nothing here is independently reviewed.
+The
+[[ramsey_theory/xu_2026_hypercube_ramsey_number_has_linear_order_lean_4/erdos_181|verified Lean proof]]
+covers the upper bound in Theorem 1.1. The written argument and
+the separate consequences in Section 1.1 were outside its scope.
 
 ## Proof pointer
 
@@ -174,10 +176,8 @@ comparison with a bounded-jump exponential estimate proved in Section 3.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0181/_index|Problem 181]]: the theorem is a
-  claimed resolution: $R(Q_n)\le C2^n$ for all $n\ge0$ with an absolute $C$,
-  the problem's statement $R(Q_n)\ll2^n$. With the two-block lower bound the
-  manuscript records, the claim gives $R(Q_n)=\Theta(2^n)$; it gives no value
-  of $C$ and leaves open whether $R(Q_n)/2^n$ converges. The manuscript does
-  not name the problem number. Unverified here; the page's status rests on
-  acceptance evidence.
+- The bound $R(Q_n)\le C2^n$ for all $n\ge0$ with an absolute $C$
+  resolves [[../wiki/problems/ramsey_theory/E0181/_index|Problem 181]].
+  Together with the two-block lower bound it gives $R(Q_n)=\Theta(2^n)$.
+  It gives no value of $C$ and leaves open whether $R(Q_n)/2^n$
+  converges. The manuscript does not name the problem number.

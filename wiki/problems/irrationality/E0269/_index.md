@@ -9,8 +9,9 @@ tags:
 - Irrationality
 status: claimed
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T04:44:24Z
+updated: 2026-12-22T06:38:29Z
 ---
 
 # Problem 269
@@ -32,10 +33,12 @@ $$
 where $[a_1,\ldots,a_n]$ is the lowest common multiple of $a_1,\ldots,a_n$,
 irrational?
 
-**Status.** Claimed: a pending Lean proof submitted to Conjectures.io under the
-handle JenW1N
-([[problems/irrationality/E0269/claims/2026_11_20_jenw1n|its claim page]])
-claims the answer yes; the proof was not public when read on 2026-11-25.
+**Status.** Claimed. The
+[[problems/irrationality/E0269/claims/2026_11_20_jenw1n|JenW1N submission]]
+claims a positive answer for every allowed $P$. The proof was unavailable
+when read on 25 November 2026. For exactly two primes,
+[[problems/irrationality/E0269/claims/2026_06_26_fan|Steve Fan's accepted proof]]
+gives the stronger conclusion of transcendence.
 
 **Source.** [erdosproblems.com/269](https://www.erdosproblems.com/269), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #269,
@@ -51,17 +54,17 @@ https://www.erdosproblems.com/269.
 
 ## Current assessment
 
-Steve Fan posted a proof in the problem's thread on 26 June 2026 that the sum
-is transcendental for every two-prime set $P=\{p,q\}$; it is a pending
-partial claim on
-[[problems/irrationality/E0269/claims/2026_06_26_fan|its claim page]]. The
-[[research/smooth_lcm_series/_index|two-prime factorization]] gives a
-complete author-recorded deduction of the same conclusion, using
-Bugeaud–Laurent, arXiv:2203.12901v1, Theorem 1.1. The
-numbered theorem's normalization and hypotheses have been checked in the primary
-TeX; its proof has not been independently examined. Repeated running-lcm values
-are retained in the sum. This answers only the two-prime case and does not
-determine the question for larger finite prime sets.
+For $P=\{p,q\}$ with $p<q$, Fan's proof of 26 June 2026 factors the sum,
+keeping the term for $1$ and every repetition of the running lcm. The
+[[problems/irrationality/E0269/claims/evidence/verify/two_primes/_index|written review]]
+restricts the post's reflection formula to irrational slopes. The two
+slopes here are irrational by unique factorization. At the smaller one,
+$\log p/\log q$, the proof uses
+[[../library/irrationality/bugeaud_2022_transcendence_continued_fraction_hecke_mahler/theorem_1_1|Bugeaud and Laurent's Theorem 1.1]]
+at zero intercept. The readers checked the statement and its application.
+They did not examine the theorem's proof. Plasma AI's separate
+[[research/smooth_lcm_series/_index|two-prime calculation]] has
+author-recorded standing. Neither deduction covers three or more primes.
 
 Conjectures.io's record states that its kernel accepted, on 20 November 2026 on
 Lean `v4.35.0-rc2`, a Lean proof submitted under the handle JenW1N against a

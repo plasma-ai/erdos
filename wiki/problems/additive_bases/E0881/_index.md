@@ -8,10 +8,10 @@ desc: |
 tags:
 - Number theory
 - Additive bases
-status: claimed
+status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 881
@@ -33,50 +33,60 @@ of order $k+1$?
 a set $A\subseteq\mathbb N$ an additive basis of order $r$ when "all
 sufficiently large integers are the sum of at most $r$ integers from $A$". The
 page reads the question with that definition, at order $k$ in the hypothesis and
-at order $k+1$ in the conclusion. Counting sums of exactly $k$ elements gives a
-different question, the reading of formal-conjectures (`erdos_881`) and of
-Svyable's manuscript, whose set $A=C\cup\{1\}$ with
-$C\subset\{2,3,\ldots\}$ does not contain $0$, so shorter sums cannot be
-padded to $k$ terms (the
-[[../library/additive_bases/svyable_2026_infinite_deletions_strongly_minimal_additive_bases/_index|source card]]
-records the definition, p. 2, and the construction, pp. 3--11). The two
-readings differ: the odd numbers are a basis of order $2$
-with at most two summands but not with exactly two. So neither the
-manuscript's minimality hypothesis (no infinite deletion is a basis with
-exactly $k$ summands) nor its conclusion (no infinite deletion is a basis with
-exactly $k+1$ summands) carries over to the reading with at most $k$ and at
-most $k+1$ summands, and its counterexample settles no instance of the
-question as this page reads it. The exactly-$k$ reading is a variant, which
-this page sets aside.
+at order $k+1$ in the conclusion.
 
-**Status.**
+The formal-conjectures statement `erdos_881` and
+[[../library/additive_bases/svyable_2026_infinite_deletions_strongly_minimal_additive_bases/_index|Svyable's manuscript]]
+use exactly the indicated number of summands. The two conventions can
+differ for a given set. For example, the odd numbers form a basis with
+at most two summands, but their exact two-term sums miss every odd
+integer. Svyable's proposed set $A=C\cup\{1\}$ with
+$C\subset\{2,3,\ldots\}$ (pp. 3–11) does not contain zero, so one
+cannot pad shorter sums with zeros in that set.
+
+**Status.** No.
 [[problems/additive_bases/E0881/claims/2026_12_01_guillabert_camelo|Guillabert and Camelo]]
-claim a counterexample at order 17.
+give a basis of order 17 for which every infinite deletion leaves
+infinitely many integers unrepresentable even with at most 18 summands.
 [[problems/additive_bases/E0881/claims/2026_12_07_yan|Yan]]
-claims counterexamples for every $k\ge3$. Both cover sums of at most the
-indicated number of terms.
+claims counterexamples for every $k\ge3$.
 
 **Source.** [erdosproblems.com/881](https://www.erdosproblems.com/881), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #881,
 https://www.erdosproblems.com/881.
 
-**Formalization.** The exact-term statement in
+**Formalization.**
+[[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/_index|Guillabert's Lean development]]
+disproves the exact-term statement of
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/881.lean)
-is the subject of
-[Guillabert's Lean development](https://github.com/max-otc/crx-erdos-881).
-The passage to shorter sums is given on paper.
+and gives an order-17 counterexample containing zero. The passage to
+shorter sums uses the argument below.
 
 ## Current assessment
 
-Guillabert and Camelo's proposed basis contains zero. Each nonzero $a$ has
-a distinct integer missing from the 18-term sums after removal of $a$. If
-infinitely many elements are removed, even restoring zero to pad shorter
-sums leaves all those integers missing. Yan works directly with positive
-integers. In each infinite deletion just three of the removed elements
-already account for infinitely many missed integers.
+The
+[[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/corollary_1_2|order-17 counterexample]]
+is a set $A$ containing zero whose exact 17-term sums cover every
+sufficiently large integer. For any infinite $B\subseteq A$, the set
+$B'=B\setminus\{0\}$ is still infinite. The exact 18-term sums from
+$A\setminus B'$ miss infinitely many integers. Since this remainder
+contains zero, every sum of at most 18 elements of $A\setminus B$ can
+be padded to such an exact sum. Thus $A\setminus B$ fails at both
+orders 18 and 17 under the at-most convention. The failure at order 17
+gives the required minimality.
 
-The assessment covers the two preprints and the order-17 Lean statements.
-It includes no independent proof review, Lean replay or comprehensive search.
+If the natural numbers start at one, use $A\setminus\{0\}$ instead.
+Dropping zero terms preserves the representations of positive integers,
+and an infinite deletion from this set also gives one from $A$ by
+deleting zero as well.
+
+More generally, the
+[[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/evidence/verify/statement_fidelity/report|translation argument]]
+applies to any exact-term counterexample. Subtracting its least element
+$m$ preserves infinite deletions and shifts all exact $r$-term sums by
+$-rm$, even if $m$ was deleted. This preserves eventual coverage at
+each fixed order. The translated set contains zero, so the same padding
+argument applies.
 
 ## Known Results
 
@@ -92,10 +102,13 @@ This argument by Plasma AI covers only order one. At order two Yan (p. 2)
 attributes the positive result for exact sums to Bruce Lee and explains
 the passage to shorter sums via Lemma 2.1. That case was not checked here.
 
-[[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/corollary_1_2|Corollary 1.2 of Guillabert and Camelo]]
-states the order-17 obstruction in both conventions.
+[[../library/additive_bases/guillabert_camelo_2026_erdos_problem_881_negative_answer_order_17/theorem_1_1|Theorem 1.1 of Guillabert and Camelo]]
+claims a distinct missed integer for each single nonzero element removed.
+The negative answer needs only the obstruction for infinite deletions.
 [[../library/additive_bases/yan_2026_infinite_deletions_asymptotic_bases/theorem_1_1|Yan's Theorem 1.1]]
-claims the stronger three-element obstruction at every order from three on.
+claims a basis at every order $k\ge3$ such that each infinite subset
+contains three elements whose removal alone leaves infinitely many
+integers outside the sums of at most $k+1$ terms.
 [[problems/additive_bases/E0881/claims/2026_05_03_svyable|Svyable's manuscript]]
 concerns the exact-term variant. Its claim page records the convention gap
 and the objections reported in the forum.

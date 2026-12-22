@@ -7,7 +7,7 @@ desc: |
   sorted angles arccos x_i have angular span at most pi(1 + eta)L over the
   ceiling of (1 + epsilon)n.
 created: 2026-10-08T17:47:40Z
-updated: 2026-10-08T17:47:40Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -19,8 +19,10 @@ manuscript dated 29 April 2026, no author byline,
 [[polynomials/anon_2026_bernstein_density_proof_erdos_s_robust/_index|source card]].
 An unrefereed manuscript.
 
-**Read depth.** Claims checked: the statement, its setting and the proof
-(pp. 7-8) were read on the print. Nothing here is independently reviewed.
+**Read depth.** Claims checked against the print on pp. 7–8. The
+[[../wiki/problems/polynomials/E1133/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks the block count in the reconstruction of Theorem 1.1, including
+rounding the scale up and omitting an incomplete final block.
 
 ## Setting
 

@@ -4,15 +4,16 @@ title: Problem 1199
 desc: |
   Asks whether every two-coloring of $\mathbb{N}$ admits an infinite set whose
   pairwise sums, doubles included, share one color (Owings's question).
-  erdosproblems.com listed it as open, the analogue for three colors is false,
-  and a proof for two colors is claimed.
+  Huang, Lian, Shao, Xiao, Xu and Zhang's theorem, formalized by Mira Leung,
+  gives an affirmative answer. Hindman disproved the three-color version.
 tags:
 - Additive combinatorics
 - Ramsey theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:30:28Z
+updated: 2026-12-22T00:51:06Z
 ---
 
 # Problem 1199
@@ -48,34 +49,12 @@ question is $r=2$, and the answer is no for every $r\ge3$ ([Hi79], p. 19: "It is
 shown in section 2 that the answer is 'no' if $r\ge3$"). The erdosproblems.com
 source key is [Er80, p. 104].
 
-**Status.** Claimed: for two colors in general, a preprint of Huang, Lian, Shao,
-Xiao, Xu and Zhang ([HLSXXZ26], arXiv:2607.17333, v3 of 29 July 2026) claims an
-affirmative answer (its Theorem 1.1). HongJin HE and Mira Leung each claim a
-Lean proof of this result, including the doubles. The
-[[problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|claim page]]
-records both formalizations.
-
-For three or more colors the answer is no. Hindman [Hi79] (J. Combin. Theory
-Ser. A 27 (1979), 19--32, refereed) constructed a three-cell partition with no
-infinite $A$ having $A+A$ monochromatic
-([[../library/ramsey_theory/hindman_1979_partitions_sums_integers_repetition/theorem_2_4|Theorem 2.4]],
-p. 21, with its proof on pp. 21--23, followed below). The result rests on the
-paper, to which erdosproblems.com, [LeWi24], [HLSXXZ26] and Erdős's 1977 and
-1980 surveys all attribute it. An external Lean file behind the
-formal-conjectures variant records a different explicit three-coloring, which is
-checked below by an elementary argument. The three-color Theorem 2.4, which
-erdosproblems.com credits, answers a variant and settles no instance of the
-two-color question, so it has no claim page.
-
-For two colors, the paper itself settles only the admissible partitions. These
-are the partitions with a class containing, for a fixed difference $d$,
-arbitrarily long arithmetic progressions $\{x+kd:0\le k\le n\}$ that start at an
-even integer $x$
-([[../library/ramsey_theory/hindman_1979_partitions_sums_integers_repetition/corollary_2_10|Corollary 2.10]],
-p. 27). This result is recorded as an accepted partial claim on
-[[problems/ramsey_theory/E1199/claims/1979_07_01_hindman|its claim page]]. The
-paper closes its § 2 with the conjecture that the restriction can be removed (p.
-28).
+**Status.** Yes. Mira Leung formalized
+[[problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|the theorem of Huang, Lian, Shao, Xiao, Xu and Zhang]]
+in Lean. It gives an infinite $A$ whose sums all have one color,
+including every double $2a$. Two is the largest number of colors for
+which this always holds, by
+[[../library/ramsey_theory/hindman_1979_partitions_sums_integers_repetition/theorem_2_4|Hindman's three-color counterexample]].
 
 **Source.** [erdosproblems.com/1199](https://www.erdosproblems.com/1199),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -158,19 +137,29 @@ at a fixed commit; its docstring attributes the three-color failure to Hindman
 [Hi79]. That external file (4,950 bytes; `import Mathlib`; no `sorry`, no
 `axiom` declaration, no `#print axioms` line) defines `logColor n` as
 $\lfloor3\log n/\log4\rfloor\bmod3$ and proves the variant; the argument is
-checked below. The community database of 9 September 2026 records the problem
-open (last changed 4 April 2026), the statement formalized since 4 May 2026, no
-formal proof and an OEIS entry marked "possible". The two-color theorem is
-the target of separate Lean projects by
-[[../library/ramsey_theory/he_2026_erdos_lean/erdos_1199|HE]]
-and
-[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1199|Leung]].
+checked below. The community database of 9 September 2026 listed the
+problem as open (last changed 4 April 2026), the statement as formalized
+since 4 May 2026 and an OEIS entry as "possible". It listed no formal
+proof. The two-color theorem is the target of separate Lean projects by
+[[../library/ramsey_theory/he_2026_erdos_lean/erdos_1199|HongJin HE]]
+and [[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1199|Mira Leung]].
 
 ## Current assessment
 
-**The question (the erdosproblems.com formulation).** The statement above; OPEN,
-with the erdosproblems.com note that no finite computation can settle it; no
-last-edited date. The commentary attributes the conjecture to Owings [Ow74],
+**Two colors.** Huang, Lian, Shao, Xiao, Xu and Zhang's
+[[../library/ramsey_theory/huang_2026_affirmative_answer_owings_sumset_question/theorem_1_1|Theorem 1.1]]
+removes the admissibility restriction in
+[[problems/ramsey_theory/E1199/claims/1979_07_01_hindman|Hindman's two-color theorem]].
+The argument uses topological dynamics and ultrafilters. A coloring with
+no monochromatic $A+A$ for any infinite $A$ would yield a second such
+coloring with a thick color class. That class contains arbitrarily long
+intervals, hence arbitrarily long progressions of difference one starting
+at an even integer. The second coloring is therefore admissible, a
+contradiction.
+
+**The question (the erdosproblems.com formulation).** Bloom's catalog
+labeled the problem OPEN and noted that no finite computation can settle
+it. The commentary attributes the conjecture to Owings [Ow74],
 reports that Hindman [Hi79] showed it false for three colors, and notes that
 once the doubles $2a$, $a\in A$, are left out, Hindman's theorem gives a
 positive answer (Problem 532). The thread: on 11 April 2026 a commenter proposed
@@ -269,7 +258,7 @@ on [Hi79], p. 19, as Hindman's example that the 1974 theorem fails "if one
 allows so much as a single repetition", there defeating a pattern that contains
 both $x$ and $2x$.
 
-**Two colors: the known results.**
+**Earlier results for two colors.**
 [[../library/ramsey_theory/hindman_1979_partitions_sums_integers_repetition/corollary_2_10|Corollary 2.10]]
 of [Hi79] (p. 27; an accepted partial claim on
 [[problems/ramsey_theory/E1199/claims/1979_07_01_hindman|its claim page]]): "Let
@@ -304,35 +293,21 @@ abelian groups) are context, not the problem. Erdős's own density strengthening
 of Hindman's theorem appears on [Er77c], pp. 57--58, and [Er80], p. 105, next to
 the Owings passages.
 
-**The 2026 claim (pending, recorded on its claim page).**
-[[../library/ramsey_theory/huang_2026_affirmative_answer_owings_sumset_question/theorem_1_1|Theorem 1.1]]
-of [HLSXXZ26] (p. 2): "Let $\mathbb{N}=C_1\sqcup C_2$. Then there exist
-$i\in\{1,2\}$ and an infinite $B\subseteq\mathbb{N}$ such that
-$B+B\subseteq C_i$." This is the same statement as the erdosproblems.com
-question, with a two-cell partition in place of a 2-coloring and $B+B$ in place
-of $A+A$. The preprint's Theorem 1.6 (p. 4) claims the weighted form,
+**Scope of the two-color theorem.** In
+[[../library/extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_1199|Leung's formalization]]
+every sum of two elements of $A$ has the color of $2a$ for any fixed
+$a\in A$. The two color classes therefore give the partition in Theorem
+1.1 of [HLSXXZ26] (p. 2), with $A+A$ in one cell. A coloring of the
+positive integers extends arbitrarily at zero. Discarding zero from
+the infinite witness only removes sums, so the theorem works with
+either convention for $\mathbb N$. HongJin HE's `erdos_1199_pos`
+explicitly requires a set of positive integers.
+
+The preprint's Theorem 1.6 (p. 4) claims the weighted form,
 $(m+\ell)B\cup\{mx+\ell y:x,y\in B,x<y\}$ monochromatic for every
 $m,\ell\in\mathbb{N}$, and its Section 5.3 (p. 35) claims that the three-fold
-version ($B+B+B$ monochromatic) fails for some two-coloring. The route, named
-from the abstract's key words and Section 2, is topological dynamics and
-ultrafilters; the proof of Theorem 1.1 (Section 3, pp. 14--19) argues by
-contradiction from the hypothesis that no infinite $B$ has $B+B$ monochromatic,
-builds a coloring with a thick color class and applies Hindman's
-admissible-partition theorem (Corollary 2.10 of [Hi79]). No step of the argument
-has been checked for this corpus; the preprint was posted 19 July 2026 (v1) and
-revised to v3 on 29 July 2026 with the comment "we resolve the weighted form of
-Owings's sumset question completely". Acceptance evidence recorded on
-2026-09-18: none. No journal record (a Crossref bibliographic query for the
-title found none), no citing paper (Semantic Scholar's citation list is empty),
-no erdosproblems.com adoption (label OPEN; the thread's report of 1 August 2026
-unanswered), no independent review found, and the community database of 9
-September 2026 records the problem open.
-
-HE's prize submission of 18 September and Leung's Palomar registration of
-9 December 2026 each describe a formalization of Theorem 1.1. HE explicitly
-requires a positive set in one version. Leung allows zero, which can be
-discarded without changing the conclusion. The statements and final proof
-steps were read, with no build or kernel replay here.
+version ($B+B+B$ monochromatic) fails for some two-coloring. Leung's
+theorem concerns only two summands with $m=\ell=1$.
 
 **Search scope (2026-09-18 UTC).** None of the routes below found a
 refereed proof or disproof of the two-color statement, a review of the
@@ -357,13 +332,9 @@ preprint, or a second proof.
 Not searched: MathSciNet, Google Scholar, X. Not held: the Kousek--Radić paper
 and the Hindman--Strauss survey that [HLSXXZ26] cites.
 
-**Remaining gaps.** (1) The 2026 claim is unreviewed; its acceptance would move
-its claim page to `accepted` and the standing with it. (2) The column of [Ow74]
-prints no solution, and whether the Monthly later printed one is not
-established. The proof of Hindman's Theorem 2.4 is followed above and the proof
-of Theorem 2.9 is not checked; the three-coloring checked above is the Lean
-file's, not Hindman's. (3) None of the Lean proofs was built here. (4) The
-surveys' display (1), $A_1(x)<cx^{1/2}$, is not printed in [Hi79]: the published
+**Historical questions.** The column of [Ow74] prints no solution, and
+whether the Monthly later printed one is not established. The surveys'
+display (1), $A_1(x)<cx^{1/2}$, is not printed in [Hi79]. The published
 construction has the sharper count $A_0(t)<(\log_2t)^2$ (p. 23), and p. 21
 mentions an earlier example with a density-zero cell without giving it; which
 example display (1) describes is not settled.

@@ -10,7 +10,7 @@ tags:
 status: claimed
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 538
@@ -45,21 +45,16 @@ erdosproblems.com cites [Er73] as its only source. Erdős's 1973 wording is the
 same hypothesis for a sequence $a_1<\cdots<a_k\le n$, with the conclusion (4.5),
 $\sum_{a_i\le n}1/a_i<c_1r\log n/\log\log n$ with an unspecified constant
 $c_1$, and the sentence "I do not know whether (4.5) can be improved"
-(printed p. 124). A bound with an unspecified constant is improved only by
-improving its order, so the source asks whether the order $\log n/\log\log n$
-for fixed $r$ is best possible; the change adds that reading, "for fixed $r$
-and up to a constant factor depending only on $r$". The formal-conjectures
-file reads the erdosproblems.com wording as the asymptotic size of the largest
-reciprocal sum over admissible sets, constant included (its main statement
-asks for a function to which that largest sum is asymptotically
-equivalent), and its maintainers judge the matching order
-$\Theta_r(\log N/\log\log N)$ not to answer it. Under the modified Statement,
-the pending claim on
+(printed p. 124). The unspecified constant suggests asking for the order in
+$n$ for fixed $r$, as in the modified Statement. Improving the explicit
+factor $r$ when $r$ varies would also improve (4.5). The formal-conjectures
+maintainers read "best possible upper bound" as asking for an asymptotic
+equivalent of the largest reciprocal sum, including its leading constant.
+They treat matching the order as a separate question (see Formalization).
+The construction on
 [[problems/integer_sequences/E0538/claims/2026_07_15_snyder|Snyder's claim page]]
-would answer the question with the order $\log N/\log\log N$; the asymptotic
-size with its constant, which the formal-conjectures file asks for, is a
-stronger variant that no claim answers, and the dependence of the bound on
-$r$ is a further question.
+answers the modified Statement. It is unclear whether that precision
+suffices for the original question.
 
 **Formulation.** The erdosproblems.com wording of 2026-09-18 (the page shows no
 last-edited date). A solution of $m=pa$ is a pair $(p,a)$ with $p$ prime and
@@ -67,20 +62,21 @@ $a\in A$; the hypothesis bounds, for every $m$, the number of such pairs by
 $r$. For $r=2$ the hypothesis is the one Ruzsa's construction satisfies on
 Problem 537.
 
-**Status.** Claimed: Colin Snyder's proof claim of 15 July 2026 on the
-erdosproblems.com tab, made with the AI system GPT 5.6, asserts that the order
-$\log N/\log\log N$ is sharp for every fixed $r$, with a matching construction
-and a Lean development. It is counted as a full claim by the claimant's own
-scope label on the tab, and no outside review has accepted it. Bloom's catalog
-labeled the problem OPEN (the page shows no last-edited date). The claim is
-recorded on
-[[problems/integer_sequences/E0538/claims/2026_07_15_snyder|its claim page]],
-pending and not accepted by erdosproblems.com. The formal-conjectures file
+**Status.** For every fixed $r\ge2$ the maximum reciprocal sum has order
+$\log N/\log\log N$. Colin Snyder's construction for $r=2$ gives a lower
+bound independent of $r$. Erdős's upper bound is proportional to $r$.
+The leading constant and the sharp dependence on $r$ remain open. The
+[[problems/integer_sequences/E0538/claims/evidence/verify/whole_claim/_index|written review and grade]]
+cover a reconstruction of the argument, including the upper bound.
+The [[problems/integer_sequences/E0538/claims/2026_07_15_snyder|claim page]]
+distinguishes this evidence from the linked Lean development.
+
+Bloom's catalog labeled the problem OPEN. The formal-conjectures file
 records the same matching-order statement as a solved variant pointing at that
 development. Its docstring says that this fixes the order but not the best
 possible upper bound erdosproblems.com asks for.
 
-The bound in hand is Erdős's display (4.5) of 1973:
+The historical upper bound is Erdős's display (4.5) of 1973:
 $\sum_{a_i\le n}1/a_i<c_1r\log n/\log\log n$. It comes from a double count of
 the products $pa_i\le n^2$ and Mertens's estimate for $\sum_{p\le n}1/p$. No
 published improvement, and no published lower construction of the same order,
@@ -171,7 +167,7 @@ for Problem 537, a set of positive density in $(n/2,n)$ with at most two
 solutions of $pa_i=m$; its reciprocal sum is bounded, so it says nothing
 about the order of the extremal sum.
 
-**A 2026 claim of sharpness (a pending full claim, not status).** The
+**Snyder's matching construction.** The
 tab's entry of 15 July 2026, a full-proof claim by Colin Snyder, whom the
 tab describes as using an AI system, GPT 5.6 (custom harness), asserts
 that the best possible bound
@@ -186,8 +182,8 @@ selected about $1/k^2$ of the layer, and a family selecting a proportion
 $\Omega(1/k)$, built from finite-field labels and an isotropy condition,
 supplies the missing factor $k$, which is the missing $\log\log N$; its
 notes say the upper bound was already known and the contribution is the
-construction. It links a web page on the claimant's site and a zip
-archive, on which this page does not draw. The claim page is
+construction. The reconstruction draws on the Star Fleet Math report
+and source archive as text. The claim page is
 [[problems/integer_sequences/E0538/claims/2026_07_15_snyder|2026_07_15_snyder]].
 The formal-conjectures variant above records the same matching-order
 statement and points at `Research/FinalMatchingOrder.lean` in the
@@ -196,18 +192,14 @@ repository `williamjblair/lean-proofs` (the file added 23 July 2026); that
 `Research.UpperAsymptotic` and proves `erdos538_matching_order` from their
 theorems `admissible_explicit_log_upper` and
 `exists_admissible_explicit_linear_log_baseline`; it contains no `sorry`.
-Nothing was built, the imported proofs are not assessed here, and no
-acceptance evidence beyond the claim and the collection's `research solved`
-tag was found. If the construction is right, the extremal reciprocal sum has
-order $\log N/\log\log N$ for every fixed $r$, and the question, read as
-its source reads it (the modified Statement), is answered; the constant that the
-formal-conjectures statement asks for and the dependence on $r$ stay open;
-the erdosproblems.com label and commentary do not record it, and the claim's
-thread held no comments on 2026-10-06.
+The written review covers the mathematics independently of the Lean
+sources. It checks the exclusion of totally isotropic extensions, the
+transfer to reciprocal weights and the representation cap across all
+layers. The claim's thread held no comments on 2026-10-06.
 
 **Search scope.** None of the routes below found a
 published improvement of (4.5), a published lower construction, or an
-acceptance of the 2026 claim.
+external acceptance of the 2026 claim.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab; the
   formal-conjectures file at the pinned commit; the community database
@@ -221,17 +213,11 @@ acceptance of the 2026 claim.
   zeros are weak).
 - The primary source at the page cited: [Er73] printed p. 124.
 
-Not searched: MathSciNet, zbMATH, Google Scholar, X; the claim's linked web
-page and archive.
+Not searched: MathSciNet, zbMATH, Google Scholar, X.
 
-**Remaining gaps.** (1) Nothing published beyond (4.5) is in hand, so there
-is nothing to compile; the question of the best constant, and even of the
-order, rests on a single unreviewed claim, whose claim page carries the
-pending standing. (2) The [Er73] card carries the result page and its
-Bears-on row for this problem; the display is quoted above with its printed
-locator. (3) Of the external Lean development only the top file is
-inspected; the proofs sit in its two imported modules, and nothing has been
-built.
+**Remaining gaps.** The fixed-cap order does not determine the exact
+maximum, a leading constant or matching dependence on a growing $r$.
+The linked Lean development has not been built or audited here.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

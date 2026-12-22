@@ -5,7 +5,7 @@ desc: |
   Gil Cañete's draft claims a Cantor normal form criterion for the
   countable exponents satisfying the partition relation.
 created: 2026-12-20T02:33:19Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T06:38:41Z
 ---
 
 ***
@@ -33,6 +33,15 @@ cases. The displayed `Erdos592.erdos_592` supplies the word lemma and
 the two negative constructions to the assembly theorem, leaving only
 countability as a hypothesis.
 
-**Read status.** Claims checked on 2026-12-20 against p. 1 and the Lean
-excerpts. The organization of the proof and passages in Sections 17 and 20
-were read. Neither the proof nor its computations were verified here.
+**Read status.** Proof partially verified for Theorem 1. The
+[[../wiki/problems/set_theory/E0592/claims/evidence/verify/whole_claim/report|review]]
+and [[../wiki/problems/set_theory/E0592/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 cover both implications, including the passage
+from the finite schedules to full order copies and from the negative
+patterns to an edge in every full copy. The independent check of
+Lemma 16 needs no outside input. The positive three-term cases use
+Lemma 6, whose check on the data of §20.1 is
+[[../wiki/problems/set_theory/E0592/claims/evidence/verify/whole_claim/_index|historical]].
+Its certificate is absent from the tree. Theorem 21 treats one and
+two terms without Lemma 6. Claims checked for the Lean excerpts on
+2026-12-20. The review does not cover the formalization.

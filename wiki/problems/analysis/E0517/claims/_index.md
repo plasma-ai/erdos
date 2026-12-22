@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T03:53:37Z
 ---
 
 # problems/analysis/E0517/claims
@@ -26,8 +26,8 @@ case of Problem 517, and the paper is refereed in Math. Z.
 $\sum_k1/n_k<\infty$ has no finite deficient value, so it takes every value
 infinitely often. The paper is refereed in Ann. Inst. Fourier.
 
-[[problems/analysis/E0517/claims/2026_12_07_jordan|2026_12_07_jordan]]: Jordan claims that every entire series with Fabry gaps takes each complex
-value infinitely often, including for infinite order and divergent
+[[problems/analysis/E0517/claims/2026_12_07_jordan|2026_12_07_jordan]]: Jordan proves that an entire function with Fabry gaps takes each
+complex value infinitely often, even for infinite order and divergent
 reciprocal exponent sum.
 
 ***

@@ -2,11 +2,11 @@
 name: distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/rational_bound
 title: "Erdos213.rational_bound"
 desc: |
-  Liu states in Lean that a single natural number strictly bounds the
+  Liu proves in Lean that a single natural number strictly bounds the
   sizes of all finite planar rational-distance sets with no three points
   on a line and no four on a circle.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T03:53:47Z
 ---
 
 ***
@@ -26,16 +26,29 @@ circle.
 ## Proof pointer
 
 Liu identifies the plane with $\mathbb C$ and applies `JSP197.bounded`
-to complex conjugation. In `JSP197/Bound.lean` the argument uses
-`Config.obstruction` and `finite_avoidance`. The README describes the
-conflict between a polynomial constraint on normalized sextuples, using
-OpenAI's `relativeJacobianBound`, and the existence in any sufficiently
-large set of a sextuple avoiding the constraint.
+to complex conjugation. Normalize six distinct points by sending the
+first three to $0,1,\infty$ by a Möbius transformation. The mutual
+distances of the five finite images are still rational, by the
+cross-ratio identities in `JSP197/Distances.lean`.
 
-**Read status.** Claims checked on 2026-12-20 against the definitions
-and statement in `Plane.lean`. The proof of this step and the application
-of the two inputs in `Bound.lean` were read for structure. No proof was
-verified or replayed here.
+Consider the three remaining coordinates and their conjugates. When
+these six values are distinct and avoid $0,1$, they lie in a common
+number field of degree at most two. In `JSP197/Bound.lean`, `descend`
+therefore applies the polynomial constraint of `Config.obstruction`
+to them. The constraint comes from a height estimate using OpenAI's
+`relativeJacobianBound` and a finiteness argument for rational traces.
+Multiplying the nonzero constraint polynomial by `distinctPoly` covers
+collisions and the values $0,1$ as well. But `finite_avoidance` gives
+six points avoiding the zero set of this product in every sufficiently
+large set in general position.
+
+**Read status.** Proof verified for `Erdos213.rational_bound`. The
+[[distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 includes the arithmetic and geometric inputs.
+The
+[[distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/evidence/verify/statement_fidelity/grade|graded statement review]]
+of that day confirms the strict uniform bound for finite sets and
+the two incidence restrictions.
 
 **Bears on.**
 

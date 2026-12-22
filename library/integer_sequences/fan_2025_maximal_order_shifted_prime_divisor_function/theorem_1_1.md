@@ -5,7 +5,7 @@ desc: |
   Proves the unconditional 0.6736 log 2 lower bound and the golden-ratio
   lower bound under GRH.
 created: 2026-09-05T08:30:00Z
-updated: 2026-11-25T05:48:45Z
+updated: 2026-12-22T05:02:36Z
 ---
 
 ***
@@ -209,6 +209,17 @@ pages; standard prime-number-theorem and divisor estimates are displayed
 above. All representation, concentration, exceptional-conductor deletion,
 entropy, parameter optimization, and final asymptotic translations within
 Fan--Pollack are reconstructed.
+
+**Read depth.** Claims checked for the unconditional bound used in
+Problem 345, Theorem 1 (4), p. 3 in *Integers* 26A (2026), A9.
+Its statement and application
+were checked in the
+[[../wiki/problems/additive_bases/E0345/claims/evidence/verify/whole_claim/report|review]]
+of [[additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/theorem_1_1|the threshold theorem]].
+For [[../wiki/problems/additive_bases/E0345/_index|Problem 345]]
+the margin $0.6736\log 2>9/20$ suffices along an unbounded sequence.
+The argument needs neither a positive density of such $n$ nor the
+second bound.
 
 **Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]
 (not directly: the unconditional bound is the input to the

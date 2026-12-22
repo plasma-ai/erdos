@@ -2,11 +2,11 @@
 name: extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_620
 title: "Erdos620.erdos_620: the Erdős–Rogers function for triangles"
 desc: |
-  Mira Leung's Lean development claims that the largest triangle-free induced
+  Mira Leung's Lean development proves that the largest triangle-free induced
   subgraph guaranteed in a $K_4$-free graph on $n$ vertices has order
   $\sqrt{n\log n}$.
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 ***
@@ -34,17 +34,36 @@ $$
 `Upper.erdos_620_upper` from `UpperAssembly.lean` to a single graph at
 each large order, and `erdos_620_lower` to every such graph. The former
 adapts the construction of Morris, Sahasrabudhe and Verstraëte
-([arXiv:2607.16118](https://arxiv.org/abs/2607.16118v1)). The latter uses
-the `AEKS` modules' treatment of the $r=4$ case of
-[[extremal_graph_theory/openai_2026_logarithmic_independence_bound_clique_free_graphs/theorem_1_1|OpenAI's logarithmic independence bound]].
+([arXiv:2607.16118](https://arxiv.org/abs/2607.16118v1)). For the latter,
+`Erdos620/AEKSIndSet.lean` takes $\Delta=\sqrt{n\log n}$. A vertex of
+degree at least $\Delta$ has a triangle-free neighborhood. Otherwise
+the maximum-degree estimate in
+[[extremal_graph_theory/openai_2026_logarithmic_independence_bound_clique_free_graphs/proposition_6_1|OpenAI's Proposition 6.1]],
+proved in the development for $r=4$, gives an independent set of size
+at least a constant times $n\log\Delta/\Delta$, of order $\sqrt{n\log n}$.
 
-**Read status.** Claims checked on 20 December 2026. The definitions,
-theorem and assembly of the two estimates were read, along with the upper
-bound statement. The proofs of the estimates were not checked and the
-development was not built or replayed here.
+**Read status.** Proof verified for `Erdos620.erdos_620` on 22 December
+2026 UTC. The first comparison, against `Challenge.lean` in the
+[registered archive](evidence/assets/erdos_620_formalization.tar.gz),
+failed on one of 1,242 statement constants. Comparator accepted the
+solution and the kernel replayed its proof, but the challenge left
+`Erdos620.erdos_620.answer` as `sorry`. The theorem type alone did not
+specify a rate.
+
+The [corpus statement](evidence/assets/comparator/Challenge.lean) defines
+the answer as `fun n => Real.sqrt ((n : ℝ) * Real.log n)`. With Leung's
+solution unchanged, Comparator accepted the target and the
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/replay_receipt_3|kernel replay]]
+checked 22,356 proof constants. All 1,888 statement constants matched.
+The independent
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/statement_fidelity_3/report|statement review]]
+and its
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/statement_fidelity_3/grade|grade]]
+confirm that the comparison statement gives the two-sided estimate for
+the induced-subgraph function.
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0620/_index|Problem 620]] asks for
-  this order. The formalization treats $s=3$ of the preprint's claim for
-  every fixed $s\ge2$.
+- This answers [[../wiki/problems/extremal_graph_theory/E0620/_index|Problem 620]]
+  in full. The formalization treats only $s=3$ of the preprint's claim
+  for every fixed $s\ge2$.

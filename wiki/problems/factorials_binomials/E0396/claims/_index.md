@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T06:44:10Z
 ---
 
 # problems/factorials_binomials/E0396/claims
@@ -34,20 +34,21 @@ A375077 are the least $n$ with $n(n-1)\cdots(n-k)\mid\binom{2n}{n}$ for $k=6$
 and $k=7$. So those two instances have the answer yes. Ulas printed the same
 values in 2013, so the terms add nothing to his table.
 
-[[problems/factorials_binomials/E0396/claims/2026_03_18_kesarwani|2026_03_18_kesarwani]]: Sharvil Kesarwani's terms $a(8)$ to $a(11)$ and $a(15)$ of the OEIS entry
-A375077 are the least $n$ with $n(n-1)\cdots(n-k)\mid\binom{2n}{n}$ for those
-$k$. So those instances have the answer yes. The terms for $k=8,9$ are the
-values Ulas printed in 2013; those for $k=10$, $11$ and $15$ are new.
+[[problems/factorials_binomials/E0396/claims/2026_03_18_kesarwani|2026_03_18_kesarwani]]: OEIS A375077 credits Sharvil Kesarwani with the terms for $k=8$ to
+$11$ and $k=15$. All five witnesses have been checked. Their
+minimality remains unverified here.
 
-[[problems/factorials_binomials/E0396/claims/2026_03_23_dehorty|2026_03_23_dehorty]]: Justin Dehorty's terms $a(12)$, $a(13)$ and $a(16)$ of the OEIS entry A375077
-are the least $n$ with $n(n-1)\cdots(n-k)\mid\binom{2n}{n}$ for those $k$. So
-those instances have the answer yes.
+[[problems/factorials_binomials/E0396/claims/2026_03_23_dehorty|2026_03_23_dehorty]]: OEIS A375077 credits Justin Dehorty with the terms for $k=12,13,16$.
+All three witnesses have been checked. Their minimality remains
+unverified here.
 
-[[problems/factorials_binomials/E0396/claims/2026_04_03_dehorty_kesarwani|2026_04_03_dehorty_kesarwani]]: The term $a(14)=359503904702190$ of the OEIS entry A375077, credited to Justin
-Dehorty and Sharvil Kesarwani, is the least $n$ with
-$n(n-1)\cdots(n-14)\mid\binom{2n}{n}$. So $k=14$ has the answer yes.
+[[problems/factorials_binomials/E0396/claims/2026_04_03_dehorty_kesarwani|2026_04_03_dehorty_kesarwani]]: OEIS A375077 credits Justin Dehorty and Sharvil Kesarwani with
+$a(14)=359503904702190$. This witness has been checked. Its
+minimality remains unverified here.
 
 [[problems/factorials_binomials/E0396/claims/2026_12_12_elias|2026_12_12_elias]]: Elias claims that for every $k$ some $n$ has $n(n-1)\cdots(n-k)$ dividing
 the central binomial coefficient at $n$.
+
+[[problems/factorials_binomials/E0396/claims/evidence/_index|evidence/]]: Finite divisibility checks for six claims on Problem 396.
 
 ***

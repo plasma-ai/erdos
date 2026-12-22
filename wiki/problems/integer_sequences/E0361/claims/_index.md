@@ -4,7 +4,7 @@ desc: The 16 claim pages of Problem 361, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-12-21T04:25:32Z
+updated: 2026-12-22T06:16:18Z
 ---
 
 # problems/integer_sequences/E0361/claims
@@ -65,11 +65,14 @@ one third and from two thirds to one.
 [[problems/integer_sequences/E0361/claims/2026_12_14_davis|2026_12_14_davis]]: Cinna Davis's project claims all limit points for $17/36\le c\le19/36$
 and limits on further classes of targets.
 
-[[problems/integer_sequences/E0361/claims/2026_12_16_zhuang_et_al|2026_12_16_zhuang_et_al]]: Zhuang, Li, Cai and Yang claim the leading coefficient for every fixed
-real $c>0$ and its dependence on divisibility.
+[[problems/integer_sequences/E0361/claims/2026_12_16_zhuang_et_al|2026_12_16_zhuang_et_al]]: Zhuang, Li, Cai and Yang prove in Lean the leading coefficient for every
+fixed real $c>0$ and its dependence on divisibility. The proof passed
+a rebuild, comparison, kernel replay and graded statement review.
 
-[[problems/integer_sequences/E0361/claims/2026_12_18_plasma_ai|2026_12_18_plasma_ai]]: Plasma AI claims an exact arithmetic formula at each fixed real $c>0$
-for all sufficiently large $n$ and nonconvergence of the normalized
-maximum precisely for $0<c<1$.
+[[problems/integer_sequences/E0361/claims/2026_12_18_plasma_ai|2026_12_18_plasma_ai]]: Plasma AI proves in Lean an exact arithmetic formula at each fixed real
+$c>0$ for all sufficiently large $n$ and nonconvergence of the normalized
+maximum precisely for $0<c<1$; accepted on this corpus's rebuild,
+Comparator check and kernel replay of the formalization and a graded
+statement review.
 
 ***

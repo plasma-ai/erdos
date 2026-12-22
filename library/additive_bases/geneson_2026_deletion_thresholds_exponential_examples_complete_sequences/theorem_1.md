@@ -2,12 +2,11 @@
 name: additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_1
 title: "Theorem 1: deletion thresholds exist exactly for m at most 1"
 desc: |
-  For 0 <= m < n, a nondecreasing integer sequence whose completeness
-  survives every removal of m terms and is destroyed by every removal of n
-  terms exists exactly when m is 0 or 1; the classification Problem 348
-  asks for, as a preprint claim.
+  For $0\le m<n$, a nondecreasing integer sequence whose completeness
+  survives every removal of $m$ terms and is destroyed by every removal
+  of $n$ terms exists exactly when $m$ is $0$ or $1$.
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-07T20:23:45Z
+updated: 2026-12-22T02:19:40Z
 ---
 
 ***
@@ -20,20 +19,21 @@ Lemma 3 (p. 3), the constructions in Section 3 (pp. 5--6). The artifact is
 identified on the
 [[additive_bases/geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/_index|source card]].
 
-**Read depth.** Claims checked: the statement and the conventions were
-read clause by clause in the text layer. The proof was read for structure
-only (the reduction to Theorem 2 and Lemma 3); nothing here is
-independently reviewed. A preprint.
+**Read depth.** Proof verified for Theorem 1. The
+[[../wiki/problems/additive_bases/E0348/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks Theorem 2, Lemmas 3 and 4, Proposition 5, the reduction to
+positive terms and both constructions, including the two initial ones
+in the Fibonacci sequence.
 
 ## Statement
 
 Completeness is eventual and indexed (p. 1): $A=(a_i)_{i\ge1}$ is complete
 when all large enough integers are sums of finitely many terms taken at
 distinct indices; equal values at different indices are different
-occurrences, and deleting means removing one occurrence. **Theorem 1**
-(p. 1). "For integers $0\le m<n$, there is a nondecreasing integer sequence
-that is complete after every deletion of $m$ occurrences and incomplete
-after every deletion of $n$ occurrences if and only if $m\le1$."
+occurrences, and deleting means removing one occurrence. For integers
+$0\le m<n$, a nondecreasing integer sequence can retain completeness
+after deleting any $m$ occurrences yet lose it after deleting any $n$
+occurrences exactly when $m\le1$.
 
 The two constructions: the powers of $2$ for $m=0$, and the Fibonacci
 sequence with two initial ones for $m=1$, the latter by results of Brown
@@ -53,14 +53,19 @@ a sequence has these central intervals and every single deletion destroys
 its completeness, then for each bound $C$ some pair of occurrences, chosen
 depending on $C$, can be removed so that, beyond any given point, a run of
 more than $C$ consecutive integers is missing from the subset sums
-(p. 2). The paper's proof allows repeated terms and covers
-bounded sequences. Read for structure only.
+(Lemma 4, p. 4). Suppose every pair deletion preserves completeness and
+a finite deletion of total $C$ leaves a complete sequence. If no further
+deletion preserves completeness, apply Lemma 4 to the remaining sequence.
+Restoring the original deleted terms shifts sums by at most $C$, leaving
+arbitrarily late gaps after the pair deletion alone. This contradiction
+proves the extension step in Proposition 5.
 
 ## Dependencies
 
-Brown's criterion for representing every positive integer and Graham's
-Fibonacci result, for the case $m=1$ (cited, not held); the paper notes
-that a partial report elsewhere records the unbounded case of Lemma 3.
+Section 3 proves the interval criterion attributed to Brown and the
+Fibonacci deletion result attributed to Graham directly. The paper also
+gives its own proof of Lemma 3, whose unbounded case it credits to a
+partial report.
 
 ## Bears on
 
@@ -69,4 +74,4 @@ that a partial report elsewhere records the unbounded case of Lemma 3.
   wording ("complete sequence", "remains complete") carries; the paper
   contrasts van Doorn's exclusion of $m\ge2$ under the requirement that
   every positive integer be represented, recorded in the erdosproblems.com
-  discussion of the problem. A preprint claim.
+  discussion of the problem.

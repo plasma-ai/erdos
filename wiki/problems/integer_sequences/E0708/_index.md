@@ -2,19 +2,20 @@
 name: problems/integer_sequences/E0708
 title: Problem 708
 desc: |
-  Asks for bounds on the fewest integers from a run of $\max(A)$ consecutive
-  integers whose product is divisible by $\prod_{a\in A}a$, for any set $A$ of
-  $n$ integers. Ali Romman and others claim the uniform upper bound $2n$ in
-  the at-most formulation.
+  For any set $A$ of $n\ge1$ integers at least two, one can select at
+  most $2n$ elements from any run of $\max A$ consecutive integers so
+  that their product is divisible by $\prod_{a\in A}a$. For large $n$
+  no single exact size works in all cases.
 tags:
 - Number theory
 parts:
 - asymptotic
 - uniform
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 708
@@ -79,11 +80,11 @@ Mazur posted the exact-size failure in
 2026, attributing the observation to GPT-5.5 Pro. The page's standing judges the
 modified Statement.
 
-**Status.** Ali Romman claims that $g(n)\le2n$ for every $n\ge1$, which
-would answer both questions of the modified Statement yes. Denis Paliy
-claims $g(n)\le2n-1$ and a saving of order $\sqrt n$. John Tripodo,
-Rian-T and Maxwell Flanagan also claim the uniform bound. Flanagan further
-claims an exact formula for all sufficiently large $n$.
+**Status.** Yes to both questions of the modified Statement.
+[[problems/integer_sequences/E0708/claims/2026_12_12_tripodo|John Tripodo]]
+proves $g(n)\le2n$ for every $n\ge1$. Together with the lower bound
+of Erdős and Surányi this gives $g(n)/n\to2$. Ali Romman claimed the
+uniform bound earlier, on 28 November 2026.
 
 **Source.** [erdosproblems.com/708](https://www.erdosproblems.com/708), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #708,
@@ -105,36 +106,38 @@ https://www.erdosproblems.com/708.
 and
 [pull request 4388](https://github.com/google-deepmind/formal-conjectures/pull/4388),
 use the at-most convention. Tripodo's Lean development includes both
-formulations. Romman, Paliy, Tripodo, Rian-T and Flanagan give Lean
-developments of the uniform bound. The account begcdn gives one for the
-asymptotic question. Haoyu Chen reports formalizing his $12n$ bound.
+drafts. His
+[[../library/integer_sequences/tripodo_2026_two_sites_per_input/cover|two registered theorems]]
+give a selection and bound the least sufficient size for positive
+intervals. Romman, Denis Paliy, Rian-T and Maxwell Flanagan also give
+Lean developments of the uniform bound. The account begcdn gives one
+for the asymptotic question. Haoyu Chen reports formalizing his $12n$ bound.
 
 ## Current assessment
 
-With the printed exact-size requirement there is no common budget for
-large $n$ (Notes). In the at-most formulation Erdős and Surányi's examples
-require more than $(2-\varepsilon)n$ selections for every fixed
-$\varepsilon>0$ and all sufficiently large $n$. The claimed uniform upper
-bound would therefore give $g(n)/n\to2$. The finer question is the size
-of $2n-g(n)$.
+The printed requirement of a common exact size fails for large $n$
+(Notes). In the at-most formulation Tripodo's proof gives a selection
+of at most $2n$ elements in every positive interval of length $\max A$.
+The proof uses a sieve estimate to find distinct positions for inputs
+with at least three distinct prime factors.
 
 The
 [[research/arithmetic_construction_interfaces/multiplicative_selection|sign and residue reductions]]
-show that positive intervals suffice. Reflect entirely negative intervals
-and select $\{0\}$ if zero occurs. For each fixed $A$ it suffices to test
-starts modulo $\prod A$. This leaves the size of $A$ unbounded. Romman's
-and Tripodo's signed theorems apply directly to all integer shifts.
+show why the same bound holds for every integer shift of the interval.
+If the interval contains zero, select $\{0\}$. If all its terms are
+negative, reflect it about zero and reflect the selection back. This
+changes the product by at most a sign. For fixed $A$ one can also reduce
+the starting point modulo $\prod_{a\in A}a$.
 
-The sources include the two historical papers, the erdosproblems.com
-discussion read on 6 September and proof claims read on 6 October 2026,
-and the Lean sources, preprints, Palomar record and Erdős Problem a Day
-review read on 20 December 2026. The recent statements and proof outlines
-were read without independent proof verification or Lean replay here.
+Erdős and Surányi's examples require more than $(2-\varepsilon)n$
+selections for every fixed $\varepsilon>0$ and all sufficiently large
+$n$. The finer question is how large $2n-g(n)$ is. Paliy claims a
+saving of order $\sqrt n$ and Flanagan claims an eventual exact formula.
 
 ## Progress
 
 For each integer $n\geq1$, the at-most convention lets $g_{\leq}(n)$ denote
-the least integer $k$, if one exists, such that every $n$-element set
+the least integer $k$ such that every $n$-element set
 $A\subseteq[2,\infty)\cap\mathbb N$ and every set $I$ of $\max(A)$ consecutive
 integers admit a subset $B\subseteq I$ with
 
@@ -144,26 +147,26 @@ $$
 \prod_{a\in A}a\mid\prod_{b\in B}b.
 $$
 
-This explicitly normalizes the selected cardinality while retaining the
-displayed interval domain; it is the $g(n)$ of the modified Statement. It is an
-interpretation of the selection question in Erdős and Surányi (1959), section 1,
-Theorem II, section 9 and the summaries; neither source prints this exact modern
-quantifier formula as an erratum. No general finite bound for this normalized
-quantity is proved here.
+This is the $g(n)$ of the modified Statement. Tripodo's bound makes the
+set of sufficient sizes nonempty for every $n\ge1$. The interpretation
+follows Erdős and Surányi (1959), section 1, Theorem II, section 9 and
+the summaries. Neither historical source prints this formulation as an
+erratum.
 
-The exact-size obstruction was recorded by Lech Mazur in
+Lech Mazur recorded the exact-size obstruction in
 [comment 6301](https://www.erdosproblems.com/forum/thread/708#post-6301),
-6 May 2026; the post attributes the wording observation to GPT-5.5 Pro. For
-$A=\{2,3,\ldots,n+1\}$ and $I=\{1,2,\ldots,n+1\}$, the reservoir has only
-$\max(A)=n+1$ elements. Requiring a subset of exactly $g(n)$ elements in every
-instance forces $g(n)\leq n+1$. The source-reported worst-case requirement of
-more than $(2-\varepsilon)n$ selections (Erdős and Surányi, 1959, section 9,
-p.44, and summaries, pp.47-48) exceeds $n+1$ for each fixed
-$0<\varepsilon<1$ and sufficiently large $n$. A common exact cardinality
-therefore cannot represent that worst-case selection bound; padding a smaller
-witness does not help when the reservoir itself is too small. This is a
-formulation-consistency argument using the reported lower bound, whose proof
-has not been independently reconstructed here.
+6 May 2026, crediting GPT-5.5 Pro. For $A=\{2,\ldots,n+1\}$ and
+$I=\{1,\ldots,n+1\}$, the interval has only $n+1$ elements. A common
+exact size $h$ must therefore satisfy $g_{\leq}(n)\le h\le n+1$.
+Conversely, if $g_{\leq}(n)\le n+1$, every interval has room to enlarge
+a selection to exactly $g_{\leq}(n)$ elements, since $\max A\ge n+1$.
+Multiplying by the extra factors preserves divisibility.
+
+For every fixed $0<\varepsilon<1$ and sufficiently large $n$, the lower
+bound of Erdős and Surányi (1959, section 9, p. 44 and summaries,
+pp. 47–48) gives $g_{\leq}(n)>(2-\varepsilon)n>n+1$. Thus no common
+exact size exists for large $n$. This argument uses the published lower
+bound, whose proof has not been independently reconstructed here.
 
 ## Known Results
 
@@ -190,11 +193,14 @@ $n\ge\exp^{(8)}(2^{38})$, where the superscripts denote iteration.
 
 [[problems/integer_sequences/E0708/claims/2026_12_11_paliy|Denis Paliy]]
 claims that at most $2n-1$ selections suffice for every positive $n$ and
-that $2n-g(n)=\Theta(\sqrt n)$. On 12 December
-[[problems/integer_sequences/E0708/claims/2026_12_12_tripodo|John Tripodo]],
+that $2n-g(n)=\Theta(\sqrt n)$.
+
+On 12 December 2026
+[[problems/integer_sequences/E0708/claims/2026_12_12_tripodo|John Tripodo]]
+posted his proof of the bound $2n$ for every $n\ge1$.
 [[problems/integer_sequences/E0708/claims/2026_12_12_rian_t|Rian-T]] and
 [[problems/integer_sequences/E0708/claims/2026_12_12_flanagan|Maxwell Flanagan]]
-each claimed $2n$ for all $n$. Flanagan further claims that
+claimed the same bound that day. Flanagan further claims that
 $(2n-g(n))/\sqrt n\to\sqrt6$ and, more precisely, that for all sufficiently
 large $n$,
 

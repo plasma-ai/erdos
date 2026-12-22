@@ -1,0 +1,5 @@
+Left to Solve, Apache License 2.0. See LICENSE and NOTICE.
+0xa2d, parts.ii, parts.iii and variants.near_linear.
+caa1982, variants.upper_bound.
+The lower bound is due to Samuel Korsky. Earlier Lean code by HongJin HE.
+The upper bound is due to Choi, Komlos and Szemeredi.

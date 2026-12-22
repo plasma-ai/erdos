@@ -126,9 +126,8 @@ found.
 
 **Bears on.** [[../wiki/problems/ramsey_theory/E1199/_index|#1199]]: Theorem 1.1 is
 exactly the erdosproblems.com statement (two colors, $A+A$ with the doubles $2a$
-included); recorded on that page as a pending full claim on its own claim
-page, from which the problem's standing (`claimed`, `proved`) is derived,
-while the erdosproblems.com label stayed OPEN. Section 5.3 (the 3-fold version
+included). The [[../wiki/problems/ramsey_theory/E1199/claims/2026_07_19_huang_lian_shao_xiao_xu_zhang|claim]]
+is accepted on Leung's verified formalization. Section 5.3 (the 3-fold version
 fails) and Remark 1.7 (three colors fail for every weighted form) are context.
 
 **Results.**

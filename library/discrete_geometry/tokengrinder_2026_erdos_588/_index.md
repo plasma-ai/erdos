@@ -2,20 +2,22 @@
 name: discrete_geometry/tokengrinder_2026_erdos_588
 title: Erdős problem 588 in Lean
 desc: |
-  For each fixed $k\ge4$, Tokengrinder claims that $n$ points in the real
+  For each fixed $k\ge4$, Tokengrinder proves that $n$ points in the real
   plane with no $k+1$ collinear determine $o(n^2)$ lines with exactly $k$
   points, extending Epoch AI's Lean proof for $k=4$.
 license: Apache-2.0
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-21T22:39:23Z
 ---
 
 # Erdős problem 588 in Lean
 
 [[discrete_geometry/_index|..]]
 
-[[discrete_geometry/tokengrinder_2026_erdos_588/erdos_588|erdos_588]]: Tokengrinder claims that the maximum count of lines with exactly $k$
+[[discrete_geometry/tokengrinder_2026_erdos_588/erdos_588|erdos_588]]: Tokengrinder proves that the maximum count of lines with exactly $k$
 points is $o(n^2)$ if $k\ge4$ is fixed and no $k+1$ points are collinear.
+
+[[discrete_geometry/tokengrinder_2026_erdos_588/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 588.
 
 ***
 
@@ -29,7 +31,9 @@ the adaptation and Gemini with earlier exploratory work.
 Apache-2.0 for original contributions. The README credits Epoch AI's
 GPT-6.2 Astra development for #101 as the basis of the proof and identifies
 its reused material as CC BY 4.0. The extracted Formal Conjectures
-definitions are Apache-2.0. No file of this source is held.
+definitions are Apache-2.0. The
+[archive](evidence/assets/erdos_588_formalization.tar.gz) contains the
+entire registered tree with its notices.
 
 The formalization allows a fixed cap on how many dual lines can meet at
 a point. The proof outline describes changes to the sweep estimates and
@@ -38,9 +42,11 @@ credits Nempnett Thrubwell's
 [preprint](https://hexagonmath.org/abs/2612.01655v1) as motivation and
 says the Lean proof uses no assumption about collinear triples on cubics.
 
-**Read status.** Claims checked against `Challenge.lean` and the
-declaration in `Submission/E101/Official.lean`. The argument was read
-through the README outline. The Lean proof was not verified here.
+**Read status.** The README was read for the argument. The
+[[discrete_geometry/tokengrinder_2026_erdos_588/evidence/verify/replay_receipt|kernel replay]]
+and
+[[discrete_geometry/tokengrinder_2026_erdos_588/evidence/verify/statement_fidelity/grade|graded statement review]]
+establish the bound for each fixed $k\ge4$.
 
 **Bears on.** [[../wiki/problems/discrete_geometry/E0588/_index|#588]]
 and, by taking the fixed parameter to be four,

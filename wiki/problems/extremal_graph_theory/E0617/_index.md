@@ -2,14 +2,14 @@
 name: problems/extremal_graph_theory/E0617
 title: Problem 617
 desc: |
-  Asks whether every $r$-coloring of the edges of $K_{r^2+1}$, for $r\ge3$, has
-  $r+1$ vertices whose induced $K_{r+1}$ misses a color.
+  The balanced coloring conjecture holds for every integer $r\ge3$.
 tags:
 - Graph theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: falsifiable
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # Problem 617
@@ -27,7 +27,7 @@ induced $K_{r+1}$.
 
 **Status.**
 [[problems/extremal_graph_theory/E0617/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
-claim the result for every $r\ge3$. Chung and Liu proved the case $r=3$
+proved the result for every $r\ge3$. Chung and Liu proved the case $r=3$
 in 1978. Erdős and Gyárfás proved the cases $r=3,4$ in 1999.
 
 **Source.** [erdosproblems.com/617](https://www.erdosproblems.com/617), accessed
@@ -43,25 +43,26 @@ https://www.erdosproblems.com/617.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/617.lean).
-The authors' Lean development states the full result as
+The authors' Lean development proves the full result as
 [[../library/extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/theorem_1|Erdos617.erdos_617]].
 
 ## Current assessment
 
-In a counterexample every color graph would have independence number at
-most $r$. Howe, Huffman, Kohlmeyer and Kruer claim in
-[[../library/extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/theorem_1|Theorem 1]]
-that the sparsest color graph cannot satisfy this restriction together
-with the bounds imposed by the other colors. For $r\le18$ the manuscript
-uses counting and packing arguments. For $r\ge19$ it tracks the change in
-a quadratic bound during a sequence of weighted graph reductions. The
-paper and its Lean proof cover the same range with different subdivisions.
+An independent set of size $r+1$ in any one color graph gives the
+required vertices. A counterexample would therefore have independence
+number at most $r$ in every color. The sparsest color graph has average
+degree at most $r$, since the $r$ average degrees sum to $r^2$.
+The other colors also constrain the number of edges it can induce on
+each vertex set.
 
-The earlier search covered erdosproblems.com (2026-09-04), its discussion
-(2026-10-07), proof claims and fixed cases. On 2026-12-20 the reading
-covered the December manuscript's statement, outline and conclusion, the
-main Lean declaration and the external check reports. The argument and
-computations were not verified here.
+The [[../library/extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/theorem_1|proof of Theorem 1]]
+uses these bounds to rule out a counterexample. The Lean proof treats
+$3\le r\le16$ by graph estimates. The larger cases use weighted
+reductions. One step removes a closed neighborhood and recovers some
+of its weight by adding vertices for ordered pairs of nonadjacent
+neighbors. The new edges ensure that an independent set in the
+reduced graph gives a larger one in the original graph. The proof
+controls the weight loss by a quadratic inequality.
 
 ## Known Results
 
@@ -78,10 +79,10 @@ Harborth and Möller (1999) and Munemasa and Shinohara (arXiv:1406.2050) on
 the weakened and complementary Ramsey numbers in which the problem's fixed
 cases live; the 1978 result is the accepted partial claim
 [[problems/extremal_graph_theory/E0617/claims/1978_01_01_chung_liu|1978_01_01_chung_liu]].
-The fixed cases $r=5,\ldots,11$ are claimed in 2026 preprints and
-computational artifacts, each recorded as a claimed partial result on its own
-claim page under `claims/`. Each item below gives the source's own claim and
-its own audit or replay report; none is independently checked in this corpus:
+
+The general theorem includes $5\le r\le11$. The following 2026 preprints
+and computational artifacts give separate proposed proofs for those
+cases. The checks reported below concern those approaches alone.
 
 - [[../library/extremal_graph_theory/sneiderman_2026_five_color_case_balanced_coloring/_index|Sneiderman's $r=5$ preprint]]
   (unrefereed; claim page
@@ -132,9 +133,9 @@ its own audit or replay report; none is independently checked in this corpus:
   evidence”); its repository reports two clean-room audits of its own, one of
   them as a retained r=10 audit manuscript.
 
-The 17 December 2026
-[[problems/extremal_graph_theory/E0617/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|preprint and Lean development]]
-claim all the fixed cases above as part of a proof for every $r\ge3$.
+The [Lean development](https://github.com/H0W4RD-dev/erdos-617-proof/blob/609ef9b72d6d8bcdb7fa8d2207f61ee0ffe61cdf/Lean/Erdos617/Graph.lean#L9-L11)
+of 17 December 2026 adapts initial estimates from Robert Sneiderman,
+building on Davis and Astra. It proves the bounds it needs internally.
 
 **Proof claims on erdosproblems.com.** The erdosproblems.com proof-claim
 tab carried seven claims, all partial and all for fixed values of $r$, posted
@@ -157,8 +158,9 @@ discussion thread, accessed 2026-10-07, held two comments: a typo report and the
 
 ## Research
 
-[[research/erdos_617/_index|Research guide for Problem 617]]
-records the current arguments, their scope, and the remaining gap.
+The [[research/erdos_617/_index|research guide for Problem 617]]
+records separate approaches to the conjecture. The gaps it describes
+concern those approaches.
 
 <!-- BEGIN problem library links -->
 

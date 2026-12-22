@@ -1,22 +1,33 @@
 ---
 name: problems/irrationality/E0260/claims/2026_06_23_wang_grau_ribas
-title: Wang and Grau Ribas's positive-density theorem for rational weighted binary expansions
+title: Positive dyadic density for rational weighted binary expansions
 desc: |
-  Wang and Grau Ribas's 2026 preprint (later versions by Wang alone) claims that
-  an infinite set $S$ with $\sum_{n\in S}n/2^n$ rational has positive density on
-  every large dyadic block, so that Problem 260's series is irrational.
+  Han Wang's v3 proof establishes the density bound first stated with
+  José María Grau Ribas. It gives irrationality for every strictly
+  increasing sequence of positive integers with $a_n/n\to\infty$.
 authors:
 - Han Wang
 - José María Grau Ribas
-status: claimed
+status: accepted
 claim: proved
 scope: full
+evidence:
+- reviewed
 published: 2026-06-23
 submitted: 2026-07-17
 links:
-- url: https://arxiv.org/abs/2606.24972
+- url: https://arxiv.org/abs/2606.24972v1
   kind: preprint
   date: 2026-06-23
+- url: https://arxiv.org/abs/2606.24972v2
+  kind: preprint
+  date: 2026-07-15
+- url: https://arxiv.org/abs/2606.24972v3
+  kind: preprint
+  date: 2026-07-17
+- url: https://arxiv.org/abs/2606.24972v4
+  kind: preprint
+  date: 2026-08-24
 - url: https://github.com/Hanziwww/erdos260/tree/e708b584c9a3b54857f050d6b7efbecb8a5ea27a
   kind: formalization
   date: 2026-08-23
@@ -33,7 +44,7 @@ links:
   kind: record
   date: 2026-09-21
 created: 2026-10-07T10:57:48Z
-updated: 2026-10-08T03:54:24Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 ***
@@ -45,24 +56,13 @@ $(X,2X]$ contains at least $c_QX$ elements of $S$. Consequently, for every
 increasing sequence $a_1<a_2<\cdots$ of positive integers with $a_n/n\to\infty$
 the series $\sum_n a_n/2^{a_n}$ is irrational, since such a sequence has
 $o(X)$ terms in every block $(X,2X]$: the question of
-[[problems/irrationality/E0260/_index|Problem 260]] has the answer yes. The
-result is Theorem 2.1 and Corollary 2.2 of the paper on the card
-[[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/_index|wang_2026_positive_dyadic_density_rational_weighted_binary]],
-arXiv:2606.24972 (the `preprint` link). The arXiv record lists four versions:
-v1 (2026-06-23), "Positive dyadic density for rational weighted binary
-expansions", by Han Wang and Jose Maria Grau Ribas; v2 and v3 (2026-07-15 and
-2026-07-17) under the same title with Wang as sole author; and v4
-(2026-08-24), retitled "Sparse Polynomial-Weighted Expansions", which
-generalizes the theorem to rational polynomial weights $p(n)$ and integer bases
-$b\ge2$. The page is named by the first posting, v1, whose authors are Wang
-and Grau Ribas; the later versions, erdosproblems.com's proof claim and the Lean
-development are Wang's alone. The card digests the dyadic version of v1,
-whose proof Wang later wrote contained errors that v2 corrects, and the
-later versions are recorded by their arXiv listings. Erdős's 1981 theorem,
-the accepted partial claim on
-[[problems/irrationality/E0260/claims/1981_05_11_erdos|its own page]], is
-the earlier special case under the stronger hypothesis
-$a_{n+1}-a_n\to\infty$ that the erdosproblems.com remarks record.
+[[problems/irrationality/E0260/_index|Problem 260]] has the answer yes.
+Here $\mathbb N=\{1,2,\ldots\}$, the fraction $P/Q$ is in lowest
+terms with $Q>0$, and $X=2^L$ for positive integers $L$. The constant
+is independent of $P$ and $S$. The starting scale may depend on $S$.
+The written proof is Han Wang's
+[arXiv:2606.24972v3](https://arxiv.org/pdf/2606.24972v3), Theorem 1.1
+and Corollary 1.2, pp. 2–3.
 
 **Submission note.** Posted to erdosproblems.com as a proof claim by Han Wang
 (account HanWang) on 17 July 2026, giving "using GPT-5.5 for auditing, language
@@ -90,20 +90,56 @@ Posted to the erdosproblems.com forum by Han Wang on 16 July 2026:
 > Quot.sound. The formalization is available at
 > https://github.com/Hanziwww/erdos260
 
-**Argument.** As the paper and the author's thread comments describe it: a
-rational value forces an integral carry recurrence on the tails of the binary
-expansion, which bounds every gap of $S$ near $x$ by $\log_2x+O_Q(1)$; a sparse
-dyadic block forces repeated gap patterns, which lock the carry states onto a
-rigid affine structure; counting the possible carry states then gives an upper
-bound on an integrated excess mass that contradicts a pressure lower bound
-derived from the assumed sparsity. The author notes in the thread (2026-07-18)
+**Dating and authorship.** The date, filename and author list record
+the first posting, *Positive dyadic density for rational weighted binary
+expansions*, by Han Wang and José María Grau Ribas on 23 June 2026
+(v1, Theorem 2.1 and Corollary 2.2). Wang alone is the author of v2
+(15 July) and the reviewed v3 (17 July), and submitted the proof
+claim. His v4 (24 August), *Sparse Polynomial-Weighted Expansions*,
+treats other weights and bases. The
+[[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/_index|source card]]
+distinguishes the held v1 text from the v3 proof.
+
+**Argument.** Rationality forces the scaled tails to be positive
+integers. This bounds the gaps near $x$ by $\log_2 x+O_Q(1)$.
+If a dyadic block is sparse, the sum of the excess spans of overlapping
+gap windows, integrated over a threshold interval, must be large.
+Repeated initial patterns put the associated carry states on lines.
+Counting the continuations on these lines bounds the same integral
+from above and contradicts sparsity.
+
+For $S=\{a_1,a_2,\ldots\}$ put $A_S(x)=\#(S\cap[1,x])$. When
+$n=A_S(x)>0$, strict increase gives $n/x\le n/a_n\to0$ as $x\to\infty$.
+Thus the count in $(X,2X]$ is at most $A_S(2X)=o(X)$, impossible
+under the theorem for any fixed denominator. No individual gap
+condition is needed. The author notes in the thread (2026-07-18)
 that the density theorem does not decide whether a rational sum can have
 $\limsup(a_{n+1}-a_n)=\infty$, the question Erdős and Graham left open, and
 that the author's gap bound and a conditional construction of Borwein and Loring
 meet at the logarithmic scale.
 
-**Standing.** Claimed. The paper is a preprint with no journal record on its
-arXiv page, accessed 2026-10-07; the erdosproblems.com label was OPEN (page last
+**Acceptance.** Plasma AI accepted the written proof in v3 on
+22 December 2026 UTC. The
+[frozen subject](evidence/assets/whole_claim/subject.md) specifies
+positive integers and dyadic scales. An independent mathematical
+reviewer (GPT-6) found **refutation-failed** for the density theorem
+and **refutation-failed** for its application, including the separate
+block count, in the
+[[problems/irrationality/E0260/claims/evidence/verify/whole_claim/report|review]].
+A distinct grader (GPT-6) gave **PASS** for each in the
+[[problems/irrationality/E0260/claims/evidence/verify/whole_claim/grade|grade]].
+Both worked in separate fresh contexts.
+
+The readers checked the written argument through §8 and the supporting
+appendices. In Theorem 7.5 the count keeps the initial prefix as
+part of the label even when two prefixes give the same geometric line.
+Equation (4), Proposition 7.3 and Appendix C.5 use this convention.
+The [reading record](evidence/verify/whole_claim/_index.md) gives the
+scope. The verdict covers neither the v1 argument nor v4's generalization.
+The Lean development is outside this written check.
+
+**Earlier assessments.** The paper had no journal record on its
+arXiv page, accessed 2026-10-07. The erdosproblems.com label was OPEN (page last
 edited 2026-02-01), and the three thread comments on the claim discuss the
 remaining limsup question rather than the proof. Wang submitted the claim to the
 proof-claims thread on 2026-07-17 (the first `discussion` link), crediting
@@ -120,9 +156,15 @@ to Theorem 2.1 is not established. On 2026-07-11 Tomodovodoo reported that a
 second attempt, with GPT-5.6 Sol Pro, did not complete the argument. On
 2026-07-16 Wang wrote in the thread (the second `discussion` link) that the
 first version contained errors, since corrected in the revised version (v2,
-2026-07-15), and announced the Lean development described below. No refereed
-publication, named review or documented acceptance beyond the formal-conjectures
-tag was found, so the claim lists no evidence.
+2026-07-15), and announced the Lean development described below.
+The v3 proof bounds the integrated excess directly in Proposition 8.2
+and uses no estimate from v1's Lemma B.6.
+
+**Search scope.** The historical sources checked were the
+erdosproblems.com page and remarks (4 September 2026), proof claims
+(6 October) and discussion thread, the formal-conjectures file
+(5 and 7 October) and the arXiv record (7 October). No wider
+literature search was made.
 
 **Formalization.** Wang's repository (the first `formalization` link,
 pinned to its last commit of 2026-08-23) states that it is a complete Lean 4
@@ -140,4 +182,9 @@ of 2026-07-16 that the formal-conjectures catalog cites. This corpus has not
 built the development, printed its axioms or audited its definitions, so the
 formalization is a link, not a warrant.
 
-**Depends on.** Nothing in this wiki.
+**Depends on.** Wang's
+[[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/theorem_1_1|Theorem 1.1]]
+gives the block bound used in
+[[../library/irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/corollary_1_2|Corollary 1.2]].
+Both are in v3. The earlier criteria cited in the introduction are
+background. The proof needs no other literature result or computation.

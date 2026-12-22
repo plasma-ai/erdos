@@ -1,7 +1,10 @@
 ---
 name: theory/analysis/L165_consecutive_gap_growth_conjunction
 title: The three mean-normalized consecutive-gap divergences
-desc: "The three mean-normalized consecutive-gap divergences over all circle sequences and the distinct-point subclass, with a passing independent whole-conclusion grade at tier 1; catalog acceptance remains pending."
+desc: |
+  The three mean-normalized consecutive-gap divergences over all circle
+  sequences and the distinct-point subclass. The tier-1 proof completes
+  Korsky's argument for Problem 1221 with ratio coefficient $1/200$.
 id: L165
 statement: |
   Let A be the family of all infinite sequences on R/Z, allowing repetitions,
@@ -25,7 +28,7 @@ depends_on:
 - L163
 - L164
 created: 2026-10-15T20:39:29Z
-updated: 2026-10-20T17:29:46Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # The three mean-normalized consecutive-gap divergences
@@ -48,7 +51,7 @@ are recorded here by Plasma AI at **tier 1**. The [whole-conclusion examination]
 has verdict **refutation-failed**, including the match to the supplied
 modified Statement. Its [independent whole-contract grade](evidence/verify/whole_statement/grade.md)
 is **PASS**, examined on 2026-10-16 UTC. This is the warrant for the
-conjunction and its stated consequences; catalog acceptance remains pending.
+conjunction and its stated consequences.
 
 ## Conventions and scope
 
@@ -76,6 +79,9 @@ supplies the other method. The complete local proofs with constants,
 coincident-point extension and composition are credited to Plasma AI as a
 technical completion of
 [[problems/analysis/E1221/claims/2026_09_08_korsky|Korsky's full problem claim]].
+The completed proof establishes the modified Statement with ratio coefficient
+$1/200$. The full claim remains pending because the intended normalization is
+uncertain.
 The input grades examine the supplied local proofs, not the original
 publications. Their source and independence qualifications remain visible on
 L163 and L164. The conjunction has its own whole-statement examination and distinct

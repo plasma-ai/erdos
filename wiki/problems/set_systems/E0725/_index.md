@@ -5,10 +5,10 @@ desc: |
   Asks for an asymptotic formula for the number of $k\times n$ Latin rectangles.
 tags:
 - Combinatorics
-status: claimed
+status: solved
 claim: answered
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 725
@@ -24,10 +24,9 @@ rectangles.
 
 **Status.**
 [[problems/set_systems/E0725/claims/2026_11_30_mineev_devin|Mineev and Devin]]
-claim an asymptotic formula for every $0\le k\le n$. In particular they
-claim that $L_{n,n}\sim e^{5/6-n/2}(n!)^{3n}/(n^2)!$ for Latin squares.
-[Mejia](https://doi.org/10.5281/zenodo.24596541)
-claims the range $1\le k\le cn$ for each fixed $0<c<1$.
+proved a uniform asymptotic formula for all $0\le k\le n$. In particular,
+the number of labeled Latin squares satisfies
+$L_{n,n}\sim e^{5/6-n/2}(n!)^{3n}/(n^2)!$.
 
 **Source.** [erdosproblems.com/725](https://www.erdosproblems.com/725), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #725,
@@ -47,7 +46,9 @@ https://www.erdosproblems.com/725.
 **Formalization.** The
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/725.lean)
 leaves the formula open. Li and Mejia supply Lean proofs for their
-respective ranges. Mineev and Devin give one for all shapes.
+respective ranges. Mineev and Devin's
+[[../library/set_systems/mineev_devin_2026_resolving_erdos_problem_725/_index|Lean development]]
+covers all shapes.
 
 ## Current assessment
 
@@ -63,19 +64,20 @@ $$
 \frac{((n-k)n)!}{(n^2)!}\exp\left(-\frac{k}{2}+\frac{k}{3n}\right).
 $$
 
-Mineev and Devin claim $L_{k,n}\sim\Phi(k,n)$ uniformly over $0\le k<n$.
-Their argument counts decompositions of regular bipartite graphs into
-perfect matchings. It compares the numbers of ways of filling the rows
-for different choices of the missing graph when $n-k$ is small. The
-claimed square count uses $\Phi(n-1,n)$, since the last row is forced.
-Substituting $k=n$ directly would give a factor tending to $e^{-1/2}$
-relative to that answer.
+Mineev and Devin's
+[[../library/set_systems/mineev_devin_2026_resolving_erdos_problem_725/theorem_1_1|Theorem 1.1]]
+gives $L_{k,n}\sim\Phi(k,n)$ uniformly over $0\le k<n$. Each row
+matches columns to symbols. The argument counts ordered decompositions
+of regular bipartite graphs into such matchings. When $n-k$ is small,
+it compares the counts for different choices of the unused edges.
 
-The search covered erdosproblems.com, the community database,
-formal-conjectures, OEIS, Crossref, Li's arXiv record and repository,
-Mejia's Zenodo records, Mineev and Devin's paper and repository,
-erdosproblems.ai, Palomar and Erdős Problem a Day. No independent proof
-review or Lean build was made here for the November claims.
+For $k=n$,
+[[../library/set_systems/mineev_devin_2026_resolving_erdos_problem_725/corollary_1_2|Corollary 1.2]]
+uses $\Phi(n-1,n)$. Each column of an $(n-1)\times n$ rectangle lacks
+one symbol, and each symbol is missing in just one column. This forces
+a unique last row.
+Substituting $k=n$ directly in $\Phi$ would give a factor tending to
+$e^{-1/2}$ relative to the correct answer.
 
 ## Known results
 
@@ -97,7 +99,7 @@ erdosproblems.com credits neither.
 [[problems/set_systems/E0725/claims/2026_08_03_li|Li's manuscript]]
 claims the Godsil–McKay asymptotic for all $k=o(n)$.
 [Mejia](https://doi.org/10.5281/zenodo.24596541)
-claims a correction to Li's normalization for $k\le cn$, $0<c<1$ fixed.
+claims a correction to Li's normalization for $1\le k\le cn$, $0<c<1$ fixed.
 His [second preprint](https://doi.org/10.5281/zenodo.24620696)
 of 28 November states the square formula as a conjecture. Mineev and
 Devin credit him with both earlier statements.

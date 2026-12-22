@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T10:44:32Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # problems/polynomials/E0509/claims
@@ -27,9 +27,9 @@ for those polynomials and is refereed.
 most four the set $\{\lvert f\rvert\le1\}$ can be covered by disks whose radii
 sum to at most $2$. It is a partial claim, pending review.
 
-[[problems/polynomials/E0509/claims/2026_12_16_gao|2026_12_16_gao]]: Leo Gao claims that a polynomial of degree n in the question needs at
-most n closed disks with radii summing to at most two. He claims that
-no smaller constant works even for infinite covers with summable radii.
+[[problems/polynomials/E0509/claims/2026_12_16_gao|2026_12_16_gao]]: Leo Gao proves that at most $\deg f$ closed disks of total radius at
+most $2$ suffice. No smaller constant works uniformly, even for
+infinite covers with positive summable radii.
 
 [[problems/polynomials/E0509/claims/2026_12_17_zhu|2026_12_17_zhu]]: Zhu Jiaqi claims that the unit sublevel set of a nonconstant monic
 complex polynomial of degree n can be covered by at most n closed disks

@@ -4,8 +4,8 @@ title: Lower bound 0.92 for the normalized convex prime sequence
 desc: |
   A write-up posted to the erdosproblems.com proof-claims tab on 6 October 2026
   claims $\liminf q_n/n^2\ge0.9200$ by a computer-certified residue argument,
-  with constraints on a counterexample. It leaves the limit question itself
-  open.
+  with constraints on a counterexample. The limit is outside the scope
+  of the unconditional bound.
 authors: []
 status: claimed
 claim: proved
@@ -22,7 +22,7 @@ links:
 - url: https://www.erdosproblems.com/455
   kind: discussion
 created: 2026-10-07T05:53:59Z
-updated: 2026-10-08T02:32:02Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 ***
@@ -78,9 +78,10 @@ bounded that the write-up lists as new (the growing number of second-difference
 changes in the form with $k$ modifications, the reversal lemma, the exclusion
 of equal-block-moment second differences such as the Thue-Morse word, the
 finite-shift statement and the barrier) and the $10^9$ computation; the
-write-up says its method cannot pass the constant $1$. The limit question of
-the problem stays open; the implication from a Hardy-Littlewood bound is
-conditional on an unproved hypothesis and settles nothing by itself.
+write-up says its method cannot pass the constant $1$. Its implication
+for the limit assumes an unproved Hardy-Littlewood bound. The
+[[problems/integer_sequences/E0455/claims/2026_12_17_howe_huffman_kohlmeyer_kruer|proof of divergence by Howe et al.]]
+uses a separate argument.
 
 **Method, as the claimant describes it.** Runs of equal gaps are constrained by
 the residues of the primes modulo $3,5,7,11,13,17$ and $19$; the resulting

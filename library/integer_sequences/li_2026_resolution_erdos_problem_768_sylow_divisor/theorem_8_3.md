@@ -7,7 +7,7 @@ desc: |
   x exp(-(1/(2 sqrt(log 2)) + o(1)) sqrt(log x) log log x) as x tends to
   infinity.
 created: 2026-10-08T17:47:53Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 ***
@@ -52,13 +52,38 @@ finishes the proof (pp. 19--20).
 
 ## Read depth
 
-Claims checked: Theorem 8.3 and the propositions named above were read clause
-by clause on the page images of the print, and the proof on pp. 10--20 was
-followed in outline. As printed, Lemma 6.3 (p. 12), which counts the formal
-records behind Proposition 6.9, states its consequence (6.7) for every
-positive integer $m$, while the proof bounds $\omega(m)$ by $\log_2x$, which
-needs $m\le x$; Proposition 6.9 applies it only to $m=m_r(n)$ with $n\le x$.
-Nothing here is independently reviewed.
+Proof verified for Theorem 8.3 of v2 with the local corrections below.
+The
+[[../wiki/problems/integer_sequences/E0768/claims/evidence/verify/whole_claim/report|independent review]]
+and
+[[../wiki/problems/integer_sequences/E0768/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 UTC cover the full upper count, including the
+reconstruction when a deleted prime still divides the quotient, the
+uniform divisor moments and the optimization. The following restrictions
+apply to intermediate assertions.
+
+- In Definition 6.2, (6.5) gives a positive index only when (R5)
+  uses it. Otherwise the index is zero, as the count allows.
+  The five slots of Remark 6.8 form a prefix since $h=3$ needs
+  $s\ge6$. Lemma 6.10 uses the largest prime only for $n>1$, and
+  the canonical divisor is used for $t\ge2$.
+- In Lemma 6.3 (pp. 12--13), (6.6) holds generally but (6.7) fails
+  for unrestricted formal records. Fix $x=12$ and $t=r=2$. Varying
+  just two prime entries and one divisor gives
+  $(1+\omega(m))^2\tau(m)$ formal records. This exceeds any fixed
+  multiple of $\tau(m)$ as $\omega(m)$ grows. For a nonempty fiber,
+  $m=m_r(n)\le n\le x$ implies $\omega(m)\le\log_2 x$, so (6.7)
+  holds there. For $m>x$ there is nothing to count. This proves the
+  bound on actual fibers for every $m$ in Proposition 6.9.
+- Only the lower estimate (7.2) is needed. A uniform two-sided
+  comparison of $\log Q(n)$ with $W\log t/t$ fails. The review gives
+  examples with $\log Q(n)>2W/3$ for arbitrarily large $t$.
+- In Lemma 8.2 (p. 19), put $S=\sqrt{\log x}\log\log x$. For
+  $t\le\delta\sqrt{\log x}$, the factor $E$ in (8.6) contributes
+  $\log E=O((\log\log x)^2)=o(S)$ to the exponent. The factor itself
+  can exceed $S$. For fixed $2\le t<T$, the estimate
+  $N_t^{\rm reg}(x)\le x^{1-1/t+o(1)}$ is only an upper bound.
+  For $t=2$ there are eventually no regular examples.
 
 ## Dependencies
 

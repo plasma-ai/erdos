@@ -4,15 +4,15 @@ desc: The 1 claim page of Problem 564, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-12-20T02:39:15Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # problems/ramsey_theory/E0564/claims
 
 [[problems/ramsey_theory/E0564/_index|..]]
 
-[[problems/ramsey_theory/E0564/claims/2026_12_16_alweiss|2026_12_16_alweiss]]: Ryan Alweiss submits a Codex argument claiming
-$\log\log R_3(n)=O((\log n)^3)$. This would refute the lower bound
-of Problem 564 for every positive $c$.
+[[problems/ramsey_theory/E0564/claims/2026_12_16_alweiss|2026_12_16_alweiss]]: The argument by Codex submitted by Ryan Alweiss gives
+$\log\log R_3(n)=O((\log n)^3)$. For each fixed $c>0$ it follows
+that $R_3(n)<2^{2^{cn}}$ for all sufficiently large $n$.
 
 ***

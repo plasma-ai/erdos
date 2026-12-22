@@ -2,17 +2,17 @@
 name: set_systems/mineev_devin_2026_resolving_erdos_problem_725/corollary_1_2
 title: Corollary 1.2 on Latin squares
 desc: |
-  The claimed square count is asymptotic to
+  The number of labeled Latin squares of order $n$ is asymptotic to
   $e^{5/6-n/2}(n!)^{3n}/(n^2)!$.
 created: 2026-12-20T02:33:19Z
-updated: 2026-12-20T02:33:19Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
 
 [[set_systems/mineev_devin_2026_resolving_erdos_problem_725/_index|Mineev and Devin]],
-Corollary 1.2 and Remark 1.3 (p. 2), `Erdos725Target.latinSquares` in
-`Solution.lean`.
+December 2026, Corollary 1.2 (p. 2) and Remark 1.3 (p. 3), and
+`Erdos725Target.latinSquares` in `Solution.lean`.
 
 **Statement.** The paper states that the number of labeled Latin squares
 of order $n$ satisfies
@@ -29,9 +29,12 @@ last row is forced. Substitution of $k=n-1$ in
 gives the displayed expression with the extra factor $e^{-1/(3n)}$.
 Substituting $k=n$ instead would lose a limiting factor of $e^{1/2}$.
 
-**Read status.** Claims checked on p. 2 and against the Lean asymptotic.
-The completion argument was read, without checking the uniform estimate
-or building the proof.
+**Read status.** Claims checked on pp. 2–3. The
+[[set_systems/mineev_devin_2026_resolving_erdos_problem_725/evidence/verify/replay_receipt|kernel replay]]
+of 2026-12-22 covers the square asymptotic. The
+[[set_systems/mineev_devin_2026_resolving_erdos_problem_725/evidence/verify/statement_fidelity/grade|graded statement review]]
+checks that limit and separately verifies the completion bijection for
+$n\ge1$. Neither registered target states the exact equality.
 
 ## Bears on
 

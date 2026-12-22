@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # problems/diophantine_problems/E0324/claims
@@ -24,8 +24,8 @@ values at distinct arguments distinct. The claim is pending.
 [[problems/diophantine_problems/E0324/claims/2026_12_12_bie|2026_12_12_bie]]: Pinxian Bie claims that $(U_{541}X+1)^9$ works, where $U_0=1000$ and
 $U_{j+1}=4^{U_j}$. The same step is claimed for every degree at least nine.
 
-[[problems/diophantine_problems/E0324/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert's Lean theorem states an affirmative answer with no
-hypothesis, using the four-term bound from OpenAI's Vojta development.
+[[problems/diophantine_problems/E0324/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert proves that some integer polynomial has distinct sums
+on all pairs $0\le a<b$. The theorem leaves the polynomial unspecified.
 
 [[problems/diophantine_problems/E0324/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims that $(MX+1)^9$ works for every sufficiently large
 integer $M$, even on unordered pairs of integers with repetitions.

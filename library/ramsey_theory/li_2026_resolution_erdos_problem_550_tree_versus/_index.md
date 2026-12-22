@@ -1,109 +1,95 @@
 ---
 name: ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus
 desc: |
-  Claims a resolution of the Erdos-Faudree-Rousseau-Schelp question bounding
-  tree versus complete multipartite Ramsey numbers for all large trees.
+  Li's Ramsey bound for large trees against fixed multipartite graphs
+  follows with a separate embedding in place of his v1 Lemma 3.1.
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:25:29Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus
 
 [[ramsey_theory/_index|..]]
 
-[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_1_1|theorem_1_1]]: The inequality of Problem 550 as stated by an unrefereed 2026 preprint that
-claims to prove it; recorded as an author's claim, not an accepted theorem.
+[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/lemma_3_1|lemma_3_1]]: The conditional degree tests in Li v1 leave the number of cuts
+uncontrolled relative to cluster size, even for a star.
 
-[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_3_2|theorem_3_2]]: The off-Turan tree-embedding theorem of an unrefereed 2026 preprint, a tool
-for its claimed proof of the Problem 550 inequality; recorded as an
-author's claim, statement checked, proof not read.
+[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_1_1|theorem_1_1]]: For every sufficiently large tree, Li's Ramsey bound in terms of the
+two smallest parts holds with a separate proof of the embedding step.
 
-[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_5_2|theorem_5_2]]: The finite null-blocker compactness theorem of an unrefereed 2026 preprint,
-a tool for its claimed proof of the Problem 550 inequality; recorded as an
-author's claim, statement checked, proof not read.
+[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_3_2|theorem_3_2]]: With the forbidden multipartite graph absent from the complement,
+a fixed positive density surplus at Li's host order forces the tree.
+
+[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_5_2|theorem_5_2]]: Approximate intersection bounds allow deletion of at most a−1
+vertices and a partition avoiding each color's forbidden hyperedges.
 
 ***
 
-E. Li, *A resolution of Erdős Problem 550 on tree versus complete multipartite
-Ramsey numbers*, arXiv:2606.23659 (v1 22 June 2026; v2 2 August 2026). Preprint.
+Eric Li, *A resolution of Erdős Problem 550 on tree versus complete
+multipartite Ramsey numbers*. Preprint, arXiv:2606.23659.
 
-The copy read for this card is the arXiv v1 (stamped 22 Jun 2026, dated June 23,
-2026), 20 pages numbered 1--20 and complete: Sections 1--9, the acknowledgments
-and the reference list are present, and every theorem, equation and section
-destination named inside it resolves within it, though the proofs cite several
-propositions, lemmas and Corollary 3.3 as "Theorem" (for example "Theorem 2.1"
-for Proposition 2.1, p. 5, and "Theorems 5.3 and 5.4" for Lemmas 5.3 and 5.4,
-p. 16). The arXiv listing's v2 (comment: "V2: The proof has been formally
-verified in Lean. 26 pages") was not compared; locators below are v1 pages.
-Source URL: <https://arxiv.org/abs/2606.23659v1>. The arXiv record names
-arXiv's non-exclusive distribution license (arXiv:2606.23659), every other right
-reserved.
+- [Version 1](https://arxiv.org/abs/2606.23659v1), 22 June 2026,
+  dated 23 June in the text, 20 pages. All locators here refer to v1.
+  It contains §§1–9, acknowledgments and references.
+- [Version 2](https://arxiv.org/abs/2606.23659v2), 2 August 2026,
+  26 pages. Its §3 allocates whole matching edges and numbers the
+  embedding theorem 3.6. Neither that proof nor the Lean verification
+  reported for v2 was assessed here.
 
-Read status: claims checked for Theorem 1.1, the lower bound (1) and the
-two-sided form (3) (read clause by clause on the page images of pp. 1--2),
-and for Theorems 3.2, 5.1 and 5.2 (pp. 4--5, 10--11 and 13);
-the proof (Sections 3--8) was not read, and its architecture is recorded from
-the paper's own summary on p. 2 and the section headings. The paper's claim
-to resolve the problem is recorded as a claim.
+**Read status.** Proof partially verified for v1. The
+[[../wiki/problems/ramsey_theory/E0550/claims/evidence/verify/whole_claim/report|review of v1 alone]]
+found a counterexample to
+[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/lemma_3_1|Lemma 3.1]].
+This leaves the argument on p. 8 incomplete. The
+[[../wiki/problems/ramsey_theory/E0550/claims/evidence/verify/whole_claim_3/report|review of the combined proof]]
+and its
+[[../wiki/problems/ramsey_theory/E0550/claims/evidence/verify/whole_claim_3/grade|independent grade]]
+verify Theorem 1.1 with a restricted embedding supplied by Plasma AI
+in place of that step. The external inputs were checked at statement
+and application depth.
 
 ## Contents
 
-- Introduction (pp. 1--2): $R(J,L)$ and the complete multipartite graph
-  $K_{m_1,\dots,m_k}$; Chvátal's $R(T,K_k)=(k-1)(|T|-1)+1$ for every tree [5];
-  Burr's canonical construction $R(J,L)\ge(\chi(L)-1)(n-1)+\sigma(L)$ for a
-  connected $n$-vertex $J$ [4], giving (1) $R(T,F)\ge q(n-1)+a$ for
-  $F=K_{m_1,\dots,m_k}$, $q=k-1$, $a=m_1$ (on $q(n-1)+a-1$ vertices, $q$
-  disjoint cliques of order $n-1$ and one of order $a-1$ in one color, every
-  edge between them in the other); Erdős, Faudree, Rousseau and Schelp
-  "proved the corresponding large-tree result when the smallest part has
-  order 1" and asked the question (2) for arbitrary fixed part sizes,
-  "question (2) of [7, p. 153]", recorded as Erdős Problem 550 (Li's [7] is
-  the 1989 paper in Ann. New York Acad. Sci. 576).
-- [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_1_1|Theorem 1.1]]
-  (p. 2, claimed): fix $k\ge2$ and $1\le m_1\le\dots\le m_k$; there is
-  $n_0=n_0(m_1,\dots,m_k)$ such that every $n$-vertex tree $T$ with $n\ge n_0$
-  satisfies $R(T,K_{m_1,\dots,m_k})\le(k-1)(R(T,K_{m_1,m_2})-1)+m_1$. With (1)
-  this gives (3): $0\le R(T,F)-(q(n-1)+a)\le q(r-n)$, $r=R(T,K_{m_1,m_2})$.
-- Proof architecture (p. 2 and the headings): the chain uniform EFRS
-  asymptotic (Proposition 2.1, p. 3, "the uniform corollary following
-  Theorem 2" of the 1985 paper [6]) ⟹ off-Turán embedding
-  ([[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_3_2|Theorem 3.2]],
-  pp. 4--5, via Szemerédi regularity and the
-  Hladký--Piguet regular-matching lemma, Section 3) ⟹ near-Turán red density
-  (Corollary 3.3) ⟹ stable reservoirs (Erdős--Simonovits stability,
-  Proposition 2.2; Lemma 6.1, Section 6) ⟹ profile and blocker inequalities
-  (the profile Lemma 4.3 of Section 4 and Lemmas 7.1--7.2 of Section 7,
-  "Blocker hypergraphs") ⟹ compactness rounding (the null-blocker theorems
-  5.1, pp. 10--11, and
-  [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_5_2|5.2]],
-  p. 13, with shadow hypergraphs, Section 5) ⟹ Ramsey capacity
-  contradiction (Section 8, p. 19). The proof of Theorem 1.1 itself runs
-  through Sections 6--8 (pp. 16--19), with Sections 3--5 as its tools.
-  Section 9 (p. 20): concluding remarks.
-- Acknowledgments (p. 20): the author declares the use of OpenAI's ChatGPT
-  "for ideation, formulation, proof exploration and refinement, narrowing the
-  search space, programming, LaTeX formatting and other forms of
-  orchestration" and takes "full responsibility for the accuracy of the final
-  contents of this paper". Recorded as the source's own provenance
-  declaration; no part of the argument was checked.
-- Context cited (p. 2): Balla, Pokrovskiy and Sudakov (bounded-degree tree
-  Ramsey goodness), Montgomery, Pavez-Signé and Yan (J. Combin. Theory Ser. B
-  173 (2025), bounded-degree trees versus general graphs) and Mi and Wang
-  (arXiv:2605.26826, one large part).
+- **Question and bound, pp. 1–2.** Li identifies the question as
+  [[ramsey_theory/erdos_1989_multipartite_graph_tree_ramsey_numbers/question_p153|question (2) of Erdős, Faudree, Rousseau and Schelp]].
+  [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_1_1|Theorem 1.1]]
+  bounds the excess over Burr's lower coloring in terms of the
+  corresponding bipartite Ramsey number. The coloring in (1) works
+  for tree order at least the smallest part size.
+- **Density, pp. 3–8.** The uniform asymptotic in Proposition 2.1
+  and regularity lead to adjacent clusters with high degree into a
+  matching. The
+  [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_3_2|embedding theorem]]
+  implies Corollary 3.3. In a counterexample the red graph must
+  have nearly as many edges as the Turán graph.
+- **Exceptional vertices, pp. 9–16.** Section 4 uses the sizes of
+  branches at a tree centroid to bound blue degrees into large
+  parts. Theorems 5.1 and
+  [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_5_2|5.2]]
+  turn conditions on event intersections into a partition avoiding
+  prescribed hyperedges, with a bounded deletion set.
+- **Ramsey argument, pp. 16–19.** Stability yields large parts
+  without a red copy of the complete bipartite graph on the two
+  smallest classes. Sections 6–8 apply the profile and partition
+  results to enlarge those parts beyond their total Ramsey capacity.
+- **Concluding remarks and provenance, p. 20.** Li credits OpenAI's
+  ChatGPT with help including proof exploration, programming and
+  writing. He takes responsibility for the paper.
 
 ## Compiled scope
 
-Pages 1--5, 9--11, 13, 16 and 18--20 were read on the page images, which carry
-every section heading, and the remaining statement labels in the text
-layer. The proof was not read, no step was checked, and nothing here is
-independently reviewed.
+The
+[[../wiki/problems/ramsey_theory/E0550/claims/2026_06_22_li|accepted result]]
+covers [[../wiki/problems/ramsey_theory/E0550/_index|Problem 550]]
+with the positive part sizes fixed. It uses Li's proof outside the
+defective embedding step. The replacement is a separate argument by
+the reviewer of v1, distinct from Li's later revision.
 
-**Bears on.** [[../wiki/problems/ramsey_theory/E0550/_index|#550]]: Theorem 1.1 states the
-problem's inequality (with $\chi(K_{m_1,\dots,m_k})=k$) for fixed part sizes
-and all sufficiently large trees; it is an unrefereed claim, and the page
-keeps the erdosproblems.com label. Theorems 3.2 and 5.2 bear on the problem only
-as steps of the claimed proof of Theorem 1.1.
+Some citations within v1 use “Theorem” for another kind of result.
+On p. 5 the reference to 2.1 means Proposition 2.1. On p. 8 the
+reference to 3.1 means Lemma 3.1. On p. 16 the references to 5.3–5.6
+mean the lemmas of those numbers, and 3.3 is a corollary.
 
-No file of this source is held: no license on record permits its redistribution,
-and the card cites the edition it names above.
+No file of this source is held. The arXiv record lists the
+non-exclusive distribution license and no permission for redistribution.

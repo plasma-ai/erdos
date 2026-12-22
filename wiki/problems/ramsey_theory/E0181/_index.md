@@ -2,16 +2,17 @@
 name: problems/ramsey_theory/E0181
 title: Problem 181
 desc: |
-  Asks whether $R(Q_n)\ll 2^n$ for the $n$-dimensional hypercube graph $Q_n$,
-  which has $2^n$ vertices. It was open on erdosproblems.com, and a 2026 OpenAI
-  release preprint claims the linear bound in full.
+  OpenAI proved that $R(Q_n)\le C2^n$ with the same constant $C$ in
+  every dimension. The two-color Ramsey number of the hypercube
+  therefore grows linearly in its number of vertices.
 tags:
 - Graph theory
 - Ramsey theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:20:28Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # Problem 181
@@ -40,25 +41,12 @@ paper poses the cubes as "an interesting test case" with a prize and states no
 expected answer, and Erdős's 1981 survey says "Burr and I expected (16) to be
 true and (16') to be false" ([Er81], p. 13).
 
-**Status.** Claimed: a preprint that appeared after the search described here
-claims the linear bound $R(Q_n)\le C2^n$ in full. Bloom's catalog labeled the
-problem OPEN (accessed 2026-09-18). The best bounds located in that search dated
-2026-09-18 UTC, whose scope the Current assessment records, are the following.
-The first is the trivial $R(Q_n)\ge2^n$, since a copy of $Q_n$ needs $2^n$
-vertices. The second is Tikhomirov's $R(Q_n)\le2^{2n-cn+1}+2$ for all large $n$
-with $c=0.03656$, that is $R(Q_n)\le2^{1.96344n+1}+2$ (European J. Combin. 120
-(2024), 103954, refereed; cited from the arXiv v3). The search found no proof of
-the linear bound, no counterexample, no preprint and no proof claim. This is a
-bounded negative finding, not a certificate of openness. After that search, the
-OpenAI release's preprint of 23 September 2026 claimed the linear bound
-$R(Q_n)\le C2^n$ in full. The claim page
-[[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI 2026]] records it
-as claimed, since it is unrefereed and unreviewed, and the third-party Lean
-proof of the theorem that formal-conjectures links has not been built or
-audited here. The curator's blog post
-[[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|Erdős problems in the OpenAI proofs]]
-(8 October 2026) lists the claim, as a claim and not an endorsement, and says
-that the release gives no formal proof of it.
+**Status.** Yes.
+[[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI]]
+proved that one absolute constant $C$ gives $R(Q_n)\le C2^n$ for
+every $n\ge0$. A copy requires $2^n$ vertices, so $R(Q_n)=\Theta(2^n)$.
+In particular the ratio $R(Q_n)/2^n$ stays bounded, answering the
+question of Erdős and Sós in [Er93].
 
 **Source.** [erdosproblems.com/181](https://www.erdosproblems.com/181),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -128,58 +116,58 @@ https://www.erdosproblems.com/181, accessed 2026-09-18.
 - [OAI26] OpenAI, The hypercube Ramsey number has linear order. Preprint of
   the OpenAI mathematics release, 23 September 2026
   ([paper.pdf](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/paper.pdf)
-  at the release's pinned revision); not an erdosproblems.com key; unrefereed;
-  the release's Lean proves only its Lemma 2.1 and elementary bounds, not
-  Theorem 1.1, and a third-party Lean proof of Theorem 1.1, not built here,
-  is recorded under Formalization. Claims checked for Theorem 1.1, Lemma
-  2.1 and the staging statements of the proof; the proof read for
-  structure only. Library home:
-  [[../library/ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/_index|openai_2026_hypercube_ramsey_number_has_linear_order]];
-  result page
-  [[../library/ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/theorem_1_1|theorem_1_1]].
-  Claim page:
-  [[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI 2026]].
+  at the release's pinned revision). The
+  [[../library/ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/_index|library card]]
+  covers the manuscript and
+  [[../library/ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/theorem_1_1|Theorem 1.1]].
+  Bloom's
+  [[../library/number_theory/bloom_2026_erdos_problems_openai_proofs/_index|post of 8 October 2026]]
+  lists the result without endorsing it.
 
-**Formalization.** A third-party Lean proof, not built or audited here. The
-file
-[`ErdosProblems/181.lean`](https://github.com/google-deepmind/formal-conjectures/blob/62fbe629b211d6b14ce65c56df0ec92866d2af42/FormalConjectures/ErdosProblems/181.lean)
-of formal-conjectures at the linked commit (the `main` head on 2026-09-18; 1,343
-bytes) declares `erdos_181 : ∃ C > (0 : ℝ), ∀ n : ℕ, (diagonalGraphRamsey
-(hypercube n) : ℝ) ≤ C * 2 ^ n` under `category research open`, with proof
-`sorry` and no `formal_proof` attribute; its docstring cites [Er93] and [Ti22].
-Its
-[revision of 11 October 2026](https://github.com/google-deepmind/formal-conjectures/blob/59f54ca88e52c610e200219b31bfecf242af5c2d/FormalConjectures/ErdosProblems/181.lean)
-moved the theorem to `research solved`, kept the statement and its `sorry`,
-added the release's manuscript ([OAI26] here) to the references under the key
-[OpenAI26], and linked as its formal proof the theorem of the same name and
-statement in Yao Xu's repository
-[`hypercube-ramsey-lean4`](https://github.com/cadamcat/hypercube-ramsey-lean4/tree/ad206e1bf8240c28b538dfe72f10364cbc1591da)
-at its tag v1.0.0 of 8 October 2026. The repository credits the theorem to
-[OAI26] and reports a build without `sorry` whose theorem uses only the three
-standard axioms, a kernel replay, and Comparator checks in which the Lean
-kernel and the independent checker nanoda accept the proof; the claim page
-[[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI 2026]]
-describes it. The community database (teorth/erdosproblems) lists the problem
-as open and its statement as formalized, with entries last updated 31 August
-2025 and 7 September 2026, and the formal status as unformalized; the
-erdosproblems.com indicator reads "Formalised statement? Yes" (it read "No" on
-2026-09-05). Nothing was built or checked here.
+**Formalization.** OpenAI's release supplies elementary bounds and
+Lemma 2.1, the reduction to a sequence of counterexamples.
+[[../library/ramsey_theory/xu_2026_hypercube_ramsey_number_has_linear_order_lean_4/erdos_181|Yao Xu's separate Lean formalization]]
+proves the full upper bound as `Erdos181.erdos_181`. The
+[Formal Conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/59f54ca88e52c610e200219b31bfecf242af5c2d/FormalConjectures/ErdosProblems/181.lean)
+of 11 October 2026 links Xu's proof and labels the theorem
+`research solved`. Its own proof is a placeholder.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation, accessed 2026-09-18).** The
-statement above; OPEN; source keys [BuEr75] and [Er93, p. 346]. The commentary,
-in summary, attributes the conjecture to Burr and Erdős while noting that in
-[Er93] Erdős describes the behavior of $R(Q_n)$ as a question he and Sós could
-not decide, namely whether $R(Q_n)/2^n$ tends to infinity; it gives the trivial
-bound $R(Q_n)\le R(K_{2^n})\le C^{2^n}$, says that it was improved several
-times, names Tikhomirov's $R(Q_n)\ll2^{(2-c)n}$ with $c\approx0.03656$
-permissible as the best bound, and places the problem as number 20 of the Ramsey
-theory section of the graphs problem collection. The thread has one comment (23
-July 2026), reporting a misspelling in the commentary that its author says was
-found with an AI assistant; the proof-claim tab is empty. The community database
-record (accessed 2026-09-18) lists the problem as open and its statement as
-formalized.
+**Linear order.** For every $n\ge1$,
+
+$$
+3\cdot2^{n-1}-1\le R(Q_n)\le C2^n.
+$$
+
+For the lower bound take two blocks of sizes $2^n-1$ and
+$2^{n-1}-1$, with red edges inside each block and blue edges across.
+The cube is connected, so a red copy would have to fit inside one
+block. A blue copy would need $2^{n-1}$ vertices on each side for
+the two parity classes. Thus this coloring on $3\cdot2^{n-1}-2$
+vertices avoids both copies. The introduction of [OAI26] attributes
+this argument to Conlon, Fox, Lee and Sudakov, *Ramsey numbers of
+cubes versus cliques*, Combinatorica 36 (2016), 37–70. At dimension
+zero the cube has one vertex, so $R(Q_0)=1$.
+
+For the upper bound,
+[[../library/ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/theorem_1_1|OpenAI's Theorem 1.1]]
+rules out a sequence of red-blue colorings of $K_{N,N}$ with
+$n\to\infty$, $N/2^n\to\infty$ and no monochromatic $Q_n$. Such a
+sequence would exist if $R(Q_n)/2^n$ were unbounded. The proof
+controls the two color densities on subsets of the host sides.
+It assigns distinct vertices to the cube's odd parity class and
+uses Hall's theorem to match the even vertices to common neighbors
+in the chosen color. The bound gives no numerical value of $C$
+and leaves open whether $R(Q_n)/2^n$ converges.
+
+**Catalog context.** On 18 September 2026 erdosproblems.com showed
+OPEN and described Tikhomirov's estimate as the best known bound.
+The commentary attributes the conjecture to Burr and Erdős and
+mentions the question of Erdős and Sós about divergence in [Er93].
+It lists the cube as number 20 in the Ramsey theory section of the
+graphs problem collection. The community database then recorded the
+problem as open and its statement as formalized.
 
 **Origin.** [BuEr75], in the Rényi archive scan. Section 7, "Problems and
 conjectures" (printed pp. 238--239), after recording that the linear-Ramsey
@@ -208,9 +196,9 @@ whether $\lim_{n\to\infty}r(C^{(n)},C^{(n)})/2^n=\infty$ is true", with
 $C^{(n)}$ the $n$-dimensional cube; a question with no conjectured
 answer, as the erdosproblems.com commentary reports.
 
-**Best known bounds.** Upper: Tikhomirov's
-[[../library/ramsey_theory/tikhomirov_2024_remark_ramsey_number_hypercube/corollary_1_2|Corollary 1.2]],
-p. 2 of the arXiv v3:
+**Earlier upper bounds.** Tikhomirov states in
+[[../library/ramsey_theory/tikhomirov_2024_remark_ramsey_number_hypercube/corollary_1_2|Corollary 1.2]]
+(arXiv v3, p. 2),
 "Let $n_0,c>0$ be as in the last theorem. Then for every $n\ge n_0$, the
 Ramsey number of the hypercube $Q_n$ satisfies $r(Q_n)\le2^{2n-cn+1}+2$",
 where
@@ -249,39 +237,7 @@ reference [8], that bipartite graphs on $m$ vertices with maximum degree $d$ and
 $r(H)\ge2^{c'd}m$ exist, so "a proof of the aforementioned conjecture of
 Burr and Erdős or even a weaker bound $r(Q_n)=2^{n+o(n)}$ should
 necessarily make use of properties of the hypercube other than the size of
-its vertex set and the vertex degrees". Lower: the trivial $R(Q_n)\ge2^n$
-(a copy of $Q_n$ needs $2^n$ vertices), and $R(Q_n)\ge3\cdot2^{n-1}-1$ for
-every $n\ge1$ from the two-block coloring (for $n\ge2$, blocks of $2^n-1$
-and $2^{n-1}-1$ vertices, red inside each block and blue across: a red
-component is too small for $Q_n$, and a blue copy would need $2^{n-1}$
-vertices in each block), which [OAI26]'s introduction states with that
-argument and attributes to the introduction of Conlon, Fox, Lee and
-Sudakov, *Ramsey numbers of cubes versus cliques*, Combinatorica 36
-(2016), 37--70, a paper outside this page's sources; erdosproblems.com gives no
-lower bound. So
-$3\cdot2^{n-1}-1\le R(Q_n)\le2^{1.96344n+1}+2$ for large $n$, and the
-question is whether the exponent can be brought down to $n$.
-Read depth: claims checked for Theorem 1.1, its Remark, Corollary 1.2 and
-Remark 1.3 (pp. 2--3) and for the introduction's quotations (p. 1); no
-proof was read.
-
-**Claimed resolution (2026).** The OpenAI mathematics release's preprint
-*The hypercube Ramsey number has linear order* (23 September 2026) states
-as its Theorem 1.1 that $R(Q_n)\le C2^n$ for an absolute $C$ and every
-$n\ge0$, which with the two-block lower bound $R(Q_n)\ge3\cdot2^{n-1}-1$
-would determine the order of $R(Q_n)$; the manuscript gives no value of $C$
-and does not decide whether $R(Q_n)/2^n$ converges. It is recorded on the
-claim page
-[[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI 2026]]: a
-release preprint, unrefereed, with Lean in the release for its Lemma 2.1 only
-and no independent review known, carded at
-[[../library/ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/_index|openai_2026_hypercube_ramsey_number_has_linear_order]]
-with Theorem 1.1, Lemma 2.1 and the staging statements of its proof read
-at claims checked and the proof read for structure only. A third-party Lean
-proof of Theorem 1.1, linked by formal-conjectures on 11 October 2026, is
-described on the claim page and has not been built or audited here. The
-preprint postdates the search below and does not change the upper bound
-recorded above until it is accepted.
+its vertex set and the vertex degrees".
 
 **Adjacent work that is not the problem.** [HSZ26] studies
 $f(Q_n,C_k,q)$, the least number of colors in an edge-coloring of $Q_n$ in
@@ -326,23 +282,13 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X. Not held: the
 journal texts of [Ti22] and [CFS16]. [Er93] was not held at the time of
 the search.
 
-**Remaining gaps.** (1) The exponent gap between $n$ and $1.96344n$ is
-closed only by the unreviewed 2026 claim; what would settle it is a
-refereed version or a documented independent acceptance of that proof, a
-build here of the third-party Lean proof with an audit of its statement, a
-superlinear lower bound, or an independent improvement of the exponent.
-(2) [Er93],
-one of erdosproblems.com's two keys, has its problem 12 (p. 346) quoted above,
-confirming erdosproblems.com's account of the Erdős--Sós question; the prior
-bound $2^{2n+6}$ is cited from [CFS16]'s preprint, whose journal text was not
-compared. (3) Proof coverage is statements
-only: Theorem 1.1 and Corollary 1.2 of [Ti22] are paged at claims checked,
-and of [OAI26]'s claimed proof of the linear bound the statements of
-Theorem 1.1, Lemma 2.1 and the staging results are read at claims checked
-and the proof for structure only; nothing is independently reviewed. (4)
-The journal text of [Ti22] was not compared with the arXiv v3.
-(5) The formal-conjectures file is a statement, not a proof; the third-party
-Lean proof it links has not been built or audited here.
+**Proof coverage.** The
+[[problems/ramsey_theory/E0181/claims/2026_10_06_openai|OpenAI claim page]]
+records the check of Xu's proof of the linear upper bound. The
+written proof in [OAI26] was read for structure. The statements of
+Theorem 1.1, Lemma 2.1 and the intermediate results listed on its
+card were checked against the manuscript. The earlier bounds in
+[Ti22] and [CFS16] are cited from their preprints.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -364,6 +310,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/ramsey_theory/tikhomirov_2024_remark_ramsey_number_hypercube/_index|tikhomirov_2024_remark_ramsey_number_hypercube]]
 - [[../library/ramsey_theory/tikhomirov_2024_remark_ramsey_number_hypercube/corollary_1_2|tikhomirov_2024_remark_ramsey_number_hypercube / corollary_1_2]]
 - [[../library/ramsey_theory/tikhomirov_2024_remark_ramsey_number_hypercube/theorem_1_1|tikhomirov_2024_remark_ramsey_number_hypercube / theorem_1_1]]
+- [[../library/ramsey_theory/xu_2026_hypercube_ramsey_number_has_linear_order_lean_4/_index|xu_2026_hypercube_ramsey_number_has_linear_order_lean_4]]
+- [[../library/ramsey_theory/xu_2026_hypercube_ramsey_number_has_linear_order_lean_4/erdos_181|xu_2026_hypercube_ramsey_number_has_linear_order_lean_4 / erdos_181]]
 - [[../library/set_systems/conlon_2016_short_proofs_extremal_results_ii/_index|conlon_2016_short_proofs_extremal_results_ii]]
 
 <!-- END problem library links -->

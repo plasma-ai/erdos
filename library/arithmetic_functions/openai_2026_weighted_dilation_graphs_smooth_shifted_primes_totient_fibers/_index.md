@@ -1,33 +1,27 @@
 ---
 name: arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers
 desc: |
-  A 68-page manuscript claiming Erdős's conjecture on the largest totient
-  fibers, $g(n)>n^{1-\varepsilon}$ for infinitely many $n$, by a
-  product-and-pigeonhole step from a claimed count of $x^{1-o(1)}$ primes
-  $p\in(2x,5x]$ with $P^+(p-1)\le x^\delta$ for fixed $\delta>0$, itself from
-  a transference theorem for weighted dilation graphs, a Type II estimate and
-  a sieve; bears on Problem 821, on Problem 824 through a draft that reruns it
-  with a change of sign, and, as background, on Problem 1057.
+  OpenAI proves Erdős's conjecture on the largest totient fibers. For
+  every fixed $\delta>0$ it counts at least $x^{1-o(1)}$ primes in
+  $(2x,5x]$ with $P^+(p-1)\le x^\delta$. Products of these primes
+  give the totient multiplicities of Problem 821.
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-18T10:20:12Z
+updated: 2026-12-22T04:15:29Z
 ---
 
 # arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers
 
 [[arithmetic_functions/_index|..]]
 
-[[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_1|theorem_1_1]]: The claimed resolution of Erdős's conjecture on the largest totient fibers:
-for every ε > 0 infinitely many n have more than n^(1-ε) preimages under
-Euler's function, derived from Theorem 1.2 by products of smooth-predecessor
-primes and a pigeonhole count; Problem 821's question, unverified here.
+[[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_1|theorem_1_1]]: For every $\varepsilon>0$, infinitely many $n$ have more than
+$n^{1-\varepsilon}$ preimages under Euler's totient function.
+OpenAI proves this by counting products of distinct primes with
+smooth predecessors.
 
-[[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_2|theorem_1_2]]: The claimed count of smooth shifted primes: for every fixed δ in (0,1/4) at
-least x^(1-o(1)) primes p in (2x,5x] have p-1 free of prime factors above
-x^δ, which the manuscript derives from a weighted-dilation-graph
-transference theorem, a Type II estimate and a sieve on primes 2u+1; the
-input to Theorem 1.1 and the claimed resolution of the smooth-predecessor
-conjecture, unverified here.
+[[arithmetic_functions/openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_2|theorem_1_2]]: For every fixed $\delta>0$, at least $x^{1-o(1)}$ primes $p$ in
+$(2x,5x]$ have no prime factor of $p-1$ above $x^\delta$. This is
+the arithmetic input to OpenAI's proof of Theorem 1.1.
 
 ***
 
@@ -51,17 +45,11 @@ term was read in the release's root `LICENSE` file at that revision on
 }
 ```
 
-Attestation, recorded as the source's own statements and not as this corpus's
-review: the release's root README says its manuscripts were "produced by an
-internal OpenAI model", that the collection "includes results at different
-stages of verification", that not all have Lean formalizations, and that "some
-of the unformalized results could have issues". The manuscript's own README
-carries only the title, author line "OpenAI", the date and the citation block,
-and adds no statement about human assistance or verification. The manuscript
-names no author beyond "OpenAI", carries no arXiv identifier and no journal.
-No refereed publication, arXiv version or independent review of the manuscript
-is recorded here, and nothing on this card is independently
-reviewed.
+The release became public on 6 October 2026. Its root README credits
+an internal OpenAI model and describes varying levels of verification
+across the collection. The manuscript's README gives its title, author,
+date and citation. The paper names only OpenAI as author and gives no
+arXiv identifier or journal.
 
 The release's Lean catalog (`lean/formalization.yaml`) lists no
 formalization for this manuscript, and no `lean/docs` page exists for its
@@ -77,13 +65,19 @@ prime factors* (September 17, 2026;
 [[arithmetic_functions/openai_2026_prime_predecessors_even_number_prime_factors/_index|its card]]),
 a third member of the same release family, which the manuscript does not cite.
 
-Read status: claims checked for Theorem 1.1, Theorem 1.2 and Lemma 8.1, read
-clause by clause in the TeX source (`sections/00-introduction.tex`, lines
-10--53, and `sections/07-totient-conclusion.tex`, lines 10--16; PDF pp. 1 and
-65); the statements of the intermediate theorems (3.5, 4.1, 5.1, 6.1) and
-propositions (7.1, 7.2) were read as statements, and the proofs of Sections 3--8
-were read for their structure only and no step was checked; nothing here is
-independently reviewed.
+**Read status.** Proof verified for Theorems 1.1 and 1.2 and their
+stated consequences. The
+[[../wiki/problems/arithmetic_functions/E0821/claims/evidence/verify/whole_claim/report|independent review]]
+and
+[[../wiki/problems/arithmetic_functions/E0821/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 UTC cover the print on pp. 1–68, including the
+whole argument in §§2–8. Both readers used the PDF as controlling
+and selected passages of its transcription. The
+[[../wiki/problems/arithmetic_functions/E0821/claims/evidence/verify/whole_claim/_index|source locators]]
+identify the alternative statements used to check the estimates
+attributed to [15], [21] and [22]. Those editions and the proofs of
+the outside estimates were outside the review. The review excludes
+the companion papers, historical priority and formal verification.
 
 ## Contents
 
@@ -171,7 +165,9 @@ uses the printed statement labels.
   exclusion over equality rank. Corollary 3.11 converts the moment into a
   pairing bound against a mark-independent endpoint.
 - Section 4, Small ideal kernels at every frequency (pp. 27--34;
-  `sections/03-ideal-kernels.tex`). Theorem 4.1 constructs, for any
+  `sections/03-ideal-kernels.tex`). The big prime groups here must
+  consist of all the primes in their respective intervals.
+  Theorem 4.1 constructs, for any
   $E_{\mathrm{id}}$ and frequency exponent, a raw pattern and signed
   comparison patterns with coefficients of total size $L^{C_1}$ such that the
   symmetrized ideal operator has norm at most $L^{-E_{\mathrm{id}}}$,
@@ -202,8 +198,9 @@ uses the printed statement labels.
   $A(u)=a_Q(u_*)W_\ell(u)$. Theorem 6.1: for dyadic $U,V$ with $UV\asymp x$
   and $x^{b_*}\le U,V\le x^{1-b_*}$, the rough-slot exponent $\eta_*$ below
   $b_*/4$, coefficients bounded by $L^C$, $\alpha$ supported on $W$-rough $m$
-  and satisfying (5.4) with a sufficiently large $B$, the sum of $A(u)\Psi(u/x)\alpha_m\beta_n$ over $mn=2u+1$ is
-  $O(xL^{-D_*})$, with no hypothesis on $\beta$. The proof splits $u=eh$
+  and satisfying (5.4) with a sufficiently large $B$, the sum of
+  $A(u)\Psi(u/x)\alpha_m\beta_n$ over $mn=2u+1$ is $O(xL^{-D_*})$.
+  Only the size bound is imposed on $\beta$. The proof splits $u=eh$
   smoothly, applies Cauchy's inequality, parametrizes the off-diagonal by an
   exact determinant identity ($m'-m=2ek$, $h'-h=kn$, $mh'-m'h=k$) and
   reduces to Theorem 5.1; Remark 6.2 records the order of precisions.
@@ -235,17 +232,12 @@ uses the printed statement labels.
   products of $k=\lfloor X^{2\delta}\rfloor$ smooth-predecessor primes and
   a count of possible totient values (displays (8.1), (8.2)); see the
   Theorem 1.1 page.
-- References [1]--[23] (pp. 66--68). The external inputs the proofs rest on
-  are Siegel--Walfisz and Mertens (cited to Tao's 254A lecture notes, 2014),
-  the multiplicative large sieve and the derivative tests (cited to an
-  undated author-hosted draft of Montgomery--Vaughan II, accessed 13 September
-  2026), Montgomery--Vaughan 1974 (compared, not used), the Brun--Hooley sieve
-  (Ford--Halberstam 2000, reproved here), the Efron--Stein decomposition lemma
-  (1981), Buchstab's identity (1937) and the prime number theorem with log-power
-  error. The manuscript flags nothing as numerical, computer-assisted or
-  conditional; its constants are not asserted to be effective, since the
-  Siegel--Walfisz input of Theorem 2.2 is stated with constants that "need not
-  be effective".
+- References [1]–[23] (pp. 66–68). The paper cites Tao [21, 22] for
+  Mertens, the prime number theorem and Siegel–Walfisz, and Montgomery
+  and Vaughan [15] for the large sieve and derivative tests. The
+  Siegel–Walfisz constants need not be effective. The proof develops
+  the sieve [8], product projections [5], integral identity [4] and
+  transfer [19] within the paper.
 
 ## Bears on
 
@@ -255,11 +247,11 @@ uses the printed statement labels.
   AI's 2026 preprint ([[arithmetic_functions/plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|its card]]), whose formalization vendors
   `totient-fibers-lean4`'s Lean proof of these results. Unverified here; the
   claim is pending this corpus's review.
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: claimed
-  resolution. Theorem 1.1 is the problem's question in the affirmative, for
-  every $\varepsilon>0$ and with the same $g(n)$; the claim rests on Theorem
-  1.2 and is unverified here, and the page's open status rests on acceptance
-  evidence, not on this card.
+- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]
+  follows from Theorem 1.1, with the same $g(n)$ and every
+  $\varepsilon>0$. The
+  [[../wiki/problems/arithmetic_functions/E0821/claims/2026_10_06_openai|claim page]]
+  gives the scope of the review.
 - [[../wiki/problems/arithmetic_functions/E0824/_index|Problem 824]]: claimed
   input after a change of sign. Li and Zhuang's draft of 11 October 2026
   (Theorem 1.4) says the argument for Theorem 1.2, rerun for primes $2u-1$ in
@@ -276,27 +268,20 @@ uses the printed statement labels.
   $P^+(p-1)\le x^\delta$, weaker than the positive-proportion hypothesis
   $\pi(x,x^{1-E})\ge\gamma_1(E)\pi(x)$ that the AGP theorem on
   [[integer_sequences/alford_1994_infinitely_many_carmichael_numbers/_index|its card]]
-  requires, so no Carmichael bound follows from this manuscript alone; the
-  page's status is untouched and nothing here is verified.
+  requires. No Carmichael bound is part of this review.
 - [[arithmetic_functions/baker_1998_shifted_primes_without_large_prime_factors/_index|Baker and Harman 1998]]:
-  claimed stronger exponents. Theorem 1.2 claims every fixed smoothness
-  exponent $\delta>0$ against the card's $0.2961$ (Theorem 1), though with
-  the weaker count $x^{1-o(1)}$ in place of $x/(\log x)^{C_1}$, and Theorem
-  1.1 claims the multiplicity exponent $1-\varepsilon$ against Corollary 1's
-  $0.7039$; unverified here.
+  Theorem 1 and Corollary 1 there have smoothness exponent $0.2961$
+  and multiplicity exponent $0.7039$. Theorem 1.2 here allows every
+  fixed $\delta>0$ with the weaker count $x^{1-o(1)}$.
 - [[arithmetic_functions/lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman 2022]]:
-  claimed stronger exponents. Theorem 1.2 against Theorem 1.1 there
-  ($\beta>15/(32\sqrt e)$, count $x/(\log x)^C$) and Theorem 1.1 against
-  Corollary 1.3 there (exponent $0.7156$), with the same count caveat;
-  unverified here.
+  Theorem 1.1 there states the count $x/(\log x)^C$ for
+  $\beta>15/(32\sqrt e)$. Corollary 1.3 gives exponent $0.7156$.
+  Theorem 1.1 here gives every exponent below one.
 - [[../wiki/research/erdos_416/connections|Problem 416 connections page]]:
-  its Problem 821 section names the exponent $1-\epsilon$ for every
-  $\epsilon$ as the open gap and the smooth-shifted-prime route as the one on
-  the problem page; the manuscript claims to close that gap by that route,
-  unverified here. Its obstruction (pair representations bounded by the divisor function) is
-  about a different object and is untouched.
+  its bound on pair representations by the divisor function concerns
+  a different counting problem.
 - [[../wiki/research/erdos_49/connections|Problem 49 connections page]]: its
   Problem 821 section says large multiplicity needs many primes $p$ with
   $p-1$ dividing a fixed smooth number, a different mechanism from
-  multiplication by convenient integers; Section 8 here is that mechanism,
-  supplied by Theorem 1.2 and unverified here.
+  multiplication by convenient integers. Section 8 uses products of
+  the primes supplied by Theorem 1.2.

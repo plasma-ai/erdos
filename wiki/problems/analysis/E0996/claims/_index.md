@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 # problems/analysis/E0996/claims
@@ -26,8 +26,8 @@ so no absolute $C$ exists.
 $n_{j+1}\ge2n_j$ whose Fourier tail is at most $8/\sqrt{\log\log m}$ while its
 lacunary averages have limit superior at least $3/4$ almost everywhere.
 
-[[problems/analysis/E0996/claims/2026_12_01_leung|2026_12_01_leung]]: Mira Leung claims a mean-zero function in $L^2$ satisfying every
-triple-logarithmic Fourier tail bound and a lacunary sequence along
-which its averages fail to converge to zero almost everywhere.
+[[problems/analysis/E0996/claims/2026_12_01_leung|2026_12_01_leung]]: Mira Leung proves in Lean that for each positive exponent, the Fourier
+tail bound allows lacunary averages that fail to converge to the mean
+on a set of positive measure.
 
 ***

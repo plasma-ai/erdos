@@ -4,19 +4,20 @@ title: Dúcz and Varga's unit-distance graph with independence ratio below 1/4
 desc: |
   Dúcz and Varga's arXiv preprint proves that some finite planar unit-distance
   graph has independence ratio below $1/4$, so $f(n)<n/4$ for all large $n$ and
-  the particular question has answer no. The claim is partial, comes with Lean
-  proofs, and is unreviewed.
+  the particular question has answer no. The estimate remains open.
 authors:
 - Ákos Dúcz
 - Dániel Varga
-status: claimed
+status: accepted
 claim: disproved
 scope: partial
 settles: [quarter]
+evidence:
+- reviewed
 published: 2026-06-26
 submitted: 2026-07-29
 links:
-- url: https://arxiv.org/abs/2606.28157
+- url: https://arxiv.org/abs/2606.28157v1
   kind: preprint
   date: 2026-06-26
 - url: https://github.com/danielvarga/udg-independence-ratio/tree/9a8ae2a9d5faad3e7474353a88585554f7ca1f9d/formalization
@@ -32,7 +33,7 @@ links:
   kind: discussion
   date: 2026-06-29
 created: 2026-10-07T07:44:21Z
-updated: 2026-10-08T02:31:50Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 ***
@@ -98,19 +99,42 @@ Codex" as the AI used:
 > possibility of fully characterizing the optimal face was surprising, and
 > would probably have been missed without using AI.
 
-**Covers.** A negative answer to the particular question. If the claim
-holds, then $f(n)<n/4$ for all large $n$: disjoint copies of the graph $G$ of
-Theorem 1, placed far apart, give $f(n)\le rn+O(1)$ with
-$r=\alpha(G)/|V(G)|<1/4$, and since the blow-ups of [MRVZ23] applied to
-$G_{29}$ give finite unit-distance graphs with independence ratio arbitrarily
-close to $1/\chi_{gf}(G_{29})$,
-$\limsup_{n\to\infty}f(n)/n\le1/\chi_{gf}(G_{29})<1/4.0007$. The estimate
-of $f(n)$ asked for first is not covered. The bounds that rest on no pending
-claim are $0.22936\,n\le f(n)\le(1/4+o(1))n$, the lower bound from Croft's
-density bound through the observation of Larman and Rogers and the upper
-bound from [MRVZ23].
+**Covers.** The answer to the quarter question is no. For a graph of
+order $M$ and ratio $r=\alpha(G)/M<1/4$, take separated copies and
+$n\bmod M$ isolated points. This gives
+$f(n)\le rn+(1-r)(n\bmod M)<n/4$ for all sufficiently large $n$.
+For each fixed graph $\limsup f(n)/n\le r$. Varying the graph gives
+$\limsup_{n\to\infty}f(n)/n\le1/\chi_{gf}(G_{29})<1/4.0007$.
+The claim is partial because the general estimate remains open.
 
-**Formalizations.** Beatrix Benkő's Lean 4 development, linked above at its
+**Depends on.** The rational certificate in
+[[../library/discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/lemma_1|Lemma 1]]
+gives a strict lower bound for the geometric fractional chromatic
+number. The
+[[../library/discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/theorem_1|proof of Theorem 1]]
+uses the constructions of Matolcsi, Ruzsa, Varga and Zsámboki
+([arXiv:2311.10069v4](https://arxiv.org/abs/2311.10069v4), §3).
+The review justifies the restriction and boundary counts, counts only
+translations with nonempty intersection and uses separated copies to
+obtain absolute approximation. It proves the needed transfer steps
+directly. The description of the 27-point optimal face is search
+context and plays no part in these deductions.
+
+**Acceptance.** Plasma AI accepted the written proof in
+[arXiv:2606.28157v1](https://arxiv.org/abs/2606.28157v1) on 22 December
+2026 UTC. An independent mathematical reviewer (GPT-6) returned
+[[../library/discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/verify/quarter/report|refutation-failed]]
+for Lemma 1 and the finite check, Theorem 1 and the approximation, and
+the quarter question and its consequences. A separate mathematical
+grader (GPT-6) gave all three a
+[[../library/discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/verify/quarter/grade|grade of PASS]].
+Both worked in fresh contexts. Two exact calculations checked the
+29-point graph and all 498,168 dual inequalities. The verdicts cover
+the reconstruction with the source qualifications above. They do not
+cover optimality, the smallest possible witness, the other corollaries
+or any formal proof.
+
+**Formalization.** Beatrix Benkő's Lean 4 development, linked above at its
 pinned commit, declares itself a formalization of Theorem 1 of the paper and
 proves it as `UnitDistanceGraphs.exists_independenceRatio_lt_quarter`; its
 README reports the axioms `propext`, `Classical.choice` and `Quot.sound` plus
@@ -124,9 +148,12 @@ are the claimants' result formalized, so they are links on this page and not
 claims of their own. The corpus has built neither, so no `formalized` evidence
 is listed.
 
-**Standing.** The preprint is unrefereed; the erdosproblems.com label was
-unchanged, its page was last edited on 22 January 2026 and the tab showed no
-comment on the entry; erdosproblems.com's thanks to Varga on the problem page is
-not an acceptance of the result. No outside review is recorded, and the
-certificate and the blow-ups have not been independently checked. The claim
-is therefore claimed.
+The two
+[[../library/discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/evidence/_index|numerical inputs]]
+from Varga's fork are read as text. The checks use the coordinates
+and certificate entries without running Lean or the authors' Python.
+
+**Source coverage.** The recorded search covers the erdosproblems.com
+page and proof-claims tab and the preprint's arXiv record. Bloom's
+catalog labeled the problem open up to 6 October 2026. The page was
+last edited on 22 January 2026. No refereed publication is cited here.

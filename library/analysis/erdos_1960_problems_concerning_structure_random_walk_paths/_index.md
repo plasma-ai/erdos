@@ -186,8 +186,8 @@ not reconstructed.
 **Bears on.** [[../wiki/problems/analysis/E1166/_index|#1166]]: the
 [[analysis/erdos_1960_problems_concerning_structure_random_walk_paths/planar_maximum_multiplicity|planar upper bound]]
 on maximum local time, resting on (2.5), is one of the two inputs to the
-recorded deduction that the union of favorite sets by time $n$ has size
-$O((\log n)^2)$ almost surely; that deduction is a pending claim.
+deduction for simple symmetric walk. The union of favorite sets by
+time $n$ has size $O((\log n)^2)$ almost surely.
 [[../wiki/problems/analysis/E1165/_index|#1165]]: Hao, Li, Okada and
 Zheng, whose Theorem 1.1 answers the problem, take the first estimate of
 their Lemma 2.1 from (2.5) and attribute the original-walk estimate of

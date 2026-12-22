@@ -6,7 +6,7 @@ desc: |
   probability that a finite Gaussian Laplace sum stays below $e^{-L}$
   in absolute value.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T03:05:59Z
 ---
 
 ***
@@ -36,6 +36,10 @@ and compare two independent copies for the lower bound.
 
 **Read status.** Claims checked. The process and bounds were checked
 against the print and the outline was read. The proof was not verified.
+The
+[[polynomials/hoystad_2026_constant_factor_lower_envelope_random_littlewood_polynomials/evidence/verify/statement_fidelity/grade|graded statement review]]
+finds that none of the nine registered targets states either this
+two-sided estimate or the separate upper bound.
 
 ## Bears on
 

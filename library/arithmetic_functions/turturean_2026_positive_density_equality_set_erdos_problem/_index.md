@@ -1,11 +1,12 @@
 ---
 name: arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem
 desc: |
-  Proves a positive-density set of integers where the least prime congruent to
-  one modulo n equals the least integer whose totient is divisible by n.
+  With the correction to (5.37), Turturean proves positive lower density
+  for equality of the two minima in Problem 456. The uniqueness result
+  assumes Dickson’s conjecture for infinitude.
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:41:31Z
+updated: 2026-12-22T07:29:50Z
 ---
 
 # arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem
@@ -43,12 +44,14 @@ pp. No notice is printed in the file, no arXiv record for the paper was found
 states no license (https://www.overleaf.com/read/hqwctkrwwkgx, read 2026-10-02);
 the term is unstated.
 
-For each n let p_n be the least prime congruent to 1 mod n and m_n the least m
-with n dividing phi(m), so m_n <= p_n always. Theorem 1.1 (p. 2) proves there is
-c > 0 with #{n <= x : m_n = p_n} >= c x for all sufficiently large x, and
-Corollary 1.2 (p. 2) deduces negative answers to the first two questions of
-Erdős Problem 456: m_n < p_n is not true for almost all n, and p_n/m_n ->
-infinity is not true for almost all n. Theorem 1.4 (pp. 2--3) proves, assuming
+For each $n$ let $p_n$ be the least prime congruent to $1$ modulo $n$
+and $m_n$ the least positive integer $m$ with $n\mid\varphi(m)$.
+Then $m_n\le p_n$. With the correction below, Theorem 1.1 (p. 2) gives
+$\#\{n\le x:m_n=p_n\}\ge cx$ for some $c>0$ and all sufficiently large
+$x$. Corollary 1.2 (p. 2) deduces negative answers to the first two
+questions of Erdős Problem 456. The equality set prevents both strict
+inequality and divergence of the ratio for almost all $n$.
+Theorem 1.4 (pp. 2--3) proves, assuming
 Dickson's conjecture for the triple of linear forms t, 2t+1, 8t+1 (shown
 admissible on p. 10), that there are infinitely many uniqueness primes
 (Definition 1.3: primes p for which p-1 is the unique n with m_n = p); that p =
@@ -57,8 +60,8 @@ conjecture (Corollary 3.2, p. 10), and the paper does not claim an unconditional
 answer to the third question (p. 2). The conditional part rests on the
 maximal-divisor criterion of Lemma 2.3 (p. 8). The proof of Theorem 1.1 counts
 base pairs (Definition 4.1, p. 11: triples (b,s,P) with P and p = bsP+1 prime
-and P^2 > p) in the range 1 <= b <= H = floor(kappa log x), x/2 < sP <= x. Any
-smaller totient cover of n = sP must then contain a prime aP+1, and peeling
+and P^2 > p) in the range 1 <= b <= H = floor(kappa log x), x/2 < sP <= x. If
+m_n < p_n for n = sP, then a prime aP+1 divides m_n, and peeling
 (Lemma 4.2, p. 11) encodes a competitor by a divisor d > 1 of s and a prime q =
 (s/d)cP+1 with q m_d < p; a base pair with no such competitor has m_n = p_n
 (Proposition 4.4, p. 13). Five ingredients then combine: tightness of the
@@ -76,12 +79,19 @@ produced by an automated audit-and-revise scaffold designed by the author"
 (p. 1), the scaffold querying GPT-5.5-Pro (OpenAI), and that the author has
 independently verified the final proof (p. 1).
 
-Read status: claims checked for Theorem 1.1, Corollary 1.2 and Theorem 1.4.
-The proofs of Theorem 1.4 (Lemmas 2.1--2.3, Lemma 3.1, Corollary 3.2 and
-the admissibility check) and of Lemma 4.2 and Proposition 4.4 were checked
-step by step on pp. 7--13. The analytic estimates behind Theorem 1.1
-(Sections 5--9 and Appendices A--C) were followed for structure only and
-were not verified. Nothing here is independently reviewed.
+**Read status.** Proof verified for Theorem 1.1 and Corollary 1.2
+with the correction in the
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/report|independent written review]],
+confirmed by the
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/grade|separate grade]]
+of 22 December 2026 UTC. In (5.37), p. 31, the printed upper bound
+$(\log X)^\delta$ can omit every contributing $k$. The review uses
+$(\log(2X))^\delta$ to obtain (5.40). Theorem 1.4 was also verified
+with its stated hypothesis for infinitude. The reviewer read pp. 1–71
+including Appendices A–C, apart from the acknowledgment on p. 1.
+The [[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/whole_claim/_index|review record]]
+identifies the external results read at statement depth. Only the May
+edition and the explicit corrections in the review are covered.
 
 Source: <https://www.overleaf.com/read/hqwctkrwwkgx>.
 
@@ -89,11 +99,15 @@ Source: <https://www.overleaf.com/read/hqwctkrwwkgx>.
 [[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/corollary_1_2|Corollary 1.2]] answers the first two questions no, from
 the set of n of positive lower density on which m_n = p_n given by
 [[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_1|Theorem 1.1]].
-[[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_4|Theorem 1.4]] answers the third question yes only under
-Dickson's conjecture for the triple t, 2t+1, 8t+1; the paper does not claim
-an unconditional answer to it. [[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/lemma_2_3|Lemma 2.3]] reduces whether a
-given prime p >= 3 is a uniqueness prime to the bounds m_{(p-1)/r} <= p-1 for
-the primes r dividing p-1.
+[[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/theorem_1_4|Theorem 1.4]]
+answers the third question yes under Dickson's conjecture for
+$t,2t+1,8t+1$. The May paper gives no unconditional answer.
+[[arithmetic_functions/turturean_2026_positive_density_equality_set_erdos_problem/lemma_2_3|Lemma 2.3]]
+reduces uniqueness for $p\ge3$ to $m_{(p-1)/r}\le p-1$ for the
+primes $r$ dividing $p-1$. Plasma AI's separate
+[[../wiki/problems/arithmetic_functions/E0456/claims/evidence/verify/uniqueness_primes/_index|reconstruction of Turturean's September outline]]
+proves the same criterion directly and uses it with a sieve to
+obtain an unconditional lower bound for the number of uniqueness primes.
 
 **Results.**
 

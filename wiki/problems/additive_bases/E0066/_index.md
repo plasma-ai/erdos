@@ -2,15 +2,16 @@
 name: problems/additive_bases/E0066
 title: Problem 66
 desc: |
-  Asks whether some $A\subseteq\mathbb{N}$ has its number of representations
-  $1_A\ast 1_A(n)$, divided by $\log n$, tending to a nonzero limit.
+  For each real $c>0$ there is an infinite set $A$ of positive integers
+  with $(1_A\ast 1_A)(n)\sim c\log n$ through all integers.
 tags:
 - Number theory
 - Additive bases
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T03:05:49Z
 ---
 
 # Problem 66
@@ -30,17 +31,10 @@ $$
 
 exists and is $\neq 0$?
 
-**Status.** Epoch AI credits
-[[problems/additive_bases/E0066/claims/2026_12_10_gpt_6_2_astra|GPT-6.2 Astra]]
-with a claimed proof for the limit $1/4$.
-[[problems/additive_bases/E0066/claims/2026_12_11_davis|Cinna Davis]]
-claims any prescribed positive limit, and Conjectures.io reports a proof
-of existence by
-[[problems/additive_bases/E0066/claims/2026_12_11_jenw1n|JenW1N]].
-[[problems/additive_bases/E0066/claims/2026_12_12_fang|Chengyi Fang]]
-also claims any positive limit. A second Epoch AI submission, by
-[[problems/additive_bases/E0066/claims/2026_12_15_gpt_6_3_astra|GPT-6.3 Astra]],
-claims the limit $1$.
+**Status.** Yes.
+[[problems/additive_bases/E0066/claims/2026_12_12_fang|Chengyi Fang's Lean proof]]
+gives every prescribed real limit $c>0$. For each $c$ one infinite set
+of positive integers works as $n$ tends to infinity through all integers.
 
 **Source.** [erdosproblems.com/66](https://www.erdosproblems.com/66), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #66,
@@ -55,28 +49,40 @@ https://www.erdosproblems.com/66.
 
 **Formalization.** The
 [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/66.lean)
-uses the indicator convolution `sumRep`. Both Epoch AI submissions and
-Fang's MathLab development state `Erdos66.erdos_66` in Lean. Conjectures.io
-reports a Lean proof of the corresponding affirmative target by JenW1N.
+uses the indicator convolution `sumRep`.
+[[../library/additive_bases/fang_2026_prescribed_logarithmic_limits_additive_representations_erdos_problem_66/theorem_1|Fang's MathLab development]]
+proves `Erdos66.prescribed_sumRep` and takes $c=1$ to deduce
+`Erdos66.erdos_66`. The two Epoch AI submissions also state the latter
+theorem in Lean.
 
 ## Current assessment
 
 Write $r_A(n)$ for the number of ordered pairs in $A^2$ summing to $n$,
-including a diagonal pair once. A nonzero limit would be positive and would
-give $r_A(n)=c\log n+o(\log n)$ for a single set $A$ through all integers.
-Removing zero from $A$ would change the count by at most two.
+including a diagonal pair once. Removing zero from $A$ changes the count
+by at most two, so either convention for $\mathbb N$ gives the same limits.
+Fang groups the integers into blocks and restricts the digits of the
+summands so that many target sums share one error estimate. For a fixed
+starting stage $J$ and every $N>J$, a finite experiment gives a set
+meeting the estimates at all stages $J\le j<N$. Each bound uses only a
+finite prefix of the set. Compactness then gives a single $A$ with
+$r_A(n)=c\log n+o(\log n)$ on the whole tail.
 
-The December 2026 claims address the uniform error needed for this conclusion.
-Davis and Fang both group integers into blocks, using restrictions on digits
-so that many target sums can share one estimate. Davis also claims a choice
-between $r_A(n)\le c\log n$ eventually and the reverse inequality eventually.
-Fang's Lean argument and the GPT-6.3 Astra submission each pass from finite
-choices to a single set by compactness.
+Counting only pairs $a\le b$ or only pairs $a<b$ gives half the ordered
+count up to an error of at most $1/2$. Fang obtains any prescribed
+positive limit $c$ under either convention by starting with ordered limit
+$2c$.
 
-The comparison covers the Epoch AI submissions, Davis's manuscript, Fang's
-paper and Lean source, and Conjectures.io's account of JenW1N's submission.
-The statements and selected proof steps were read, except that only the site
-record was available for JenW1N. No full proof was checked or replayed here.
+Epoch AI credits
+[[problems/additive_bases/E0066/claims/2026_12_10_gpt_6_2_astra|GPT-6.2 Astra]]
+with a claimed proof for the limit $1/4$ and
+[[problems/additive_bases/E0066/claims/2026_12_15_gpt_6_3_astra|GPT-6.3 Astra]]
+with one for the limit $1$. The latter uses compactness.
+[[problems/additive_bases/E0066/claims/2026_12_11_davis|Cinna Davis]]
+uses blocks with restricted digits and claims that for each $c>0$ the
+set can be chosen to have $r_A(n)\le c\log n$ eventually or the reverse
+inequality eventually.
+Conjectures.io reports a Lean proof of existence by
+[[problems/additive_bases/E0066/claims/2026_12_11_jenw1n|JenW1N]].
 
 ## Known Results
 
@@ -88,7 +94,7 @@ asymptotic almost surely fails on the whole tail concerns that random model.
 
 The fluctuation bound in [Horváth's abstract](https://real.mtak.hu/65700/),
 specialized to $g(n)=c\log n$, has scale $\sqrt{\log n}=o(\log n)$ and is
-consistent with the proposed limit. Only the abstract was inspected.
+consistent with this limit. Only the abstract was inspected.
 
 [Fang's earlier abstract](https://doi.org/10.5281/zenodo.25058979) of
 10 December 2026 claims prescribed asymptotics on long intervals.

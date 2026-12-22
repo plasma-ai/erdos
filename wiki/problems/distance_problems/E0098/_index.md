@@ -2,16 +2,17 @@
 name: problems/distance_problems/E0098
 title: Problem 98
 desc: |
-  Asks whether the least number $h(n)$ of distinct distances among $n$ points in
-  the plane, with no three on a line and no four on a circle, satisfies
+  The minimum number $h(n)$ of distinct distances among $n$ planar
+  points with no three collinear and no four concyclic satisfies
   $h(n)/n\to\infty$.
 tags:
 - Geometry
 - Distances
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # Problem 98
@@ -26,8 +27,13 @@ updated: 2026-12-20T02:34:48Z
 three on a line and no four on a circle, determine at least $h(n)$ distinct
 distances. Does $h(n)/n\to \infty$?
 
-**Status.** [[problems/distance_problems/E0098/claims/2026_12_15_thverg|ThVerg]]
-claims that $h(n)/n\to\infty$.
+**Convention.** Take $h(n)$ to be the minimum number of distinct
+positive distances over all such sets. An arbitrary lower bound,
+for example zero, need not grow.
+
+**Status.** Yes.
+[[problems/distance_problems/E0098/claims/2026_12_15_thverg|ThVerg]]
+proved that $h(n)/n\to\infty$.
 
 **Source.** [erdosproblems.com/98](https://www.erdosproblems.com/98), snapshot
 accessed 2026-09-05. Cite as: T. F. Bloom, Erdős Problem #98,
@@ -59,24 +65,26 @@ https://www.erdosproblems.com/98.
   [[../library/distance_problems/sheffer_2014_distinct_distances_open_problems_current_bounds/_index|Distinct distances: open problems and current bounds]].
   [arXiv:1406.1949v3](https://arxiv.org/abs/1406.1949v3).
 
-**Formalization.** The statement is recorded in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/98.lean).
-ThVerg claims a Lean proof of
-[[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_98|the main statement]].
+**Formalization.** The
+[formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/98.lean)
+uses the infimum of the possible distance counts. ThVerg's
+[[../library/discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/erdos_98|Lean proof]]
+gives the limit and the existence of admissible sets of every size.
 [nyapicom's Palomar entry of 19 December 2026](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000230&version=1)
 concerns only the upper bound of [EFPR93].
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation accessed 2026-09-05).** The
-statement above: whether the fewest distinct distances $h(n)$ determined by $n$
-points in the plane with no three on a line and no four on a circle satisfies
-$h(n)/n\to\infty$. erdosproblems.com reports that Erdős could not prove
-$h(n)\geq n$ and records the upper constructions of Pach and of Erdős, Füredi,
-Pach and Ruzsa [EFPR93]. ThVerg claims to rule out $Cn$ or fewer distances
-for each fixed $C$ and all sufficiently large $n$. The formal argument
-passes from that uniform lower bound to the minimum using the existence
-of sets in general position of every size.
+ThVerg rules out sets with at most $Cn$ distances for every fixed
+positive integer $C$ and all sufficiently large $n$. The proof uses
+incidence bounds to limit how often field automorphisms can agree
+with affine maps. Under the assumed distance bound, a packing argument
+forces more agreement than those bounds allow.
+
+For each $n$ the proof also constructs a set satisfying both exclusions.
+The possible distance counts therefore form a nonempty set of natural
+numbers. Its least element is attained, so the uniform bound gives
+$h(n)/n\to\infty$. The proof gives no explicit rate of divergence.
 
 **Known results.** The best upper bound known here is that of Erdős, Füredi,
 Pach and Ruzsa [EFPR93], $h(n)<n\exp(c\sqrt{\log n})$ for some $c>0$, as the
@@ -87,19 +95,16 @@ Erdős, Hickerson and Pach; the EFPR paper itself is not compiled here. The
 constructions of [Du08] and [Ta24] in Progress below are much weaker,
 $h(n)=O(n^2/\sqrt{\log n})$, because they exclude more: no parallelogram
 [Du08], and none of Dumitrescu's eight four-point patterns [Ta24]. The
-lower bound is linear: by Szemerédi's bound, proved as
+earlier linear lower bound comes from Szemerédi. In
 [[../library/distance_problems/sheffer_2014_distinct_distances_open_problems_current_bounds/lemma_3_1|Lemma 3.1]]
-of Sheffer's survey [Sh14] (p. 5), any $n$ points in the plane with no three
-on a line determine at least $\lceil(n-1)/3\rceil$ distinct distances, and
-the survey's
+of his survey [Sh14] (p. 5), Sheffer proves that any $n$ points in the
+plane with no three on a line determine at least $\lceil(n-1)/3\rceil$
+distinct distances. The survey's
 [[../library/distance_problems/sheffer_2014_distinct_distances_open_problems_current_bounds/problem_8|Problem 8]]
 (p. 6) records the lower bound $\Omega(n)$ for points with the problem's two
-exclusions. So $(n-1)/3\le h(n)<n\exp(c\sqrt{\log n})$. The Guth--Katz
-bound $\gg n/\log n$ [GuKa15]
+exclusions. The Guth--Katz bound $\gg n/\log n$ [GuKa15]
 ([[../library/distance_problems/guth_2015_erdos_distinct_distance_problem_plane/theorem_1_1|Theorem 1.1]])
-holds for every planar set but is weaker here. Neither bound decides whether
-$h(n)/n\to\infty$, and an upper construction does not by itself certify that
-the problem is open.
+holds for every planar set but is weaker here.
 
 [Adam McKenna](https://doi.org/10.5281/zenodo.23706854) claims
 $h(n)>(1/3+1/40)n$ for $n\ge10^4$ under both exclusions.
@@ -108,12 +113,6 @@ claim at least $\lfloor n/3\rfloor+1$ distances for $n\ge4$ with just the
 collinearity exclusion. This adds one to Szemerédi's bound when
 $n\equiv0,1\pmod 3$ and agrees with it otherwise. Neither improvement
 would give divergence.
-
-**Search scope.** In addition to the catalog and the library sources above,
-the search of 20 December 2026 covered the cited preprints, the Lean
-postings, Palomar and the erdosproblems.ai discussion. The preprint bounds
-are from the abstracts. ThVerg's statement and final reduction were read.
-No proof was independently checked or replayed here.
 
 ## Progress
 

@@ -3,14 +3,15 @@ name: problems/integer_sequences/E0488
 title: Problem 488
 desc: |
   Asks whether, for a finite set $A$ with set of multiples $B$,
-  $|B\cap[1,m]|/m<2|B\cap[1,n]|/n$ for all $m>n\ge\max(A)$; a counterexample
-  claim of September 2026 is pending and unreviewed.
+  $|B\cap[1,m]|/m<2|B\cap[1,n]|/n$ for all $m>n\ge\max(A)$. Gessel's
+  counterexample gives a strict inequality in the other direction.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: falsifiable
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T02:19:32Z
 ---
 
 # Problem 488
@@ -73,38 +74,12 @@ same doubling question in the two divisibility readings, both answered no,
 and the forum items recorded under the Current assessment are partial
 positive results for restricted classes of $A$, not a restated question.
 
-**Status.** Claimed: the full claim of 5 September 2026 on the
-erdosproblems.com proof-claim tab,
-[[problems/integer_sequences/E0488/claims/2026_09_05_gessel|Gessel's
-counterexample]], asserts a disproof. The erdosproblems.com label was
-FALSIFIABLE, which erdosproblems.com explains as an open problem that a finite
-counterexample could settle. The statement is a universal statement over $A$,
-$n$ and $m$. The claim exhibits a counterexample built on the $257$-smooth
-integers in $(T,256T]$ at a scale $T=256^k$ with $k<4096$, a scale that its
-pigeonhole argument guarantees but does not name. erdosproblems.com has not
-reviewed or acted on that claim: its label and the commentary of 8 April 2026
-were unchanged on 2026-09-18. The claim's Lean file is neither built nor audited
-here, and no referee or named expert has examined it.
-
-There are four partial claims. The first, of 20 March 2026, is
-[[problems/integer_sequences/E0488/claims/2026_03_20_chojecki|Chojecki's note]]
-for sets with at most three primitive elements, excess at most five or at most
-nine covered integers up to $n$. The second, of 30 April 2026, is
-[[problems/integer_sequences/E0488/claims/2026_04_30_malekz|MalekZ's note]] for
-the three-element family $\{2u,3v,uv\}$. The third, of 27 August 2026 (submitted
-to the tab on 28 August), is
-[[problems/integer_sequences/E0488/claims/2026_08_27_ewing|Ewing's candidate
-proof]] for sets with at most seven primitive elements. The fourth, of 5
-September 2026 (submitted to the tab on 29 September), is
-[[problems/integer_sequences/E0488/claims/2026_09_05_shoal_rat|the shoal-rat
-project's proof]] for primitive sets whose covered integers up to $n$ exceed the
-members by at most $15$. These are positive results for restricted classes. They
-are consistent with the counterexample and derive nothing. No refereed source
-proving or disproving the statement was found in the search whose scope the
-Current assessment records. The positive results in hand are forum items for
-restricted classes of $A$: two-element sets, primitive sets containing $2$, and
-sets of primes in the limit $m\to\infty$ with an unspecified constant. They are
-consistent with the counterexample, whose set is none of those.
+**Status.** No.
+[[problems/integer_sequences/E0488/claims/2026_09_05_gessel|Declan Gessel]]
+gives a finite set $A$ whose multiples more than double in density
+between $n=\max A$ and a larger endpoint $m$. He takes all integers
+in $(T,256T]$ whose prime factors are strictly below $257$, for some
+$T=256^k$ with $0\le k<4096$.
 
 **Source.** [erdosproblems.com/488](https://www.erdosproblems.com/488),
 accessed 2026-09-18: the problem page (FALSIFIABLE;
@@ -144,7 +119,7 @@ Bloom, Erdős Problem #488, https://www.erdosproblems.com/488, accessed
   by any other. J. London Math. Soc. 10 (1935), 126--128; cited by [Er66] for
   the reverse-inequality remark, and not a result on the question.
 
-**Formalization.** Statement only. The file
+**Formalization.** The file
 [`ErdosProblems/488.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/488.lean)
 of formal-conjectures, pinned to the commit fetched 2026-09-18 (then the
 head of main), declares
@@ -180,13 +155,24 @@ to the statement's former wording. (c) The excess-fifteen claim's
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-18).** The statement
-above; FALSIFIABLE, last edited 8 April 2026; source keys [Er61, p. 236], [Er66,
-p. 150], [Er80, p. 112]. The FALSIFIABLE label is a body note, not a claim:
-Bloom's catalog marked the problem as one a finite counterexample could settle,
-and the pending claim below offers one. The commentary: the constant $2$ is best
-possible, by $A=\{a\}$, $n=2a-1$, $m=2a$; the problem is E5 of Guy's
-collection; in [Er61] the problem has $a\nmid n$ in place of $a\mid n$,
+**The counterexample.** Write $s$ for the number of integers in $(T,2T]$
+with all prime factors below $257$. By counting prime exponents,
+[[problems/integer_sequences/E0488/claims/2026_09_05_gessel|Gessel]]
+shows that for some $k$ each of the eight successive dyadic intervals
+making up $(T,256T]$ contains at most $3s/2$ such integers. Up to
+$n=256T$, all multiples of members of $A$ belong to $A$ itself, so
+their density is at most $12s/(256T)$.
+
+Let $Q$ be the product of the odd primes below $257$. Up to $m=2TQ$,
+each of the $s$ integers yields $\varphi(Q)$ multiples by multiplying
+it by the integers up to $Q$ coprime to $Q$. The odd part of the first
+factor can be recovered from the product, and no two integers in $(T,2T]$
+have the same odd part. Thus all these multiples are distinct. Since
+$\varphi(Q)/Q>3/16$, their density exceeds $3s/(32T)$, twice the upper
+bound at $n$. The proof requires no particular value of $k$.
+
+**The non-multiples variant.** Guy's E5 asks about multiples.
+In [Er61] the problem has $a\nmid n$ in place of $a\mid n$,
 which erdosproblems.com takes for a probable misprint because [Er66] states the
 multiples form; for that alternate problem Cambie observed that $A$ the
 primes up to $n$ and $m=2n$ give
@@ -205,19 +191,16 @@ against $41$, and $41/200>2/13$); a typo in erdosproblems.com's own statement,
 whose definition of $B$ then read "for all $a\in A$", which a reader pointed out
 on 31 December 2025, the curator confirmed the same day, and the statement
 was corrected to "for some $a\in A$"; and the work on the corrected problem
-listed below. The proof-claim tab: a partial claim of 28 August 2026 (a
-computer-assisted candidate proof, made with GPT 5.6, through primitive
-reductions of size seven, in the submitter's repository
-`erdos-488-size-7-candidate`, published 27 August 2026), paged as
-[[problems/integer_sequences/E0488/claims/2026_08_27_ewing|Ewing's candidate
-proof]]; the full claim of 5 September 2026 described below; and a partial
-claim submitted 29 September 2026 from a repository published on 5 September
-under the handle shoal-rat, made with GPT-6 Astra (OpenAI Codex), proving
-the inequality for primitive sets whose excess, the covered integers up to
-$n$ beyond the members, is at most $15$, with a Lean development whose
-published axiom log reports only the three standard axioms (not built here),
-paged as [[problems/integer_sequences/E0488/claims/2026_09_05_shoal_rat|the
-shoal-rat project's proof]].
+listed below.
+
+**Restricted cases for multiples.** Two submissions to the erdosproblems.com
+proof-claim tab concern classes of sets outside Gessel's example.
+[[problems/integer_sequences/E0488/claims/2026_08_27_ewing|Lucas Ewing]]
+claims the inequality for sets with at most seven primitive elements.
+The
+[[problems/integer_sequences/E0488/claims/2026_09_05_shoal_rat|shoal-rat]]
+project claims it for primitive sets whose excess, the number of covered integers
+up to $n$ beyond the members themselves, is at most $15$.
 
 **The origins.** [Er61] p. 236, [Er66] p. 150
 and [Er80] p. 112 as quoted under Formulation. Only the Hungarian text
@@ -230,9 +213,8 @@ for large $m$ (his 1935 note); this is the density-zero theorem for integers
 with a divisor in $(n/2,n]$ as $n\to\infty$, and it shows the doubling
 inequality cannot be reversed.
 
-**What is known for the statement (forum items, leads with
-provenance).** The erdosproblems.com commentary records no theorem. The thread
-has:
+**Other cases and estimates.** The erdosproblems.com discussion thread
+reports the following results for restricted classes.
 
 - Two-element sets (Will Blair, 6 June 2026, found, the comment says,
   while working with Codex/ChatGPT-style tools):
@@ -277,35 +259,12 @@ has:
   has no claim page: it asserts no result on the problem's inequality for a
   class of sets, and the shoal-rat manuscript refutes that conjecture.
 
-**The counterexample claim.** Submitted 2026-09-05 23:44:58 to the proof-claim
-tab by Declan Gessel, made with GPT-6 Astra (Codex), the system the tab names,
-and paged as
-[[problems/integer_sequences/E0488/claims/2026_09_05_gessel|Gessel's
-counterexample]]: the summary states that the density of the multiples of a
-fixed finite set can more than double between two endpoints at or beyond its
-largest element, takes for the set the integers in $(T,256T]$ with all prime
-factors below $257$, bounds the covered count at the first endpoint above by
-a counting argument that picks a $T$ where these numbers grow slowly, bounds
-the count at a larger endpoint below by constructing many distinct
-multiples, and states that the proof is formalized and checked in Lean. The
-notes add that it was machine-checked through Jig, a verification service,
-and link a proof note and the Lean file described under Formalization. In
-that file the set is the 257-smooth integers in $(T,256T]$, the endpoints
-are $n=256T$ and $m=2TQ$ with $Q$ the product of the odd primes below $257$,
-and the inequality $3Q<16\varphi(Q)$ is used; that inequality holds
-($\varphi(Q)/Q=0.2007\ldots>3/16$, recomputed here from the 53 odd primes
-below 257). The file proves only that some scale index $k<4096$ works, by
-pigeonhole, and names none. erdosproblems.com shows no comment on the claim and
-no change of label, and no independent review of the file was found; the claim
-stays an author's proof claim in the sense of the status rules, distinct
-from community acceptance and from independent review, and nothing on this
-page speaks to the file's build, axioms or statement fidelity. An explicit
-witness at $k=48$ was posted on 6 September 2026, as statement 41 of Jig
-problem 398, which the service reports kernel-checked.
+**Formal witness.** Gessel's proof gives existence of a scale. Separately,
+Jig reports a kernel check of a witness at $k=48$, posted on 6 September
+2026 as statement 41 of problem 398.
 
-**Search scope.** None of the routes below found a
-refereed proof or disproof of the statement, or a review of the September
-2026 claim.
+**Search scope.** The following searches found no refereed proof or
+disproof of the statement.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab;
   formal-conjectures `488.lean` at the pinned commit; the community
@@ -323,20 +282,6 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X; no query on the
 multiples-density literature (Besicovitch, Erdős, Tenenbaum) was run beyond
 the sources above.
 
-**Remaining gaps.** (1) The statement has no refereed disproof and
-erdosproblems.com has not accepted the counterexample claim, so the standing is
-claimed. erdosproblems.com's proof claim itself remains unreviewed and unbuilt
-here, and the erdosproblems.com label was unchanged; erdosproblems.com's
-acceptance, a referee's report or a named expert's review would move the claim
-to accepted and with it the problem to solved, disproved, while a build of its
-Lean file without a statement audit would add no acceptance evidence. Gessel's
-file names no scale; Jig's statement 41 reports an explicit witness at $k=48$.
-(2) The positive results are forum items and four partial claims with declared
-AI assistance and no publication. (3) [Er61]'s and [Er80]'s non-multiples
-wording is Erdős's own and is refuted by the finite examples above; the page
-follows erdosproblems.com's reading, which Erdős's example and his 1966 text
-support. (4) Guy's E5 (printed p. 315) states the multiples reading with the
-same sharpness example and proves nothing.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

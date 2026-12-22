@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T07:56:38Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # problems/distance_problems/E0132/claims
@@ -65,9 +65,9 @@ gives no threshold for the first question.
 points has at least $c n^{1/32768}$ rare distances for an absolute
 $c>0$, answering the second question.
 
-[[problems/distance_problems/E0132/claims/2026_12_13_shi|2026_12_13_shi]]: Jiacheng Shi claims that every planar set of $n\ge5$ points determines
+[[problems/distance_problems/E0132/claims/2026_12_13_shi|2026_12_13_shi]]: Jiacheng Shi proves that every planar set of $n\ge5$ points determines
 at least two rare distances and that the least possible number tends
-to infinity with $n$. The paper has a companion Lean development.
+to infinity with $n$.
 
 [[problems/distance_problems/E0132/claims/evidence/_index|evidence/]]: Frozen entries and verification records for Plasma AI's two results on
 convex position: two second readers' examinations of 2026-12-05.

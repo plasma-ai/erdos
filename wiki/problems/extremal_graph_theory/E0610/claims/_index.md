@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 610, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-11-29T21:56:47Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # problems/extremal_graph_theory/E0610/claims
@@ -17,10 +17,10 @@ $\tau(G)\le n-c\sqrt{n\log n}$ through the largest color class and so answer
 both questions. The paper is refereed, but the published proof of its Theorem
 1 has a gap, so the claim is pending.
 
-[[problems/extremal_graph_theory/E0610/claims/2026_04_21_przemek_chojecki|2026_04_21_przemek_chojecki]]: A four-page note of 21 April 2026 and a Lean file, posted on the
-erdosproblems.com thread by the account Przemek Chojecki, derive
-$T(n)=n-\Theta(\sqrt{n\log n})$ from the Joret–Micek–Reed–Smid corollary and
-Kim's theorem. Both inputs are declared with sorry, and the work is
-unrefereed.
+[[problems/extremal_graph_theory/E0610/claims/2026_04_21_przemek_chojecki|2026_04_21_przemek_chojecki]]: The note posted by Przemek Chojecki derives the claimed order of
+$n-T(n)$ from a disputed clique-coloring bound and Kim's theorem.
+The lower bound on $T(n)$ uses only Kim's theorem.
+
+[[problems/extremal_graph_theory/E0610/claims/evidence/_index|evidence/]]: Written evidence for the clique-transversal estimates in Problem 610.
 
 ***

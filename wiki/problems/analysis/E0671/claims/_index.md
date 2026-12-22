@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 671, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:46:39Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # problems/analysis/E0671/claims
@@ -21,8 +21,9 @@ node system whose Lebesgue functions are unbounded at every point while every
 continuous function's interpolants converge at some point. The write-up is
 unreviewed.
 
-[[problems/analysis/E0671/claims/2026_07_24_quietmethod|2026_07_24_quietmethod]]: An AI-assisted write-up and Lean file by the forum user QuietMethod re-derive
-the coalescing-node construction of Price's claim. They claim both answers
-yes, with $k^2+1$ cluster values per stage instead of $k^3+1$.
+[[problems/analysis/E0671/claims/2026_07_24_quietmethod|2026_07_24_quietmethod]]: QuietMethod answers both interpolation questions with $k^2+1$
+cluster values per stage.
+
+[[problems/analysis/E0671/claims/evidence/_index|evidence/]]: Written proof evidence for Problem 671.
 
 ***

@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # problems/diophantine_problems/E0672/claims
@@ -44,8 +44,10 @@ equal to an $\ell$th power with $\ell$ prime and $\ell>\exp(10^k)$.
 case $(k,\ell)=(4,2)$: the product of four terms of a coprime positive
 arithmetic progression is never a square. This corpus has not built it.
 
-[[problems/diophantine_problems/E0672/claims/2026_12_15_an|2026_12_15_an]]: An Xiru claims that a product of at least four terms of a primitive
-positive arithmetic progression is never a perfect power, in a preprint
-and a second proof in Lean.
+[[problems/diophantine_problems/E0672/claims/2026_12_15_an|2026_12_15_an]]: An Xiru claims that the product of at least four terms of a
+positive arithmetic progression with positive step coprime to
+the initial term cannot be a perfect power.
+
+[[problems/diophantine_problems/E0672/claims/evidence/_index|evidence/]]: Written proof and spectral review records for Problem 672.
 
 ***

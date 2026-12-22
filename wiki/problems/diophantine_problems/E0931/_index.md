@@ -2,15 +2,16 @@
 name: problems/diophantine_problems/E0931
 title: Problem 931
 desc: |
-  Asks whether, for $k_1\geq k_2\geq 3$, only finitely many disjoint blocks of
-  $k_1$ and $k_2$ consecutive integers have products with the same prime
-  factors.
+  For fixed $k_1\ge k_2\ge3$, Peilin Liu claims finiteness for disjoint
+  blocks with the same prime divisors, using a height inequality stated
+  in an unrefereed preprint by OpenAI.
 tags:
 - Number theory
 status: claimed
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 931
@@ -40,11 +41,13 @@ p. 29 of
 [[../library/diophantine_problems/erdos_1976_problems_results_number_theoretic_properties_consecutive/_index|Erdős's 1976 paper]]
 assumes only $\min(k_1,k_2)\ge3$ and permits the shorter block first.
 
-**Status.** Claimed.
+**Status.**
 [[problems/diophantine_problems/E0931/claims/2026_12_12_liu|Peilin Liu]]
 and
 [[problems/diophantine_problems/E0931/claims/2026_12_15_an|Xiru An]]
-claim finiteness for every fixed pair of lengths in the stated order.
+claim finiteness for each fixed pair of lengths in the stated order.
+Liu's argument depends on Theorem A of OpenAI's unrefereed
+*Vojta's conjecture and strong Bombieri–Lang*.
 
 **Source.** [erdosproblems.com/931](https://www.erdosproblems.com/931), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #931,
@@ -76,24 +79,45 @@ states the affirmative answer, including $n_1=0$ and $n_2=n_1+k_1$.
 
 ## Current assessment
 
-The length order is essential. Venkat claims infinitely many pairs with
-lengths $3,4$ in that order. For $k_1\ge k_2\ge3$, Liu and An claim to
-reduce any infinite family to two rational functions with prescribed
-preimages of the two sets of shifts. They use differential identities to
-exclude the resulting configurations. An credits Liu with the strategy
-and finite data and gives a different reduction to the functions.
+In
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_931|Liu's claim]]
+the earlier block must be at least as long as the later one. This
+includes adjacent blocks, equal lengths and $n_1=0$. For fixed
+$n_2$, the order bounds $n_1$, so finiteness of the second coordinates
+and finiteness of the pairs are equivalent. No uniform bound over the
+lengths or effective list of exceptions follows here.
+
+Liu marks the two sets of negative shifts and both infinities on a
+product of projective lines. OpenAI's Theorem A states a height
+inequality counting each prime of contact once, even when it divides
+both products. Assuming this inequality, equal prime support bounds the
+coordinates off a proper closed set. An infinite family would put
+infinitely many pairs on one curve. At good primes the coordinates cannot
+reduce to a marked value on just one side. Siegel's theorem leaves a
+rational curve with at most two points accounting for all poles and
+unmatched preimages.
+
+The two coordinates are now polynomials or Laurent polynomials. Equal
+orders at the poles are impossible by averaging over the fibres. Liu
+bounds the remaining ratios of orders and uses differential identities
+to rule them all out. These arguments leave the shorter-first version
+of the 1976 question outside the conclusion.
+
+An credits Liu with the strategy and finite data and gives a different
+reduction to the pair of functions.
 
 The sources examined on 2026-12-20 include Erdős's display, Venkat's
 preprint, Liu's notes, An's manuscript source and the Lean entry theorem.
-The general proofs and their unrefereed inputs have not been independently
-verified here.
+The independent review of Liu's argument covers the application of
+Theorem A and the finite calculations. The proof of Theorem A and
+An's separate proof remain unchecked here.
 
 ## Known Results
 
-Venkat's
+Venkat claims infinitely many pairs of lengths $3,4$ in that order. His
 [[../library/diophantine_problems/venkat_2026_equal_prime_divisors_disjoint_blocks_consecutive_integers/theorem_1_1|Pell construction]]
-begins with $34,35,36$ and $48,49,50,51$. It addresses the unordered
-1976 question. His
+begins with $34,35,36$ and $48,49,50,51$. This part of the unordered
+1976 question is outside the scope of Liu's claim. Venkat's
 [[../library/diophantine_problems/venkat_2026_equal_prime_divisors_disjoint_blocks_consecutive_integers/theorem_2_1|counting theorem]]
 claims $O_{k_1,k_2,\varepsilon}(X^{2/3+\varepsilon})$ pairs with first
 terms at most $X$, for every $\varepsilon>0$, in either length order.
@@ -101,8 +125,8 @@ Such a bound allows an infinite sparse family.
 
 Liu's
 [[../library/number_theory/liu_2026_number_theory_notes/erdos_931_power_separation|separation note]]
-claims $n_2>n_1^{1+\delta}$ for some $\delta>0$ depending on the lengths,
-apart from finitely many pairs. His
+derives $n_2>n_1^{1+\delta}$ for some $\delta>0$ depending on the lengths,
+apart from finitely many pairs, under the same height inequality. His
 [[../library/number_theory/liu_2026_number_theory_notes/erdos_931|finiteness argument]]
 uses Theorem A of OpenAI's Vojta preprint and Siegel's theorem. An's
 [[../library/diophantine_problems/an_2026_erdos_problem_931_reduction_marked_fibres_differential_criteria/theorem_d_5_1|Theorem D.5.1]]

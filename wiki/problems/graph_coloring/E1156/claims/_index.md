@@ -1,10 +1,10 @@
 ---
 name: problems/graph_coloring/E1156/claims
-desc: The 3 claim pages of Problem 1156, one per claimant's result; the problem's standing derives from them.
+desc: The 4 claim pages of Problem 1156, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T09:29:10Z
 ---
 
 # problems/graph_coloring/E1156/claims
@@ -20,8 +20,13 @@ number of consecutive values.
 $p$ and $c<1/2$, intervals that contain the chromatic number of $G(n,p)$ with
 high probability are longer than $n^c$ for infinitely many $n$.
 
-[[problems/graph_coloring/E1156/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|2026_11_18_howe_huffman_kohlmeyer_kruer]]: The authors claim that the largest probability of an interval of radius
-$n^d$ tends to zero for $0<d<1/4$, answering the first question negatively
-and the second positively.
+[[problems/graph_coloring/E1156/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|2026_11_18_howe_huffman_kohlmeyer_kruer]]: Has an error (the conditional mean for one weighted partition in §3.2,
+p. 9). The December Zigzag paper proves the stated bound separately.
+
+[[problems/graph_coloring/E1156/claims/2026_12_15_chatgpt_chan|2026_12_15_chatgpt_chan]]: The lower bound on concentration width in Chan's revision of the
+paper by ChatGPT and Chan gives a negative answer to the first
+question and a positive answer to the second.
+
+[[problems/graph_coloring/E1156/claims/evidence/_index|evidence/]]: Written evidence for the claims on the chromatic number in Problem 1156.
 
 ***

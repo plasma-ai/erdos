@@ -1,0 +1,21 @@
+Erdős Problem #1144, Sigurd Høystad, v1.0.0.
+https://github.com/saasom/Erdos1144/tree/a0050daf4bf4992355b5ab189ee9c75cd44795a3
+
+The archive preserves the project files. See LICENSE, CITATION.cff,
+THIRD_PARTY_NOTICES.md and Erdos/Problem520/External/PNT_PROVENANCE.md in
+the archive. The Lean development and the vendored sources below are under
+the Apache License, Version 2.0. A copy is also in comparator/LICENSE.
+
+The shared Erdos/Problem520 code is by Sigurd Høystad and includes local
+extensions. The External directory includes PrimeNumberTheoremAnd and
+LeanArchitect sources adapted from v4.29.0. The archive includes their
+licenses and compatibility notes. The notices credit Michael Stoll,
+Abby J. Goldberg and, for Sieve/AuxResults.lean, Arend Mellendijk.
+
+External/Architect/Load.lean identifies two routines derived from DocGen4.
+DocGen4/Load.lean bears this notice in leanprover/doc-gen4 v4.29.0.
+Copyright (c) 2021 Henrik Böving. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Henrik Böving
+
+The separate comparison file identifies the changes made by Plasma AI.

@@ -2,16 +2,18 @@
 name: problems/additive_bases/E0757
 title: Problem 757
 desc: |
-  Asks for the best constant $c$ such that $n$ reals whose every four-element
-  subset $B$ has $\lvert B-B\rvert\ge11$ contain a Sidon set of size $cn$.
+  The best constant is $5/9$. If every four-element subset $B$ of a
+  set of $n$ reals has $\lvert B-B\rvert\ge11$, the set has a Sidon
+  subset of size at least $5n/9$.
 tags:
 - Geometry
 - Distances
 - Sidon sets
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # Problem 757
@@ -28,10 +30,10 @@ subset $B\subseteq A$ with $\lvert B\rvert =4$ has $\lvert B-B\rvert\geq 11$.
 Find the best constant $c>0$ such that $A$ must always contain a Sidon set of
 size $\geq cn$.
 
-**Status.** [[problems/additive_bases/E0757/claims/2026_12_14_liu|Peilin Liu]]
-and [[problems/additive_bases/E0757/claims/2026_12_14_an|Xiru An]]
-claim that the best constant is $5/9$. Both claim the matching lower
-bound for an anonymous construction giving the upper bound.
+**Status.** Solved. The best constant is $5/9$ by
+[[problems/additive_bases/E0757/claims/2026_12_14_liu|Peilin Liu's proof]]
+and the anonymous construction for sharpness verified in §16 of that
+proof. The site record labels the problem open.
 
 **Source.** [erdosproblems.com/757](https://www.erdosproblems.com/757), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #757,
@@ -51,20 +53,35 @@ supremum of all admissible proportions.
 
 ## Current assessment
 
-The four-point condition rules out equal pair sums on four distinct points.
-An equality involving three distinct points is a three-term progression.
-Thus deleting a set that meets every nonconstant three-term progression
-leaves a Sidon set. Both arguments claim such a deletion of at most
-$4|A|/9$ points.
+Each positive distance gives two signed differences, and zero gives one
+more. Thus every four points determine at least five positive distances.
+A repeated sum on four distinct points would repeat two distances. A
+nontrivial sum equality on three points is a three-term progression,
+since Sidon sums include doubles. Hence the maximum Sidon size $h(A)$
+equals $n-\tau$, where $\tau$ is the minimum number of points meeting
+all nonconstant three-term progressions.
 
-An identifies an exception to a connectivity argument in Liu's first
-manuscript. The center of a five-edge configuration can leave two disjoint
-triples when removed. An treats this case by a degree estimate, Liu in
-version 3 by comparing ranks.
+Liu's Theorem 2 gives $9\tau\le4n-2$ for $n>0$, so $9h(A)\ge5n+2$.
+The empty set satisfies the requested bound directly. For positive
+sizes the guarantee is strict, but the examples below have ratios
+tending to $5/9$. This makes $5/9$ the largest uniform constant.
 
-The assessment covers the two manuscripts and their final Lean statements.
-It includes no independent proof verification, replay or comprehensive
-search.
+[[problems/additive_bases/E0757/claims/2026_12_14_an|Xiru An]]
+claims the same answer and points out a connectivity exception in
+version 1 of Liu's Lemma 10. Removing the center of a five-edge
+configuration can leave two disjoint triples. An uses a degree estimate.
+Liu's version 3 allows the exception and excludes it where needed by
+comparing ranks in §14.1.
+
+Plasma AI accepted both directions of Liu's written proof in version 3
+after
+[[problems/additive_bases/E0757/claims/evidence/verify/whole_claim/report|independent review]]
+and a separate
+[[problems/additive_bases/E0757/claims/evidence/verify/whole_claim/grade|grade]]
+on 22 December 2026. The
+[[problems/additive_bases/E0757/claims/evidence/verify/whole_claim/_index|independent checker]]
+reproduces the finite mathematical tests. The review did not run Liu's
+program, assess An's proof or verify a Lean development.
 
 ## Known Results
 
@@ -75,13 +92,14 @@ checks that their fourteen-point example has largest Sidon subset of
 size eight and discusses the bound for sets of up to fifteen points.
 
 An [anonymous submission](https://erdosproblemaday.com/submission/7bkzb8)
-to Erdős Problem a Day on 17 October 2026 claims examples on $11+9K$ points
-with largest Sidon subset of size $7+5K$ for all integers $K\ge0$. The
-ratio tends to $5/9$.
+to Erdős Problem a Day on 17 October 2026 gives examples on $11+9K$
+points with largest Sidon subset of size $7+5K$ for all integers $K\ge0$.
+The proof of
 [[../library/number_theory/liu_2026_number_theory_notes/erdos_757|Liu's Theorem 1]]
-and
+verifies these sizes. Restricting the first sufficiently large example
+to any $n$ points also gives the asymptotic upper bound for all sizes.
 [[../library/additive_bases/an_2026_sharp_sidon_proportion_erdos_problem_757/theorem_1|An's Theorem 1]]
-claim this proportion is always achievable.
+is a separate claim for the sharp proportion.
 
 <!-- BEGIN problem library links -->
 

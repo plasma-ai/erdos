@@ -3,7 +3,7 @@ name: extremal_graph_theory
 title: "Extremal and Structural Graph Theory"
 desc: "Sources filed under Extremal and Structural Graph Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T06:06:37Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -379,6 +379,10 @@ Rousseau and Schelp.
 n^2+n edges other than the complete bipartite graph with parts n and n+1
 has two equal-degree vertices joined by a path of length three.
 
+[[extremal_graph_theory/chen_chen_2026_counterexamples_two_conjectures_diameter_clique_free_graphs/_index|chen_chen_2026_counterexamples_two_conjectures_diameter_clique_free_graphs/]]: Chen and Chen refute the second Erdős–Pach–Pollack–Tuza bound for
+every $r\ge4$ and sufficiently large admissible minimum degree.
+Their constructions also refute both amended bounds for $k\ge7$.
+
 [[extremal_graph_theory/chen_wang_2026_coloring_complete_pairs_domination_tournaments/_index|chen_wang_2026_coloring_complete_pairs_domination_tournaments/]]: Chen and Wang claim arbitrarily high chromatic number and girth in
 graphs where every anticomplete pair has a side colorable with six
 colors. The same construction gives tournaments with no complete pair
@@ -473,9 +477,9 @@ graphs and proves replacement bounds for k-colorable graphs.
 [[extremal_graph_theory/czabarka_2023_maximum_diameter_3_4_colorable_graphs/_index|czabarka_2023_maximum_diameter_3_4_colorable_graphs/]]: Proves that every connected k-colorable graph of order n and minimum degree
 at least d >= 1 has diameter at most (3 - 2/k)n/d - 1 for k = 3 and 4.
 
-[[extremal_graph_theory/das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/_index|das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/]]: Das and Fox claim the Murty–Simon conjecture for all orders. Their proof
-compares edges outside a maximal matching with missing edges and treats
-equality by reducing to Mantel's theorem.
+[[extremal_graph_theory/das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/_index|das_fox_2026_proof_murty_simon_conjecture_diameter_2_critical_graphs/]]: Das and Fox's argument for the Murty–Simon conjecture compares edges
+outside a maximal matching with missing edges and treats equality by
+reducing to Mantel's theorem.
 
 [[extremal_graph_theory/davey_2026_strong_edge_colouring_local_flag_algebras/_index|davey_2026_strong_edge_colouring_local_flag_algebras/]]: A July 2026 preprint of Davey, Hurley, de Joannis de Verclos, Kang and
 Volec claiming the strong chromatic index bounds 1.73 Δ² for all graphs,
@@ -894,8 +898,8 @@ general.
 [[extremal_graph_theory/gyori_2017_number_edge_disjoint_triangles_k_4_free_graphs/_index|gyori_2017_number_edge_disjoint_triangles_k_4_free_graphs/]]: Proves Győri's conjecture, open for about 25 years: floor(n^2/4)+k edges
 on n vertices force k edge-disjoint triangles in a K_4-free graph.
 
-[[extremal_graph_theory/hamilton_2026_erdos883_lean/_index|hamilton_2026_erdos883_lean/]]: Hamilton gives Lean formalizations of both questions of Problem 883,
-the odd cycles for every order and the complete tripartite graph for
+[[extremal_graph_theory/hamilton_2026_erdos883_lean/_index|hamilton_2026_erdos883_lean/]]: Hamilton proves both answers to Problem 883 in Lean. The odd cycles
+occur at every order and the complete tripartite graph occurs for
 each fixed part size at sufficiently large orders.
 
 [[extremal_graph_theory/hao_2026_strong_chromatic_index_bipartite_graphs/_index|hao_2026_strong_chromatic_index_bipartite_graphs/]]: A 2026 preprint of Hao, Yang and Yu bounding the strong chromatic index of
@@ -932,9 +936,9 @@ sparse random graphs, and does not settle Problem 993.
 [[extremal_graph_theory/hofmeister_1998_k_partite_subgraphs/_index|hofmeister_1998_k_partite_subgraphs/]]: Gives lower bounds for large k-partite subgraphs, generalizing the Edwards
 maximum-cut bound; written out, its k=2 case is parity-sensitive.
 
-[[extremal_graph_theory/hong_2026_erdos_611_lean/_index|hong_2026_erdos_611_lean/]]: The Lean development maintained by Hong Haomiao claims to formalize
-Davis's linear lower bounds for clique transversals and the order of the
-clique threshold.
+[[extremal_graph_theory/hong_2026_erdos_611_lean/_index|hong_2026_erdos_611_lean/]]: The Lean development maintained by Hong Haomiao proves Cinna Davis's
+linear lower bounds for clique transversals and the linear order of the
+clique threshold for each fixed $0<c<1$.
 
 [[extremal_graph_theory/horak_1993_induced_matchings_cubic_graphs/_index|horak_1993_induced_matchings_cubic_graphs/]]: Horák, He and Trotter's 1993 theorem that the edges of every graph of
 maximum degree at most three can be partitioned into ten induced
@@ -948,9 +952,9 @@ K_{3,3} is the only 4-dimensional graph with 9 edges, by a reduction to
 43 biconnected candidate graphs and a drawn embedding of each of the other
 42 in the plane or in 3-space.
 
-[[extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/_index|howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/]]: Howe, Huffman, Kohlmeyer and Kruer claim that every edge coloring of
-$K_{r^2+1}$ with $r\ge3$ colors misses a color on some $r+1$ vertices.
-They give a manuscript and a Lean development.
+[[extremal_graph_theory/howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/_index|howe_et_al_2026_balanced_colouring_conjecture_erdos_gyarfas/]]: Howe, Huffman, Kohlmeyer and Kruer prove in Lean that every edge
+coloring of $K_{r^2+1}$ with $r\ge3$ colors misses a color on
+some $r+1$ vertices.
 
 [[extremal_graph_theory/howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/_index|howe_et_al_2026_counterexample_erdos_triangle_four_cycle_asymptotic/]]: Howe, Huffman, Kohlmeyer and Kruer claim a family of graphs of girth at
 least five with a fixed proportional gain over the bipartite asymptotic
@@ -964,9 +968,9 @@ $o(\sqrt n)$ four-cycles.
 sufficiently many vertices has a regular induced subgraph of order greater
 than any prescribed constant times the logarithm of the number of vertices.
 
-[[extremal_graph_theory/howe_et_al_2026_spanning_hypercubes_graphs_high_minimum_degree/_index|howe_et_al_2026_spanning_hypercubes_graphs_high_minimum_degree/]]: Howe, Huffman, Kohlmeyer and Kruer claim that minimum degree greater
-than $(1-1/(2\cdot10^{250}))2^r$ forces a spanning cube in a graph on
-$2^r$ vertices. They give a manuscript and a Lean development.
+[[extremal_graph_theory/howe_et_al_2026_spanning_hypercubes_graphs_high_minimum_degree/_index|howe_et_al_2026_spanning_hypercubes_graphs_high_minimum_degree/]]: Howe, Huffman, Kohlmeyer and Kruer prove that minimum degree greater
+than $(1-1/(2\cdot10^{250}))2^r$ forces a spanning cube in a simple
+graph on $2^r$ vertices.
 
 [[extremal_graph_theory/huang_2018_strong_chromatic_index_graphs_maximum_degree_four/_index|huang_2018_strong_chromatic_index_graphs_maximum_degree_four/]]: Huang, Santana and Yu's 2018 theorem that every graph (multigraph) of
 maximum degree four has strong chromatic index at most 21, one above the
@@ -1346,7 +1350,7 @@ gives a Hamilton arc, and
 the sharp edge counts (n − 1)(n − 2)/2 + 1 for a Hamilton arc and
 (n − 1)(n − 2)/2 + 2 for a Hamilton circuit, with the extremal graphs.
 
-[[extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/_index|phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/]]: Phal and Gemini claim that the maximum number of edges in an $n$-vertex
+[[extremal_graph_theory/phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/_index|phal_gemini_2026_dense_high_girth_graphs_cycles_strictly_fewer_chords_vertices/]]: Phal and Gemini prove that the maximum number of edges in an $n$-vertex
 graph with fewer chords than vertices on every cycle grows faster than
 $n$. The paper and Lean development use unbalanced bipartite graphs.
 
@@ -1476,17 +1480,15 @@ special K_4-subdivision), with the characterization of the graphs with
 2n−3 edges and no such configuration as the (K_3, K_{3,3})-cockades, and
 the corollary reproving Dirac's theorem on subdivisions of K_4.
 
-[[extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/_index|tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/]]: Tokengrinder's Lean development of Liu and Meng's construction states
-the negation of the El-Zahar–Erdős conjecture using graphs with no
-four-clique and no anticomplete pair requiring seven colors on each side.
+[[extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/_index|tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/]]: Tokengrinder's Lean adaptation of Liu and Meng's construction disproves
+the El-Zahar–Erdős conjecture without imposing a girth condition.
 
-[[extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/_index|traverso_gianini_2026_murty_simon_conjecture_lean/]]: Juan Pablo Traverso Gianini's Lean 4 formalization of Das and Fox's
-Murty–Simon argument states the bound for all finite graphs of diameter
-two in which each edge deletion raises the diameter.
+[[extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean/_index|traverso_gianini_2026_murty_simon_conjecture_lean/]]: Juan Pablo Traverso Gianini formalizes Das and Fox's proof of the
+Murty–Simon bound and its unique equality case in Lean 4.
 
-[[extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/_index|traverso_gianini_2026_realizability_certificates_erdos_81_bound/]]: Traverso Gianini reformulates the packing estimates of Paper IV as
-certificates for his transfer theorem, obtaining the same proposed
-bounds for chordal graphs.
+[[extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound/_index|traverso_gianini_2026_realizability_certificates_erdos_81_bound/]]: Traverso Gianini proves the linear-error bound for chordal graphs and
+the exact eventual maximum in Paper IV. Note I reorganizes the proof
+of the upper bounds using packing certificates.
 
 [[extremal_graph_theory/tuza_1990_covering_all_cliques_graph/_index|tuza_1990_covering_all_cliques_graph/]]: Bounds the clique-transversal number of chordal graphs by n/2, and by n/3
 when every edge lies in a triangle, by n/k for strongly chordal and n/4 for

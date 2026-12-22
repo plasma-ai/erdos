@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # problems/diophantine_problems/E0935/claims
@@ -25,7 +25,7 @@ power of three in $n+1$.
 [[problems/diophantine_problems/E0935/claims/2026_12_12_guillabert|2026_12_12_guillabert]]: Max Guillabert claims parts (i) and (iii) of Problem 935 from OpenAI's
 Lean abc theorem, using two products over alternating shifts.
 
-[[problems/diophantine_problems/E0935/claims/2026_12_12_kearney|2026_12_12_kearney]]: Steven Kearney claims the upper bound and the zero limit from OpenAI's
+[[problems/diophantine_problems/E0935/claims/2026_12_12_kearney|2026_12_12_kearney]]: Steven Kearney proves the upper bound and the zero limit from OpenAI's
 abc theorem and incorporates Veljjanoski's proof of the infinite limsup.
 
 [[problems/diophantine_problems/E0935/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims all three parts of Problem 935, using a bound for

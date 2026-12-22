@@ -1,17 +1,19 @@
 ---
 name: problems/covering_systems/E1189/claims/2026_07_28_pickhardt
-title: Pickhardt claims the count, extreme moduli and reciprocal sum
+title: Irreducible covering sets of a given size
 desc: |
-  Jeff Pickhardt's 2026 manuscript, written with the Omniscience agent (since
-  renamed Paratelligent), claims the count of irreducible covering sets of size
-  $k$, the least and greatest largest modulus, and the largest reciprocal sum.
-  It also restates Sun's divisor family and has had no review.
+  Paratelligent Research Agent and Jeff Pickhardt give the leading term
+  of the log count and the order of the greatest reciprocal sum. They
+  find the exact maximum of the largest modulus and bound its minimum.
 authors:
 - Paratelligent Research Agent
 - Jeff Pickhardt
-status: claimed
+status: accepted
 claim: answered
-scope: full
+scope: partial
+settles: [reciprocal_sum]
+evidence:
+- reviewed
 published: 2026-07-28
 submitted: 2026-07-28
 links:
@@ -25,7 +27,7 @@ links:
   kind: discussion
   date: 2026-07-28
 created: 2026-10-07T08:28:06Z
-updated: 2026-10-08T03:53:23Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 ***
@@ -43,37 +45,10 @@ $$
 $k+1\le m(k)\le Ck(\log k)^2$ for an absolute $C$, so $m(k)=k^{1+o(1)}$, and
 $R(k)=\Theta(\log k)$, where $\tau=\sum_{t\ge1}\log^2(1+1/t)\approx0.977$ is the
 constant of Balister, Bollobás, Morris, Sahasrabudhe and Tiba for the number of
-minimal covering systems with $k$ classes; the fifth part restates Sun's theorem
-that the divisors of $2^{p-1}p$ above one form an irreducible covering set.
-These answer erdosproblems.com's first three questions of
-[[problems/covering_systems/E1189/_index|Problem 1189]]; the fifth part restates
-Sun's answer to the fourth, the divisor question. The engine, as the manuscript
-presents it, is an irreducibility criterion on moduli alone: with
-$F(N)=\sum_p\alpha_p(p-1)$ for $N=\prod p^{\alpha_p}$, a coverable set $S$ every
-proper subset $T$ of which satisfies $|T|\le F(\operatorname{lcm}T)$ is
-irreducible, because a cover on a proper subset could be thinned to a minimal
-cover, which by Simpson's theorem has more than $F(\operatorname{lcm})$ classes.
-From this criterion the manuscript derives
-$\operatorname{lcm}S\le3\cdot2^{k-3}$, matched by the set
-$\{2,4,\ldots,2^{k-3},3,3\cdot2^{k-4},3\cdot2^{k-3}\}$; it credits the lower
-bound $M(k)\ge3\cdot2^{k-3}$ to van Doorn's construction in a comment of
-2026-04-16 on the problem's discussion thread; an edit of 2026-06-21 to that
-comment announced without proof that the value is optimal. The count transfers
-the leading constant of Balister, Bollobás, Morris, Sahasrabudhe and Tiba's
-minimal-system asymptotic to irreducible sets, adding a verification, which the
-manuscript says the published source does not give, that their frame
-construction survives the restriction to distinct moduli at a cost of $O(k\log
-k)$ in the exponent; digit frames built from the prime-power coordinates of a
-modulus give the bounds on $m(k)$ and $R(k)$. The manuscript (dated 22 July
-2026, 19 pages, by "Paratelligent Research Agent and Jeff Pickhardt") was posted
-on the Omniscience Project site, later renamed Paratelligent, whose page linked
-above gives the online date 2026-08-27; the erdosproblems.com proof-claims tab
-carries it as a full proof claim submitted on 2026-07-28 by Pickhardt and
-credited to them and the Omniscience Research Agent, the AI system named on the
-claim; its notes say that the thread's comments and Star Fleet Math's proof were
-good and that the manuscript now supplies the full proof. The claim's one
-comment, of the same day, reported that the original link showed a sign-in
-screen and gave the public address, which a moderator added.
+minimal covering systems with $k$ classes.
+The fifth part deduces from Sun's primitivity theorem and Simpson's
+bound that for every odd prime $p$, the divisors greater than one of
+$2^{p-1}p$ form an irreducible covering set.
 
 **Submission note.** Posted to erdosproblems.com as a proof claim by Jeff
 Pickhardt and Omniscience Research Agent (account JPickhardt) on 28 July 2026,
@@ -95,29 +70,58 @@ giving "Omniscience Research Agent" as the AI used:
 > comments and Starfleet's proof were good, but the full proof is now provided
 > by this paper.
 
-**Depends on.**
-[[problems/covering_systems/E1189/claims/2006_01_01_sun|Sun's theorem]] supplies
-the fifth part and the divisor question;
-[[problems/covering_systems/E1189/claims/1985_01_01_simpson|Simpson's inequality]]
-drives the irreducibility criterion; and the counting theorem of
-[[problems/covering_systems/E1189/claims/2019_04_09_balister_bollobas_morris_sahasrabudhe_tiba|Balister, Bollobás, Morris, Sahasrabudhe and Tiba]],
-with their frame construction, gives the count.
+**Covers.** For
+[[problems/covering_systems/E1189/_index|Problem 1189]]
+the theorem gives a leading term for the logarithm of the count.
+It leaves the count itself undetermined even up to a constant factor.
+At fixed size it estimates the maximum reciprocal sum up to constant
+factors. It gives the maximum of $n_k$ for every $k\ge5$ and the growth
+exponent of its minimum. The exact minimum for general $k$ is unknown,
+so the second question is only partly answered. Part (v) recovers
+Sun's answer to the divisor question. The theorem gives no exact
+enumeration. This review does not address the historical maximum
+with $n_k\le x$.
 
-**Standing.** Claimed: the manuscript is a web-posted preprint with no
-journal publication, referee report, curator acceptance or outside review
-located through 2026-10-06; Bloom's catalog labeled the problem OPEN (page last
-edited 8 April 2026). The manuscript describes as
-concurrent work the Lean 4 development released by Star Fleet Math, which
-has its own page
-([[problems/covering_systems/E1189/claims/2026_07_13_snyder|Snyder's claim page]]):
-a proposed solution reaching the same $M(k)$, $m(k)=O(k(\log k)^6)$, the
-same order for $R(k)$ and the divisor property, but, in the form the
-manuscript cites, only
-$\log I(k)\ge(\log2/4096)\,k^{3/2}(\log k)^{-1/2}$ along a sequence of
-sizes, so without the constant; the manuscript claims the sharp constant as
-its new content, while the release's own page reduces the count in Lean to
-two hypotheses, a distinct-moduli frame datum and an upper count of
-displayed minimal systems, and reaches the asymptotic with the constant by
-hand from Theorem 1.1 of Balister, Bollobás, Morris, Sahasrabudhe and Tiba,
-a distinct-moduli bridging step the release's referee checked by hand, and
-elementary estimates.
+**Depends on.**
+[[../library/covering_systems/paratelligent_research_agent_pickhardt_2026_irreducible_covering_sets/theorem_1_1|Theorem 1.1]]
+uses
+[[problems/covering_systems/E1189/claims/1985_01_01_simpson|Simpson's inequality]]
+on minimal subcovers at their own least common multiples,
+[[problems/covering_systems/E1189/claims/2019_04_09_balister_bollobas_morris_sahasrabudhe_tiba|the upper count of Balister, Bollobás, Morris, Sahasrabudhe and Tiba]]
+and
+[[problems/covering_systems/E1189/claims/2006_01_01_sun|Sun's divisor family]].
+The lower count uses distinct choices in the digit construction of
+Balister et al. The independent review supplies the needed asymptotics
+without the invalid uniform estimate after their (20).
+
+**Acceptance.** Plasma AI accepted the written result in
+[Paratelligent version 1](https://paratelligent.com/research/papers/irreducible-covering-sets-a-solution-of-erds-problem-1189-N4zQ0x6W)
+on 22 December 2026 UTC. The independent mathematical reviewer (GPT-6)
+returned **refutation-failed** in the
+[[problems/covering_systems/E1189/claims/evidence/verify/whole_claim/report|review of Theorem 1.1]].
+A separate independent grader (GPT-6) upheld the verdict and
+[[problems/covering_systems/E1189/claims/evidence/verify/whole_claim/grade|graded the review]] **PASS**.
+Both worked in fresh contexts that day. The
+[[problems/covering_systems/E1189/claims/evidence/verify/whole_claim/_index|review record]]
+gives the exact extracts, exclusions and independent derivations.
+The verdict includes those derivations. It does not validate the
+introduction's necessity claim about all subsets or the uniform
+estimate in the supporting paper. No Lean evidence enters.
+
+**Clarification.** At the end of the reviewed Claim, the semicolon
+after “classes” is now a period and the last clause is replaced by the
+grader's prescribed sentence above. The frozen summary omitted the
+odd-prime restriction and attributed the whole deduction to Sun's
+primitivity theorem. At $p=2$ the set $\{2,4\}$ fails to cover.
+For odd primes Simpson's bound forces every divisor to be used.
+Theorem 1.1(v) on p. 2 already has the restriction. The wording change
+leaves that statement and the problem unchanged.
+
+**Dating and attribution.** The manuscript is dated 22 July 2026.
+The 28 July submission names the Omniscience Research Agent. The
+Paratelligent listing gives 27 August 2026 and the manuscript credits
+Paratelligent Research Agent and Jeff Pickhardt. The authors credit
+van Doorn with attaining the maximum and discuss
+[[problems/covering_systems/E1189/claims/2026_07_13_snyder|Snyder's Star Fleet Math development]]
+as concurrent work. The review excludes the priority discussion and
+makes no finding on that development.

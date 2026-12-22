@@ -2,15 +2,17 @@
 name: problems/discrete_geometry/E1070
 title: Problem 1070
 desc: |
-  Asks for estimates of the largest $f(n)$ such that any $n$ points in the plane
-  include $f(n)$ points with no two at distance $1$, and whether $f(n)\ge n/4$.
+  Dúcz and Varga prove that for every sufficiently large $n$ some set
+  of $n$ planar points has no subset of size at least $n/4$ avoiding
+  unit distances. The sharp asymptotic bound remains open.
 tags:
 - Geometry
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 parts: [quarter]
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-22T04:15:20Z
 ---
 
 # Problem 1070
@@ -25,18 +27,15 @@ updated: 2026-10-15T01:58:15Z
 $\mathbb{R}^2$, there exist $f(n)$ points such that no two are distance $1$
 apart. Estimate $f(n)$. In particular, is it true that $f(n)\geq n/4$?
 
-**Formulation.** The second question is the part `quarter`. The first asks for an estimate of $f(n)$ with no target rather than a
-definite question, so it is open-ended: it is not a part, and it never blocks the standing.
+**Formulation.** The first question asks for an estimate with no target.
+The only definite question is whether $f(n)\ge n/4$ for every positive
+integer $n$.
 
-**Status.** Claimed: a pending partial claim would settle the definite second part,
-and the open-ended first question does not block the standing. Bloom's catalog
-labeled the problem OPEN (page last edited 22 January 2026). Its proof-claims
-tab carries one partial proof claim: Ákos Dúcz and Dániel Varga's preprint of
-26 June 2026, which answers the particular question in the negative. The
-claim is recorded on
-[[problems/discrete_geometry/E1070/claims/2026_06_26_ducz_varga|its claim page]]
-without being adopted. The standing in the frontmatter is derived from the claim
-pages.
+**Status.** No.
+[[problems/discrete_geometry/E1070/claims/2026_06_26_ducz_varga|Ákos Dúcz and Dániel Varga]]
+proved that a finite planar unit-distance graph can have independence
+ratio below $1/4$. In fact $f(n)<n/4$ for every sufficiently large $n$.
+The sharp asymptotic estimate remains open.
 
 **Source.** [erdosproblems.com/1070](https://www.erdosproblems.com/1070),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1070,
@@ -53,32 +52,36 @@ https://www.erdosproblems.com/1070.
 - [MRVZ23] M. Matolcsi, I. Z. Ruzsa, D. Varga, and P. Zsámboki, The fractional
   chromatic number of the plane is at least $4$. arXiv:2311.10069 (2023).
 
-**Formalization.** None built or audited here. Two public Lean developments
-of the pending claim's Theorem 1 are linked, pinned, on
-[[problems/discrete_geometry/E1070/claims/2026_06_26_ducz_varga|its claim page]];
-formal-conjectures had no statement file for the problem on 2026-10-07.
+**Formalization.** The
+[[problems/discrete_geometry/E1070/claims/2026_06_26_ducz_varga|claim page]]
+links two public Lean developments. Neither has been built or audited
+here. The formal-conjectures catalog had no statement file for this
+problem on 7 October 2026.
 
 ## Current assessment
 
-- **Question and standing.** The erdosproblems.com formulation above asks for
-  the order of $f(n)$, the largest number of points that every $n$-point planar
-  set is guaranteed to contain with no two at distance one, equivalently the
-  least independence number of an $n$-vertex unit-distance graph, and in
-  particular whether $f(n)\ge n/4$. The particular question is the definite
-  part `quarter`, and one pending partial claim settles it, so the problem is
-  claimed; the estimate is the open-ended question, which does not block
-  the standing. That claim,
-  [[problems/discrete_geometry/E1070/claims/2026_06_26_ducz_varga|Dúcz and Varga's preprint]],
-  proves that some finite planar unit-distance graph has independence ratio
-  below $1/4$, which, if it holds, gives $f(n)<n/4$ for all large $n$ and so a
-  negative answer to the particular question; it is unrefereed and unreviewed,
-  its Lean formalizations have not been built by this corpus, and the claimants
-  call it partial because the estimate of $f(n)$ remains.
+- **The quarter question.** Joining every pair of points at distance
+  one makes $f(n)$ the least independence number of an $n$-vertex
+  planar unit-distance graph. Dúcz and Varga added two points to the
+  configuration of [MRVZ23]. Their
+  [[../library/discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/lemma_1|Lemma 1]]
+  gives $g=\chi_{gf}(G_{29})>4.0007$. The 29 points themselves admit
+  an independent set of size 15. The key step in
+  [[../library/discrete_geometry/ducz_2026_unit_distance_graph_plane_independence_ratio/theorem_1|Theorem 1]]
+  is to combine isometric copies into a finite graph of independence
+  ratio arbitrarily close to $1/g$.
+- **All large orders.** Fix such a graph of order $M$ and ratio
+  $r<1/4$. For $n=jM+b$, $0\le b<M$, use $j$ copies far apart and
+  $b$ isolated points. Then $f(n)\le rn+(1-r)b$, which is less than
+  $n/4$ for all sufficiently large $n$. Taking the limsup for each
+  fixed graph before varying it gives
+  $\limsup_{n\to\infty} f(n)/n\le1/g<10000/40007$.
 - **Known results.** erdosproblems.com records the bounds. Since the
   independence number times the chromatic number is at least the number of
   vertices, $f(n)\ge n/\chi$ with $\chi$ the chromatic number of the plane
   ([[problems/discrete_geometry/E0508/_index|Problem 508]]). The Moser spindle
-  gives $f(n)\le\frac27n$. Larman and Rogers [LaRo72] observed
+  gives $f(n)\le(\frac27+o(1))n$ by taking separated copies.
+  Larman and Rogers [LaRo72] observed
   $f(n)\ge m_1n$, where $m_1$ is the supremum of upper densities of measurable
   planar sets with no two points at distance one, and Croft's construction
   [Cr67] gives $m_1\ge0.22936$; Ambrus, Csiszárik, Matolcsi, Varga and
@@ -89,15 +92,10 @@ formal-conjectures had no statement file for the problem on 2026-10-07.
   independence ratio of the plane is $\frac14$ with every finite planar
   unit-distance graph of fractional chromatic number below $4$
   ([[../library/discrete_geometry/matolcsi_2025_fractional_chromatic_number_plane_is_at/conjecture_1|Conjecture
-  1]]), which gives $f(n)>n/4$ for every $n$; the claim above contradicts the
-  second conjecture. The variant with no two points at distance less than one is
+  1]]). The bound of Dúcz and Varga rules out the conjectured
+  independence ratio of $1/4$. The variant with no two points at
+  distance less than one is
   [[problems/extremal_graph_theory/E1066/_index|Problem 1066]].
-- **Status search.** The search covers the erdosproblems.com page and its
-  proof-claims tab and the arXiv record of the preprint; the paper is compiled
-  on its source card. No broader literature search is recorded.
-- **Proof coverage and review.** None. The paper's certificate and blow-ups
-  have not been independently checked, no own-words proof is held, and no
-  independent review is recorded.
 
 ## Route analysis
 

@@ -2,12 +2,12 @@
 name: diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression
 title: Perfect powers in primitive arithmetic progressions
 desc: |
-  An claims that no product of four or more consecutive terms of a positive
-  arithmetic progression with positive step coprime to the first term is
-  a perfect power. A supplement follows a second proof in Lean.
+  An claims to exclude perfect powers as products of at least four terms
+  of a positive arithmetic progression with positive step coprime
+  to the first term. A supplement describes a separate Lean proof.
 license: unstated
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # Perfect powers in primitive arithmetic progressions
@@ -38,16 +38,27 @@ repository root. `lean/Erdos672/LICENSE` gives Apache 2.0 for the adapted
 four-squares proof. The build guide identifies the separate OpenAI sources
 as Apache 2.0. No file of this source is held.
 
-**Digest.** Both
+**Digest.** An's written
 [[diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/theorem_1|Theorem 1]]
-and the
+would answer [[../wiki/problems/diophantine_problems/E0672/_index|Problem 672]]
+in the negative. The argument combines published results for short
+progressions with OpenAI's spectral height inequality for the
+long ones. The separate
 [[diophantine_problems/an_2026_perfect_powers_products_consecutive_terms_primitive_arithmetic_progression/erdos_672|Lean theorem]]
-claim a negative answer to
-[[../wiki/problems/diophantine_problems/E0672/_index|Problem 672]].
-The first proof uses published short-length exclusions. The second derives
-short-length bounds within the formal development.
+uses the Beal development and derives its own short-length bounds.
 
-**Read status.** Claims checked. The paper's statement and reductions,
-the supplement's opening, attribution and reproducibility account, the
-Lean entry file and its reduction to three cases were read on 2026-12-20.
-The spectral inputs, finite tests and proofs were not verified.
+**Read status.** Proof verified for Theorem 1 in version 1, §§1–4,
+relative to the identified literature premises. The
+[[../wiki/problems/diophantine_problems/E0672/claims/evidence/verify/whole_claim/grade|grade for the whole proof]]
+and the [[../wiki/problems/diophantine_problems/E0672/claims/evidence/verify/spectral_estimates/grade|focused grade]]
+are dated 22 December 2026. The whole review takes the global height
+theorem at claims checked depth. The focused review checks its use
+over the rationals. Its coverage of the proof is partial, especially
+for the calibration, joint window estimate and geometric construction.
+
+Claims checked for the second proof. The supplement's opening,
+attribution and reproducibility account, the Lean entry file and
+its reduction to three cases were read on 20 December 2026. The
+focused review checks a deduction assuming a separate Lean premise.
+It does not establish the certificate hypotheses of the weighted
+variant. Plasma AI has neither built nor replayed the formal proof.

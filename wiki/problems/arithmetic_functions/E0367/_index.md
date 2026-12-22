@@ -2,16 +2,18 @@
 name: problems/arithmetic_functions/E0367
 title: Problem 367
 desc: |
-  Asks whether, for every fixed $k$, the product of the powerful parts of $k$
-  consecutive integers near $n$ is at most about $n^2$.
+  For each fixed $k$ the product of the powerful parts of $k$ consecutive
+  integers starting at $n$ is at most $n^{2+o(1)}$. The bound $O_k(n^2)$
+  holds exactly for $k=1,2$.
 tags:
 - Number theory
 - Powerful numbers
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 parts: [weak_bound, strong_bound]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # Problem 367
@@ -20,6 +22,9 @@ updated: 2026-12-20T03:21:58Z
 
 [[problems/arithmetic_functions/E0367/claims/_index|claims/]]: The 9 claim pages of Problem 367, one per claimant's result. The problem's
 standing derives from them.
+
+[[problems/arithmetic_functions/E0367/evidence/_index|evidence/]]: Evidence for Problem 367. The counterexamples concern the stronger bound for
+each fixed number of factors at least three.
 
 ***
 
@@ -33,14 +38,12 @@ $$
 
 Or perhaps even $\ll_k n^2$?
 
-**Status.** Claimed. Max Guillabert, Peilin Liu and Mark Vladimir Prizmic
-claim the $n^{2+o(1)}$ bound for every fixed $k$ in Lean developments
-using OpenAI's work on abc and Vojta's conjecture. Andrew Sutherland
-claims it as a consequence of the Alpöge–Anonymous–Claude development.
-Sigurd Høystad and Steven Kearney also claim it. The sharper bound
-holds trivially for $k\le2$. Wouter van Doorn, Terence Tao and Kearney claim
-counterexamples for every $k\ge3$. A factor of $\log n$ above $n^2$
-would contradict the second bound while remaining compatible with the first.
+**Status.** Yes to the first question. Max Guillabert proved the
+$n^{2+o(1)}$ bound for every fixed $k$ using OpenAI's abc theorem.
+The quadratic bound holds for $k\le2$ and fails for every $k\ge3$.
+Wouter van Doorn's construction, completed by Terence Tao with assistance
+from Gemini Deepthink, gives a product $\gg n^2\log n$ infinitely often
+already for three consecutive integers.
 
 **Source.** [erdosproblems.com/367](https://www.erdosproblems.com/367), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #367,
@@ -60,57 +63,60 @@ for every $\varepsilon>0$. Equivalently, for each fixed $k$ there should
 be a single $e(n)\to0$ with $D_k(n)\le n^{2+e(n)}$ eventually. Indeed one
 can take $e(n)=\max(0,\log D_k(n)/\log n-2)$ for $n>1$.
 
-[[problems/arithmetic_functions/E0367/claims/2026_06_10_hughes_conditional|Scott Hughes]]
-claims the first estimate under the Granville–Langevin lower bound
-$\operatorname{rad}(Q)\gg_{k,\eta}n^{k-1-\eta}$ for every $\eta>0$.
-The claims below dispense with this hypothesis. Their proofs rely on
-unrefereed Lean developments.
-
-- On 12 December 2026,
-  [[problems/arithmetic_functions/E0367/claims/2026_12_12_guillabert|Guillabert]],
-  [[problems/arithmetic_functions/E0367/claims/2026_12_12_liu|Liu]] and
-  [[problems/arithmetic_functions/E0367/claims/2026_12_12_prizmic|Prizmic]]
-  each claimed the first bound. They use $D_k(n)\le B_2(Q)$, connecting
-  it to [[problems/diophantine_problems/E0935/_index|Problem 935]].
-  Guillabert and Prizmic use OpenAI's abc theorem. Liu uses a bound for
-  linear forms from OpenAI's Vojta development.
-- In the edition of 16 December,
-  [[problems/arithmetic_functions/E0367/claims/2026_12_16_alpoge_claude_sutherland|Sutherland]]
-  identifies an estimate for $D_k(n+1)$ in the work of Levent Alpöge,
-  an anonymous collaborator and Claude. It has exponent $2+1/(j+1)$
-  for each integer $j\ge0$ and a constant depending on $k,j$.
-- Two registrations of 19 December give further arguments.
-  [[problems/arithmetic_functions/E0367/claims/2026_12_13_hoystad|Høystad]]
-  claims Hughes's radical estimate with an explicit constant via an
-  effective Granville inequality.
-  [[problems/arithmetic_functions/E0367/claims/2026_12_12_kearney|Kearney]]
-  uses OpenAI's abc theorem through Problem 935 to bound
-  $D_k(n)^r\le n^{2r+1}$ eventually for each positive integer $r$.
+In his proof of 12 December 2026,
+[[problems/arithmetic_functions/E0367/claims/2026_12_12_guillabert|Guillabert]]
+uses the argument of de Weger and van de Woestijne. His
+[[../library/arithmetic_functions/guillabert_2026_erdos_problem_367/erdos_367_parts_i|Lean proof]]
+includes the extra factor $n+k$ in the product $R=Q\cdot(n+k)$ and gives
+$\operatorname{rad}(R)\gg_{k,\eta}n^{k-\eta}$ for every $\eta>0$.
+Since $D_k(n)$ divides $B_2(R)$ and $B_2(R)\le(R/\operatorname{rad}(R))^2$,
+taking $\eta=\varepsilon/4$ gives $D_k(n)<n^{2+\varepsilon}$ eventually
+for every $\varepsilon>0$.
 
 For the second question $D_k(n)\le n(n+1)\le2n^2$ for $1\le k\le2$.
 For $k\ge3$ one has $D_k(n)\ge D_3(n)$.
 [[problems/arithmetic_functions/E0367/claims/2025_11_20_van_doorn|Van Doorn and Tao]]
-claim $D_3(n)\gg n^2\log n$ infinitely often. Let
-$x_j+y_j\sqrt8=(3+\sqrt8)^j$ and $n_j=8y_j^2$. Both $n_j$ and
+show that $D_3(n)\gg n^2\log n$ infinitely often. Let
+$x_j+y_j\sqrt8=(3+\sqrt8)^j$ and $n_j=8y_j^2$ for $j\ge1$. Both $n_j$ and
 $n_j+1=x_j^2$ are powerful. Tao, with Gemini Deepthink, supplied the
 congruence $5^t\mid n_{j_t}+2$ at $j_t=(3\cdot5^{t-1}-1)/2$ that
 van Doorn assumed. For $t\ge2$ this gives
-$D_3(n_{j_t})\ge n_{j_t}(n_{j_t}+1)5^t$.
-
-Kearney's [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/theorem_4|Theorem 4]]
-of 12 December 2026 gives both bounds. For the second it uses
-Veljjanoski's variant of the Pell construction. Kearney's Lean
-submission for this problem concerns only the first bound.
-
-The sources examined include the erdosproblems.com thread read on
-7 October 2026, the
-[statement file of 22 September](https://github.com/google-deepmind/formal-conjectures/blob/2e3d4a09db6b02a85ca5964ab8f9dd08b0a3adbf/FormalConjectures/ErdosProblems/367.lean),
-the Lean files on the claim pages and the Zenodo and registry records
-read on 20 December 2026. The sources for Yu and Gupta below were read
-only at the level of the records. No outside proof was independently
-verified or rebuilt here.
+$D_3(n_{j_t})\ge n_{j_t}(n_{j_t}+1)5^t$. Since
+$\log n_{j_t}<2j_t\log(3+\sqrt8)$, the ratio to $n_{j_t}^2$ is unbounded.
+The logarithmic gain is compatible with the first bound.
 
 ## Known Results
+
+**Other arguments for the upper bound.**
+[[problems/arithmetic_functions/E0367/claims/2026_06_10_hughes_conditional|Scott Hughes]]
+claims the first estimate under the Granville–Langevin lower bound
+$\operatorname{rad}(Q)\gg_{k,\eta}n^{k-1-\eta}$ for every $\eta>0$.
+Several authors also claim unconditional proofs.
+
+- On 12 December 2026, before Guillabert's posting,
+  [[problems/arithmetic_functions/E0367/claims/2026_12_12_liu|Peilin Liu]] and
+  [[problems/arithmetic_functions/E0367/claims/2026_12_12_prizmic|Mark Vladimir Prizmic]]
+  each claimed the first bound. They use $D_k(n)\le B_2(Q)$, connecting
+  it to [[problems/diophantine_problems/E0935/_index|Problem 935]].
+  Prizmic uses OpenAI's abc theorem. Liu uses a bound for
+  linear forms from OpenAI's Vojta development.
+- In the edition of 16 December,
+  [[problems/arithmetic_functions/E0367/claims/2026_12_16_alpoge_claude_sutherland|Andrew Sutherland]]
+  identifies an estimate for $D_k(n+1)$ in the work of Levent Alpöge,
+  an anonymous collaborator and Claude. It has exponent $2+1/(j+1)$
+  for each integer $j\ge0$ and a constant depending on $k,j$.
+- Two registrations of 19 December give further arguments.
+  [[problems/arithmetic_functions/E0367/claims/2026_12_13_hoystad|Sigurd Høystad]]
+  claims Hughes's radical estimate with an explicit constant via an
+  effective Granville inequality.
+  [[problems/arithmetic_functions/E0367/claims/2026_12_12_kearney|Steven Kearney]]
+  uses OpenAI's abc theorem through Problem 935 to bound
+  $D_k(n)^r\le n^{2r+1}$ eventually for each positive integer $r$.
+
+Kearney's [[../library/factorials_binomials/kearney_2026_radicals_gaps_and_consecutive_products/theorem_4|Theorem 4]]
+of 12 December 2026 claims both answers. For the second it uses
+Veljjanoski's variant of the Pell construction. Kearney's Lean
+submission for this problem concerns only the first bound.
 
 **Lower bounds for triples.**
 [[problems/arithmetic_functions/E0367/claims/2026_06_10_hughes|Hughes]]
@@ -157,6 +163,9 @@ claims under abc that the ratio tends to zero for $k=2$, $r\ge2$ and
 $\varepsilon>1/(r-1)$. Liu's note claims an upper exponent
 $r/(r-1)+o(1)$ for all fixed $k\ge1$ and $r\ge2$ using Theorem B of
 OpenAI's abc preprint.
+
+The accounts of Yu's and Gupta's results rest on the Zenodo and
+registry records read on 20 December 2026.
 
 ## Prime-factor and interval interface
 

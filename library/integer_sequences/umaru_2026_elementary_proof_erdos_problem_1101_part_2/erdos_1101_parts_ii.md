@@ -2,9 +2,9 @@
 name: integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/erdos_1101_parts_ii
 title: A good sequence with subexponential growth
 desc: |
-  States the existence of a good sequence with $\log u_n=o(n)$.
+  There exists a good sequence with $\log u_n=o(n)$.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
@@ -32,5 +32,21 @@ For `seqOf U` they apply `isGood_of_avoiding` to get the gap condition and
 of a generating function to bound the tail before the successive choices
 by conditional expectation.
 
-**Read status.** Claims checked against the definitions, statement and
-closing steps on 2026-12-20. The proof was neither verified nor replayed.
+**Read status.** Proof verified for the registered theorem. On 2026-12-22
+Plasma AI rebuilt the Lean `v4.36.0` development. Comparator accepted
+the solution against `Challenge.lean` and the
+[[integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/evidence/verify/replay_receipt|kernel replay]]
+checked its entire dependency closure. The
+[[integer_sequences/umaru_2026_elementary_proof_erdos_problem_1101_part_2/evidence/verify/statement_fidelity/grade|graded statement review]]
+of that day covers the Statement above. The conditions exclude $0$ and
+$1$ as moduli and ensure infinitely many positive integers survive.
+For a real cutoff $x$, replacing it by $\lceil x\rceil$ preserves the
+eligible left endpoints and increases $t_x$ by at most one. Applying the
+natural bound with $\epsilon/2$ suffices since eventually
+$(1+\epsilon/2)(t_x+1)\le(1+\epsilon)t_x$.
+
+## Bears on
+
+- [[../wiki/problems/integer_sequences/E1101/_index|Problem 1101]] asks
+  in its second part for a good sequence with $u_n\le e^{o(n)}$. Taking
+  logarithms gives the equivalent condition $\log u_n=o(n)$.

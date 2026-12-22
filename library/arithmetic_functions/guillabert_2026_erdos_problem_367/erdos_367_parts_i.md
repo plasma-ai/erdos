@@ -2,11 +2,11 @@
 name: arithmetic_functions/guillabert_2026_erdos_problem_367/erdos_367_parts_i
 title: "Erdos367.erdos_367.parts.i"
 desc: |
-  Guillabert's Lean theorem claims that the product of powerful parts of
+  Guillabert proves in Lean that the product of powerful parts of
   $k$ consecutive integers starting at $n$ is at most $n^{2+o(1)}$ for
   every fixed positive $k$.
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T03:14:38Z
 ---
 
 ***
@@ -39,9 +39,14 @@ family of estimates to a single $e$. The solution applies
 `AbcCond.Erdos367.erdos_367_parts_i_of_abc` to
 [[diophantine_problems/openai_2026_abc_conjecture_lean/abc|OpenAI's lt_constant_mul]].
 
-**Read status.** Claims checked on 2026-12-20 against the definition,
-the challenge, the solution and the final reduction in `Derivations.lean`.
-The proof and its imports were not verified here.
+**Read status.** Proof verified for `Erdos367.erdos_367.parts.i`. The
+[[arithmetic_functions/guillabert_2026_erdos_problem_367/evidence/verify/replay_receipt|kernel replay]]
+and
+[[arithmetic_functions/guillabert_2026_erdos_problem_367/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 establish the first bound. The review identifies the
+half-open interval, the full prime powers retained by `B 2` and the
+vanishing exponent for each fixed $k$. It gives no separate verdict on
+the abc statement or the results for Problem 935.
 
 ## Bears on
 

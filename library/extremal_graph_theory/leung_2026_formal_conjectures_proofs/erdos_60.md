@@ -2,10 +2,10 @@
 name: extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_60
 title: "Erdos60.erdos_60: a disproof of four-cycle supersaturation"
 desc: |
-  Leung's Lean development formalizes the claimed failure of the uniform
-  square-root lower bound for four-cycle counts above the extremal number.
+  Leung's Lean development disproves the uniform square-root lower bound
+  for four-cycle counts above the extremal number.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-21T22:27:08Z
 ---
 
 ***
@@ -31,9 +31,12 @@ In `Solution.lean` the reduction `not_erdos_60_of_no_assumed_seq` calls
 to subsequences, using degree estimates from He–Ma–Yang stability and
 then `exists_bounded_structure` and `exists_matrix_completion`.
 
-**Read status.** Claims checked on 20 December 2026. The statement and
-assembly in `Solution.lean` were read without checking the imported
-proofs or replaying the development.
+**Read status.** Proof verified for `Erdos60.erdos_60` by
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/replay_receipt|kernel replay]]
+and an independently
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/statement_fidelity/erdos_60/grade|graded statement review]]
+on 2026-12-21. The assembly in `Solution.lean` was also read. The
+reviewed theorem prescribes no sequence of orders.
 
 ## Bears on
 

@@ -2,15 +2,16 @@
 name: problems/diophantine_problems/E0936
 title: Problem 936
 desc: |
-  Asks whether $2^n\pm 1$ and $n!\pm 1$ are powerful numbers for only finitely
-  many $n$.
+  For all sufficiently large $n$, none of $2^n+1$, $2^n-1$, $n!+1$
+  and $n!-1$ is powerful.
 tags:
 - Number theory
 - Powerful numbers
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # Problem 936
@@ -36,10 +37,11 @@ $$
 
 powerful (i.e. if $p\mid m$ then $p^2\mid m$) for only finitely many $n$?
 
-**Status.** Peilin Liu, Steven Kearney, Max Guillabert and Hieu Le each
-claim finiteness for all four sequences using OpenAI's work on abc. Dave
-Goel claims that a powerful value requires $n<1000$ for $2^n\pm1$ and
-$n<9.3\times10^7$ for $n!\pm1$.
+**Status.** Yes.
+[[problems/diophantine_problems/E0936/claims/2026_12_12_guillabert|Max Guillabert's Lean proof]]
+shows that for all sufficiently large $n$ each of $2^n+1$, $2^n-1$,
+$n!+1$ and $n!-1$ has a prime divisor of multiplicity one. It gives
+no numerical cutoff.
 
 **Source.** [erdosproblems.com/936](https://www.erdosproblems.com/936), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #936,
@@ -52,29 +54,29 @@ https://www.erdosproblems.com/936.
 - [CuPa16] D. Cushing and J. E. Pascoe, Powerful numbers and the ABC-conjecture.
   arXiv:1611.01192 (2016).
 
-**Formalization.** Statement in
-[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/936.lean).
-Liu, Kearney, Guillabert and Le each state all four conclusions in Lean
-without an abc hypothesis. Goel's Lean reduction of the cutoffs takes
-external estimates as hypotheses.
+**Formalization.** Guillabert proves the
+[[../library/diophantine_problems/guillabert_2026_erdos_problem_936_four_variants/erdos_936|four statements]]
+of [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/ErdosProblems/936.lean)
+using a port of OpenAI's Lean proof of abc. Peilin Liu, Steven Kearney
+and Hieu Le also draw on OpenAI's development and state all four
+conclusions without an abc hypothesis. Dave Goel's Lean reduction of
+the cutoffs below takes external estimates as hypotheses.
 
 ## Current assessment
 
 Let $x>1$ be $2^n$ or $n!$. A powerful neighbor $y=x\pm1$ satisfies
 $\operatorname{rad}(y)^2\le y$, where the radical is the product of the
-distinct prime divisors. The
-[[../library/diophantine_problems/openai_2026_abc_conjecture_lean/abc|abc inequality]]
-at $\varepsilon=1/2$, applied to $\min(x,y)+1=\max(x,y)$, would bound
-$x$ by a constant times $\operatorname{rad}(x)^6$. This fails for large
-$n$ since
-$\operatorname{rad}(2^n)=2$ for $n>0$ and $\operatorname{rad}(n!)\le4^n$.
-The four Lean arguments draw on OpenAI's unrefereed abc development
-to supply the needed estimates. Goel instead invokes a spectral height
-inequality from OpenAI's Erdős–Mollin–Walsh manuscript.
+distinct prime divisors. Guillabert applies the
+[[../library/diophantine_problems/openai_2026_abc_conjecture_lean/abc|constant form of abc]]
+at $\varepsilon=1/2$ to $\min(x,y)+1=\max(x,y)$. This bounds $x$ by
+a constant times $\operatorname{rad}(x)^6$. For powers of two this
+is a fixed bound since $\operatorname{rad}(2^n)=2$ for $n>0$. For
+factorials, $\operatorname{rad}(n!)\le4^n$ gives a constant times
+$4096^n$, which $n!$ eventually exceeds.
 
-The assessment covers the cited papers, Lean statements and public
-records through 20 December 2026. The proofs of the unconditional
-claims have not been independently checked here.
+Each sequence thus has only finitely many exceptional indices. Their
+union is finite, so a single threshold works for all four sequences.
+The prime divisor may depend on the sequence and on $n$.
 
 ## Known Results
 
@@ -100,8 +102,10 @@ uses a bound on exceptional heights and
 [[problems/diophantine_problems/E0936/claims/2026_12_12_guillabert|Guillabert]]
 uses the constant form of abc.
 [[problems/diophantine_problems/E0936/claims/2026_12_15_goel|Goel]]
-claims smaller explicit cutoffs by bounding the product of the primes
-dividing each term exactly once.
+claims that a powerful value requires $n<1000$ for $2^n\pm1$ and
+$n<9.3\times10^7$ for $n!\pm1$. His proposed bounds on the product
+of the primes dividing each term exactly once use a spectral height
+inequality from OpenAI's Erdős–Mollin–Walsh manuscript.
 [[problems/diophantine_problems/E0936/claims/2026_12_14_le|Le]]
 claims finiteness using $x\le K\operatorname{rad}(x)^4$ whenever $x>1$
 has a powerful neighbor.

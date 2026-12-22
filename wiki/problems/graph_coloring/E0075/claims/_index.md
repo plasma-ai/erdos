@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # problems/graph_coloring/E0075/claims
@@ -21,8 +21,10 @@ $n/(2\log_2(3n))$ on every $n$-vertex subgraph for $n\ge2$.
 $G_1(\omega_1,3)$ has chromatic number and size $\aleph_1$, and that each
 $n$-vertex subgraph has an independent set of size at least $n/(C\log n)$.
 
-[[problems/graph_coloring/E0075/claims/2026_12_12_davis|2026_12_12_davis]]: Cinna Davis claims that the second question is independent of ZFC,
-assuming ZFC is consistent. A tree gives the positive case under the
+[[problems/graph_coloring/E0075/claims/2026_12_12_davis|2026_12_12_davis]]: Cinna Davis's result shows that the second question is independent of
+ZFC if ZFC is consistent. A tree gives the positive case under the
 continuum hypothesis and a forcing iteration gives the negative case.
+
+[[problems/graph_coloring/E0075/claims/evidence/_index|evidence/]]: Evidence for the two answers to Problem 75.
 
 ***

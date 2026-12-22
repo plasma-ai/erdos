@@ -7,7 +7,7 @@ desc: |
   asking for their density, counting function, gaps or growth, including
   covering-congruence and sieve questions.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # Sequences and Densities of Integers
@@ -45,9 +45,9 @@ largest subset of $\{1,\ldots,N\}$ in which no element divides the sum of any
 distinct others. The question whether it exceeds $N^{1/2-o(1)}$ is answered no,
 and one unreviewed claim asserts the order $N^{1/5+o(1)}$.
 
-[[problems/integer_sequences/E0145/_index|E0145/]]: Asks whether the average of
-the $\alpha$-th powers of the gaps between consecutive squarefree numbers up to
-$x$ has a limit for every $\alpha\geq0$.
+[[problems/integer_sequences/E0145/_index|E0145/]]: For every real $\alpha\ge0$,
+the sum of the $\alpha$-th powers of the gaps between consecutive squarefree
+numbers with left endpoint at most $x$, divided by $x$, has a finite limit.
 
 [[problems/integer_sequences/E0208/_index|E0208/]]: Asks whether the gap after
 the squarefree number $s_n$ is $\ll_\epsilon s_n^{\epsilon}$ for every
@@ -186,9 +186,9 @@ power of $k$, and an elementary bound makes it at most exponential in $k$.
 $n$, some $i<n$ satisfies $p_n^2<p_{n+i}p_{n-i}$, where $p_k$ is the $k$th
 prime.
 
-[[problems/integer_sequences/E0455/_index|E0455/]]: Asks whether every sequence
-of primes $q_1<q_2<\cdots$ with non-decreasing gaps must satisfy
-$q_n/n^2\to\infty$.
+[[problems/integer_sequences/E0455/_index|E0455/]]: Every increasing prime
+sequence with nondecreasing gaps satisfies $q_n/n^2\to\infty$. Howe, Huffman,
+Kohlmeyer and Kruer give a uniform lower bound for finite lists.
 
 [[problems/integer_sequences/E0457/_index|E0457/]]: Asks whether some
 $\epsilon>0$ gives infinitely many $n$ such that every prime
@@ -233,8 +233,8 @@ attested here second-hand.
 
 [[problems/integer_sequences/E0488/_index|E0488/]]: Asks whether, for a finite
 set $A$ with set of multiples $B$, $|B\cap[1,m]|/m<2|B\cap[1,n]|/n$ for all
-$m>n\ge\max(A)$; a counterexample claim of September 2026 is pending and
-unreviewed.
+$m>n\ge\max(A)$. Gessel's counterexample gives a strict inequality in the other
+direction.
 
 [[problems/integer_sequences/E0489/_index|E0489/]]: Asks whether, for
 $A\subseteq\mathbb{N}$ with $|A\cap[1,x]|=o(x^{1/2})$ and $b_1<b_2<\cdots$ the
@@ -324,10 +324,9 @@ $n^{\epsilon_n}<p\le n$ covers every integer in $[1,n]$, and whether
 $\epsilon_n\to0$. It is open, between Erdős's lower bound and a counting bound
 of $1/e$.
 
-[[problems/integer_sequences/E0689/_index|E0689/]]: Asks whether, for large $n$,
-one residue class can be chosen for each prime $p\le n$ so that every integer in
-$[1,n]$ lies in at least two of them. It was open on erdosproblems.com, with
-three pending AI-assisted full claims from April and July 2026.
+[[problems/integer_sequences/E0689/_index|E0689/]]: For every sufficiently large
+$n$, one can choose one residue class for each prime $p\le n$ so that every
+integer in $[1,n]$ lies in at least two of the classes.
 
 [[problems/integer_sequences/E0691/_index|E0691/]]: Asks for a necessary and
 sufficient condition on a set of positive integers for its set of multiples to
@@ -337,10 +336,10 @@ have density $1$; open, with one family of block sequences settled by Tenenbaum.
 $p_1<p_2<\cdots$ with $p_{i+1}\equiv1\pmod{p_i}$ must have $p_k^{1/k}\to\infty$,
 and whether such a sequence exists with $p_k\le\exp(k(\log k)^{1+o(1)})$.
 
-[[problems/integer_sequences/E0708/_index|E0708/]]: Asks for bounds on the
-fewest integers from a run of $\max(A)$ consecutive integers whose product is
-divisible by $\prod_{a\in A}a$, for any set $A$ of $n$ integers. Ali Romman and
-others claim the uniform upper bound $2n$ in the at-most formulation.
+[[problems/integer_sequences/E0708/_index|E0708/]]: For any set $A$ of $n\ge1$
+integers at least two, one can select at most $2n$ elements from any run of
+$\max A$ consecutive integers so that their product is divisible by $\prod_{a\in
+A}a$. For large $n$ no single exact size works in all cases.
 
 [[problems/integer_sequences/E0709/_index|E0709/]]: Asks for good bounds on, or
 an asymptotic formula for, the least $f(n)$ such that any $f(n)\max(A)$
@@ -348,11 +347,9 @@ consecutive integers hold distinct multiples of the $n$ elements of $A$, for
 every $n$-element set $A$. Known bounds are $\log n/\log\log n\ll f(n)\ll\sqrt
 n$.
 
-[[problems/integer_sequences/E0710/_index|E0710/]]: Asks for an asymptotic
-formula for the least $f(n)$ such that $(n,n+f(n))$ holds distinct
-$a_1,\ldots,a_n$ with $k\mid a_k$ for each $k$. It is known to lie between
-$n\sqrt{\log n/\log\log n}$ and $1.74\,n\sqrt{\log n}$, with a 2026 claim
-pending.
+[[problems/integer_sequences/E0710/_index|E0710/]]: The least integer length
+$f(n)$ of an open interval starting at $n$ containing distinct multiples of
+$1,\ldots,n$ satisfies $f(n)\sim(\sqrt2/e)n\sqrt{\log n}$.
 
 [[problems/integer_sequences/E0711/_index|E0711/]]: Asks to prove
 $\max_mf(n,m)\le n^{1+o(1)}$ and $\max_m(f(n,m)-f(n,n))\to\infty$, where
@@ -369,7 +366,8 @@ sum-free subsets of $\{1,\ldots,n\}$ is $2^{(1+o(1))n/2}$.
 
 [[problems/integer_sequences/E0768/_index|E0768/]]: Asks whether the proportion
 of $n\le N$ such that every prime $p\mid n$ has a divisor $d>1$ of $n$ with
-$d\equiv1\pmod p$ is $\exp(-(c+o(1))\sqrt{\log N}\log\log N)$.
+$d\equiv1\pmod p$ is $\exp(-(c+o(1))\sqrt{\log N}\log\log N)$. Li proves this
+with $c=1/(2\sqrt{\log 2})$.
 
 [[problems/integer_sequences/E0770/_index|E0770/]]: Asks about the densities and
 growth of $h(n)$, the least $h$ with $\gcd(2^n-1,3^n-1,\ldots,h^n-1)=1$.
@@ -379,10 +377,10 @@ $f(n)=(\tfrac12+o(1))n/\log n$, where $f(n)$ is the largest size such that, for
 every $m$, some subset of $\{1,\ldots,n\}$ of that size has no subset summing to
 $m$.
 
-[[problems/integer_sequences/E0774/_index|E0774/]]: Asks whether every infinite
-set of natural numbers whose finite subsets each contain a dissociated subset
-(one with distinct subset sums) of proportional size is a finite union of
-dissociated sets.
+[[problems/integer_sequences/E0774/_index|E0774/]]: Kruer and Kohlmeyer proved
+that every proportionately dissociated set of natural numbers is a finite union
+of dissociated sets, with a bound on the number of pieces depending only on the
+extraction fraction.
 
 [[problems/integer_sequences/E0783/_index|E0783/]]: Asks which set of pairwise
 coprime integers in $\{2,\ldots,N\}$ with reciprocal sum at most a fixed $C$
@@ -408,10 +406,10 @@ $A\subseteq\{1,\ldots,n\}$ with all subset products distinct has size at most
 $\pi(n)+\pi(n^{1/2})+o(n^{1/2}/\log n)$; proved by Raghavan with a power-saving
 error term.
 
-[[problems/integer_sequences/E0796/_index|E0796/]]: Asks whether
-$g_3(n)=n\log\log n/\log n+(c+o(1))n/\log n$ for some constant $c$, where
-$g_k(n)$ is the size of the largest $A\subseteq\{1,\ldots,n\}$ in which every
-number has fewer than $k$ representations $a_1a_2$ with $a_1<a_2$ in $A$.
+[[problems/integer_sequences/E0796/_index|E0796/]]: Gajjala proves
+$g_3(n)=n\log\log n/\log n+(c+o(1))n/\log n$ for some real $c$. Here $g_3(n)$ is
+the maximum size of a subset of $\{1,\ldots,n\}$ in which every product has at
+most two representations by strictly increasing pairs.
 
 [[problems/integer_sequences/E0820/_index|E0820/]]: Asks whether
 $\gcd(2^n-1,3^n-1)=1$ for infinitely many $n$, and how fast the least bases
@@ -438,10 +436,10 @@ $a_{i+1}-a_i$, and whether $\gg\max_i(a_{i+1}-a_i)$ even numbers have that form.
 estimate of the largest $\sum_{n\in A}1/n$ over sets $A\subseteq\{1,\ldots,N\}$
 with no $k$ members sharing the same pairwise least common multiple.
 
-[[problems/integer_sequences/E0873/_index|E0873/]]: Asks whether, for every
-$\epsilon>0$, there is a $k$ such that fewer than $X^\epsilon$ blocks of $k$
-consecutive terms of an increasing integer sequence have least common multiple
-below $X$.
+[[problems/integer_sequences/E0873/_index|E0873/]]: For each $\epsilon>0$, one
+block length $k$ works for every strictly increasing sequence of positive
+integers and every real $X>0$. Fewer than $X^\epsilon$ blocks of $k$ consecutive
+terms have least common multiple below $X$.
 
 [[problems/integer_sequences/E0879/_index|E0879/]]: Asks for an estimate of the
 largest sum of a set of pairwise coprime integers up to $n$, and whether, for
@@ -491,10 +489,9 @@ magnitude of Jacobsthal's function $h(k)$ over integers with at most $k$
 distinct prime factors, and whether $h(k)\ll k^2$. An accepted partial claim
 proves the quadratic bound, and the order of magnitude stays open.
 
-[[problems/integer_sequences/E0971/_index|E0971/]]: Asks whether some $c>0$
-makes the least prime $p(a,d)\equiv a\pmod d$ exceed $(1+c)\phi(d)\log d$ for
-$\gg\phi(d)$ residues $a$, for all large $d$. Two 2026 proof claims answer yes,
-one with a Lean development; both are pending and unreviewed.
+[[problems/integer_sequences/E0971/_index|E0971/]]: Shisheng Li proves that for
+every sufficiently large $d$ a positive proportion of reduced residues $a$ have
+least congruent prime $p(a,d)>(1+c)\phi(d)\log d$ for a fixed $c>0$.
 
 [[problems/integer_sequences/E0980/_index|E0980/]]: Asks whether
 $\sum_{p<x}n_k(p)\sim c_kx/\log x$, with $n_k(p)$ the least $k$th power
@@ -535,9 +532,9 @@ such that $m!+1$ has a prime factor $p\not\equiv1\pmod m$, and the set of primes
 arising this way (Pillai primes, as a proportion of all primes), have densities,
 and what they are.
 
-[[problems/integer_sequences/E1101/_index|E1101/]]: Asks whether a good sequence
-of pairwise coprime integers with convergent reciprocal sum can have
-$u_n<n^{O(1)}$, or at least $u_n\le e^{o(n)}$.
+[[problems/integer_sequences/E1101/_index|E1101/]]: Every good sequence
+eventually exceeds each fixed power of its index, yet some good sequence has
+$\log u_n=o(n)$.
 
 [[problems/integer_sequences/E1102/_index|E1102/]]: Asks how fast a sequence $A$
 must increase if, for every $n$, only finitely many $a\in A$ make $n+a$
@@ -580,8 +577,9 @@ $\tfrac14k\log k$ and $\tfrac12k\log k$.
 
 [[problems/integer_sequences/E1205/_index|E1205/]]: Asks for estimates of
 $F(x)$, the largest $F$ such that some choice of one class $a_n\pmod n$ for each
-$n\le x$ makes every $m\le x$ satisfy at least $F$ of the congruences.
-erdosproblems.com's own argument, a pending claim, gives $F(x)\sim\log x$.
+$n\le x$ makes every $m\le x$ satisfy at least $F$ of the congruences. Bloom's
+argument with Plasma AI's rounding correction and details of the lower bound
+gives $F(x)\sim\log x$.
 
 [[problems/integer_sequences/E1209/_index|E1209/]]: Asks whether one $n$ making
 every $n+a_k$ prime, for a fast-growing integer sequence $a_k$, forces

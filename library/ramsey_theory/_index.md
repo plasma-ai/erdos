@@ -3,7 +3,7 @@ name: ramsey_theory
 title: "Ramsey Theory"
 desc: "Sources filed under Ramsey Theory, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T05:43:51Z
 ---
 
 # Ramsey Theory
@@ -37,10 +37,9 @@ proving r(K3,K3,Km) is m^3 polylog m and settling an Erdos-Sos conjecture.
 [[ramsey_theory/alweiss_2023_monochromatic_sums_products_over/_index|alweiss_2023_monochromatic_sums_products_over/]]: Proves that for every n the subset sums and subset products of n rationals
 can be forced monochromatic in any finite coloring of the rationals.
 
-[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/_index|alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/]]: Claims an upper bound of order $(\log n)^3$ for the double logarithm of
-the diagonal two-color Ramsey number of triples. This would rule out
-every fixed positive power of $n$ in the top exponent of a double
-exponential lower bound.
+[[ramsey_theory/alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/_index|alweiss_2026_upper_bound_diagonal_two_colour_ramsey_numbers_triples/]]: The double logarithm of the two-color Ramsey number of triples is
+$O((\log n)^3)$. This excludes every fixed positive power of $n$
+in the top exponent of a double exponential lower bound.
 
 [[ramsey_theory/aragao_2025_exponential_upper_bound_induced_ramsey_numbers/_index|aragao_2025_exponential_upper_bound_induced_ramsey_numbers/]]: Proves the induced Ramsey number of any k-vertex graph is at most 2^{Ck},
 settling a 1975 conjecture of Erdos.
@@ -203,11 +202,9 @@ says Szemerédi noted around 1980 and whose proof was never published. Also
 r(K_{2,n}, K_n) of order n^3 / log^2 n and r(C_5, K_n) at most
 2 (3n)^{3/2} / (log n)^{1/2}.
 
-[[ramsey_theory/chen_2026_monochromatic_path_covers_conjecture_erdos_gyarfas/_index|chen_2026_monochromatic_path_covers_conjecture_erdos_gyarfas/]]: An unrefereed 2026 arXiv preprint claiming the Erdős–Gyárfás monochromatic
-path cover conjecture for every n, by a minimal counterexample argument
-ruling out the small cases left by Pokrovskiy, Versteegen and Williams;
-submitted to erdosproblems.com as a proof claim, not adopted, not checked
-here.
+[[ramsey_theory/chen_2026_monochromatic_path_covers_conjecture_erdos_gyarfas/_index|chen_2026_monochromatic_path_covers_conjecture_erdos_gyarfas/]]: Hangdi Chen and Yaojun Chen prove the Erdős–Gyárfás bound for every
+positive order. Their proof uses a longest monochromatic path and a
+smallest counterexample.
 
 [[ramsey_theory/chung_graham_1975_multicolor_ramsey_numbers_complete_bipartite/_index|chung_graham_1975_multicolor_ramsey_numbers_complete_bipartite/]]: Chung and Graham's 1975 bounds on the k-color Ramsey number of the complete
 bipartite graph K_{s,t} with s ≤ t: the upper bounds (t-1)(k+k^{1/s})^s
@@ -682,8 +679,8 @@ kernel replay of 2026-12-04 and of the graded review of its statement.
 logarithmic min-entropy, giving explicit graphs whose clique and
 independence numbers are polylogarithmic in the vertex count.
 
-[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/_index|li_2026_resolution_erdos_problem_550_tree_versus/]]: Claims a resolution of the Erdos-Faudree-Rousseau-Schelp question bounding
-tree versus complete multipartite Ramsey numbers for all large trees.
+[[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/_index|li_2026_resolution_erdos_problem_550_tree_versus/]]: Li's Ramsey bound for large trees against fixed multipartite graphs
+follows with a separate embedding in place of his v1 Lemma 3.1.
 
 [[ramsey_theory/li_lih_2009_multi_color_ramsey_numbers_even_cycles/_index|li_lih_2009_multi_color_ramsey_numbers_even_cycles/]]: Li and Lih's 2009 determination of the order of magnitude of the k-color
 Ramsey number of the even cycles C_4, C_6 and C_10: Theorem 1, r_k(C_2m) has
@@ -699,9 +696,9 @@ n^(k-1)/(log n)^(k-2) for every fixed k, from an independence bound
 degree at most a, generalizing Shearer's triangle-free bound; the constant
 1 + o(1) on the Ajtai–Komlós–Szemerédi upper bound of Problems 166 and 986.
 
-[[ramsey_theory/liesegang_2026_erdos_problem_1182_lean/_index|liesegang_2026_erdos_problem_1182_lean/]]: Liesegang claims a Lean proof of both orders of magnitude for the
-extremal edge counts of connected graphs with triangle Ramsey number
-$2n-1$.
+[[ramsey_theory/liesegang_2026_erdos_problem_1182_lean/_index|liesegang_2026_erdos_problem_1182_lean/]]: Liesegang proves in Lean that the maximum edge count of a connected
+$3$-good graph has order $n^{3/2}\sqrt{\log n}$ and the threshold
+guaranteeing $3$-goodness for every connected graph has order $n$.
 
 [[ramsey_theory/lorddaviddev_2026_erdos_problem_129/_index|lorddaviddev_2026_erdos_problem_129/]]: The Left to Solve entry for Problem 129 claims a Lean disproof at
 two colors by counting colorings with no red triangle.
@@ -748,9 +745,9 @@ the least order forcing a transitive subtournament on seven vertices,
 lies between 34 and 47, after classifying the tournaments on 23, 24 and 25
 vertices with no transitive subtournament on six vertices.
 
-[[ramsey_theory/neroli_2026_sum_free_sets_size_continuum/_index|neroli_2026_sum_free_sets_size_continuum/]]: Ziyu Neroli claims that the existence of continuum-sized sets avoiding
-a sum-free set of reals together with their pairwise sums is independent
-of ZFC, assuming ZFC is consistent.
+[[ramsey_theory/neroli_2026_sum_free_sets_size_continuum/_index|neroli_2026_sum_free_sets_size_continuum/]]: Assuming the consistency of ZFC, Ziyu Neroli proves independence of
+the statement that every sum-free subset of the reals admits a set
+of size continuum avoiding it together with all its pairwise sums.
 
 [[ramsey_theory/nesetril_rodl_1978_structure_critical_ramsey_graphs/_index|nesetril_rodl_1978_structure_critical_ramsey_graphs/]]: Nešetřil and Rödl's 1978 paper on critical Ramsey graphs, the Ramsey graphs
 for G minimal under subgraph inclusion: a graph of chromatic number at
@@ -779,16 +776,13 @@ whole Erdős–Faudree–Rousseau–Schelp conjecture of Problem 551, by
 expansion in a minimal counterexample, a large-clique theorem, optimal
 path systems and a computer check of 3,099 patterns; unverified here.
 
-[[ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/_index|openai_2026_hypercube_ramsey_number_has_linear_order/]]: A 172-page manuscript of the OpenAI mathematics release claiming that the
-two-color Ramsey number of the n-dimensional hypercube is at most C 2^n for
-an absolute constant C, by a contradiction argument along a counterexample
-sequence that forces density discrepancy and then embeds the cube through
-patch tilings and Hall matchings; the claimed resolution of Problem 181.
+[[ramsey_theory/openai_2026_hypercube_ramsey_number_has_linear_order/_index|openai_2026_hypercube_ramsey_number_has_linear_order/]]: OpenAI's manuscript gives a linear bound for the two-color Ramsey
+number of the hypercube. The argument uses discrepancy estimates,
+tilings by subcubes and Hall matchings. Yao Xu formalized the bound.
 
-[[ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/_index|openai_2026_monochromatic_finite_sums_products_positive_integers/]]: Claims Hindman's finite sums-and-products conjecture, Problem 172: every
-finite coloring of the positive integers contains, for each m, an m-element
-set whose nonempty subset sums and subset products share one color; argued
-by a weighted count with nilsequence models and nilpotent recurrence.
+[[ramsey_theory/openai_2026_monochromatic_finite_sums_products_positive_integers/_index|openai_2026_monochromatic_finite_sums_products_positive_integers/]]: OpenAI proves Hindman's finite sums and products conjecture for
+every finite coloring of the positive integers. The manuscript
+also states stronger separation and distinctness conclusions.
 
 [[ramsey_theory/openai_2026_ratio_consecutive_ramsey_numbers/_index|openai_2026_ratio_consecutive_ramsey_numbers/]]: A three-page manuscript hosted by OpenAI proving that for every fixed k the
 ratio of consecutive off-diagonal Ramsey numbers R(k,l+1)/R(k,l) tends to
@@ -888,10 +882,10 @@ more than any constant multiple of n colors before every copy of L can be
 rainbow. The case of the four-cycle asked by Burr, Erdős, Graham and Sós is
 left open.
 
-[[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/_index|saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/]]: Claims hereditary classes of finite graphs holding n-color triangle-Ramsey
-graphs for every finite n, while no graph whose age (induced age, for the
-induced class) lies in the class is triangle-Ramsey for an infinite number
-of colors.
+[[ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/_index|saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/]]: Saturnino disproves the hereditary triangle Ramsey principle for
+ordinary and induced subgraphs. Each class has unbounded finite
+coloring requirements, yet each graph with the corresponding age
+in the class admits a finite coloring avoiding monochromatic triangles.
 
 [[ramsey_theory/schoen_2021_subexponential_upper_bound_van_der_waerden/_index|schoen_2021_subexponential_upper_bound_van_der_waerden/]]: Proves the first subexponential upper bound W(3,k) at most exp(C k^{1-c})
 for the off-diagonal van der Waerden numbers, and remarks that the 2020
@@ -975,8 +969,8 @@ size-Ramsey number is at least cn exp(c sqrt(log n)).
 [[ramsey_theory/tikhomirov_2024_remark_ramsey_number_hypercube/_index|tikhomirov_2024_remark_ramsey_number_hypercube/]]: Improves the Ramsey number of the hypercube to r(Q_n) = O(2^{2n-cn}) for a
 universal positive constant c.
 
-[[ramsey_theory/vinnor_2026_bondy_erdos_bound_three_colour_ramsey_numbers_cycles/_index|vinnor_2026_bondy_erdos_bound_three_colour_ramsey_numbers_cycles/]]: The account vinnor claims a proof in Lean of the three-color cycle
-Ramsey upper bound for every cycle of length at least four.
+[[ramsey_theory/vinnor_2026_bondy_erdos_bound_three_colour_ramsey_numbers_cycles/_index|vinnor_2026_bondy_erdos_bound_three_colour_ramsey_numbers_cycles/]]: The Lean proof published by vinnor establishes the Bondy–Erdős bound
+$R_3(C_n)\le4n-3$ for every cycle length $n\ge4$.
 
 [[ramsey_theory/voigt_1985_canonizing_partition_theorems_diversification_products_iterated_versions/_index|voigt_1985_canonizing_partition_theorems_diversification_products_iterated_versions/]]: A focused E0774 digest of Voigt's 1985 canonizing partition theorems.
 
@@ -996,6 +990,14 @@ proper subgraph is, answering Erdős Problem 79.
 
 [[ramsey_theory/wu_2015_ramsey_numbers_c_4_versus_wheels_stars/_index|wu_2015_ramsey_numbers_c_4_versus_wheels_stars/]]: Bounds the number of edges of a C_4-free graph of order q^2+q+2 and
 determines exact Ramsey numbers of C_4 against stars and wheels.
+
+[[ramsey_theory/xu_2026_hindman_sums_products_lean_4/_index|xu_2026_hindman_sums_products_lean_4/]]: Yao Xu formalizes OpenAI's affirmative answer to Hindman's finite
+sums and products question for every finite coloring of the
+positive integers.
+
+[[ramsey_theory/xu_2026_hypercube_ramsey_number_has_linear_order_lean_4/_index|xu_2026_hypercube_ramsey_number_has_linear_order_lean_4/]]: Yao Xu formalizes OpenAI's proof that the two-color Ramsey number
+of the $n$-dimensional cube is at most $C2^n$ for a single absolute
+constant $C$ and every $n\ge0$.
 
 [[ramsey_theory/yuan_2021_anti_ramsey_numbers_paths/_index|yuan_2021_anti_ramsey_numbers_paths/]]: Determines the exact anti-Ramsey number of the path on k vertices for all n
 at least k, confirming a 1970s conjecture.

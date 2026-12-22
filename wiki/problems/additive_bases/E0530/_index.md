@@ -8,13 +8,14 @@ desc: |
 tags:
 - Number theory
 - Sidon sets
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 parts:
 - order
 - asymptotic
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T06:05:09Z
 ---
 
 # Problem 530
@@ -36,17 +37,17 @@ In particular, is it true that $\ell(N)\sim N^{1/2}$?
 The first sentence asks for the order of $\ell(N)$ and the second for its
 asymptotic. The erdosproblems.com commentary records
 $N^{1/2}\ll\ell(N)\le(1+o(1))N^{1/2}$, so the order of magnitude is
-$N^{1/2}$. The OPEN label on erdosproblems.com concerned the second
-question. The integer results apply to real sets with the same constants
-since every finite real set is Freiman isomorphic of order $2$ to an
-integer set, preserving all equalities of pair sums.
+$N^{1/2}$. The OPEN label on erdosproblems.com through 6 October 2026
+concerned the second question. The integer results apply to real sets
+with the same constants since every finite real set is Freiman isomorphic
+of order $2$ to an integer set, preserving all equalities of pair sums.
 
 **Status.** The theorem of
 [[problems/additive_bases/E0530/claims/1975_01_01_komlos_sulyok_szemeredi|Komlós, Sulyok and Szemerédi]]
-and the upper bound for intervals give $\ell(N)\asymp\sqrt N$. The solver
-[[problems/additive_bases/E0530/claims/2026_11_27_gus|gus claims a negative answer]]
-to the second question, with $\ell(N)/\sqrt N$ bounded away from one
-along an unbounded sequence.
+and the upper bound for intervals give $\ell(N)\asymp\sqrt N$.
+The [[problems/additive_bases/E0530/claims/2026_11_27_gus|construction by gus]]
+answers the second question negatively. Along an unbounded sequence,
+$\ell(N)/\sqrt N$ stays below a fixed constant less than one.
 
 **Source.** [erdosproblems.com/530](https://www.erdosproblems.com/530), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #530,
@@ -86,7 +87,7 @@ https://www.erdosproblems.com/530.
 - [Ri69] Riddell, J., On sets of numbers containing no $l$ terms in arithmetic
   progression. Nieuw Arch. Wisk. (3) (1969), 204-209.
 
-**Formalization.** The Conjectures.io proof of
+**Formalization.** The Conjectures.io submission for
 [[../library/additive_bases/gus_2026_sidon_subset_asymptotic/target|the negated asymptotic]]
 uses the Sidon condition with repeated summands allowed. Park's
 [Lean development](https://github.com/eddiepark92-spec/erdos-530-sidon-lean)
@@ -99,20 +100,22 @@ The interval $\{1,\ldots,N\}$ and the Erdős–Turán bound give
 $\ell(N)\le(1+o(1))\sqrt N$. Bailleul and Riblet [BaRi26] give the lower
 coefficient $1/(3\sqrt3)$ and Park claims $2/(3\sqrt3)$.
 
-The disproof claimed by gus uses subsets of intervals. For some fixed
+The disproof by gus uses subsets of intervals. For some fixed
 $0<\varepsilon<1/100$ and every sufficiently large integer $m$, the
-construction claims at least $(1-7\varepsilon/4)m^{16}$ points in
+construction gives at least $(1-7\varepsilon/4)m^{16}$ points in
 $[0,m^{16})\cap\mathbb Z$ with every Sidon subset smaller than
 $(1-\varepsilon)m^8$. Since $(1-\varepsilon)^2<1-7\varepsilon/4$, this
-would rule out coefficient one. The optimal lower coefficient is unknown.
-The same obstruction would also contradict the proposed covering by
+rules out coefficient one. The optimal lower coefficient is unknown.
+The same obstruction also contradicts the proposed covering by
 $(1+o(1))\sqrt N$ Sidon sets, since such a cover would contain a set
 of size at least $(1-o(1))\sqrt N$.
 
 This assessment covers the catalog and discussion, [KSS75], the introduction
 of [BaRi26] and its journal record, the SciNet and Park statements and the
-Conjectures.io record and target through 20 December 2026. There has been
-no independent proof review or Lean replay here.
+Conjectures.io record and target through 20 December 2026. On 22 December
+2026 Plasma AI accepted the
+[[problems/additive_bases/E0530/claims/evidence/verify/whole_claim/_index|independently reviewed written reconstruction]]
+of the disproof. The Lean submission was not replayed here.
 
 ## Known Results
 

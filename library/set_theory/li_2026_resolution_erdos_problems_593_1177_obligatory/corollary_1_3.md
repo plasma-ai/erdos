@@ -2,12 +2,11 @@
 name: set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/corollary_1_3
 title: "Corollary 1.3 (p. 2): the exact spectrum of a finite triple system is empty on the class B and every uncountable cardinal off it"
 desc: |
-  Li's claimed exact-spectrum dichotomy: for a finite triple system F the
-  uncountable cardinals that are the chromatic number of some F-free triple
-  system form the empty class when F lies in B and the class of all
-  uncountable cardinals otherwise.
+  Li proves that the uncountable chromatic numbers of systems avoiding
+  a finite triple system F form the empty class for F in B and the class
+  of all uncountable cardinals otherwise.
 created: 2026-10-08T17:21:21Z
-updated: 2026-10-08T17:21:21Z
+updated: 2026-12-22T03:39:11Z
 ---
 
 ***
@@ -33,9 +32,6 @@ So a finite triple system is either contained in every uncountably
 chromatic triple system or avoided by triple systems of every uncountable
 chromatic number.
 
-The paper is a v1 preprint and the result is the author's claim; it has
-not been refereed.
-
 ## Proof pointer
 
 Proof of Corollary 7.1 (p. 20). Isolated vertices are removed by Lemma 2.1.
@@ -53,17 +49,30 @@ is the bridge-trace theorem (Theorem 4.6, p. 8, with Remark 4.7, p. 9).
 
 ## Read depth
 
-Claims checked: the definition of $\operatorname{Spec}$, Corollary 1.3 and
-its restatement as Corollary 7.1 were read clause by clause on the printed
-pages; the proof was read but not checked. Nothing here is independently
-reviewed.
+Proof verified in the
+[[../wiki/problems/set_theory/E1177/claims/evidence/verify/whole_claim/_index|graded review for Problem 1177]]
+with the intrinsic classification supplied by Petkov. The review
+covers all three avoidance constructions, including singular targets.
+It does not verify Li's proof of the intrinsic classification.
 
 ## Dependencies
 
 [[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/theorem_1_1|Theorem 1.1]]
 and
 [[set_theory/li_2026_resolution_erdos_problems_593_1177_obligatory/theorem_1_2|Theorem 1.2]]
-of the same paper, with the external inputs named on those pages.
+of the same paper. The reviewed deduction uses
+[[set_theory/petkov_2026_classification_obligatory_triple_systems/is_obligatory_iff_isolated_reduction_intrinsic|Petkov's criterion]]
+and Li's Proposition 5.4 to identify the obligatory systems.
+
+[[set_theory/erdos_1966_chromatic_number_graphs_set_systems/theorem_7_4|Erdős and Hajnal, Theorem 7.4]],
+provides the graph of order and chromatic number $\lambda$ for every
+infinite $\lambda$, omitting all $C_{2j+1}$ with $1\le j\le i$ for
+any fixed positive integer $i$. Theorem C of Erdős, Galvin and Hajnal
+(1975, p. 428) has these same ranges. Li's Appendix A.2 calls the
+restatement verbatim but gives $\lambda>\aleph_0$ and $0<j<i$.
+Taking $i=s+1$ still excludes all odd lengths up to $m=2s+1$ for the
+uncountable targets used here. The review checks the statements and
+their use only.
 
 **Source.** Eric Li, A Resolution of Erdős Problems 593 and 1177:
 Obligatory Triple Systems and Exact Spectra, arXiv:2606.24882v1

@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 708, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 # problems/integer_sequences/E0708/claims
@@ -32,7 +32,8 @@ formula for all sufficiently large $n$.
 [[problems/integer_sequences/E0708/claims/2026_12_12_rian_t|2026_12_12_rian_t]]: Rian-T claims a Lean proof of the uniform bound $g(n)\le2n$ by a
 weighted comparison, matching and rounding.
 
-[[problems/integer_sequences/E0708/claims/2026_12_12_tripodo|2026_12_12_tripodo]]: John Tripodo claims that twice the input size suffices in any interval
-whose length is at least the maximum input.
+[[problems/integer_sequences/E0708/claims/2026_12_12_tripodo|2026_12_12_tripodo]]: John Tripodo proves that twice the input size suffices in any interval
+whose length is at least the maximum input. This gives both bounds in
+the modified Statement.
 
 ***

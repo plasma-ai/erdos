@@ -2,10 +2,10 @@
 name: extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/erdos_1111
 title: Erdos1111.erdos_1111
 desc: |
-  A Lean statement negating Problem 1111 by taking $t=4$ and $c=7$.
-  The counterexamples need not be triangle-free.
+  For some fixed positive integers $t,c$, no threshold $d$ forces
+  the required anticomplete pair in graphs with clique number below $t$.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 ***
@@ -30,6 +30,17 @@ four-clique has no such pair for $c=7$. Its proof combines expansion
 and sparsity conditions on blocks with an estimate excluding four-cliques.
 The instance $t=4$, $c=7$ suffices to contradict the universal quantifier.
 
-**Read status.** Claims checked in the two Lean files, including the
-definition of `Anticomplete` and the reduction to the fixed instance.
-Neither the proof nor the registry's checks were replayed here.
+**Read status.** Proof verified by
+[[extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/evidence/verify/replay_receipt|kernel replay]]
+on 2026-12-22. Plasma AI rebuilt the development on Lean `v4.35.0-rc2`
+and Comparator accepted the solution against `Challenge.lean`. The
+[[extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/evidence/verify/statement_fidelity/grade|graded statement review]]
+confirms the negation, including the definition of `Anticomplete` and
+the equivalence of the two orders of the sets. The registered statement
+specifies no particular $t,c$ and gives no girth bound.
+
+**Bears on.** This gives a full disproof of
+[[../wiki/problems/extremal_graph_theory/E1111/_index|Problem 1111]].
+The large-girth conclusion of
+[[extremal_graph_theory/liu_meng_2026_disproof_el_zahar_erdos_conjecture/theorem_1|Liu and Meng's Theorem 1]]
+would imply the disproof already at $t=3$, $c=7$.

@@ -6,7 +6,7 @@ desc: |
   vertices and a linear maximum edge intersection under the exact
   chromatic-number condition, with separate grades and exact subjects.
 created: 2026-10-14T15:03:48Z
-updated: 2026-10-18T10:11:03Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Vertex counts and intersections in 3-chromatic hypergraphs
@@ -42,7 +42,7 @@ For every integer $r\ge2$, the Erdős–Lovász construction is finite,
 intersecting, $r$-uniform and exactly $3$-chromatic, has no isolated
 vertices, and has $2r-2+\tfrac12\binom{2r-2}{r-1}$ vertices. Dividing
 by $r^2$ tends to infinity, so no uniform quadratic bound holds. Its
-[[problems/graph_coloring/E0836/claims/1975_01_01_erdos_lovasz|pending source claim]]
+[[problems/graph_coloring/E0836/claims/1975_01_01_erdos_lovasz|accepted source claim]]
 retains the historical attribution and review scope.
 
 The first construction supplies finite counterexamples, sufficient for the

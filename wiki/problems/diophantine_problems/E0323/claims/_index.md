@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # problems/diophantine_problems/E0323/claims
@@ -17,7 +17,8 @@ updated: 2026-12-20T02:40:53Z
 are sums of two squares is asymptotic to $cx/\sqrt{\log x}$. This answers the
 first question at $k=2$.
 
-[[problems/diophantine_problems/E0323/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu claims both lower bounds, with an asymptotic formula for
-$m<k$. His Lean development states the lower bounds by a different route.
+[[problems/diophantine_problems/E0323/claims/2026_12_12_liu|2026_12_12_liu]]: Peilin Liu proves both lower bounds for distinct sums of nonnegative
+powers with fixed parameters. The asymptotic formula for $m<k$ in
+his manuscript remains unverified.
 
 ***

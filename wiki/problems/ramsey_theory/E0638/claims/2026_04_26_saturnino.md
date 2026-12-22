@@ -1,20 +1,24 @@
 ---
 name: problems/ramsey_theory/E0638/claims/2026_04_26_saturnino
-title: Saturnino's hereditary counterexample, a forum-posted note
+title: Saturnino's hereditary counterexample
 desc: |
-  Main Theorem 1 of Saturnino's AI-assisted note, posted to the
-  erdosproblems.com thread on 26 April 2026, states that some hereditary class
-  of finite graphs forces monochromatic triangles for every finite number of
-  colors but for no infinite cardinal.
+  Brian Saturnino constructs a class closed under ordinary subgraphs that
+  disproves the modified Statement. A second class gives a counterexample
+  for induced subgraphs.
 authors:
 - Brian Saturnino
-status: claimed
+status: accepted
 claim: disproved
 scope: full
+evidence:
+- reviewed
 published: 2026-04-26
 submitted: 2026-04-26
 links:
 - url: https://www.erdosproblems.com/forum/thread/638#post-5909
+  kind: discussion
+  date: 2026-04-26
+- url: https://www.erdosproblems.com/forum/thread/638#post-5918
   kind: discussion
   date: 2026-04-26
 - url: https://github.com/woeowiegj/Erdos638/tree/06cfc3735d4415643196bb67440fbec71342b783
@@ -23,7 +27,7 @@ links:
 - url: https://www.erdosproblems.com/638
   kind: discussion
 created: 2026-10-07T05:11:11Z
-updated: 2026-10-07T20:39:38Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 ***
@@ -35,20 +39,10 @@ coloring of its edges with $n$ colors, while for no infinite cardinal
 $\kappa$ is there a graph $G$, all of whose finite subgraphs lie in
 $S_{\mathrm{ord}}$, that forces a monochromatic triangle under every
 coloring with $\kappa$ colors; and there is a class $S_{\mathrm{ind}}$ with
-the same two properties for induced subgraphs. This is Main Theorem 1 of
-Saturnino's note, in the revised version posted to the erdosproblems.com thread
-on the evening of 26 April 2026, which the library's
-[[../library/ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/_index|source card]]
-pages. The route, as the card records it: a graph forces a monochromatic
-triangle under $\kappa$ colors exactly when its triangle hypergraph has
-chromatic number above $\kappa$; the triangle case of the Nešetřil--Rödl
-sparse Ramsey theorem, the note's only external input, gives
-triangle-forcing graphs of large triangle-girth, which avoid any finite set
-of minimal two-color triangle-forcing graphs; blocks chosen recursively to
-avoid the minimal cores of the earlier blocks define the class; and a graph
-whose finite subgraphs all lie in the class has a triangle hypergraph of
-finite chromatic number, by the de Bruijn--Erdős compactness lemma or by
-finiteness.
+the same two properties for induced subgraphs. This is
+[[../library/ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/main_theorem_1|Main Theorem 1]]
+of the [revised note](https://www.erdosproblems.com/forum/thread/638#post-5918),
+p. 2.
 
 **Submission note.** Posted to the erdosproblems.com forum by Brian Saturnino
 (account InfiniteInsights) on 26 April 2026:
@@ -57,40 +51,65 @@ finiteness.
 > https://pdfhost.io/v/kQ6nBNKNY8_Erdos_Problem_638 I have tried to get it
 > submitted through Aristotle AI. Everything appears to be fine. Thank you.
 
-**Scope.** Full: the class $S_{\mathrm{ord}}$ is closed under taking
-subgraphs and meets the hypothesis, so a correct proof answers no to the
-modified Statement of
-[[problems/ramsey_theory/E0638/_index|Problem 638]], which asks the question
-for such families; it is the only written argument on that Statement. The
-class $S_{\mathrm{ind}}$ answers the induced-subgraph variant, which the
-problem page records in its Formulation and does not count.
+**Scope.** The ordinary class disproves the modified Statement of
+[[problems/ramsey_theory/E0638/_index|Problem 638]] for families closed
+under taking subgraphs. A single class works against every infinite
+cardinal. The induced class answers a separate variant, which changes
+both the closure of the family and the finite subgraphs tested in $G$.
 
-**Standing.** Claimed. The note is a forum posting: its author, under a
-pseudonymous account, posted it to the erdosproblems.com thread on 26 April 2026
-after running it through Aristotle AI, an automated proof system; a commenter
-reported the same day that a standard check had found one minor mathematical
-issue and that the problem's intended interpretation might still be unclear;
-the author revised the note that evening, stating the hereditary scope in
-the abstract and fixing the length convention for Berge cycles, and on 27
-April 2026 linked a Lean project that, in the author's words, formalizes the
-compactness and diagonal part of the ordinary-subgraph counterexample and
-leaves the finite avoidance principle and the block-sequence existence lemma
-as explicit `sorry`s, its initial draft produced with the same system. No
-refereed publication, arXiv version, independent mathematical review or
-complete formalization was found on 2026-09-18, the erdosproblems.com label and
-commentary do not mention the note, and its proof-claim tab is empty, so no
-evidence kind is listed. The source card checks the note's statements and
-not its proofs; nothing is independently reviewed. What would change the
-standing: an independent review or refereed publication of the note, a
-complete formalization, a second proof, or a counter-argument in the thread
-or the literature.
+**Depends on.** Saturnino proves
+[[../library/ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/main_theorem_1|Main Theorem 1]]
+using the triangle case of the Nešetřil--Rödl sparse Ramsey theorem
+([[../library/ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/theorem_2|Theorem 2]])
+to obtain finite Ramsey graphs whose triangle hypergraphs have
+arbitrarily large girth.
+[[../library/ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/lemma_4|Lemma 4]]
+translates edge colorings into hypergraph colorings.
+[[../library/ramsey_theory/saturnino_2026_counterexample_hereditary_triangle_ramsey_compactness_problem/proposition_9|Proposition 9]]
+lets each new graph avoid the minimal two-color obstructions in all
+earlier graphs. A graph $G$ meeting the finite subgraph condition is
+therefore finite if it contains such an obstruction. Otherwise the
+compactness argument in Lemma 12 gives an edge coloring with two colors
+and no monochromatic triangle.
 
-**Postings.** The erdosproblems.com discussion thread: the note's first version
-on 26 April 2026 (the first posting, which dates this page), the revised version
-the same evening, the version the source card cites, and the Lean project
-link on 27 April 2026. The Lean project is the GitHub repository linked
-above, pinned to its last commit of 27 April 2026 (its four commits all date
-from that day); the corpus has not built the Lean project. The note is
-hosted on a file-sharing site. The Submission note quotes the first
-version's address; the revised version's address embeds the poster's account
-name and is not printed here.
+**Acceptance.** Plasma AI accepted the written proof on 22 December 2026
+UTC. An independent mathematical reviewer (GPT-6) reported
+**refutation-failed** in the
+[[problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/report|whole-claim review]].
+A distinct mathematical grader (GPT-6) upheld the verdict and
+[[problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/grade|graded the report]]
+**PASS**. Both worked in fresh contexts that day. They read the
+[[problems/ramsey_theory/E0638/claims/evidence/verify/whole_claim/_index|same edition and extracts]]
+and checked both parts of Main Theorem 1, including Propositions 14
+and 18 and the application to the modified Statement. The statements
+and uses of
+[Girão and Hancock, Theorem 1.7](https://doi.org/10.1016/j.ejc.2024.103984)
+and [Tychonov's theorem](https://stacks.math.columbia.edu/tag/08ZU)
+were checked without rechecking their proofs. The review assumes
+classical set theory with choice and covers no formalization.
+
+**Postings.** The
+[first posting](https://www.erdosproblems.com/forum/thread/638#post-5909)
+on 26 April 2026 dates the claim and supplies the address in the
+Submission note.
+[Nat Sothanaphan](https://www.erdosproblems.com/forum/thread/638#post-5913)
+reported a minor mathematical issue and questioned the intended reading.
+In the
+[revision posted at 20:08](https://www.erdosproblems.com/forum/thread/638#post-5918)
+that day, Saturnino made the hereditary hypothesis explicit, separated
+the induced variant and specified Berge cycles of length at least two.
+He reports using Aristotle AI to check the note.
+
+**Formalization.** In
+[post 5940](https://www.erdosproblems.com/forum/thread/638#post-5940)
+on 27 April 2026, Saturnino credits Aristotle AI with an initial Lean
+draft. He reports that the project covers the compactness and diagonal
+argument but leaves finite avoidance and existence of the block sequence
+as explicit `sorry`s. Plasma AI has not built this project.
+
+**Search scope.** The search of 18 September 2026 covered erdosproblems.com,
+Erdős's item 9, the revised note, arXiv, the formal-conjectures listing
+and the community database. It found no refereed publication of the note
+or other written solution to the hereditary question. Semantic Scholar
+rate-limited the query. The search did not cover MathSciNet, zbMATH,
+Google Scholar or X.

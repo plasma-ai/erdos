@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 1189, one per claimant's result; the problem'
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 # problems/covering_systems/E1189/claims
@@ -23,16 +23,17 @@ number of minimal covering systems with $k$ classes bounds the number of
 irreducible covering sets of size $k$ from above. It is accepted on the paper.
 
 [[problems/covering_systems/E1189/claims/2026_07_13_snyder|2026_07_13_snyder]]: Colin Snyder's 2026 Star Fleet Math release, a Lean 4 development by its
-GPT-5.6 harness, claims the exact largest modulus, a smallest largest modulus
-of $k^{1+o(1)}$, the order of the reciprocal sum and Sun's family. It gives
-the count under two hypotheses.
+GPT-5.6 harness, claims the exact maximum of the largest modulus,
+bounds on its minimum, the order of the reciprocal sum and Sun's family.
+The counting argument combines a formal reduction with written estimates.
 
-[[problems/covering_systems/E1189/claims/2026_07_28_pickhardt|2026_07_28_pickhardt]]: Jeff Pickhardt's 2026 manuscript, written with the Omniscience agent (since
-renamed Paratelligent), claims the count of irreducible covering sets of size
-$k$, the least and greatest largest modulus, and the largest reciprocal sum.
-It also restates Sun's divisor family and has had no review.
+[[problems/covering_systems/E1189/claims/2026_07_28_pickhardt|2026_07_28_pickhardt]]: Paratelligent Research Agent and Jeff Pickhardt give the leading term
+of the log count and the order of the greatest reciprocal sum. They
+find the exact maximum of the largest modulus and bound its minimum.
 
 [[problems/covering_systems/E1189/claims/2026_12_06_leung|2026_12_06_leung]]: Mira Leung's Lean development claims that the largest reciprocal sum of an
 irreducible covering set of size $k$ has order $\log k$.
+
+[[problems/covering_systems/E1189/claims/evidence/_index|evidence/]]: Written evidence for Theorem 1.1 of Irreducible Covering Sets.
 
 ***

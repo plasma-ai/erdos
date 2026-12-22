@@ -2,12 +2,14 @@
 name: problems/arithmetic_functions/E1122
 title: Problem 1122
 desc: |
-  Asks whether an additive function $f$ with $f(n+1)<f(n)$ only for a
-  density-zero set of $n$ must be $c\log n$ for some real $c$.
+  A real additive function whose strict decreases have natural
+  density zero is a nonnegative multiple of $\log n$ on every
+  positive integer.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -30,24 +32,11 @@ $$
 If $\lvert A\cap [1,X]\rvert =o(X)$ then must $f(n)=c\log n$ for some $c\in
 \mathbb{R}$?
 
-**Status.** Claimed, proved. No claim settling the problem is accepted. Bloom's
-catalog labeled the problem OPEN (page last edited 2026-04-01). One pending full
-claim is on the erdosproblems.com proof-claims tab, and it is recorded and not
-adopted: [[problems/arithmetic_functions/E1122/claims/2026_09_08_gu|Gu 2026]].
-This is a manuscript posted on Zenodo on 2026-09-08 (the record states
-publication date 2026-09-07) and registered on erdosproblems.com the same day.
-It asserts the answer yes with a nonnegative constant $c$, and it credits GPT-6
-Astra for the argument. It comes with a Lean development that derives the
-statement from four cited theorems taken as hypotheses. No review or acceptance
-of the claim is recorded.
-
-Two refereed partial results that the erdosproblems.com commentary credits are
-accepted.
-[[problems/arithmetic_functions/E1122/claims/1946_01_01_erdos|Erdős 1946]]
-[Er46] gives the answer yes when $A$ is empty or when $f(n+1)-f(n)\to0$.
-[[problems/arithmetic_functions/E1122/claims/2021_08_27_mangerel|Mangerel 2021]]
-[Ma22] gives the answer yes for completely additive $f$ with no outsized prime
-values whose decreases number $\ll X/(\log X)^{2+\delta}$.
+**Status.** Yes. The
+[[problems/arithmetic_functions/E1122/claims/2026_09_08_gu|proof claimed by Qiyuan Gu]]
+gives $f(n)=c\log n$ for every positive integer with a single
+constant $c\ge0$ [Gu26, Theorem 1.1]. A negative slope would give
+a decrease at every integer.
 
 **Source.** [erdosproblems.com/1122](https://www.erdosproblems.com/1122),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1122,
@@ -57,51 +46,54 @@ https://www.erdosproblems.com/1122.
 
 - [Er46] Erdős, P., On the distribution function of additive functions. Ann.
   of Math. (2) 47 (1946), 1-20.
+- [Gu26] Anonymous, Almost everywhere monotone additive functions.
+  [[../library/arithmetic_functions/gu_2026_almost_everywhere_monotone_additive_functions/_index|Zenodo v2]],
+  revision of 23 September 2026, claimed by Qiyuan Gu.
 - [Ma22] Mangerel, Alexander P., Additive functions in short intervals, gaps and
   a conjecture of Erdős. Ramanujan J. (2022), 1023-1090.
 
-**Formalization.** None recorded: on 2026-10-07 no formal-conjectures statement
-file existed for the problem and the community database listed no formal
-statement; the Lean development posted with the Gu claim is linked from its
-claim page.
+**Formalization.** The archive of [Gu26] includes a Lean theorem
+with four cited results as hypotheses. The
+[[problems/arithmetic_functions/E1122/claims/2026_09_08_gu|claim page]]
+describes its scope. The solution rests on the written proof.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation, page last edited 2026-04-01).**
-Whether an additive $f:\mathbb{N}\to\mathbb{R}$ whose decreases
-$A=\{n: f(n+1)<f(n)\}$ satisfy $|A\cap[1,X]|=o(X)$ must equal $c\log n$ for
-some real $c$. Bloom's catalog labeled the problem OPEN.
+**Argument.** In
+[[../library/arithmetic_functions/gu_2026_almost_everywhere_monotone_additive_functions/theorem_1_1|Theorem 1.1]]
+the key step is to find a real $c$ with
 
-**Standing.** Claimed, proved: the full claim
-[[problems/arithmetic_functions/E1122/claims/2026_09_08_gu|Gu 2026]], a
-manuscript posted on Zenodo on 2026-09-08 (the record states publication
-date 2026-09-07) and registered on the erdosproblems.com proof-claims tab the
-same day, asserts the answer yes with $c\ge0$ and credits GPT-6 Astra for the
-argument; no review or acceptance of it is recorded. Two partial claims
-are accepted on refereed evidence. Erdős [Er46], in the paper that poses
-the conjecture, proved that $f(n)=c\log n$ when $f(n+1)\ge f(n)$ for every
-$n$, that is, when $A$ is empty, and also when $f(n+1)-f(n)\to0$;
-[[problems/arithmetic_functions/E1122/claims/1946_01_01_erdos|Erdős 1946]]
-covers the instances with $A$ empty, which have density zero trivially. The
-other is
-[[problems/arithmetic_functions/E1122/claims/2021_08_27_mangerel|Mangerel 2021]]
-(Corollary 1.7 of [Ma22], Ramanujan J. 59 (2022)): for completely additive
-$f$ with $\lim_{\varepsilon\to0^+}F_f(\varepsilon)=0$ and
-$|A\cap[1,X]|\ll X/(\log X)^{2+\delta}$ for some $\delta>0$, the answer is
-yes. The erdosproblems.com commentary states that hypothesis as additive, which
-overstates the corollary; it credits the partial progress but labeled the
-problem OPEN, so no `reviewed` evidence is listed.
+$$
+\sum_p\frac{\min\{1,(f(p)-c\log p)^2\}}p<\infty.
+$$
 
-**Lean coverage.** On 2026-10-07 no formal-conjectures statement file existed
-for the problem and the community database listed no formal statement. The Lean
-development posted with the Gu claim derives the statement from four cited
-theorems taken as hypotheses; the corpus has not built or audited it, so no
-`formalized` evidence is listed.
+If every such sum diverges, normalizing $f$ modulo the logarithm
+and clipping its prime values gives a function with a positive
+variance bound. Clipping the values at integers instead controls the
+effect of the sparse decreases. The two clippings are close enough
+that short-interval estimates force an incompatible upper bound.
 
-**Search scope.** The erdosproblems.com problem page (last edited 2026-04-01)
-and its proof-claims thread, accessed 2026-10-06; the Zenodo record and archive
-of the Gu claim, accessed 2026-10-07; and the library cards of [Er46] and
-[Ma22]. The proofs are not compiled in this wiki.
+The [[problems/arithmetic_functions/E1122/claims/evidence/verify/whole_claim/report|written review]]
+proves the prime criterion directly under the density hypothesis.
+It also establishes the concentration equivalence with the single
+factor of $p$ in the denominator, correcting the forward formula in
+[Er46, Theorem V]. The resulting distribution of consecutive
+differences is symmetric and gives zero mass to the negative
+half-line, so it is concentrated at zero. Its local factors force
+$f(p^k)=c\log(p^k)$ at every prime power. Coprime additivity now
+gives the conclusion.
+
+**Earlier results.** [[problems/arithmetic_functions/E1122/claims/1946_01_01_erdos|Erdős]]
+posed the conjecture in [Er46, p. 3]. He proved the conclusion when
+$A$ is empty and also when $f(n+1)-f(n)\to0$.
+[[problems/arithmetic_functions/E1122/claims/2021_08_27_mangerel|Mangerel]]
+proved it for completely additive functions satisfying
+$\lim_{\varepsilon\to0^+}F_f(\varepsilon)=0$ and
+$|A\cap[1,X]|\ll X/(\log X)^{2+\delta}$ for some $\delta>0$
+[Ma22, Corollary 1.7]. The corollary requires complete additivity
+even though the erdosproblems.com commentary says additive.
+The full proof needs no separate growth hypothesis at higher
+prime powers.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -113,6 +105,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/arithmetic_functions/erdos_1946_distribution_function_additive_functions/conjecture_p3|erdos_1946_distribution_function_additive_functions / conjecture_p3]]
 - [[../library/arithmetic_functions/erdos_1946_distribution_function_additive_functions/theorem_11|erdos_1946_distribution_function_additive_functions / theorem_11]]
 - [[../library/arithmetic_functions/erdos_1946_distribution_function_additive_functions/theorem_13|erdos_1946_distribution_function_additive_functions / theorem_13]]
+- [[../library/arithmetic_functions/gu_2026_almost_everywhere_monotone_additive_functions/_index|gu_2026_almost_everywhere_monotone_additive_functions]]
+- [[../library/arithmetic_functions/gu_2026_almost_everywhere_monotone_additive_functions/theorem_1_1|gu_2026_almost_everywhere_monotone_additive_functions / theorem_1_1]]
 - [[../library/arithmetic_functions/mangerel_2022_additive_functions_short_intervals_gaps_conjecture/_index|mangerel_2022_additive_functions_short_intervals_gaps_conjecture]]
 
 <!-- END problem library links -->

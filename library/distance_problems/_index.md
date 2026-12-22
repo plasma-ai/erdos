@@ -3,7 +3,7 @@ name: distance_problems
 title: "Distance Problems"
 desc: "Sources filed under Distance Problems, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-21T04:14:37Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 # Distance Problems
@@ -231,7 +231,7 @@ occur in total.
 [[distance_problems/greenfeld_2024_integer_distance_sets/_index|greenfeld_2024_integer_distance_sets/]]: Shows every planar integer distance set is either polylogarithmically small
 or has all but very few points on one line or circle.
 
-[[distance_problems/guillabert_2026_erdos_problem_212_no_dense_rational_distance_set/_index|guillabert_2026_erdos_problem_212_no_dense_rational_distance_set/]]: Max Guillabert claims a Lean proof of the negative answer to the
+[[distance_problems/guillabert_2026_erdos_problem_212_no_dense_rational_distance_set/_index|guillabert_2026_erdos_problem_212_no_dense_rational_distance_set/]]: Max Guillabert gives a Lean proof of the negative answer to the
 Erdős–Ulam problem. The argument adapts Pasten's reduction using
 a Belyi polynomial and a joint radical estimate.
 
@@ -241,7 +241,7 @@ distances, giving the sharp exponent in Erdős's distinct-distance problem.
 [[distance_problems/ho_2026_erdos_s_diameter_conjecture_separated_distances/_index|ho_2026_erdos_s_diameter_conjecture_separated_distances/]]: Disproves the dimension-free conjecture that n points whose pairwise
 distances differ by at least 1 must have diameter at least (1+o(1)) n^2.
 
-[[distance_problems/howe_et_al_2026_repeated_distances_planar_four_point_sets/_index|howe_et_al_2026_repeated_distances_planar_four_point_sets/]]: Howe, Huffman, Kohlmeyer and Kruer claim $n^{3+o(1)}$ for the largest
+[[distance_problems/howe_et_al_2026_repeated_distances_planar_four_point_sets/_index|howe_et_al_2026_repeated_distances_planar_four_point_sets/]]: Howe, Huffman, Kohlmeyer and Kruer prove $n^{3+o(1)}$ for the largest
 number of four-point subsets of $n$ planar points having a repeated
 distance, via a bound on isosceles triples with a marked apex.
 
@@ -268,9 +268,13 @@ triples isosceles is the regular pentagon plus its center.
 integral distances, no three collinear and no four concyclic, of minimal
 diameter 22270, and a restricted search finds a second one.
 
-[[distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/_index|liu_2026_uniform_bound_planar_rational_distance_sets/]]: Peilin Liu's Lean development states a uniform bound on the size of a
-planar set with rational distances, no three points collinear and no
-four concyclic, and deduces a negative answer to Problem 213.
+[[distance_problems/lee_pohoata_zhu_2026_minkowski_grid_robustly_many_repeated_distances/_index|lee_pohoata_zhu_2026_minkowski_grid_robustly_many_repeated_distances/]]: Lee, Pohoata and Zhu construct planar sets on which every subset
+of at least two points has a positive distance of large multiplicity.
+This gives a power saving on the size of isosceles-free subsets.
+
+[[distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/_index|liu_2026_uniform_bound_planar_rational_distance_sets/]]: Peilin Liu proves a uniform size bound for finite planar sets with
+rational distances, no three points collinear and no four concyclic.
+He deduces a negative answer to Problem 213.
 
 [[distance_problems/mansfield_passant_2022_structural_theorem_sets_few_triangles/_index|mansfield_passant_2022_structural_theorem_sets_few_triangles/]]: Mansfield and Passant show that a finite planar set with few congruence
 classes of triangles has a rich family of parallel lines or a circle holding
@@ -322,9 +326,9 @@ about n to the power 2.137.
 [[distance_problems/petrov_2021_remark_sets_few_distances/_index|petrov_2021_remark_sets_few_distances/]]: Gives a short new proof of the Bannai-Bannai-Stanton bound that an
 s-distance set in R^d has at most binom(d+s,s) points.
 
-[[distance_problems/price_2026_proof_planar_erdos_distinct_distances_conjecture/_index|price_2026_proof_planar_erdos_distinct_distances_conjecture/]]: Price claims the sharp lower bound for the number of distinct distances
-in the plane by restricting the coordinates of a putative counterexample
-to a number field and counting selected pairs.
+[[distance_problems/price_2026_proof_planar_erdos_distinct_distances_conjecture/_index|price_2026_proof_planar_erdos_distinct_distances_conjecture/]]: Price claims the planar lower bound of order $n/\sqrt{\log n}$
+for distinct distances by first restricting coordinates and then
+counting selected segments.
 
 [[distance_problems/radoff_2026_two_rare_distances_among_eleven_points_plane/_index|radoff_2026_two_rare_distances_among_eleven_points_plane/]]: Radoff claims a computer-assisted proof that every eleven-point set in
 the plane determines at least two rare distances, without relying on
@@ -342,9 +346,8 @@ plane has all pairwise distances rational.
 [[distance_problems/sheffer_2014_distinct_distances_open_problems_current_bounds/_index|sheffer_2014_distinct_distances_open_problems_current_bounds/]]: Surveys the many variants of Erdos' distinct distances problem and records
 the best known bounds and open problems for each.
 
-[[distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/_index|shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/]]: Shi claims that every planar set of $n\ge5$ points has two rare
-distances and that the minimum number of rare distances tends to
-infinity. A Lean development accompanies the preprint.
+[[distance_problems/shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/_index|shi_2026_rare_distances_finite_planar_point_sets_erdos_problem_132/]]: Shi proves in Lean that every planar set of $n\ge5$ points has at least
+two rare distances and that the minimum number tends to infinity with $n$.
 
 [[distance_problems/shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space/_index|shinohara_2004_classification_three_distance_sets_two_dimensional_euclidean_space/]]: Classifies the planar three-distance sets: exactly 34 five-point sets up to
 similarity, none with more than seven points, and the maximal ones.
@@ -352,9 +355,9 @@ similarity, none with more than seven points, and the maximal ones.
 [[distance_problems/shinohara_2008_uniqueness_maximum_planar_five_distance_sets/_index|shinohara_2008_uniqueness_maximum_planar_five_distance_sets/]]: Proves that the Erdős–Fishburn 12-point configuration is the unique maximum
 planar five-distance set, via a classification of 8-point four-distance sets.
 
-[[distance_problems/snyder_2026_erdos_662_corrected_global_threshold_conjecture/_index|snyder_2026_erdos_662_corrected_global_threshold_conjecture/]]: A Lean port of Colin Snyder's counterexample claims that at radius six
-the average number of neighbors can exceed the triangular lattice count
-in arbitrarily large one-separated planar sets.
+[[distance_problems/snyder_2026_erdos_662_corrected_global_threshold_conjecture/_index|snyder_2026_erdos_662_corrected_global_threshold_conjecture/]]: AItoBit's Lean port of Colin Snyder's counterexample shows that at
+some fixed radius, arbitrarily large one-separated planar sets have
+more neighbors on average than the triangular lattice.
 
 [[distance_problems/solymosi_2008_near_optimal_bounds_erdos_distinct_distances_high_dimensions/_index|solymosi_2008_near_optimal_bounds_erdos_distinct_distances_high_dimensions/]]: Proves by a recursion on the dimension that n points in d-dimensional
 space determine Omega(n^(2/d - 2/(d(d+2)))) distinct distances for d at
@@ -389,6 +392,10 @@ concyclic.
 at least five points. Davis and Shi dispute a distance energy estimate
 in the argument.
 
+[[distance_problems/tripodo_2026_erdos_670_r29/_index|tripodo_2026_erdos_670_r29/]]: John Tripodo disproves the fixed-dimension diameter conjecture with
+$n$-point sets in $\mathbb R^{29}$ of diameter below $(499/500)n^2$
+and pairwise distances at least one apart for arbitrarily large $n$.
+
 [[distance_problems/tripodo_2026_separated_euclidean_distances_five_dimensions/_index|tripodo_2026_separated_euclidean_distances_five_dimensions/]]: John Tripodo claims $n$ points in five dimensions with distances more
 than one apart and diameter below $0.85182n^2$ for all large $n$. Two
 fixed-grid versions with larger coefficients come with Lean proofs.
@@ -406,9 +413,9 @@ near-one question using even and odd intercepts on perpendicular axes.
 largest distance among n points in the plane, with a construction it
 states attains the bound.
 
-[[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/_index|xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/]]: Yao Xu's Lean development states the constant-factor lower bound of
-OpenAI for distinct distances in every fixed dimension at least three
-and the matching upper bound from a grid.
+[[distance_problems/xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/_index|xu_2026_higher_dimensional_erdos_distinct_distances_bound_lean_4/]]: Yao Xu formalizes OpenAI's lower bound for distinct distances and
+Erdős's matching grid bound. In each fixed dimension $d\ge3$ the
+minimum count for $n$ points has order $n^{2/d}$.
 
 ***
 

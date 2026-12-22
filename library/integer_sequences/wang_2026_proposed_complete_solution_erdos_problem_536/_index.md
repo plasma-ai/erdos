@@ -1,20 +1,21 @@
 ---
 name: integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536
 desc: |
-  Claims that sets avoiding three integers with equal pairwise least common
-  multiples have size o(N), via the cap-set theorem.
+  Wang proves that subsets of the first N positive integers avoiding
+  three distinct members with equal pairwise least common multiples
+  have size o(N).
 license: MIT
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-07T20:53:40Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536
 
 [[integer_sequences/_index|..]]
 
-[[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|theorem_1_1]]: The manuscript's claim that every set of positive upper density contains
-an lcm triangle, with its pair-product lemma and its own proof outline; an
-unreviewed claim, not an accepted result.
+[[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|theorem_1_1]]: Wang's density theorem and pair-product lemma. Every set of positive
+upper natural density contains three distinct integers with equal
+pairwise least common multiples.
 
 ***
 
@@ -26,18 +27,18 @@ The retained
 is a 33-page pdfTeX manuscript with a clean text layer, undated in its text
 (file metadata 22 July 2026), whose title page carries the author's two
 affiliations, Columbia University and Multiscalar Intelligence. Provenance:
-retained from the repository's survey download set; its bytes are identical
-(equal git blob identity) to `536/paper.pdf` in the repository
-`github.com/ShouqiaoW/erdos`, last changed in that repository's commit of
-22 July 2026 and unchanged at its head commit `d28713ac` of 2 August 2026
-(listing read through the GitHub API on 2026-09-18; the directory also holds the
-manuscript's source, a Lean directory and a Python verifier, none read). The
-finite-prime envelope is
-Proposition 3.1 in this version; an erdosproblems.com comment of 7 September
-2026 cites it as Proposition 2.5, so another version exists. Standing: an
-unreviewed claim. It was submitted to the erdosproblems.com proof-claim tab for
-Problem 536 on 14 July 2026, where the tab labels it a partial proof claim; the
-erdosproblems.com label stayed OPEN and its commentary does not mention it. The
+retained from the repository's survey download set. It matches
+[536/paper.pdf](https://github.com/ShouqiaoW/erdos/blob/d28713ac8245ca86a686b8c67370a8d19d81b242/536/paper.pdf)
+in the author's repository, last changed on 22 July 2026 and unchanged
+at the revision of 2 August 2026 (listing read through the GitHub API on
+2026-09-18). The directory also holds the manuscript's source, a Lean
+directory and a Python verifier. The finite-prime envelope is Proposition
+3.1 in this version. An erdosproblems.com comment of 7 September 2026
+cites it as Proposition 2.5.
+
+The author submitted the manuscript to the erdosproblems.com proof-claim tab
+for Problem 536 on 14 July 2026. The tab labels it a partial proof claim.
+The erdosproblems.com label was OPEN when read on 18 September 2026. The
 tab's submission declares that the claim was produced using an AI model (GPT-5.6
 Sol); the manuscript itself carries no statement about AI use. The file prints
 no notice of its own on pp. 1--2 or 32--33; the repository holding it carries a
@@ -45,15 +46,21 @@ LICENSE file that GitHub shows as "MIT license", the MIT License for the
 repository as a whole (https://github.com/ShouqiaoW/erdos, read 2026-10-02), and
 whether the author meant it to cover the manuscript text is not stated.
 
-Read status: claims checked for Theorem 1.1 (p. 1), Lemma 2.1 (p. 2, whose
-proof was read in full), Propositions 2.2, 2.3 and 3.1 (pp. 3--4) and the
-closing of the proof (p. 32) in the text layer and on the page images;
-Sections 4--8, the core of the argument, were not read. Result page:
+Read status: proof verified for Theorem 1.1 (p. 1), including Lemma 2.1
+and the deductions in Sections 2–8. The independent
+[[../wiki/problems/integer_sequences/E0536/claims/evidence/verify/whole_claim/report|review]]
+and its
+[[../wiki/problems/integer_sequences/E0536/claims/evidence/verify/whole_claim/grade|grade]]
+cover pp. 1–33. The readers checked the analytic inputs to Proposition
+2.2 at statement level and verified the case of the cap-set theorem
+used in Proposition 2.3. They proved the necessary finite comparisons
+directly. They read the Python verifier as text only. Its execution
+and the Lean development are outside this review. Result page:
 [[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|theorem_1_1]]
-(a claim page).
+(density only).
 
 Let f(N) be the largest size of a subset of {1,...,N} containing no three
-distinct a, b, c with lcm(a,b) = lcm(a,c) = lcm(b,c). Theorem 1.1 claims f(N) =
+distinct a, b, c with lcm(a,b) = lcm(a,c) = lcm(b,c). Theorem 1.1 gives f(N) =
 o(N), so every set of positive upper density contains such a triple, answering
 Erdős's question. The proof rests on Lemma 2.1, the pair-product form: three
 distinct integers form such a triple exactly when, in some order, they are
@@ -72,14 +79,15 @@ sunflower wording).
 
 Source: <https://github.com/ShouqiaoW/erdos/tree/main/536>.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0536/_index|#536]]: Theorem 1.1
-claims the answer $f(N)=o(N)$ to the erdosproblems.com question; recorded there
-as an unreviewed claim.
+**Bears on.** For [[../wiki/problems/integer_sequences/E0536/_index|#536]],
+Theorem 1.1 settles the density question, $f(N)=o(N)$. The
+[[../wiki/problems/integer_sequences/E0536/claims/2026_07_14_wang|accepted claim]]
+leaves the order of $f(N)$ open.
 
 **Results.**
 
-- Theorem 1.1 ([[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|claim page]]):
-  Claimed f(N) = o(N) for the largest subset of [N] with no three
+- Theorem 1.1 ([[integer_sequences/wang_2026_proposed_complete_solution_erdos_problem_536/theorem_1_1|result page]]):
+  f(N) = o(N) for the largest subset of [N] with no three
   distinct elements having equal pairwise least common multiples.
 - Lemma 2.1: Pair-product form: three distinct integers have equal pairwise lcms
   iff, in some order, they are txy, txz, tyz with x, y, z pairwise coprime.

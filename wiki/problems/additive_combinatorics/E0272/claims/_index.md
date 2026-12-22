@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 272, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:44:40Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # problems/additive_combinatorics/E0272/claims
@@ -32,7 +32,10 @@ not give the exact value.
 [[problems/additive_combinatorics/E0272/claims/2026_12_14_jain|2026_12_14_jain]]: Jain claims that Szabó's construction is optimal for every $N\ge1$,
 using Lean at the ends of the range and separate computations in between.
 
-[[problems/additive_combinatorics/E0272/claims/2026_12_14_okeefe|2026_12_14_okeefe]]: O’Keefe claims $t(N)=1+\binom N2+\lfloor(N-1)/4\rfloor$ for all
-$N\ge1$ by a computer-assisted argument.
+[[problems/additive_combinatorics/E0272/claims/2026_12_14_okeefe|2026_12_14_okeefe]]: O’Keefe claims that Szabó’s construction attains the maximum
+$t(N)=1+\binom N2+\lfloor(N-1)/4\rfloor$ for every $N\ge1$.
+
+[[problems/additive_combinatorics/E0272/claims/evidence/_index|evidence/]]: Reviews of the exact maximum in Problem 272, the reductions in
+O’Keefe’s proof and the finite checks they require.
 
 ***

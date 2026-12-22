@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-17T23:39:47Z
-updated: 2026-12-20T03:21:58Z
+updated: 2026-12-22T03:14:29Z
 ---
 
 # problems/diophantine_problems/E0943/claims
@@ -29,10 +29,9 @@ $O_\varepsilon(N^\varepsilon)$, with no coprimality condition.
 [[problems/diophantine_problems/E0943/claims/2026_12_13_slide4carla|2026_12_13_slide4carla]]: Conjectures.io reports a Lean proof by Slide4Carla of the upper bound
 in Problem 943, with no human review recorded.
 
-[[problems/diophantine_problems/E0943/claims/2026_12_13_van_rijn|2026_12_13_van_rijn]]: Roy van Rijn claims that for each $\varepsilon>0$ the number of ordered
-representations of $N$ as a sum or difference of two positive powerful
-integers at most $X$ is $O_\varepsilon(X^\varepsilon)$, uniformly for
-$1\le N\le2X$.
+[[problems/diophantine_problems/E0943/claims/2026_12_13_van_rijn|2026_12_13_van_rijn]]: Roy van Rijn proves that for every $\varepsilon>0$ there are at most
+$n^\varepsilon$ ordered pairs of powerful natural numbers with sum $n$
+for all sufficiently large $n$.
 
 [[problems/diophantine_problems/E0943/claims/2026_12_14_loveday|2026_12_14_loveday]]: Chey Loveday claims the upper bound in Problem 943 as the case of unit
 weights of a uniform estimate for $uP+vQ=n$.

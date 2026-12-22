@@ -5,10 +5,10 @@ desc: |
   For all large r and every sequence of distinct points on the circle, the
   upper limits of n M_n − r and of r − n m_n are at least c root log r and
   the upper limit of M_n/m_n is at least 1 + log r/(100 r); a claimed
-  resolution of the mean-normalized de Bruijn–Erdős conjecture, unrefereed
-  and unreviewed.
+  resolution of the mean-normalized de Bruijn–Erdős conjecture. The
+  reviewed completion uses the weaker ratio coefficient 1/200.
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-20T17:29:46Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 ***
@@ -56,8 +56,9 @@ identified in the
 
 **Read depth.** Claims checked: the statement and its stated consequences
 were read clause by clause. The proof was read for its structure only
-(below); nothing was checked, no independent review exists, and the
-preprint is unrefereed. The source digest records the paper's own
+(below). No proof steps were checked in that reading. The exact source
+theorem with coefficient $1/100$ remains unverified and the preprint is
+unrefereed. The source digest records the paper's own
 statement of AI assistance in completing and auditing the argument.
 Standing: claimed, unreviewed.
 
@@ -125,9 +126,11 @@ input was checked here.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: the claimed resolution
-  registered on erdosproblems.com as a full proof claim (2026-09-08); the
-  problem page records Korsky's full claim with acceptance pending. Its
-  [[../wiki/theory/analysis/L165_consecutive_gap_growth_conjunction/_index|local technical completion]]
-  covers coincident points with ratio coefficient $1/200$ at tier 1; this does
-  not extend verification to the exact source coefficient $1/100$.
+- [[../wiki/problems/analysis/E1221/_index|Problem 1221]] records Korsky's
+  full proof claim, submitted to erdosproblems.com on 2026-09-08. The claim
+  remains pending because the intended normalization is uncertain. With
+  Plasma AI's
+  [[../wiki/theory/analysis/L165_consecutive_gap_growth_conjunction/_index|technical completion in L165]],
+  the argument proves the modified Statement even for coincident points,
+  with ratio coefficient $1/200$ at tier 1. The stronger coefficient
+  $1/100$ in Theorem 1.1 remains unverified.

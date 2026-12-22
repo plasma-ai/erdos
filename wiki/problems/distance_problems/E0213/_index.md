@@ -2,15 +2,17 @@
 name: problems/distance_problems/E0213
 title: Problem 213
 desc: |
-  Asks whether, for every $n\ge4$, there are $n$ points in the plane, no three
-  on a line and no four on a circle, with all pairwise distances integers.
+  Peilin Liu proves a uniform bound on the size of planar sets with
+  integral pairwise distances, no three points on a line and no four
+  on a circle. The bound holds for rational distances as well.
 tags:
 - Geometry
 - Distances
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T03:53:37Z
 ---
 
 # Problem 213
@@ -39,10 +41,10 @@ points on a line, no four on a circle and all distances integers keeps all
 three properties, so a construction for $n$ points answers every smaller
 $n\ge4$ as well.
 
-**Status.** Peilin Liu and Aryan Desai claim an absolute bound on $n$.
-The Alpöge–Anonymous–Claude Lean development, in Andrew V. Sutherland's
-edition, states the explicit bound $n\le\operatorname{ack}(12,5)$.
-Any such bound would answer the question no. Kreisel and Kurz's
+**Status.** No.
+[[problems/distance_problems/E0213/claims/2026_12_12_liu|Peilin Liu]]
+proves that $n$ is bounded even when the distances are allowed to be
+rational. The proof gives no numerical bound. Kreisel and Kurz's
 heptagon gives examples for $4\le n\le7$. The case $n=8$ remains open.
 
 **Source.** [erdosproblems.com/213](https://www.erdosproblems.com/213), accessed
@@ -63,23 +65,30 @@ https://www.erdosproblems.com/213.
 
 **Formalization.** Statement in
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/213.lean).
-[[problems/distance_problems/E0213/claims/2026_12_12_liu|Liu's Lean theorem]]
-states that such sets are impossible for all sufficiently large $n$. The
-[[problems/distance_problems/E0213/claims/2026_12_16_alpoge_claude|Alpöge–Anonymous–Claude theorem]]
-concerns rational distances, which include the integer distances here.
+Liu proves in Lean that
+[[../library/distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/eventually_impossible|all sufficiently large sizes are impossible]]
+and deduces the
+[[../library/distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/erdos_213|negative answer]]
+to the universal question.
 
 ## Current assessment
 
-The question requires arbitrarily large finite sets. Ruling out a
-single infinite set does not suffice, nor does a bound that grows with
-the diameter. The December 2026 claims give bounds independent of the
-diameter. They rely on unrefereed arithmetic results and do not
-determine the largest possible $n$.
+Liu's
+[[../library/distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/rational_bound|rational-distance bound]]
+gives a single $N$ such that every finite set satisfying the two
+incidence conditions and having rational distances has fewer than $N$
+points, regardless of its diameter. Integer distances are rational.
+Conversely, dilating a finite rational-distance set by a common
+denominator makes every distance integral and preserves lines and
+circles. Thus the two versions have the same possible sizes.
 
-The 20 December 2026 search covered the cited notes, preprints, Lean
-sources, Palomar and the erdosproblems.ai discussion. The reading
-covered statements and selected proof steps. No new proof was verified
-or replayed here.
+Liu identifies the plane with $\mathbb C$. Given six distinct points,
+he sends the first three to $0,1,\infty$ by a Möbius transformation.
+For rational distances, a height argument using OpenAI's relative
+Jacobian bound gives a fixed nonzero polynomial that vanishes on
+the remaining three coordinates and their conjugates. Yet every
+sufficiently large set in general position contains six points whose
+normalized coordinates avoid the zero set of this polynomial.
 
 ## Known Results
 
@@ -96,13 +105,16 @@ to [[problems/distance_problems/E0130/_index|Problem 130]].
 
 [[problems/distance_problems/E0213/claims/2019_01_09_ascher_braune_turchet|Ascher, Braune and Turchet]]
 proved a uniform bound assuming Lang's conjecture.
-[[problems/distance_problems/E0213/claims/2026_12_12_liu|Liu]]
-claims a bound by counting square classes of squared distances and a
-separate Lean proof using normalized sextuples.
-[[problems/distance_problems/E0213/claims/2026_12_13_desai|Desai]]
+In a separate note Liu claims a
+[[../library/number_theory/liu_2026_number_theory_notes/erdos_213_theorem_1|general bound in terms of square classes]]
+of squared distances.
+[[problems/distance_problems/E0213/claims/2026_12_13_desai|Aryan Desai]]
 claims that OpenAI's strong Bombieri–Lang result supplies the Lang
-hypothesis directly. Neither gives a numerical bound. The explicit
-bound in Sutherland's edition uses Mathlib's Ackermann function.
+hypothesis directly. Neither gives a numerical bound. In Andrew V.
+Sutherland's edition, the
+[[problems/distance_problems/E0213/claims/2026_12_16_alpoge_claude|Alpöge–Anonymous–Claude Lean development]]
+states the explicit bound $n\le\operatorname{ack}(12,5)$ for rational
+distances using Mathlib's Ackermann function.
 
 ## Route analysis
 
@@ -141,6 +153,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/distance_problems/kreisel_2008_there_are_integral_heptagons_no_three/theorem_1|kreisel_2008_there_are_integral_heptagons_no_three / theorem_1]]
 - [[../library/distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/_index|liu_2026_uniform_bound_planar_rational_distance_sets]]
 - [[../library/distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/erdos_213|liu_2026_uniform_bound_planar_rational_distance_sets / erdos_213]]
+- [[../library/distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/eventually_impossible|liu_2026_uniform_bound_planar_rational_distance_sets / eventually_impossible]]
 - [[../library/distance_problems/liu_2026_uniform_bound_planar_rational_distance_sets/rational_bound|liu_2026_uniform_bound_planar_rational_distance_sets / rational_bound]]
 - [[../library/number_theory/liu_2026_number_theory_notes/_index|liu_2026_number_theory_notes]]
 - [[../library/number_theory/liu_2026_number_theory_notes/erdos_213|liu_2026_number_theory_notes / erdos_213]]

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-20T02:37:39Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 # problems/integer_sequences/E1101/claims
@@ -17,10 +17,11 @@ updated: 2026-12-20T02:37:39Z
 sequence of primes with $\log u_n=\sqrt n+O(n^{-1/2})$, so $u_n\le e^{o(n)}$.
 The first question is not touched.
 
-[[problems/integer_sequences/E1101/claims/2026_12_04_umaru|2026_12_04_umaru]]: Nakamoto Umaru claims an elementary Lean proof that some good sequence
-has subexponential growth, the second part of Problem 1101.
+[[problems/integer_sequences/E1101/claims/2026_12_04_umaru|2026_12_04_umaru]]: Nakamoto Umaru proves in Lean that some good sequence has
+subexponential growth, the second part of Problem 1101.
 
-[[problems/integer_sequences/E1101/claims/2026_12_13_kruer_kohlmeyer|2026_12_13_kruer_kohlmeyer]]: The JenW1N submission claims that no good sequence is polynomially
-bounded, answering the first question of Problem 1101 in the negative.
+[[problems/integer_sequences/E1101/claims/2026_12_13_kruer_kohlmeyer|2026_12_13_kruer_kohlmeyer]]: The JenW1N submission proves that every good sequence eventually exceeds
+each fixed power of its index, answering the first question of Problem
+1101 in the negative.
 
 ***

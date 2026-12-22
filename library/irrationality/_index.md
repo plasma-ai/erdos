@@ -3,14 +3,14 @@ name: irrationality
 title: "Irrationality and Diophantine Approximation"
 desc: "Sources filed under Irrationality and Diophantine Approximation, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T05:02:36Z
 ---
 
 # Irrationality and Diophantine Approximation
 
 [[_index|..]]
 
-[[irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/_index|an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/]]: Xiru An claims irrationality under any fixed multiplicative gap greater than
+[[irrationality/an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/_index|an_2026_two_prime_parameters_sparse_reciprocal_fibonacci_sums/]]: Xiru An proves irrationality under any fixed multiplicative gap greater than
 one between consecutive Fibonacci indices. The paper also classifies the sums
 in $\mathbb Q(\sqrt5)$.
 
@@ -275,9 +275,9 @@ divisor function is irrational at 1/b for integers b below -1.
 contain three algebraically independent numbers, with its consequences
 for elliptic periods, pi and e to the pi, and theta values.
 
-[[irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/_index|wang_2026_positive_dyadic_density_rational_weighted_binary/]]: Claims that the support of any rational weighted binary expansion has
-positive dyadic density, and deduces the irrationality asked for in Erdos
-Problem 260.
+[[irrationality/wang_2026_positive_dyadic_density_rational_weighted_binary/_index|wang_2026_positive_dyadic_density_rational_weighted_binary/]]: Han Wang proves positive dyadic density for infinite supports of
+rational weighted binary expansions, answering Problem 260. The
+first posting was joint with José María Grau Ribas.
 
 [[irrationality/xiong_2006_problem_erdos_szusz_turan_diophantine/_index|xiong_2006_problem_erdos_szusz_turan_diophantine/]]: Reproves existence of the Erdos-Szusz-Turan limiting measure for all
 parameters and shows the mass is uniformly spread over every subinterval.

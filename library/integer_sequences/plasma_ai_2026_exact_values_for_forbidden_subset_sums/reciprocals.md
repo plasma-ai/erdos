@@ -6,7 +6,7 @@ desc: |
   the same leading term and one formula gives both exact counts for
   all sufficiently large targets.
 created: 2026-12-17T09:35:54Z
-updated: 2026-12-17T23:38:51Z
+updated: 2026-12-21T18:55:27Z
 ---
 
 ***
@@ -52,7 +52,8 @@ the argument. The case $k=1$ follows by pairing.
 **Read status.** Claims checked. The statements and definitions were
 read against the held source. See the graded
 [[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/statement_fidelity/_index|statement review]].
-No replay receipt is filed here.
+The [[integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/replay_receipt|replay receipt]]
+records the Comparator check and kernel replay of the Lean targets.
 
 **Bears on.**
 

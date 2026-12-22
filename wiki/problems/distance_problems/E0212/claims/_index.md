@@ -4,7 +4,7 @@ desc: The 7 claim pages of Problem 212, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T20:00:46Z
-updated: 2026-12-20T02:40:53Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # problems/distance_problems/E0212/claims
@@ -28,9 +28,9 @@ problem from OpenAI's strong Bombieri–Lang theorem.
 [[problems/distance_problems/E0212/claims/2026_12_13_desai|2026_12_13_desai]]: Aryan Desai claims that every planar rational-distance set is nowhere
 dense, as a case of a result in all dimensions at least two.
 
-[[problems/distance_problems/E0212/claims/2026_12_13_guillabert|2026_12_13_guillabert]]: Max Guillabert claims a Lean proof that a dense subset of the complex
-plane cannot have all distances rational, adapting Pasten's argument
-with two arithmetic inputs from OpenAI.
+[[problems/distance_problems/E0212/claims/2026_12_13_guillabert|2026_12_13_guillabert]]: Max Guillabert formalizes the negative answer to the Erdős–Ulam
+problem in Lean, adapting Pasten's argument with two arithmetic
+inputs from OpenAI.
 
 [[problems/distance_problems/E0212/claims/2026_12_16_alpoge_claude_sutherland|2026_12_16_alpoge_claude_sutherland]]: Andrew V. Sutherland's edition of the Alpöge–Anonymous–Claude Lean
 development states a line or circle bound for rational-distance sets

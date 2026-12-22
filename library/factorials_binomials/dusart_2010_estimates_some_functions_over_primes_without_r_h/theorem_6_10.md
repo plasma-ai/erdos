@@ -6,7 +6,7 @@ desc: |
   prime reciprocals is bounded below for x > 1 and above for x >= 10372;
   Wang and Crapis import it for Problem 690.
 created: 2026-10-08T16:09:39Z
-updated: 2026-10-08T16:09:39Z
+updated: 2026-12-22T02:19:40Z
 ---
 
 ***
@@ -70,3 +70,9 @@ computer check covers smaller $x$.
   imports both bounds, as its item 5 (lower side for $y>1$, upper side for
   $y>10372$), among the external premises of the pending Wang–Crapis claim
   for every $k\ge4$.
+- [[../wiki/problems/primes/E1201/_index|Problem 1201]]. The
+  [[../wiki/problems/primes/E1201/claims/2026_04_30_chojecki|reconstruction of Chojecki's argument]]
+  uses the difference of the estimates at $X^b$ and $X^\beta$ for fixed
+  $1/2<\beta<b<1$. The primes in $(X^\beta,X^b]$ have reciprocal sum
+  $\log(b/\beta)+o(1)$, giving a positive proportion of multiples in
+  $[X,2X]$.

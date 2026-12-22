@@ -7,7 +7,7 @@ desc: |
   every path to infinity, the quotient of |f| by Phi of the maximum modulus
   has lower limit zero.
 created: 2026-10-08T17:35:02Z
-updated: 2026-10-08T17:35:02Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -76,23 +76,22 @@ path crosses the imaginary axis between them.
 
 ## Read depth
 
-Claims checked: the setting, Theorem 1, the quoted Theorem 2, Lemma 1, its
-proof and the proof of Theorem 1 on pp. 3--4, and the direct construction
-and its proof on pp. 5--8 were read clause by clause on the page images of
-the note.
-The quoted Theorem 2 was not checked against Hayman's paper. The note says
-(p. 9) that an accompanying Lean 4 file formalizes the theorem in the
-equivalent form above; that file was not read here. Nothing here is
-independently reviewed.
+Proof verified for Theorem 1 by the direct construction. The
+[[../wiki/problems/analysis/E0514/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks the formulation on pp. 1–2, Lemma 2 and the argument on pp. 5–8,
+including paths that return to smaller radii between successive first
+hits. The alternative proof on pp. 3–4 was read without independent
+review. The quoted Theorem 2 was not checked against Hayman's paper.
+The review excludes the Lean file described on p. 9.
 
 ## Dependencies
 
-- Theorem 2 (p. 3), quoting Theorem 2 of W. K. Hayman, On the growth of
-  integral functions on asymptotic paths, J. Indian Math. Soc. 24 (1960),
-  no. 1--2, 251--264.
-- Lemma 1 (p. 3): for $\Phi$ as in Theorem 1 there is a positive
-  increasing $\lambda(r)$ with $\log\lambda(r)/\log r\to\infty$ and, for
-  every positive integer $k$,
+- For the first proof, Theorem 2 (p. 3), quoting Theorem 2 of W. K. Hayman,
+  On the growth of integral functions on asymptotic paths, J. Indian Math.
+  Soc. 24 (1960), no. 1--2, 251--264.
+- In the same proof, Lemma 1 (p. 3) gives, for $\Phi$ as in Theorem 1,
+  a positive increasing $\lambda(r)$ with $\log\lambda(r)/\log r\to\infty$
+  such that for every positive integer $k$,
   $\Phi(\exp(\exp(\lambda(r))))\ge\exp(r^k)$ for all sufficiently large
   $r$.
 - Lemma 2 (p. 5), for the second proof: the parameters

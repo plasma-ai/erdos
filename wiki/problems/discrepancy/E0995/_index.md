@@ -8,12 +8,12 @@ desc: |
 tags:
 - Analysis
 - Discrepancy
-status: claimed
+status: solved
 claim: disproved
 parts:
 - example
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T00:40:59Z
 ---
 
 # Problem 995
@@ -41,11 +41,12 @@ $$
 **Formulation.** The estimate of growth has no prescribed target. The
 example is the sole definite question, labeled `example`.
 
-**Status.** Applying the divergence theorem in Quas and Wierdl's 2004
-preprint to the doubling map gives a negative answer. Their results give
-the universal bound $o(N\sqrt{\log N})$ and counterexamples to every
-prescribed smaller scale. Ho gives a separate explicit construction.
-Mira Leung and Sigurd Høystad claim Lean disproofs.
+**Status.** The example has a negative answer. Boon Suan Ho constructs a
+mean-zero $L^2$ function and a lacunary sequence for which the sums divided
+by $N\sqrt{\log\log N}$ have infinite positive limsup almost everywhere.
+Quas and Wierdl's 2004 preprint states results that give the universal
+bound $o(N\sqrt{\log N})$ and counterexamples to every prescribed
+smaller scale. Mira Leung and Sigurd Høystad claim Lean disproofs.
 
 **Source.** [erdosproblems.com/995](https://www.erdosproblems.com/995), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #995,
@@ -71,6 +72,14 @@ of 15 December 2026 lists a formalization of Erdős's 1949 lower estimate.
 
 ## Current assessment
 
+[[problems/discrepancy/E0995/claims/2026_04_20_ho|Ho's construction]]
+(arXiv:2604.18535v2, Theorem 1.6 at $p=2$) uses a single mean-zero
+function and a sequence with successive ratios at least two. On one set
+of full measure the sums divided by $N(\log N)^{1/2-\varepsilon}$ have
+limsup $+\infty$ for every $\varepsilon>0$.
+Taking $\varepsilon=1/4$ answers the displayed question since
+$(\log N)^{1/4}/\sqrt{\log\log N}\to\infty$.
+
 [[problems/discrepancy/E0995/claims/2004_08_31_quas_wierdl|Quas and Wierdl's Theorem B(2)]]
 allows any aperiodic measure-preserving map at times $2^j$. For the
 doubling map, those iterates give the lacunary dilates $2^{2^j}$.
@@ -86,18 +95,15 @@ $t^{-1/2}$. The sum of the absolute values is $o(2^t\sqrt t)$ almost
 everywhere. For $2^{t-1}<N\le2^t$ this gives $o(N\sqrt{\log N})$
 by monotonicity. The lower example can depend on the smaller scale.
 
-[[problems/discrepancy/E0995/claims/2026_04_20_ho|Ho's construction]]
-uses a single mean-zero function and a sequence with successive ratios
-at least two. Almost everywhere, the positive limsup after division by
-$N(\log N)^{1/2-\varepsilon}$ is infinite for every $\varepsilon>0$.
-Taking $\varepsilon=1/4$ suffices for the displayed question.
-
 The [independent examination](claims/evidence/verify/ho_theorem_1_6/report.md)
 and [passing grade](claims/evidence/verify/ho_theorem_1_6/grading.md)
-cover Ho's $p=2$ construction and this consequence. The reading on
-2026-12-20 covered the Quas--Wierdl preprint statements, Koch's Theorem 1,
-the Lean statements above and Niedzielski's abstract. It included no
-journal comparison or Lean replay.
+cover only Ho's $p=2$ construction and its disproof of the example.
+The grader found that processing full PDF text layers to locate the
+reviewed passages did not affect independence. The reviewer saw no
+neighboring mathematical passages.
+The reading on 2026-12-20 covered the Quas--Wierdl preprint statements,
+Koch's Theorem 1, the Lean statements above and Niedzielski's abstract.
+It included no journal comparison or Lean replay.
 
 ## Known Results
 

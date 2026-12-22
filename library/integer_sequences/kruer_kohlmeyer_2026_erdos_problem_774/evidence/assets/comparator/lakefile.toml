@@ -1,0 +1,36 @@
+name = "Problem774"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0-rc2"
+
+[[lean_lib]]
+name = "FormalConjecturesUtil"
+globs = ["FormalConjecturesUtil.+"]
+
+[[lean_lib]]
+name = "FormalConjectures"
+globs = ["FormalConjectures.+"]
+
+[lean_lib.leanOptions]
+warn.sorry = false
+weak.google.answer = "always_true"
+
+[[lean_lib]]
+name = "TaskSupport"
+
+[lean_lib.leanOptions]
+warn.sorry = false
+weak.google.answer = "always_true"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[lean_lib.leanOptions]
+weak.google.answer = "always_true"
+Elab.async = false

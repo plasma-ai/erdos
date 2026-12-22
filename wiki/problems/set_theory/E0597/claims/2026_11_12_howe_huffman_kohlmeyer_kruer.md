@@ -2,16 +2,19 @@
 name: problems/set_theory/E0597/claims/2026_11_12_howe_huffman_kohlmeyer_kruer
 title: An uncountable counterexample and independence for finite graphs
 desc: |
-  Howe, Huffman, Kohlmeyer and Kruer claim a ZFC disproof for uncountable
-  targets and independence from ZFC for the finite question.
+  Howe, Huffman, Kohlmeyer and Kruer give a ZFC counterexample and,
+  assuming ZFC is consistent, prove independence both for the universal
+  finite assertion and for one fixed finite graph.
 authors:
 - Will Howe
 - Grant Huffman
 - Jensen Kohlmeyer
 - Liam Kruer
-status: claimed
+status: accepted
 claim: answered
 scope: full
+evidence:
+- reviewed
 published: 2026-11-12
 submitted: null
 links:
@@ -28,7 +31,7 @@ links:
   kind: preprint
   date: 2026-11-21
 created: 2026-12-20T02:33:13Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 ***
@@ -49,8 +52,38 @@ relation.
 uses the continuum hypothesis for the negative finite case and Martin's
 axiom for $\aleph_1$ dense sets for the positive one.
 [[../library/set_theory/howe_et_al_2026_erdos_problem_597_finite_target_independence/corollary_1_3|Corollary 1.3]]
-combines the two cases. These statements were read, without verifying the
-proofs.
+combines the two cases assuming consistency of ZFC. No native claim is
+used.
+
+The positive implication uses
+[[../library/set_theory/baumgartner_1989_remarks_partition_ordinals/main_theorem|Baumgartner's partition theorem]]
+for $\omega_1\omega$ and every natural $n$, as stated in Chen, Garti
+and Weinert, arXiv:1801.00238v1, p. 5, with [989Ba] identified on
+p. 25. The original chapter and the label Theorem 3.5(a) cited in §7
+were unavailable for checking. Neeman's Math 223S notes, Spring 2011,
+pp. 16, 26 and 29, supply the two relative consistency implications
+and the definition of Martin's axiom for unrestricted posets with
+the countable chain condition.
+
+**Acceptance.** Plasma AI accepted the written proof on 22 December 2026
+UTC. An independent mathematical reviewer (GPT-6) found
+**refutation-failed** for all five conclusions in the
+[[problems/set_theory/E0597/claims/evidence/verify/whole_claim/report|whole-claim review]].
+A distinct mathematical grader (GPT-6) upheld every verdict and
+[[problems/set_theory/E0597/claims/evidence/verify/whole_claim/grade|graded each conclusion]]
+**PASS**. They worked in separate fresh contexts, with no excluded
+exposure reported. The
+[[problems/set_theory/E0597/claims/evidence/verify/whole_claim/_index|review record]]
+identifies the 12 November TeX source and the excerpts checked. The
+external proofs and any formalizations are outside this acceptance.
+
+The review covers the ZFC counterexample, failure for a fixed finite
+$K_4$-free graph $H_0$ under the continuum hypothesis, success for
+every finite graph under $\mathrm{MA}_{\aleph_1}$ and, relative to
+consistency of ZFC, independence of the universal finite assertion
+and the assertion for $H_0$ separately. The reviewer gives a finite
+bound in the ordering argument that lets one choose $H_0$ in ZFC
+before assuming the continuum hypothesis.
 
 **Formalization.** The authors' Lean entry points are
 `unrestricted_clause_false` and `finite_clause_independent` in
@@ -69,7 +102,7 @@ attributes that proof to Cameron Lyons. Its first public date is unclear.
 links the manuscript and formalization and describes both conclusions.
 The Hexagon record dates version 1 to 21 November.
 
-**Standing.** The
+**Authors' checks.** The
 [authors' verification report](https://github.com/Ghuffy1/erdos-597/blob/e7b37b80fd6d630aca52a22534276877444086b9/verification/report.md)
 describes their own checks and an internal AI-assisted comparison of
 statements. The paper is unrefereed and the formalization has not been

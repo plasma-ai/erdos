@@ -2,11 +2,11 @@
 name: extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_643
 title: The asymptotic forcing threshold for repeated disjoint unions
 desc: |
-  Leung's Lean formalization states the asymptotic for the forcing
+  Leung's Lean formalization proves the asymptotic for the forcing
   threshold for every fixed positive uniformity, including the
   coefficient one for all uniformities at least three.
 created: 2026-12-20T02:30:32Z
-updated: 2026-12-20T02:30:32Z
+updated: 2026-12-22T00:51:15Z
 ---
 
 ***
@@ -43,13 +43,18 @@ and Huang, Ma and Yang for the larger uniformities. The triple argument
 uses discharging, and the last range uses local star estimates and a
 deletion lemma. Leung makes no priority claim.
 
-**Read status.** Claims checked on 2026-12-20 in `Challenge.lean`,
-`Solution.lean` and `Erdos643PartsI/Defs.lean`. The final case split and
-the upper bound statement in `Rank3Sec4.lean` were read. The metadata
-describe a self-assessment. No proof was built or replayed here.
+**Read status.** Proof verified for `Erdos643.erdos_643.parts.i` by
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/replay_receipt_2|kernel replay]]
+and a
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/statement_fidelity/erdos_643/report|statement review]]
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/statement_fidelity/erdos_643/grade|graded independently]]
+on 2026-12-22. The final case split, the definitions and the upper
+bound statement in `Rank3Sec4.lean` were also read. The reviewed theorem
+gives no uniform error bound as $t$ varies.
 
 ## Bears on
 
 - For [[../wiki/problems/set_systems/E0643/_index|Problem 643]]
-  the last two ranges cover the definite question. For $t\ge4$ the
-  displayed asymptotic does not give the exact maximum.
+  the cases $t=3$ and $t\ge4$ together answer the definite question.
+  The asymptotic gives neither the all-$n$ upper bound for triples nor
+  the exact maximum and extremal families for $t\ge4$.

@@ -2,17 +2,18 @@
 name: problems/distance_problems/E0662
 title: Problem 662
 desc: |
-  Asks whether $n$ points at mutual distance at least $1$ have at most $f(t)$
-  distances at most $t$, where $f(t)$ is the triangular lattice's count. As
-  worded the question is garbled and fails under every counting reading, and a
-  disproof is claimed.
+  Large square grids have more neighbors on average within distance
+  $3/2$ than the unit triangular lattice. They disprove both printed
+  bounds for one-separated planar sets.
 tags:
 - Geometry
 - Distances
+parts: [threshold, final_clause]
 status: claimed
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 662
@@ -35,74 +36,32 @@ equality perhaps only for the triangular lattice?
 In particular, is it true that the number of distances $\leq \sqrt{3}-\epsilon$
 is less than $1$?
 
-**Formulation.** The erdosproblems.com commentary says that this wording,
-essentially verbatim from [Er97e], does not make sense as written; it fixes no
-intended form, and no source supplies one, so the wording stands and the
-standing judges it under each reading. Here $f(t)$ is the number of points of
-the triangular lattice within distance $t$ of a lattice point: $f(t)=6$ for
-$1\le t<\sqrt3$, $f(\sqrt3)=12$, $f(2)=18$ and $f(3)=36$, so the printed
-example $f(3)=18$ is wrong, and $18$ is $f(2)$. "The number of distances
-$d(x_i,x_j)\leq t$" has two readings, and both fail. Counted over pairs, a
-rhombic patch of $m^2$ triangular-lattice points has $3m^2-4m+1$ pairs at
-distance $1$, so for every $t\geq1$ the number of pairs at distance at most
-$t$ exceeds $f(t)$ once $m$ is large. Counted per point, a regular heptagon of
-side $1$ with its center, padded with far-away points to make $n$ as large as
-required, has a point with seven neighbors within distance $t$ for
-$1/(2\sin(\pi/7))<t<\sqrt3$, where $f(t)=6$. The weakest comparison, the
-average number of neighbors $2E_t(X)/n$ of an $n$-point set $X$ against
-$f(t)$, also fails: $m\times m$ patches of the square lattice have average
-degree tending to $8$ at every $t$ in $[\sqrt2,\sqrt3)$, where $f(t)=6$. A
-failure of the average is a failure of both readings, since some point then
-has more than $f(t)$ neighbors. Chojecki's note records the three failures
-(its display (1), Proposition 1 and Theorem 2(c)). The final clause, with
-either count, fails for $0<\epsilon\leq\sqrt3-1$ in any set with a pair at
-distance $1$. The smallest-distinct-distances question under Known Results is
-not a reading: it replaces the threshold $t$ by the rank of a distance
-occurring in the set and divides the count by $n$, neither of which the
-wording does. The stronger conjecture erdosproblems.com quotes from [Er97e],
-which compares the distances below the $n$th lattice distance $t_n$ with
-$f(t_n)$, and the repaired questions under Known Results are variants with their
-own answers.
+**Formulation.** The first two examples count nonzero triangular-lattice
+vectors of length at most $t$, with multiplicity. With this convention
+$f(t)=6$ for $1\le t<\sqrt3$, $f(\sqrt3)=12$, $f(2)=18$ and $f(3)=36$.
+The third example gives the count at radius $2$ in place of $3$.
+For a finite set the three counts considered here are the total number
+of unordered pairs, the number of neighbors at each point and the average
+number of neighbors. Counting distinct numerical lengths would give only
+one length at $t=1$ and two at $t=\sqrt3$ in the triangular lattice.
 
-Bloom's catalog labeled the problem OPEN, and its commentary says the wording,
-essentially verbatim from [Er97e] p. 532, "does not make sense as written;
-there must be at least one typo", invites suggestions about what it intends,
-and calls the stronger shell conjecture it quotes "nonsense interpreted
-literally". The curator has proposed no form, has not replied in the
-discussion thread and has not commented on the proof claim, so no ruling of
-the curator's fixes a Statement for this page to follow, and the label
-describes a question erdosproblems.com does not state. Both claimants report
-that the 1997 print matches the erdosproblems.com wording: Chojecki's note calls
-the erdosproblems.com text essentially verbatim and places the corrupt data (the
-value $f(3)=18$, which is $f(2)$, and the shell list $1,\sqrt3,3,5$, which omits
-$2$ and $\sqrt7$) in Erdős's print, and Snyder's write-up reconstructs 943
-consecutive characters of p. 532 from National Diet Library full-text snippets
-(NDL PID 10996926) and reports the same elements in the same order: the lattice
-and $f(t)$, a separated set, the comparison of its short distances with $f(t)$,
-the equality case, the $\sqrt3-\epsilon$ clause and the shell conjecture. The
-defect is therefore Erdős's own print, which this corpus has not read; the
-claimants' reconstructions are theirs, not a reading of the source here. With no
-form fixed by the curator or by a source, the wording stands and is judged under
-each counting reading, and every reading fails by direct computation (above).
-The page therefore departs from the erdosproblems.com label: following OPEN
-would state as open a wording that is refuted under every reading, and the
-curator has not ruled on any other. The repairs the claimants propose are
-variants with their own answers and are not counted: Chojecki's normalized
-threshold question $M(t)=f(t)$, true for $1\le t<\sqrt2$ and false on
-$[\sqrt2,\sqrt3)$, and Chojecki's two-smallest-distances reading, which the note
-identifies with Vesztergombi's theorem $m_1+m_2\le6n$; Snyder's strict-shell
-conjecture, refuted at squared radius $300$, and Snyder's repaired final clause,
-fewer than $12$ neighbors below $\sqrt3-\epsilon$, which the write-up proves. If
-the curator adopts a form, or [Er97e] is read and prints one that differs from
-the erdosproblems.com wording, the page takes the steps again on that form.
+Bloom's catalog labeled the problem OPEN. The erdosproblems.com commentary
+calls the wording essentially verbatim from [Er97e], p. 532, flags a likely
+typo and invites suggestions. The curator gives no correction. For
+$1\le t<\sqrt3$ the proposed upper bound is six. The last bound, “less
+than $1$,” does not follow from it as “In particular” suggests.
+The proposed repairs under Known Results are separate questions.
 
-**Status.** Claimed.
-[[problems/distance_problems/E0662/claims/2026_04_23_chojecki|Przemek Chojecki]]
-and [[problems/distance_problems/E0662/claims/2026_07_15_snyder|Colin Snyder]]
-claim counterexamples under every counting reading. In particular, Snyder
-claims arbitrarily large examples with more than $126=f(6)$ neighbors on
-average within distance $6$. Bloom's catalog labeled the problem OPEN.
-Its commentary questions the wording and fixes no intended repair.
+**Status.** The main bound fails under all three counts.
+[[problems/distance_problems/E0662/claims/2026_04_23_chojecki|Przemek Chojecki's square grids]]
+have more than six neighbors on average within distance $3/2$ once each
+side has at least six points.
+[[problems/distance_problems/E0662/claims/2026_07_15_snyder|Colin Snyder]]
+also disproves the main bound using an oblique lattice. Even a corner of
+Chojecki's grid has two unit neighbors, so the grid disproves the printed
+last bound for $\epsilon=\sqrt3-3/2$ under all three counts. For every
+$t<\sqrt3$ the grid has at most eight neighbors per point, so it leaves
+open Snyder's proposed bound of fewer than $12$ neighbors.
 
 **Source.** [erdosproblems.com/662](https://www.erdosproblems.com/662), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #662,
@@ -113,28 +72,46 @@ https://www.erdosproblems.com/662.
 - [Er97e] Erdős, Paul, Some of my favourite unsolved problems. Math. Japon.
   (1997), 527-537. The problem is on p. 532. Unread.
 
-**Formalization.** Snyder supplies a Lean archive. The
+**Formalization.** The
 [[../library/distance_problems/snyder_2026_erdos_662_corrected_global_threshold_conjecture/not_global_threshold_conjecture|Lean port by AItoBit]]
-treats the closed-threshold average comparison. The
+of Snyder's proof gives a fixed $t\ge1$ at which arbitrarily large sets
+violate the closed bound on average degree. The theorem leaves $t$
+unspecified and does not answer the last question. The
 [[problems/distance_problems/E0662/claims/2026_07_15_snyder|claim page]]
-records outside checks of both. Neither was replayed here.
+distinguishes the replay of the port from outside checks of Snyder's
+original archive.
 
 ## Current assessment
 
-No source identifies the intended question, and no proposed repair has been
-compared with the complete printed text of [Er97e]. So no source fixes a form
-other than the erdosproblems.com wording, which the page judges as printed.
+For $\sqrt2\le t<\sqrt3$ each unit square in an $m\times m$ grid
+contributes both diagonals to the count $E_t$ of unordered pairs at
+distance at most $t$. No other non-unit pairs qualify.
+Together with the horizontal and vertical edges this gives
+$E_t=2m(m-1)+2(m-1)^2$. Thus $2E_t/m^2=8-12/m+4/m^2>6=f(t)$ for
+every $m\ge6$. These sizes exceed any proposed cutoff. Some point has
+at least the average number of neighbors, and all its incident pairs
+contribute to the total. The strict excess rules out the proposed bound
+regardless of its equality qualification.
 
-The Formulation compares the different counting readings.
-[[problems/distance_problems/E0662/claims/2026_04_23_chojecki|Chojecki's
-note]] claims a disproof under each reading (its display (1), Proposition 1
-and Theorem 2(c)), and
-[[problems/distance_problems/E0662/claims/2026_07_15_snyder|Snyder's
-oblique-lattice counterexample]] would refute the average comparison, and
-with it each reading, at $t=6$. Three results concern variants only.
-They are Chojecki's threshold equality for $1\le t<\sqrt2$, Snyder's
-strict-threshold counterexample and Snyder's positive answer to a repaired
-final clause.
+For the last question, every grid point has at least two unit neighbors
+when $m\ge2$. All three counts therefore exceed one for every
+$0<\epsilon\le\sqrt3-1$ with the printed closed cutoff. For a strict
+cutoff the same argument works for $0<\epsilon<\sqrt3-1$.
+
+[[problems/distance_problems/E0662/claims/2026_04_23_chojecki|Chojecki's note]]
+also gives separate counterexamples for the total and pointwise counts.
+A triangular-lattice rhombus has $3m^2-4m+1$ unit pairs among $m^2$
+points. A regular heptagon of side one with its center gives seven
+neighbors at the center for $1/(2\sin(\pi/7))<t<\sqrt3$. Adding distant
+points preserves this violation.
+
+The intended last bound remains unclear. Chojecki points out that the
+shell list $1,\sqrt3,3,5$ in the erdosproblems.com commentary
+omits $2$ and $\sqrt7$. Snyder reports reconstructing 943 consecutive
+characters of [Er97e], p. 532, from National Diet Library snippets
+(NDL PID 10996926). His reconstruction includes the same comparison,
+equality qualification, last question and stronger shell conjecture.
+The complete printed page has not been checked here.
 
 OpenAI's release of 6 October 2026 claims universal optimality of the
 triangular lattice, with a Lean formalization: at fixed density it minimizes
@@ -168,13 +145,10 @@ are stated separately below.
    \min_{x\ne y\in X}|x-y|\geq1}}\frac{2E_t(X)}{n}.
    $$
 
-   It claims $M(t)=6$ for $1\leq t<\sqrt2$, and $M(t)\geq8$ for
-   $\sqrt2\leq t<\sqrt3$. The equality is a claim about a repaired threshold
-   question, a variant; the lower bound $M(t)\geq8$ also refutes the
-   Statement (Formulation). The
-   [[problems/distance_problems/E0662/claims/2026_04_23_chojecki|claim page]]
-   records both. The note's assertion that its interpretation is
-   historically definitive is not adopted here.
+   The grid argument proves $M(t)\ge8$ for $\sqrt2\le t<\sqrt3$.
+   The note also claims $M(t)=6$ for $1\le t<\sqrt2$. This equality
+   concerns the proposed repair $M(t)=f(t)$ and relies on the upper
+   bound discussed below.
 
 2. **Smallest distinct distances.** Let $d_1<d_2<\cdots$ be the distinct
    distances of an $n$-point set, and let $m_i$ count unordered pairs at
@@ -203,31 +177,29 @@ are stated separately below.
    reports refinements depending on the ratio of the two smallest distances.
    Only its abstract is cited; its theorems and proofs are not compiled.
 
-The threshold note's proof is not independently certified here. In
-particular, its Lemma 3 proof (p. 3 of the linked PDF) introduces a
-restriction on the projections of two vertices of a convex quadrilateral
-that is not justified by its stated hypotheses; that argument requires
-review before adoption. No replacement proof is supplied here. The gap
-touches only the upper bound $M(t)\le6$; display (1), Proposition 1 and the
-square-lattice bound of Theorem 2(c), which refute the Statement, are direct
-computations.
+The proof of Lemma 3 on p. 3 of Chojecki's note assumes without
+justification that the projections of $B$ and $D$ onto the line $AC$
+lie on the segment $AC$. The gap affects the proposed upper bound
+$M(t)\le6$ for $1\le t<\sqrt2$. The three counterexamples use only
+display (1), Proposition 1 and the square-grid calculation in Theorem 2(c).
 
 The [public discussion](https://www.erdosproblems.com/forum/thread/662)
-records Przemek Chojecki's announcement of 23 April 2026 of this note, which
-Chojecki writes was obtained with GPT-5.4 Pro. Nat Sothanaphan's reply
+records Przemek Chojecki's announcement of 23 April 2026. He credits
+GPT-5.4 Pro with a literature search. Nat Sothanaphan's reply
 reports that an automated check raised a mathematical issue and objections to
 its historical presentation. These comments do not establish acceptance of
 either repair.
 
-On 15 July 2026, Colin Snyder submitted a claim with oblique-lattice
-patches: a one-separated lattice with more points than the triangular lattice
-within radius $6$, and a $365\times365$ patch $X$ of it with
-$2E_6(X)>126|X|$ for the normalized closed-threshold comparison, with a
-strict-threshold counterexample and a repaired final clause beside it. The
-[[problems/distance_problems/E0662/claims/2026_07_15_snyder|claim page]]
-records the claim, its Lean archive, the audit by firesh and the port
-by AItoBit. The latter uses the average comparison $2E_t(X)\le f(t)|X|$.
-The strict-threshold counterexample and repaired final clause are variants.
+In his
+[[problems/distance_problems/E0662/claims/2026_07_15_snyder|submission of 15 July 2026]],
+Snyder reports a $365\times365$ oblique-lattice patch $X$ with
+$2E_6(X)>126|X|$. The proof in the Lean port uses separated copies
+of this patch. Snyder further claims a counterexample at squared radius
+$300$ to the stronger conjecture comparing distances strictly below
+the $n$th lattice distance $t_n$ with $f(t_n)$, and a positive answer
+to a repaired last question asking for fewer than $12$ neighbors below
+$\sqrt3-\epsilon$. Neither variant follows from the registered statement.
+Snyder's answer to the repaired last question remains unverified here.
 
 <!-- BEGIN problem library links -->
 

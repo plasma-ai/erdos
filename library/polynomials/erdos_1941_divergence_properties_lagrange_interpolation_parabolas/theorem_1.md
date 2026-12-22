@@ -2,11 +2,10 @@
 name: polynomials/erdos_1941_divergence_properties_lagrange_interpolation_parabolas/theorem_1
 title: "Theorem 1 (p. 311): divergence to infinity at cos(p pi/q) with p and q odd"
 desc: |
-  Erdős's theorem that at a point x_0 = cos(p pi/q) with p and q odd some
-  continuous function has Lagrange interpolation polynomials at the Chebyshev
-  nodes tending to infinity at x_0.
+  Erdős states signed divergence at cos(p pi/q) with p and q odd.
+  His 1943 correction identifies an error and gives absolute divergence.
 created: 2026-10-08T17:47:40Z
-updated: 2026-10-08T17:47:40Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 ***
@@ -41,11 +40,13 @@ $f(x)$ such that $L_n(f(x_0))\to\infty$."
 states, without proof, that in the same way a continuous $f$ can be found for which $L_n(f(x_0))$
 converges to any given value.
 
-The nodes are symmetric about $0$, so the function $f(-x)$ gives divergence
-to infinity at $-x_0=\cos\frac{q-p}{q}\pi$, where the numerator $q-p$ is
-even, for every such $x_0$ inside $(-1,1)$. The paper does not state this
-case, and its Theorem 2 as printed contradicts it (see
-[[polynomials/erdos_1941_divergence_properties_lagrange_interpolation_parabolas/theorem_2|Theorem 2]]).
+In the
+[[polynomials/erdos_1943_corrections_two_papers/theorem|1943 correction]]
+Erdős disavows the proof and states $|L_n(f(x_0))|\to\infty$. Symmetry
+of the nodes gives this absolute divergence for $f(-x)$ at
+$-x_0=\cos\frac{q-p}{q}\pi$, where the numerator $q-p$ is even.
+This already contradicts the printed
+[[polynomials/erdos_1941_divergence_properties_lagrange_interpolation_parabolas/theorem_2|Theorem 2]].
 
 ## Proof pointer
 
@@ -60,10 +61,10 @@ $0$ and $x_0$, and Lemma 5 (pp. 310--311) gives
 $\sum_{(2k-1,n)=1}|l_k^{(n)}(x_0)|>c_6\log n/\log\log n$, by a sieve count.
 The function is $f=\sum_{n\ge n_0}f_n/\sqrt{\log n}$, where $f_n$ is a
 narrow piecewise linear spike at each node $x_k^{(n)}$ with
-$(2k-1,n)=1$, of value the sign of $l_k^{(n)}(x_0)$. Lemma 1 makes the
-spikes of different orders disjoint enough for uniform convergence and for
-the later terms to vanish at the nodes of order $n$; the earlier terms are
-controlled by Lemma 3 and the $n$-th term by Lemma 5.
+$(2k-1,n)=1$, of value the sign of $l_k^{(n)}(x_0)$. The argument uses
+the faulty Lemma 1 to separate the spikes and make later terms vanish at
+the nodes of order $n$. It uses Lemma 3 to bound earlier terms and Lemma 5
+for the $n$-th term.
 
 ## Read depth
 
@@ -75,9 +76,8 @@ followed. The proof was not checked line by line.
 
 - [[../wiki/problems/polynomials/E1151/_index|Problem 1151]]: the problem
   page reads its Statement at a fixed $x_0=\cos(\pi p/q)$ with $p,q$ odd,
-  the empty set meaning $\lvert\mathcal{L}^nf(x_0)\rvert\to\infty$. Theorem
-  1 gives a continuous $f$ with $L_n(f(x_0))\to\infty$ at every such point
-  inside $(-1,1)$, the case of the empty set; its proof does not cover the
+  the empty set meaning $\lvert\mathcal{L}^nf(x_0)\rvert\to\infty$. The
+  corrected conclusion suffices. The 1941 argument also fails to cover the
   point $x_0=-1$, where $p/q$ is an odd integer. The remark on p. 313, stated
   without proof, concerns convergence to a single given value; the paper treats no other
   closed set.

@@ -2,17 +2,19 @@
 name: problems/distance_problems/E1207/claims/2026_07_06_lee_pohoata_zhu
 title: Lee, Pohoata and Zhu's Minkowski grid construction
 desc: |
-  An arXiv preprint by Lee, Pohoata and Zhu claims a construction of $n$ points
-  in the plane in which every subset of at least $n^{1-\delta}$ points contains
-  an isosceles triangle, so that $P_2(n)<n^{1-c}$ for some $c>0$.
+  Lee, Pohoata and Zhu prove $P_2(n)<n^{1-c}$ for some absolute $c>0$
+  and all sufficiently large $n$. The forbidden triples include three
+  equally spaced points on a line.
 authors:
 - Sungchul Lee
 - Cosmin Pohoata
 - Daniel G. Zhu
-status: claimed
+status: accepted
 claim: proved
 scope: partial
 settles: [planar_saving]
+evidence:
+- reviewed
 published: 2026-07-06
 submitted: null
 links:
@@ -23,41 +25,66 @@ links:
   kind: discussion
   date: 2026-09-07
 created: 2026-10-07T20:00:46Z
-updated: 2026-10-07T20:00:46Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 ***
 
-**Claim.** Theorem 2 of Lee, Pohoata and Zhu gives an absolute constant
-$\delta>0$ and, for every positive integer $n$, a set $P$ of $n$ points in
-$\mathbb{R}^2$ in which every subset $A\subseteq P$ with $|A|\ge 2$ has some
-distance repeated $\gtrsim |A|^2/n^{1-\delta}$ times. The set is a Minkowski
-grid built from a totally real number field of high degree. Their Corollary
-3(2) deduces that, for all large $n$, every subset of $P$ with at least
-$n^{1-\delta}$ points contains an isosceles triangle. The paper counts three
-equally spaced collinear points as a degenerate isosceles triangle, which
-matches erdosproblems.com's reading of the case $d=1$ as the three-term
-progression problem. Hence $P_2(n)\lesssim n^{1-\delta}$, so $P_2(n)<n^{1-c}$
-for every $0<c<\delta$ and all large $n$. The paper says that this application
-confirms the conjecture of Erdős in [Er80, p. 110].
+**Claim.** There are absolute constants $b>0$ and $0<\delta<1$ such
+that for every positive integer $n$ one can choose a planar set $P$
+of $n$ points with the following property. For every $A\subseteq P$
+of size $m\ge2$, some positive distance occurs on at least
+$bm^2/n^{1-\delta}$ ordered pairs of distinct points of $A$. The
+distance may depend on $A$. For large $n$ the proof takes an arbitrary
+$n$-element subset of a Minkowski grid with at least $n$ points, using
+one real embedding of a totally real number field.
 
-**Covers.** The particular question of
-[[problems/distance_problems/E1207/_index|Problem 1207]], whether
-$P_2(n)<n^{1-c}$ for some constant $c>0$: yes. The estimate of $P_d(n)$ in
-general, including the right exponent for $d=2$, is not settled.
+For all sufficiently large $n$, every subset of this $P$ of size at
+least $n^{1-\delta}$ contains an isosceles triangle, allowing a smaller
+positive $\delta$ if necessary. Three distinct collinear points with
+one the midpoint of the others count as such a triangle. In a subset
+without one, the pairs at any fixed positive distance form a matching,
+so there are at most $2\lfloor m/2\rfloor\le m$ ordered pairs.
+Consequently $P_2(n)\le b^{-1}n^{1-\delta}$ for large $n$, giving
+$P_2(n)<n^{1-c}$ eventually for each fixed $0<c<\delta$.
 
-**Depends on.** No page of this wiki. The paper uses as a black box its
-Proposition 4, a mild strengthening of Proposition 2.3 of Alon, Bloom, Gowers,
-Litt, Sawin, Shankar, Tsimerman, Wang and Wood, Remarks on the disproof of the
-unit distance conjecture (arXiv:2605.20695, 2026), on towers of totally real
-fields; that paper bears on
-[[problems/distance_problems/E0090/_index|Problem 90]].
+**Covers.** This proves the planar power saving, the only definite
+part of [[problems/distance_problems/E1207/_index|Problem 1207]].
+The general estimate for $P_d(n)$ and the sharp planar exponent
+remain open.
 
-**Standing.** Claimed. The result is an arXiv preprint (v1 of 6 July 2026)
-with no journal publication and no Lean proof. The erdosproblems.com remarks,
-edited 7 September 2026, credit the construction to Lee, Pohoata and Zhu,
-assisted by ChatGPT, and say that it answers the main question of Erdős; Bloom's
-catalog still labeled the problem OPEN, and commentary on an open problem is not
-acceptance. The paper's acknowledgment records that ChatGPT helped the first
-author find the related construction of a set in which every subset of at least
-$n^{1/2-\delta}$ points determines a repeated distance.
+**Depends on.** The planar consequence in
+[[../library/distance_problems/lee_pohoata_zhu_2026_minkowski_grid_robustly_many_repeated_distances/corollary_3|Corollary 3(2)]]
+uses the uniform estimate in
+[[../library/distance_problems/lee_pohoata_zhu_2026_minkowski_grid_robustly_many_repeated_distances/theorem_2|Theorem 2]].
+The construction uses the tower of
+[[../library/distance_problems/lee_pohoata_zhu_2026_minkowski_grid_robustly_many_repeated_distances/proposition_4|Proposition 4]],
+the box bounds of
+[[../library/distance_problems/lee_pohoata_zhu_2026_minkowski_grid_robustly_many_repeated_distances/lemma_5|Lemma 5]]
+and the estimate for overlapping congruence conditions in
+[[../library/distance_problems/lee_pohoata_zhu_2026_minkowski_grid_robustly_many_repeated_distances/lemma_6|Lemma 6]].
+
+**Acceptance.** Plasma AI accepted the written proof in
+[arXiv:2607.05374v1](https://arxiv.org/abs/2607.05374v1) on
+22 December 2026 UTC. An independent mathematical reviewer (GPT-6)
+returned **refutation-failed** in the
+[[problems/distance_problems/E1207/claims/evidence/verify/whole_claim/report|report]].
+A separate mathematical grader (GPT-6) gave the review a
+[[problems/distance_problems/E1207/claims/evidence/verify/whole_claim/grade|grade]]
+of **PASS**. Both worked in fresh contexts. The review covers all
+five results above, with the real place required to split separately
+from the finite ramification set. It verifies the common splitting
+condition through the entire tower and extends the cited box argument
+to $0\le X<1$. It checks the external relation bound, filtration
+openness and positivity criterion at statement level. It excludes
+the other parts of Corollary 3, the variant excluding collinear
+triples and any formalization.
+
+**Attribution.** Croot, Mao, Pohoata, Sheffer and Yip announced the
+power saving in [arXiv:2606.17487v2](https://arxiv.org/abs/2606.17487v2),
+p. 35, (18), and deferred its proof. This claim concerns the uniform
+construction in the joint paper of 6 July 2026. Page 3 attributes the
+question to Erdős [Er80, p. 110]. Page 4 credits ChatGPT with helping
+Lee discover the related construction for subsets with a repeated
+distance. The erdosproblems.com remark of 7 September 2026 credits
+Lee, Pohoata and Zhu, assisted by ChatGPT, with the planar answer.

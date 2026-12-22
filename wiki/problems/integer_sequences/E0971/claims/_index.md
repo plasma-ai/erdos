@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 971, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T07:23:56Z
-updated: 2026-10-14T01:26:14Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # problems/integer_sequences/E0971/claims
@@ -20,9 +20,8 @@ a positive proportion of reduced classes have least prime above
 $(1+c)\phi(q)\log q$, using second and third moments of primes in classes. It
 has not been reviewed.
 
-[[problems/integer_sequences/E0971/claims/2026_09_28_li|2026_09_28_li]]: Shisheng Li's Lean 4 development of September 2026, found with GPT-6 and
-formalized with Claude, proves the formal-conjectures statement of Problem 971
-by a moment argument. It was announced in the erdosproblems.com thread and is
-unreviewed.
+[[problems/integer_sequences/E0971/claims/2026_09_28_li|2026_09_28_li]]: Shisheng Li's Lean proof gives fixed $c,C>0$ such that every
+sufficiently large modulus $d$ has at least $C\phi(d)$ reduced
+classes with least prime greater than $(1+c)\phi(d)\log d$.
 
 ***

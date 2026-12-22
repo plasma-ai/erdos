@@ -2,15 +2,17 @@
 name: problems/additive_bases/E0345
 title: Problem 345
 desc: |
-  Asks whether infinitely many $k$ make the completeness threshold of the $k$th
-  powers larger than that of the $(k+1)$th powers, $T(n^k)>T(n^{k+1})$.
+  Howe, Huffman, Kohlmeyer and Kruer prove that the completeness
+  threshold for sums of distinct positive powers decreases strictly
+  from degree $k$ to $k+1$ for infinitely many $k$.
 tags:
 - Number theory
 - Complete sequences
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T05:01:40Z
 ---
 
 # Problem 345
@@ -33,8 +35,8 @@ $$
 
 Is it true that there are infinitely many $k$ such that $T(n^k)>T(n^{k+1})$?
 
-**Status.** Howe, Huffman, Kohlmeyer and Kruer
-[[problems/additive_bases/E0345/claims/2026_11_10_howe_et_al|claim infinitely many strict decreases]]
+**Status.** Yes. Howe, Huffman, Kohlmeyer and Kruer
+[[problems/additive_bases/E0345/claims/2026_11_10_howe_et_al|prove infinitely many strict decreases]]
 by comparing upper and lower bounds at different degrees.
 
 **Source.** [erdosproblems.com/345](https://www.erdosproblems.com/345), accessed
@@ -53,18 +55,31 @@ states the infinitude of strict drops between least thresholds.
 
 ## Current assessment
 
-Write $T(k)=T(\{1^k,2^k,\ldots\})$. In
-[[../library/additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/theorem_1_1|Theorem 1.1]]
-Howe, Huffman, Kohlmeyer and Kruer claim that for arbitrarily large $j$,
-some $k$ with $j\le k<4j$ satisfies $T(k)<T(j)$. This forces a decrease at
-one of the intervening steps. Their lower bound uses primes $p$ with
-$p-1\mid j-1$, so $b^j\equiv b\pmod p$ for every integer $b$. Their upper
-bound uses intervals of subset sums at selected degrees in each sufficiently
-large dyadic interval.
+Write $T_k=T(k)=T(\{1^k,2^k,\ldots\})$. The empty sum gives $T_1=0$.
+For $k\ge2$ the integer $2$ is missing, and $T_k$ is one more than the
+largest missing integer. Every sum uses a finite set of distinct bases.
 
-This assessment covers the manuscript, the prize submission and the Lean
-statement as of 20 December 2026. It includes no independent proof check,
-Lean replay or comprehensive literature search.
+In
+[[../library/additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/theorem_1_1|Theorem 1.1]]
+Howe, Huffman, Kohlmeyer and Kruer compare two estimates. Put
+$L(x)=\log x/\log\log x$ for $x>e$. For arbitrarily large $j$ they
+obtain $\log T_j\ge j\exp(9L(j)/20)$. For every prime $p$ with
+$p-1\mid j-1$ one has $b^j\equiv b\pmod p$ even when $p\mid b$.
+Taking the product of these primes gives a modulus for which sums
+using only small bases miss a residue. Fan and Pollack's theorem
+provides enough such primes for the lower bound.
+
+In every sufficiently large dyadic interval the authors find a
+degree $k$ with $\log T_k\le(1+o(1))k\exp(2L(k)/5)$. At these degrees
+finite sums from disjoint groups of bases cover an interval long
+enough to overlap its translate by the next power. Repeating this
+extension covers a full tail.
+
+Take the least power of two $Y\ge j$ and choose such a $k$ in
+$[Y,2Y]$. Then $j\le k<4j$ and $L(k)=L(j)+o(1)$. Since
+$9/20-2/5=1/20$, the lower bound at $j$ exceeds the upper bound at
+$k$ for all sufficiently large such $j$. Thus $T_j>T_k$, forcing
+$T_i>T_{i+1}$ somewhere in $[j,k)$. These indices $i$ are unbounded.
 
 ## Known Results
 
@@ -86,8 +101,9 @@ T(2^t)\ge
 \sum_{j=1}^{2^{t+2}-1}(2j-1)^{2^t}-2^{t+2}+1\qquad(t\ge2).
 $$
 
-This lower bound alone gives no comparison with $T(2^t+1)$. The claimed
+This lower bound alone gives no comparison with $T(2^t+1)$. The
 infinitude theorem leaves the location of the decreases unspecified.
+
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -97,5 +113,9 @@ navigation only and do not by themselves record mathematical progress.
 
 - [[../library/additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/_index|howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers]]
 - [[../library/additive_bases/howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers/theorem_1_1|howe_et_al_2026_infinitely_many_decreases_thresholds_sums_distinct_powers / theorem_1_1]]
+- [[../library/analysis/belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial/_index|belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial]]
+- [[../library/analysis/belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial/corollary_1|belov_1996_estimate_free_term_nonnegative_trigonometric_polynomial / corollary_1]]
+- [[../library/integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/_index|fan_2025_maximal_order_shifted_prime_divisor_function]]
+- [[../library/integer_sequences/fan_2025_maximal_order_shifted_prime_divisor_function/theorem_1_1|fan_2025_maximal_order_shifted_prime_divisor_function / theorem_1_1]]
 
 <!-- END problem library links -->

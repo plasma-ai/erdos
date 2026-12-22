@@ -2,13 +2,14 @@
 name: problems/graph_coloring/E0738
 title: Problem 738
 desc: |
-  Asks whether every triangle-free graph of infinite chromatic number contains
-  every tree as an induced subgraph.
+  Every triangle-free graph of infinite chromatic number contains every
+  finite tree as an induced subgraph.
 tags:
 - Graph theory
 - Chromatic number
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -25,11 +26,23 @@ standing derives from it.
 **Statement.** If $G$ has infinite chromatic number and is triangle-free
 (contains no $K_3$) then must $G$ contain every tree as an induced subgraph?
 
-**Status.** Jedrzej Hodor, Freddie Illingworth, Piotr Micek and Raphael
-Steiner
-[[problems/graph_coloring/E0738/claims/2026_12_16_hodor_illingworth_micek_steiner|claim]]
-the finite Gyárfás–Sumner theorem. Its triangle-free case would give
-a positive answer by compactness.
+**Statement (modified).** If $G$ has infinite chromatic number and is
+triangle-free (contains no $K_3$) then must $G$ contain every finite tree
+as an induced subgraph?
+
+**Notes.** erdosproblems.com attributes the question to Gyárfás. The
+[[../library/graph_coloring/scott_2018_survey_chi_boundedness/conjecture_3_1|Gyárfás–Sumner conjecture]]
+concerns finite trees, and the formal-conjectures statement below
+explicitly requires the tree to be finite. Allowing infinite trees would
+give a negative answer. Take the disjoint union of finite triangle-free
+graphs of unbounded chromatic number, for example the iterated Mycielski
+graphs starting from $K_2$. The union has infinite chromatic number but
+all its components are finite.
+
+**Status.** Yes. Jedrzej Hodor, Freddie Illingworth, Piotr Micek and
+Raphael Steiner
+[[problems/graph_coloring/E0738/claims/2026_12_16_hodor_illingworth_micek_steiner|proved the finite Gyárfás–Sumner theorem]].
+Its triangle-free case gives the assertion by de Bruijn–Erdős compactness.
 
 **Source.** [erdosproblems.com/738](https://www.erdosproblems.com/738), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #738,
@@ -37,29 +50,25 @@ https://www.erdosproblems.com/738.
 
 **Formalization.**
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/7424cd74dc8cb7085662442e23285d9fbaa6d8d2/FormalConjectures/ErdosProblems/738.lean)
-states the finite-tree question. Hong Haomiao's
+states the finite-tree question. The four authors' Lean theorem
+[[../library/graph_coloring/hodor_et_al_2026_proof_gyarfas_sumner_conjecture/gyarfas_sumner|GS.gyarfas_sumner]]
+concerns finite hosts. Hong Haomiao's separate
 [[../library/graph_coloring/hong_2026_erdos_problem_738_de_bruijn_erdos_compactness_bridge/erdos_738|Erdos738.erdos_738]]
 imports the finite result and formalizes the compactness argument.
 
 ## Current assessment
 
-Here “tree” means a finite tree, as in the
-[[research/methods/chromatic_threshold_interfaces|compactness formulation]].
-A disjoint union of finite triangle-free graphs of unbounded chromatic
-number has no infinite connected subgraph.
-
-Suppose that $G$ omits a finite tree $T$ as an induced subgraph. Every
+Fix a finite tree $T$. If $G$ omits $T$ as an induced subgraph, every
 finite induced subgraph of $G$ also omits $T$ and has clique number at
-most two. The claimed
-[[../library/graph_coloring/hodor_et_al_2026_proof_gyarfas_sumner_conjecture/gyarfas_sumner|finite theorem]]
-would bound all their chromatic numbers by one number $c(T,2)$. By
-de Bruijn–Erdős compactness, $G$ would then be finitely colorable.
-Conversely, if the finite bound fails, the disjoint union of finite
-counterexamples of unbounded chromatic number omits $T$ by connectedness.
+most two. The finite theorem gives one bound $c(T,2)$ on all their
+chromatic numbers. By de Bruijn–Erdős compactness, $G$ would then have
+a finite coloring, contrary to hypothesis.
 
-The two Lean statements, their Palomar listings and the compactness step
-were read on 20 December 2026. The proof of the finite theorem has not
-been checked here and neither development was built.
+This gives an
+[[research/methods/chromatic_threshold_interfaces|equivalence with the finite bound]]
+for triangle-free graphs. If the bound failed, the disjoint union of
+finite counterexamples of unbounded chromatic number would omit $T$
+because $T$ is connected.
 
 ## Known Results
 

@@ -7,10 +7,10 @@ desc: |
   many factors.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T05:16:48Z
 ---
 
 # Problem 786
@@ -37,11 +37,11 @@ Similarly, can one always find a set $A\subset\{1,\ldots,N\}$ with this property
 of size $\geq (1-o(1))N$?
 
 **Notes.** The erdosproblems.com wording does not say whether a factor may
-repeat within a product, and the two readings have different answers on the
-record: when repetitions are allowed the condition on $A$ is stronger, and
+repeat within a product. When repetitions are allowed the condition
+on $A$ is stronger, and
 [ERS73] answers both questions no (see Formulation); when the factors of each
 product are distinct the condition is weaker, and the erdosproblems.com
-commentary calls both questions open. The erdosproblems.com commentary itself
+commentary called both questions open. The erdosproblems.com commentary itself
 calls the original sources ambiguous on this point. The change inserts "(where
 each product runs over a subset of $A$)" after "$a_i,b_j\in A$", in the words of
 Erdős's definition of property $P$ in [Er80], printed p. 114: "(where each
@@ -85,8 +85,8 @@ reading and kept the problem OPEN until the distinct-factor reading is settled
 ([forum post 4060](https://www.erdosproblems.com/forum/thread/786#post-4060),
 2 February 2026).
 
-**Status.** Claimed: the full claim
-[[problems/integer_sequences/E0786/claims/2026_09_28_li|Li 2026]] asserts
+**Status.** Solved. The [[problems/integer_sequences/E0786/claims/evidence/verify/whole_claim/_index|written evidence]]
+supports [[problems/integer_sequences/E0786/claims/2026_09_28_li|Li's]]
 negative answers to both questions under the distinct-factor reading, the
 Statement (modified). Bloom's catalog labeled the problem OPEN (page last edited
 11 April 2026; proof-claim tab accessed 2026-10-06). That label describes the
@@ -96,8 +96,8 @@ posted on arXiv the same day (2609.37471v1). It is declared as produced with
 GPT-6 Astra and GPT-5.6 Sol (OpenAI) and Claude (Anthropic). The partial claim
 [[problems/integer_sequences/E0786/claims/2026_09_06_gessel|Gessel 2026]] of 6
 September 2026 asserts the density bound $7/8$ for the first question under the
-same reading. erdosproblems.com has not acted on either claim, and neither has a
-referee or named reviewer. No Lean development of either has been built or
+same reading. The review covers Li's written proof only.
+No Lean development of either has been built or
 audited in this corpus. Ruzsa's negative answers to both questions under the
 distinct-factor reading are reported in [Er80] without a proof or a proof
 citation. The erdosproblems.com commentary suspects that they came from a
@@ -144,8 +144,8 @@ thread (accessed 2026-09-06) and the proof-claim tab (accessed 2026-10-06), with
 the statements in [Er65], [Er73], [Er80], [ERS73] and [GrSo01]. The only
 literature search beyond these sources is an arXiv search for "Erdős" over
 submissions from 25 September 2026, which found the arXiv posting of Li's
-manuscript; no check of the linked Lean developments or proof review is
-recorded. The Statement (modified) takes the distinct-factor reading
+manuscript. The independent review covers the written proof in v1.
+The Statement (modified) takes the distinct-factor reading
 from [Er80], under which the erdosproblems.com commentary treats both questions
 as open; the negative answers under the repetitions-allowed reading come from
 [ERS73] through the transfer the commentary gives and are recorded under
@@ -161,15 +161,16 @@ manuscript is also on arXiv (2609.37471v1, 28 September 2026). The partial claim
 (6 September 2026) bounds the natural density of an admissible set by $7/8$
 and leaves the finite question open. The full claim
 [[problems/integer_sequences/E0786/claims/2026_09_28_li|Li 2026]]
-(28 September 2026) asserts an absolute deficit, $\lvert A\rvert<(1-\eta)N$
-for every admissible $A\subseteq\{1,\ldots,N\}$ and large $N$, and a
-logarithmic density at most $1/2$ for an admissible infinite set. Gessel's
+(28 September 2026) proves an absolute deficit, $\lvert A\rvert<(1-\eta)N$
+for every admissible $A\subseteq\{1,\ldots,N\}$ and large $N$, and an
+upper logarithmic density at most $1/2$ for an admissible infinite set.
+Ordinary logarithmic density need not exist. Gessel's
 note says that Erdős's 1980 survey reports a stronger unpublished negative
 result of Ruzsa in this setting, and Li's note says that the survey reports
 Ruzsa as having shown both answers negative there, with no proof published;
-neither claims priority. The erdosproblems.com label was OPEN, no comment has
-been posted on either claim, and neither manuscript nor either Lean development
-has been reviewed in this corpus.
+neither claims priority. The erdosproblems.com label was OPEN at
+the recorded access date. Gessel's manuscript and both Lean developments
+are outside the written review.
 
 ## Progress
 

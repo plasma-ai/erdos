@@ -6,12 +6,15 @@ desc: |
   most 600.
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T18:25:18Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # primes/maynard_2015_small_gaps_between_primes
 
 [[primes/_index|..]]
+
+[[primes/maynard_2015_small_gaps_between_primes/bombieri_vinogradov|bombieri_vinogradov]]: Maynard invokes the Bombieri–Vinogradov theorem for every
+fixed level of distribution below one half.
 
 [[primes/maynard_2015_small_gaps_between_primes/proposition_4_2|proposition_4_2]]: Maynard's sieve criterion: if the primes have level of distribution theta,
 then for every admissible k-set at least the ceiling of theta M_k / 2 of
@@ -83,6 +86,12 @@ without a separate proof.
 
 **Results.** Pages are the printed pages of arXiv:1311.4600v3.
 
+- The [[primes/maynard_2015_small_gaps_between_primes/bombieri_vinogradov|Bombieri–Vinogradov theorem]]
+  gives (1.3) for every fixed $0<\theta<1/2$ (pp. 1–2).
+  The sieve reconstruction for
+  [[../wiki/problems/arithmetic_functions/E0456/_index|Problem 456]]
+  uses this statement at two separate endpoints. Only the
+  statement and its normalization were checked here.
 - [[primes/maynard_2015_small_gaps_between_primes/theorem_1_1|Theorem 1.1]]
   (p. 2): for every m in N, liminf_n (p_{n+m} - p_n) << m^3 e^{4m}.
 - [[primes/maynard_2015_small_gaps_between_primes/theorem_1_2|Theorem 1.2]]

@@ -8,7 +8,7 @@ desc: |
   maximum modulus tends to infinity; the powers T^eps with eps > 0 fail in
   particular.
 created: 2026-10-08T17:35:02Z
-updated: 2026-10-08T17:35:02Z
+updated: 2026-12-22T02:57:11Z
 ---
 
 ***
@@ -50,9 +50,10 @@ quotient with $\Phi$, and so the one with $\Psi$, tends to zero.
 
 ## Read depth
 
-Claims checked: Problem 1, the lower-envelope reduction on p. 2,
-Corollary 1 on p. 3 and its proof on p. 9 were read clause by clause on
-the page images of the note. Nothing here is independently reviewed.
+Proof verified for Corollary 1. The
+[[../wiki/problems/analysis/E0514/claims/evidence/verify/whole_claim/report|review of 22 December 2026 UTC]]
+checks the lower envelope on p. 2, the statement on p. 3 and its
+deduction on p. 9 from the direct proof of Theorem 1.
 
 ## Dependencies
 

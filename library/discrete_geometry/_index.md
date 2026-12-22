@@ -3,7 +3,7 @@ name: discrete_geometry
 title: "Discrete and Convex Geometry"
 desc: "Sources filed under Discrete and Convex Geometry, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T05:33:55Z
 ---
 
 # Discrete and Convex Geometry
@@ -639,10 +639,11 @@ sequences.
 collinear triples forces one irreducible cubic to carry a positive
 quadratic number of them when the number of points on a line is bounded.
 
-[[discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/_index|thverg_2026_erdos_101_102_104_588_655_lean/]]: A Lean 4 collection claiming results on distinct distances, lines through
-four or more points, and unit circles through at least three points.
+[[discrete_geometry/thverg_2026_erdos_101_102_104_588_655_lean/_index|thverg_2026_erdos_101_102_104_588_655_lean/]]: Lean 4 proofs of superlinear growth for distances in general position,
+divergence of maximum collinearity for sets with many rich lines, and
+a subquadratic bound on unit circles through at least three points.
 
-[[discrete_geometry/tokengrinder_2026_erdos_588/_index|tokengrinder_2026_erdos_588/]]: For each fixed $k\ge4$, Tokengrinder claims that $n$ points in the real
+[[discrete_geometry/tokengrinder_2026_erdos_588/_index|tokengrinder_2026_erdos_588/]]: For each fixed $k\ge4$, Tokengrinder proves that $n$ points in the real
 plane with no $k+1$ collinear determine $o(n^2)$ lines with exactly $k$
 points, extending Epoch AI's Lean proof for $k=4$.
 
@@ -678,16 +679,22 @@ extraction argument for the E0774 Boolean-moment construction.
 unit-distance graph of girth 5, answering Erdos's question negatively when
 cycles of length 3 and 4 are excluded.
 
-[[discrete_geometry/yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/_index|yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/]]: The Left to Solve contributor yxchen-leo claims that every measurable
-planar set of area greater than $220/3$ contains the vertices of a
-unit-area triangle. The formal Erdős statement takes $74$ as threshold.
+[[discrete_geometry/wrona_2026_erdos_506_reviewer_artifact/_index|wrona_2026_erdos_506_reviewer_artifact/]]: Rafal Wrona proves the minimum number of circles determined by
+$n\ge4$ points that are neither collinear nor concyclic, with
+exceptional values at six, seven and eight points.
+
+[[discrete_geometry/yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/_index|yxchen_leo_2026_unit_area_triangles_sets_area_at_least_74/]]: The Left to Solve contributor yxchen-leo proves that every measurable
+planar set of area at least $74$ contains the vertices of a unit-area
+triangle. The Erdős Lean file claims a stronger bound for sets
+avoiding such a triangle.
 
 [[discrete_geometry/zhang_2025_tiling_triangles_angles/_index|zhang_2025_tiling_triangles_angles/]]: Constructs infinite families of tilings of triangles by congruent triangles
 having a 2 pi/3 angle, and conjectures that their tile counts are the only
 possible ones.
 
-[[discrete_geometry/zhao_2026_jsp_000694_formalization/_index|zhao_2026_jsp_000694_formalization/]]: Qin Zhao's Lean development states the existence of the limit for convex
-subset counts and gives positive lower and finite upper bounds on it.
+[[discrete_geometry/zhao_2026_jsp_000694_formalization/_index|zhao_2026_jsp_000694_formalization/]]: Qin Zhao formalizes the proof of convergence for the normalized
+logarithm of the minimum convex subset count, bounds the positive
+limit and deduces the leading asymptotic for the logarithm.
 
 [[discrete_geometry/zhao_ge_2026_monochromatic_unit_equilateral_triangle_low_dimensional_spheres/_index|zhao_ge_2026_monochromatic_unit_equilateral_triangle_low_dimensional_spheres/]]: Determines the least sphere dimension in which every red–blue coloring of the
 sphere of radius 1/sqrt 2 contains a monochromatic unit equilateral triangle:

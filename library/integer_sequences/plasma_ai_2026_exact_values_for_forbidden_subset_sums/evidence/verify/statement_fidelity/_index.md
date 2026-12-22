@@ -4,7 +4,7 @@ desc: |
   Independent statement-fidelity review of the 14 Problem 361 targets,
   with the grade of record and an independent second grade.
 created: 2026-12-17T10:32:55Z
-updated: 2026-12-21T04:25:52Z
+updated: 2026-12-21T21:30:23Z
 ---
 
 # integer_sequences/plasma_ai_2026_exact_values_for_forbidden_subset_sums/evidence/verify/statement_fidelity
@@ -42,6 +42,14 @@ that decision.
 The report makes no finding on the truth of the statements or the
 proofs of the formulas inside the tables. Neither grade accepts the
 written proof or supplies the separate proof replay receipt.
+
+## The floor in the maximum
+
+The grade of record says that `Nat.floor` gives zero only at nonpositive
+arguments. It also gives zero for $0<x<1$, just as the ordinary floor
+does. For example, at $c=1/2$ and $n=1$ the upper endpoint is zero and
+the interval is empty. Since $cn\ge0$, the two floors agree throughout
+the stated domain. This leaves the grade's conclusion unchanged.
 
 ## Subject custody
 

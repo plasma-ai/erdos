@@ -3,10 +3,10 @@ name: extremal_graph_theory/leung_2026_formal_conjectures_proofs/erdos_573
 title: "Erdos573.erdos_573: the triangle and four-cycle asymptotic"
 desc: |
   Leung's Lean formalization of the construction of Howe, Huffman, Kohlmeyer
-  and Kruer states that the proposed asymptotic fails for graphs of girth at
+  and Kruer proves that the proposed asymptotic fails for graphs of girth at
   least five.
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-21T22:27:08Z
 ---
 
 ***
@@ -31,9 +31,13 @@ of `Erdos573/Asymptotics.lean` to the maximum defined by
 over fields of size $659^{h+1}$. The comparison for $h\ge1$ uses a fixed
 factor $100001/100000$ above the proposed leading term.
 
-**Read status.** Claims checked on 20 December 2026. The definition,
-statement, final reduction, README and closing numerical comparison were
-read. No proof was checked or replayed here.
+**Read status.** Proof verified for `Erdos573.erdos_573` by
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/replay_receipt|kernel replay]]
+and an independently
+[[extremal_graph_theory/leung_2026_formal_conjectures_proofs/evidence/verify/statement_fidelity/erdos_573/grade|graded statement review]]
+on 2026-12-21. The final reduction, README and closing numerical
+comparison were also read. The reviewed theorem gives no particular
+sequence of orders or numerical lower bound on the ratio.
 
 ## Bears on
 

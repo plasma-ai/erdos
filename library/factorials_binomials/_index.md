@@ -3,7 +3,7 @@ name: factorials_binomials
 title: "Factorials and Binomial Coefficients"
 desc: "Sources filed under Factorials and Binomial Coefficients, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-21T04:14:37Z
+updated: 2026-12-22T06:38:41Z
 ---
 
 # Factorials and Binomial Coefficients
@@ -132,11 +132,9 @@ their reduction of Problem 699 to simultaneous base-p carry conditions.
 [[factorials_binomials/grebennikov_2024_sequence/_index|grebennikov_2024_sequence/]]: Shows the factorials 1!,2!,... produce at least (sqrt 2+o(1))sqrt p distinct
 residues mod p, and that seven factorials cover every nonzero class.
 
-[[factorials_binomials/guillabert_2026_crx_erdos_373/_index|guillabert_2026_crx_erdos_373/]]: A Lean 4 repository by M. Guillabert, first commit dated 12 December 2026,
-that states with no hypothesis, in the Formal Conjectures form, that
-n! = a_1!...a_k! with n - 1 > a_1 >= ... >= a_k >= 2 has finitely many
-solutions, from OpenAI's Lean abc theorem in its constant form. Its default
-branch lacks two OpenAI modules the proof imports; read as text, not built.
+[[factorials_binomials/guillabert_2026_crx_erdos_373/_index|guillabert_2026_crx_erdos_373/]]: Max Guillabert's Lean proof uses OpenAI's abc theorem in its constant
+form to show that $n!=a_1!\cdots a_k!$ has only finitely many solutions
+with $n-1>a_1\ge\cdots\ge a_k\ge2$.
 
 [[factorials_binomials/habsieger_2019_explicit_bounds_diophantine_equation/_index|habsieger_2019_explicit_bounds_diophantine_equation/]]: Gives explicit bounds on nontrivial solutions of A!B!=C! and shows that
 (6,7,10) is the only one with B below 10^3000.
@@ -171,6 +169,10 @@ formal-conjectures form of Problem 393, that the least spread f(n) tends to
 infinity, under a hypothesis copying the statement of OpenAI's explicit abc
 bound; a bridge file fills the hypothesis from OpenAI's statement-only
 challenge file, whose proof is sorry. Read at one commit, not built here.
+
+[[factorials_binomials/land_2026_carry_counting_approach_erdos_problem_727/_index|land_2026_carry_counting_approach_erdos_problem_727/]]: Johan Land proves that infinitely many positive integers $n$ satisfy
+$((n+3)!)^2\mid(2n)!$, giving the cases $k=3$ and $k=2$ of Erdős Problem
+727.
 
 [[factorials_binomials/li_2026_erdos_problem_684_at_density_one/_index|li_2026_erdos_problem_684_at_density_one/]]: Determines, for almost all n, when the small-prime part of a binomial
 coefficient first exceeds a power of n, with Gaussian fluctuations.

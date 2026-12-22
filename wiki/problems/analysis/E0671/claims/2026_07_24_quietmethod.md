@@ -2,13 +2,14 @@
 name: problems/analysis/E0671/claims/2026_07_24_quietmethod
 title: "QuietMethod: a re-derivation with k^2+1 samples per stage"
 desc: |
-  An AI-assisted write-up and Lean file by the forum user QuietMethod re-derive
-  the coalescing-node construction of Price's claim. They claim both answers
-  yes, with $k^2+1$ cluster values per stage instead of $k^3+1$.
+  QuietMethod answers both interpolation questions with $k^2+1$
+  cluster values per stage.
 authors: []
-status: claimed
+status: accepted
 claim: proved
 scope: full
+evidence:
+- reviewed
 published: 2026-07-24
 submitted: 2026-07-24
 links:
@@ -28,7 +29,7 @@ links:
   kind: record
   date: 2026-12-03
 created: 2026-10-07T07:28:42Z
-updated: 2026-10-08T02:32:02Z
+updated: 2026-12-22T05:43:40Z
 ---
 
 ***
@@ -93,8 +94,9 @@ used:
 > proof summary, attribution, verification information, and public files:
 > https://quietmethod-erdos671.gintsuta-kobo.chatgpt.site/
 
-**Depends on.** Nothing beyond the cited write-up, which re-derives the
-argument it refines rather than citing it as a premise.
+**Depends on.** The
+[[../library/analysis/quietmethod_2026_square_sample_lagrange_interpolation/theorem|square-sample theorem]]
+includes the construction and does not require Price's claim.
 
 **Dating.** QuietMethod filed the full claim on the erdosproblems.com
 proof-claims tab on 24 July 2026.
@@ -108,8 +110,19 @@ repairs. It is marked unreviewed. The community database proposal of
 3 December 2026 also reports a successful build on version 4.33.1 with
 the same three axioms.
 
-**Standing.** The entry had no comments. The erdosproblems.com page,
-last edited 23 January 2026, labeled the problem OPEN. No refereed
-publication or independent acceptance is recorded. QuietMethod reports
-a build with Lean 4.33.0-rc1 and Mathlib, with only `propext`,
-`Classical.choice` and `Quot.sound`. The file has not been built here.
+QuietMethod reports a build with Lean 4.33.0-rc1 and Mathlib, with only
+`propext`, `Classical.choice` and `Quot.sound`. The file has not been built here.
+
+**Acceptance.** Plasma AI accepted the written proof in
+[QuietMethod’s Japanese manuscript](https://quietmethod-erdos671.gintsuta-kobo.chatgpt.site/erdos-671-square-samples-proof.pdf)
+on 22 December 2026 UTC. An independent mathematical reviewer (GPT-6)
+returned **refutation-failed** in the
+[[problems/analysis/E0671/claims/evidence/verify/whole_claim/report|whole-claim review]].
+A distinct mathematical grader (GPT-6) upheld the verdict and gave the
+[[problems/analysis/E0671/claims/evidence/verify/whole_claim/grade|report a PASS]].
+Both worked in fresh contexts that day. The
+[[problems/analysis/E0671/claims/evidence/verify/whole_claim/_index|review record]]
+covers both questions and the $k^2+1$ sample count. Lemma 2 is
+used only for nonempty families of nondegenerate closed intervals
+inside $(-1,1)$. The reviewer proved the required approximation
+estimate independently. No formal verification is credited here.

@@ -7,8 +7,9 @@ desc: |
   gaps can be at most $n^c$.
 tags:
 - Additive combinatorics
-status: claimed
+status: solved
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
 updated: 2026-12-21T04:32:30Z
 ---
@@ -44,11 +45,12 @@ for every $n\ge1$ or for all sufficiently large $n$. The wording leaves
 this choice open. erdosproblems.com also quotes Erdős (1998) on the
 related property $a_{n+1}/a_n\to1$.
 
-**Status.** Mazur's note claims gaps at most $n^{3+2\sqrt2}$ at every
-index. Howe, Huffman, Kohlmeyer and Kruer claim that the possible gap
-exponents are exactly $c\ge(5+\sqrt{17})/2$ in both readings. They
-also claim that the least exponent in $a_n=O(n^p)$ is $2+2\sqrt2$ and
-that consecutive ratios cannot tend to one.
+**Status.** The exact range is $c\ge(5+\sqrt{17})/2$ for both
+the eventual and the all-index gap inequality.
+[[problems/additive_combinatorics/E0875/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe, Huffman, Kohlmeyer and Kruer]]
+also prove that the least $p$ permitting $a_n=O(n^p)$ is $2+2\sqrt2$.
+No sequence attains both minima. Consecutive ratios cannot tend
+to one.
 
 **Source.** [erdosproblems.com/875](https://www.erdosproblems.com/875),
 accessed 2026-09-18: the problem page (labeled OPEN, with the erdosproblems.com
@@ -179,8 +181,8 @@ and two one-line deductions made on this page.
 - The ratio question. A gap bound $a_{n+1}-a_n\le n^c$ with $c<2$ would give
   $a_{n+1}/a_n\le1+n^c/(n(n+2)/4)\to1$. The
   [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/lemma_2_1|large-gap lemma of Howe et al.]]
-  claims that no such limit is possible. The remark in [Er98] is known
-  here from erdosproblems.com's quotation.
+  rules out this limit. The remark in [Er98] is known here from
+  erdosproblems.com's quotation.
 
 **The thread note.** The note [Ma26] of 7 May 2026 claims an infinite
 admissible sequence with $a_{n+1}-a_n\le n^{3+2\sqrt2}$ for every $n$ and
@@ -199,18 +201,54 @@ $c\ge1$ untouched. The 24
 February 2026 comment's references are the two papers used above and add
 nothing beyond them.
 
-**The sharp exponents.** In
+**The sharp exponents.** Put $c_0=(5+\sqrt{17})/2$,
+$p_*=2+2\sqrt2$ and $\Delta_n=a_{n+1}-a_n$. By
 [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/theorem_1_1|Theorem 1.1 of Howe et al.]],
-the claimed boundary for simultaneous bounds is $p\ge8c/(c-2)^2$ from
-$c=(5+\sqrt{17})/2$ to $c=2+2\sqrt2$, then $p\ge2+2\sqrt2$. The
-authors thus claim that the two least exponents are each attainable
-but cannot be attained together. The paper compares counts of sums
-of a fixed number of terms with large gaps forced by admissibility.
-Its construction controls the cardinalities of equal sums by congruences.
+an infinite admissible sequence with $a_n=O(n^p)$ and
+$\Delta_n=O(n^c)$ exists exactly for the following real pairs.
 
-**Search scope.** The printed statements and selected proof steps of
-[HHKK26] and Chan's two Lean conclusions were read on 2026-12-20 in
-addition to the following sources.
+$$
+c\ge c_0,\qquad
+p\ge\begin{cases}
+8c/(c-2)^2 & c_0\le c\le p_*,\\
+p_* & c\ge p_*.
+\end{cases}
+$$
+
+At $c=c_0$ the least possible $p$ is $c_0+1$. To achieve $p=p_*$
+one needs $c\ge p_*$. For each feasible pair the same sequence can
+satisfy both little-oh bounds and $\Delta_n\le n^c$ at every index,
+including $\Delta_1=1$. Necessity holds even with an arbitrary
+constant in the eventual gap bound.
+
+**Growth.** The largest $\alpha$ for which some admissible sequence
+has $A(x)\gg x^\alpha$ for all large $x$ is
+$1/p_*=(\sqrt2-1)/2$. Indeed, evaluate the counting bound at $x=a_n$
+in one direction and the term bound at $n+1$ when $a_n\le x<a_{n+1}$
+in the other. If “how fast” is read literally, there is no upper
+limit. Choose each new term above both the prescribed target and the
+sum of all earlier terms. The largest term in the symmetric difference
+of any two distinct finite subsets forces their sums apart.
+
+**Individual gaps.** For every infinite admissible sequence,
+$\Delta_j>\frac14\sum_{i\le j-3}a_i$ at infinitely many $j$.
+Moreover $a_n/n^2\to\infty$ and $\Delta_n\to\infty$. The
+[[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/pointwise_growth|construction in §7]]
+attains the minimum lower logarithmic orders $2$ and $0$ for terms
+and gaps on a common subsequence. These are liminf statements. The
+answer leaves finer nonpolynomial rates unspecified.
+
+**Verification.** The
+[[problems/additive_combinatorics/E0875/claims/evidence/verify/whole_claim/_index|independent review and grade]]
+cover the written argument in [HHKK26]. The lower bounds use
+[[../library/integer_sequences/szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_7_1|Szemerédi and Vu's restricted-sum theorem]],
+checked at statement depth in arXiv math/0507539v2. The review verifies
+the application at dimension parameter five. The separate claim [Ma26]
+and the Lean proofs are outside that acceptance.
+
+**Search scope.** The written review of [HHKK26] covers the definitions
+and constants on p. 1 and pp. 2–8. Chan's two Lean conclusions were
+read on 2026-12-20. The earlier search covered the following sources.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab on
   2026-09-18; the community database record; the formal-conjectures
@@ -232,8 +270,7 @@ above.
 **Remaining gaps.** [Er98] is not held. The attribution to Deshouillers
 and Erdős and the remark about $a_{n+1}/a_n\to1$ come from
 erdosproblems.com. The proofs of Théorème 2 and Theorem 1 were checked for
-structure only. The sharp bounds have no independent proof review or
-Lean replay here.
+structure only. No independent Lean replay is recorded here.
 
 ## Known Results
 
@@ -242,8 +279,8 @@ Lean replay here.
 - [[problems/additive_combinatorics/E0875/claims/2026_05_07_mazur|Mazur's note]]
   claims $c=3+2\sqrt2$ at all indices.
 - [[problems/additive_combinatorics/E0875/claims/2026_11_18_howe_huffman_kohlmeyer_kruer|Howe et al.]]
-  claim the exact threshold $(5+\sqrt{17})/2$ and the sharp counting
-  exponent $(\sqrt2-1)/2$.
+  give the exact threshold $(5+\sqrt{17})/2$, the sharp counting
+  exponent $(\sqrt2-1)/2$ and the joint term and gap bounds.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -261,6 +298,7 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/erdos_1991_sommes_de_sous_ensembles/theoreme_2|erdos_1991_sommes_de_sous_ensembles / theoreme_2]]
 - [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/_index|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences]]
 - [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/lemma_2_1|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences / lemma_2_1]]
+- [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/pointwise_growth|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences / pointwise_growth]]
 - [[../library/additive_combinatorics/howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences/theorem_1_1|howe_et_al_2026_sharp_growth_gap_exponents_admissible_sequences / theorem_1_1]]
 
 <!-- END problem library links -->

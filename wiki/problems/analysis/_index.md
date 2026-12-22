@@ -6,7 +6,7 @@ desc: |
   and series, and the few purely probabilistic and topological problems that
   carry no subject co-tag.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-22T04:46:47Z
 ---
 
 # Analysis
@@ -48,10 +48,9 @@ $\binom{n}{\lfloor n/2\rfloor}$ of the signed sums $\sum\epsilon_iz_i$ of $n$
 complex numbers with $\lvert z_i\rvert\geq 1$ can lie in one open disc of radius
 $1$.
 
-[[problems/analysis/E0510/_index|E0510/]]: Asks whether every set $A$ of $N$
-positive integers has some $\theta$ with $\sum_{n\in A}\cos(n\theta)<-cN^{1/2}$,
-for an absolute constant $c>0$. The erdosproblems.com wording, over all
-integers, fails for sets containing $0$.
+[[problems/analysis/E0510/_index|E0510/]]: For each $c>0$ there are arbitrarily
+large finite sets $A$ of positive integers with $\sum_{n\in
+A}\cos(n\theta)>-c\sqrt{|A|}$ for every real $\theta$.
 
 [[problems/analysis/E0511/_index|E0511/]]: Asks whether, for each $c>1$, the set
 where a monic polynomial has modulus below $1$ has $O_c(1)$ connected components
@@ -79,9 +78,8 @@ $\sum a_kz^{n_k}$ of finite order with $n_k/k\to\infty$ has $\limsup\log
 m(r)/\log M(r)=1$, where $m(r)$ and $M(r)$ are its minimum and maximum modulus
 on $\lvert z\rvert=r$.
 
-[[problems/analysis/E0517/_index|E0517/]]: Asks whether an entire power series
-$\sum a_kz^{n_k}$ with $n_k/k\to\infty$ must take every complex value infinitely
-often.
+[[problems/analysis/E0517/_index|E0517/]]: Jordan proved that every entire
+function with Fabry gaps takes every complex value infinitely often.
 
 [[problems/analysis/E0519/_index|E0519/]]: Asks whether complex numbers
 $z_1,\ldots,z_n$ with $z_1=1$ always satisfy $\max_{1\leq k\leq
@@ -147,10 +145,10 @@ n_k\})$ tending to $\int_0^1f$ for almost all $\alpha$.
 the measure of $\{x\in\mathbb{R}:\lvert f(x)\rvert<1\}$ over non-constant monic
 real polynomials $f$ with all roots in $[-1,1]$.
 
-[[problems/analysis/E1040/_index|E1040/]]: Asks whether the least area $\mu(F)$
-of $\{z:\lvert f(z)\rvert<1\}$, over monic $f$ with roots in a closed infinite
-$F\subseteq\mathbb{C}$, is determined by the transfinite diameter of $F$, and
-whether $\mu(F)=0$ when that diameter is $\geq 1$.
+[[problems/analysis/E1040/_index|E1040/]]: Asks whether the infimum $\mu(F)$ of
+areas of $\{z:\lvert f(z)\rvert<1\}$ over monic $f$ with roots in a closed
+infinite $F\subseteq\mathbb{C}$, is determined by the transfinite diameter of
+$F$, and whether $\mu(F)=0$ when that diameter is $\geq 1$.
 
 [[problems/analysis/E1042/_index|E1042/]]: Asks whether $\{z:\lvert
 f(z)\rvert<1\}$ can have $n$ components for monic $f$ of degree $n$ with roots
@@ -192,10 +190,9 @@ guarantees radial paths.
 entire) $f$ has $\limsup_{r\to\infty}n(r,a)/n(r,b)=\infty$ for every $a\neq b$,
 where $n(r,a)$ counts the roots of $f(z)=a$ in $|z|<r$.
 
-[[problems/analysis/E1117/_index|E1117/]]: Asks whether $\limsup\nu(r)=\infty$
-is possible, and whether $\liminf\nu(r)=\infty$ is, where $\nu(r)$ counts the
-points of $|z|=r$ at which a non-monomial entire function attains its maximum
-modulus.
+[[problems/analysis/E1117/_index|E1117/]]: For a nonmonomial entire function the
+number of maximum modulus points on circles can have infinite upper limit, but
+its lower limit is always finite.
 
 [[problems/analysis/E1118/_index|E1118/]]: Asks for the minimum growth rate of a
 non-constant entire $f$ for which $E(c)=\{z:|f(z)|>c\}$ has finite measure, and
@@ -245,9 +242,10 @@ ensures that every nonconstant polynomial $P$ with $P(0)=1$ and all roots on the
 unit circle has a path of length at most $C$ from $0$ to the unit circle lying
 in $\{z:|P(z)|<1\}$ except at $0$.
 
-[[problems/analysis/E1221/_index|E1221/]]: Korsky claims all three
-mean-normalized consecutive-gap divergences. The local tier-1 completion extends
-his approach to repeated points; acceptance of his full claim remains pending.
+[[problems/analysis/E1221/_index|E1221/]]: Korsky's argument with Plasma AI's
+technical completion proves all three mean-normalized consecutive-gap
+divergences for sequences allowing repeated points. The ratio bound is
+$r(\mu_r-1)\ge(\log r)/200$ for all large $r$.
 
 ***
 

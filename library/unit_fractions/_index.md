@@ -3,7 +3,7 @@ name: unit_fractions
 title: "Unit Fractions"
 desc: "Sources filed under Unit Fractions, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-21T04:32:33Z
+updated: 2026-12-22T15:45:14Z
 ---
 
 # Unit Fractions
@@ -52,6 +52,11 @@ sums.
 [[unit_fractions/butler_2015_egyptian_fractions_each_denominator_having_three/_index|butler_2015_egyptian_fractions_each_denominator_having_three/]]: Proves every natural number is a sum of distinct unit fractions whose
 denominators are each a product of three distinct primes.
 
+[[unit_fractions/cambie_2026_separated_intervals_with_reciprocal_sum_one/_index|cambie_2026_separated_intervals_with_reciprocal_sum_one/]]: Cambie, Land and Tang construct any sufficiently large number of
+separated integer intervals with reciprocal sum one. The intervals
+have size two, three or four and all those longer than two come
+from one finite set.
+
 [[unit_fractions/chu_2023_threshold_best_two_term_underapproximation_egyptian/_index|chu_2023_threshold_best_two_term_underapproximation_egyptian/]]: Shows the greedy Egyptian-fraction algorithm gives the unique best two-term
 underapproximation of p/q whenever q+j is divisible by p for some j at most
 3 (except 10/17, where it is best but tied), and that for each larger least
@@ -75,6 +80,15 @@ log x is a sum of distinct unit fractions with denominators at most x.
 with n terms is at most u_n, one less than the n-th Sylvester number, and
 that the least positive value of 1 minus n - 1 unit fractions is 1/u_n,
 attained only at the denominators u_k + 1.
+
+[[unit_fractions/della_pietra_2026_positive_density_improvement_all_length_unit_fraction_free_sets/_index|della_pietra_2026_positive_density_improvement_all_length_unit_fraction_free_sets/]]: Donald Della Pietra constructs sets of integers avoiding reciprocal
+relations of every length with a fixed positive density gain over
+the upper half interval for every sufficiently large order.
+
+[[unit_fractions/della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/_index|della_pietra_2026_positive_density_improvement_over_odd_numbers_erdos_problem_327/]]: Donald Della Pietra constructs sets larger than the odd numbers by
+a positive proportion of the interval with no distinct pair for
+which the sum divides the product. He also recovers Sawin's linear
+bound when the sum must not divide twice the product.
 
 [[unit_fractions/doorn_2024_non_monotonicity_denominator_generalized_harmonic_sums/_index|doorn_2024_non_monotonicity_denominator_generalized_harmonic_sums/]]: Answers an Erdos-Graham question by showing that the reduced denominator of
 a harmonic-type block sum starting at a drops at some later endpoint, the

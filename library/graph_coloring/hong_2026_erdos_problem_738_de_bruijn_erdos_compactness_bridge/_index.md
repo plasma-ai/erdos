@@ -2,11 +2,11 @@
 name: graph_coloring/hong_2026_erdos_problem_738_de_bruijn_erdos_compactness_bridge
 title: "Erdős Problem #738 (JSP-000606): de Bruijn–Erdős Compactness Bridge"
 desc: |
-  Hong's development applies the finite Gyárfás–Sumner claim and coloring
+  Hong's development applies the finite Gyárfás–Sumner theorem and coloring
   compactness to triangle-free graphs of infinite chromatic number.
 license: Apache-2.0
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T02:30:42Z
 ---
 
 # Erdős Problem #738 (JSP-000606): de Bruijn–Erdős Compactness Bridge

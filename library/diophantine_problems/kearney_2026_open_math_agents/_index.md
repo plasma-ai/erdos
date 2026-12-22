@@ -2,31 +2,33 @@
 name: diophantine_problems/kearney_2026_open_math_agents
 title: Steven Kearney's Lean developments on powerful numbers
 desc: |
-  Lean developments claiming bounds on powerful parts of consecutive
-  products and finiteness for powerful neighbors of powers of two and
-  factorials.
+  Kearney proves all three assertions on powerful parts of consecutive
+  products in Lean. He also claims finiteness for powerful neighbors of
+  powers of two and factorials.
 license: Apache-2.0
 created: 2026-12-20T02:40:57Z
-updated: 2026-12-20T02:40:57Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 # Steven Kearney's Lean developments on powerful numbers
 
 [[diophantine_problems/_index|..]]
 
-[[diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_i|erdos_935_parts_i]]: Kearney claims the eventual $n^{2+\varepsilon}$ bound using polynomials
+[[diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_i|erdos_935_parts_i]]: Kearney proves the eventual $n^{2+\varepsilon}$ bound using polynomials
 with prescribed roots and an abc estimate for a fixed difference.
 
 [[diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_ii|erdos_935_parts_ii]]: Kearney adapts Veljjanoski's Lean proof of the infinite limsup for
-every block of at least three consecutive integers.
+every fixed block length of at least three.
 
-[[diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_iii|erdos_935_parts_iii]]: Kearney claims the zero limit for all blocks of at least three factors
+[[diophantine_problems/kearney_2026_open_math_agents/erdos_935_parts_iii|erdos_935_parts_iii]]: Kearney proves the zero limit for each fixed block length of at least three
 by applying abc to three of them and controlling their common primes
 with the rest.
 
 [[diophantine_problems/kearney_2026_open_math_agents/erdos_936|erdos_936]]: Steven Kearney claims eventual failure of powerfulness for both
 neighbors of powers of two and factorials from the finite obstruction
 in OpenAI's Lean development of abc.
+
+[[diophantine_problems/kearney_2026_open_math_agents/evidence/_index|evidence/]]: Lean source, reproduction and review records for Problem 935.
 
 ***
 
@@ -52,14 +54,30 @@ argument applies a finite-obstruction theorem to consecutive integers and
 bounds the radicals of powers of two and factorials. The resulting claims
 about $2^n\pm1$ and $n!\pm1$ give no list of exceptional indices.
 
-**License.** Apache 2.0 as recorded by Palomar and in the #936 package's
-LICENSE and NOTICE, read on 2026-12-20. The #935 package credits the
-adapted source for part (ii) under MIT. No file of this source is held.
+**Held source.** The
+[archive](evidence/assets/erdos_935_formalization.tar.gz) holds the complete
+tree of `steven-khimba/palomar935` at
+`8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25`, dated 14 December 2026.
+It includes Kearney's port of the OpenAI sources from
+[`openai/math`](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI).
+The [replay script](evidence/util/replay.sh) fetches the dependencies and
+checks all three proofs offline.
 
-**Read status.** Claims checked against the #935 release declarations and
-the #936 registry package declarations. The dependency and proof outlines
-were read in the release source and package README. The Lean proofs were
-not verified here.
+**License.** The #935 package's LICENSE and NOTICE, read on 2026-12-22,
+give Apache 2.0 for the project and the OpenAI sources. The NOTICE
+retains the MIT license for Veljjanoski's proof. Palomar and the #936
+package's LICENSE and NOTICE, read on 2026-12-20, give Apache 2.0 for
+that package. Only `palomar935` is held here.
+
+**Read status.** Proof verified for all three #935 targets in the
+registered package. The
+[[diophantine_problems/kearney_2026_open_math_agents/evidence/verify/replay_receipt|kernel replay]]
+and
+[[diophantine_problems/kearney_2026_open_math_agents/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 cover those targets alone. The release statements
+for #935 and the registered statements for #936 were read, along with
+the dependency and proof outlines. Kearney's #936 package was not
+replayed here.
 
 **Bears on.** [[../wiki/problems/diophantine_problems/E0935/_index|#935]]
 and [[../wiki/problems/diophantine_problems/E0936/_index|#936]].

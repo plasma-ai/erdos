@@ -5,7 +5,7 @@ desc: |
   For every modulus N >= 1 and every Dirichlet character chi mod N, primitive
   or not, every zero of L(s, chi) with 0 < Re s < 1 has real part 1/2.
 created: 2026-11-25T05:15:46Z
-updated: 2026-12-04T00:10:42Z
+updated: 2026-12-22T00:41:08Z
 ---
 
 ***
@@ -57,11 +57,10 @@ does not discuss it.
   $L$-functions, and so claims them without hypothesis; its proof was not
   checked here. The problem asks for one prime, so nothing is decided.
 - [[../wiki/problems/diophantine_problems/E0676/_index|Problem 676]]:
-  Zeraoulia's preprint claims that only finitely many integers lack the form
-  $ap^2+b$, under the generalized Riemann hypothesis for Dirichlet
-  $L$-functions, and so claims it without hypothesis, a pending full claim;
-  its derivation is disputed in the erdosproblems.com thread and was not
-  checked here.
+  Zeraoulia invokes the generalized Riemann hypothesis for Dirichlet
+  $L$-functions to bound the exceptions to the form $ap^2+b$.
+  The [[../wiki/problems/diophantine_problems/E0676/claims/2025_09_19_zeraoulia|derivation]]
+  fails even granting the prime estimates. The question remains open.
 - [[../wiki/problems/integer_sequences/E0695/_index|Problem 695]]: Lamzouri,
   Li and Soundararajan's Corollary 1.2, the bound $(\varphi(q)\log q)^2$ for
   the least prime in a reduced residue class modulo $q>3$, proved under the
@@ -102,7 +101,7 @@ does not discuss it.
   Treviño and Trudgian's Theorem 1, proved under the generalized Riemann
   hypothesis, holds unconditionally: every prime $p>2791$ has a prime
   primitive root below $\sqrt p-2$. With a direct check of the odd primes
-  through $2791$ it answers the modified Statement, a pending full claim.
+  through $2791$ it answers the modified Statement.
 
 The row for Problem 770 names a native claim of this corpus. A search of
 2026-11-25 for earlier statements covered the corpus's own library and the

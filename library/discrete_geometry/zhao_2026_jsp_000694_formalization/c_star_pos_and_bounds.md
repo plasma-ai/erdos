@@ -2,10 +2,10 @@
 name: discrete_geometry/zhao_2026_jsp_000694_formalization/c_star_pos_and_bounds
 title: "Erdos838.c_star_pos_and_bounds on the limit"
 desc: |
-  Zhao states that the leading constant for natural logarithms is between
+  Zhao proves that the leading constant for natural logarithms is between
   $1/(8\ln 2)$ and $1/\ln 2$.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T03:53:47Z
 ---
 
 ***
@@ -23,10 +23,14 @@ The development states that $1/(8\ln 2)\le c\le 1/\ln 2$.
 constant divided by $\ln 2$. The proof applies `one_eighth_le_cBin` and
 `cBin_le_one`. The lower estimate uses double counting.
 
-**Read status.** Claims checked against the declaration and its final
-deduction. Neither underlying bound was verified here.
+**Read status.** Proof verified for both bounds. The
+[[discrete_geometry/zhao_2026_jsp_000694_formalization/evidence/verify/replay_receipt|kernel replay]]
+of 22 December 2026 covers the proof of both inequalities. The
+[[discrete_geometry/zhao_2026_jsp_000694_formalization/evidence/verify/statement_fidelity/grade|graded statement review]]
+confirms that they bound the same limit and give $1/8\le c\ln 2\le1$
+in base two.
 
 **Bears on.**
 
 - [[../wiki/problems/discrete_geometry/E0838/_index|#838]]
-  would have a positive limit.
+  has a strictly positive limit by the lower bound.

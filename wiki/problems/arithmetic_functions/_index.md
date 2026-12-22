@@ -7,7 +7,7 @@ desc: |
   factors, the largest prime factor — along with general additive and
   multiplicative functions and perfect, amicable and aliquot-type questions.
 created: 2026-09-04T09:17:27Z
-updated: 2026-11-25T11:43:50Z
+updated: 2026-12-22T07:29:40Z
 ---
 
 # Arithmetic Functions
@@ -50,9 +50,9 @@ such that every $n$ is a sum of two integers with no prime factor larger than
 $f(n)$; open. Erdős asked whether $n^{\epsilon}$ suffices, which is unsettled,
 and whether $n^{1/3}$ does, which Balog's bound answers yes.
 
-[[problems/arithmetic_functions/E0367/_index|E0367/]]: Asks whether, for every
-fixed $k$, the product of the powerful parts of $k$ consecutive integers near
-$n$ is at most about $n^2$.
+[[problems/arithmetic_functions/E0367/_index|E0367/]]: For each fixed $k$ the
+product of the powerful parts of $k$ consecutive integers starting at $n$ is at
+most $n^{2+o(1)}$. The bound $O_k(n^2)$ holds exactly for $k=1,2$.
 
 [[problems/arithmetic_functions/E0368/_index|E0368/]]: Asks how large the
 largest prime factor of $n(n+1)$ is.
@@ -118,10 +118,10 @@ number of distinct prime factors of $m$.
 map $n\mapsto n+\tau(n)$ with $\tau(n)$ the number of divisors, the iterates of
 any two starting integers eventually reach a common value.
 
-[[problems/arithmetic_functions/E0415/_index|E0415/]]: Asks whether the largest
-$k$ such that every ordering pattern of $k$ consecutive values of $\phi$ occurs
-below $n$ is $(c+o(1))\log\log\log n$, and whether the decreasing pattern always
-fails first.
+[[problems/arithmetic_functions/E0415/_index|E0415/]]: The threshold for all
+strict totient patterns satisfies $F(n)=o(\log\log\log n)$. At $826$ a
+decreasing block of length four occurs but an increasing one does not. Tied
+pairs have density zero.
 
 [[problems/arithmetic_functions/E0416/_index|E0416/]]: Asks whether
 $V(2x)/V(x)\to2$, where $V(x)$ counts the totient values up to $x$, and whether
@@ -145,10 +145,9 @@ where $\tau$ counts divisors.
 largest interval $I\subseteq[x,2x]$ on which every $n$ has more than $\log\log
 n$ distinct prime factors.
 
-[[problems/arithmetic_functions/E0456/_index|E0456/]]: Asks three questions
-comparing the least prime $p_n\equiv1\pmod{n}$ with the least $m_n$ such that
-$n\mid\phi(m_n)$. A September 2026 forum claim answers them no, no and yes,
-pending review.
+[[problems/arithmetic_functions/E0456/_index|E0456/]]: David Turturean’s answers
+are no, no and yes. The two minima agree on a set of positive lower density. The
+reconstructed proof gives $\gg X/(\log X)^{55}$ uniqueness primes up to $X$.
 
 [[problems/arithmetic_functions/E0491/_index|E0491/]]: Asks whether an additive
 function whose consecutive differences stay bounded must equal $c'\log n+O(1)$
@@ -187,9 +186,10 @@ whether it is unimodal in $p$ for each fixed $k$.
 $\max_{n\le x}f_{\max}(n)/f_{\min}(n)$, the largest ratio of the largest to the
 smallest $m$ with $\phi(m)=n$ over totient values $n\le x$.
 
-[[problems/arithmetic_functions/E0821/_index|E0821/]]: Asks whether, for every
-$\epsilon>0$, infinitely many $n$ have more than $n^{1-\epsilon}$ integers $m$
-with $\phi(m)=n$. A proof is claimed by the OpenAI release of September 2026.
+[[problems/arithmetic_functions/E0821/_index|E0821/]]: For every $\epsilon>0$,
+infinitely many positive integers $n$ have more than $n^{1-\epsilon}$ preimages
+under Euler's totient function. OpenAI derives this from a count of primes with
+smooth predecessors.
 
 [[problems/arithmetic_functions/E0822/_index|E0822/]]: Asks whether the integers
 of the form $n+\phi(n)$ have positive lower density.
@@ -198,13 +198,10 @@ of the form $n+\phi(n)$ have positive lower density.
 real $\alpha\ge1$, there are pairs $n_k,m_k$ with $\sigma(n_k)=\sigma(m_k)$ and
 $n_k/m_k\to\alpha$, where $\sigma$ is the sum of divisors.
 
-[[problems/arithmetic_functions/E0824/_index|E0824/]]: Asks whether the number
-$h(x)$ of coprime pairs $a<b<x$ with $\sigma(a)=\sigma(b)$ satisfies
-$h(x)>x^{2-o(1)}$. An AI-assisted write-up of August 2026 claims
-$h(x)>x^{\gamma}$ for every $\gamma<13/8$, and a draft of October 2026 claims
-the answer yes under a hypothesis on primes $p$ with $p+1$ free of large prime
-factors. A Lean development of October 2026 claims the answer yes
-unconditionally.
+[[problems/arithmetic_functions/E0824/_index|E0824/]]: The number $h(x)$ of
+coprime pairs $1\le a<b<x$ with equal divisor sums exceeds $x^{2-\varepsilon}$
+for each $\varepsilon>0$ and all sufficiently large $x$. Yao Xu proves the bound
+in Lean.
 
 [[problems/arithmetic_functions/E0825/_index|E0825/]]: Asks whether there is a
 constant $C$ such that every integer $n$ with $\sigma(n)>Cn$ is a sum of
@@ -276,10 +273,9 @@ with $\sigma(n)=kn$ must satisfy $k=o(\log\log n)$.
 $f(n)$ of solutions $k$ of $k\sigma(k)=n$ satisfies $f(n)\le n^{o(1/\log\log
 n)}$, or perhaps even $f(n)\le(\log n)^{O(1)}$.
 
-[[problems/arithmetic_functions/E1061/_index|E1061/]]: Asks whether the number
-of solutions of $\sigma(a)+\sigma(b)=\sigma(a+b)$ with $a+b\le x$ is $\sim cx$
-for some constant $c>0$. Li's preprint of June 2026 claims it exceeds $x(\log
-x)^R$ for every fixed $R>0$, and the claim is pending.
+[[problems/arithmetic_functions/E1061/_index|E1061/]]: Li proves that the number
+of solutions of $\sigma(a)+\sigma(b)=\sigma(a+b)$ with $a+b\le x$ grows faster
+than $x(\log x)^R$ for every fixed $R>0$. This rules out a linear asymptotic.
 
 [[problems/arithmetic_functions/E1064/_index|E1064/]]: Asks whether
 $\phi(n)>\phi(n-\phi(n))$ for almost all $n$ and the reverse inequality holds
@@ -290,13 +286,14 @@ Grytczuk, Luca and Wójtowicz (2001) the second.
 $F(n)$ of distinct prime factors of $p(1)p(2)\cdots p(n)$, with $p$ the
 partition function, tends to infinity, and whether $F(n)>n$ for all large $n$.
 
-[[problems/arithmetic_functions/E1122/_index|E1122/]]: Asks whether an additive
-function $f$ with $f(n+1)<f(n)$ only for a density-zero set of $n$ must be
-$c\log n$ for some real $c$.
+[[problems/arithmetic_functions/E1122/_index|E1122/]]: A real additive function
+whose strict decreases have natural density zero is a nonnegative multiple of
+$\log n$ on every positive integer.
 
-[[problems/arithmetic_functions/E1144/_index|E1144/]]: Asks whether a random
-completely multiplicative function $f$ with values $\pm1$ almost surely has
-$\limsup_{N\to\infty}\sum_{m\le N}f(m)/\sqrt{N}=\infty$.
+[[problems/arithmetic_functions/E1144/_index|E1144/]]: Høystad proved that the
+partial sums of a random completely multiplicative function with independent
+fair signs at the primes almost surely exceed every fixed multiple of $\sqrt N$
+at arbitrarily large cutoffs $N$.
 
 [[problems/arithmetic_functions/E1203/_index|E1203/]]: Asks whether
 $F(n)=\max_k\omega(n+k)\log\log k/\log k$ tends to infinity as $n\to\infty$,

@@ -1,22 +1,16 @@
 ---
 name: ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_5_2
-title: "Theorem 5.2 (claimed): null-blocker compactness, deleting at most a−1 points and splitting the rest into independent classes"
+title: "Theorem 5.2. Null-blocker compactness"
 desc: |
-  The finite null-blocker compactness theorem of an unrefereed 2026 preprint,
-  a tool for its claimed proof of the Problem 550 inequality; recorded as an
-  author's claim, statement checked, proof not read.
+  Approximate intersection bounds allow deletion of at most a−1
+  vertices and a partition avoiding each color's forbidden hyperedges.
 created: 2026-10-08T15:32:02Z
-updated: 2026-10-08T15:32:02Z
+updated: 2026-12-22T05:43:51Z
 ---
 
 ***
 
 ## Statement
-
-This page records a claim: a statement of an arXiv preprint whose proof has
-not been refereed, independently reviewed or read here. The paper names it
-as one of the two theorems it proves itself (p. 2) and formulates it
-independently of Ramsey theory (p. 20).
 
 **Theorem 5.2** (p. 13; the paper's "Null-blocker compactness"). Fix
 integers $q\ge2$, $a\ge1$ and $r_*\ge1$. There is
@@ -45,34 +39,61 @@ $\varepsilon=0$ as its conditions (N1)--(N3), measurable events, hypergraph
 edges only nonempty and finite with no rank bound, and in addition a choice of the partition placing all but finitely many $x$ in a
 class $X_{h(x)}$ with $h(x)$ a coordinate minimizing $\rho_i(x)$.
 
-**Source.** E. Li, *A resolution of Erdős Problem 550 on tree versus complete
-multipartite Ramsey numbers*, arXiv:2606.23659v1 (22 June 2026), Theorem 5.2
-on p. 13 and Theorem 5.1 on pp. 10--11, read on the page images.
+**Source.** [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/_index|Eric Li, v1]],
+Theorem 5.2 on p. 13 and Theorem 5.1 on pp. 10–11.
 
-**Read depth.** Claims checked for the statements of Theorems 5.1 and 5.2,
-read clause by clause on the page images of pp. 2, 10--11 and 13. The
-proofs (pp. 11--16) were not read beyond the outline of p. 16.
+**Read depth.** Proof verified for Theorems 5.1 and 5.2 in the
+[[../wiki/problems/ramsey_theory/E0550/claims/evidence/verify/whole_claim_3/report|combined review]]
+and [[../wiki/problems/ramsey_theory/E0550/claims/evidence/verify/whole_claim_3/grade|independent grade]].
+These proofs in §5 do not use the embedding of §3.
 
-## Proof pointer
+## Proof sketch
 
-By the paper's outline (pp. 13 and 16), the proof is by contradiction from
-a sequence of counterexamples with $\varepsilon_\nu\to0$. When the ground
-sets stay bounded, a limiting finite system satisfies (N1)--(N3) and
-Theorem 5.1 applies to it directly. When they grow, a finite-dimensional
-limit (Lemma 5.3, satisfying (N1) and (N2)), an ordering lemma (Lemma 5.4)
-and shadow hypergraphs (Lemma 5.5) give a limiting system meeting the
-hypotheses of Theorem 5.1, and a finite transfer lemma (Lemma 5.6) brings
-its partition back to the finite systems. The proof on p. 16 cites these
-lemmas as "Theorems 5.3 and 5.4", "Theorem 5.5" and "Theorem 5.6". In the
-proof of Theorem 1.1 the theorem is applied with $r_*=a+b$ (p. 19).
+For the exact theorem, draw one point independently in each
+probability space. By (N2) at most $a-1$ vertices meet all their
+events almost surely. The deficit bound (N1) implies that the
+expected number missing at least two is at most the expected number
+meeting all. In the countable case the minimizing probabilities
+are summable, which controls the tail of this comparison. Choose
+a draw with at most $a-1$ multiple misses and with no null blocker
+realized. Delete the multiple misses. Assign each single miss to
+the missed coordinate and each vertex meeting all events arbitrarily.
+By (N3) this avoids all forbidden edges. Only finitely many vertices
+need depart from their minimizing coordinates, called their homes.
+
+For the finite theorem, suppose there are counterexamples with
+errors tending to zero. At bounded order take a limit with fixed
+hypergraphs. At unbounded order, sort by decreasing minimum event
+probability and pass to limits of the laws and homes on fixed
+prefixes. Summability forces the minimum probability to vanish
+at every position tending to infinity.
+
+An edge of color $i$ threatening transfer of the limiting coloring
+can have diverging positions only with actual home $i$. In a fixed
+blocking coordinate $j\ne i$ each such position misses its event
+with probability tending to zero by (A1). Bounded rank makes the
+sum of those probabilities tend to zero. By (A3) the remaining
+fixed positions have intersection of measure zero in coordinate
+$j$. They form a nonempty edge in the limit, called a shadow.
+Use the exact coloring up to a cutoff covering all deletions and
+departures from home, and actual homes beyond it. A failed transfer
+would give a monochromatic shadow.
+
+This restriction on the shadows matters in §9. For $q=2$, $a=1$
+and $X=[\nu]$, take the first events full and the second empty.
+Let $\{\nu\}$ be the only edge, of color 1. Conditions (A1)–(A3)
+hold with zero error. This edge escapes entirely, but its vertex
+has home 2 and cannot threaten the transferred coloring in the tail.
 
 ## Dependencies
 
-Same paper: Theorem 5.1 and Lemmas 5.3--5.6.
+Theorem 5.1 and Lemmas 5.3–5.6, pp. 10–16. The proof on p. 16
+calls the four lemmas theorems.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0550/_index|Problem 550]]: no direct
-  relation; the theorem is a step in the paper's claimed proof of
-  [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_1_1|Theorem 1.1]],
-  which states the problem's inequality.
+- [[../wiki/problems/ramsey_theory/E0550/_index|Problem 550]].
+  In §8, p. 19, the rank bound $r_*=a+b$ suffices to reassign
+  exceptional vertices while preserving the absence of a red
+  $K_{a,b}$ in each part in the proof of
+  [[ramsey_theory/li_2026_resolution_erdos_problem_550_tree_versus/theorem_1_1|Theorem 1.1]].

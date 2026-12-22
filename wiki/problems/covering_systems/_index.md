@@ -6,7 +6,7 @@ desc: |
   the minimum modulus problem, and the analogous exact coverings of a group by
   cosets.
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-12T00:09:36Z
+updated: 2026-12-22T15:45:11Z
 ---
 
 # Covering Systems
@@ -62,9 +62,9 @@ divisors of $n$ above $1$.
 of integers covered by choosing one congruence class for each modulus in a
 finite set, and whether equal classes minimize the density.
 
-[[problems/covering_systems/E0279/_index|E0279/]]: Asks whether for every
-$k\ge3$ one can choose a class $a_p\pmod{p}$ for each prime $p$ so that every
-large integer is $a_p+tp$ for some prime $p$ and integer $t\ge k$.
+[[problems/covering_systems/E0279/_index|E0279/]]: For each $k\ge3$ one fixed
+choice of least residues $a_p$ modulo the primes represents every sufficiently
+large integer as $a_p+tp$ with $t\ge k$.
 
 [[problems/covering_systems/E0280/_index|E0280/]]: Asks whether, for moduli
 $n_1<n_2<\cdots$ with $n_k>(1+\epsilon)k\log k$ for some $\epsilon>0$ and all
@@ -87,9 +87,9 @@ moduli such that every integer satisfies exactly one of them.
 number, an odd $m$ with $2^km+1$ never prime, has no finite set of primes
 containing a divisor of every $2^km+1$.
 
-[[problems/covering_systems/E1188/_index|E1188/]]: Asks for an estimate of the
-number $F(x)$ of minimal covering systems with distinct moduli in $[1,x]$, where
-minimal means no proper subsystem still covers every integer.
+[[problems/covering_systems/E1188/_index|E1188/]]: The number $F(x)$ of minimal
+distinct covering systems with moduli at most $x$ satisfies $\log\log
+F(x)\sim\log x$.
 
 [[problems/covering_systems/E1189/_index|E1189/]]: Asks about sets of distinct
 moduli that cover the integers for some choice of residues while no proper

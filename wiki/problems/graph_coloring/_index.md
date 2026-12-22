@@ -6,7 +6,7 @@ desc: |
   color-critical graphs, and the interaction of coloring with girth and
   cycles; colorings of the plane and of R^n are filed with discrete geometry.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T03:47:30Z
+updated: 2026-12-22T09:16:05Z
 ---
 
 # Graph Coloring
@@ -32,10 +32,10 @@ $n$.
 $f(n)\to\infty$, some graph of infinite chromatic number has every $n$-vertex
 subgraph made bipartite by deleting at most $f(n)$ edges.
 
-[[problems/graph_coloring/E0075/_index|E0075/]]: Asks whether some graph with
-$\aleph_1$ vertices and chromatic number $\aleph_1$ has, for every $\epsilon>0$
-and all large $n$, an independent set of size $>n^{1-\epsilon}$ in each
-$n$-vertex subgraph, and asks the same for size $\gg n$.
+[[problems/graph_coloring/E0075/_index|E0075/]]: A graph of order and chromatic
+number $\aleph_1$ has independent sets of size at least $n/(2\log_2(3n))$ in
+every subgraph on $n\ge2$ vertices. Existence with a fixed positive fraction is
+independent of ZFC if ZFC is consistent.
 
 [[problems/graph_coloring/E0108/_index|E0108/]]: Asks whether, for every $r\ge
 4$ and $k\ge 2$, large enough chromatic number forces a subgraph of girth $\ge
@@ -82,34 +82,34 @@ $(a,b)$-choosable graph is $(am,bm)$-choosable for every integer $m\ge 1$. A
 graph is $(a,b)$-choosable if, from any lists of $a$ colors, one can choose $b$
 colors per vertex so that adjacent vertices get disjoint sets.
 
-[[problems/graph_coloring/E0640/_index|E0640/]]: Asks whether, for each $k\ge
-3$, large enough chromatic number forces an odd cycle whose vertices span a
-subgraph of chromatic number at least $k$.
+[[problems/graph_coloring/E0640/_index|E0640/]]: Graphs of arbitrarily large
+chromatic number can have every odd cycle span a $3$-colorable graph. Among
+$k\ge3$ only $k=3$ admits the proposed threshold.
 
 [[problems/graph_coloring/E0706/_index|E0706/]]: Asks for an estimate of $L(r)$,
 the largest chromatic number of a graph on finitely many points in
 $\mathbb{R}^2$ whose edges join pairs at one of $r$ prescribed distances, and
 whether $L(r)\le r^{O(1)}$.
 
-[[problems/graph_coloring/E0736/_index|E0736/]]: Asks whether, for every graph
-$G$ of chromatic number $\aleph_1$ and every cardinal $m$, there is a graph of
-chromatic number $m$ all of whose finite subgraphs occur in $G$.
+[[problems/graph_coloring/E0736/_index|E0736/]]: Some graph $G$ of chromatic
+number $\aleph_1$ has the property that every graph whose finite subgraphs occur
+in $G$ has chromatic number at most the continuum. This refutes Taylor's
+conjecture.
 
 [[problems/graph_coloring/E0737/_index|E0737/]]: Asks whether every graph of
 chromatic number $\aleph_1$ has an edge that lies on a cycle of every
 sufficiently large length.
 
-[[problems/graph_coloring/E0738/_index|E0738/]]: Asks whether every
-triangle-free graph of infinite chromatic number contains every tree as an
-induced subgraph.
+[[problems/graph_coloring/E0738/_index|E0738/]]: Every triangle-free graph of
+infinite chromatic number contains every finite tree as an induced subgraph.
 
 [[problems/graph_coloring/E0739/_index|E0739/]]: Asks whether a graph of
 infinite chromatic number $\mathfrak{m}$ must have a subgraph of chromatic
 number $\mathfrak{n}$ for every infinite cardinal $\mathfrak{n}<\mathfrak{m}$.
 
-[[problems/graph_coloring/E0740/_index|E0740/]]: Asks whether a graph of
-infinite chromatic number $\mathfrak{m}$ must contain a subgraph of the same
-chromatic number with no odd cycle of length at most $r$.
+[[problems/graph_coloring/E0740/_index|E0740/]]: Some graph of infinite
+chromatic number has a finite bound $r$ such that every subgraph of the same
+chromatic number contains an odd cycle of length at most $r$.
 
 [[problems/graph_coloring/E0744/_index|E0744/]]: Asks whether $f_k(n)\to\infty$,
 where $f_k(n)$ is the fewest edges whose deletion makes bipartite some
@@ -183,10 +183,8 @@ works for every $r\geq2$.
 
 [[problems/graph_coloring/E0836/_index|E0836/]]: Asks whether an intersecting
 $r$-uniform hypergraph with chromatic number $3$ must have $O(r^2)$ vertices,
-and whether two of its edges must meet in $\gg r$ vertices. Plasma AI's internal
-whole-statement reviews with separate passing grades support the negative
-vertex-count answer and the positive linear-intersection answer under the
-exact-chromatic formulation; both claims await the sign-off of Plasma AI.
+and whether two of its edges must meet in $\gg r$ vertices. Erdős and Lovász
+disprove the vertex bound. Price's argument proves the intersection bound.
 
 [[problems/graph_coloring/E0842/_index|E0842/]]: Asks whether $n$ disjoint
 triangles joined by a Hamiltonian cycle on their $3n$ vertices always give a
@@ -233,10 +231,9 @@ Conjectures.io in September 2026 settles it.
 for $h_3(k)$, the fewest vertices of a triangle-free graph with chromatic number
 $k$, and for a proof that $h_3(k+1)/h_3(k)\to1$.
 
-[[problems/graph_coloring/E1032/_index|E1032/]]: Asks whether, for arbitrarily
-large $n$, some $4$-chromatic critical graph on $n$ vertices has minimum degree
-$\gg n$. Such a graph has chromatic number $4$, and deleting any edge drops it
-to $3$.
+[[problems/graph_coloring/E1032/_index|E1032/]]: Every $4$-chromatic critical
+graph on $n$ vertices has minimum degree at most $112n/\log n$, ruling out
+linear growth.
 
 [[problems/graph_coloring/E1091/_index|E1091/]]: Asks whether every $K_4$-free
 graph with chromatic number $4$ contains an odd cycle with at least two
@@ -250,11 +247,9 @@ edges has chromatic number at most $r+1$.
 [[problems/graph_coloring/E1104/_index|E1104/]]: Asks for an estimate of the
 largest chromatic number of a triangle-free graph on $n$ vertices.
 
-[[problems/graph_coloring/E1156/_index|E1156/]]: Asks whether the chromatic
-number of a random graph on $n$ vertices, each edge present independently with
-probability $1/2$, is almost surely concentrated on boundedly many values, and
-whether it is within a slowly growing $\omega(n)$ of any given $f(n)$ with
-probability below $1/2$.
+[[problems/graph_coloring/E1156/_index|E1156/]]: For the chromatic number of
+$G(n,1/2)$, any fixed number of values carries vanishing probability. So does
+any interval of radius $n^d$ for fixed $0<d<1/4$, uniformly over its center.
 
 ***
 

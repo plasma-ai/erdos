@@ -2,10 +2,9 @@
 name: unit_fractions/astra_2026_no_positive_limiting_exponential_rate_reciprocal_subset_sums_near_one/theorem_1
 title: Theorem 1
 desc: |
-  The preprint rules out a positive finite limit for $-\log\delta(N)/N$ as its
-  main claim.
+  Astra claims that $-\log\delta(N)/N$ has no finite positive limit.
 created: 2026-12-20T02:37:44Z
-updated: 2026-12-20T02:37:44Z
+updated: 2026-12-22T15:17:49Z
 ---
 
 ***
@@ -32,9 +31,20 @@ $D$ of that polynomial. In Section 5 convergence to $c>0$ would give
 $D+1$ distinct values by taking $\eta=c/4$ and equally spaced indices
 in the upper half of a sufficiently long interval.
 
-**Read status.** Claims checked. The statement, grid argument and
-last contradiction were read, as were the definition and final Lean
-declarations. The proof was neither built nor replayed here.
+**Read status.** Proof verified for the deduction in Sections 1–5 from
+[[number_theory/sutherland_2026_verification_alpoge_anonymous_claude/erdos_311_tower_condition_5|the external determinant inequality]]
+at statement depth. The
+[[../wiki/problems/unit_fractions/E0311/claims/evidence/verify/whole_claim/report|review]]
+and [[../wiki/problems/unit_fractions/E0311/claims/evidence/verify/whole_claim/grade|grade]]
+of 22 December 2026 cover the equality of the minima, Lemma 1 under
+the usual rational conventions and the complete exclusion of finite
+positive limits. The
+[[../wiki/problems/unit_fractions/E0311/claims/evidence/verify/rational_specialization/_index|focused review]]
+checks those conventions and the application in Lemma 1. The exclusion
+of positive limits remains conditional on the external inequality.
+The equality of the minima is independent of it. The argument leaves
+convergence to zero and the lower limit undetermined. No formalization
+was built or replayed here.
 
 **Bears on.**
 

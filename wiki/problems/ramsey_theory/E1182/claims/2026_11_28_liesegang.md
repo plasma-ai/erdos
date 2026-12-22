@@ -1,13 +1,15 @@
 ---
 name: problems/ramsey_theory/E1182/claims/2026_11_28_liesegang
-title: Liesegang's Lean proof claim for both edge thresholds
+title: Liesegang's Lean proof for both edge thresholds
 desc: |
-  Liesegang claims a Lean proof that $f(n)=\Theta(n^{3/2}\sqrt{\log n})$
+  Liesegang proves in Lean that $f(n)=\Theta(n^{3/2}\sqrt{\log n})$
   and $F(n)=\Theta(n)$, so $F(n)/n$ does not tend to infinity.
 authors: []
-status: claimed
+status: accepted
 claim: answered
 scope: full
+evidence:
+- formalized
 published: 2026-11-28
 submitted: 2026-11-28
 links:
@@ -24,12 +26,12 @@ links:
   kind: discussion
   date: 2026-11-29
 created: 2026-12-20T02:39:15Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T02:46:57Z
 ---
 
 ***
 
-**Claim.** The account Liesegang claims both orders of magnitude in
+**Claim.** Liesegang proves both orders of magnitude in
 [[problems/ramsey_theory/E1182/_index|Problem 1182]], namely
 $f(n)=\Theta(n^{3/2}\sqrt{\log n})$ and $F(n)=\Theta(n)$. The latter
 rules out $F(n)/n\to\infty$.
@@ -58,10 +60,17 @@ with Palomar on 28 November 2026.
 > estimates proved in Lean. The proofs were produced by an AI system and have
 > not been reviewed by a human.
 
-**Covers.** As for
-[[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Gu's earlier claim]],
-estimates are read as orders of magnitude. The cap $q\le\binom n2$ in
-the formal definition of $F$ affects no asymptotic question.
+**Covers.** All three questions, reading “estimate” as asking for the
+order of magnitude. Each estimate gives upper and lower bounds with
+fixed positive constants for all sufficiently large $n$. Neither gives
+a leading constant. The third conclusion rules out divergence to
+$+\infty$ and leaves convergence to a finite limit undecided.
+
+The cap $q\le\binom n2$ gives $F(1)=0$ and $F(2)=1$ where the uncapped
+maximum would not exist. For $n\ge3$, color the edges of a cycle on
+$2n-1$ vertices red and the remaining pairs blue. There is no red
+triangle and a blue clique has at most $n-1$ vertices. Thus $K_n$ is
+not $3$-good, so the cap is redundant throughout this range.
 
 **Depends on.** The development supplies the
 [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_i|order of the maximum]],
@@ -69,14 +78,40 @@ the
 [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_ii|order of the threshold]]
 and the
 [[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/part_iii|negative answer]].
-Its README credits the strategy for $f(n)$ to the September preprint
-but reports deriving the concentration estimates within Lean.
+The sharp upper order for $f$ is in `parts.i`. The separate
+`variants.f_upper` gives only $O(n^{5/3}(\log n)^{2/3})$.
 
-**Dating.** The public fork and Palomar registration both date from
-28 November 2026. Palomar lists only the handle Liesegang.
+**Attribution.** The README credits the triangle-free process strategy
+to the September preprint in
+[[problems/ramsey_theory/E1182/claims/2026_09_10_gu|Gu's earlier claim]].
+Liesegang proves the required concentration estimates in Lean. The
+registered targets do not include Gu's general bound for graphs of a
+given size. The README credits Claude Fable 5.2 with the proofs, code
+and text and reports no human review of the mathematics.
 
-**Standing.** Claimed. Palomar records a check with nanoda and con-ron
-on 28 November 2026. On 29 November the account raunak2007 reported a
-clean build, the three standard axioms and a statement comparison.
-The README credits Claude Fable 5.2 and reports no human review of the
-mathematics. No build or kernel replay was performed here.
+**Dating.** The proof in the public Formal Conjectures fork, the standalone
+source commit and the Palomar registration all date to 28 November 2026 UTC.
+Both `formalization.yaml` and Palomar give only the handle Liesegang.
+
+**Outside checks.** Palomar records a check with nanoda and con-ron on
+28 November 2026. On 29 November the account raunak2007 reported a
+clean build, the three standard axioms and a comparison with the Formal
+Conjectures statements. Both checks used Lean `v4.35.0-rc2`.
+
+**Acceptance.** Formalized. On 2026-12-22 Plasma AI rebuilt the
+registered source offline on Lean `v4.35.0-rc2`. Comparator accepted
+the three parts and five supporting statements against `Challenge.lean`.
+The
+[[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/evidence/verify/replay_receipt|replay receipt]]
+records the kernel replay of each full dependency closure into an
+empty environment. The only axioms were `propext`, `Classical.choice`
+and `Quot.sound`. All eight target types and their statement closures
+passed comparison.
+
+A fresh GPT-6 reviewer found
+[[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/evidence/verify/statement_fidelity/report|the three statements faithful]]
+to the full answer (**refutation-failed**). A distinct GPT-6 grader
+working in a fresh context
+[[../library/ramsey_theory/liesegang_2026_erdos_problem_1182_lean/evidence/verify/statement_fidelity/grade|passed the review]]
+on 2026-12-22. The review compared the five supporting statements with
+their descriptions in `Challenge.lean`.

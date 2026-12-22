@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "JSP197.Plane",
+  "theorem_names": [
+    "Erdos213.rational_bound",
+    "Erdos213.eventually_impossible",
+    "Erdos213.erdos_213"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

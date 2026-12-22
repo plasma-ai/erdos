@@ -2,23 +2,23 @@
 name: problems/extremal_graph_theory/E1111
 title: Problem 1111
 desc: |
-  Asks whether bounded clique number and large chromatic number force two
-  anticomplete vertex sets, both of large chromatic number. This is the
-  El-Zahar–Erdős problem. Two preprints claim counterexamples for $t=3$
-  and $c=7$.
+  The El-Zahar–Erdős conjecture is false. For some fixed $t,c$, graphs
+  with clique number below $t$ can have arbitrarily large chromatic number
+  while every anticomplete pair has a side of chromatic number below $c$.
 tags:
 - Graph theory
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T02:30:34Z
 ---
 
 # Problem 1111
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E1111/claims/_index|claims/]]: The 4 claim pages of Problem 1111, one per claimant's result; the problem's
+[[problems/extremal_graph_theory/E1111/claims/_index|claims/]]: The 5 claim pages of Problem 1111, one per claimant's result. The problem's
 standing derives from them.
 
 ***
@@ -46,49 +46,21 @@ $t,c\ge1$ and asks for the existence of $d$; the erdosproblems.com remark that
 the case $t\le c$ suffices is the paper's reduction, "for a fixed $n$, an upper
 bound for $f(r,n)$, $r>n$, is given in terms of $f(r,n)$, $r\le n$" (p. 295; the
 bound is Theorem 1), which a thread comment of 16 December 2025 reads as the
-implication from $d(c,c)<\infty$ to $d(t,c)<\infty$ for all $t$. The statement
-is a conjecture. The erdosproblems.com label OPEN predated both disproofs
-claimed below.
+implication from $d(c,c)<\infty$ to $d(t,c)<\infty$ for all $t$.
 
-**Status.**
-[[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|Liu and Meng]]
-and
-[[problems/extremal_graph_theory/E1111/claims/2026_12_14_chen_wang|Chen and Wang]]
-claim that there are triangle-free graphs of arbitrarily large
-chromatic number in which every anticomplete pair has a side
-colorable with six colors. These would disprove the statement for
-$t=3$ and $c=7$. The most recent refereed treatment cited here is
-[[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/problem_1_1|Problem 1.1]]
-of [NSS24] (J. Combin. Theory Ser. B 165 (2024), 211--222; cited in the arXiv v1
-text of March 2023). It restates the statement in erdosproblems.com's letters
-and says "This remains open."
+**Status.** The conjecture is false.
+[[problems/extremal_graph_theory/E1111/claims/2026_12_19_tokengrinder|Tokengrinder's Lean proof]]
+adapts Chenghua Liu and Boning Meng's construction. For some fixed
+positive integers $t,c$, finite graphs with $\omega(G)<t$ can have
+arbitrarily large chromatic number while every anticomplete pair has
+a side of chromatic number below $c$.
 
-Two cases are settled. The case $c=2$ holds for every $t$, through Wagon's
-[[../library/extremal_graph_theory/wagon_1980_bound_chromatic_number_graphs_without_certain_induced_subgraphs/theorem_p345|Theorem]]
-of [Wa80b] (J. Combin. Theory Ser. B 1980, refereed):
-$\chi(G)\le\binom{\omega(G)+1}2$ for graphs with no induced $K_2\cup K_2$. So
-$d(t,2)\le\binom t2+1$, with $d(2,2)=2$, $d(3,2)=4$, $d(4,2)=5$ as [ElEr85]
-reports them. The case $c=3$ holds for every $t$, by
-[[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/corollary_3|Corollary 3]]
-of [ElEr85] (Combinatorica 1985, refereed):
-$d(t,3)\le2\binom{t-1}3+7\binom{t-1}2+t$ for $t>3$. This comes from
-[[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/theorem_2|Theorem 2]],
-$d(3,3)\le8$, and the reduction
-[[../library/extremal_graph_theory/elzahar_1985_existence_two_nonneighboring_subgraphs_graph/theorem_1|Theorem 1]].
-Both cases are recorded as accepted partial claims, on
-[[problems/extremal_graph_theory/E1111/claims/1980_12_01_wagon|Wagon 1980]] and
-[[problems/extremal_graph_theory/E1111/claims/1985_12_01_el_zahar_erdos|El-Zahar and Erdős 1985]].
-
-Neither construction decides the cases $c=4,5,6$ for $t\ge3$. Erdős wrote
-in 1985 that "great difficulties appeared for $k=4$" ([Er85b], p. 206).
-Related results are
-[[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/result_1_2|1.2]]
-and
-[[../library/extremal_graph_theory/nguyen_2024_problem_el_zahar_erdos/result_1_3|1.3]]
-of [NSS24]. Result 1.2 is the statement with $\chi(A)\ge c$ weakened to minimum
-degree at least $c$ on $A$. Result 1.3 is a minimum-degree variant with
-$K_{t,t}$ excluded instead of $K_t$. Neither settles an instance of the
-statement.
+For every $t$,
+[[problems/extremal_graph_theory/E1111/claims/1980_12_01_wagon|Wagon's bound]]
+gives a threshold for $c=2$, and
+[[problems/extremal_graph_theory/E1111/claims/1985_12_01_el_zahar_erdos|El-Zahar and Erdős]]
+proved that one exists for $c=3$.
+The constructions below leave the cases $c=4,5,6$ for $t\ge3$ undecided.
 
 **Source.** [erdosproblems.com/1111](https://www.erdosproblems.com/1111),
 accessed 2026-09-18: the problem page
@@ -160,17 +132,30 @@ https://www.erdosproblems.com/1111, accessed 2026-09-18.
   cites as its [5] is a plausible identification made by title only, not
   checked.
 
-**Formalization.** The statement is in `ErdosProblems/1111.lean` of
-formal-conjectures. Liu and Meng's Lean development states the large-girth
-counterexample described on
-[[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|their claim page]].
+**Formalization.** The statement is in
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/ErdosProblems/1111.lean).
 [[../library/extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/erdos_1111|Tokengrinder's adaptation]]
-states the negative answer using $t=4$, $c=7$. Chen and Wang report a
-partial formalization that omits their probabilistic construction.
+proves its negation. Liu and Meng's separate Lean development states
+their large-girth counterexample. Chen and Wang report a partial
+formalization that omits their probabilistic construction.
 
 ## Current assessment
 
-**Counterexamples.** Liu and Meng (18 November 2026) and Chen and Wang
+**Disproof.** A single pair $t,c$ for which every $d$ fails disproves
+the statement. Tokengrinder's theorem leaves these parameters unspecified.
+The proof uses $t=4$ and $c=7$. It takes $d$ independent blocks and
+places edges between them at random. Edges between large subsets of
+different blocks force the most common colors in the blocks to be
+distinct in any proposed coloring with fewer than $d$ colors. Sparsity
+and a cut in the block order give a six-coloring of one side of each
+anticomplete pair. The proof counts four-cliques directly, so it can
+dispense with Liu and Meng's deletion of vertices on short cycles.
+Excluding four-cliques alone still permits triangles.
+
+**Stronger claims.**
+[[problems/extremal_graph_theory/E1111/claims/2026_11_18_liu_meng|Liu and Meng]]
+(18 November 2026) and
+[[problems/extremal_graph_theory/E1111/claims/2026_12_14_chen_wang|Chen and Wang]]
 (14 December 2026) both claim graphs of arbitrarily large girth and
 chromatic number with no anticomplete pair requiring seven colors on
 each side. Both arguments use random edges between independent blocks.
@@ -181,9 +166,9 @@ pair whose sides both need four transitive classes. For the graph
 question the claimed examples would rule out a threshold for every
 $t\ge3$ and $c\ge7$, since they already exclude triangles.
 
-**The question (erdosproblems.com formulation, accessed 2026-09-18).** The
-statement above; OPEN; last edited 7 December 2025. The erdosproblems.com
-commentary, in this page's words: the problem is El-Zahar and Erdős's [ElEr85],
+**The question (erdosproblems.com formulation, accessed 2026-09-18).**
+Bloom's catalog labeled the problem OPEN before the disproof. The
+erdosproblems.com commentary credits El-Zahar and Erdős [ElEr85],
 who show that the case $t\le c$ suffices; $d(t,c)$ denotes the least such $d$;
 El-Zahar and Erdős derive $d(t,2)\le\binom t2+1$, and in fact
 $d(t+1,2)\le d(t,2)+t$, from a result of Wagon [Wa80b]; the small values
@@ -202,7 +187,7 @@ December 2025 (the account zach hunter) on the erdosproblems.com phrase that the
 case $t\le c$ suffices, noting the trivial monotonicity $d(t,c)\le d(t,c+1)$ and
 reading the intended sense as the implication from $d(c,c)<\infty$ to
 $d(t,c)<\infty$ for all $t$. The proof-claim tab is
-empty; the community database record says open.
+empty. The community database listed the problem as open on 2026-09-18.
 
 **The origin and the settled cases.**
 [ElEr85], p. 295: the abstract, "Does there exist a function $f(r,n)$ such
@@ -369,11 +354,11 @@ Szentmiklóssy ($f(4,2)=5$). (2) The asymmetric statement [NSS24] attribute to
 El-Zahar and Erdős has no located primary text. (3) The claimed implication
 from Conjecture 4.1 to the problem is announced in [NSS24] and, by title only,
 appears to have been published in [NSS23], which is not held. (4) Proof
-coverage is statements only: Theorems 1--2 of 1985 were read with their proofs
-for structure; results 1.2--1.3 of 2024 at claims checked. (5) The journal
-text of [NSS24] was not compared with the arXiv preprint. (6) Neither
-2026 proof has been independently reviewed here. The Lean developments
-have not been built or audited here.
+coverage of the earlier papers is limited. The proofs of Theorems 1--2 of
+1985 were read for structure. For results 1.2--1.3 of 2024 only the statements
+were checked. (5) The journal text of [NSS24] was not compared with the
+arXiv preprint. (6) Neither large-girth proof has been independently
+reviewed here.
 
 ## Known results
 
@@ -404,6 +389,8 @@ have not been built or audited here.
   and
   [[../library/extremal_graph_theory/chen_wang_2026_coloring_complete_pairs_domination_tournaments/theorem_3_1|Chen and Wang, Theorem 3.1]]
   (2026) both claim counterexamples to the statement for $t=3$, $c=7$.
+- [[../library/extremal_graph_theory/tokengrinder_2026_weaker_case_liu_meng_disproof_erdos_1111/erdos_1111|Tokengrinder's Lean theorem]]
+  (2026) disproves the universal statement without a girth condition.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

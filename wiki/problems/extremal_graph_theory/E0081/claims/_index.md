@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 81, one per claimant's result; the problem's 
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-12-20T02:39:15Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 # problems/extremal_graph_theory/E0081/claims
@@ -32,9 +32,9 @@ the eventual maximum clique partition number of graphs with rooted simplicial
 defect $s$. The case $s=0$, the chordal graphs, gives
 $\mathrm{cp}(G)\le n^2/6+n/6+O(1)$.
 
-[[problems/extremal_graph_theory/E0081/claims/2026_09_22_traverso|2026_09_22_traverso]]: Paper IV of Traverso's series asserts that every chordal graph on $n$ vertices
-has an edge partition into at most $\lfloor n(n+1)/6\rfloor+b$ cliques of
-order at most four, hence $n^2/6+O(n)$. The author reports its Lean 4 proof as
-unconditional.
+[[problems/extremal_graph_theory/E0081/claims/2026_09_22_traverso|2026_09_22_traverso]]: Traverso Gianini proves that $\lfloor n(n+1)/6\rfloor+b$ cliques of
+order at most four suffice for every chordal graph on $n$ vertices,
+with $b$ absolute. For all sufficiently large $n$ the sharp bound is
+$\lfloor n(n+1)/6\rfloor$.
 
 ***

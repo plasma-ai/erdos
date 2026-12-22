@@ -2,15 +2,16 @@
 name: problems/additive_combinatorics/E0789
 title: Problem 789
 desc: |
-  Estimates $h(n)$, the size of the largest subset guaranteed inside any $n$
-  integers in which equal sums of elements can occur only between equally many
-  terms.
+  The largest admissible subset guaranteed in every set of $n$ integers
+  has size $h(n)=n^{1/2+o(1)}$. Korsky's lower bound and Straus's upper
+  bound differ by a factor of order $\sqrt{\log n/\log\log n}$.
 tags:
 - Additive combinatorics
 status: claimed
 claim: answered
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T15:17:39Z
 ---
 
 # Problem 789
@@ -46,39 +47,20 @@ $n$ integers (1973, p. 130); the lower-bound constructions work for arbitrary
 reals and the upper-bound witness is $\{1,\ldots,n\}$, so the sources do not
 separate the integer and positive-integer cases.
 
-**Status.** Claimed: a full proof claim of 12 September 2026 by Samuel Korsky on
-the erdosproblems.com tab, declaring the use of GPT Astra, claims
-$h(n)\gg(n\log\log n/\log n)^{1/2}$, which with Straus's upper bound would fix
-$h(n)$ up to a factor $(\log n/\log\log n)^{1/2}$. It is recorded as a pending
-claim on
-[[problems/additive_combinatorics/E0789/claims/2026_09_12_korsky|its claim page]].
-The erdosproblems.com label was OPEN on 2026-09-18 and on 2026-10-06. The
-erdosproblems.com commentary does not adopt the claim. Since 2026-09-29 the
-formal-conjectures catalog has carried a third-party formal proof of that lower
-bound, which the corpus has not built. The formal-conjectures main statement
-`erdos_789` stays open. The accepted claims are partial.
+**Status.** Samuel Korsky's
+[[problems/additive_combinatorics/E0789/claims/2026_09_12_korsky|lower bound]]
+and
+[[problems/additive_combinatorics/E0789/claims/1966_01_01_straus|Straus's upper bound]]
+give
 
-The bounds supported by sources in hand are
-$n^{1/3}(\log n)^{1/3}\ll h(n)<\tfrac4{\sqrt3}n^{1/2}+1$ for all $n$, with the
-sharper $h(n)\le2\sqrt{n+1/4}-1$ for all $n\ge N_0$. The upper bounds come from
-two sources. The first is Straus's square-root bound in the form proved by
-Erdős, Nicolas and Sárközy (Lemme 2, applied to the admissible subsets of
-$\{1,\ldots,n\}$). It is an accepted partial claim on
-[[problems/additive_combinatorics/E0789/claims/1966_01_01_straus|Straus's claim page]].
-The second is Theorem 1 of Deshouillers and Freiman (Astérisque 258 (1999),
-refereed), applied to the same witness $\{1,\ldots,n\}$. The lower bound is
-Choi's estimate (1) (J. Number Theory 6 (1974), 105--111, refereed), an accepted
-partial claim on
-[[problems/additive_combinatorics/E0789/claims/1974_04_01_choi|Choi's claim page]].
-It sharpens Erdős's 1965 inequality (31), $h(n)\ge n^{1/3}$. Erdős's 1962
-Theorem IV gives the weaker $h(n)<Cn^{5/6}$, an accepted partial claim on
-[[problems/additive_combinatorics/E0789/claims/1962_01_01_erdos|its claim page]].
-Inequality (31) and the theorem of Deshouillers and Freiman have no claim pages.
-Inequality (31) appeared in a proceedings volume with only a sketch of its proof
-and is superseded by Choi's refereed bound. erdosproblems.com does not credit
-the 1999 theorem, which sharpens only the constant of Straus's bound. On the
-accepted evidence, the exponent of $h(n)$ is open between $1/3$ and $1/2$. This
-is a bounded negative finding, not a certificate of openness.
+$$
+\sqrt{\frac{n\log\log n}{\log n}}\ll h(n)\ll\sqrt n.
+$$
+
+Thus $h(n)=n^{1/2+o(1)}$. The question does not specify whether the
+exponent alone suffices. The bounds differ by an unbounded factor of
+order $\sqrt{\log n/\log\log n}$, leaving the order of growth open.
+In particular, they do not decide whether $h(n)=o(\sqrt n)$.
 
 **Source.** [erdosproblems.com/789](https://www.erdosproblems.com/789),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com note
@@ -150,57 +132,25 @@ F. Bloom, Erdős Problem #789, https://www.erdosproblems.com/789, accessed
   [[../library/additive_combinatorics/conlon_2023_homogeneous_structures_subset_sums_non_averaging/_index|conlon_2023_homogeneous_structures_subset_sums_non_averaging]],
   [[../library/additive_combinatorics/pham_2024_sharp_bound_erdos_straus_non_averaging/_index|pham_2024_sharp_bound_erdos_straus_non_averaging]].
 
-**Formalization.** Statement and variants, with a third-party formal proof
-of the claimed lower bound. The file
-[`ErdosProblems/789.lean`](https://github.com/google-deepmind/formal-conjectures/blob/e04cc601840dd7a37f89b821a67f3a9e3c38d9c3/FormalConjectures/ErdosProblems/789.lean)
-of formal-conjectures, at its commit of 2026-09-29 (the file's latest
-commit on 2026-10-07), defines
-`IsSubsetSumSeparatingCard n m` (every $n$-set of integers has an
-$m$-subset in which two nonempty subsets with equal sums have equal
-cardinality) and `subsetSumThreshold n` as the supremum of such $m$,
-declares
-`erdos_789 : (fun n ↦ (subsetSumThreshold n : ℝ)) =Θ[atTop] (answer(sorry) : ℕ → ℝ)`
-under `category research open` with proof `sorry` (the file reads "Estimate
-$h(n)$" as asking for the order of $h(n)$), and seven variants, every body
-in the formal-conjectures file `sorry`: `sq` ($h(n)=\Theta(\sqrt n)$, open),
-`isBigO_sq` ($h(n)=O(\sqrt n)$, solved, "Straus [Str66]", no
-`formal_proof`), `sq_isBigO` ($\sqrt n=O(h(n))$, open),
-`sqrt_loglog_div_log_isBigO` ($\sqrt{n\log\log n/\log n}=O(h(n))$, solved,
-"Korsky [Ko26]", `formal_proof` pointing into the fork
-mo271/formal-conjectures), `cube_root_linearithmic_isBigO`
-($(n\log n)^{1/3}=O(h(n))$, solved, "Erdős [Er62c] and Choi [Ch74b]",
-`formal_proof` in the same fork, derived there from Korsky's bound),
-`isBigO_cube_root_linearithmic` (stated as the negation
-$h(n)\ne O((n\log n)^{1/3})$, solved, `formal_proof` in the same fork) and
-`cube_root_linearithmic` (stated as the negation
-$h(n)\ne\Theta((n\log n)^{1/3})$, solved, `formal_proof` in the same fork).
-The fork's file, at its commit of 2026-09-29 and linked from
-[[problems/additive_combinatorics/E0789/claims/2026_09_12_korsky|the claim page]],
-proves Korsky's bound in a section that says it follows [Ko26] (cited there
-as S. Korsky, *A near-square-root bound for an additive problem of Erdős and
-Straus*, 2026), works with signed relations in $A\setminus\{0\}$ instead of
-reducing to positive integers and uses Chebyshev's bounds in place of
-Mertens' theorem; that section contains no `sorry`, `axiom` or
-`native_decide`. The corpus has not built either file, so none of this is
-`formalized` evidence. As the formal-conjectures file stood on 2026-09-18,
-before that commit, it had six variants, all `sorry` with no `formal_proof`, and
-the two cube-root variants were stated positively and open. The community
-database (teorth/erdosproblems) recorded, on 2026-09-18, the problem open
-(31 August 2025), the statement formalized since 16 April 2026, no formal
-proof and an OEIS entry marked possible.
+**Formalization.** In a fork of Formal Conjectures, Moritz Firsching
+proves
+[[../library/additive_combinatorics/firsching_2026_erdos_789_lean/erdos_789|Korsky's lower bound]]
+for integer sets and nonempty sums. The
+[Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/e04cc601840dd7a37f89b821a67f3a9e3c38d9c3/FormalConjectures/ErdosProblems/789.lean)
+of 29 September 2026 treats the lower bound as a variant. Its main
+question asks for the stronger determination of the order of growth.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-18).** The statement
-above; OPEN, with the erdosproblems.com note that no finite computation can
-resolve it; no last-edited date. The commentary attributes $h(n)\ll n^{5/6}$ to
-[Er62c] and $h(n)\ll n^{1/2}$ to Straus [St66]; records Erdős's lower bound
-$h(n)\gg n^{1/3}$ with its construction, the set of $a$ whose fractional
-part $\{\alpha a\}$ lies within $\tfrac12n^{-2/3}$ of $n^{-1/3}$ for a random
-$\alpha\in[0,1]$; credits the improvement to $h(n)\gg(n\log n)^{1/3}$ to
-[Er62c] and Choi [Ch74b]; and cross-references Problems 186 and 874. The
-thread is empty; the proof-claim tab carries one full claim (below). The
-community database says open.
+**Precision of the estimate.** The wording asks for an estimate without
+specifying an error or a comparison function. The upper and lower bounds
+have the same exponent, since taking logarithms gives
+$\log h(n)=\tfrac12\log n+O(\log\log n)$. A bound of order $\sqrt n$
+would also require a positive constant lower bound on $h(n)/\sqrt n$.
+Korsky's lower bound on this ratio, $c\sqrt{\log\log n/\log n}$,
+tends to zero. In the erdosproblems.com discussion of 12 September
+2026 Thomas F. Bloom asked whether the ratio itself tends to zero.
+The erdosproblems.com label was OPEN through 6 October 2026.
 
 **The origin.** [Er65], p. 188, defines the function in Erdős's words: "Denote
 by $k(n)$ the largest integer $k$ so that from $n$ real numbers $a_1,\cdots,a_n$
@@ -280,31 +230,16 @@ supported by that paper: its eleven pages contain Theorem IV (the $5/6$ upper
 bound) and the construction of an infinite admissible sequence of unspecified
 polynomial growth, and no statement of the form $h(n)\gg(n\log n)^{1/3}$.
 
-**The 2026 claim.** The proof-claim tab holds one full claim, submitted
-2026-09-12 08:15:09 by Samuel Korsky, the author of a preprint on
-progression-free subset sums (arXiv:2606.24139), declaring the use of GPT Astra,
-recorded on
-[[problems/additive_combinatorics/E0789/claims/2026_09_12_korsky|its claim page]].
-It asserts that every $n$-element set of integers contains an admissible subset
-of size $\gg\sqrt{n\log\log n/\log n}$, which with Straus's square-root upper
-bound would determine $h(n)$ up to logarithmic factors, by coordinate
-representations from a largest admissible subset, Cramer's rule to produce small
-integer images preserving the relations, and a summation of divisibility bounds
-over an interval of primes; the write-up, which the formal-conjectures catalog
-cites as *A near-square-root bound for an additive problem of Erdős and Straus*
-(2026), is linked on a file-sharing service; the notes credit a motivating idea
-to two named mathematicians and connect the work to Problem 817. On 2026-09-18
-and on 2026-10-06 the label was OPEN and the commentary did not mention the
-claim, and none of the five comments on the claim reviews the write-up: one
-asks whether Erdős wanted an exact first-order asymptotic, one distinguishes an
-estimate from an order of growth, and the erdosproblems.com curator, Thomas F.
-Bloom, writes of keeping the problem open where there is ambiguity and asks
-whether $h(n)=o(n^{1/2})$. Since 2026-09-29 the formal-conjectures catalog has
-carried the lower bound as the variant
-`erdos_789.variants.sqrt_loglog_div_log_isBigO`, marked solved with a
-`formal_proof` in a fork, as the Formalization paragraph describes and the claim
-page links; the corpus has not built that Lean, so the claim stays pending and
-changes no bound on this page until acceptance evidence exists.
+**Korsky's bound.** Start from a largest admissible subset after
+removing zero. Relations with this subset allow many elements to be
+mapped to bounded integers while preserving short relations. Counting
+prime divisibilities of the images bounds the original set's size in
+terms of the size of the admissible subset. Firsching's
+[[../library/additive_combinatorics/firsching_2026_erdos_789_lean/erdos_789|formal proof]]
+works with signed relations and applies Chebyshev's estimates on
+intervals $(y,16y]$. It supplies the lower estimate alone. The upper
+estimate uses the positive interval, on which allowing the empty
+sum cannot change admissibility.
 
 **Neighbors.** [[problems/additive_combinatorics/E0874/_index|Problem 874]] is the
 same condition for the largest admissible subset of $\{1,\ldots,N\}$
@@ -315,38 +250,13 @@ infinite version; [[problems/additive_combinatorics/E0186/_index|Problem 186]]
 subset-sum methods of [CFP23] and [PhZa24] but concerns a different
 function.
 
-**Search scope.** None of the routes below found a bound
-beyond those above, a copy of Straus's paper, or an acceptance of the 2026
-claim.
-
-- erdosproblems.com: problem page, discussion thread and proof-claim tab,
-  accessed 2026-09-18; the community database record; the formal-conjectures
-  file (its states of 2026-09-18 and 2026-09-29 are described under
-  Formalization).
-- The primary sources: [Er62c] pp. 34--36 and 38, [Er65] pp. 188 and 190, [Er73]
-  p. 130, [ENS91] pp. 55--57, [DeFr99] p. 141.
-- zbMATH Open: the records of Straus 1966 (search `au:Straus ti:"combinatorial
-  number theory" py:1966`, two records, the second an unrelated paper) and
-  of [Er62c] (with its English summary as the review text). Crossref: a
-  bibliographic query for Straus's title (no record); the record of
-  [Ch74b].
-- arXiv API: the search `abs:admissible AND abs:"subset sums"` sorted by
-  date (one record, unrelated); 2606.24139, filed for Problem 817, was
-  outside the search.
-
-Not searched: MathSciNet, Google Scholar, X. Not held: [St66] and the 1960s
-papers of Straus on non-averaging sets.
-
-**Remaining gaps.** (1) [St66] is not held: the square-root bound rests on the
-1991 reproof and the 1999 attestation, and Straus's original statement is known
-only through the 1991 and 1999 sources. (2) [Ch74b] has a library card and its
-estimate (1) is stated from printed p. 105, which settles the power of the
-logarithm at $1/3$; its proof (pp. 109--111) is not reviewed in this corpus. (3)
-The 2026 claim has no independent review, and the formal-conjectures fork's
-proof of its lower bound is unbuilt by this corpus; its claim page records both.
-(4) Neither the proof of Theorem IV nor that of Lemme 2 is independently
-reviewed. The exponent of $h(n)$, between $1/3$ and $1/2$, is the open question;
-nothing beyond the bounds above is established.
+**Sources and limits.** The 2026 search covered
+erdosproblems.com, the community database, Formal Conjectures, the
+primary sources above, zbMATH Open, Crossref and an arXiv search for
+admissible sets and subset sums. Straus's original paper was
+unavailable. The upper bound uses the 1991 reproof and 1999 account.
+The 22 December 2026 Lean check covers Korsky's lower estimate only.
+The precise order remains undetermined by these results.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -368,6 +278,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_combinatorics/erdos_1973_problems_results_combinatorial_number_theory/section_9|erdos_1973_problems_results_combinatorial_number_theory / section_9]]
 - [[../library/additive_combinatorics/erdos_1991_sommes_de_sous_ensembles/_index|erdos_1991_sommes_de_sous_ensembles]]
 - [[../library/additive_combinatorics/erdos_1991_sommes_de_sous_ensembles/lemme_2|erdos_1991_sommes_de_sous_ensembles / lemme_2]]
+- [[../library/additive_combinatorics/firsching_2026_erdos_789_lean/_index|firsching_2026_erdos_789_lean]]
+- [[../library/additive_combinatorics/firsching_2026_erdos_789_lean/erdos_789|firsching_2026_erdos_789_lean / erdos_789]]
 - [[../library/additive_combinatorics/pham_2024_sharp_bound_erdos_straus_non_averaging/_index|pham_2024_sharp_bound_erdos_straus_non_averaging]]
 
 <!-- END problem library links -->

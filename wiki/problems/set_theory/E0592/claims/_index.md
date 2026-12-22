@@ -4,7 +4,7 @@ desc: The 6 claim pages of Problem 592, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T10:47:34Z
 ---
 
 # problems/set_theory/E0592/claims
@@ -28,11 +28,12 @@ $\omega^\beta$ fails the relation for every decomposable $\beta\ge3$.
 $\beta=\omega^\gamma$ with $\gamma$ the sum of one or two indecomposables, and
 refutes it for four or more. His theorems leave three summands undecided.
 
-[[problems/set_theory/E0592/claims/2026_12_15_sanchez_foschiatti|2026_12_15_sanchez_foschiatti]]: A draft posted by Joaquín Sanchez Foschiatti claims a full classification
-by Cantor normal form, with a finite coordination argument for the
-positive three-term cases.
+[[problems/set_theory/E0592/claims/2026_12_15_sanchez_foschiatti|2026_12_15_sanchez_foschiatti]]: The Lean proof posted by Joaquín Sanchez Foschiatti classifies the
+countable exponents by expanded Cantor normal form.
 
 [[problems/set_theory/E0592/claims/2026_12_16_gil_canete|2026_12_16_gil_canete]]: A draft submitted by Enrique Gil Cañete claims the classification by
 the number and kind of terms in expanded Cantor normal form.
+
+[[problems/set_theory/E0592/claims/evidence/_index|evidence/]]: Written evidence for Gil Cañete's posting of the classification in Problem 592.
 
 ***

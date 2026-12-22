@@ -4,7 +4,7 @@ desc: The 2 claim pages of Problem 415, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T20:32:50Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T04:32:36Z
 ---
 
 # problems/arithmetic_functions/E0415/claims
@@ -16,9 +16,8 @@ longest monotone run of consecutive totients below $x$ has length
 $(1+o(1))\log_3x/\log_6x$. So the threshold $F(n)$ is $o(\log_3n)$, and no
 positive constant $c$ works in the first question.
 
-[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|2026_04_19_chojecki]]: Chojecki's 2026 manuscripts, written with OpenAI models, claim the strict
-pattern threshold $(1+o(1))\log_3x/\log_6x$ and a counterexample at $826$ to
-the decreasing pattern failing first. They also claim the answer no to the
-natural-ordering question.
+[[problems/arithmetic_functions/E0415/claims/2026_04_19_chojecki|2026_04_19_chojecki]]: Chojecki gives the threshold for all strict patterns, a counterexample
+at $826$ to the decreasing pattern failing first, and a comparison of
+weak orders at length two. Midhat Nashar formalizes all three answers.
 
 ***

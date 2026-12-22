@@ -8,10 +8,11 @@ desc: |
   tending to $\int_0^1f$ for almost all $\alpha$.
 tags:
 - Analysis
-status: claimed
+status: solved
 claim: disproved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:34:48Z
+updated: 2026-12-21T22:39:15Z
 ---
 
 # Problem 996
@@ -39,12 +40,14 @@ $$
 
 for almost every $\alpha$?
 
-**Status.** [[problems/analysis/E0996/claims/2026_04_20_ho|Boon Suan Ho]],
-[[problems/analysis/E0996/claims/2026_09_26_yang|Ethan Yang]] and
-[[problems/analysis/E0996/claims/2026_12_01_leung|Mira Leung]] each
-claim a negative answer. Each construction is claimed to satisfy the
-Fourier tail condition for every $C>0$ while the averages fail to converge
-to the integral almost everywhere. Yang's example is an indicator function.
+**Status.** No absolute exponent works.
+[[problems/analysis/E0996/claims/2026_12_01_leung|Mira Leung]]
+proves in Lean that for each $C>0$ the averages can fail to tend to the
+integral on a set of positive measure despite the stated bound.
+[[problems/analysis/E0996/claims/2026_04_20_ho|Boon Suan Ho]] and
+[[problems/analysis/E0996/claims/2026_09_26_yang|Ethan Yang]]
+earlier claimed examples that work for all $C>0$ and fail almost everywhere.
+Yang's example is an indicator function.
 
 **Source.** [erdosproblems.com/996](https://www.erdosproblems.com/996), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #996,
@@ -94,11 +97,17 @@ set of positive measure. Yang (26 September 2026) credits Ho and claims a
 $\{0,1\}$-valued $f$ with the same endpoint decay whose averages have
 limit superior at least $3/4$ against an integral at most $1/16$.
 
-Leung claims a single example for every $C>0$ using dyadic spikes and
-a sequence of powers of two. The construction uses disjoint groups of
-binary digits to obtain infinitely many large averages almost everywhere.
-A lower bound on the remaining terms keeps them from canceling the
-contribution of a successful stage.
+Leung's theorem allows the counterexample to depend on $C$. It suffices
+even for real functions. Symmetric Fourier sums commute with taking real
+and imaginary parts, so both parts inherit the tail bound. If the
+averages of each converged to its own mean almost everywhere, the complex
+averages would converge to their mean almost everywhere too.
+
+Leung also claims a single example for every $C>0$ using dyadic spikes
+and a sequence of powers of two. The construction uses disjoint groups
+of binary digits to obtain infinitely many large averages almost
+everywhere. A lower bound on the remaining terms keeps them from
+canceling the contribution of a successful stage.
 
 The erdosproblems.com commentary records two further questions of Erdős from
 [Er64b]. The first asks whether the conclusion holds for every bounded $f$ and
@@ -124,8 +133,7 @@ The sources consulted include the erdosproblems.com page, thread and
 proof-claims tab, Ho's arXiv record and library card, Yang's repository
 and the Math-Net.Ru record of Raikov's paper. On 2026-12-20 the
 formal-conjectures file, HE's and Leung's Lean statements and selected
-proof steps, and Leung's Palomar record were read. The Lean developments
-were not rebuilt or independently reviewed here.
+proof steps, and Leung's Palomar record were read.
 <!-- BEGIN problem library links -->
 
 ## Linked library material

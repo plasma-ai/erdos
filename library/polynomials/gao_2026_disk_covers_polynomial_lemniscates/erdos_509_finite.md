@@ -2,11 +2,11 @@
 name: polynomials/gao_2026_disk_covers_polynomial_lemniscates/erdos_509_finite
 title: "erdos_509_finite: a disk cover of total radius at most two"
 desc: |
-  States that a monic polynomial of positive degree n has its closed unit
-  lemniscate covered by at most n closed disks with positive radii summing
-  to at most two.
+  A monic polynomial of degree $n\ge1$ has its closed unit lemniscate
+  covered by at most $n$ closed disks with positive radii summing to
+  at most $2$.
 created: 2026-12-20T02:34:53Z
-updated: 2026-12-20T02:34:53Z
+updated: 2026-12-22T02:47:05Z
 ---
 
 ***
@@ -15,7 +15,7 @@ updated: 2026-12-20T02:34:53Z
 
 For every monic $f\in\mathbb C[z]$ of degree $n\ge1$,
 [[polynomials/gao_2026_disk_covers_polynomial_lemniscates/_index|Gao]]
-claims that there are $k\le n$ centers $c_i\in\mathbb C$ and radii $r_i>0$
+proves that there are $k\le n$ centers $c_i\in\mathbb C$ and radii $r_i>0$
 with
 
 $$
@@ -26,11 +26,17 @@ $$
 **Source.** `Split509.erdos_509_finite` in `lean/Erdos509.lean`, lines
 25–27, with `level` and `Cover` in `lean/Cover.lean`, lines 15 and
 105–108. In the Palomar port, `Erdos509.erdos_509_finite` in
-`Solution.lean` gives the conclusion directly in Mathlib terms.
+`Solution.lean` gives the conclusion directly in Mathlib terms. The
+declaration `Erdos509.erdos_509` in `Proof509/Erdos509.lean` gives the
+cover with positive summable radii without specifying the disk count.
 
 **Read status.** Claims checked against the original definitions and Lean
-statement, the port's `Challenge.lean` and `Solution.lean` and the opening
-theorem in `verified-route.tex`. The analytic argument was not verified.
+statement and the opening theorem in `verified-route.tex`. The
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/evidence/verify/replay_receipt|kernel replay]]
+and
+[[polynomials/gao_2026_disk_covers_polynomial_lemniscates/evidence/verify/statement_fidelity/grade|graded statement review]]
+of 22 December 2026 cover both declarations in the port. Only the finite
+theorem gives the disk count.
 
 ## Proof pointer
 

@@ -1,10 +1,12 @@
 ---
 name: problems/graph_coloring/E0706/claims
-desc: The 3 claim pages of Problem 706, one per claimant's result; the problem's standing derives from them.
+desc: |
+  The 4 claim pages of Problem 706, one per claimant's result. The problem's
+  standing derives from them.
 tags: []
 sources: []
 created: 2026-11-26T05:36:42Z
-updated: 2026-11-26T06:18:54Z
+updated: 2026-12-22T00:51:06Z
 ---
 
 # problems/graph_coloring/E0706/claims
@@ -33,5 +35,9 @@ a weaker exponential bound and the negation of the formal-conjectures
 statement. Its files are dated 14 October and 16 November 2026, and the
 page is dated 15 November 2026 by the earliest public record found that
 cites the repository. The claim is pending.
+
+[[problems/graph_coloring/E0706/claims/2026_12_06_leung|2026_12_06_leung]]: Mira Leung formalizes the negative answer to the polynomial question.
+For every natural $C$ and arbitrarily large $r$, some finite set in
+the Euclidean plane needs more than $r^C$ colors to avoid $r$ distances.
 
 ***

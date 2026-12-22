@@ -7,7 +7,7 @@ desc: |
   independent sets of order at least $n/\log n$.
 license: LicenseRef-CC-BY
 created: 2026-12-20T02:39:18Z
-updated: 2026-12-20T02:39:18Z
+updated: 2026-12-22T04:48:32Z
 ---
 
 # On generalized shift graphs
@@ -39,5 +39,12 @@ bounds the number of colors on a finite ground set. Together they answer
 the first question of
 [[../wiki/problems/graph_coloring/E0075/_index|Problem 75]].
 
-**Read status.** Claims checked for these statements on 20 December 2026.
-The relevant proof steps were read without verifying the proofs.
+**Read status.** Proof verified for the triple case of Theorems 2.1 and
+2.3(i) at $\kappa=\omega_1$ and the upper bound of Lemma 3.8 for every
+integer $m\ge6$. The
+[[../wiki/problems/graph_coloring/E0075/claims/evidence/verify/whole_claim/report|independent review]]
+of 22 December 2026 used pp. 173–177 and 180 and received a
+[[../wiki/problems/graph_coloring/E0075/claims/evidence/verify/whole_claim/grade|passing grade]].
+It uses the explicit triple order, fills in the restriction to intermediate
+sizes and disproves the extra equality in the proof of Lemma 3.8. The
+broader statements were checked as claims on 20 December 2026.

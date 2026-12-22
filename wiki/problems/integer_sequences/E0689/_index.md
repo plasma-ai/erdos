@@ -2,16 +2,16 @@
 name: problems/integer_sequences/E0689
 title: Problem 689
 desc: |
-  Asks whether, for large $n$, one residue class can be chosen for each prime
-  $p\le n$ so that every integer in $[1,n]$ lies in at least two of them. It was
-  open on erdosproblems.com, with three pending AI-assisted full claims from
-  April and July 2026.
+  For every sufficiently large $n$, one can choose one residue class
+  for each prime $p\le n$ so that every integer in $[1,n]$ lies in at
+  least two of the classes.
 tags:
 - Number theory
-status: claimed
+status: solved
 claim: proved
+erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:18:38Z
+updated: 2026-12-22T03:39:02Z
 ---
 
 # Problem 689
@@ -46,30 +46,11 @@ does not affect the question for large $n$. Whether the classes are chosen for
 every prime up to $n$ or only some does not matter, since an unused prime can
 take any class; the count is of classes containing the integer.
 
-**Status.** Claimed: three pending full claims, described below, assert the
-answer yes for all large $n$. erdosproblems.com kept the label OPEN. Its
-maintainer wrote in the thread on 2 June 2026 that two full-solution claims had
-been posted, both built on the sketch developed in the thread mainly by Sawhney
-and Tao. The maintainer wrote that they would wait for a refereed publication or
-a careful reading by an expert before changing the label. No refereed proof or
-disproof was found in the searches whose scope the Current assessment records.
-
-Three claim pages record the pending claims. All answer yes for all large $n$,
-and all declare AI assistance. The first is for Zribi's notes of 25 April to 2
-June 2026
-([[problems/integer_sequences/E0689/claims/2026_04_25_zribi|claim page]]). The
-second is for Chojecki's working manuscript dated 27 April 2026, posted 30 April
-([[problems/integer_sequences/E0689/claims/2026_04_30_chojecki|claim page]]).
-That page also carries, as a `formalization` link, Xu's Lean development,
-registered on the Palomar registry on 20 September 2026, which declares itself a
-formalization of that manuscript's Theorem 1.1. The third is for their joint
-submission to the proof-claim tab of 21 July 2026, with a shorter version of 5
-September
-([[problems/integer_sequences/E0689/claims/2026_07_21_zribi_chojecki|claim page]]).
-None is refereed, accepted by erdosproblems.com or reviewed independently, so
-each is `claimed`. The results in hand are Erdős's questions, the thread's
-sketch of a construction for $r=2$ and its obstruction remarks for $r\ge3$, and
-the trivial bound that the multiplicity cannot exceed $(1+o(1))\log\log n$.
+**Status.** Yes. Linmiao Xu proves
+[[problems/integer_sequences/E0689/claims/2026_04_30_chojecki|Przemek Chojecki's Theorem 1.1]]
+in Lean. A greedy matching gives the two-fold cover for every
+sufficiently large $n$. The theorem does not address multiplicities
+$r\ge3$.
 
 **Source.** [erdosproblems.com/689](https://www.erdosproblems.com/689),
 accessed 2026-09-18: the problem page (OPEN, with the erdosproblems.com
@@ -101,10 +82,10 @@ Erdős Problem #689, https://www.erdosproblems.com/689, accessed 2026-09-18.
   which carries its row for this problem).
 - [Ch26] Chojecki, P., A greedy matching proof of Erdős's two-fold
   residue-class problem. Working manuscript dated 27 April 2026, 10 pp.,
-  hosted at ulam.ai (accessed 2026-09-18; 271,900 bytes). An unrefereed claim,
-  pending on
-  [[problems/integer_sequences/E0689/claims/2026_04_30_chojecki|its claim page]];
-  not filed.
+  hosted at ulam.ai (accessed 2026-09-18). Theorem 1.1.
+- [Xu26] Xu, L.,
+  [[../library/integer_sequences/xu_2026_erdos_689_lean/_index|Erdős 689: eventual double covering by prime residue classes]].
+  Lean development registered with Palomar on 20 September 2026.
 - [FGKMT18] Ford, K., Green, B., Konyagin, S., Maynard, J. and Tao, T.,
   Long gaps between primes. J. Amer. Math. Soc. 31 (2018), 65--105;
   arXiv:1412.5029v3. Cited in the thread as the technology a
@@ -120,27 +101,29 @@ Erdős Problem #689, https://www.erdosproblems.com/689, accessed 2026-09-18.
   no. 2, 149--157, the fractional matching theorem used in the claims. Not
   held; context.
 
-**Formalization.** Statement only. The file
+**Formalization.** Xu's
+[[../library/integer_sequences/xu_2026_erdos_689_lean/eventual_double_cover|Erdos689.Palomar.eventual_double_cover]]
+proves the covering assertion on Lean `v4.33.1`. The separate file
 [`ErdosProblems/689.lean`](https://github.com/google-deepmind/formal-conjectures/blob/9d259649abe0b02d7a25f7589b872db679b35e21/FormalConjectures/ErdosProblems/689.lean)
-of formal-conjectures (the commit the link pins, main on 2026-10-07) declares
-`erdos_689 : answer(sorry) ↔ ∀ᶠ n in .atTop, ∃ a : ℕ → ℕ, ∀ m ∈ Finset.Icc 1 n, 2 ≤ (Finset.Icc 1 n |>.filter fun p => p.Prime ∧ a p ≡ m [MOD p]).card`
-under `category research open`, with proof `sorry`, no variant and no
-`formal_proof` attribute, the declaration unchanged since 2026-09-18; its
-header cites erdosproblems.com and Green's Problem 45. The community database,
-read 2026-09-18, records the problem open (31 August 2025), the statement
-formalized since 31 August 2025, `formal_status` unformalized and no
-formal-proof URL. Nothing was built.
+in formal-conjectures (read 2026-10-07) states the question as
+`erdos_689` with proof `sorry`. Xu's proof does not import that file.
 
 ## Current assessment
 
-**The question (erdosproblems.com formulation of 2026-09-18).** The statement
-above; OPEN, with the erdosproblems.com note that no finite computation can
-settle it; last edited 8 April 2026. The commentary, in this page's words: the
-same question can be asked with $2$ replaced by any fixed $r$, for $n$
-large in terms of $r$; Problems 687 and 688 are related; with all integers
-as moduli instead of the primes the question is Problem 1205; and with $10$
-in place of $2$ it is Problem 45 of Green's list. The thread (thirty
-comments) and the proof-claim tab are summarized below.
+**The two-fold cover.** The erdosproblems.com question asks for a
+single choice of classes that works throughout $[1,n]$ for each large
+$n$. Xu's proof [Xu26] follows Chojecki's construction [Ch26]. It
+reserves primes $P$ whose multiples in $[1,n]$ already lie in two
+classes at auxiliary primes. One can therefore change the zero class
+at $P$ without leaving any multiple of $P$ short of hits. If $B-A=P$,
+a single new class can cover both $2A$ and $2B$.
+
+Xu counts suitable triples of primes by Fourier analysis and
+uses a sieve to bound how often any given target or prime can occur.
+A greedy matching then provides enough disjoint pairs that the unused
+reserve primes can supply the missing hits one at a time. The
+[[../library/integer_sequences/xu_2026_erdos_689_lean/eventual_double_cover|result]]
+includes both endpoints and gives no numerical threshold.
 
 **The origins.** [Er79d] p. 79
 ([[../library/arithmetic_functions/erdos_1979_unconventional_problems_number_theory/section_3|result page]]):
@@ -232,79 +215,52 @@ records that the construction aimed at Problem 1139 must instead use only
 a chosen subset of the primes up to $n$, keeping $\log N$ small enough for
 $n/\log N$ to be large, and may leave a small exceptional set to handle
 separately. The remaining comments (25 April to 2 June 2026)
-concern the claims below.
+concern the proposed proofs below.
 
-**The full-solution claims (pending; one claim page each).** Three claims
-assert a yes for all large $n$; the claim pages carry their postings,
-methods, the forum's checks and objections, and their standing, all
-`claimed`.
+**The proposed proofs.** On 2 June 2026 the erdosproblems.com
+maintainer credited Sawhney and Tao with the sketch behind the two
+April proposals. The maintainer deferred any change of label until
+refereed publication or a careful reading by an expert. Bloom's catalog
+labeled the problem OPEN.
 
-- [[problems/integer_sequences/E0689/claims/2026_04_25_zribi|Zribi, 25 April to 2 June 2026]]:
-  PDF notes shared through Google Drive, linked on the claim page, posted
-  to the thread, prepared with AI assistance and offered as a proposed
-  proof and request for verification; a fixed finite set of small primes
-  switched to nonzero classes, robust primes $P>n/5$ for the
-  cleanup, a $3$-partite hypergraph with edges $(x,y,P)$ when $|y-x|=2P$,
-  a fractional matching from the linear-equations-in-primes theorem and
-  Kahn's rounding theorem. A thread reader judged the first note a sketch;
-  the June version was called a full solution candidate after a forum check.
-- [[problems/integer_sequences/E0689/claims/2026_04_30_chojecki|Chojecki, 30 April 2026]]:
-  [Ch26], a working manuscript dated 27 April 2026 whose Theorem 1.1 is the
-  erdosproblems.com statement for all large $n$, from the prime number theorem
-  in progressions, a Green--Tao count for the ternary system $q,q',bq'-aq$ and a
-  Selberg sieve for two linear forms; its argument (Sections 2--5) is not
-  checked here. The claim page also carries, as a `formalization` link and not
-  as a claim of its own, Xu's Lean 4 development registered on the Palomar
-  registry on 20 September 2026 as `PALOMAR-2026-09-20-000002`, which declares
-  itself a formalization of Theorem 1.1 with a Fourier-analytic three-prime
-  count in place of Green--Tao; the registry replayed it in the Lean kernel
-  against a challenge statement restating the formal-conjectures proposition,
-  and says itself that it certifies neither novelty nor the match between formal
-  and informal statements and is not peer review (entry as of 2026-10-07;
-  erdosproblems.com showed the one proof claim; the community database said
-  open on 2026-10-05). Not built or audited here.
-- [[problems/integer_sequences/E0689/claims/2026_07_21_zribi_chojecki|Zribi and Chojecki, 21 July 2026]]:
-  the proof-claim tab's one entry, merging the two notes above, with a
-  summary (a preliminary cover, about $n/\log n$ leftover tokens paired
-  through Green--Tao-type prime progressions and a Selberg sieve, singletons
-  assigned to free large primes, $\exp(\Omega(n))$ covers), an incomplete
-  formalization on an automated prover's dashboard, a
-  manuscript link that returned the editor's generic page on 2026-09-18, and
-  ten comments to 5 September 2026, when a substantially shorter version
-  was posted and the erdosproblems.com maintainer asked why the method stops at
-  two hits. The tab warns that listing a claim guarantees nothing about its
-  correctness and does not mean that anyone connected with erdosproblems.com has
-  examined it.
-- 2 June 2026, pinned (the erdosproblems.com maintainer): the comment summarized
-  under Status, which also closes the thread to further AI-generated
-  elaborations of the Sawhney--Tao sketch.
+- [[problems/integer_sequences/E0689/claims/2026_04_25_zribi|Malek Zribi]]
+  proposed a proof in notes of 25 April to 2 June 2026. It uses primes
+  $P>n/5$, a tripartite hypergraph with edges $(x,y,P)$ when
+  $|y-x|=2P$, a fractional matching from the linear-equations-in-primes
+  theorem and Kahn's rounding theorem.
+- [[problems/integer_sequences/E0689/claims/2026_04_30_chojecki|Chojecki]]
+  posted [Ch26] on 30 April. The manuscript invokes Green--Tao to
+  count prime triples $q,q',bq'-aq$. Xu follows this manuscript with
+  the change to Fourier analysis described above.
+- [[problems/integer_sequences/E0689/claims/2026_07_21_zribi_chojecki|Zribi and Chojecki]]
+  combined their arguments in the erdosproblems.com proof claim of
+  21 July 2026. They also claim $\exp(\Omega(n))$ distinct covers.
+  Their shorter version of 5 September prompted a discussion of why
+  pairing works for two hits and may fail for three.
 
-Acceptance evidence for the claims: none. No refereed publication, arXiv
-version, independent expert review or erdosproblems.com acceptance was found on
-2026-09-18 or 2026-10-07; the maintainer's pinned comment defers the label
-to a refereed publication or an expert's reading. The standing is
-`claimed`, derived from the three pending full claims; if any is accepted
-or refuted the claim page changes and the standing follows. The Palomar
-registration is a formal-verification record of a third-party development
-that the corpus has not built, not acceptance of the informal claim.
+**Higher multiplicity.** In the survey's notation, the double cover
+gives $f(n)\ge2$ for all sufficiently large $n$. Each class modulo $p$
+contains at most $\lceil n/p\rceil$ integers from $1$ through $n$.
+Averaging over the first $n-1$ integers gives
 
-**Bounds map.** Erdős's question is whether $f(n)\ge2$ for all large $n$ in
-the survey's notation; the trivial pigeonhole bound gives
-$f(n)\le(1+o(1))\log\log n$ (thread, 31 October 2025; erdosproblems.com's author
-of that comment could not improve it); the thread's sketch argues that $r=2$ is
-within reach of the linear-equations-in-primes and hypergraph covering methods
-and that $r\ge3$ meets a sieve obstruction at the primes up to
-$n^{1/2-\varepsilon}$; nothing is proved either way in a refereed source.
-Problem 1205 (all moduli) was settled on erdosproblems.com with
-$F(x)\sim\log x$. A positive answer here gives, by the Chinese remainder
-theorem, intervals of length $n$ free of primes and semiprimes at a height of
-about $e^{n}$, that is, gaps of the order of $\log k$ in the notation of Problem
-1139, which asks for $(u_{k+1}-u_k)/\log k$ unbounded; Problem 1139 therefore
-needs a relaxed construction that uses fewer primes (thread, 28 January 2026).
+$$
+f(n)\le\frac{1}{n-1}\sum_{p\le n}\left\lceil\frac np\right\rceil
+\le(1+o(1))\log\log n.
+$$
 
-**Search scope.** None of the routes below found a
-refereed proof or disproof, a refereed version of either claim, or a
-review of them.
+The obstruction in the thread concerns a particular sieve. It does
+not rule out three hits or Green's ten. Allowing every modulus up to
+$x$ gives $F(x)\sim\log x$ in
+[[problems/integer_sequences/E1205/_index|Problem 1205]].
+
+**Gaps.** The Chinese remainder construction above gives an interval
+of length $n$ free of primes and semiprimes at a height $N$ with
+$\log N\sim n$. That bound alone does not give the unbounded ratio
+in [[problems/primes/E1139/_index|Problem 1139]]. Lee's proof there uses
+prime squares to force two factors at the remaining offsets.
+
+**Search for written proofs.** The searches of 18 September and
+7 October 2026 found no refereed version of the written arguments.
 
 - erdosproblems.com: problem page, discussion thread and proof-claim tab;
   formal-conjectures `689.lean` and the community database
@@ -317,9 +273,9 @@ review of them.
   the claim's online-editor read link (generic page, no document).
 - arXiv: the API queries `abs:"residue class" AND abs:prime AND abs:(cover
   OR covering) AND abs:interval` (one record, not on this problem),
-  `all:Jacobsthal` and the large-gaps query (below on Problem 687), none
-  naming a two-fold covering; the API searches titles and abstracts only,
-  so these zeros are weak.
+  `all:Jacobsthal` and the large-gaps query recorded under
+  [[problems/integer_sequences/E0687/_index|Problem 687]].
+  No title or abstract mentioned a two-fold covering.
 - Semantic Scholar: the 100 records citing [FGKMT18], scanned by title
   (none on this problem).
 - The primary sources: [Er79d] p. 79 and [Er80] p. 108.
@@ -328,11 +284,6 @@ Not searched: MathSciNet, zbMATH, Google Scholar, X; the file-sharing
 notes, the shared AI transcripts and the prover dashboard linked in the
 thread and on the tab. Not held: [Ka96], Ford's lecture notes.
 
-**Remaining gaps.** (1) The problem was open on erdosproblems.com while three
-AI-assisted full-solution claims stand unreviewed on their claim pages; an
-independent whole-argument review or a refereed publication of any of them is
-the reopening condition. (2) The thread's sketch and obstruction remarks are
-forum items and are recorded as such.
 <!-- BEGIN problem library links -->
 
 ## Linked library material
@@ -343,6 +294,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/additive_bases/green_2026_100_open_problems/_index|green_2026_100_open_problems]]
 - [[../library/arithmetic_functions/erdos_1979_unconventional_problems_number_theory/_index|erdos_1979_unconventional_problems_number_theory]]
 - [[../library/arithmetic_functions/erdos_1979_unconventional_problems_number_theory/section_3|erdos_1979_unconventional_problems_number_theory / section_3]]
+- [[../library/integer_sequences/xu_2026_erdos_689_lean/_index|xu_2026_erdos_689_lean]]
+- [[../library/integer_sequences/xu_2026_erdos_689_lean/eventual_double_cover|xu_2026_erdos_689_lean / eventual_double_cover]]
 - [[../library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory/_index|erdos_1980_survey_problems_combinatorial_number_theory]]
 - [[../library/primes/maynard_2016_large_gaps_between_primes/_index|maynard_2016_large_gaps_between_primes]]
 

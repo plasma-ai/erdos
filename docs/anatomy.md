@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T01:22:27Z
-updated: 2026-12-05T08:19:27Z
+updated: 2026-12-22T16:00:55Z
 ---
 
 # anatomy
@@ -600,6 +600,14 @@ carries a hand-set standing: a problem without a claim page keeps a provisional
 standing, which the schema check counts and, in its settled mode (the release
 mode), fails, unless that standing is `open` with claim `none`, which needs no
 claim page.
+
+When a question asks for a value in terms of parameters and exhaustive search
+already computes it for each input, another exact algorithm alone does not
+settle the question. In Problem 278 one can try every choice of residues for any
+given list of moduli. An algorithm for that maximum is a partial `answered`
+claim. Use `decidable` when a finite check remains whose outcome would settle
+the question, for instance when a proposed formula has been proved except for
+finitely many cases.
 
 A claim page carries `authors`, `status` (`claimed`, `accepted`, `rejected` or
 `withdrawn`), `claim` (the problem values without `none` and `contested`, plus

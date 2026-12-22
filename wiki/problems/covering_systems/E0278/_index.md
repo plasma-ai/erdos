@@ -8,11 +8,11 @@ desc: |
 tags:
 - Number theory
 - Covering systems
-status: claimed
-claim: answered
+status: open
+claim: none
 parts: [maximum, equal_residues]
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-05T02:37:01Z
+updated: 2026-12-22T16:00:35Z
 ---
 
 # Problem 278
@@ -39,13 +39,15 @@ is one minus their minimum, and its minimum covered density is their worst
 choice. The page's parts are `maximum`, the first question, and
 `equal_residues`, the second.
 
-**Status.** Claimed: Yoshiharu Onishi's pending claim of 10 September 2026
-asserts a complete answer to the first question, the maximum covered density
-as the largest clique inclusion-exclusion value over the compatibility graphs
-that residue choices realize, with a gcd-based dynamic program that computes
-it ([[problems/covering_systems/E0278/claims/2026_09_10_onishi|claim page]]).
-That answer is an exact finite optimization, and whether such an answer is
-what the question asks was left unresolved on the erdosproblems.com thread.
+**Status.** Open. For any fixed list of moduli one can already compute the
+maximum by trying every residue tuple and counting the integers it covers
+in one period of length $\operatorname{lcm}(n_1,\ldots,n_r)$.
+[[problems/covering_systems/E0278/claims/2026_09_10_onishi|Yoshiharu Onishi's claim]]
+of 10 September 2026 replaces this search with a maximization over
+realizable compatibility graphs. The first question asks how the maximum
+depends on the moduli. A different way to search for it on each input
+leaves that question open.
+
 The second question is answered yes: equal residues cover least, by Rogers'
 theorem, first printed in Halberstam and Roth's *Sequences* (1966), and
 independently by Simpson (1986)
@@ -259,10 +261,8 @@ for structured families (Cambie; Schroeder's Theorem A). If their hardness
 claims hold, no exact evaluation in polynomial time exists unless
 $\mathrm P=\mathrm{NP}$, for lists of moduli and, by Schroeder's Theorem C,
 for distinct moduli; Schroeder leaves open whether the distinct-modulus
-covering decision lies in NP (Section 15.1). Whether an exact finite
-optimization answers the first question is a judgment about what Erdős and
-Graham asked; the erdosproblems.com curator gave none before the thread was
-frozen.
+covering decision lies in NP (Section 15.1). The erdosproblems.com curator
+left the scope of the first question unresolved when the thread was frozen.
 
 **Search and read depth.** The status search of 2026-12-05 covered the
 erdosproblems.com pages above, the erdosproblems.ai discussion endpoint (no

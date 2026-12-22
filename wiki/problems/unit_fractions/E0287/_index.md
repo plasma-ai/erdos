@@ -10,14 +10,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T14:17:37Z
+updated: 2026-12-22T14:59:16Z
 ---
 
 # Problem 287
 
 [[problems/unit_fractions/_index|..]]
 
-[[problems/unit_fractions/E0287/claims/_index|claims/]]: The 2 claim pages of Problem 287, one per claimant's result; the problem's standing derives from them.
+[[problems/unit_fractions/E0287/claims/_index|claims/]]: The 3 claim pages of Problem 287, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -46,13 +46,16 @@ cannot be raised.
 (page last edited 23 January 2026). erdosproblems.com explained this label as
 open but refutable by one finite counterexample. The erdosproblems.com
 proof-claim tab is empty. The standing in the frontmatter derives from the claim
-pages, which are both pending partial claims. They are the Lean developments
+pages, which are pending partial claims. They are the Lean developments
 [[problems/unit_fractions/E0287/claims/2026_08_26_pr_huang|Pr_Huang 2026]]
-(largest denominator up to $4\times10^9$, then about $3.74\times10^{60}$) and
+(largest denominator up to $4\times10^9$, then about $3.74\times10^{60}$),
 [[problems/unit_fractions/E0287/claims/2026_09_02_ramji|Ramji 2026]] (up to
-about $8.59\times10^{23}$, then a 959-digit limit). They claim the statement for
-every representation whose largest denominator is below their limits. This would
-settle every $k$ up to about a third of the limit. Nothing claims the statement
+about $8.59\times10^{23}$, then a 959-digit limit), and
+[[problems/unit_fractions/E0287/claims/2026_12_21_wang|Wang 2026]] (a Lean 4
+multi-depth Pocklington exclusion engine with harmonic stretch $543/200$ and a
+20-link deterministic certificate extending the excluded range to about
+$1.88\times10^{1105}$). They claim the statement for every representation whose
+largest denominator lies in their excluded ranges. Nothing claims the statement
 for all $k$, and nothing claims a counterexample.
 
 **Source.** [erdosproblems.com/287](https://www.erdosproblems.com/287),
@@ -136,9 +139,10 @@ $1=\frac12+\frac13+\frac16$ attains the bound and that they do not know
 whether equality occurs infinitely often, or ever again
 ([[../library/number_theory/erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|monograph card]]).
 
-**What is proved.** For all $k$, only the bound $2$. Two pending Lean claims,
-recorded under Finite ranges below, assert the statement for every $k$ up to
-about $10^{958}$; neither is accepted, and the corpus has not built either.
+**What is proved.** For all $k$, only the bound $2$. Pending Lean claims,
+recorded under Finite ranges below, assert the statement for finite ranges of
+the largest denominator; none is accepted, and the corpus has not built any of
+them.
 Erdős's 1932 theorem
 ([[../library/unit_fractions/erdos_1932_egy_kurschak_fele_elemi/theorem_1|theorem (1)]],
 in the Hungarian offprint) states that $1/a+1/(a+d)+\cdots+1/(a+nd)$ is never
@@ -177,20 +181,25 @@ by a prime $>3N/\log N$ for $1\le j\le m$, then all but finitely many solutions
 have a gap $>m$. This is a forum argument, not a published one; it decides no
 instance of the question and has no claim page.
 
-**Finite ranges.** Two public Lean developments claim the statement for every
-representation whose largest denominator $M$ lies below a limit, and each is a
-pending partial claim: since a counterexample with $k$ terms has $n_1<k$ and
-$M\le3(k-1)$, a range $M\le X$ settles every $k\le X/3+1$.
+**Finite ranges.** Three public Lean developments claim the statement on finite
+ranges of the largest denominator $M$, and each is a pending partial claim:
+since a counterexample with $k$ terms has $n_1<k$ and $M\le3(k-1)$, a range
+$M\le X$ settles every $k\le X/3+1$.
 [[problems/unit_fractions/E0287/claims/2026_08_26_pr_huang|Pr_Huang 2026]]
 (research note and Lean project of 26 August 2026 in the repository
 `RexHannes/erdos-287-proof-search`; $M\le4\times10^9$, extended on 10
-September 2026 to about $3.74\times10^{60}$) and
+September 2026 to about $3.74\times10^{60}$),
 [[problems/unit_fractions/E0287/claims/2026_09_02_ramji|Ramji 2026]] (the
 repository `Zed-Rez/erdos-287-lean`, an AI-generated development of 2
 September 2026; $M\le8.59\times10^{23}$, extended on 21 September 2026 to a
-959-digit limit). Neither is on the proof-claim tab, neither has been accepted
-by erdosproblems.com or built by the corpus, and both say the problem remains
-open.
+959-digit limit), and
+[[problems/unit_fractions/E0287/claims/2026_12_21_wang|Wang 2026]] (the
+repository `Ethan-prog-netizen/erdos-835-287-progress` of 21 December 2026;
+Lean 4 multi-depth Pocklington engine with stretch $543/200$ and a 20-link
+deterministic certificate covering
+$(4.0475\times10^{1096}, 1.8814\times10^{1105}]$). None is on the proof-claim
+tab, none has been accepted by erdosproblems.com or built by the corpus, and
+all say the problem remains open.
 
 **Other thread items (none is progress).** The discussion thread also contains
 finite checks and proposals, most with a disclosed AI-assistance statement,

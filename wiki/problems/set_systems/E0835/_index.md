@@ -11,14 +11,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-20T02:33:13Z
+updated: 2026-12-22T18:40:57Z
 ---
 
 # Problem 835
 
 [[problems/set_systems/_index|..]]
 
-[[problems/set_systems/E0835/claims/_index|claims/]]: The 2 claim pages of Problem 835, one per claimant's result; the problem's standing derives from them.
+[[problems/set_systems/E0835/claims/_index|claims/]]: The 3 claim pages of Problem 835, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -31,8 +31,12 @@ among the $k$-sized subsets of $A$?
 [[problems/set_systems/E0835/claims/2025_12_31_ma_tang|Ma and Tang]]
 claim that $k+1$ must be prime. The
 [[problems/set_systems/E0835/claims/2026_01_23_deepmind|AlphaProof result]]
-for $k=9$ lies within that exclusion. The reported exclusions below
-leave $k=16$ as the first candidate.
+for $k=9$ lies within that exclusion.
+[[problems/set_systems/E0835/claims/2026_12_21_wang|Wang 2026]] formalizes in
+Lean 4 universal structural theorems (including odd-$k$ exclusion and
+complement closure) and infinite families of prime-order automorphism
+obstructions, leaving asymmetric colorings for prime $k+1\ge17$ open. The
+reported exclusions below leave $k=16$ as the first candidate.
 
 **Source.** [erdosproblems.com/835](https://www.erdosproblems.com/835), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #835,
@@ -53,8 +57,12 @@ https://www.erdosproblems.com/835.
 gives the equivalence with the Johnson graph statement and links
 [[../library/set_systems/stokes_2026_erdos_problem_835_composite_case/johnson_chromaticNumber_composite|Matt Stokes's formalization]]
 for the composite, odd and $k=9$ exclusions. The proof bodies for those
-three statements are in Stokes's `Solution.lean`. None of the Lean
-developments was built or replayed here.
+three statements are in Stokes's `Solution.lean`. Separately,
+[[problems/set_systems/E0835/claims/2026_12_21_wang|Wang 2026]] links a Lean 4
+development covering balanced incidence, complement closure, hereditary
+derivation, odd-$k$ exclusion, a $J(2r,r)$ symmetry reduction, and three
+infinite families of Lucas–modular prime-order automorphism obstructions. None
+of the Lean developments was built or replayed here.
 
 ## Current assessment
 
@@ -74,7 +82,7 @@ three perfect matchings of $K_4$ give such a coloring.
 The erdosproblems.com label was verifiable: a positive answer for one $k$ is a
 finite object checked by a finite computation, while a negative answer would
 need an argument for every $k$. The problem is open, and the known partial
-results all exclude values of $k$:
+results all exclude values of $k$ or symmetry classes of colorings:
 
 - For $3\le k\le 8$ the answer is no. The chromatic numbers of $J(2k,k)$
   tabulated on Brouwer's Johnson-graph page, which the erdosproblems.com remark
@@ -104,6 +112,15 @@ results all exclude values of $k$:
   independence number of $J(2k,k)$, with the bound $\chi\ge|V|/\alpha$ on the
   chromatic number, gives $\chi(J(2k,k))\ge k+2$ exactly when $k+1$ is
   composite, so these instances were already excluded.
+- A Lean 4 repository and companion note of 21 December 2026 by Ethan Cheung
+  Wang (`Ethan-prog-netizen/erdos-835-287-progress`; `iis:2612.01729`)
+  formalizes balanced incidence, direct inclusion-exclusion complement closure
+  for even $k$, hereditary derivation, odd-$k$ exclusion, a universal
+  $J(2r,r)$ symmetry reduction, and a Lucas–modular prime-order automorphism
+  obstruction excluding three infinite families of symmetric colorings strictly
+  beyond the $J(2r,r)$ reduction. See
+  [[problems/set_systems/E0835/claims/2026_12_21_wang|Wang 2026]]. Asymmetric
+  colorings for prime $k+1\ge17$ are not excluded.
 
 These exclusions leave $k>8$ with $k+1$ prime. The erdosproblems.com
 discussion thread (nine comments, accessed 2026-10-07) carries further

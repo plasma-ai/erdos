@@ -4,22 +4,22 @@ title: Problem 579
 desc: |
   Asks whether, for fixed $\delta>0$ and large $n$, every $K_{2,2,2}$-free graph
   on $n$ vertices with at least $\delta n^2$ edges has an independent set of
-  size $\gg_\delta n$. It is false at $\delta=3/2048$ by a Lean construction
-  that Conjectures.io certified.
+  size $\gg_\delta n$. Jordan disproved this at $\delta=3/2048$. Patil claims
+  a lower bound of $1/16$ for the Ramsey--Turán density.
 tags:
 - Graph theory
 - Turán numbers
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T06:39:09Z
+updated: 2026-12-23T04:29:36Z
 ---
 
 # Problem 579
 
 [[problems/extremal_graph_theory/_index|..]]
 
-[[problems/extremal_graph_theory/E0579/claims/_index|claims/]]: The 2 claim pages of Problem 579, one per claimant's result; the problem's standing derives from them.
+[[problems/extremal_graph_theory/E0579/claims/_index|claims/]]: The 3 claim pages of Problem 579, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -63,6 +63,12 @@ for $\delta\le3/2048$. In the sources' language, $\mathrm{RT}(n;K_{2,2,2};o(n))$
 is not $o(n^2)$. This answers in the negative the question of Balogh and Lenz
 whether $\theta(K_{2,2,2})=0$, and also Problem C of Liu, Reiher, Sharifzadeh
 and Staden.
+
+In work with OpenAI Codex,
+[[problems/extremal_graph_theory/E0579/claims/2026_12_20_patil|Tanmay Patil]]
+claims counterexamples for every $0 < \delta < 1/16$. This would raise the
+lower bound on $\theta(K_{2,2,2})$ to $1/16$. The improvement is `claimed`
+pending independent review. Jordan's disproof determines the standing.
 
 The status-defining source is a Lean proof accepted by the bounty site
 Conjectures.io (record `e4934265-aa96-4bf5-a3c0-d01153dfcfaa`, task type
@@ -122,8 +128,8 @@ The paper states on p. 72 that "by Theorem 1, we know that $c(G_1)\le\frac18$
 but we have no other information" about $G_1=K_{2,2,2}$. Its (1.14) shows that
 no graph has a critical number strictly between $1/8$ and $1/4$. With the
 certified construction, the Ramsey--Turán density $\theta(K_{2,2,2})$ lies in
-$[3/2048,1/8]$. The search whose scope the Current assessment records had found
-no source either way, and the Conjectures.io-certified record is the first.
+$[3/2048,1/8]$. Patil's claim would narrow this interval to $[1/16,1/8]$.
+The upper bound is unchanged.
 
 **Provenance of the proof file.**
 https://conjectures.io/results/e4934265-aa96-4bf5-a3c0-d01153dfcfaa/solution
@@ -179,7 +185,10 @@ Erdős Problem #579, https://www.erdosproblems.com/579, accessed 2026-09-18.
   posed as a question without a conjectured answer. Library home:
   [[../library/extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory]].
 
-**Formalization.** Statement only. The file
+**Formalization.** The
+[[problems/extremal_graph_theory/E0579/claims/evidence/_index|Lean source and replay instructions for Patil's claim]]
+use the statement at the revision cited there. The earlier catalogue entry
+below formalizes the statement alone. The file
 [`ErdosProblems/579.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/579.lean)
 of formal-conjectures (Apache License 2.0; main as fetched 2026-09-18, the link
 pinned to that revision) defines `octahedron` as
@@ -280,15 +289,15 @@ and does not treat $K_{2,2,2}$. So the question stood open in 1983, 2011 and
 and Lenz (p. 2), $\mathrm{RT}(n,K_4,n2^{-\omega\sqrt{\log n}})=o(n^2)$, concerns
 $K_4$ and a smaller independence number and does not bear on the statement.
 
-**What is not known.** The value of the Ramsey--Turán density
-$\theta(K_{2,2,2})$ within $[3/2048,1/8]$: the certified construction (Status)
-gives $K_{2,2,2}$-free graphs with $(3/2048)n^2$ edges and sublinear
-independence number, and Theorem 1 of [EHSS83] gives a linear independent set
-once $\delta>1/8$, so whether $\delta n^2$ edges force a linear independent
-set is open exactly for $\delta$ in $(3/2048,1/8]$, and no source read treats
-that range. The sources read do not say whether the Bollobás--Erdős graphs of
-Problem 22, which have density $1/8$ and sublinear independence number,
-contain $K_{2,2,2}$.
+**What is not known.** The accepted bounds are
+$3/2048 \le \theta(K_{2,2,2}) \le 1/8$. Under
+[[problems/extremal_graph_theory/E0579/claims/2026_12_20_patil|Patil's claimed bound]],
+the remaining range for the question of a linear-sized independent set
+would shrink from $(3/2048,1/8]$ to $[1/16,1/8]$.
+The left endpoint is included because the finite construction requires
+$\delta < 1/16$. The sources read do not say whether the Bollobás--Erdős
+graphs of Problem 22, which have density $1/8$ and sublinear independence
+number, contain $K_{2,2,2}$.
 
 **Search scope.** These routes record the literature before the certified
 record; none found a proof, a disproof, a preprint on $K_{2,2,2}$ or a proof
@@ -333,6 +342,10 @@ a separate file on Conjectures.io (Status above).
   $K_{2,2,2}$-free graphs on $n$ vertices with at least $(3/2048)n^2$ edges
   and independence number below $cn$, for every $c>0$ and every size
   threshold; the statement is false at $\delta=3/2048$ (Status).
+- [[problems/extremal_graph_theory/E0579/claims/2026_12_20_patil|Patil's claim]]
+  (20 December 2026, with OpenAI Codex) concerns every $0 < \delta < 1/16$.
+  For each $c>0$ it asserts that arbitrarily large $K_{2,2,2}$-free graphs
+  have at least $\delta n^2$ edges and independence number below $cn$.
 - [[../library/ramsey_theory/erdos_1983_more_results_ramsey_turan_type_problems/theorem_1|Erdős--Hajnal--Sós--Szemerédi, Theorem 1]]
   (1983): $\mathrm{RT}(n;G;o(n))\le a_ln^2(1+o(1))$ for $G\in\mathrm{Arb}(l)$;
   with $K_{2,2,2}\in\mathrm{Arb}(4)$ this is the case $\delta>1/8$ that the

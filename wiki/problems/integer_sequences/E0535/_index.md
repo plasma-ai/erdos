@@ -10,7 +10,7 @@ tags:
 status: solved
 claim: proved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-04T01:53:06Z
+updated: 2026-12-23T08:04:31Z
 ---
 
 # Problem 535
@@ -38,51 +38,18 @@ $n$ contain $t$ with pairwise the same greatest common divisor, one more than
 the largest admissible size, so every bound below transfers with a change of at
 most one. Abbott and Gardner write $f(n,k)$ for the largest size.
 
-**Status.** Solved, in this sense: the upper bound that Erdős conjectured,
-$f_r(N)\le N^{C_r/\log\log N}$, of the order of his 1964 lower bound, holds.
-That bound is not Plasma AI's. It follows from
-Erdős's 1964 reduction and OpenAI's fixed-base sunflower theorem of 24
-November 2026, and it was first proved formally in
-[[problems/integer_sequences/E0535/claims/2026_11_25_hughes|a Lean file of 25 November 2026 listed under the name Lynn Hughes]]
-and in
-[[problems/integer_sequences/E0535/claims/2026_11_26_kitamura|Kenta Kitamura's Lean development of 26 November 2026]],
-each from OpenAI's Lean proof of that theorem.
-[[problems/integer_sequences/E0535/claims/2026_12_01_plasma_ai|Plasma AI's Lean development]],
-public since 2026-12-01, proves the bound again and adds what is new: the
-limit $\log f_r(N)\cdot\log\log N/\log N\to\log b_r$, where $b_r$ is the
-optimal exponential base for families of $m$-element sets without an
-$r$-sunflower, and, for Erdős's stronger variant, the bound $(1+b_r)^k$ and
-the exact exponential rate $1+b_r$. All three claims rest on OpenAI's Lean
-proof of the sunflower theorem; Plasma AI's development vendors it in a ported
-copy in which two proofs differ from upstream. The constant $b_r$ is not known
-in closed form: that is the sunflower problem, Problem 20. Plasma AI's claim
-is accepted here, on the grounds its claim page gives. The two earlier claims
-are recorded as claimed: this corpus opened those developments at their final
-statements and has not built or reviewed them.
-
-The erdosproblems.com page for the problem showed no status label on
-2026-12-03: erdosproblems.com no longer shows statuses, as the Erdős Problem a
-Day page for the problem says, and the page's problem box, which carried the
-label OPEN in this corpus's copy of 2026-09-04, now carries none. The page was last
-edited on 29 April 2026 and showed nine comments and no proof claim. The
-community database at teorth/erdosproblems, read on 2026-12-03 at its commit of
-2026-12-01, records the problem as open, with a last update of 2025-08-31.
-
-Before these claims three bounds were in hand.
-Erdős's 1964 theorem gives $N^{c_r/\log\log N}<f_r(N)<N^{3/4+\varepsilon}$ for
-every fixed $r\ge3$ and $\varepsilon>0$
-([[problems/integer_sequences/E0535/claims/1964_03_20_erdos|Erdős (1964)]]).
-Abbott and Hanson improved the upper exponent to $1/2+\varepsilon$
-([[problems/integer_sequences/E0535/claims/1970_11_01_abbott_hanson|Abbott and Hanson (1970)]]).
-Their paper is not held, and the result is attested by Erdős's 1973 survey and
-by erdosproblems.com. erdosproblems.com derives
-$f_r(N)\le N^{C_r\log\log\log N/\log\log N}$, hence $f_r(N)\le N^{o(1)}$, by
-inserting the Alweiss–Lovett–Wu–Zhang sunflower bound into Erdős's 1964
-argument. The corpus has not checked that derivation. Erdős conjectured that the
-lower bound gives the right order. No source determining the order of $f_r(N)$,
-and no proof claim, was found in the search dated 2026-09-18 UTC whose scope the
-Current assessment records. That was a bounded negative finding, not a
-certificate of openness.
+**Status.** Solved, in this sense: the upper bound Erdős conjectured,
+$f_r(N)\le N^{C_r/\log\log N}$ for each fixed $r\ge3$ and all large $N$,
+holds. It follows from his 1964 reduction and OpenAI's sunflower theorem of
+24 November 2026.
+[[problems/integer_sequences/E0535/claims/2026_11_25_hughes|Lynn Hughes]]
+(25 November) and
+[[problems/integer_sequences/E0535/claims/2026_11_26_kitamura|Kenta Kitamura]]
+(26 November) claim Lean proofs of it.
+[[problems/integer_sequences/E0535/claims/2026_11_30_plasma_ai|Plasma AI]]
+(30 November) proves in Lean the sharp growth rate, for this problem and for
+Erdős's stronger variant. It is given in terms of the sunflower constant, whose
+value is not known.
 
 **Source.** [erdosproblems.com/535](https://www.erdosproblems.com/535),
 accessed 2026-09-18: the problem page (OPEN, with the label text saying the
@@ -182,6 +149,30 @@ earlier developments at their final statements and did not build them.
 
 ## Current assessment
 
+The erdosproblems.com page for the problem showed no status label on
+2026-12-03: erdosproblems.com no longer shows statuses, as the Erdős Problem a
+Day page for the problem says, and the page's problem box, which carried the
+label OPEN in this corpus's copy of 2026-09-04, now carries none. The page was last
+edited on 29 April 2026 and showed nine comments and no proof claim. The
+community database at teorth/erdosproblems, read on 2026-12-03 at its commit of
+2026-12-01, records the problem as open, with a last update of 2025-08-31.
+
+Before the claims of November 2026 three bounds were in hand.
+Erdős's 1964 theorem gives $N^{c_r/\log\log N}<f_r(N)<N^{3/4+\varepsilon}$ for
+every fixed $r\ge3$ and $\varepsilon>0$
+([[problems/integer_sequences/E0535/claims/1964_03_20_erdos|Erdős (1964)]]).
+Abbott and Hanson improved the upper exponent to $1/2+\varepsilon$
+([[problems/integer_sequences/E0535/claims/1970_11_01_abbott_hanson|Abbott and Hanson (1970)]]).
+Their paper is not held, and the result is attested by Erdős's 1973 survey and
+by erdosproblems.com. erdosproblems.com derived
+$f_r(N)\le N^{C_r\log\log\log N/\log\log N}$, hence $f_r(N)\le N^{o(1)}$, by
+inserting the Alweiss–Lovett–Wu–Zhang sunflower bound into Erdős's 1964
+argument. The corpus has not checked that derivation. Erdős conjectured that the
+lower bound gives the right order. No source determining the order of $f_r(N)$,
+and no proof claim, was found in the search dated 2026-09-18 UTC whose scope is
+recorded below. That was a bounded negative finding, not a certificate of
+openness.
+
 **The question (erdosproblems.com formulation of 2026-09-18).** The statement
 above; OPEN; last edited 29 April 2026. The commentary: Erdős [Er64] proved
 $f_r(N)\le N^{3/4+o(1)}$ and Abbott and Hanson [AbHa70] improved the exponent to
@@ -211,8 +202,8 @@ sunflower bounds now available, inserted into that argument. The proof-claim tab
 is empty. The refereed bounds the commentary credits have their own claim pages,
 [[problems/integer_sequences/E0535/claims/1964_03_20_erdos|Erdős (1964)]] and
 [[problems/integer_sequences/E0535/claims/1970_11_01_abbott_hanson|Abbott and Hanson (1970)]].
-Both are partial. The standing derives from Plasma AI's full claim of 1
-December 2026, accepted on its Lean formalization (below).
+Both are partial. The standing derives from Plasma AI's full claim of 30
+November 2026, accepted on its Lean formalization (below).
 
 **The 1962 and 1964 origins.** Problem 14 of [Er62]
 ([[../library/integer_sequences/erdos_1962_szamelmeleti_megjegyzesek_iv/problem_14|result page]],
@@ -339,8 +330,8 @@ problem, the conjectured upper bound and its case $r=3$, on 25 November 2026
 ([retirement notes](https://github.com/conjectures-io/conjectures-tasks/blob/1626be8827695d251601ba51afb304d3b4ac90c6/tiers/tier-1/RETIREMENTS.md)),
 saying that its review checked the reduction and did not replay the Lean proof.
 
-**The sharp growth rate (Plasma AI, December 2026).**
-[[problems/integer_sequences/E0535/claims/2026_12_01_plasma_ai|Plasma AI's Lean development]]
+**The sharp growth rate (Plasma AI, November 2026).**
+[[problems/integer_sequences/E0535/claims/2026_11_30_plasma_ai|Plasma AI's Lean development]]
 states five theorems for every $r\ge3$. Write $b_r$ for the supremum over
 $m\ge1$ of $S_r(m)^{1/m}$, where $S_r(m)$ is the largest size of a family of
 $m$-element sets without an $r$-sunflower. The first two theorems are the
@@ -386,7 +377,7 @@ erdosproblems.com curator, Thomas Bloom, answered that the argument is Erdős's
 1964 sketch with the modern sunflower input and that the bounds were already
 known. The note is recorded as an exposition of the known bounds with declared
 AI assistance, not as new progress, and it has no claim page: it claims no
-result beyond the bounds already recorded under Status, the curator credits it
+result beyond the bounds already recorded above, the curator credits it
 with none, and the proof-claim tab carries no entry for it. The corpus has not
 checked the note. The Abbott–Gardner paper of 1967 shows that the same doubt
 about priority applies to any exposition of Erdős's argument.
@@ -433,7 +424,7 @@ their locators; the [Er69] card and the [Er73] card carry their rows for this
 problem. (6) The proofs of Plasma AI's Lean development were not read line by
 line here, and the written proofs in its blueprint are accepted by no check of
 this corpus. (7) The two
-earlier Lean developments that prove the conjectured upper bound, Hughes's and
+earlier Lean developments for the conjectured upper bound, Hughes's and
 Kitamura's, are pending claims: each was opened at its final statements and
 neither is built or reviewed here. The search of 2026-09-18 has not been
 repeated, so an earlier public claim of the bound than Hughes's cannot be

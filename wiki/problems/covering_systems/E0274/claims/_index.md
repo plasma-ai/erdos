@@ -4,7 +4,7 @@ desc: The 8 claim pages of Problem 274, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-12-22T07:29:40Z
+updated: 2026-12-23T00:49:42Z
 ---
 
 # problems/covering_systems/E0274/claims
@@ -37,12 +37,14 @@ finite-index subgroups repeats an index. The general question stays open.
 partition of a solvable group into at least two left cosets. It also
 proves that a subgroup index repeats.
 
-[[problems/covering_systems/E0274/claims/2026_12_04_le|2026_12_04_le]]: Nguyen Vu Le claims a computer-assisted proof of the Herzog–Schönheim
-conjecture for every finite non-solvable group of order at most 40319,
-independent of Menon's solvable case. The general question stays open.
+[[problems/covering_systems/E0274/claims/2026_12_04_le|2026_12_04_le]]: Nguyen Vu Le proves the Herzog–Schönheim conjecture for finite
+non-solvable groups of order at most 40319. Plasma AI accepted this
+partial result after independent review and computation.
 
 [[problems/covering_systems/E0274/claims/2026_12_16_heugh|2026_12_16_heugh]]: Aydin Heugh claims that every nontrivial finite partition of a group into
 cosets repeats an index. The public description states the result, but the
 proof files are restricted.
+
+[[problems/covering_systems/E0274/claims/evidence/_index|evidence/]]: Evidence for Le's result on non-solvable groups through order 40319.
 
 ***

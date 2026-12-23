@@ -3,7 +3,7 @@ name: distance_problems
 title: "Distance Problems"
 desc: "Sources filed under Distance Problems, with cross-references to related work."
 created: 2026-09-05T02:56:28Z
-updated: 2026-12-22T15:17:49Z
+updated: 2026-12-23T03:22:51Z
 ---
 
 # Distance Problems
@@ -194,6 +194,9 @@ with expert vetting, four of them by apparently new proofs.
 [[distance_problems/fishburn_1995_convex_polygons_few_intervertex_distances/_index|fishburn_1995_convex_polygons_few_intervertex_distances/]]: Classifies up to similarity the convex polygons whose number of distinct
 intervertex distances equals or just exceeds Altman's lower bound of
 floor(n/2).
+
+[[distance_problems/fishburn_1997_distances_convex_polygons/_index|fishburn_1997_distances_convex_polygons/]]: Fishburn shows that for $3\le n\le8$ the minimum sum of the numbers of
+distinct distances from the vertices of a convex $n$-gon is $\binom n2$.
 
 [[distance_problems/fox_2016_more_distinct_distances_local_conditions/_index|fox_2016_more_distinct_distances_local_conditions/]]: Proves that n planar points any p of which determine at least
 binom(p,2)-p+6 distinct distances determine at least n^(8/7-o(1))

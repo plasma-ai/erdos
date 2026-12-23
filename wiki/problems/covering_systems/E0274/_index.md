@@ -11,7 +11,7 @@ status: claimed
 claim: disproved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-22T07:29:40Z
+updated: 2026-12-23T00:48:33Z
 ---
 
 # Problem 274
@@ -59,8 +59,11 @@ subgroups.
 claims a negative answer for all groups. His public announcement states
 the conclusion and two bounds, but access to the proof is restricted.
 [[problems/covering_systems/E0274/claims/2026_10_02_menon|Murali Menon's accepted partial result]]
-gives a negative answer for every solvable group. It leaves the
-general claim pending.
+gives a negative answer for every solvable group.
+[[problems/covering_systems/E0274/claims/2026_12_04_le|Nguyen Vu Le's accepted partial result]]
+covers finite non-solvable groups of order at most $40319$. Together they
+imply that any finite counterexample has order at least $40320$. Heugh's
+general claim remains pending.
 
 **Source.** [erdosproblems.com/274](https://www.erdosproblems.com/274), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #274,
@@ -157,11 +160,13 @@ in 2019. Menon's [[../library/group_theory/menon_2026_two_questions_g_harmonic_t
 is a different work.
 
 For non-solvable groups,
-[[problems/covering_systems/E0274/claims/2026_12_04_le|Nguyen Vu Le's preprint]]
-claims the repeated-index conclusion through order $40319$ without assuming
-Menon's solvable case. The proof uses a finite computation and is only
-partly formalized. If Le's claim holds, a finite counterexample
-must have order at least $40320$.
+[[problems/covering_systems/E0274/claims/2026_12_04_le|Le's Theorem 1]]
+proves the repeated-index conclusion through order $40319$ without assuming
+Menon's solvable case. Plasma AI accepted the result after a
+[[problems/covering_systems/E0274/claims/evidence/verify/le_whole_claim/grade|graded independent review]].
+The referee reconstructed the missing bounds and checked all $2535$ cases
+from order $1440$ through $40319$. The argument relies on GAP and its
+catalogue of perfect groups. Only parts of the proof are formalized.
 
 Heugh's announcement places no restriction on group order or cell count.
 The search covered the sources cited here, including the public Zenodo
@@ -169,8 +174,8 @@ record on 20 December 2026. The proof files could not be read.
 
 ## Known Results
 
-By Menon's result any finite counterexample must be nonsolvable.
-Margolis and Schnabel's Theorem A requires order at least $1440$.
+By Menon's and Le's results, any finite counterexample must be
+non-solvable and have order at least $40320$.
 A counterexample must have at least eight cells, or at least
 eighteen if Itabe's bound holds.
 

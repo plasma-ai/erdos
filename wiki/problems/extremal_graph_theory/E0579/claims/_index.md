@@ -4,7 +4,7 @@ desc: The 3 claim pages of Problem 579, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-12-23T04:29:36Z
+updated: 2026-12-23T06:49:13Z
 ---
 
 # problems/extremal_graph_theory/E0579/claims
@@ -25,6 +25,6 @@ that review.
 $d n^2$ edges for every $d < 1/16$ and arbitrarily small independence
 ratio. This would give a Ramsey--Turán density of at least $1/16$.
 
-[[problems/extremal_graph_theory/E0579/claims/evidence/_index|evidence/]]: Lean source and replay instructions for Patil's claimed lower bound.
+[[problems/extremal_graph_theory/E0579/claims/evidence/_index|evidence/]]: Replay instructions for Patil's claimed lower bound.
 
 ***

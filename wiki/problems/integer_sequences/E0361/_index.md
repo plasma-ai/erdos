@@ -11,7 +11,7 @@ status: solved
 claim: answered
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-22T06:16:18Z
+updated: 2026-12-22T22:56:30Z
 ---
 
 # Problem 361
@@ -35,23 +35,16 @@ irregular. This page and its claims read the second question as asking whether
 $f_c(n)/n$ fails to converge, the reading Beyer de Ryke's note states as its
 interpretation.
 
-**Status.** Solved: an accepted full claim, on
-[[problems/integer_sequences/E0361/claims/2026_12_18_plasma_ai|Plasma AI's page]],
-proves in Lean an eventual exact count at every fixed real $c>0$, a
-square-root correction with bounded remaining error, and that
-$f_c(n)/n$ fails to converge precisely for $0<c<1$, where $f_c(n)$ is
-the maximum in the Statement. The count supplies no general numerical
-threshold below one. It is accepted on this corpus's rebuild,
-Comparator check and kernel replay of the formalization and a graded
-statement review, as the claim page states. Alon's Corollary 2.6 gives
-the leading term at $c=1/2$ along even targets. An accepted partial
-claim by Zhuang, Li, Cai and Yang proves in Lean the leading term at
-every fixed real $c>0$. It is accepted on this corpus's rebuild,
-Comparator check and kernel replay and a graded statement review.
-Principia Math, Beyer de Ryke and Matijasevick claim the nonconvergence
-precisely for $0<c<1$. Cinna Davis's project claims exact counts at
-reciprocal cutoffs. Bloom's catalog listed it as open on 6 October 2026.
-Its page, last edited 12 December 2026, records Principia Math's claim.
+**Status.** Solved. Write $f_c(n)$ for the maximum in the Statement.
+[[problems/integer_sequences/E0361/claims/2026_12_16_zhuang_et_al|Zhuang, Li, Cai and Yang]]
+(16 December 2026) prove its leading term at every fixed real $c>0$.
+[[problems/integer_sequences/E0361/claims/2026_12_18_plasma_ai|Plasma AI]]
+(18 December) proves an exact formula for every such $c$ and all sufficiently
+large $n$. The dependence on $n$ is irregular exactly when $0<c<1$, as
+[[problems/integer_sequences/E0361/claims/2026_07_23_principia_math|Principia Math]]
+first claimed. On 18 December 2026 erdosproblems.com
+[reworded the first question](https://www.erdosproblems.com/history/361).
+The Statement above is the earlier wording.
 
 **Source.** [erdosproblems.com/361](https://www.erdosproblems.com/361), accessed
 2026-12-17. Cite as: T. F. Bloom, Erdős Problem #361,
@@ -86,8 +79,8 @@ arXiv, Zenodo, public GitHub projects and the associated Palomar
 records. Searches used the problem number, titles, citations and
 announcements. They did not cover subscription databases, unpublished
 work or all papers under other names. The search found the earlier
-results below and no earlier eventual exact count at every fixed real
-cutoff.
+results below and no earlier exact arithmetic formula at every fixed
+real cutoff.
 
 ## Known Results
 

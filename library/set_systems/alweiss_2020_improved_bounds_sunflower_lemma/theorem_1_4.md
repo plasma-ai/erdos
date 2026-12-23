@@ -5,7 +5,7 @@ desc: |
   The main sunflower theorem of Alweiss, Lovett, Wu and Zhang, the input of
   erdosproblems.com's subpolynomial upper bound for the equal-gcd problem.
 created: 2026-09-18T06:20:00Z
-updated: 2026-10-08T14:29:35Z
+updated: 2026-12-23T04:39:55Z
 ---
 
 ***
@@ -55,6 +55,17 @@ engine is
 a spreadness bound proved by repeated random
 sampling and a set-shrinking argument (Section 2), per the paper's
 introduction.
+
+[Justus Springer's Lean-Eval statement](https://github.com/leanprover/lean-eval/blob/38361be884302c7edce1908c4aef8296eb2cb27e/generated/annals_improved_bounds_sunflower_lemma/Challenge.lean#L35-L50)
+requires $w\geq 2$. Its
+[definitions](https://github.com/leanprover/lean-eval/blob/38361be884302c7edce1908c4aef8296eb2cb27e/generated/annals_improved_bounds_sunflower_lemma/ChallengeDeps.lean#L19-L37)
+allow sets of size at most $w$ and use logarithms to base $1.9$.
+The [Lean proof](https://github.com/HuggingMath/TheoremOS/blob/25bbcb830d32cd061d943cf504e6f1dbba53c36c/submitted/annals_improved_bounds_sunflower_lemma/Submission.lean#L40-L55)
+by [TheoremOS with GPT-6.1](https://github.com/leanprover/lean-eval-submissions/issues/2144)
+uses [one constant](https://github.com/HuggingMath/TheoremOS/blob/25bbcb830d32cd061d943cf504e6f1dbba53c36c/submitted/annals_improved_bounds_sunflower_lemma/Submission/Helpers.lean#L1461-L1500)
+for all $r\geq 3$ and $w\geq 2$.
+Lean-Eval [recorded a pass](https://github.com/leanprover/lean-eval-submissions/issues/2144#issuecomment-6222767100)
+on 16 October 2026.
 
 ## Dependencies
 

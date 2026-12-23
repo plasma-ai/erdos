@@ -9,8 +9,9 @@ tags:
 - Analysis
 status: solved
 claim: disproved
+erdosproblems_label: disproved (Lean)
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-08T18:26:34Z
+updated: 2026-12-23T04:25:31Z
 ---
 
 # Problem 967
@@ -28,16 +29,15 @@ $$
 1+\sum_{k}\frac{1}{a_k^{1+it}}\neq 0?
 $$
 
-**Status.** DISPROVED (LEAN). erdosproblems.com credits Yip [Yi25]. Yip's
-representation theorem yields, for each real $t\neq 0$, an admissible infinite
-sequence with $1+\sum_k a_k^{-(1+it)}=0$. The standing derives from
-[[problems/analysis/E0967/claims/2025_12_18_yip|Yip's claim page]]. The
-erdosproblems.com Lean marker refers to a third-party formalization that this
-corpus has not built. erdosproblems.com records the finite-sequence variant as
-open.
+**Status.** No. For every real $t\neq 0$,
+[[problems/analysis/E0967/claims/2025_12_18_yip|Fredy Yip]] [Yi25] constructed
+an admissible infinite sequence with $1+\sum_k a_k^{-(1+it)}=0$. For finite
+sequences, Valentin Hornung
+[claims a proof of nonvanishing](https://github.com/muhuuh/erdos-967-lean/blob/09b3f2236bfd6240ade7ac84142d3f4cd3ad63f1/PROOF.md)
+for every real $t$.
 
 **Source.** [erdosproblems.com/967](https://www.erdosproblems.com/967), accessed
-2026-09-04. Cite as: T. F. Bloom, Erdős Problem #967,
+2026-12-23. Cite as: T. F. Bloom, Erdős Problem #967,
 https://www.erdosproblems.com/967.
 
 **References.**
@@ -71,13 +71,15 @@ records]]. Erdős--Ingham's external Tauberian proof is contextual here and is
 not reconstructed in the corpus.
 
 The arXiv record, read 2026-10-07, lists only v1 and no journal reference; this
-does not establish peer-review acceptance. The erdosproblems.com thread carries
-no further claim on the exact question: a comment of 18 July 2026, in which the
-poster credits the observation to Claude Opus, argues that Schanuel's conjecture
-would imply nonvanishing for every finite sequence, and a comment of December
-2025 links a preprint that proposes a reformulation and research directions.
-Neither is a dated manuscript claiming this problem, so neither has a claim
-page.
+does not establish peer-review acceptance. A December 2025 comment on the
+erdosproblems.com thread links a preprint that proposes a reformulation and
+research directions.
+
+The erdosproblems.com remarks describe the finite case as open. The Recent
+developments section of the same page links
+[Hornung's work](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite)
+on both finite questions. Nonzero partial sums can converge to zero, so
+finite nonvanishing is consistent with Yip's counterexample.
 
 The formal evidence has a separate limitation. In
 [the formal-conjectures statement file](https://github.com/google-deepmind/formal-conjectures/blob/a031bd4e40d6d835b12d83cf5b42ae84ea48a3b3/FormalConjectures/ErdosProblems/967.lean),
@@ -145,10 +147,39 @@ review]], confirmed these source-derived details and the exact
 increasing-sequence transfer. Their separate authorship does not make them part
 of the printed v1 proof and gives no formal or peer-review-acceptance credit.
 
-Yip's Conjecture 3.1 and Question 3.2 (p.3) retain the finite-set question and
-$S=\{2,3,5\}$ respectively. Their nonvanishing assertions are open in that
-source. The general infinite construction does not resolve these finite
-questions.
+**Finite sets.** [Yip's Conjecture 3.1](https://arxiv.org/pdf/2512.16528v1#page=3)
+asserts that for every finite set $S$ of integers greater than $1$ and every
+real $t$,
+
+$$
+1+\sum_{n\in S}n^{-1-it}\ne 0.
+$$
+
+In his [13 December 2026 note](https://doi.org/10.5281/zenodo.25443950),
+Valentin Hornung claims a proof of the conjecture. He also gives a separate
+cubic argument for $S=\{2,3,5\}$, the case
+[Erdős and Ingham singled out on p. 355](https://users.renyi.hu/~p_erdos/1964-05.pdf#page=15)
+and Yip recorded as Question 3.2. Hornung credits Astra 6.3 with Codex for
+assistance with the arguments, formalization and exposition.
+
+A [July 2026 forum post](https://www.erdosproblems.com/forum/thread/967#post-7834)
+credits Claude Opus with the idea of combining Schanuel's conjecture with
+complex conjugation. For nonempty $S$ and $t\ne0$,
+[Hornung's argument](https://github.com/muhuuh/erdos-967-lean/blob/09b3f2236bfd6240ade7ac84142d3f4cd3ad63f1/PROOF.md)
+uses one variable $x_q=q^{-1-it}$ per prime divisor $q$ of the elements of
+$S$. By Schanuel's theorem one can omit a prime $p$ so that the remaining
+values are algebraically independent. A zero and its conjugate would give
+two polynomial equations. Eliminating $x_p$ gives a resultant that vanishes
+at the remaining values. Hornung shows that this polynomial is nonzero
+modulo $p$, contradicting algebraic independence.
+
+Hornung's [Lean replay](https://github.com/muhuuh/erdos-967-lean/blob/09b3f2236bfd6240ade7ac84142d3f4cd3ad63f1/VERIFY.md)
+uses [Andrew Sutherland's export](https://math.mit.edu/~drew/schanuel/) of
+OpenAI's proof of Schanuel's conjecture. Neither final theorem takes the
+conjecture as a hypothesis. Hornung's
+[axiom reports](https://github.com/muhuuh/open_math_solved/blob/01ade1e89bf832d0fd387ff21330e4405283157b/results/erdos-967-finite/replay/checked.txt#L57-L63)
+list only `propext`, `Classical.choice` and `Quot.sound` for both theorems.
+The corpus has not replayed these proofs.
 
 The historical locators are separate. Erdős and Ingham, *Arithmetical
 Tauberian theorems*, Acta Arith. 9 (1964), printed p.341 / physical p.1, begin

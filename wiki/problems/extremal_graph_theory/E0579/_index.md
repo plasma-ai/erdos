@@ -12,7 +12,7 @@ tags:
 status: solved
 claim: disproved
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-23T04:29:36Z
+updated: 2026-12-23T06:49:13Z
 ---
 
 # Problem 579
@@ -186,7 +186,7 @@ Erdős Problem #579, https://www.erdosproblems.com/579, accessed 2026-09-18.
   [[../library/extremal_graph_theory/erdos_1993_my_favorite_solved_unsolved_problems_graph_theory/_index|erdos_1993_my_favorite_solved_unsolved_problems_graph_theory]].
 
 **Formalization.** The
-[[problems/extremal_graph_theory/E0579/claims/evidence/_index|Lean source and replay instructions for Patil's claim]]
+[[problems/extremal_graph_theory/E0579/claims/evidence/_index|replay instructions for Patil's claim]]
 use the statement at the revision cited there. The earlier catalogue entry
 below formalizes the statement alone. The file
 [`ErdosProblems/579.lean`](https://github.com/google-deepmind/formal-conjectures/blob/d5ba143cc2fafd48cc6d5b6320a3aab287c38df7/FormalConjectures/ErdosProblems/579.lean)

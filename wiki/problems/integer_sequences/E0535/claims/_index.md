@@ -4,7 +4,7 @@ desc: The 5 claim pages of Problem 535, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T21:33:46Z
-updated: 2026-12-03T06:58:14Z
+updated: 2026-12-23T08:04:31Z
 ---
 
 # problems/integer_sequences/E0535/claims
@@ -31,9 +31,10 @@ the conjectured upper bound $f_r(N)\le N^{c/\log\log N}$, its case $r=3$,
 and an exponential bound for Erdős's stronger variant, all from OpenAI's
 fixed-base sunflower theorem. It is not built here.
 
-[[problems/integer_sequences/E0535/claims/2026_12_01_plasma_ai|2026_12_01_plasma_ai]]: Plasma AI's Lean development proves the conjectured upper bound, which
-follows from Erdős's 1964 reduction and OpenAI's sunflower theorem and was
-proved in Lean earlier by others, and adds what is new: the limit
+[[problems/integer_sequences/E0535/claims/2026_11_30_plasma_ai|2026_11_30_plasma_ai]]: Plasma AI's Lean development proves the conjectured upper bound, the
+subject of earlier Lean proof claims by Hughes and Kitamura. The bound
+follows from Erdős's 1964 reduction and OpenAI's sunflower theorem.
+Plasma AI also proves the limit
 $\log f_r(N)\cdot\log\log N/\log N\to\log b_r$, with $b_r$ the optimal
 exponential base for families without an $r$-sunflower, and the matching
 statements for Erdős's stronger variant.

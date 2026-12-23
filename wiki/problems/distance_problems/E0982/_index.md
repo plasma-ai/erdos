@@ -11,15 +11,16 @@ tags:
 - Distances
 status: open
 claim: none
+erdosproblems_label: falsifiable
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-18T22:19:33Z
+updated: 2026-12-23T03:22:09Z
 ---
 
 # Problem 982
 
 [[problems/distance_problems/_index|..]]
 
-[[problems/distance_problems/E0982/claims/_index|claims/]]: The 4 claim pages of Problem 982, one per claimant's result; the problem's standing derives from them.
+[[problems/distance_problems/E0982/claims/_index|claims/]]: The 6 claim pages of Problem 982, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -27,18 +28,16 @@ updated: 2026-10-18T22:19:33Z
 then some vertex has at least $\lfloor \frac{n}{2}\rfloor$ different distances
 to other vertices.
 
-**Status.** Falsifiable. Bloom's catalog labeled the problem FALSIFIABLE, since
-a counterexample is a finite check. Its page was last edited on 19 October 2025,
-and the label was unchanged on 2026-10-06. erdosproblems.com credits three
-refereed lower bounds that settle small cases, and each has an accepted partial
-claim page:
+**Status.** The general problem is open. The bounds of
 [[problems/distance_problems/E0982/claims/1952_02_01_moser|Moser 1952]],
 [[problems/distance_problems/E0982/claims/1994_01_01_erdos_fishburn|Erdős and Fishburn 1994]]
 and
-[[problems/distance_problems/E0982/claims/2006_09_29_dumitrescu|Dumitrescu 2006]].
-The proof-claims tab carries one partial claim, a lower bound submitted
-2026-07-25 by Scott Duke Kominers. It has no claim page, for the reason given
-under Current assessment.
+[[problems/distance_problems/E0982/claims/2006_09_29_dumitrescu|Dumitrescu 2006]]
+settle $3\le n\le7$ and $n=9$.
+[[problems/distance_problems/E0982/claims/1997_01_01_fishburn|Fishburn's 1997 chapter]]
+states a bound on the sum of the vertex counts that implies the case $n=8$.
+[[problems/distance_problems/E0982/claims/2026_11_02_lee|Paul J. Lee]]
+claims a computer verification through $n=13$.
 
 **Source.** [erdosproblems.com/982](https://www.erdosproblems.com/982), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #982,
@@ -54,6 +53,8 @@ https://www.erdosproblems.com/982.
   (1946), 248-250.
 - [ErFi94] Erdős, Paul and Fishburn, Peter, A postscript on distances in convex
   $n$-gons. Discrete Comput. Geom. (1994), 111-117.
+- [Fi97] Fishburn, Peter, Distances in Convex Polygons. The Mathematics of
+  Paul Erdös II, Springer (1997), 284-293.
 - [Mo52] Moser, Leo, On the different distances determined by $n$ points. Amer.
   Math. Monthly (1952), 85-91.
 - [NPPZ13] Nivasch, Gabriel and Pach, János and Pinchasi, Rom and Zerbib, Shira,
@@ -65,12 +66,20 @@ https://www.erdosproblems.com/982.
 
 ## Current assessment
 
-The claim pages record the cases the published lower bounds settle: the
-statement holds for every $n\le7$ and for $n=9$, $n=8$ is the smallest open
-case, and the problem is open. The statement is falsifiable: a convex polygon in
-which every vertex sees fewer than $\lfloor n/2\rfloor$ distinct distances would
-refute it by a finite computation, and none is known. The regular polygon shows
-that $\lfloor n/2\rfloor$ would be sharp.
+The regular $n$-gon shows that $\lfloor n/2\rfloor$ would be sharp. For
+$n=8$ the three general bounds above guarantee only three distances.
+Fishburn's
+[[../library/distance_problems/fishburn_1997_distances_convex_polygons/theorem_2_1|Theorem 2.1]]
+[Fi97, p. 287] states that the minimum sum of the eight counts is $28$.
+Their average is at least $7/2$, so some vertex sees at least four distinct
+distances. The statement was checked in both editions. The second edition
+omits details of the octagon case analysis.
+
+Lee reports that his search for counterexamples leaves no distance pattern
+for $n=8,10$ and only one for $n=12$. He rules out that pattern by an exact
+polynomial identity. The cases $n=11,13$ follow by deleting a vertex and
+applying the preceding even case. This assessment of individual orders
+stops at $n=13$.
 
 **Forum claim without a page.** The erdosproblems.com proof-claims tab carries a
 partial claim by Scott Duke Kominers, posted under the forum account skominers
@@ -148,6 +157,8 @@ navigation only and do not by themselves record mathematical progress.
 - [[../library/distance_problems/erdos_1994_postscript_distances_convex_gons/inequality_p116|erdos_1994_postscript_distances_convex_gons / inequality_p116]]
 - [[../library/distance_problems/erdos_1994_postscript_distances_convex_gons/theorem_p112|erdos_1994_postscript_distances_convex_gons / theorem_p112]]
 - [[../library/distance_problems/erdos_fishburn_1995_multiplicities_interpoint_distances_finite_planar_sets/_index|erdos_fishburn_1995_multiplicities_interpoint_distances_finite_planar_sets]]
+- [[../library/distance_problems/fishburn_1997_distances_convex_polygons/_index|fishburn_1997_distances_convex_polygons]]
+- [[../library/distance_problems/fishburn_1997_distances_convex_polygons/theorem_2_1|fishburn_1997_distances_convex_polygons / theorem_2_1]]
 - [[../library/distance_problems/nivasch_2013_number_distinct_distances_vertex_convex_polygon/_index|nivasch_2013_number_distinct_distances_vertex_convex_polygon]]
 - [[../library/distance_problems/nivasch_2013_number_distinct_distances_vertex_convex_polygon/lemma_2|nivasch_2013_number_distinct_distances_vertex_convex_polygon / lemma_2]]
 - [[../library/distance_problems/nivasch_2013_number_distinct_distances_vertex_convex_polygon/theorem_1|nivasch_2013_number_distinct_distances_vertex_convex_polygon / theorem_1]]

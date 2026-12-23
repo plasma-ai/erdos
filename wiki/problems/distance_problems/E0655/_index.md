@@ -11,7 +11,7 @@ status: claimed
 claim: disproved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-22T15:17:39Z
+updated: 2026-12-22T22:56:30Z
 ---
 
 # Problem 655
@@ -38,8 +38,12 @@ satisfies the circle condition and determines only $\lfloor n/2\rfloor$
 distances for every $n\ge3$. Bloom's catalog labeled the problem OPEN
 and flagged the original source as ambiguous. The erdosproblems.com
 commentary suggests that a general-position hypothesis was intended.
-That version excludes four points on a circle, so it rules out Hunter's
-polygon for $n\ge4$. It remains open.
+With no three points on a line and no four on a circle, the answer is yes.
+This follows from
+[[problems/distance_problems/E0098/claims/2026_12_15_thverg|ThVerg's answer to Problem 98]].
+Max Guillabert and C. Camelo were the first known to claim
+[a proof of this version](https://github.com/max-otc/crx-erdos-655), on
+5 December 2026.
 
 **Source.** [erdosproblems.com/655](https://www.erdosproblems.com/655), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #655,
@@ -60,11 +64,10 @@ https://www.erdosproblems.com/655.
   [[../library/distance_problems/chojecki_2026_erdos_problem_655_natural_repairs_exact/theorem_3_1|Chojecki's Theorem 3.1]]
   shows.
 - **Corrected versions.** erdosproblems.com presumes that points in general
-  position, no three on a line and no four on a circle, were meant. That version
-  is open, and the formal-conjectures catalog states it as a separate open
-  variant. Adding only no three on a line, or only convex position, does not
-  repair the statement, since the regular polygon still qualifies. Chojecki
-  traces the $n/2$ scale to Erdős's 1988 question whether, with no four
+  position, no three on a line and no four on a circle, were meant. The Status
+  answers that version. Adding only no three on a line, or only convex position,
+  does not repair the statement, since the regular polygon still qualifies.
+  Chojecki traces the $n/2$ scale to Erdős's 1988 question whether, with no four
   points on a circle and every circle centered at a point holding at most two
   others, some point sees more than $(1+c)n/2$ distances; the note lists that
   question as open.

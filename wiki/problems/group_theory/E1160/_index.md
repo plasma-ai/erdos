@@ -10,7 +10,7 @@ status: solved
 claim: proved
 erdosproblems_label: open
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-21T04:32:30Z
+updated: 2026-12-22T22:56:30Z
 ---
 
 # Problem 1160
@@ -26,8 +26,10 @@ updated: 2026-12-21T04:32:30Z
 
 **Status.** [[problems/group_theory/E1160/claims/2026_12_06_heugh|Aydin Heugh]]
 proves the inequality for every integer $m\ge0$ and $1\le n\le2^m$,
-counting groups up to isomorphism. At $m=0$ the only group is the
-trivial group. If order zero is allowed, $g(0)=0$.
+counting groups up to isomorphism.
+[[problems/group_theory/E1160/claims/2026_12_05_guillabert_camelo|Max Guillabert and C. Camelo]]
+claimed a proof a day earlier, on 5 December 2026. At $m=0$ the only group is
+the trivial group. If order zero is allowed, $g(0)=0$.
 
 **Source.** [erdosproblems.com/1160](https://www.erdosproblems.com/1160),
 accessed 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #1160,

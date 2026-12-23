@@ -11,14 +11,14 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-10-15T01:58:15Z
+updated: 2026-12-23T02:05:00Z
 ---
 
 # Problem 404
 
 [[problems/factorials_binomials/_index|..]]
 
-[[problems/factorials_binomials/E0404/claims/_index|claims/]]: The 3 claim pages of Problem 404, one per claimant's result; the problem's standing derives from them.
+[[problems/factorials_binomials/E0404/claims/_index|claims/]]: The 4 claim pages of Problem 404, one per claimant's result; the problem's standing derives from them.
 
 ***
 
@@ -45,8 +45,15 @@ The values of $f(a,2)$ for $a\le256$ are on
 [[problems/factorials_binomials/E0404/claims/2026_07_07_kitamura|their page for p = 2]].
 The values of $f(a,p)$ at some pairs with $p=3,5,7,11,13$ are on
 [[problems/factorials_binomials/E0404/claims/2026_07_08_kitamura|their page for odd primes]].
-The September 2025 comments in the thread are posts without a manuscript and
-have no claim page.
+[[problems/factorials_binomials/E0404/claims/2026_12_22_wang|Wang 2026]] is a
+pending partial claim in Lean 4 proving power-saving zero measure and density-1
+finiteness at $p=2$, a Cantor-space embedding, uncountability, and lower
+Minkowski dimension $\underline{\dim}_B(K_2) \ge (\log_2 6)/4$ for $K_2$,
+nowhere-denseness of $K_p$ for all primes $p$, superpolynomial fixed-start lower
+bounds for large odd primes, and the two-sided $p$-adic phase transition, while
+leaving Question 3 and $K_2 \cap \mathbb{Z}_{>0} = \emptyset$ open. The
+September 2025 comments in the thread are posts without a manuscript and have no
+claim page.
 
 **Source.** [erdosproblems.com/404](https://www.erdosproblems.com/404), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #404,
@@ -59,10 +66,15 @@ https://www.erdosproblems.com/404.
   erdosproblems.com citation prints 1960, a misprint (see
   [[problems/factorials_binomials/E0403/_index|Problem 403]]).
 
-**Formalization.** None recorded: formal-conjectures has no statement file
-for the problem, and the community database lists it as not formalized. The
-Lean certificates of particular values of $f$ are linked from Kitamura's claim
-pages; this corpus has not built them.
+**Formalization.** None recorded in formal-conjectures: formal-conjectures has
+no statement file for the problem, and the community database lists it as not
+formalized. Lean certificates of particular values of $f$ are linked from
+Kitamura's claim pages, and
+[[problems/factorials_binomials/E0404/claims/2026_12_22_wang|Wang 2026]] links
+a 15-module Lean 4 + Mathlib development covering the density-1 $p=2$
+finiteness, $K_2$ fractal geometry, phase-transition, and superpolynomial
+lower-bound results recorded on its claim page; this corpus has not built any of
+them.
 
 ## Current assessment
 
@@ -83,8 +95,15 @@ witnesses, such as $f(1,5)\ge20000$, decide nothing. Tao's thread posts of
 infinite, and give a lemma for lifting a lower bound on $f(a,p)$ from $N$ to
 $N+H$ when the subset sums of $H$ consecutive factorials cover the residues
 modulo the relevant power of $p$; the posts are comments without a manuscript
-and have no pages. No result on the behavior of $f$ beyond these values, and
-nothing establishing the third question, is recorded in those accounts.
+and have no pages. Separately,
+[[problems/factorials_binomials/E0404/claims/2026_12_22_wang|Wang 2026]]
+records a pending unrefereed Lean 4 development claiming power-saving zero
+measure $|K_2^{(M)}|/2^M \le M^{-1/5000}$ and density-1 finiteness at $p=2$,
+uncountability and lower Minkowski dimension $\underline{\dim}_B(K_2) \ge
+(\log_2 6)/4$ for $K_2$, empty interior of $K_p$ for all primes $p$,
+unconditional superpolynomial lower bounds for large odd primes, and the
+two-sided $p$-adic phase transition, while leaving Question 3 and
+$K_2 \cap \mathbb{Z}_{>0} = \emptyset$ open.
 
 The author-recorded
 [[research/factorial_sum_valuation_tree|finite congruence and compactness argument]]
@@ -93,6 +112,6 @@ unboundedness of $f(a,p)$ for one fixed pair is equivalent to an infinite
 sequence beginning with $a$ whose partial-sum valuations tend to infinity.
 It also gives a direct eight-residue proof of $f(4,2)=6$ and the identity
 $f(a,p)=v_p(a!)$ when $p\mid a+1$. It exhibits no unbounded pair, and
-does not independently review the reported 2026 tables. A uniform lifting
-argument at every precision is the missing step for the infinite-sequence
-question; survival to a fixed precision is insufficient.
+does not independently review the reported 2026 tables or repositories. A
+uniform lifting argument at every precision is the missing step for the
+infinite-sequence question; survival to a fixed precision is insufficient.

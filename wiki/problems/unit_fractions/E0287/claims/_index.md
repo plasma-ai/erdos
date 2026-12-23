@@ -1,10 +1,10 @@
 ---
 name: problems/unit_fractions/E0287/claims
-desc: The 2 claim pages of Problem 287, one per claimant's result; the problem's standing derives from them.
+desc: The 3 claim pages of Problem 287, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T12:08:09Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-22T14:59:16Z
 ---
 
 # problems/unit_fractions/E0287/claims
@@ -20,5 +20,10 @@ limit to about $3.74\times10^{60}$.
 representation of $1$ by distinct unit fractions with largest denominator at
 most about $8.59\times10^{23}$ has a consecutive gap of at least $3$. A later
 version raises the limit to about $3.21\times10^{958}$.
+
+[[problems/unit_fractions/E0287/claims/2026_12_21_wang|2026_12_21_wang]]: Ethan Cheung Wang formalizes a multi-depth $p$-adic Pocklington exclusion
+engine with harmonic stretch $543/200$ in Lean 4 and certifies 20
+deterministic Pocklington links extending the excluded largest-denominator
+interval to about $1.88\times10^{1105}$.
 
 ***

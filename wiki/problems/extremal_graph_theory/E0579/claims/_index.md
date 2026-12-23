@@ -1,10 +1,10 @@
 ---
 name: problems/extremal_graph_theory/E0579/claims
-desc: The 2 claim pages of Problem 579, one per claimant's result; the problem's standing derives from them.
+desc: The 3 claim pages of Problem 579, one per claimant's result; the problem's standing derives from them.
 tags: []
 sources: []
 created: 2026-10-07T08:08:44Z
-updated: 2026-10-11T22:24:14Z
+updated: 2026-12-23T04:29:36Z
 ---
 
 # problems/extremal_graph_theory/E0579/claims
@@ -20,5 +20,11 @@ $\delta>1/8$. The result is refereed.
 $K_{2,2,2}$-free graphs with edge density $3/2048$ and sublinear independence
 number. Conjectures.io certified it on 6 October 2026, and it is accepted on
 that review.
+
+[[problems/extremal_graph_theory/E0579/claims/2026_12_20_patil|2026_12_20_patil]]: Tanmay Patil, working with OpenAI Codex, claims examples with at least
+$d n^2$ edges for every $d < 1/16$ and arbitrarily small independence
+ratio. This would give a Ramsey--Turán density of at least $1/16$.
+
+[[problems/extremal_graph_theory/E0579/claims/evidence/_index|evidence/]]: Lean source and replay instructions for Patil's claimed lower bound.
 
 ***

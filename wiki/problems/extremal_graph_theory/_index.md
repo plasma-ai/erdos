@@ -6,7 +6,7 @@ desc: |
   and edge counts, cycles and girth, degree and subgraph-counting conditions,
   planarity, and structural questions such as the Erdos-Hajnal conjecture.
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-22T06:05:09Z
+updated: 2026-12-23T04:31:56Z
 ---
 
 # Extremal and Structural Graph Theory
@@ -213,8 +213,9 @@ fixed edge probability above $1/4$.
 
 [[problems/extremal_graph_theory/E0579/_index|E0579/]]: Asks whether, for fixed
 $\delta>0$ and large $n$, every $K_{2,2,2}$-free graph on $n$ vertices with at
-least $\delta n^2$ edges has an independent set of size $\gg_\delta n$. It is
-false at $\delta=3/2048$ by a Lean construction that Conjectures.io certified.
+least $\delta n^2$ edges has an independent set of size $\gg_\delta n$. Jordan
+disproved this at $\delta=3/2048$. Patil claims a lower bound of $1/16$ for the
+Ramsey--Turán density.
 
 [[problems/extremal_graph_theory/E0580/_index|E0580/]]: Asks whether every graph
 on $n$ vertices in which at least $n/2$ vertices have degree at least $n/2$

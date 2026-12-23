@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-22T20:02:38Z
+updated: 2026-12-23T02:05:00Z
 ---
 
 # Problem 404
@@ -47,11 +47,13 @@ The values of $f(a,p)$ at some pairs with $p=3,5,7,11,13$ are on
 [[problems/factorials_binomials/E0404/claims/2026_07_08_kitamura|their page for odd primes]].
 [[problems/factorials_binomials/E0404/claims/2026_12_22_wang|Wang 2026]] is a
 pending partial claim in Lean 4 proving power-saving zero measure and density-1
-finiteness at $p=2$, nowhere-denseness of $K_p$ for all primes $p$,
-superpolynomial fixed-start lower bounds for large odd primes, and the
-two-sided $p$-adic phase transition, while leaving Question 3 and
-$K_2 \cap \mathbb{Z}_{>0} = \emptyset$ open. The September 2025 comments in the
-thread are posts without a manuscript and have no claim page.
+finiteness at $p=2$, a Cantor-space embedding, uncountability, and lower
+Minkowski dimension $\underline{\dim}_B(K_2) \ge (\log_2 6)/4$ for $K_2$,
+nowhere-denseness of $K_p$ for all primes $p$, superpolynomial fixed-start lower
+bounds for large odd primes, and the two-sided $p$-adic phase transition, while
+leaving Question 3 and $K_2 \cap \mathbb{Z}_{>0} = \emptyset$ open. The
+September 2025 comments in the thread are posts without a manuscript and have no
+claim page.
 
 **Source.** [erdosproblems.com/404](https://www.erdosproblems.com/404), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #404,
@@ -69,9 +71,10 @@ no statement file for the problem, and the community database lists it as not
 formalized. Lean certificates of particular values of $f$ are linked from
 Kitamura's claim pages, and
 [[problems/factorials_binomials/E0404/claims/2026_12_22_wang|Wang 2026]] links
-a 14-module Lean 4 + Mathlib development covering the density-1 $p=2$
-finiteness, phase-transition, and superpolynomial lower-bound results recorded
-on its claim page; this corpus has not built any of them.
+a 15-module Lean 4 + Mathlib development covering the density-1 $p=2$
+finiteness, $K_2$ fractal geometry, phase-transition, and superpolynomial
+lower-bound results recorded on its claim page; this corpus has not built any of
+them.
 
 ## Current assessment
 
@@ -96,9 +99,11 @@ and have no pages. Separately,
 [[problems/factorials_binomials/E0404/claims/2026_12_22_wang|Wang 2026]]
 records a pending unrefereed Lean 4 development claiming power-saving zero
 measure $|K_2^{(M)}|/2^M \le M^{-1/5000}$ and density-1 finiteness at $p=2$,
-empty interior of $K_p$ for all primes $p$, unconditional superpolynomial
-lower bounds for large odd primes, and the two-sided $p$-adic phase transition,
-while leaving Question 3 and $K_2 \cap \mathbb{Z}_{>0} = \emptyset$ open.
+uncountability and lower Minkowski dimension $\underline{\dim}_B(K_2) \ge
+(\log_2 6)/4$ for $K_2$, empty interior of $K_p$ for all primes $p$,
+unconditional superpolynomial lower bounds for large odd primes, and the
+two-sided $p$-adic phase transition, while leaving Question 3 and
+$K_2 \cap \mathbb{Z}_{>0} = \emptyset$ open.
 
 The author-recorded
 [[research/factorial_sum_valuation_tree|finite congruence and compactness argument]]

@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 404, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-22T20:02:38Z
+updated: 2026-12-23T02:05:00Z
 ---
 
 # problems/factorials_binomials/E0404/claims
@@ -26,9 +26,11 @@ Codex, ChatGPT and Claude Code (Fable 5).
 
 [[problems/factorials_binomials/E0404/claims/2026_12_22_wang|2026_12_22_wang]]: Ethan Cheung Wang formalizes in Lean 4 an unconditional power-saving zero
 measure bound at $p=2$ ($|K_2^{(M)}|/2^M \le M^{-1/5000}$, density-1
-finiteness of $f(a,2)$), nowhere-denseness of $K_p$ for all primes $p$,
-unconditional superpolynomial fixed-start bounds on
-$1 \le a \le p - p^{9/10} - 1$, the two-sided $p$-adic phase transition, and
-multi-row and transfer-operator reductions toward Question 3.
+finiteness of $f(a,2)$), a Cantor-space embedding, uncountability, and lower
+Minkowski dimension $\underline{\dim}_B(K_2) \ge (\log_2 6)/4$ for $K_2$,
+nowhere-denseness of $K_p$ for all primes $p$, unconditional superpolynomial
+fixed-start bounds on $1 \le a \le p - p^{9/10} - 1$, the two-sided $p$-adic
+phase transition, and multi-row and transfer-operator reductions toward
+Question 3.
 
 ***

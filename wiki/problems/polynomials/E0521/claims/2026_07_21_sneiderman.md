@@ -56,7 +56,7 @@ answer and for the exact lower limit. The author states that ChatGPT GPT-5.6
 Pro produced the finite-prefix observation and the first draft and that Codex
 GPT-5.6 Sol Ultra audited and repaired it; erdosproblems.com's claim line names
 GPT 5.6 Sol. The note also cites a reflected-walk proposal for the exact lower
-limit by the user vvncent, a Mathematics Stack Exchange question (5140475) of
+limit by Vincent Lin (vvncent), a Mathematics Stack Exchange question (5140475) of
 2026-06-13 that asked for verification and was closed with no answers.
 
 **Submission note.** Posted to erdosproblems.com as a proof claim by Rob

@@ -129,7 +129,20 @@ posted by their prompters, two are Lean developments without a write-up (one
 credited to Snyder, one with Codex as formal author in Alexeev's repository),
 and of the two on the tab, Sneiderman's describes itself as a synthesis of
 earlier arguments while An and Lin's is self-contained. None has been checked
-by a named reader on the thread. The Lean development in Alexeev's repository,
+by a named reader on the thread.
+
+Vincent Lin and XianJun An proposed a disproof of Erdős Problem 521
+using simultaneous records of a two-dimensional reflected random walk.
+Lin had proposed the reflected-walk approach to the exact lower limit on
+13 June 2026 as vvncent in Mathematics Stack Exchange question 5140475.
+Rob Sneiderman cited that question in his 21 July note. The joint
+[[problems/polynomials/E0521/claims/2026_08_01_an_lin|Lin–An preprint]]
+was registered on 1 August. The
+[[problems/polynomials/E0521/claims/2026_08_26_alexeev|Lean formalization]]
+in Boris Alexeev's repository credits Lin and An for the oscillation claim
+and Sneiderman for the finite-prefix restart.
+
+The Lean development in Alexeev's repository,
 which this corpus built and audited, proves the lower limit $1/\pi$ and the
 upper limit at least $2/\pi$ almost surely, so the problem is disproved; the
 written notes and Snyder's development have not been examined here, and the

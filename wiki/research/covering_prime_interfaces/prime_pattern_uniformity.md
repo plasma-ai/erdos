@@ -5,7 +5,7 @@ desc: Growing parameters, exceptional bases, representation tails and short-inte
 tags: [primes, uniformity, sieve]
 sources: []
 created: 2026-10-14T22:17:53Z
-updated: 2026-10-14T22:17:53Z
+updated: 2026-12-31T13:14:39Z
 ---
 
 # Uniformity required by prime patterns
@@ -95,6 +95,28 @@ proof from the later version is imported here. The full target remains
 every real $C>1$. A useful test names one previously uncovered base and
 checks its actual hypotheses; stop treating a measure-zero exception as
 empty.
+
+There is a second quantifier issue for Problem 244. Write $D(C,X)$ for
+the fraction of integers in $[1,X]$ represented by a prime plus
+$\lfloor C^n\rfloor$, $n\ge 0$.
+[Fabnil's research note, Sections 1–5](https://github.com/Fabnil/erdos-244-progress/blob/8760e40ebef80f6b4d4086a1099b31ecbdc62e1a/notes/windows.md)
+(December 31, 2026, developed with OpenAI Codex (GPT-6)) gives an
+author-recorded argument for the following test. Every neighborhood of
+a Salem number contains an open interval on which $D(C,X)<\varepsilon$
+at a common integer $X\ge T$, for any $\varepsilon>0$ and $T>0$. The
+construction uses traces of truncated binomial expansions and Lucas's
+theorem. Its Lean check covers the finite digit count only.
+
+If Salem numbers approach 1, their positive integer powers are Salem
+and dense in $(1,\infty)$, by rounding the exponent on the logarithmic
+scale. Under this hypothesis, take $\varepsilon=1/j$ and $T=j$ for
+each positive integer $j$. The union of all such intervals is
+open and dense for each $j$. By Baire's theorem the intersection over
+$j$ is dense and every base in it has zero lower density. Thus the
+argument would force a gap above 1 for Salem numbers if Problem 244
+has an affirmative answer. The existence of Salem numbers approaching
+1 is open. Intervals at increasing scales near one center alone need
+not contain a common base.
 
 For [[problems/primes/E0855/_index|Problem 855]], the inspected Theorem
 1.1 of
